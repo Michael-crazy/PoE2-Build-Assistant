@@ -91,6 +91,57 @@ class AssistantOptionsTests(unittest.TestCase):
         self.assertIsInstance(request['seq'], int)
         return request['set']
 
+    def write_tencent_rates(self, age_hours, **extra):
+        # M08: what the assistant saves from poecurrency.top (EE2 main/src/TencentRates.ts).
+        updated = int(time.time() - age_hours * 3600)
+        rates = {'protocol': 'tencent-rates/1', 'source': 'poecurrency.top', 'league': '奥杜尔秘符',
+                 'season': 'RunesofAldur', 'seasonMatched': True, 'updated': updated, 'attempted': updated,
+                 'divines': {'divine': 1, 'exalted': 1 / 2099, 'chaos': 290 / 2099, 'mirror': 1774.67, 'annul': 0.52}}
+        rates.update(extra)
+        (self.data / 'tencent-rates.json').write_text(json.dumps(rates), encoding='utf-8')
+
+    def tencent_lines(self):
+        return [self.cmd(f'label assistantTencentRates{i}')['text'] for i in (1, 2)]
+
+    def test_tencent_rates_from_poecurrency_come_first(self):
+        config = json.loads(json.dumps(CONFIG))
+        config['widgets'][1].update(VALUE, tencentExaltedPerDivine=400, tencentDivinePerMirror=1500)
+        self.write_config(config)
+        self.write_tencent_rates(1)
+        self.cmd('open')
+        rates, source = self.tencent_lines()
+        self.assertEqual(rates, '^71 神圣石 = 2099 崇高石 / 7.24 混沌石，1 魔镜 = 1775 神圣石')
+        self.assertTrue(source.startswith('^8poecurrency.top，赛季 RunesofAldur，更新于 '), source)
+        got = self.cmd('rates')
+        self.assertAlmostEqual(got['exalted'], 1 / 2099)  # not the typed 400
+        self.assertAlmostEqual(got['mirror'], 1774.67)
+        self.assertAlmostEqual(got['annul'], 0.52)  # only poecurrency.top knows it
+
+        # More than a day old: the typed backups, and the options say so.
+        self.write_tencent_rates(25, seasonMatched=False, season='0.5.5', error='HTTP 502')
+        self.cmd('cancel')
+        self.cmd('open')
+        rates, source = self.tencent_lines()
+        self.assertTrue(rates.startswith('^81 神圣石 = 2099'), rates)
+        self.assertIn('赛季 0.5.5（当前赛季；助手所选赛季未对上或没有近期数据）', source)
+        self.assertIn('（最近一次获取失败）', source)
+        self.assertTrue(source.endswith('超过 24 小时未更新，使用下面的后备汇率'), source)
+        self.assertEqual(self.cmd('rates'), {'divine': 1, 'exalted': 1 / 400, 'mirror': 1500})
+
+    def test_tencent_rates_never_fetched(self):
+        config = json.loads(json.dumps(CONFIG))
+        config['widgets'][1].update(VALUE, tencentChaosPerDivine=35)
+        self.write_config(config)
+        self.cmd('open')
+        self.assertEqual(self.tencent_lines(), ['^8尚未取到', '^8poecurrency.top；使用下面的后备汇率'])
+        self.write_tencent_rates(0, updated=0, divines={}, error='timeout')
+        self.cmd('cancel')
+        self.cmd('open')
+        self.assertEqual(self.tencent_lines()[1], '^8poecurrency.top（最近一次获取失败）；使用下面的后备汇率')
+        got = self.cmd('rates')
+        self.assertEqual(sorted(got), ['chaos', 'divine'])
+        self.assertAlmostEqual(got['chaos'], 1 / 35)
+
     def test_shows_the_assistant_config(self):
         self.write_config(CONFIG)
         opened = self.cmd('open')

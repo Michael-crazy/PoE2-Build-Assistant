@@ -49,7 +49,7 @@ cat > drill.json <<JSON
   "forks": {"pob": "$D/fork-pob.git", "ee2": "$D/fork-ee2.git"},
   "overrides": {"pob": {"home": "$D/home-pob.git", "upstream": "$D/up-pob.git"},
                 "ee2": {"home": "$D/home-ee2.git", "upstream": "$D/up-ee2.git"}},
-  "notify": "dry-run", "hold": false, "fetch": false, "trade_fetch": false
+  "notify": "dry-run", "hold": false, "fetch": false, "trade_fetch": false, "release_api": "off"
 }
 JSON
 echo "drill ready: $D"

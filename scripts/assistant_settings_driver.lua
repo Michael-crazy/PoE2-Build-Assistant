@@ -7,6 +7,8 @@
 --   press <id> <key> [ctrl] [shift] [alt]   click a hotkey button and press keys
 --   values               the group's current values
 --   status               the status line text (one frame)
+--   label <control id>   a label's text (one frame), e.g. assistantTencentRates1
+--   rates                the Tencent Trader's rates (M08: AssistantTencentTrade.Rates)
 --   save | cancel        press the popup's button
 local reply = io.stdout
 io.output(io.stderr)
@@ -102,6 +104,11 @@ for line in io.lines() do
 			message = controls().assistantMarketResult:GetProperty("label") })
 	elseif cmd == "status" then
 		answer({ text = controls().assistantStatus:GetProperty("label") })
+	elseif cmd == "label" then
+		local control = controls()[rest]
+		answer({ text = control and control:GetProperty("label") or dkjson.null })
+	elseif cmd == "rates" then
+		answer(LoadModule("Modules/AssistantTencentTrade").Rates())
 	elseif cmd == "save" then
 		controls().save:Click()
 		answer({ open = main.popups[1] ~= nil })

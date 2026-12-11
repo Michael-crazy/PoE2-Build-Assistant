@@ -1,6 +1,6 @@
 {
  "format": "poe2-gem-tooltips/1",
- "pob_commit": "601768bd105869618c3d6581b883e5d7aeec91b2",
+ "pob_commit": "9a094f80853e72e5ca4a71530363dd5ea478dcb0",
  "terms_version": "poe2db-1.0",
  "languages": [
   "zh_hans"
@@ -1766,6 +1766,35 @@
   },
   "CorpseCloudPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemCorpseCloud",
+   "page": "Decompose",
+   "lines": {
+    "cloud duration is # seconds": {
+     "zh_hans": "云雾持续时间为 # 秒"
+    },
+    "cloud radius is # metres": {
+     "zh_hans": "云雾范围为 # 米"
+    },
+    "deals # to # fire damage": {
+     "zh_hans": "造成 # - # 火焰伤害"
+    },
+    "gains #% more radius per second, up to a maximum of #%": {
+     "zh_hans": "范围每秒总增 +#%，上限 +#%"
+    },
+    "limit # poison clouds": {
+     "zh_hans": "毒云上限 # 个"
+    },
+    "poisons enemies as though dealing chaos damage equal to #% of corpse's maximum life": {
+     "zh_hans": "使敌人中毒，视作造成了灵柩生命上限 #% 的混沌伤害"
+    }
+   },
+   "quality": {},
+   "description": {
+    "en": "Consume a Corpse to create a cloud of flammable Poisonous gas. Any Burning effects or Detonator skills will explode the gas cloud, creating a fiery explosion.",
+    "zh_hans": "消耗一个灵柩，产生一团可燃的毒素瓦斯云雾。任何燃烧效果或引爆技能会引爆瓦斯云，产生强烈的爆炸。"
+   }
+  },
+  "CorpsewadeCorpseCloudPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemCorpsewadeCorpseCloud",
    "page": "Decompose",
    "lines": {
     "cloud duration is # seconds": {
@@ -20158,6 +20187,31 @@
    },
    "quality": {}
   },
+  "TriggeredEmpoweredSparkPlayerTwo": {
+   "gem": "Metadata/Items/Gems/SkillGemEmpoweredSparksSupportTwo",
+   "page": "Empowered_Sparks_II",
+   "lines": {
+    "deals # to # cold damage": {
+     "zh_hans": "造成 # - # 冰霜伤害"
+    },
+    "deals # to # lightning damage": {
+     "zh_hans": "造成 # - # 闪电伤害"
+    },
+    "fires # projectiles": {
+     "zh_hans": "发射 # 个投射物"
+    },
+    "fires # projectiles in a circle": {
+     "zh_hans": "环形发射 # 个投射物"
+    },
+    "projectile duration is # seconds": {
+     "zh_hans": "投射物持续时间为 # 秒"
+    },
+    "projectiles fired at the same time can hit the same target no more than once every # seconds": {
+     "zh_hans": "同时发射的投射物可以击中同一个目标，\n每 # 秒只能触发一次"
+    }
+   },
+   "quality": {}
+  },
   "TriggeredExplosiveGrowthPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemExplosiveGrowthSupport",
    "page": "Accelerated_Growth",
@@ -20984,6 +21038,71 @@
    "description": {
     "en": "Call down a Shocking bolt of Lightning to strike enemies in a small area.",
     "zh_hans": "召唤一道能够造成感电的闪电，打击小范围内的敌人。"
+   }
+  },
+  "UniqueDuskVigilTriggeredBlazingClusterPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemUniqueDuskVigilTriggeredBlazingCluster",
+   "page": "Ember_Fusillade",
+   "lines": {
+    "#% more damage for each previous ember fired in sequence": {
+     "zh_hans": "此前连续发射的每一个灰烬使伤害总增 #%"
+    },
+    "can accumulate up to # embers modifiers to number of projectiles instead apply to number of embers accumulated": {
+     "zh_hans": "可以积累最多 # 个灰烬\n投射物数量词缀改为对\n积累灰烬的数量生效"
+    },
+    "chains # times": {
+     "zh_hans": "连锁 # 次"
+    },
+    "deals # to # lightning damage": {
+     "zh_hans": "造成 # - # 闪电伤害"
+    },
+    "explosion radius is # metres": {
+     "zh_hans": "爆炸范围为 # 米"
+    },
+    "hover duration is # seconds": {
+     "zh_hans": "悬浮持续时间为 # 秒"
+    }
+   },
+   "quality": {},
+   "description": {
+    "en": "Conjure a blazing Ember that hovers above you. After a short duration, the Ember launches at an enemy, dealing Fire damage in an area on impact and prioritising the last enemy targeted. Recasting this spell resets the duration for all active Embers. Multiple Embers fired in the same Fusillade will attempt to target different enemies. Consumes a Lightning Infusion if possible to cause the entire Fusillade to create beams that Chain to enemies.",
+    "zh_hans": "召唤出一团炽热的余烬在你头顶盘旋。短暂时间后，余烬会向敌人发射，在击中区域造成火焰伤害，优先攻击最后一个被瞄准的敌人。再次施放该法术将重置所有存在余烬的持续时间。在同一连射中发射的多个余烬会试图攻击不同的敌人。尽量消耗一次闪电灌注，使整个连射产生连锁到敌人的光束。"
+   }
+  },
+  "UniqueEarthboundTriggeredSparkPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemUniqueEarthboundTriggeredSpark",
+   "page": "Spark",
+   "lines": {
+    "# seconds to cast time": {
+     "zh_hans": "施放时间 +# 秒"
+    },
+    "deals # to # cold damage": {
+     "zh_hans": "造成 # - # 冰霜伤害"
+    },
+    "deals # to # lightning damage": {
+     "zh_hans": "造成 # - # 闪电伤害"
+    },
+    "fires # projectiles": {
+     "zh_hans": "发射 # 个投射物"
+    },
+    "fires # projectiles in a circle": {
+     "zh_hans": "环形发射 # 个投射物"
+    },
+    "projectile duration is # seconds": {
+     "zh_hans": "投射物持续时间为 # 秒"
+    },
+    "projectiles fired at the same time can hit the same target no more than once every # seconds": {
+     "zh_hans": "同时发射的投射物可以击中同一个目标，\n每 # 秒只能触发一次"
+    }
+   },
+   "quality": {
+    "#% increased projectile speed": {
+     "zh_hans": "投射物速度提高 #%"
+    }
+   },
+   "description": {
+    "en": "Launch a spray of sparking Projectiles that travel erratically along the ground until they hit an enemy or expire. Consumes a Cold Infusion if possible to fire many sparks in a circle.",
+    "zh_hans": "发射一束喷射火花的投射物，投射物会沿着地面不规则移动，直到击中一个敌人或失效。尽量消耗一次冰霜灌注以环形发射大量火花。"
    }
   },
   "UnleashPlayer": {

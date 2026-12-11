@@ -54,7 +54,7 @@ PoB 选项“游戏内助手”有对应两行（“网页市集预览”“网�
 - EE2 在自己的窗口里打开当前服的 trade2（国际服 `www.pathofexile.com`，持久分区 `persist:trade-ggg`；国服 `poe.game.qq.com`，与查价登录同一会话），把扩展的 `content.js`、`assistant/preview.js`、`preview.css` 原样（EE2 `main/trade-preview/`，哈希在测试里核对）注入一个隔离世界；preload 只向这个隔离世界暴露 `poe2AssistantTransport.evaluate`，网站自己的脚本拿不到。
 - 请求经 Electron IPC 到主进程（只认本窗口、页面在本站 `/trade2` 下的请求，一次一条），再经 stdio 方法 `trade-preview` 到后端；不走 `127.0.0.1`，扩展端口关闭时也能用。
 - 语言按站点：国服页面是“上游导出的英文段名 + 简中名称和词缀”，以 `zh_hans`（P05，`game.language = cmn-Hans`）解析。
-- 汇率按服：浮层每次推送 `web-preview` 时带 `currencies`（poe.ninja）和 `tencent_currencies`（M08b 手填的腾讯服汇率），开关关闭时也推；国服价格的通货名是简中，按 `name` 匹配。国服缺汇率时提示到 PoB 选项或助手设置里填写。
+- 汇率按服：浮层每次推送 `web-preview` 时带 `currencies`（poe.ninja）和 `tencent_currencies`（国服汇率：M08 起为助手从 poecurrency.top 取的值，缺项或超过 24 小时用 M08b 手填的后备汇率；可换算的通货不止四种），开关关闭时也推；国服价格的通货名是简中，按 `name` 匹配。国服缺汇率时提示 poecurrency.top 暂未取到、可在 PoB 选项里填写后备汇率。
 
 ## 安全
 

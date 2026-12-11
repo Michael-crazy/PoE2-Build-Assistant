@@ -132,6 +132,20 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(self.read("passives")["nodes"]["4"]["zh_hans"], "感电几率")
 
 
+class BaseNameTests(unittest.TestCase):
+    def test_names_from_keys_and_from_name_fields(self):
+        # PoB v0.24+ keys bases by base type id; the name is a field and can repeat
+        with tempfile.TemporaryDirectory() as tmp:
+            bases = Path(tmp) / "src" / "Data" / "Bases"
+            bases.mkdir(parents=True)
+            (bases / "old.lua").write_text(BASES, encoding="utf-8")
+            (bases / "new.lua").write_text(
+                'itemBases["Metadata/Items/Rings/FourRing1"] = {\n\tname = "Gold Ring",\n\ttype = "Ring",\n}\n'
+                'itemBases["Metadata/Items/Rings/FourRing1b"] = {\n\tname = "Gold Ring",\n\ttype = "Ring",\n}\n',
+                encoding="utf-8")
+            self.assertEqual(loc.load_pob_base_names(tmp), {"Stellar Amulet", "Fishing Rod", "Gold Ring"})
+
+
 class PassiveTreeTests(unittest.TestCase):
     """Fixture: 14 nodes cut from PoB 601768b tree.lua 0_5 and the PoE2DB tree 4.5 cache; node 52 removed
     from the PoE2DB side, node 70000 is PoE2DB-only. Option hosts 59 (overlay only), 722 (attributes),

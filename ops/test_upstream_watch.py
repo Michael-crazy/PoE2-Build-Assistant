@@ -140,7 +140,7 @@ class RunTests(unittest.TestCase):
         self.assertIn("下次运行会续推", run["notifications"][0]["text"])
         w2 = Recorder(self.config)
         self.assertEqual(w2.execute(run, state), 0)
-        self.assertEqual(w2.calls, ["push_private", "push_public"])
+        self.assertEqual(w2.calls, ["push_private", "push_public", "push_tag", "release_check"])
 
     def test_hold_switch_waits_for_release(self):
         config = {**self.config, "hold": True}
@@ -192,6 +192,227 @@ class SeasonTests(unittest.TestCase):
         state["season"]["refreshes"].append(uw.stamp(start + timedelta(days=7, hours=1)))
         with mock.patch.object(uw, "now", return_value=start + timedelta(days=14, hours=2)):
             self.assertIsNone(self.w.season_due(state, ["永久", "新赛季"])[0])
+
+
+CHANGELOG_0_1_0 = ("VERSION[0.1.0][2026/11/21]\n\n--- PoE2 助手首个公开版本 ---\n* 简体中文 PoB\n* 游戏内助手\n")
+TARGETS = {"pob": {"tag": "v0.24.0", "sha": "4" * 40}, "ee2": {"tag": "v0.16.5", "sha": "5" * 40}}
+DATA = {"mode": "index", "reason": "上游新版本"}
+
+
+def git(*args, cwd=None):
+    return uw.subprocess.run(["git", *args], cwd=cwd, check=True, capture_output=True, text=True,
+                             env={**uw.os.environ, **uw.IDENTITY}).stdout.strip()
+
+
+class VersionTests(unittest.TestCase):
+    def test_bump_patch(self):
+        self.assertEqual(uw.bump_patch("0.1.0"), "0.1.1")
+        self.assertEqual(uw.bump_patch("0.1.9"), "0.1.10")
+        self.assertEqual(uw.bump_patch("1.2.30"), "1.2.31")
+        for bad in ("0.1", "v0.1.0", "0.1.0-beta", ""):
+            with self.assertRaises(ValueError):
+                uw.bump_patch(bad)
+
+    def test_newest_release_and_bad_changelogs(self):
+        self.assertEqual(uw.newest_release(CHANGELOG_0_1_0), ("0.1.0", "2026/11/21"))
+        for bad in ("VERSION[0.1][2026/11/21]\n", "VERSION[0.1.0]\n", "没有版本\n", ""):
+            with self.assertRaises(ValueError, msg=bad):
+                uw.newest_release(bad)
+
+    def test_entry_is_read_by_the_release_scripts(self):
+        import build_u01_package
+        import release_build
+        when = uw.datetime(2026, 11, 22, 6, 0, tzinfo=uw.CST)
+        text = uw.add_release_entry(CHANGELOG_0_1_0, uw.release_lines(TARGETS, DATA, "0.1.1", when))
+        self.assertTrue(text.startswith("VERSION[0.1.1][2026/11/22]\n\n--- 自动更新：跟随上游 ---\n"))
+        self.assertIn("* 跟随上游 PoB-PoE2 v0.24.0、EE2 v0.16.5\n", text)
+        self.assertIn("* 编年史（PoE2DB）中文数据和市集数据已刷新\n\nVERSION[0.1.0][2026/11/21]\n", text)
+        self.assertEqual(uw.newest_release(text), ("0.1.1", "2026/11/22"))
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "release").mkdir()
+            (root / "release/changelog.txt").write_text(text, encoding="utf-8")
+            (root / "release/notes.md").write_text("# {version} {date}\n{changes}\n{checksums}\n{assistant}\n",
+                                                   encoding="utf-8")
+            self.assertEqual(build_u01_package.release_version(root / "release/changelog.txt"),
+                             ("0.1.1", "2026/11/22"))
+            (root / "out").mkdir()
+            (root / "out/SHA256SUMS.txt").write_text("abc  x.zip\n", encoding="utf-8")
+            with mock.patch.object(release_build, "ROOT", root):
+                notes = release_build.notes(root / "out", "0.1.1", "2026/11/22", reused=True).read_text(
+                    encoding="utf-8")
+        self.assertIn("* 跟随上游 PoB-PoE2 v0.24.0、EE2 v0.16.5", notes)
+        self.assertNotIn("首个公开版本", notes)  # only the newest entry
+
+    def test_data_only_entry(self):
+        lines = uw.release_lines({"pob": None, "ee2": None}, {"reason": "新赛季 S2"}, "0.1.2")
+        self.assertIn("--- 自动更新：数据刷新 ---", lines)
+        self.assertTrue(any("新赛季 S2" in line for line in lines))
+
+    def test_existing_or_higher_tag_stops(self):
+        uw.check_new_tag("v0.1.1", {"v0.1.0": "a" * 40})
+        with self.assertRaisesRegex(uw.StepFailed, "已有 tag v0.1.1"):
+            uw.check_new_tag("v0.1.1", {"v0.1.0": "a" * 40, "v0.1.1": "b" * 40})
+        with self.assertRaisesRegex(uw.StepFailed, "更高的 tag v0.2.0"):
+            uw.check_new_tag("v0.1.1", {"v0.1.0": "a" * 40, "v0.2.0": "b" * 40})
+        listing = f"{'1' * 40}\trefs/tags/v0.1.0\n{'2' * 40}\trefs/tags/v0.1.1\n{'3' * 40}\trefs/tags/v0.1.1^{{}}\n" \
+                  f"{'4' * 40}\trefs/tags/v0.23.1-beta\n"
+        self.assertEqual(uw.release_tags(listing), {"v0.1.0": "1" * 40, "v0.1.1": "3" * 40})
+
+
+class ReleaseGitTests(unittest.TestCase):
+    """release_entry and step_push_tag against real local repositories."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        root = Path(self.tmp.name)
+        self.public = root / "public.git"
+        git("init", "-q", "--bare", str(self.public))
+        self.project = root / "state/runs/r1/project"
+        self.project.mkdir(parents=True)
+        git("init", "-q", cwd=self.project)
+        (self.project / "release").mkdir()
+        (self.project / uw.CHANGELOG).write_text(CHANGELOG_0_1_0, encoding="utf-8")
+        git("add", "-A", cwd=self.project)
+        git("commit", "-q", "-m", "init", cwd=self.project)
+        self.old = git("rev-parse", "HEAD", cwd=self.project)
+        git("push", "-q", str(self.public), "HEAD:refs/heads/main", "HEAD:refs/tags/v0.1.0", cwd=self.project)
+        # the public clone the export step leaves in the run directory
+        git("clone", "-q", str(self.public), str(root / "state/runs/r1/public"))
+        self.config = {**uw.load_config("/nonexistent.json"), "state": str(root / "state"),
+                       "public_remote": str(self.public), "notify": "dry-run"}
+        self.w = uw.Watcher(self.config, log=lambda m: None)
+        self.run = {"id": "r1", "targets": TARGETS, "data": DATA, "old": {"project": self.old},
+                    "new": {"public": self.old}, "steps": {}, "status": "running"}
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def remote_tags(self):
+        return uw.release_tags(git("ls-remote", "--tags", str(self.public)))
+
+    def test_entry_then_tag(self):
+        release = self.w.release_entry(self.run, self.project, None)
+        self.assertEqual((release["previous"], release["version"], release["tag"]), ("0.1.0", "0.1.1", "v0.1.1"))
+        text = (self.project / uw.CHANGELOG).read_text(encoding="utf-8")
+        self.assertEqual(uw.newest_release(text)[0], "0.1.1")
+        self.assertEqual(text.count("VERSION[0.1.1]"), 1)
+        self.assertTrue(text.endswith(CHANGELOG_0_1_0))
+        # a second attempt (resume) rewrites from the old commit: still one new entry
+        self.w.release_entry(self.run, self.project, None)
+        self.assertEqual((self.project / uw.CHANGELOG).read_text(encoding="utf-8").count("VERSION["), 2)
+        self.run["release"] = release
+        self.assertIn("v0.1.1 →", self.w.step_push_tag(self.run))
+        self.assertEqual(self.remote_tags()["v0.1.1"], self.old)
+        self.assertIn("已是目标", self.w.step_push_tag(self.run))  # resumed push: idempotent
+
+    def test_existing_tag_stops_before_anything(self):
+        git("push", "-q", str(self.public), "HEAD:refs/tags/v0.1.1", cwd=self.project)
+        with self.assertRaisesRegex(uw.StepFailed, "已有 tag v0.1.1"):
+            self.w.release_entry(self.run, self.project, None)
+        self.assertEqual((self.project / uw.CHANGELOG).read_text(encoding="utf-8"), CHANGELOG_0_1_0)
+
+    def test_tag_elsewhere_is_never_overwritten(self):
+        self.run["release"] = self.w.release_entry(self.run, self.project, None)
+        (self.project / "x.txt").write_text("x", encoding="utf-8")
+        git("add", "-A", cwd=self.project)
+        git("commit", "-q", "-m", "other", cwd=self.project)
+        other = git("rev-parse", "HEAD", cwd=self.project)
+        git("push", "-q", str(self.public), "HEAD:refs/tags/v0.1.1", cwd=self.project)
+        with self.assertRaisesRegex(uw.StepFailed, "已有 tag v0.1.1"):
+            self.w.step_push_tag(self.run)
+        self.assertEqual(self.remote_tags()["v0.1.1"], other)
+
+    def test_bad_changelog_stops(self):
+        (self.project / uw.CHANGELOG).write_text("VERSION[0.1][2026/11/21]\n", encoding="utf-8")
+        git("commit", "-qam", "bad", cwd=self.project)
+        self.run["old"]["project"] = git("rev-parse", "HEAD", cwd=self.project)
+        with self.assertRaisesRegex(ValueError, "格式不对"):
+            self.w.release_entry(self.run, self.project, None)
+
+
+class ReleaseFlowTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.config = {**uw.load_config("/nonexistent.json"), "state": self.tmp.name, "release_check_delay": 0}
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_hold_keeps_the_tag_until_release(self):
+        w = Recorder({**self.config, "hold": True})
+        state = {"handled": {}, "season": {}, "current": "r1"}
+        w.execute(RunTests.run_dict(self), state)
+        self.assertNotIn("push_tag", w.calls)
+        w.save_state(state)
+        w2 = Recorder({**self.config, "hold": True})
+        self.assertEqual(w2.release(), 0)
+        self.assertEqual(w2.calls[-2:], ["push_tag", "release_check"])
+        self.assertLess(w2.calls.index("push_public"), w2.calls.index("push_tag"))
+
+    def run_with_release(self, w):
+        run = {**RunTests.run_dict(self), "new": {"public": "e" * 40},
+               "release": {"previous": "0.1.0", "version": "0.1.1", "tag": "v0.1.1", "entry": ["VERSION[0.1.1][x]"],
+                           "pushed": uw.stamp(), "commit": "e" * 40,
+                           **uw.release_links("Michael-crazy/PoE2-Build-Assistant", "v0.1.1")}}
+        w.save_run(run)
+        return run
+
+    def test_failed_build_notifies(self):
+        w = uw.Watcher(self.config, log=lambda m: None)
+        run = self.run_with_release(w)
+        found = {"status": "completed", "conclusion": "failure", "url": "https://github.com/x/actions/runs/1"}
+        with mock.patch.object(uw, "fetch_release_build", return_value=found) as fetch:
+            detail = w.step_release_check(run)
+        fetch.assert_called_once_with("https://api.github.com", "Michael-crazy/PoE2-Build-Assistant", "e" * 40)
+        self.assertIn("failure", detail)
+        self.assertEqual(run["notifications"][0]["mode"], "dry-run")
+        self.assertIn("构建失败", run["notifications"][0]["text"])
+        self.assertIn("actions/runs/1", run["notifications"][0]["text"])
+
+    def test_unreadable_build_gives_link_and_is_followed_up(self):
+        w = uw.Watcher(self.config, log=lambda m: None)
+        run = self.run_with_release(w)
+        with mock.patch.object(uw, "fetch_release_build", side_effect=OSError("network down")):
+            detail = w.step_release_check(run)
+        self.assertIn("unknown", detail)
+        self.assertIn("actions/workflows/release.yml", detail)
+        self.assertNotIn("notifications", run)
+        run["steps"] = {s: {"done": "t"} for s in uw.CHECK_STEPS + ["hold"] + uw.PUBLISH_STEPS}
+        state = {"handled": {}, "season": {}, "current": "r1"}
+        w.execute(run, state)
+        self.assertEqual(state["pending_release"]["tag"], "v0.1.1")
+        report = (Path(self.tmp.name) / "runs/r1/report.md").read_text(encoding="utf-8")
+        self.assertIn("0.1.0 → 0.1.1", report)
+        self.assertIn("network down", report)
+        # next check: success clears it
+        found = {"status": "completed", "conclusion": "success", "url": "https://github.com/x/actions/runs/2"}
+        with mock.patch.object(uw, "fetch_release_build", return_value=found):
+            w.follow_release(state)
+        self.assertNotIn("pending_release", state)
+        self.assertNotIn("notifications", uw.read_json(Path(self.tmp.name) / "runs/r1/run.json"))
+
+    def test_release_api_off_reads_nothing(self):
+        w = uw.Watcher({**self.config, "release_api": "off"}, log=lambda m: None)
+        run = self.run_with_release(w)
+        with mock.patch.object(uw, "fetch_release_build", side_effect=AssertionError("must not read")):
+            self.assertIn("未查询", w.step_release_check(run))
+
+    def test_fetch_release_build_filters_the_release_workflow(self):
+        body = json.dumps({"workflow_runs": [
+            {"path": ".github/workflows/ci.yml", "name": "ci", "status": "completed", "conclusion": "success",
+             "created_at": "2026-11-22T01:00:00Z", "html_url": "ci"},
+            {"path": ".github/workflows/release.yml", "name": "release", "status": "in_progress",
+             "conclusion": None, "created_at": "2026-11-22T01:00:01Z", "html_url": "rel"}]}).encode()
+        response = mock.MagicMock()
+        response.__enter__.return_value.read.return_value = body
+        with mock.patch.object(uw.urllib.request, "urlopen", return_value=response) as urlopen:
+            found = uw.fetch_release_build("https://api.github.com", "o/r", "e" * 40)
+        self.assertEqual(found, {"status": "in_progress", "conclusion": None, "url": "rel"})
+        request = urlopen.call_args.args[0]
+        self.assertEqual(request.full_url,
+                         f"https://api.github.com/repos/o/r/actions/runs?event=push&head_sha={'e' * 40}&per_page=20")
+        self.assertIsNone(request.get_header("Authorization"))
 
 
 if __name__ == "__main__":

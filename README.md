@@ -10,7 +10,7 @@
   - `Ctrl+Shift+V` 评估剪贴板里的装备文本；市集里点“复制”也会自动评估（可关）。
   - `Ctrl+Shift+A` 把装备加进 PoB 当前 BD 的物品列表（不穿上、不保存），方便继续在 PoB 里比较。
 - **PoB 全汉化**：菜单、控件、计算页、配置页、提示等界面文字，以及技能、天赋、装备、词缀、物品库全部显示简体中文；支持中文输入、粘贴和中文搜索。游戏术语一律用[流放编年史](https://poe2db.tw/cn/)的译名，不自行翻译。
-- **查价与 PoB 市集交易**：PoB 自带的市集交易（Trader）支持国服；按当前 BD 和槽位生成市集筛选，搜出候选后逐件试穿，按“每 1 神圣石带来的提升”排序。浮层显示挂单价和性价比，跨通货用同服同赛季的汇率换算（国际服取自 poe.ninja，国服可在 PoB 选项里填写）。
+- **查价与 PoB 市集交易**：PoB 自带的市集交易（Trader）支持国服；按当前 BD 和槽位生成市集筛选，搜出候选后逐件试穿，按“每 1 神圣石带来的提升”排序。浮层显示挂单价和性价比，跨通货用同服同赛季的汇率换算（国际服取自 poe.ninja；国服取自 poecurrency.top，助手每小时最多更新一次，取不到时用 PoB 选项里填写的后备汇率）。
 - **自带市集窗口**：助手里直接打开官方市集网页，每条结果旁显示这件装备对当前 BD 的试算和性价比。
 - **导入国服角色**：在 PoB 导入页贴 WeGame 分享链接，导入装备、天赋、珠宝和技能。
 - **MCP（在 Claude、ChatGPT、Cursor、Gemini 等 AI 客户端里问 BD）**：安装包带 [POBG](https://github.com/Michael-crazy/POBG)，通过本地 MCP 用中文查询技能、天赋、词缀，生成 BD（带 PoB 导入码），或读取“我 PoB 里当前 BD 的 DPS 和抗性”。数字由包里的 PoB 引擎计算。双击包里的 `显示MCP配置.cmd` 得到各客户端（Claude Code/桌面版、Cursor、VS Code、Gemini CLI、Codex、ChatGPT 桌面版、Cherry Studio）的配置写法。
@@ -59,6 +59,7 @@ PoB 与 EE2 的改动都是叠在固定上游提交上的补丁提交，跟随�
 - 本仓库代码：[MIT](LICENSE)。
 - 游戏术语数据（`data/`）：来自[流放编年史 PoE2DB](https://poe2db.tw)，按 **CC BY-NC-SA 3.0**（署名、非商业、相同方式共享）发布，详见 [data/DATA-LICENSE.md](data/DATA-LICENSE.md)。代码本身按 MIT 许可；附带的编年史数据**仅限非商业用途**，含这些数据的发布包同样不能用于商业用途。
 - PoB 界面译法部分参考 PoeCharm 与 PathOfBuilding-PoE2-i18n；PoB、EE2、POBG、poe-trade2text 均为 MIT；安装包内置 CPython（PSF 许可）与 Electron/Chromium。完整声明见 [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md)。
+- 汇率：国际服来自 [poe.ninja](https://poe.ninja)；国服来自第三方 [poecurrency.top](https://poecurrency.top)（腾讯服市集通货价格，按小时更新），助手每小时最多请求一次并缓存在本地，PoB 显示其赛季和更新时间。
 - Path of Exile 的游戏内容版权属于 Grinding Gear Games。本项目是社区工具，与 Grinding Gear Games、腾讯无关。
 
 ## 参与开发

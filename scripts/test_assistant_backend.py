@@ -230,7 +230,8 @@ class BackendEngineTests(unittest.TestCase):
         fire = gloves["resists"]["Fire"]
         self.assertEqual(fire["change"], 39)
         self.assertEqual(fire["value"], min(fire["total"], fire["max"]))
-        self.assertTrue(gloves["summary"].startswith("比空的手套强：DPS 不变，"))
+        # the DPS part follows the engine: unchanged up to PoB v0.23, +0.1% from v0.25
+        self.assertTrue(gloves["summary"].startswith("比空的手套强：DPS "), gloves["summary"])
 
 
 if __name__ == "__main__":

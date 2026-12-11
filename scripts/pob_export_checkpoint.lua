@@ -11,8 +11,10 @@ assert(not __mainObject__.promptMsg and not build.abortSave and not build.loadEr
 assert(#build.treeTab.specList == 2)
 assert(build.skillsTab.skillSets[1].socketGroupList[1].gemList[1].gemData.gameId == 'Metadata/Items/Gem/SkillGemFireball')
 assert(build.skillsTab.skillSets[2].socketGroupList[1].gemList[1].gemData.gameId == 'Metadata/Items/Gems/SkillGemSpark')
-assert(build.itemsTab.items[1].base == data.itemBases['Gold Ring'])
-assert(build.itemsTab.items[2].base == data.itemBases['Gold Ring'])
+-- PoB v0.24+ keys data.itemBases by base type id and looks names up with data.getItemBase
+local goldRing = data.getItemBase and data.getItemBase('Gold Ring') or data.itemBases['Gold Ring']
+assert(goldRing and build.itemsTab.items[1].base == goldRing)
+assert(build.itemsTab.items[2].base == goldRing)
 local before = assert(build:SaveDB('P06'))
 local exporter = dofile(adapter)
 for index, stage in ipairs({'leveling', 'endgame'}) do

@@ -488,8 +488,10 @@ def load_pob_base_tags(pob_root):
     bases = {}
     for path in sorted((Path(pob_root) / "src" / "Data" / "Bases").glob("*.lua")):
         text = path.read_text(encoding="utf-8")
-        for m in re.finditer(r'itemBases\["((?:[^"\\]|\\.)*)"\] = \{[^{}]*?\n\ttags = \{ (.*?)\}', text, re.S):
-            bases[m.group(1)] = set(re.findall(r"(\w+) = true", m.group(2)))
+        # v0.24+: the key is the base type id and the name a field; bases sharing a name pool their tags
+        for m in re.finditer(r'itemBases\["((?:[^"\\]|\\.)*)"\] = \{(?:\n\tname = "((?:[^"\\]|\\.)*)",)?'
+                             r'[^{}]*?\n\ttags = \{ (.*?)\}', text, re.S):
+            bases.setdefault(m.group(2) or m.group(1), set()).update(re.findall(r"(\w+) = true", m.group(3)))
     return bases
 
 

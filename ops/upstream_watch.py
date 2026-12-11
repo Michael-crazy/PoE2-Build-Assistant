@@ -16,7 +16,11 @@ A run lives in <state>/runs/<id>/ (run.json lists finished steps; an interrupted
 `check`). Steps: prepare (clone the private repo) -> rebase (ops/rebase_check.py, full checks) -> engine
 -> data (ops/poe2db_update.py, sources/pob-*.json indexes, trade data) -> commit (data into the private repo and the rebased PoB
 branch, new pins) -> recheck (PoB checks again on the data commit) -> export (export_public.py +
-check_public.py) -> [hold] -> publish (forks, Linux bare repos, private main, public main).
+check_public.py) -> [hold] -> publish (forks, Linux bare repos, private main, public main, version tag)
+-> release_check (the GitHub release build of that tag, read once through the public API).
+Auto release (`auto_release`): the commit step adds a patch version on top of release/changelog.txt
+(upstream versions followed, data refreshed); after the public push the tag `vX.Y.Z` is pushed to the
+public repository, whose workflow builds and publishes it. An existing tag is never overwritten.
 Nothing is pushed before every check has passed. A conflict or failed step stops the run, writes
 report.md and notifies through OpenClaw (`notify`: "dry-run" prints the command, "send" runs it);
 the same failed tag is not retried (or notified) again until a newer tag appears or --retry is given.
@@ -38,6 +42,7 @@ import shlex
 import shutil
 import subprocess
 import sys
+import time
 import urllib.request
 
 CST = timezone(timedelta(hours=8))
@@ -53,7 +58,12 @@ INDEXES = (("skills", "pob-skills.en.json"), ("nodes", "pob-nodes.en.json"), ("c
            ("gems", "pob-gems.json"))
 POB_DATA = ("poe2-assistant/terms", "src/Modules/AssistantUiFallback.lua")
 CHECK_STEPS = ["prepare", "rebase", "engine", "data", "commit", "recheck", "export"]
-PUBLISH_STEPS = ["push_forks", "push_homes", "push_private", "push_public"]
+PUBLISH_STEPS = ["push_forks", "push_homes", "push_private", "push_public", "push_tag", "release_check"]
+CHANGELOG = "release/changelog.txt"
+RELEASE_ENTRY = re.compile(r"VERSION\[(\d+\.\d+\.\d+)\]\[(.+)\]")  # as build_u01_package.release_version
+RELEASE_TAG = re.compile(r"^v(\d+)\.(\d+)\.(\d+)$")
+RELEASE_WORKFLOW = ".github/workflows/release.yml"
+PENDING_DAYS = 3  # a release build still unknown after this long is reported once and forgotten
 TRADE_URLS = {
     "tencent": {name: f"https://poe.game.qq.com/api/trade2/data/{name}" for name in ("leagues", "stats", "static")},
     "intl": {name: f"https://www.pathofexile.com/api/trade2/data/{name}" for name in ("stats", "static")},
@@ -80,6 +90,10 @@ DEFAULTS = {
     "luajit": str(STATE / "p02-runtime/LuaJIT/src/luajit"),
     "lua_cpath": str(STATE / "p02-runtime/?.so;;"),
     "timeouts": {"rebase": 3 * 3600, "data": 4 * 3600, "default": 1800},
+    "auto_release": True,                 # patch version + tag after a published run (hold still gates it)
+    "release_repo": "Michael-crazy/PoE2-Build-Assistant",
+    "release_api": "https://api.github.com",  # "off": do not read the build result (drills)
+    "release_check_delay": 3600,          # seconds after the tag push before the build result is read
 }
 
 
@@ -192,6 +206,92 @@ def describe(targets):
     return "、".join(parts) or "数据刷新"
 
 
+# -- auto release ---------------------------------------------------------------------------------
+def newest_release(text):
+    """(version, date) of the newest changelog entry; the first VERSION line must be x.y.z."""
+    for line in text.splitlines():
+        line = line.strip()
+        if line.startswith("VERSION"):
+            found = RELEASE_ENTRY.fullmatch(line)
+            if not found:
+                raise ValueError(f"{CHANGELOG} 最新一条格式不对：{line!r}（应为 VERSION[x.y.z][YYYY/MM/DD]）")
+            return found.group(1), found.group(2)
+    raise ValueError(f"{CHANGELOG} 没有 VERSION[x.y.z][日期] 行")
+
+
+def bump_patch(number):
+    if not re.fullmatch(r"\d+\.\d+\.\d+", number):
+        raise ValueError(f"版本号格式不对：{number!r}")
+    major, minor, patch = (int(x) for x in number.split("."))
+    return f"{major}.{minor}.{patch + 1}"
+
+
+def release_lines(targets, data, number, when=None):
+    """The new changelog entry (PoB's changelog format, as release/changelog.txt)."""
+    names = {"pob": "PoB-PoE2", "ee2": "EE2"}
+    follows = [f"{names[k]} {v['tag']}" for k, v in targets.items() if v]
+    lines = [f"VERSION[{number}][{(when or now()).strftime('%Y/%m/%d')}]", "",
+             "--- 自动更新：跟随上游 ---" if follows else "--- 自动更新：数据刷新 ---"]
+    if follows:
+        lines.append(f"* 跟随上游 {'、'.join(follows)}")
+    else:
+        lines.append(f"* 上游 PoB/EE2 没有新版本，本次为数据刷新（{data['reason']}）")
+    lines.append("* 编年史（PoE2DB）中文数据和市集数据已刷新")
+    return lines
+
+
+def add_release_entry(text, lines):
+    return "\n".join(lines) + "\n\n" + text.lstrip("\n")
+
+
+def release_tags(listing):
+    """`git ls-remote --tags` output -> {vX.Y.Z: commit} (peeled ^{} wins)."""
+    tags = {}
+    for line in listing.splitlines():
+        sha, _, ref = line.partition("\t")
+        name = ref[len("refs/tags/"):] if ref.startswith("refs/tags/") else ""
+        peeled = name.endswith("^{}")
+        name = name[:-3] if peeled else name
+        if RELEASE_TAG.match(name) and (peeled or name not in tags):
+            tags[name] = sha
+    return tags
+
+
+def tag_version(tag):
+    return tuple(int(x) for x in RELEASE_TAG.match(tag).groups())
+
+
+def check_new_tag(tag, tags):
+    """Raise when `tag` already exists or a higher release tag is on the remote."""
+    if tag in tags:
+        raise StepFailed(f"公开仓库已有 tag {tag}（{tags[tag][:10]}），停止，不覆盖已有 tag",
+                         files=[CHANGELOG])
+    higher = sorted((t for t in tags if tag_version(t) > tag_version(tag)), key=tag_version)
+    if higher:
+        raise StepFailed(f"公开仓库已有更高的 tag {higher[-1]}，而 {CHANGELOG} 最新版本递增后是 {tag}；"
+                         f"停止，请先把 changelog 补到 {higher[-1]}", files=[CHANGELOG])
+
+
+def release_links(repo, tag):
+    return {"release": f"https://github.com/{repo}/releases/tag/{tag}",
+            "actions": f"https://github.com/{repo}/actions/workflows/release.yml"}
+
+
+def fetch_release_build(api, repo, sha, timeout=30):
+    """The release workflow run for the pushed tag commit: {status, conclusion, url} or None (no run yet).
+    Unauthenticated read of the public API; raises on network/HTTP errors."""
+    url = f"{api.rstrip('/')}/repos/{repo}/actions/runs?event=push&head_sha={sha}&per_page=20"
+    request = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json",
+                                                   "User-Agent": "poe2-assistant upstream-watch"})
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        runs = json.loads(response.read()).get("workflow_runs", [])
+    runs = [r for r in runs if r.get("path") == RELEASE_WORKFLOW or r.get("name") == "release"]
+    if not runs:
+        return None
+    latest = max(runs, key=lambda r: r.get("created_at", ""))
+    return {"status": latest.get("status"), "conclusion": latest.get("conclusion"), "url": latest.get("html_url")}
+
+
 # -- the watcher ----------------------------------------------------------------------------------
 class Watcher:
     def __init__(self, config, log=say):
@@ -300,6 +400,8 @@ class Watcher:
     def check(self, retry=False, force_season=False, force_data=False):
         with self.locked():
             state = self.state()
+            if state.get("pending_release"):
+                self.follow_release(state)
             current = state.get("current")
             if current:
                 run = read_json(self.state_dir / "runs" / current / "run.json")
@@ -394,6 +496,9 @@ class Watcher:
                 state["handled"][key] = {**target, "result": run["status"], "run": run["id"]}
         if run["data"]["mode"] == "season":
             state.setdefault("season", {}).setdefault("refreshes", []).append(run["data"]["refresh_before"])
+        build = (run.get("release") or {}).get("build", {})
+        if build and build.get("state") not in ("success", "failure", "unchecked"):
+            state["pending_release"] = {"run": run["id"], "tag": run["release"]["tag"]}  # read again next check
         state["current"] = None
         self.save_state(state)
         self.log(f"完成：{run['status']}，报告 {self.report_path(run)}")
@@ -441,6 +546,16 @@ class Watcher:
         for key, target in run["targets"].items():
             if target:
                 lines.append(f"- {key}: {run['old'][key]['base'][:10]} → {target['tag']} {target['sha'][:10]}")
+        release = run.get("release")
+        if release:
+            build = release.get("build") or {}
+            lines += ["", "## 自动发版",
+                      f"- 版本：{release['previous']} → {release['version']}（tag {release['tag']}，"
+                      f"{'已推送 ' + release['pushed'] if release.get('pushed') else '未推送'}）",
+                      f"- 构建：{build.get('state', '未查询')}"
+                      + (f"（{build['error']}）" if build.get("error") else ""),
+                      f"- 链接：{build.get('url') or release['actions']} ；Release：{release['release']}",
+                      "- changelog 新条目：", "", "```", *release["entry"], "```"]
         if failure:
             lines += ["", "## 失败", f"- 步骤：{failure['step']}", f"- 文件：{', '.join(failure['files']) or '无'}",
                       f"- 日志：{failure['log'] or self.run_dir(run) / 'logs'}", "", "```", failure["error"], "```"]
@@ -581,15 +696,38 @@ class Watcher:
             if key in run["new"]:
                 pins[key]["head"] = run["new"][key]
             write_json(p["project"] / "sources" / PINS[key], pins[key])
+        # an interrupted attempt may have added the release entry: back to the old changelog first
+        self.git(p["project"], "checkout", run["old"]["project"], "--", CHANGELOG, log=log)
         self.git(p["project"], "add", "-A", "sources", "data", log=log)
         if not self.git(p["project"], "diff", "--cached", "--quiet", log=log, check=False).returncode:
             run["nothing"] = True  # same tables, no new tag: nothing to publish
             return "无变化"
+        run.pop("release", None)
+        if self.config["auto_release"]:
+            run["release"] = self.release_entry(run, p["project"], log)
+            self.git(p["project"], "add", "--", CHANGELOG, log=log)
         subject = (f"U05: follow upstream {describe(run['targets'])}" if any(run["targets"].values())
                    else f"R03: PoE2DB/trade data refresh ({run['data']['reason']})")
         self.git(p["project"], "commit", "-q", "-m", f"{subject}\n\nrun {run['id']}\n\n{TRAILER}", log=log)
         run["new"]["project"] = self.git(p["project"], "rev-parse", "HEAD").stdout.strip()
-        return f"project {run['new']['project'][:10]}, pob {head[:10]}"
+        version = f", 版本 {run['release']['version']}" if run.get("release") else ""
+        return f"project {run['new']['project'][:10]}, pob {head[:10]}{version}"
+
+    def remote_release_tags(self, log=None):
+        return release_tags(self.sh(["git", "ls-remote", "--tags", self.config["public_remote"]], log=log).stdout)
+
+    def release_entry(self, run, project, log):
+        """Write the next patch version on top of the changelog (from the old commit's file); stop when the
+        changelog cannot be read or the tag exists / a higher one exists on the public repository."""
+        text = self.git(project, "show", f"{run['old']['project']}:{CHANGELOG}", log=log).stdout
+        old, _ = newest_release(text)
+        number = bump_patch(old)
+        tag = f"v{number}"
+        check_new_tag(tag, self.remote_release_tags(log))
+        lines = release_lines(run["targets"], run["data"], number)
+        (Path(project) / CHANGELOG).write_text(add_release_entry(text, lines), encoding="utf-8", newline="\n")
+        return {"previous": old, "version": number, "tag": tag, "entry": lines, **release_links(
+            self.config["release_repo"], tag)}
 
     def step_recheck(self, run):
         """PoB checks again on the data commit, with the new pins and tables of the private repo."""
@@ -690,6 +828,87 @@ class Watcher:
         return self.push(public, self.config["public_remote"], self.config["public_branch"], run["new"]["public"],
                          old, p["logs"] / "publish.log")
 
+    def step_push_tag(self, run):
+        """The version tag on the public commit (never forced); the release workflow builds it."""
+        release = run.get("release")
+        if not release:
+            return "未自动发版"
+        log = self.paths(run)["logs"] / "publish.log"
+        commit, tag = run["new"]["public"], release["tag"]
+        tags = self.remote_release_tags(log)
+        if tags.get(tag) == commit:
+            release.setdefault("pushed", stamp())
+            release["commit"] = commit
+            return f"{tag} 已是目标"
+        check_new_tag(tag, tags)
+        self.sh(["git", "-C", self.paths(run)["dir"] / "public", "push", "-q", self.config["public_remote"],
+                 f"{commit}:refs/tags/{tag}"], log=log)
+        release["pushed"], release["commit"] = stamp(), commit
+        return f"{tag} → {commit[:10]}"
+
+    def step_release_check(self, run):
+        """Read the release build of the tag once (after release_check_delay); never fails the run."""
+        release = run.get("release")
+        if not release or not release.get("pushed"):
+            return "无"
+        if self.config["release_api"] == "off":
+            release["build"] = {"state": "unchecked", "checked": stamp()}
+            return f"未查询构建（release_api=off），查看 {release['actions']}"
+        waited = (now() - datetime.fromisoformat(release["pushed"])).total_seconds()
+        delay = self.config["release_check_delay"] - waited
+        if delay > 0:
+            self.log(f"等待 {int(delay)} 秒后查询 {release['tag']} 的发布构建")
+            time.sleep(delay)
+        build = self.query_release(run)
+        return f"构建 {build['state']}：{build.get('url') or release['actions']}"
+
+    def query_release(self, run):
+        """One read of the build result; notifies on failure. Returns the build record."""
+        release = run["release"]
+        commit = release.get("commit") or run["new"]["public"]
+        try:
+            found = fetch_release_build(self.config["release_api"], self.config["release_repo"], commit)
+        except Exception as error:  # network, HTTP, JSON: report the link instead
+            build = {"state": "unknown", "error": str(error)[-300:]}
+        else:
+            if found is None:
+                build = {"state": "not-started"}
+            elif found["status"] != "completed":
+                build = {"state": "running", "url": found["url"]}
+            else:
+                build = {"state": "success" if found["conclusion"] == "success" else "failure",
+                         "conclusion": found["conclusion"], "url": found["url"]}
+        build["checked"] = stamp()
+        release["build"] = build
+        self.save_run(run)
+        if build["state"] == "failure":
+            self.notify_once(run, f"release:{release['tag']}",
+                             f"PoE2 助手自动发版 {release['tag']} 的 GitHub 构建失败（{build['conclusion']}）："
+                             f"{build['url'] or release['actions']}。报告：{self.report_path(run)}")
+        return build
+
+    def follow_release(self, state):
+        """A release build that was still unknown at the end of its run: read it once more."""
+        pending = state.get("pending_release")
+        run = read_json(self.state_dir / "runs" / str(pending.get("run")) / "run.json")
+        if not run or not run.get("release"):
+            state.pop("pending_release", None)
+            return
+        if self.config["release_api"] == "off":
+            return
+        build = self.query_release(run)
+        tag = run["release"]["tag"]
+        self.log(f"{tag} 发布构建：{build['state']}")
+        old = now() - datetime.fromisoformat(run["release"]["pushed"]) > timedelta(days=PENDING_DAYS)
+        if build["state"] not in ("success", "failure") and old:
+            self.notify_once(run, f"release-unknown:{tag}",
+                             f"PoE2 助手自动发版 {tag} 推送已超过 {PENDING_DAYS} 天，仍读不到 GitHub 构建结果"
+                             f"（{build['state']}），请查看 {run['release']['actions']}")
+        if build["state"] in ("success", "failure") or old:
+            state.pop("pending_release", None)
+        self.write_report(run, run.get("failure"))
+        self.save_state(state)
+
 
 def only_project_commit_changed(pob_tree, watcher):
     """True when the PoB data change is nothing but source.json's project_commit (no new tables)."""
@@ -722,7 +941,7 @@ def main(argv=None):
         notify(config, "PoE2 助手：upstream_watch 通知测试（无需处理）。")
         return 0
     state = watcher.state()
-    print(json.dumps({"config": {k: config[k] for k in ("hold", "notify", "fetch", "trade_fetch")}, **state},
+    print(json.dumps({"config": {k: config[k] for k in ("hold", "notify", "fetch", "trade_fetch", "auto_release")}, **state},
                      ensure_ascii=False, indent=2))
     return 0
 

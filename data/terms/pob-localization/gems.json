@@ -1801,6 +1801,12 @@
    "zh_hans": "强化火花 I",
    "zh_hant": "強化電球I"
   },
+  "Metadata/Items/Gems/SkillGemEmpoweredSparksSupportTwo": {
+   "en": "Empowered Sparks II",
+   "grantedEffectId": "SupportEmpoweredSparksPlayer",
+   "zh_hans": "强化火花 II",
+   "zh_hant": "強化電球II"
+  },
   "Metadata/Items/Gems/SkillGemEncroachingGroundSupport": {
    "en": "Encroaching Ground",
    "grantedEffectId": "SupportEncroachingGroundPlayer",
@@ -5682,7 +5688,7 @@
   "zh_hans",
   "zh_hant"
  ],
- "pob_commit": "601768bd105869618c3d6581b883e5d7aeec91b2",
+ "pob_commit": "9a094f80853e72e5ca4a71530363dd5ea478dcb0",
  "skills": {
   "AcidicConcoctionPlayer": {
    "en": "Acidic Concoction",
@@ -8288,11 +8294,6 @@
    "en": "Murderous Intent",
    "zh_hans": "坚韧磨砺",
    "zh_hant": "殺人意圖"
-  },
-  "SupportEmpoweredSparksPlayer": {
-   "en": "Empowered Sparks I",
-   "zh_hans": "强化火花 I",
-   "zh_hant": "強化電球I"
   },
   "SupportEncroachingGroundPlayer": {
    "en": "Encroaching Ground",

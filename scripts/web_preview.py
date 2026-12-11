@@ -243,8 +243,8 @@ class WebPreview:
             missing_name = (price["text"] if missing == price["currency"] and self.name(missing) == missing
                             else self.name(missing))
             if realm == "pc-tencent":
-                reply["message"] = (f"没有{missing_name}的汇率：请在 PoB 选项“游戏内助手”"
-                                    "或助手设置里填写腾讯服汇率")
+                reply["message"] = (f"没有{missing_name}的汇率：poecurrency.top 暂未取到，"
+                                    "可在 PoB 选项“游戏内助手”里填写国服后备汇率")
             elif self.rates_source is None:
                 reply["message"] = "正在获取 poe.ninja 汇率…"
             else:

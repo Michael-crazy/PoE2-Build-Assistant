@@ -163,7 +163,7 @@ class TradeWindowTests(unittest.TestCase):
         reply = self.ask({"item_text": TENCENT_BOOTS, "language": "zh_hans", "realm": "pc-tencent",
                           "price": {"amount": 1, "currency_text": "混沌石"}})["result"]
         self.assertEqual(reply["price"]["currency"], "chaos")  # matched by the Chinese name
-        self.assertIn("腾讯服汇率", reply["value"]["message"])
+        self.assertIn("国服后备汇率", reply["value"]["message"])
 
     def test_missing_tencent_rates_name_the_currency_as_shown(self):
         self.backend.web_preview.tencent_rates = {}

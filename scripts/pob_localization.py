@@ -49,9 +49,13 @@ def load_pob_mod_lines(pob_root):
 
 
 def load_pob_base_names(pob_root):
+    """Display names of PoB's bases. Up to v0.23 the table key is the name; from v0.24 the key is the
+    game's base type id and the name is the entry's `name` field (several bases can share one name)."""
     names = set()
     for path in sorted((Path(pob_root) / "src" / "Data" / "Bases").glob("*.lua")):
-        names.update(re.findall(r'itemBases\["((?:[^"\\]|\\.)*)"\]', path.read_text(encoding="utf-8")))
+        for key, name in re.findall(r'itemBases\["((?:[^"\\]|\\.)*)"\] = \{(?:\n\tname = "((?:[^"\\]|\\.)*)",)?',
+                                    path.read_text(encoding="utf-8")):
+            names.add(name or key)
     return {n.replace('\\"', '"') for n in names}
 
 
