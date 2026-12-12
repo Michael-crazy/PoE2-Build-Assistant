@@ -59,7 +59,8 @@
      "absent": 5
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "FlaskChanceRechargeOnKill1": {
@@ -1984,6 +1985,12 @@
  },
  "socketables": {},
  "base_types": {
+  "Anemic_Flask": {
+   "en": "Anemic Flask",
+   "zh_hans": "贫血药剂",
+   "zh_hant": "貧血藥劑",
+   "implicits": []
+  },
   "Colossal_Mana_Flask": {
    "en": "Colossal Mana Flask",
    "zh_hans": "高阶魔力药剂",
@@ -2093,6 +2100,44 @@
      "en": "Every 3 seconds during Effect, deal #% of Mana spent in those seconds as Chaos Damage to Enemies within 3 metres",
      "zh_hans": "生效期间每过 3 秒，对 3 米内的敌人造成这几秒内消耗魔力的 #% 的混沌伤害",
      "zh_hant": "在效果期間內每3秒，對3公尺內的敵人造成等同於在該秒數內所消耗魔力#%的混沌傷害"
+    }
+   ]
+  },
+  "Uhtreds_Chalice": {
+   "en": "Uhtred's Chalice",
+   "zh_hans": "乌崔德圣杯",
+   "zh_hant": "烏特雷的聖杯",
+   "base": {
+    "en": "Transcendent Mana Flask",
+    "zh_hans": "非凡魔力药剂",
+    "zh_hant": "卓越魔力藥劑"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Amount Recovered",
+     "zh_hans": "回复量提高 #%",
+     "zh_hant": "增加#%恢復量"
+    },
+    {
+     "en": "#% reduced Recovery rate",
+     "zh_hans": "回复速度降低 #%",
+     "zh_hant": "減少#%恢復率"
+    },
+    {
+     "en": "#% reduced maximum Charges",
+     "zh_hans": "能量球上限降低 #%",
+     "zh_hant": "減少#%最大充能"
+    },
+    {
+     "en": "Lose #% Life per second while you have no Runic Ward during Effect",
+     "zh_hans": "效果期间没有符文结界时，每秒损失 #% 的生命",
+     "zh_hant": "效果期間內若你沒有符文保護，則每秒失去#%生命"
+    },
+    {
+     "en": "Mana Recovery from Flasks can Overflow maximum Mana during Effect",
+     "zh_hans": "效果期间来自药剂的魔力回复可溢出魔力上限",
+     "zh_hant": "效果期間內來自藥劑的魔力回復可以溢出最大魔力"
     }
    ]
   }

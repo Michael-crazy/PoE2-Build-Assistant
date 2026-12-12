@@ -59,7 +59,8 @@
      "absent": 11
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Dexterity1": {
@@ -5346,6 +5347,50 @@
     }
    ]
   },
+  "Spinehail": {
+   "en": "Spinehail",
+   "zh_hans": "棘刺冰雹",
+   "zh_hant": "脊雹",
+   "base": {
+    "en": "Penetrating Quiver",
+    "zh_hans": "穿射箭袋",
+    "zh_hant": "穿透箭袋"
+   },
+   "implicits": [
+    {
+     "en": "+#% Surpassing chance to Pierce a target",
+     "zh_hans": "#% 的几率穿透一个敌人",
+     "zh_hant": "有#%機率穿透一個敵人"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Minions Revive #% faster",
+     "zh_hans": "召唤生物的复活速度加快 #%",
+     "zh_hant": "召喚物的復甦速度加快#%"
+    },
+    {
+     "en": "#% increased Reservation Efficiency of Minion Skills",
+     "zh_hans": "召唤生物技能的保留效能提高 #%",
+     "zh_hant": "召喚物技能增加#%保留效用"
+    },
+    {
+     "en": "Bow Attacks Sacrifice a random Reviving Minion to fire # additional Arrows",
+     "zh_hans": "弓类攻击献祭一个随机的可复活召唤生物，并额外发射 # 支箭矢",
+     "zh_hant": "弓攻擊會獻祭一名隨機的復甦召喚物以發射#枚額外箭矢"
+    },
+    {
+     "en": "Bow Attacks that Sacrifice a Minion are Pinning",
+     "zh_hans": "献祭召唤生物的弓类攻击会定身敌人",
+     "zh_hant": "獻祭了一名召喚物的弓攻擊會施加釘身"
+    },
+    {
+     "en": "Bow Attacks that Sacrifice a Minion Gain #% of Damage as Extra Physical Damage",
+     "zh_hans": "献祭召唤生物的弓类攻击获得等同于 #% 伤害的额外物理伤害",
+     "zh_hant": "獻祭了一名召喚物的弓攻擊會獲得等同於#%傷害的額外物理傷害"
+    }
+   ]
+  },
   "The_Lethal_Draw": {
    "en": "The Lethal Draw",
    "zh_hans": "攫命",
@@ -5382,6 +5427,70 @@
      "en": "Bow Attacks consume #% of your maximum Life Flask Charges if possible to deal added Physical damage equal to #% of Flask's Life Recovery amount",
      "zh_hans": "弓类攻击尽量消耗生命上限药剂充能的 #%，附加相当于药剂生命回复量 #% 的物理伤害",
      "zh_hant": "情況許可時，弓的攻擊會消耗你所擁有最大生命藥劑充能的#%，造成等同於藥劑生命恢復量#%的附加物理傷害"
+    }
+   ]
+  },
+  "The_Thaumic_Draw": {
+   "en": "The Thaumic Draw",
+   "zh_hans": "奇术引弦",
+   "zh_hant": "奇術凝矢",
+   "base": {
+    "en": "Volant Quiver",
+    "zh_hans": "飞矢箭袋",
+    "zh_hant": "速射箭袋"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 14 Archmage",
+     "zh_hans": "获得技能: 等级 14 大法师",
+     "zh_hant": "賦予技能: 等級 14 大法師"
+    },
+    {
+     "en": "Grants Skill: Level 14 Mana Tempest",
+     "zh_hans": "获得技能: 等级 14 魔力风暴",
+     "zh_hant": "賦予技能: 等級 14 魔力暴風"
+    },
+    {
+     "en": "#% increased Arrow Speed",
+     "zh_hans": "箭矢速度提高 #%",
+     "zh_hant": "增加#%箭矢速度"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to maximum Mana",
+     "zh_hans": "+# 魔力上限",
+     "zh_hant": "+#最大魔力"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "Leeches #% of Physical Damage as Mana",
+     "zh_hans": "物理伤害的 #% 转化为魔力偷取",
+     "zh_hant": "以#%物理傷害偷取魔力"
+    },
+    {
+     "en": "#% increased Mana Recovery from Flasks",
+     "zh_hans": "药剂的魔力回复提高 #%",
+     "zh_hant": "增加#%藥劑的魔力恢復"
+    },
+    {
+     "en": "Benefits granted by Archmage also apply to Attacks",
+     "zh_hans": "大法师提供的加成同样作用于攻击",
+     "zh_hant": "魔幻賦予的加成同時會套用至攻擊"
+    },
+    {
+     "en": "Mana Leech recovers based on Lightning Damage as well as Physical Damage",
+     "zh_hans": "魔力偷取回复量由闪电伤害和物理伤害决定",
+     "zh_hant": "魔力偷取恢復同時會基於閃電和物理傷害"
+    },
+    {
+     "en": "Benefits granted by Mana Tempest also apply to Attacks",
+     "zh_hans": "魔力风暴提供的加成同样作用于攻击",
+     "zh_hant": "魔力暴風賦予的加成同時會套用至攻擊"
     }
    ]
   },

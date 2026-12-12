@@ -74,7 +74,8 @@
      "absent": 10
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -15767,6 +15768,12 @@
     }
    ]
   },
+  "Conscripted_Instrument": {
+   "en": "Conscripted Instrument",
+   "zh_hans": "征召之器",
+   "zh_hant": "徵召樂器",
+   "implicits": []
+  },
   "Construct_Crossbow": {
    "en": "Construct Crossbow",
    "zh_hans": "构造战弩",
@@ -15833,6 +15840,18 @@
    "zh_hant": "秘傳十字弓",
    "implicits": []
   },
+  "Extravagant_Crossbow": {
+   "en": "Extravagant Crossbow",
+   "zh_hans": "奢华战弩",
+   "zh_hant": "奢華十字弓",
+   "implicits": [
+    {
+     "en": "#% chance to double Projectiles of Merging Skills",
+     "zh_hans": "融合技能有 #% 的几率使投射物数量翻倍",
+     "zh_hant": "#% chance to double Projectiles of Merging Skills"
+    }
+   ]
+  },
   "Flexed_Crossbow": {
    "en": "Flexed Crossbow",
    "zh_hans": "弯曲战弩",
@@ -15854,6 +15873,34 @@
      "en": "Loads an additional bolt",
      "zh_hans": "额外装填一支弩箭",
      "zh_hant": "裝填額外1發弩箭"
+    }
+   ]
+  },
+  "Infernal_Crossbow": {
+   "en": "Infernal Crossbow",
+   "zh_hans": "炼狱战弩",
+   "zh_hant": "煉獄十字弓",
+   "implicits": [
+    {
+     "en": "#% more Ignite duration",
+     "zh_hans": "点燃持续时间总增 #%",
+     "zh_hant": "#%更多點燃持續時間"
+    },
+    {
+     "en": "local weapon implicit hidden % base damage is fire [35]",
+     "zh_hant": "local weapon implicit hidden % base damage is fire [35]"
+    }
+   ]
+  },
+  "Intricate_Crossbow": {
+   "en": "Intricate Crossbow",
+   "zh_hans": "精工战弩",
+   "zh_hant": "錯綜十字弓",
+   "implicits": [
+    {
+     "en": "#% reduced Movement Speed Penalty from using Skills while moving",
+     "zh_hans": "移动时使用技能的移动速度惩罚降低 #%",
+     "zh_hant": "減少#%在移動時使用技能的移動速度懲罰"
     }
    ]
   },

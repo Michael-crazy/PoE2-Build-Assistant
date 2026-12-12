@@ -149,7 +149,8 @@
      "absent": 115
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -40629,6 +40630,12 @@
    "zh_hant": "教徒護手",
    "implicits": []
   },
+  "Destroyer_Mitts": {
+   "en": "Destroyer Mitts",
+   "zh_hans": "毁灭护手",
+   "zh_hant": "殘毀手套",
+   "implicits": []
+  },
   "Detailed_Mitts": {
    "en": "Detailed Mitts",
    "zh_hans": "精工护手",
@@ -41040,6 +41047,12 @@
    "zh_hant": "符鍛教徒護手",
    "implicits": []
   },
+  "Runeforged_Destroyer_Mitts": {
+   "en": "Runeforged Destroyer Mitts",
+   "zh_hans": "符文毁灭护手",
+   "zh_hant": "符鍛殘毀手套",
+   "implicits": []
+  },
   "Runeforged_Detailed_Mitts": {
    "en": "Runeforged Detailed Mitts",
    "zh_hans": "符文精工护手",
@@ -41442,6 +41455,12 @@
    "en": "Runemastered Bolstered Mitts",
    "zh_hans": "符文师匠增固护手",
    "zh_hant": "符煉加固長手套",
+   "implicits": []
+  },
+  "Runemastered_Buckled_Wraps": {
+   "en": "Runemastered Buckled Wraps",
+   "zh_hans": "符文师匠扣带裹手",
+   "zh_hant": "符煉帶扣裹手",
    "implicits": []
   },
   "Runemastered_Burnished_Gauntlets": {
@@ -41991,6 +42010,93 @@
     }
    ]
   },
+  "Blueflame_Bracers": {
+   "en": "Blueflame Bracers",
+   "zh_hans": "蓝焰护腕",
+   "zh_hant": "藍焰護腕",
+   "base": {
+    "en": "Goldcast Cuffs",
+    "zh_hans": "金索袖带",
+    "zh_hant": "金鑄腕帶"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 9 Frostflame",
+     "zh_hans": "获得技能: 等级 9 霜焰",
+     "zh_hant": "賦予技能: 等級 9 冰炎"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Armour and Energy Shield",
+     "zh_hans": "护甲与能量护盾提高 #%",
+     "zh_hant": "增加#%護甲值和能量護盾"
+    },
+    {
+     "en": "#% of Fire Damage Converted to Cold Damage",
+     "zh_hans": "火焰伤害的 #% 转化为冰霜伤害",
+     "zh_hant": "將#%的火焰傷害轉換為冰冷傷害"
+    },
+    {
+     "en": "+#% to Fire Resistance",
+     "zh_hans": "火焰抗性 +#%",
+     "zh_hant": "+#%火焰抗性"
+    },
+    {
+     "en": "+#% to Cold Resistance",
+     "zh_hans": "冰霜抗性 +#%",
+     "zh_hant": "+#%冰冷抗性"
+    },
+    {
+     "en": "Cold Damage from Hits also Contributes to Flammability and Ignite Magnitudes",
+     "zh_hans": "击中造成的冰霜伤害也会作用于易燃和点燃强度",
+     "zh_hant": "擊中造成的冰冷傷害也會貢獻至易燃和點燃幅度"
+    }
+   ]
+  },
+  "Caged_Mammoth": {
+   "en": "Caged Mammoth",
+   "zh_hans": "笼中猛犸",
+   "zh_hant": "Caged Mammoth",
+   "base": {
+    "en": "Titan Mitts",
+    "zh_hans": "泰坦护手",
+    "zh_hant": "泰坦長手套"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Armour",
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    {
+     "en": "Adds # to # Physical Damage to Attacks",
+     "zh_hans": "攻击附加 # - # 物理伤害",
+     "zh_hant": "攻擊附加#至#物理傷害"
+    },
+    {
+     "en": "Aftershocks of Slam skills have #% chance to create Jagged Ground",
+     "zh_hans": "猛击技能的余震有 #% 的几率产生崎岖之地",
+     "zh_hant": "重擊技能的餘震有#%機率創造碎裂地面"
+    },
+    {
+     "en": "#% increased Glory generation",
+     "zh_hans": "荣耀产生速度提高 #%",
+     "zh_hant": "增加#%生成的榮耀"
+    },
+    {
+     "en": "Melee Skills have #% reduced Detonation Time",
+     "zh_hans": "近战技能的引爆时间降低 #%",
+     "zh_hant": "減少#%近戰技能的引爆時間"
+    },
+    {
+     "en": "#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+     "zh_hans": "你亲自使用的猛击技能有 #% 的溢出几率造成一次余震",
+     "zh_hant": "由你自身使用的重擊技能有#%滿溢機率造成餘震"
+    }
+   ]
+  },
   "Candlemaker": {
    "en": "Candlemaker",
    "zh_hans": "塑烛者",
@@ -42170,6 +42276,49 @@
      "en": "No Inherent loss of Rage",
      "zh_hans": "不具有固有的怒火损失",
      "zh_hant": "盛怒不會固定流失"
+    }
+   ]
+  },
+  "Deathblow": {
+   "en": "Deathblow",
+   "zh_hans": "死神的袭击",
+   "zh_hant": "致命一擊",
+   "base": {
+    "en": "Doubled Gauntlets",
+    "zh_hans": "合钢手甲",
+    "zh_hant": "雙層護手"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Armour and Evasion",
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "Gain # Life per enemy killed",
+     "zh_hans": "每击败一名敌人获得 # 点生命",
+     "zh_hant": "每個被擊殺的敵人，獲得#生命"
+    },
+    {
+     "en": "Gain # Mana per enemy killed",
+     "zh_hans": "每击败一名敌人获得 # 点魔力",
+     "zh_hant": "每個被擊殺的敵人，獲得#魔力"
+    },
+    {
+     "en": "Gain # Reaper's Touch per Power of slain Rare or Unique Enemies",
+     "zh_hans": "击败的稀有或传奇敌人每有一点威力值，获得 # 点死神之触",
+     "zh_hant": "擊殺的稀有或傳奇敵人每1強度獲得#死神之觸"
+    },
+    {
+     "en": "Culling Strike",
+     "zh_hans": "终结",
+     "zh_hant": "撲殺"
     }
    ]
   },
@@ -42383,6 +42532,55 @@
      "en": "# to # Cold Thorns damage",
      "zh_hans": "# - # 冰霜荆棘伤害",
      "zh_hant": "#至#點冰冷荊棘傷害"
+    }
+   ]
+  },
+  "Dreamers_Benediction": {
+   "en": "Dreamer's Benediction",
+   "zh_hans": "幻梦者的赐福",
+   "zh_hant": "幻夢者之賜福",
+   "base": {
+    "en": "Spiral Wraps",
+    "zh_hans": "螺旋裹手",
+    "zh_hant": "盤繞裹手"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 13 Chayula's Grasp",
+     "zh_hans": "获得技能: 等级 13 夏乌拉之握",
+     "zh_hant": "賦予技能: 等級 13 夏烏拉之握"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to Evasion Rating",
+     "zh_hans": "+# 点闪避值",
+     "zh_hant": "+#閃避值"
+    },
+    {
+     "en": "+# to maximum Energy Shield",
+     "zh_hans": "+# 能量护盾上限",
+     "zh_hant": "+#最大能量護盾"
+    },
+    {
+     "en": "#% increased Attribute Requirements",
+     "zh_hans": "属性需求提高 #%",
+     "zh_hant": "增加#%能力值需求"
+    },
+    {
+     "en": "#% increased Cast Speed",
+     "zh_hans": "施法速度提高 #%",
+     "zh_hant": "增加#%施法速度"
+    },
+    {
+     "en": "#% increased Mana Cost Efficiency of Curses",
+     "zh_hans": "诅咒的魔力消耗效能提高 #%",
+     "zh_hant": "增加#%詛咒的魔力消耗效用"
+    },
+    {
+     "en": "Curse Skills have #% increased Skill Effect Duration",
+     "zh_hans": "诅咒技能的技能效果持续时间延长 #%",
+     "zh_hant": "增加#%詛咒技能的技能效果持續時間"
     }
    ]
   },
@@ -43962,6 +44160,54 @@
     }
    ]
   },
+  "Pledge_of_Absolution": {
+   "en": "Pledge of Absolution",
+   "zh_hans": "净罪誓约",
+   "zh_hant": "赦免宣言",
+   "base": {
+    "en": "Burnished Gauntlets",
+    "zh_hans": "冷芒手甲",
+    "zh_hant": "拋光護手"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Armour and Evasion",
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "Gain Deflection Rating equal to #% of Missing Armour",
+     "zh_hans": "获得等同于 #% 损失护甲的偏转值",
+     "zh_hant": "獲得等同於#%失去護甲的偏斜值"
+    },
+    {
+     "en": "#% increased Armour Break Duration",
+     "zh_hans": "护甲破损持续时间延长 #%",
+     "zh_hant": "增加#%護甲破壞持續時間"
+    },
+    {
+     "en": "Break your Armour equal to #% of Physical Damage you deal with Hits",
+     "zh_hans": "你的护甲粉碎时，粉碎量等同于你击中造成的物理伤害的 #%",
+     "zh_hant": "造成擊中時破壞你自身的護甲，效果等同於#%物理傷害"
+    },
+    {
+     "en": "You have Divine Strikes while your Armour is Fully Broken",
+     "zh_hans": "你的护甲被完全粉碎时，获得至圣打击",
+     "zh_hant": "當你的護甲被完全破壞時擁有神聖打擊"
+    },
+    {
+     "en": "Hits against you Break Armour equal to #% of Physical Damage",
+     "zh_hans": "对你造成的击中会粉碎护甲，粉碎量等同于物理伤害的 #%",
+     "zh_hant": "你承受的擊中會破壞等同於#%物理傷害的護甲"
+    }
+   ]
+  },
   "Shackles_of_the_Wretched": {
    "en": "Shackles of the Wretched",
    "zh_hans": "悲运之缚",
@@ -44154,6 +44400,44 @@
      "en": "#% increased Magnitude of Chill you inflict",
      "zh_hans": "你造成的冰缓强度提高 #%",
      "zh_hant": "增加#%你所施加之冰緩的幅度"
+    }
+   ]
+  },
+  "The_Celestial_Brace": {
+   "en": "The Celestial Brace",
+   "zh_hans": "天界拥怀",
+   "zh_hant": "眾星援護",
+   "base": {
+    "en": "Destroyer Mitts",
+    "zh_hans": "毁灭护手",
+    "zh_hant": "殘毀手套"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Armour",
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    {
+     "en": "Adds # to # Physical Damage to Attacks",
+     "zh_hans": "攻击附加 # - # 物理伤害",
+     "zh_hant": "攻擊附加#至#物理傷害"
+    },
+    {
+     "en": "#% increased Block chance",
+     "zh_hans": "格挡几率提高 #%",
+     "zh_hant": "增加#%格擋機率"
+    },
+    {
+     "en": "Gain Fortified when you Block a Hit while your Shield is Raised",
+     "zh_hans": "举起盾牌时，格挡击中会使你获得护体",
+     "zh_hant": "你舉盾期間格擋擊中時獲得護體"
+    },
+    {
+     "en": "Your Armour cannot be Broken",
+     "zh_hans": "你的护甲无法被粉碎",
+     "zh_hant": "你的護甲無法被破壞"
     }
    ]
   },

@@ -37,6 +37,18 @@
    "zh_hans": "闪电协调",
    "zh_hant": "閃電同調"
   },
+  "Metadata/Items/Gems/SkillGemAdditionalRemnantSupport": {
+   "en": "Abundant Remnants I",
+   "grantedEffectId": "SupportAdditionalRemnantPlayer",
+   "zh_hans": "丰裕残片 I",
+   "zh_hant": "豐沛痕跡 I"
+  },
+  "Metadata/Items/Gems/SkillGemAdditionalRemnantTwoSupport": {
+   "en": "Abundant Remnants II",
+   "grantedEffectId": "SupportAdditionalRemnantTwoPlayer",
+   "zh_hans": "丰裕残片 II",
+   "zh_hant": "豐沛痕跡 II"
+  },
   "Metadata/Items/Gems/SkillGemAdhesiveGrenadesSupport": {
    "en": "Adhesive Grenades I",
    "grantedEffectId": "SupportAdhesiveGrenadesPlayer",
@@ -118,8 +130,8 @@
   "Metadata/Items/Gems/SkillGemAmbrosiaSupport": {
    "en": "Ambrosia I",
    "grantedEffectId": "SupportAmbrosiaPlayer",
-   "zh_hans": "仙馔",
-   "zh_hant": "仙饌蜜酒"
+   "zh_hans": "仙馔 I",
+   "zh_hant": "仙饌蜜酒 I"
   },
   "Metadata/Items/Gems/SkillGemAmbrosiaSupportTwo": {
    "en": "Ambrosia II",
@@ -130,8 +142,8 @@
   "Metadata/Items/Gems/SkillGemAmbushSupport": {
    "en": "Find Weakness",
    "grantedEffectId": "SupportAmbushPlayer",
-   "zh_hans": "伏击",
-   "zh_hant": "伏擊"
+   "zh_hans": "寻找弱点",
+   "zh_hant": "弱點感知"
   },
   "Metadata/Items/Gems/SkillGemAmmoConservationSupport": {
    "en": "Ammo Conservation I",
@@ -148,14 +160,26 @@
   "Metadata/Items/Gems/SkillGemAmmoConservationSupportThree": {
    "en": "Measured Ammo Conservation",
    "grantedEffectId": "SupportAmmoConservationPlayerThree",
-   "zh_hans": "节省弹药 III",
-   "zh_hant": "彈藥保存 III"
+   "zh_hans": "从容节省弹药",
+   "zh_hant": "記量彈藥保存"
   },
   "Metadata/Items/Gems/SkillGemAmmoConservationSupportTwo": {
    "en": "Ammo Conservation II",
    "grantedEffectId": "SupportAmmoConservationPlayerTwo",
    "zh_hans": "节省弹药 II",
    "zh_hant": "彈藥保存 II"
+  },
+  "Metadata/Items/Gems/SkillGemAmplificationSupport": {
+   "en": "Amplification",
+   "grantedEffectId": "SupportOverchargeTwoPlayer",
+   "zh_hans": "增幅",
+   "zh_hant": "放大增幅"
+  },
+  "Metadata/Items/Gems/SkillGemAncestralAdvantageSupport": {
+   "en": "Ancestral Advantage",
+   "grantedEffectId": "SupportAncestralAdvantagePlayer",
+   "zh_hans": "先祖优势",
+   "zh_hant": "先祖優勢"
   },
   "Metadata/Items/Gems/SkillGemAncestralAidSupport": {
    "en": "Ancestral Aid",
@@ -169,6 +193,12 @@
    "zh_hans": "先祖召唤 I",
    "zh_hant": "先祖怒嚎 I"
   },
+  "Metadata/Items/Gems/SkillGemAncestralCallSupportThree": {
+   "en": "Ahuana's Aid",
+   "grantedEffectId": "SupportAncestralCallPlayerThree",
+   "zh_hans": "阿华纳的援助",
+   "zh_hant": "阿呼阿娜的援助"
+  },
   "Metadata/Items/Gems/SkillGemAncestralCallSupportTwo": {
    "en": "Ancestral Call II",
    "grantedEffectId": "SupportAncestralCallPlayerTwo",
@@ -181,6 +211,12 @@
    "zh_hans": "先祖战吼",
    "zh_hant": "先祖戰吼"
   },
+  "Metadata/Items/Gems/SkillGemAncestralInfernoSupport": {
+   "en": "Ancestral Inferno",
+   "grantedEffectId": "SupportAncestralInfernoPlayer",
+   "zh_hans": "先祖炼狱",
+   "zh_hant": "先祖煉獄"
+  },
   "Metadata/Items/Gems/SkillGemAncestralSpriits": {
    "en": "Ancestral Spirits",
    "grantedEffectId": "AncestralSpiritsPlayer",
@@ -192,6 +228,12 @@
    "grantedEffectId": "AncestralWarriorTotemPlayer",
    "zh_hans": "先祖战士图腾",
    "zh_hant": "先祖戰士圖騰"
+  },
+  "Metadata/Items/Gems/SkillGemAnchorDrop": {
+   "en": "Anchor Drop",
+   "grantedEffectId": "AnchorDropPlayer",
+   "zh_hans": "錨落",
+   "zh_hant": "錨落"
   },
   "Metadata/Items/Gems/SkillGemAncientGifts": {
    "en": "Wildwood's Gifts",
@@ -241,6 +283,12 @@
    "zh_hans": "电弧",
    "zh_hant": "電弧"
   },
+  "Metadata/Items/Gems/SkillGemArcaneParry": {
+   "en": "Arcane Parry",
+   "grantedEffectId": "ArcaneParryPlayer",
+   "zh_hans": "奥术招架",
+   "zh_hant": "祕法招架"
+  },
   "Metadata/Items/Gems/SkillGemArcaneSurgeSupport": {
    "en": "Arcane Surge",
    "grantedEffectId": "SupportArcaneSurgePlayer",
@@ -265,22 +313,34 @@
    "zh_hans": "极地装甲",
    "zh_hant": "極地裝甲"
   },
+  "Metadata/Items/Gems/SkillGemArcticCyclone": {
+   "en": "Arctic Cyclone",
+   "grantedEffectId": "ArcticCyclonePlayer",
+   "zh_hans": "極地冰旋",
+   "zh_hant": "極地冰旋"
+  },
+  "Metadata/Items/Gems/SkillGemArcticTomb": {
+   "en": "Arctic Tomb",
+   "grantedEffectId": "ArcticTombPlayer",
+   "zh_hans": "極寒墓守",
+   "zh_hant": "極寒墓守"
+  },
   "Metadata/Items/Gems/SkillGemArmourBreakSupport": {
    "en": "Armour Break",
    "grantedEffectId": "SupportArmourBreakPlayer",
-   "zh_hans": "护甲破损 I",
-   "zh_hant": "護甲破壞 I"
+   "zh_hans": "护甲粉碎",
+   "zh_hant": "護甲破壞"
   },
   "Metadata/Items/Gems/SkillGemArmourBreakSupportThree": {
    "en": "Armour Break III",
    "grantedEffectId": "SupportArmourBreakPlayerThree",
-   "zh_hans": "护甲破损 III",
+   "zh_hans": "护甲粉碎 III",
    "zh_hant": "護甲破壞 III"
   },
   "Metadata/Items/Gems/SkillGemArmourBreakSupportTwo": {
    "en": "Armour Break II",
    "grantedEffectId": "SupportArmourBreakPlayerTwo",
-   "zh_hans": "护甲破损 II",
+   "zh_hans": "护甲粉碎 II",
    "zh_hant": "護甲破壞 II"
   },
   "Metadata/Items/Gems/SkillGemArmourBreaker": {
@@ -306,6 +366,12 @@
    "grantedEffectId": "SupportArmourExplosionPlayer",
    "zh_hans": "护甲爆破",
    "zh_hant": "護甲爆破"
+  },
+  "Metadata/Items/Gems/SkillGemArmourImplosionSupport": {
+   "en": "Armour Implosion",
+   "grantedEffectId": "SupportArmourImplosionPlayer",
+   "zh_hans": "护甲内爆",
+   "zh_hant": "護甲內爆"
   },
   "Metadata/Items/Gems/SkillGemArmourPiercingRounds": {
    "en": "Armour Piercing Rounds",
@@ -336,6 +402,12 @@
    "grantedEffectId": "BleedingConcoctionPlayer",
    "zh_hans": "创伤灵药",
    "zh_hant": "流血混合物"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyBloodstalker": {
+   "en": "Bloodstalker",
+   "grantedEffectId": "BloodstalkerPlayer",
+   "zh_hans": "猎血潜行",
+   "zh_hant": "嗜血潛獵"
   },
   "Metadata/Items/Gems/SkillGemAscendancyCorpseBeetles": {
    "en": "Kelari's Malediction",
@@ -403,6 +475,18 @@
    "zh_hans": "酸性灵药",
    "zh_hant": "酸性靈藥"
   },
+  "Metadata/Items/Gems/SkillGemAscendancyReleaseDarts": {
+   "en": "Dart Traps",
+   "grantedEffectId": "ReleaseDartsPlayer",
+   "zh_hans": "飞镖陷阱",
+   "zh_hant": "飛鏢陷阱"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyScapegoat": {
+   "en": "Scapegoat",
+   "grantedEffectId": "ScapegoatPlayer",
+   "zh_hans": "替罪羔羊",
+   "zh_hant": "替死鬼"
+  },
   "Metadata/Items/Gems/SkillGemAscendancyShatteringConcoction": {
    "en": "Shattering Concoction",
    "grantedEffectId": "ShatteringConcoctionPlayer",
@@ -445,6 +529,12 @@
    "zh_hans": "不羁化身",
    "zh_hant": "無縛化身"
   },
+  "Metadata/Items/Gems/SkillGemAssassinsMark": {
+   "en": "Assassin's Mark",
+   "grantedEffectId": "AssassinsMarkPlayer",
+   "zh_hans": "暗影印记",
+   "zh_hant": "刺客印記"
+  },
   "Metadata/Items/Gems/SkillGemAstralProjectionSupport": {
    "en": "Astral Projection",
    "grantedEffectId": "SupportAstralProjectionPlayer",
@@ -456,6 +546,12 @@
    "grantedEffectId": "SupportAtaluiBloodlettingPlayer",
    "zh_hans": "阿图鲁伊的放血术",
    "zh_hant": "阿特路伊的出血"
+  },
+  "Metadata/Items/Gems/SkillGemAtmosphericManaSupport": {
+   "en": "Atmospheric Mana",
+   "grantedEffectId": "SupportAtmosphericManaPlayer",
+   "zh_hans": "大气魔力",
+   "zh_hant": "魔能氣場"
   },
   "Metadata/Items/Gems/SkillGemAttrition": {
    "en": "Attrition",
@@ -541,11 +637,23 @@
    "zh_hans": "屏障咒言",
    "zh_hant": "屏障祈願"
   },
+  "Metadata/Items/Gems/SkillGemBastionOfLight": {
+   "en": "Bastion of Light",
+   "grantedEffectId": "BastionOfLightPlayer",
+   "zh_hans": "光輝壁壘",
+   "zh_hant": "光輝壁壘"
+  },
   "Metadata/Items/Gems/SkillGemBattershoutSupport": {
    "en": "Battershout",
    "grantedEffectId": "SupportBattershoutPlayer",
    "zh_hans": "震撼战吼",
    "zh_hant": "猛擊吶喊"
+  },
+  "Metadata/Items/Gems/SkillGemBatwingBrume": {
+   "en": "Batwing Brume",
+   "grantedEffectId": "BatwingBrumePlayer",
+   "zh_hans": "蝠翼薄霧",
+   "zh_hant": "蝠翼薄霧"
   },
   "Metadata/Items/Gems/SkillGemBearFuryOfTheMountain": {
    "en": "Fury of the Mountain",
@@ -564,6 +672,18 @@
    "grantedEffectId": "BearRampagePlayer",
    "zh_hans": "横冲直撞",
    "zh_hant": "暴怒"
+  },
+  "Metadata/Items/Gems/SkillGemBeetleSwarm": {
+   "en": "Beetle Swarm",
+   "grantedEffectId": "BeetleSwarmPlayer",
+   "zh_hans": "甲蟲潮群",
+   "zh_hant": "甲蟲潮群"
+  },
+  "Metadata/Items/Gems/SkillGemBeguilingShadesSupport": {
+   "en": "Beguiling Shades",
+   "grantedEffectId": "SupportBeguilingShadesPlayer",
+   "zh_hans": "惑敌幽影",
+   "zh_hant": "迷惑幽影"
   },
   "Metadata/Items/Gems/SkillGemBeheadSupport": {
    "en": "Behead I",
@@ -598,8 +718,8 @@
   "Metadata/Items/Gems/SkillGemBiddingSupportThree": {
    "en": "Master's Will",
    "grantedEffectId": "SupportBiddingPlayerThree",
-   "zh_hans": "奉命 III",
-   "zh_hant": "出價 III"
+   "zh_hans": "主宰之令",
+   "zh_hant": "主人之令"
   },
   "Metadata/Items/Gems/SkillGemBiddingSupportTwo": {
    "en": "Bidding II",
@@ -611,13 +731,13 @@
    "en": "Biting Frost I",
    "grantedEffectId": "SupportBitingFrostPlayer",
    "zh_hans": "刺骨寒意 I",
-   "zh_hant": "刺骨冰霜I"
+   "zh_hant": "刺骨冰霜 I"
   },
   "Metadata/Items/Gems/SkillGemBitingFrostSupportTwo": {
    "en": "Biting Frost II",
    "grantedEffectId": "SupportBitingFrostPlayerTwo",
    "zh_hans": "刺骨寒意 II",
-   "zh_hant": "刺骨冰霜II"
+   "zh_hant": "刺骨冰霜 II"
   },
   "Metadata/Items/Gems/SkillGemBitterDead": {
    "en": "Bitter Dead",
@@ -631,6 +751,36 @@
    "zh_hans": "黑火药闪击",
    "zh_hant": "火藥疾行"
   },
+  "Metadata/Items/Gems/SkillGemBladeConduit": {
+   "en": "Blade Conduit",
+   "grantedEffectId": "BladeConduitPlayer",
+   "zh_hans": "轰雷之剑",
+   "zh_hant": "雷刃聚導"
+  },
+  "Metadata/Items/Gems/SkillGemBladeEruptionSupport": {
+   "en": "Blade Eruption",
+   "grantedEffectId": "SupportBladeEruptionPlayer",
+   "zh_hans": "刀刃爆发",
+   "zh_hant": "破土刀刃"
+  },
+  "Metadata/Items/Gems/SkillGemBladeOfNight": {
+   "en": "Blade of Night",
+   "grantedEffectId": "BladeOfNightPlayer",
+   "zh_hans": "暗夜之刃",
+   "zh_hant": "夜刃"
+  },
+  "Metadata/Items/Gems/SkillGemBladePlunge": {
+   "en": "Blade Plunge",
+   "grantedEffectId": "BladePlungePlayer",
+   "zh_hans": "刃爆",
+   "zh_hant": "裂地刃落"
+  },
+  "Metadata/Items/Gems/SkillGemBladeVortex": {
+   "en": "Blade Vortex",
+   "grantedEffectId": "BladeVortexPlayer",
+   "zh_hans": "飞刃风暴",
+   "zh_hant": "飛刃風暴"
+  },
   "Metadata/Items/Gems/SkillGemBlasphemy": {
    "en": "Blasphemy",
    "grantedEffectId": "BlasphemyPlayer",
@@ -642,6 +792,18 @@
    "grantedEffectId": "SupportBlazingCriticalPlayer",
    "zh_hans": "炽烈绝杀",
    "zh_hant": "燃焰暴擊"
+  },
+  "Metadata/Items/Gems/SkillGemBlazingGlare": {
+   "en": "Blazing Glare",
+   "grantedEffectId": "BlazingGlarePlayer",
+   "zh_hans": "怒炎之視",
+   "zh_hant": "怒炎之視"
+  },
+  "Metadata/Items/Gems/SkillGemBlazingVortex": {
+   "en": "Blazing Vortex",
+   "grantedEffectId": "BlazingVortexPlayer",
+   "zh_hans": "燃焰漩渦",
+   "zh_hant": "燃焰漩渦"
   },
   "Metadata/Items/Gems/SkillGemBleedSupport": {
    "en": "Bleed I",
@@ -667,17 +829,23 @@
    "zh_hans": "流血 II",
    "zh_hant": "流血 II"
   },
+  "Metadata/Items/Gems/SkillGemBlessingOfLunaris": {
+   "en": "Blessing of Lunaris",
+   "grantedEffectId": "BlessingOfLunarisPlayer",
+   "zh_hans": "月影祝福",
+   "zh_hant": "月影祝福"
+  },
   "Metadata/Items/Gems/SkillGemBlindSupport": {
    "en": "Surprise Attack",
    "grantedEffectId": "SupportBlindPlayer",
-   "zh_hans": "致盲 I",
-   "zh_hant": "致盲 I"
+   "zh_hans": "奇袭",
+   "zh_hant": "奇襲"
   },
   "Metadata/Items/Gems/SkillGemBlindSupportTwo": {
    "en": "Blinding Potency",
    "grantedEffectId": "SupportBlindPlayerTwo",
-   "zh_hans": "致盲 II",
-   "zh_hant": "致盲 II"
+   "zh_hans": "致盲效能",
+   "zh_hant": "致盲強度"
   },
   "Metadata/Items/Gems/SkillGemBlindsideSupport": {
    "en": "Blindside",
@@ -691,11 +859,23 @@
    "zh_hans": "闪现",
    "zh_hant": "閃現"
   },
+  "Metadata/Items/Gems/SkillGemBlinkSandPlayer": {
+   "en": "Sand Blink",
+   "grantedEffectId": "BlinkSandPlayer",
+   "zh_hans": "沙之闪现",
+   "zh_hant": "沙影之瞬"
+  },
   "Metadata/Items/Gems/SkillGemBloodBoil": {
    "en": "Blood Boil",
    "grantedEffectId": "BloodBoilPlayer",
    "zh_hans": "血沸",
    "zh_hant": "鮮血沸騰"
+  },
+  "Metadata/Items/Gems/SkillGemBloodCoatingSupport": {
+   "en": "Blood Reave",
+   "grantedEffectId": "SupportBloodCoatingPlayer",
+   "zh_hans": "鲜血收割",
+   "zh_hant": "鮮血掠奪"
   },
   "Metadata/Items/Gems/SkillGemBloodFountainSupport": {
    "en": "Font of Blood",
@@ -715,17 +895,53 @@
    "zh_hans": "赤炼",
    "zh_hant": "活栓"
   },
+  "Metadata/Items/Gems/SkillGemBloodNovaSupport": {
+   "en": "Sevira's Devotion",
+   "grantedEffectId": "SupportBloodNovaPlayer",
+   "zh_hans": "塞维拉的虔诚",
+   "zh_hant": "瑟薇拉的虔誠"
+  },
+  "Metadata/Items/Gems/SkillGemBloodRage": {
+   "en": "Blood Rage",
+   "grantedEffectId": "BloodRagePlayer",
+   "zh_hans": "狂野怒火",
+   "zh_hant": "鮮血狂怒"
+  },
+  "Metadata/Items/Gems/SkillGemBloodRageSupport": {
+   "en": "Bloodthirst",
+   "grantedEffectId": "SupportBloodRagePlayer",
+   "zh_hans": "血气",
+   "zh_hant": "渴血"
+  },
+  "Metadata/Items/Gems/SkillGemBloodSacrifice": {
+   "en": "Blood Sacrifice",
+   "grantedEffectId": "BloodSacrificePlayer",
+   "zh_hans": "鮮血獻祭",
+   "zh_hant": "鮮血獻祭"
+  },
   "Metadata/Items/Gems/SkillGemBloodhoundsMark": {
    "en": "Bloodhound's Mark",
    "grantedEffectId": "BloodhoundsMarkPlayer",
    "zh_hans": "血犬印记",
    "zh_hant": "鮮血獵犬印記"
   },
+  "Metadata/Items/Gems/SkillGemBloodiedBlade": {
+   "en": "Bloodied Blade",
+   "grantedEffectId": "ChannelledBloodiedBladePlayer",
+   "zh_hans": "浸血之刃",
+   "zh_hant": "浴血之刃"
+  },
   "Metadata/Items/Gems/SkillGemBloodlustSupport": {
    "en": "Bloodlust",
    "grantedEffectId": "SupportBloodlustPlayer",
    "zh_hans": "血怒",
    "zh_hant": "嗜血"
+  },
+  "Metadata/Items/Gems/SkillGemBlueflameBracersFrostfire": {
+   "en": "Frostflame",
+   "grantedEffectId": "FrostflameReservationPlayer",
+   "zh_hans": "冰炎",
+   "zh_hant": "冰炎"
   },
   "Metadata/Items/Gems/SkillGemBoneBlast": {
    "en": "Bone Blast",
@@ -751,11 +967,23 @@
    "zh_hans": "钙质碎片",
    "zh_hant": "骨片"
   },
+  "Metadata/Items/Gems/SkillGemBoneSpireSupport": {
+   "en": "Darktongue's Reproach",
+   "grantedEffectId": "SupportBoneSpirePlayer",
+   "zh_hans": "黑舌训示",
+   "zh_hant": "禁忌祭者的再現"
+  },
   "Metadata/Items/Gems/SkillGemBoneshatter": {
    "en": "Boneshatter",
    "grantedEffectId": "BoneshatterPlayer",
    "zh_hans": "七伤破",
    "zh_hant": "碎骨"
+  },
+  "Metadata/Items/Gems/SkillGemBonespearField": {
+   "en": "Bonespear Field",
+   "grantedEffectId": "BonespearFieldPlayer",
+   "zh_hans": "骨矛陣",
+   "zh_hant": "骨矛陣"
   },
   "Metadata/Items/Gems/SkillGemBonestorm": {
    "en": "Bonestorm",
@@ -778,8 +1006,8 @@
   "Metadata/Items/Gems/SkillGemBountySupport": {
    "en": "Bounty",
    "grantedEffectId": "SupportBountyPlayer",
-   "zh_hans": "丰饶 I",
-   "zh_hant": "寶物 I"
+   "zh_hans": "丰饶",
+   "zh_hant": "懸賞"
   },
   "Metadata/Items/Gems/SkillGemBountySupportTwo": {
    "en": "Bounty II",
@@ -817,11 +1045,23 @@
    "zh_hans": "裂隙领主的分歧",
    "zh_hant": "裂痕領主的裂隙"
   },
+  "Metadata/Items/Gems/SkillGemBreakingPinSupport": {
+   "en": "Breaking Pin",
+   "grantedEffectId": "SupportBreakingPinPlayer",
+   "zh_hans": "破坏定身",
+   "zh_hant": "碎釘破身"
+  },
   "Metadata/Items/Gems/SkillGemBriarpatch": {
    "en": "Briarpatch",
    "grantedEffectId": "BriarpatchPlayer",
    "zh_hans": "荆刺之缚",
    "zh_hant": "荊棘叢"
+  },
+  "Metadata/Items/Gems/SkillGemBrinerotConduit": {
+   "en": "Conduit of the Stormy Seas",
+   "grantedEffectId": "BrinerotConduitPlayer",
+   "zh_hans": "怒海導引",
+   "zh_hant": "怒海導引"
   },
   "Metadata/Items/Gems/SkillGemBrinkSupport": {
    "en": "Brink I",
@@ -850,8 +1090,8 @@
   "Metadata/Items/Gems/SkillGemBrutalitySupportThree": {
    "en": "Pure Brutality",
    "grantedEffectId": "SupportBrutalityPlayerThree",
-   "zh_hans": "野性残暴 III",
-   "zh_hant": "野性殘暴 III"
+   "zh_hans": "纯粹残暴",
+   "zh_hant": "純粹殘暴"
   },
   "Metadata/Items/Gems/SkillGemBrutalitySupportTwo": {
    "en": "Brutality II",
@@ -864,6 +1104,12 @@
    "grantedEffectId": "SupportBrutusBrainPlayer",
    "zh_hans": "布鲁特斯之脑",
    "zh_hant": "布魯特斯的腦"
+  },
+  "Metadata/Items/Gems/SkillGemBunkerbuster": {
+   "en": "Bunkerbuster",
+   "grantedEffectId": "BunkerbusterPlayer",
+   "zh_hans": "掩體爆彈",
+   "zh_hant": "掩體爆彈"
   },
   "Metadata/Items/Gems/SkillGemBurgeonSupport": {
    "en": "Burgeon I",
@@ -883,17 +1129,35 @@
    "zh_hans": "燃烧铭文",
    "zh_hant": "爆燃銘文"
   },
+  "Metadata/Items/Gems/SkillGemByrnabasTornadoLightning": {
+   "en": "Storm Caster",
+   "grantedEffectId": "ByrnabasTornadoLightningPlayer",
+   "zh_hans": "風暴施法",
+   "zh_hant": "風暴施法"
+  },
   "Metadata/Items/Gems/SkillGemCadenceSupport": {
    "en": "Cadence",
    "grantedEffectId": "SupportCadencePlayer",
    "zh_hans": "节律",
    "zh_hant": "終止"
   },
+  "Metadata/Items/Gems/SkillGemCalculatedTrapsSupport": {
+   "en": "Calculated Traps",
+   "grantedEffectId": "SupportCalculatedTrapsPlayer",
+   "zh_hans": "谋定陷阱",
+   "zh_hant": "精心設陷"
+  },
   "Metadata/Items/Gems/SkillGemCaltropsSupport": {
    "en": "Caltrops",
    "grantedEffectId": "SupportCaltropsPlayer",
    "zh_hans": "铁蒺藜",
    "zh_hant": "蒺藜"
+  },
+  "Metadata/Items/Gems/SkillGemCandlemakersIncinerate": {
+   "en": "Candlemaker's Incinerate",
+   "grantedEffectId": "CandlemakersIncineratePlayer",
+   "zh_hans": "製燭者的焚炎",
+   "zh_hant": "製燭者的焚炎"
   },
   "Metadata/Items/Gems/SkillGemCannibalismSupport": {
    "en": "Cannibalism I",
@@ -940,7 +1204,7 @@
   "Metadata/Items/Gems/SkillGemCastOnDodge": {
    "en": "Cast on Dodge",
    "grantedEffectId": "MetaCastOnDodgePlayer",
-   "zh_hans": "躲闪时施放",
+   "zh_hans": "翻滚时施放",
    "zh_hant": "閃避時施放"
   },
   "Metadata/Items/Gems/SkillGemCastOnElementalAilment": {
@@ -972,6 +1236,12 @@
    "grantedEffectId": "SupportCathasBrilliance",
    "zh_hans": "卡莎的光辉",
    "zh_hant": "凱莎的輝煌"
+  },
+  "Metadata/Items/Gems/SkillGemChainReactionSupport": {
+   "en": "Chain Reaction",
+   "grantedEffectId": "SupportChainReactionPlayer",
+   "zh_hans": "连锁反应",
+   "zh_hant": "連鎖反應"
   },
   "Metadata/Items/Gems/SkillGemChainSupport": {
    "en": "Chain I",
@@ -1018,8 +1288,8 @@
   "Metadata/Items/Gems/SkillGemChargeInhibitionSupport": {
    "en": "Charge Inhibitor",
    "grantedEffectId": "SupportChargeInhibitionPlayer",
-   "zh_hans": "抑制器",
-   "zh_hant": "抑制劑"
+   "zh_hans": "能量球抑制器",
+   "zh_hant": "能量抑制"
   },
   "Metadata/Items/Gems/SkillGemChargeProfusionSupport": {
    "en": "Charge Profusion I",
@@ -1057,6 +1327,12 @@
    "zh_hans": "充能射击 II",
    "zh_hant": "充能射擊 II"
   },
+  "Metadata/Items/Gems/SkillGemChargedSlash": {
+   "en": "Charged Slash",
+   "grantedEffectId": "ChargedSlashPlayer",
+   "zh_hans": "充能挥砍",
+   "zh_hant": "充能斬"
+  },
   "Metadata/Items/Gems/SkillGemChargedStaff": {
    "en": "Charged Staff",
    "grantedEffectId": "ChargedStaffPlayer",
@@ -1068,6 +1344,24 @@
    "grantedEffectId": "SupportCharmBountyPlayer",
    "zh_hans": "咒符恩典",
    "zh_hant": "護符恩惠"
+  },
+  "Metadata/Items/Gems/SkillGemChayulaClone": {
+   "en": "Keeper of the Flame",
+   "grantedEffectId": "ChayulaClonePlayer",
+   "zh_hans": "守焰者",
+   "zh_hant": "黯焰看守者"
+  },
+  "Metadata/Items/Gems/SkillGemChayulaCloneBodySwap": {
+   "en": "Dreamer's Path",
+   "grantedEffectId": "ChayulaCloneBodySwapPlayer",
+   "zh_hans": "幻梦者之途",
+   "zh_hant": "幻夢者之徑"
+  },
+  "Metadata/Items/Gems/SkillGemChayulasGrasp": {
+   "en": "Chayula's Grasp",
+   "grantedEffectId": "ChayulasGraspPlayer",
+   "zh_hans": "夏烏拉之握",
+   "zh_hant": "夏烏拉之握"
   },
   "Metadata/Items/Gems/SkillGemChillingIceSupport": {
    "en": "Frost Nexus",
@@ -1099,6 +1393,11 @@
    "zh_hans": "形势逆转",
    "zh_hant": "交鋒"
   },
+  "Metadata/Items/Gems/SkillGemCloakOfDarkness": {
+   "en": "Cloak of Darkness",
+   "grantedEffectId": "CloakOfDarknessPlayer",
+   "zh_hans": "黑暗斗篷"
+  },
   "Metadata/Items/Gems/SkillGemCloseCombatSupport": {
    "en": "Close Combat I",
    "grantedEffectId": "SupportCloseCombatPlayer",
@@ -1111,11 +1410,29 @@
    "zh_hans": "近战 II",
    "zh_hant": "近身戰 II"
   },
+  "Metadata/Items/Gems/SkillGemCloudOfVipersSupport": {
+   "en": "Cloud Of Vipers",
+   "grantedEffectId": "SupportCloudOfVipersPlayer",
+   "zh_hans": "毒蛇之云",
+   "zh_hant": "毒蛇之霧"
+  },
   "Metadata/Items/Gems/SkillGemClusterGrenade": {
    "en": "Cluster Grenade",
    "grantedEffectId": "ClusterGrenadePlayer",
    "zh_hans": "集束榴弹",
    "zh_hant": "集束擲彈"
+  },
+  "Metadata/Items/Gems/SkillGemClusterTrap": {
+   "en": "Cluster Trap",
+   "grantedEffectId": "ClusterTrapThrowPlayer",
+   "zh_hans": "集束陷阱",
+   "zh_hant": "集束陷阱"
+  },
+  "Metadata/Items/Gems/SkillGemCobraLash": {
+   "en": "Cobra Lash",
+   "grantedEffectId": "CobraLashPlayer",
+   "zh_hans": "毒蛇鞭击",
+   "zh_hant": "毒蛇鞭笞"
   },
   "Metadata/Items/Gems/SkillGemCoilingBolts": {
    "en": "Coiling Bolts",
@@ -1128,6 +1445,12 @@
    "grantedEffectId": "SupportColdExposurePlayer",
    "zh_hans": "冰霜曝露",
    "zh_hant": "冰冷曝曬"
+  },
+  "Metadata/Items/Gems/SkillGemColdInhibitionSupport": {
+   "en": "Cold Inhibitor",
+   "grantedEffectId": "SupportColdInhibitionPlayer",
+   "zh_hans": "冰霜抑制器",
+   "zh_hant": "冰冷抑制"
   },
   "Metadata/Items/Gems/SkillGemColdMasterySupport": {
    "en": "Cold Mastery",
@@ -1151,13 +1474,19 @@
    "en": "Combo Finisher I",
    "grantedEffectId": "SupportComboFinisherPlayer",
    "zh_hans": "连击终结 I",
-   "zh_hant": "連擊終結輔助 I"
+   "zh_hant": "連擊終結 I"
   },
   "Metadata/Items/Gems/SkillGemComboFinisherSupportTwo": {
    "en": "Combo Finisher II",
    "grantedEffectId": "SupportComboFinisherPlayerTwo",
    "zh_hans": "连击终结 II",
-   "zh_hant": "連擊終結輔助 II"
+   "zh_hant": "連擊終結 II"
+  },
+  "Metadata/Items/Gems/SkillGemCombustionSupport": {
+   "en": "Combustion",
+   "grantedEffectId": "SupportCombustionPlayer",
+   "zh_hans": "燃烧",
+   "zh_hant": "燃燒"
   },
   "Metadata/Items/Gems/SkillGemComet": {
    "en": "Comet",
@@ -1189,6 +1518,12 @@
    "zh_hans": "持续时间压缩 II",
    "zh_hant": "縮短持續時間 II"
   },
+  "Metadata/Items/Gems/SkillGemConcealSupport": {
+   "en": "Conceal",
+   "grantedEffectId": "SupportConcealPlayer",
+   "zh_hans": "隐匿",
+   "zh_hant": "隱藏"
+  },
   "Metadata/Items/Gems/SkillGemConcentratedAreaSupport": {
    "en": "Concentrated Area",
    "grantedEffectId": "SupportConcentratedAreaPlayer",
@@ -1219,6 +1554,12 @@
    "zh_hans": "冲击法术",
    "zh_hant": "震盪法術"
   },
+  "Metadata/Items/Gems/SkillGemConcussiveTrap": {
+   "en": "Concussive Trap",
+   "grantedEffectId": "ConcussiveTrapThrowPlayer",
+   "zh_hans": "震荡陷阱",
+   "zh_hant": "震盪陷阱"
+  },
   "Metadata/Items/Gems/SkillGemConductiveRunes": {
    "en": "Conductive Runes",
    "grantedEffectId": "ConductiveRunesPlayer",
@@ -1236,6 +1577,12 @@
    "grantedEffectId": "ContagionPlayer",
    "zh_hans": "瘟疫",
    "zh_hant": "瘟疫"
+  },
+  "Metadata/Items/Gems/SkillGemContingencyPlan": {
+   "en": "Contingency Plan",
+   "grantedEffectId": "ContingencyPlanPlayer",
+   "zh_hans": "应急方案",
+   "zh_hant": "應急計畫"
   },
   "Metadata/Items/Gems/SkillGemControlledDestructionSupport": {
    "en": "Controlled Destruction",
@@ -1333,6 +1680,12 @@
    "zh_hans": "癫狂召唤生物",
    "zh_hant": "發狂召喚物"
   },
+  "Metadata/Items/Gems/SkillGemCrazedMinionsTwoSupport": {
+   "en": "From the Icy Brink",
+   "grantedEffectId": "SupportCrazedMinionsTwoPlayer",
+   "zh_hans": "自冰封边缘",
+   "zh_hant": "死凍邊緣"
+  },
   "Metadata/Items/Gems/SkillGemCreepingChillSupport": {
    "en": "Creeping Chill",
    "grantedEffectId": "SupportCreepingChillPlayer",
@@ -1348,8 +1701,8 @@
   "Metadata/Items/Gems/SkillGemCrescendoSupportThree": {
    "en": "Ancestral Crescendo",
    "grantedEffectId": "SupportCrescendoPlayerThree",
-   "zh_hans": "渐入佳境 III",
-   "zh_hant": "逐漸增強 III"
+   "zh_hans": "先祖强音",
+   "zh_hant": "先祖漸強"
   },
   "Metadata/Items/Gems/SkillGemCrescendoSupportTwo": {
    "en": "Crescendo II",
@@ -1362,6 +1715,12 @@
    "grantedEffectId": "CrossbowRequiemAmmoPlayer",
    "zh_hans": "镇魂曲",
    "zh_hant": "安魂曲"
+  },
+  "Metadata/Items/Gems/SkillGemCrushingEarth": {
+   "en": "Crushing Earth",
+   "grantedEffectId": "CrushingEarthPlayer",
+   "zh_hans": "撕裂大地",
+   "zh_hant": "破碎大地"
   },
   "Metadata/Items/Gems/SkillGemCrushingFear": {
    "en": "Crushing Fear",
@@ -1417,6 +1776,24 @@
    "zh_hans": "诅咒之地",
    "zh_hant": "詛咒地面"
   },
+  "Metadata/Items/Gems/SkillGemCurtainCall": {
+   "en": "Curtain Call",
+   "grantedEffectId": "CurtainCallPlayer",
+   "zh_hans": "終章謝幕",
+   "zh_hant": "終章謝幕"
+  },
+  "Metadata/Items/Gems/SkillGemCyclone": {
+   "en": "Cyclone",
+   "grantedEffectId": "CyclonePlayer",
+   "zh_hans": "旋风斩",
+   "zh_hant": "旋風斬"
+  },
+  "Metadata/Items/Gems/SkillGemDancingMirages": {
+   "en": "Dancing Mirages",
+   "grantedEffectId": "DancingMiragesPlayer",
+   "zh_hans": "舞砂影",
+   "zh_hant": "舞砂影"
+  },
   "Metadata/Items/Gems/SkillGemDangerousResolveSupport": {
    "en": "Deadly Resolve",
    "grantedEffectId": "SupportDeadlyResolvePlayer",
@@ -1440,6 +1817,12 @@
    "grantedEffectId": "DarkEffigyPlayer",
    "zh_hans": "黑暗塑像",
    "zh_hant": "黑暗雕像"
+  },
+  "Metadata/Items/Gems/SkillGemDarkTortureSupport": {
+   "en": "Dark Torture",
+   "grantedEffectId": "SupportDarkTorturePlayer",
+   "zh_hans": "黑暗折磨",
+   "zh_hant": "咒言"
   },
   "Metadata/Items/Gems/SkillGemDauntlessSupport": {
    "en": "Dauntless",
@@ -1471,6 +1854,12 @@
    "zh_hans": "焚躯烈焰 I",
    "zh_hant": "燒灼烈焰 I"
   },
+  "Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportThree": {
+   "en": "Searing Flame III",
+   "grantedEffectId": "SupportDeadlyIgnitesPlayerThree",
+   "zh_hans": "焚躯烈焰 III",
+   "zh_hant": "燒灼烈焰 III"
+  },
   "Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportTwo": {
    "en": "Searing Flame II",
    "grantedEffectId": "SupportDeadlyIgnitesPlayerTwo",
@@ -1489,16 +1878,34 @@
    "zh_hans": "致命毒素 II",
    "zh_hant": "致命毒藥 II"
   },
+  "Metadata/Items/Gems/SkillGemDeatheaterSupport": {
+   "en": "Deatheater",
+   "grantedEffectId": "SupportDeatheaterPlayer",
+   "zh_hans": "食死徒",
+   "zh_hant": "噬亡者"
+  },
   "Metadata/Items/Gems/SkillGemDeathmarchSupport": {
    "en": "Deathmarch",
    "grantedEffectId": "SupportDeathmarchPlayer",
    "zh_hans": "终末行军",
    "zh_hant": "死亡行進"
   },
+  "Metadata/Items/Gems/SkillGemDeathsFurySupport": {
+   "en": "Inner Rage",
+   "grantedEffectId": "SupportDeathsFuryPlayer",
+   "zh_hans": "怒火中烧",
+   "zh_hant": "壓抑怒火"
+  },
+  "Metadata/Items/Gems/SkillGemDecaySupport": {
+   "en": "Decay",
+   "grantedEffectId": "SupportDecayPlayer",
+   "zh_hans": "朽坏",
+   "zh_hant": "腐化輔助"
+  },
   "Metadata/Items/Gems/SkillGemDecayingHexSupport": {
    "en": "Decaying Hex",
    "grantedEffectId": "SupportDecayingHexPlayer",
-   "zh_hans": "衰颓魔蛊",
+   "zh_hans": "朽坏魔蛊",
    "zh_hant": "腐朽咒術"
   },
   "Metadata/Items/Gems/SkillGemDeepCutsSupport": {
@@ -1512,6 +1919,12 @@
    "grantedEffectId": "SupportDeepCutsPlayerTwo",
    "zh_hans": "凌迟 II",
    "zh_hant": "深度切割 II"
+  },
+  "Metadata/Items/Gems/SkillGemDefensiveStanceSupport": {
+   "en": "Defensive Stance",
+   "grantedEffectId": "SupportDefensiveStancePlayer",
+   "zh_hans": "防御姿态",
+   "zh_hant": "防禦姿態"
   },
   "Metadata/Items/Gems/SkillGemDefianceBanner": {
    "en": "Defiance Banner",
@@ -1555,6 +1968,12 @@
    "zh_hans": "走火入魔",
    "zh_hant": "惡魔變身"
   },
+  "Metadata/Items/Gems/SkillGemDemonMagus": {
+   "en": "Demon Magus",
+   "grantedEffectId": "DemonMagusPlayer",
+   "zh_hans": "恶魔术士",
+   "zh_hant": "惡魔瑪格思"
+  },
   "Metadata/Items/Gems/SkillGemDerangeSupport": {
    "en": "Derange",
    "grantedEffectId": "SupportDerangePlayer",
@@ -1566,6 +1985,12 @@
    "grantedEffectId": "DespairPlayer",
    "zh_hans": "绝望",
    "zh_hant": "絕望"
+  },
+  "Metadata/Items/Gems/SkillGemDetonate": {
+   "en": "Detonate",
+   "grantedEffectId": "DetonatePlayer",
+   "zh_hans": "引爆",
+   "zh_hant": "引爆"
   },
   "Metadata/Items/Gems/SkillGemDetonateDead": {
    "en": "Detonate Dead",
@@ -1615,11 +2040,29 @@
    "zh_hans": "退避三舍",
    "zh_hant": "脫離戰鬥"
   },
+  "Metadata/Items/Gems/SkillGemDismemberSupport": {
+   "en": "Dismember I",
+   "grantedEffectId": "SupportDismemberPlayer",
+   "zh_hans": "肢解 I",
+   "zh_hant": "肢解 I"
+  },
+  "Metadata/Items/Gems/SkillGemDismemberSupportTwo": {
+   "en": "Dismember II",
+   "grantedEffectId": "SupportDismemberPlayerTwo",
+   "zh_hans": "肢解 II",
+   "zh_hant": "肢解 II"
+  },
   "Metadata/Items/Gems/SkillGemDoedresUndoingSupport": {
    "en": "Doedre's Undoing",
    "grantedEffectId": "SupportDoedresUndoingPlayer",
    "zh_hans": "德瑞的毁灭",
    "zh_hant": "德瑞的毀滅"
+  },
+  "Metadata/Items/Gems/SkillGemDominate": {
+   "en": "Dominate",
+   "grantedEffectId": "DominatePlayer",
+   "zh_hans": "支配",
+   "zh_hant": "支配"
   },
   "Metadata/Items/Gems/SkillGemDoubleBarrelSupport": {
    "en": "Double Barrel I",
@@ -1651,17 +2094,35 @@
    "zh_hans": "恐怖战旗",
    "zh_hant": "恐懼之旗"
   },
+  "Metadata/Items/Gems/SkillGemDuplicity": {
+   "en": "Duplicity",
+   "grantedEffectId": "DuplicityPlayer",
+   "zh_hans": "双面诡诈",
+   "zh_hant": "複影瞬身"
+  },
   "Metadata/Items/Gems/SkillGemDurabilitySupport": {
    "en": "Durability I",
    "grantedEffectId": "SupportDurabilityPlayer",
-   "zh_hans": "耐久度",
-   "zh_hant": "耐久"
+   "zh_hans": "耐久度 I",
+   "zh_hant": "耐久 I"
+  },
+  "Metadata/Items/Gems/SkillGemDurabilityTwoSupport": {
+   "en": "Durability II",
+   "grantedEffectId": "SupportDurabilityTwoPlayer",
+   "zh_hans": "耐久度 II",
+   "zh_hant": "耐久 II"
   },
   "Metadata/Items/Gems/SkillGemEarthquake": {
    "en": "Earthquake",
    "grantedEffectId": "EarthquakePlayer",
    "zh_hans": "震地",
    "zh_hant": "震地"
+  },
+  "Metadata/Items/Gems/SkillGemEarthrend": {
+   "en": "Earthrend",
+   "grantedEffectId": "EarthrendPlayer",
+   "zh_hans": "裂地斩",
+   "zh_hant": "裂地斬"
   },
   "Metadata/Items/Gems/SkillGemEarthshatter": {
    "en": "Earthshatter",
@@ -1674,6 +2135,18 @@
    "grantedEffectId": "SupportEchoingCryPlayer",
    "zh_hans": "回荡战嚎",
    "zh_hant": "迴響戰吼"
+  },
+  "Metadata/Items/Gems/SkillGemEchoingStrikes": {
+   "en": "Echoing Strikes",
+   "grantedEffectId": "EchoingStrikesPlayer",
+   "zh_hans": "回音击",
+   "zh_hant": "迴響打擊"
+  },
+  "Metadata/Items/Gems/SkillGemEclipse": {
+   "en": "Eclipse",
+   "grantedEffectId": "EclipsePlayer",
+   "zh_hans": "黑暗之蚀",
+   "zh_hant": "日蝕"
   },
   "Metadata/Items/Gems/SkillGemEfficiencySupport": {
    "en": "Efficiency I",
@@ -1705,6 +2178,12 @@
    "zh_hans": "电殛箭",
    "zh_hant": "電極箭矢"
   },
+  "Metadata/Items/Gems/SkillGemElectrocutionTrap": {
+   "en": "Electrocution Trap",
+   "grantedEffectId": "ElectrocutionTrapThrowPlayer",
+   "zh_hans": "电殛陷阱",
+   "zh_hant": "觸電陷阱"
+  },
   "Metadata/Items/Gems/SkillGemElementalArmamentSupport": {
    "en": "Elemental Armament I",
    "grantedEffectId": "SupportElementalArmamentPlayer",
@@ -1714,8 +2193,8 @@
   "Metadata/Items/Gems/SkillGemElementalArmamentSupportThree": {
    "en": "Elemental Confluence",
    "grantedEffectId": "SupportElementalArmamentPlayerThree",
-   "zh_hans": "元素军械 III",
-   "zh_hant": "元素武裝 III"
+   "zh_hans": "元素汇流",
+   "zh_hant": "元素匯流"
   },
   "Metadata/Items/Gems/SkillGemElementalArmamentSupportTwo": {
    "en": "Elemental Armament II",
@@ -1753,6 +2232,12 @@
    "zh_hans": "元素祈求",
    "zh_hant": "元素祈願"
   },
+  "Metadata/Items/Gems/SkillGemElementalPenetrationSupport": {
+   "en": "Elemental Penetration",
+   "grantedEffectId": "SupportElementalPenetrationPlayer",
+   "zh_hans": "元素穿透",
+   "zh_hant": "元素穿透"
+  },
   "Metadata/Items/Gems/SkillGemElementalSundering": {
    "en": "Elemental Sundering",
    "grantedEffectId": "ElementalSunderingPlayer",
@@ -1789,23 +2274,35 @@
    "zh_hans": "坚韧磨砺",
    "zh_hant": "殺人意圖"
   },
+  "Metadata/Items/Gems/SkillGemEmpoweredMedallion": {
+   "en": "Empower Medallion",
+   "grantedEffectId": "EmpoweredMedallionPlayer",
+   "zh_hans": "強化聖徽",
+   "zh_hant": "強化聖徽"
+  },
   "Metadata/Items/Gems/SkillGemEmpoweredSparksSupport": {
    "en": "Charged Sparks",
    "grantedEffectId": "SupportEmpoweredSparksPlayer",
-   "zh_hans": "强化火花 I",
-   "zh_hant": "強化電球I"
+   "zh_hans": "充能电球",
+   "zh_hant": "蓄能電球"
   },
   "Metadata/Items/Gems/SkillGemEmpoweredSparksSupportTwo": {
    "en": "Polar Sparks",
    "grantedEffectId": "SupportEmpoweredSparksPlayerTwo",
-   "zh_hans": "强化火花 II",
-   "zh_hant": "強化電球II"
+   "zh_hans": "极地电球",
+   "zh_hant": "極性電球"
   },
   "Metadata/Items/Gems/SkillGemEncroachingGroundSupport": {
    "en": "Encroaching Ground",
    "grantedEffectId": "SupportEncroachingGroundPlayer",
    "zh_hans": "侵蚀地面",
    "zh_hant": "進逼地面"
+  },
+  "Metadata/Items/Gems/SkillGemEnduringLegacyReservation": {
+   "en": "Enduring Legacy",
+   "grantedEffectId": "EnduringLegacyReservationPlayer",
+   "zh_hans": "傳承堅決",
+   "zh_hant": "傳承堅決"
   },
   "Metadata/Items/Gems/SkillGemEnergyCapacitorSupport": {
    "en": "Energy Capacitor",
@@ -1837,6 +2334,12 @@
    "zh_hans": "衰弱",
    "zh_hant": "衰弱"
   },
+  "Metadata/Items/Gems/SkillGemEngage": {
+   "en": "Engage",
+   "grantedEffectId": "EngagePlayer",
+   "zh_hans": "迅猛突刺",
+   "zh_hant": "無畏突刺"
+  },
   "Metadata/Items/Gems/SkillGemEnragedWarcrySupport": {
    "en": "Enraged Warcry I",
    "grantedEffectId": "SupportEnragedWarcryPlayer",
@@ -1861,11 +2364,23 @@
    "zh_hans": "伊奥尼尔的雷霆",
    "zh_hant": "伊歐涅的雷霆"
   },
+  "Metadata/Items/Gems/SkillGemErodingSandsSupport": {
+   "en": "Eroding Sands",
+   "grantedEffectId": "SupportErodingSandsPlayer",
+   "zh_hans": "侵蚀之沙",
+   "zh_hant": "腐蝕沙塵"
+  },
   "Metadata/Items/Gems/SkillGemEscalatingPoisonSupport": {
    "en": "Escalating Poison",
    "grantedEffectId": "SupportEscalatingPoisonPlayer",
    "zh_hans": "毒性加剧",
    "zh_hant": "遞增之毒"
+  },
+  "Metadata/Items/Gems/SkillGemEscalatingTotemsSupport": {
+   "en": "Escalating Totems",
+   "grantedEffectId": "SupportEscalatingTotemsPlayer",
+   "zh_hans": "增强图腾",
+   "zh_hant": "劇化圖騰"
   },
   "Metadata/Items/Gems/SkillGemEscapeShot": {
    "en": "Escape Shot",
@@ -1915,11 +2430,29 @@
    "zh_hans": "永恒狂怒",
    "zh_hant": "無盡怒火"
   },
+  "Metadata/Items/Gems/SkillGemEternalScreams": {
+   "en": "Eternal Screams",
+   "grantedEffectId": "EternalScreamsPlayer",
+   "zh_hans": "永恆尖嘯",
+   "zh_hant": "永恆尖嘯"
+  },
+  "Metadata/Items/Gems/SkillGemEtherealKnives": {
+   "en": "Ethereal Knives",
+   "grantedEffectId": "EtherealKnivesPlayer",
+   "zh_hans": "虚空匕首",
+   "zh_hant": "虛空匕首"
+  },
   "Metadata/Items/Gems/SkillGemExciseSupport": {
    "en": "Excise",
    "grantedEffectId": "SupportExcisePlayer",
    "zh_hans": "净除",
    "zh_hant": "切除"
+  },
+  "Metadata/Items/Gems/SkillGemExcisionSupport": {
+   "en": "Excision",
+   "grantedEffectId": "SupportExcisionPlayer",
+   "zh_hans": "剜除",
+   "zh_hant": "割除"
   },
   "Metadata/Items/Gems/SkillGemExecrateSupport": {
    "en": "Execrate",
@@ -1966,7 +2499,7 @@
   "Metadata/Items/Gems/SkillGemExploitWeaknessSupport": {
    "en": "Exploit Weakness",
    "grantedEffectId": "SupportExploitWeaknessPlayer",
-   "zh_hans": "开发要害",
+   "zh_hans": "弱点击破",
    "zh_hant": "攻其之弱"
   },
   "Metadata/Items/Gems/SkillGemExplosiveGrenade": {
@@ -1984,8 +2517,14 @@
   "Metadata/Items/Gems/SkillGemExplosiveGrowthSupportTwo": {
    "en": "Malignant Growth",
    "grantedEffectId": "SupportExplosiveGrowthPlayerTwo",
-   "zh_hans": "迅猛绽放II",
-   "zh_hant": "飛速生長II"
+   "zh_hans": "恶性生长",
+   "zh_hant": "惡性生長"
+  },
+  "Metadata/Items/Gems/SkillGemExplosiveRetreatSupport": {
+   "en": "Explosive Retreat",
+   "grantedEffectId": "SupportExplosiveRetreatPlayer",
+   "zh_hans": "爆破撤退",
+   "zh_hant": "炸裂撤離"
   },
   "Metadata/Items/Gems/SkillGemExplosiveShot": {
    "en": "Explosive Shot",
@@ -2038,14 +2577,20 @@
   "Metadata/Items/Gems/SkillGemFanTheFlamesSupport": {
    "en": "Fan The Flames I",
    "grantedEffectId": "SupportFanTheFlamesPlayer",
-   "zh_hans": "煽风点火",
-   "zh_hant": "灼炎扇舞I"
+   "zh_hans": "煽风点火 I",
+   "zh_hant": "灼炎扇舞 I"
   },
   "Metadata/Items/Gems/SkillGemFanTheFlamesSupportTwo": {
    "en": "Fan The Flames II",
    "grantedEffectId": "SupportFanTheFlamesPlayerTwo",
    "zh_hans": "煽风点火II",
    "zh_hant": "灼炎扇舞II"
+  },
+  "Metadata/Items/Gems/SkillGemFangsOfAgnar": {
+   "en": "Fangs of Agnar",
+   "grantedEffectId": "FangsOfAgnarDividePlayer",
+   "zh_hans": "艾格納之牙",
+   "zh_hant": "艾格納之牙"
   },
   "Metadata/Items/Gems/SkillGemFangsOfFrost": {
    "en": "Fangs of Frost",
@@ -2113,6 +2658,12 @@
    "zh_hans": "火焰曝露",
    "zh_hant": "火焰曝曬"
   },
+  "Metadata/Items/Gems/SkillGemFireInhibitionSupport": {
+   "en": "Fire Inhibitor",
+   "grantedEffectId": "SupportFireInhibitionPlayer",
+   "zh_hans": "火焰抑制器",
+   "zh_hant": "火焰抑制"
+  },
   "Metadata/Items/Gems/SkillGemFireMasterySupport": {
    "en": "Fire Mastery",
    "grantedEffectId": "SupportFireMasteryPlayer",
@@ -2124,6 +2675,12 @@
    "grantedEffectId": "SupportFirePenetrationPlayerTwo",
    "zh_hans": "火焰穿透 II",
    "zh_hant": "火焰穿透 II"
+  },
+  "Metadata/Items/Gems/SkillGemFireTrap": {
+   "en": "Fire Trap",
+   "grantedEffectId": "FireTrapThrowPlayer",
+   "zh_hans": "火焰陷阱",
+   "zh_hant": "火焰陷阱"
   },
   "Metadata/Items/Gems/SkillGemFireball": {
    "en": "Fireball",
@@ -2167,6 +2724,12 @@
    "zh_hans": "战争铁拳 II",
    "zh_hant": "拳霸 II"
   },
+  "Metadata/Items/Gems/SkillGemFlameEffigy": {
+   "en": "Burning Effigy",
+   "grantedEffectId": "FlameEffigyPlayer",
+   "zh_hans": "燃烧雕塑",
+   "zh_hant": "燃燒密偶"
+  },
   "Metadata/Items/Gems/SkillGemFlamePillarSupport": {
    "en": "Flame Pillar",
    "grantedEffectId": "SupportFlamePillarPlayer",
@@ -2188,8 +2751,14 @@
   "Metadata/Items/Gems/SkillGemFlamepierceSupport": {
    "en": "Innocence's Ambition",
    "grantedEffectId": "SupportFlamepiercePlayer",
-   "zh_hans": "烈焰穿刺",
-   "zh_hant": "烈焰穿透"
+   "zh_hans": "无罪的野心",
+   "zh_hant": "善的雄心"
+  },
+  "Metadata/Items/Gems/SkillGemFlamewalker": {
+   "en": "Flamewalker",
+   "grantedEffectId": "FlamewalkerPlayer",
+   "zh_hans": "火焰行者",
+   "zh_hant": "火焰行者"
   },
   "Metadata/Items/Gems/SkillGemFlashGrenade": {
    "en": "Flash Grenade",
@@ -2201,13 +2770,13 @@
    "en": "Harmonic Remnants I",
    "grantedEffectId": "SupportFleetingRemnantsPlayer",
    "zh_hans": "和谐残迹 I",
-   "zh_hant": "和諧的痕跡 I"
+   "zh_hant": "和諧痕跡 I"
   },
   "Metadata/Items/Gems/SkillGemFleetingRemnantsSupportTwo": {
    "en": "Harmonic Remnants II",
    "grantedEffectId": "SupportFleetingRemnantsPlayerTwo",
    "zh_hans": "和谐残迹 II",
-   "zh_hant": "和諧的痕跡 II"
+   "zh_hant": "和諧痕跡 II"
   },
   "Metadata/Items/Gems/SkillGemFlickerStrike": {
    "en": "Flicker Strike",
@@ -2233,6 +2802,12 @@
    "zh_hans": "聚焦诅咒",
    "zh_hant": "專注詛咒"
   },
+  "Metadata/Items/Gems/SkillGemFontofAngerSupport": {
+   "en": "Font of Anger",
+   "grantedEffectId": "SupportFontofAngerPlayer",
+   "zh_hans": "愤怒之泉",
+   "zh_hant": "憤怒之泉"
+  },
   "Metadata/Items/Gems/SkillGemForgeHammer": {
    "en": "Forge Hammer",
    "grantedEffectId": "ForgeHammerPlayer",
@@ -2243,7 +2818,7 @@
    "en": "Fork",
    "grantedEffectId": "SupportForkPlayer",
    "zh_hans": "分叉",
-   "zh_hant": "分岔"
+   "zh_hant": "分裂"
   },
   "Metadata/Items/Gems/SkillGemFortifyingCry": {
    "en": "Fortifying Cry",
@@ -2266,8 +2841,8 @@
   "Metadata/Items/Gems/SkillGemFreezeForkSupport": {
    "en": "Sin's Lament",
    "grantedEffectId": "SupportFreezeforkPlayer",
-   "zh_hans": "冻结分叉",
-   "zh_hant": "冰凍之叉"
+   "zh_hans": "罪孽的悲叹",
+   "zh_hant": "罪的哀嘆"
   },
   "Metadata/Items/Gems/SkillGemFreezeSupport": {
    "en": "Freeze",
@@ -2293,23 +2868,35 @@
    "zh_hans": "急冻碎片",
    "zh_hant": "冰凍裂片"
   },
+  "Metadata/Items/Gems/SkillGemFreezingTrap": {
+   "en": "Freezing Trap",
+   "grantedEffectId": "FreezingTrapThrowPlayer",
+   "zh_hans": "冻结陷阱",
+   "zh_hant": "急凍陷阱"
+  },
   "Metadata/Items/Gems/SkillGemFrenziedRiposteSupport": {
    "en": "Frenzied Riposte",
    "grantedEffectId": "SupportFrenziedRipostePlayer",
    "zh_hans": "狂怒反击",
    "zh_hant": "狂亂反擊"
   },
+  "Metadata/Items/Gems/SkillGemFrenzyOnDismemberSupport": {
+   "en": "Frenzied Slicing",
+   "grantedEffectId": "SupportFrenzyOnDismemberPlayer",
+   "zh_hans": "狂怒斩击",
+   "zh_hant": "狂怒切割"
+  },
   "Metadata/Items/Gems/SkillGemFreshClipSupport": {
    "en": "Fresh Clip",
    "grantedEffectId": "SupportFreshClipPlayer",
-   "zh_hans": "新装箭匣 I",
-   "zh_hant": "全新彈夾 I"
+   "zh_hans": "新装箭匣",
+   "zh_hant": "全新彈匣"
   },
   "Metadata/Items/Gems/SkillGemFreshClipSupportTwo": {
    "en": "Rapid Clip",
    "grantedEffectId": "SupportFreshClipPlayerTwo",
-   "zh_hans": "新装箭匣 II",
-   "zh_hant": "全新彈夾 II"
+   "zh_hans": "快速箭匣",
+   "zh_hant": "迅敏彈匣"
   },
   "Metadata/Items/Gems/SkillGemFrostBolt": {
    "en": "Frostbolt",
@@ -2365,6 +2952,12 @@
    "zh_hans": "轰鸣烈焰",
    "zh_hant": "劇烈爆發"
   },
+  "Metadata/Items/Gems/SkillGemFungalTerrain": {
+   "en": "Fungal Terrain",
+   "grantedEffectId": "FungalTerrainPlayer",
+   "zh_hans": "真菌領域",
+   "zh_hant": "真菌領域"
+  },
   "Metadata/Items/Gems/SkillGemFuriousSlam": {
    "en": "Furious Slam",
    "grantedEffectId": "FuriousSlamPlayer",
@@ -2386,8 +2979,20 @@
   "Metadata/Items/Gems/SkillGemGalvanicRounds": {
    "en": "Galvanic Rounds",
    "grantedEffectId": "GalvanicRoundsAmmoPlayer",
-   "zh_hans": "震爆弹药",
-   "zh_hant": "震爆彈藥"
+   "zh_hans": "电能弹药",
+   "zh_hant": "電能彈藥"
+  },
+  "Metadata/Items/Gems/SkillGemGalvanisingBladesSupport": {
+   "en": "Galvanising Blades I",
+   "grantedEffectId": "SupportGalvanisingBladesPlayer",
+   "zh_hans": "电光之刃 I",
+   "zh_hant": "雷導利刃 I"
+  },
+  "Metadata/Items/Gems/SkillGemGalvanisingBladesSupportTwo": {
+   "en": "Galvanising Blades II",
+   "grantedEffectId": "SupportGalvanisingBladesPlayerTwo",
+   "zh_hans": "电光之刃 II",
+   "zh_hant": "雷導利刃 II"
   },
   "Metadata/Items/Gems/SkillGemGambleshotSupport": {
    "en": "Gambleshot",
@@ -2413,11 +3018,23 @@
    "zh_hans": "聚风雨",
    "zh_hant": "風暴凝聚"
   },
+  "Metadata/Items/Gems/SkillGemGelidPalm": {
+   "en": "Gelid Palm",
+   "grantedEffectId": "GelidPalmPlayer",
+   "zh_hans": "冰冽掌",
+   "zh_hant": "冰冽掌"
+  },
   "Metadata/Items/Gems/SkillGemGeminiSurge": {
    "en": "Gemini Surge",
    "grantedEffectId": "GeminiSurgePlayer",
    "zh_hans": "双灵涌动",
    "zh_hant": "雙靈波動"
+  },
+  "Metadata/Items/Gems/SkillGemGeyser": {
+   "en": "Geyser",
+   "grantedEffectId": "GeyserPlayer",
+   "zh_hans": "寒澈噴泉",
+   "zh_hant": "寒澈噴泉"
   },
   "Metadata/Items/Gems/SkillGemGhostDance": {
    "en": "Ghost Dance",
@@ -2449,11 +3066,35 @@
    "zh_hans": "冰川",
    "zh_hant": "冰河"
   },
+  "Metadata/Items/Gems/SkillGemGladiatorsProwess": {
+   "en": "Gladiator's Prowess",
+   "grantedEffectId": "GladiatorsProwessPlayer",
+   "zh_hans": "角斗士的勇武",
+   "zh_hant": "角鬥士之威"
+  },
+  "Metadata/Items/Gems/SkillGemGloryOnKillSupport": {
+   "en": "Glorious Carnage",
+   "grantedEffectId": "SupportGloryOnKillPlayer",
+   "zh_hans": "光耀屠杀",
+   "zh_hant": "榮耀屠戮"
+  },
   "Metadata/Items/Gems/SkillGemGorgeSupport": {
    "en": "Gorge",
    "grantedEffectId": "SupportGorgePlayer",
    "zh_hans": "狼吞虎咽",
    "zh_hant": "峽谷"
+  },
+  "Metadata/Items/Gems/SkillGemGougeSupport": {
+   "en": "Gouge",
+   "grantedEffectId": "SupportGougePlayer",
+   "zh_hans": "穿凿",
+   "zh_hant": "挖鑿"
+  },
+  "Metadata/Items/Gems/SkillGemGrimBargain": {
+   "en": "Grim Bargain",
+   "grantedEffectId": "GrimBargainPlayer",
+   "zh_hans": "黑暗交易",
+   "zh_hant": "幽冥血契"
   },
   "Metadata/Items/Gems/SkillGemGrimFeast": {
    "en": "Grim Feast",
@@ -2467,17 +3108,41 @@
    "zh_hans": "阴森之柱",
    "zh_hant": "恐怖之柱"
   },
+  "Metadata/Items/Gems/SkillGemGroundingRodSupport": {
+   "en": "Grounding Rod",
+   "grantedEffectId": "SupportGroundingRodPlayer",
+   "zh_hans": "引雷之柱",
+   "zh_hant": "接地棒"
+  },
+  "Metadata/Items/Gems/SkillGemGrowingStormsSupport": {
+   "en": "Growing Storm",
+   "grantedEffectId": "SupportGrowingStormsPlayer",
+   "zh_hans": "膨胀风暴",
+   "zh_hant": "成長風暴"
+  },
   "Metadata/Items/Gems/SkillGemGuatelitzisAblationSupport": {
    "en": "Guatelitzi's Ablation",
    "grantedEffectId": "SupportGuatelitzisAblationPlayer",
    "zh_hans": "瓜铁雷兹的消融",
    "zh_hant": "瓜特利斯的消融"
   },
+  "Metadata/Items/Gems/SkillGemGuillotineDrop": {
+   "en": "Guillotine",
+   "grantedEffectId": "GuillotineDropPlayer",
+   "zh_hans": "斷頭台",
+   "zh_hant": "斷頭台"
+  },
   "Metadata/Items/Gems/SkillGemHaemocrystalsSupport": {
    "en": "Haemocrystals",
    "grantedEffectId": "SupportHaemocrystalsPlayer",
    "zh_hans": "赤炼水晶",
    "zh_hant": "血晶"
+  },
+  "Metadata/Items/Gems/SkillGemHaemorrhage": {
+   "en": "Haemorrhage",
+   "grantedEffectId": "HaemorrhagePlayer",
+   "zh_hans": "血流不止",
+   "zh_hant": "弒血連斬"
   },
   "Metadata/Items/Gems/SkillGemHailstormRounds": {
    "en": "Hailstorm Rounds",
@@ -2599,6 +3264,12 @@
    "zh_hans": "赤血之捷",
    "zh_hant": "鮮血之捷"
   },
+  "Metadata/Items/Gems/SkillGemHeraldOfChayula": {
+   "en": "Herald of Chayula",
+   "grantedEffectId": "HeraldOfChayulaPlayer",
+   "zh_hans": "夏乌拉之捷",
+   "zh_hant": "夏烏拉之捷"
+  },
   "Metadata/Items/Gems/SkillGemHeraldOfIce": {
    "en": "Herald of Ice",
    "grantedEffectId": "HeraldOfIcePlayer",
@@ -2681,7 +3352,19 @@
    "en": "Holy Descent",
    "grantedEffectId": "SupportHolyDescentPlayer",
    "zh_hans": "神圣降临",
-   "zh_hant": "神聖血統"
+   "zh_hant": "神聖降臨"
+  },
+  "Metadata/Items/Gems/SkillGemHolyflameLink": {
+   "en": "Holyflame Link",
+   "grantedEffectId": "HolyflameLinkPlayer",
+   "zh_hans": "連結：聖焰",
+   "zh_hant": "連結：聖焰"
+  },
+  "Metadata/Items/Gems/SkillGemHonourboundBlade": {
+   "en": "Honourbound Blade",
+   "grantedEffectId": "HonourboundBladeEmpowermentPlayer",
+   "zh_hans": "荣誉之刃",
+   "zh_hant": "榮耀之劍"
   },
   "Metadata/Items/Gems/SkillGemHourglassSupport": {
    "en": "Hourglass",
@@ -2700,6 +3383,12 @@
    "grantedEffectId": "HyenaCacklePlayer",
    "zh_hans": "鬣狗同伴",
    "zh_hant": "奸笑鬣狗群"
+  },
+  "Metadata/Items/Gems/SkillGemHyrrisDrawSupport": {
+   "en": "Hyrri's Draw",
+   "grantedEffectId": "SupportHyrrisDrawPlayer",
+   "zh_hans": "西里之引",
+   "zh_hant": "西里的牽引"
   },
   "Metadata/Items/Gems/SkillGemIceBiteSupport": {
    "en": "Ice Bite I",
@@ -2755,6 +3444,12 @@
    "zh_hans": "冰刺",
    "zh_hant": "冰柱"
   },
+  "Metadata/Items/Gems/SkillGemIdleHands": {
+   "en": "Idle Hands",
+   "grantedEffectId": "IdleHandsPlayer",
+   "zh_hans": "兩手空空",
+   "zh_hant": "兩手空空"
+  },
   "Metadata/Items/Gems/SkillGemIgniteDurationSupport": {
    "en": "Eternal Flame I",
    "grantedEffectId": "SupportIgniteDurationPlayer",
@@ -2764,8 +3459,8 @@
   "Metadata/Items/Gems/SkillGemIgniteDurationSupportThree": {
    "en": "Inferno",
    "grantedEffectId": "SupportIgniteDurationPlayerThree",
-   "zh_hans": "长明烈焰 III",
-   "zh_hant": "永恆烈焰 III"
+   "zh_hans": "炼狱火海",
+   "zh_hant": "煉獄"
   },
   "Metadata/Items/Gems/SkillGemIgniteDurationSupportTwo": {
    "en": "Eternal Flame II",
@@ -2794,7 +3489,7 @@
   "Metadata/Items/Gems/SkillGemImmolateSupport": {
    "en": "Immolate",
    "grantedEffectId": "SupportImmolatePlayer",
-   "zh_hans": "献祭",
+   "zh_hans": "焚祭",
    "zh_hant": "犧牲"
   },
   "Metadata/Items/Gems/SkillGemImpactShockwaveSupport": {
@@ -2809,11 +3504,35 @@
    "zh_hans": "穿刺",
    "zh_hant": "穿刺"
   },
+  "Metadata/Items/Gems/SkillGemImpalingBladeSupport": {
+   "en": "Impaling Blade I",
+   "grantedEffectId": "SupportImpalingBladePlayer",
+   "zh_hans": "穿刺之刃 I",
+   "zh_hant": "穿刺利刃 I"
+  },
+  "Metadata/Items/Gems/SkillGemImpalingBladeSupportThree": {
+   "en": "Impaling Blade III",
+   "grantedEffectId": "SupportImpalingBladePlayerThree",
+   "zh_hans": "穿刺之刃 III",
+   "zh_hant": "穿刺利刃 III"
+  },
+  "Metadata/Items/Gems/SkillGemImpalingBladeSupportTwo": {
+   "en": "Impaling Blade II",
+   "grantedEffectId": "SupportImpalingBladePlayerTwo",
+   "zh_hans": "穿刺之刃 II",
+   "zh_hant": "穿刺利刃 II"
+  },
   "Metadata/Items/Gems/SkillGemImpendingDoomSupport": {
    "en": "Impending Doom",
    "grantedEffectId": "ViciousHexSupportPlayer",
    "zh_hans": "末日将至",
    "zh_hant": "末日厄運"
+  },
+  "Metadata/Items/Gems/SkillGemImpendingDoomTwoSupport": {
+   "en": "Imminent Doom",
+   "grantedEffectId": "SupportImpendingDoomTwoPlayer",
+   "zh_hans": "末日将至",
+   "zh_hant": "緊迫厄運"
   },
   "Metadata/Items/Gems/SkillGemImpurity": {
    "en": "Impurity",
@@ -2866,14 +3585,20 @@
   "Metadata/Items/Gems/SkillGemInevitableCriticalsSupport": {
    "en": "Inexorable Critical",
    "grantedEffectId": "SupportInevitableCriticalsPlayer",
-   "zh_hans": "命定绝杀 I",
-   "zh_hant": "無情暴擊 I"
+   "zh_hans": "无情暴击",
+   "zh_hant": "無情暴擊"
   },
   "Metadata/Items/Gems/SkillGemInevitableCriticalsSupportTwo": {
    "en": "Avowed Inexorable Critical",
    "grantedEffectId": "SupportInevitableCriticalsPlayerTwo",
-   "zh_hans": "命定绝杀 II",
-   "zh_hant": "無情暴擊 II"
+   "zh_hans": "誓约无情暴击",
+   "zh_hant": "宣誓無情暴擊"
+  },
+  "Metadata/Items/Gems/SkillGemInfernalEmpowermentSupport": {
+   "en": "Infernal Empowerment",
+   "grantedEffectId": "SupportInfernalEmpowermentPlayer",
+   "zh_hans": "炼狱强化",
+   "zh_hant": "煉獄強化"
   },
   "Metadata/Items/Gems/SkillGemInfernalLegionSupport": {
    "en": "Infernal Legion I",
@@ -2893,11 +3618,23 @@
    "zh_hans": "炎军 II",
    "zh_hant": "煉獄軍團 II"
   },
+  "Metadata/Items/Gems/SkillGemInfernalStep": {
+   "en": "Infernal Step",
+   "grantedEffectId": "InfernalStepPlayer",
+   "zh_hans": "煉獄步伐",
+   "zh_hant": "煉獄步伐"
+  },
   "Metadata/Items/Gems/SkillGemInfernallCry": {
    "en": "Infernal Cry",
    "grantedEffectId": "InfernalCryPlayer",
    "zh_hans": "炽焰战吼",
    "zh_hant": "煉獄戰吼"
+  },
+  "Metadata/Items/Gems/SkillGemInfusionInhibitionSupport": {
+   "en": "Infusion Inhibitor",
+   "grantedEffectId": "SupportInfusionInhibitionPlayer",
+   "zh_hans": "灌注抑制器",
+   "zh_hant": "灌注抑制"
   },
   "Metadata/Items/Gems/SkillGemInnervateSupport": {
    "en": "Innervate",
@@ -2911,11 +3648,23 @@
    "zh_hans": "剧烈痛苦",
    "zh_hant": "劇烈苦痛"
   },
+  "Metadata/Items/Gems/SkillGemIntimidate": {
+   "en": "Intimidate",
+   "grantedEffectId": "IntimidatePlayer",
+   "zh_hans": "威吓",
+   "zh_hant": "威嚇"
+  },
   "Metadata/Items/Gems/SkillGemIntoTheBreach": {
    "en": "Into the Breach",
    "grantedEffectId": "IntoTheBreachPlayer",
    "zh_hans": "投身裂隙",
    "zh_hant": "遁入裂痕"
+  },
+  "Metadata/Items/Gems/SkillGemIntoTheShadows": {
+   "en": "Into The Shadows",
+   "grantedEffectId": "IntoTheShadowsPlayer",
+   "zh_hans": "遁入暗影",
+   "zh_hant": "步入陰影"
   },
   "Metadata/Items/Gems/SkillGemIronWard": {
    "en": "Iron Ward",
@@ -2923,17 +3672,29 @@
    "zh_hans": "钢铁看守",
    "zh_hant": "鋼鐵守護"
   },
+  "Metadata/Items/Gems/SkillGemJaggedEdge": {
+   "en": "Jagged Edge",
+   "grantedEffectId": "JaggedEdgePlayer",
+   "zh_hans": "锯齿锋刃",
+   "zh_hant": "裂碎刺刃"
+  },
   "Metadata/Items/Gems/SkillGemJaggedGroundSupport": {
    "en": "Jagged Ground",
    "grantedEffectId": "SupportJaggedGroundPlayer",
-   "zh_hans": "崎岖之地 I",
-   "zh_hant": "碎裂地面 I"
+   "zh_hans": "崎岖之地",
+   "zh_hant": "碎裂地面"
   },
   "Metadata/Items/Gems/SkillGemJaggedGroundSupportTwo": {
    "en": "Tectonic Ground",
    "grantedEffectId": "SupportJaggedGroundPlayerTwo",
-   "zh_hans": "崎岖之地 II",
-   "zh_hant": "碎裂地面 II"
+   "zh_hans": "断层地面",
+   "zh_hant": "震構地面"
+  },
+  "Metadata/Items/Gems/SkillGemJaggedGroundThreeSupport": {
+   "en": "Unstable Ground",
+   "grantedEffectId": "SupportJaggedGroundThreePlayer",
+   "zh_hans": "摇晃地面",
+   "zh_hant": "不穩定地面"
   },
   "Metadata/Items/Gems/SkillGemKalisasCrescendoSupport": {
    "en": "Kalisa's Crescendo",
@@ -3013,6 +3774,12 @@
    "zh_hans": "跃击",
    "zh_hant": "躍擊"
   },
+  "Metadata/Items/Gems/SkillGemLeechBearer": {
+   "en": "Blood Reservoir",
+   "grantedEffectId": "LeechBearerPlayer",
+   "zh_hans": "鲜血容器",
+   "zh_hant": "蓄血儲備"
+  },
   "Metadata/Items/Gems/SkillGemLeylines": {
    "en": "Leylines",
    "grantedEffectId": "LeylinesPlayer",
@@ -3073,6 +3840,12 @@
    "zh_hans": "闪电曝露",
    "zh_hant": "閃電曝曬"
   },
+  "Metadata/Items/Gems/SkillGemLightningInhibitionSupport": {
+   "en": "Lightning Inhibitor",
+   "grantedEffectId": "SupportLightningInhibitionPlayer",
+   "zh_hans": "闪电抑制器",
+   "zh_hant": "閃電抑制"
+  },
   "Metadata/Items/Gems/SkillGemLightningMasterySupport": {
    "en": "Lightning Mastery",
    "grantedEffectId": "SupportLightningMasteryPlayer",
@@ -3097,6 +3870,12 @@
    "zh_hans": "闪电传送",
    "zh_hant": "閃電傳送"
   },
+  "Metadata/Items/Gems/SkillGemLiguriumSelfSacrifice": {
+   "en": "Self Sacrifice",
+   "grantedEffectId": "SelfSacrificePlayer",
+   "zh_hans": "自我獻祭",
+   "zh_hant": "自我獻祭"
+  },
   "Metadata/Items/Gems/SkillGemLingeringIllusion": {
    "en": "Lingering Illusion",
    "grantedEffectId": "LingeringIllusionPlayer",
@@ -3112,14 +3891,14 @@
   "Metadata/Items/Gems/SkillGemLivingLightningSupport": {
    "en": "Living Lightning I",
    "grantedEffectId": "SupportLivingLightningPlayer",
-   "zh_hans": "活体闪电",
-   "zh_hant": "活躍閃電"
+   "zh_hans": "活体闪电 I",
+   "zh_hant": "活體閃電 I"
   },
   "Metadata/Items/Gems/SkillGemLivingLightningSupportTwo": {
    "en": "Living Lightning II",
    "grantedEffectId": "SupportLivingLightningPlayerTwo",
    "zh_hans": "活体闪电 II",
-   "zh_hant": "活躍閃電 II"
+   "zh_hant": "活體閃電 II"
   },
   "Metadata/Items/Gems/SkillGemLockdownSupport": {
    "en": "Lockdown",
@@ -3150,6 +3929,18 @@
    "grantedEffectId": "LunarAssaultPlayer",
    "zh_hans": "月痕突袭",
    "zh_hant": "月光突襲"
+  },
+  "Metadata/Items/Gems/SkillGemLunarBombardmentSupport": {
+   "en": "Lunar Bombardment",
+   "grantedEffectId": "SupportLunarBombardmentPlayer",
+   "zh_hans": "月华轰击",
+   "zh_hant": "月影轟擊"
+  },
+  "Metadata/Items/Gems/SkillGemLundarasGaleSupport": {
+   "en": "Lundara's Gale",
+   "grantedEffectId": "SupportLundarasGalePlayer",
+   "zh_hans": "兰拉之飓风",
+   "zh_hant": "倫達之風"
   },
   "Metadata/Items/Gems/SkillGemMagmaBarrier": {
    "en": "Magma Barrier",
@@ -3199,6 +3990,12 @@
    "zh_hans": "怨毒",
    "zh_hant": "絕滅恨惡"
   },
+  "Metadata/Items/Gems/SkillGemMaligarosPerfection": {
+   "en": "Maligaro's Extraction",
+   "grantedEffectId": "MaligarosPerfectionPlayer",
+   "zh_hans": "马雷格罗的萃取",
+   "zh_hant": "馬雷葛蘿的抽取"
+  },
   "Metadata/Items/Gems/SkillGemManaDrain": {
    "en": "Mana Drain",
    "grantedEffectId": "ManaDrainPlayer",
@@ -3210,6 +4007,12 @@
    "grantedEffectId": "SupportManaFlarePlayer",
    "zh_hans": "魔力耀斑",
    "zh_hant": "魔力閃焰"
+  },
+  "Metadata/Items/Gems/SkillGemManaFlareTwoSupport": {
+   "en": "Mana Burst",
+   "grantedEffectId": "SupportManaFlareTwoPlayer",
+   "zh_hans": "魔力迸发",
+   "zh_hant": "魔力迸發"
   },
   "Metadata/Items/Gems/SkillGemManaFlaskSupport": {
    "en": "Mana Bounty",
@@ -3262,8 +4065,8 @@
   "Metadata/Items/Gems/SkillGemMarkForDeathSupport": {
    "en": "Mark for Death I",
    "grantedEffectId": "SupportMarkForDeathPlayer",
-   "zh_hans": "死亡印记",
-   "zh_hant": "死亡標記"
+   "zh_hans": "死亡印记 I",
+   "zh_hant": "死亡標記 I"
   },
   "Metadata/Items/Gems/SkillGemMarkForDeathSupportTwo": {
    "en": "Mark for Death II",
@@ -3274,8 +4077,8 @@
   "Metadata/Items/Gems/SkillGemMarkOfSiphoningSupport": {
    "en": "Mark of Siphoning I",
    "grantedEffectId": "SupportMarkOfSiphoningPlayer",
-   "zh_hans": "虹吸印记",
-   "zh_hant": "汲取印記"
+   "zh_hans": "虹吸印记 I",
+   "zh_hant": "汲取印記 I"
   },
   "Metadata/Items/Gems/SkillGemMarkOfSiphoningSupportTwo": {
    "en": "Mark of Siphoning II",
@@ -3300,6 +4103,12 @@
    "grantedEffectId": "SupportMedvedsFelling",
    "zh_hans": "梅德维德的砍伐",
    "zh_hant": "梅德偉的殞落"
+  },
+  "Metadata/Items/Gems/SkillGemMeginordsPrideSupport": {
+   "en": "Meginord's Pride",
+   "grantedEffectId": "SupportMeginordsPridePlayer",
+   "zh_hans": "梅吉诺德的傲慢",
+   "zh_hant": "梅吉諾德的驕傲"
   },
   "Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport": {
    "en": "Heavy Swing",
@@ -3364,8 +4173,8 @@
   "Metadata/Items/Gems/SkillGemMirageArcher": {
    "en": "Projected Mirage",
    "grantedEffectId": "MetaMirageArcherPlayer",
-   "zh_hans": "幻影射手",
-   "zh_hant": "幻影射手"
+   "zh_hans": "蜃影射手",
+   "zh_hant": "幻影投射"
   },
   "Metadata/Items/Gems/SkillGemMirageDeadeye": {
    "en": "Mirage Deadeye",
@@ -3403,6 +4212,12 @@
    "zh_hans": "熔岩冲击",
    "zh_hant": "熔岩破滅"
   },
+  "Metadata/Items/Gems/SkillGemMoltenForge": {
+   "en": "Molten Forge",
+   "grantedEffectId": "MoltenForgeFallPlayer",
+   "zh_hans": "熔火锻炉",
+   "zh_hant": "炎火熔爐"
+  },
   "Metadata/Items/Gems/SkillGemMoltenShower": {
    "en": "Molten Shower",
    "grantedEffectId": "TriggeredMoltenShowerPlayer",
@@ -3433,6 +4248,24 @@
    "zh_hans": "迫击大炮",
    "zh_hant": "迫擊砲"
   },
+  "Metadata/Items/Gems/SkillGemMountainsWake": {
+   "en": "Mountain's Wake",
+   "grantedEffectId": "TriggeredMountainsWakePlayer",
+   "zh_hans": "山嶺復甦",
+   "zh_hant": "山嶺復甦"
+  },
+  "Metadata/Items/Gems/SkillGemMountedCharge": {
+   "en": "Liberator's Chariot",
+   "grantedEffectId": "MountedChargePlayer",
+   "zh_hans": "解放者战车",
+   "zh_hant": "解放者戰車"
+  },
+  "Metadata/Items/Gems/SkillGemMultiTrapSupport": {
+   "en": "Multitrap",
+   "grantedEffectId": "SupportMultiTrapPlayer",
+   "zh_hans": "多重陷阱",
+   "zh_hant": "多重陷阱"
+  },
   "Metadata/Items/Gems/SkillGemMultishotSupport": {
    "en": "Multishot I",
    "grantedEffectId": "SupportMultishotPlayer",
@@ -3450,6 +4283,12 @@
    "grantedEffectId": "SupportMusterPlayer",
    "zh_hans": "海纳百川",
    "zh_hant": "召集"
+  },
+  "Metadata/Items/Gems/SkillGemMutewindTempest": {
+   "en": "Tempest of the Snowy Peaks",
+   "grantedEffectId": "MutewindTempestPlayer",
+   "zh_hans": "雪峰狂嵐",
+   "zh_hant": "雪峰狂嵐"
   },
   "Metadata/Items/Gems/SkillGemMysticismSupport": {
    "en": "Mysticism I",
@@ -3469,11 +4308,23 @@
    "zh_hans": "神经超载",
    "zh_hant": "神經超載"
   },
+  "Metadata/Items/Gems/SkillGemNgamahusFireSupport": {
+   "en": "Ngamahu's Fire",
+   "grantedEffectId": "SupportNgamahusFirePlayer",
+   "zh_hans": "努葛玛呼之火",
+   "zh_hant": "拿瑪乎之火"
+  },
   "Metadata/Items/Gems/SkillGemNightfallShieldThrow": {
    "en": "Soaring Midnight",
    "grantedEffectId": "NightfallSoaringMidnightPlayer",
    "zh_hans": "午夜翱翔",
    "zh_hant": "午夜飛掠"
+  },
+  "Metadata/Items/Gems/SkillGemNightmare": {
+   "en": "Nightmare",
+   "grantedEffectId": "NightmarePlayer",
+   "zh_hans": "梦魇",
+   "zh_hant": "夢魘"
   },
   "Metadata/Items/Gems/SkillGemNimbleReloadSupport": {
    "en": "Nimble Reload",
@@ -3484,14 +4335,26 @@
   "Metadata/Items/Gems/SkillGemNovaProjectilesSupport": {
    "en": "Nova Projectiles",
    "grantedEffectId": "SupportNovaProjectilesPlayer",
-   "zh_hans": "新星投射物 I",
-   "zh_hant": "新星投射物I"
+   "zh_hans": "新星投射物",
+   "zh_hant": "新星投射物"
   },
   "Metadata/Items/Gems/SkillGemNovaProjectilesTwoSupport": {
    "en": "Burst Nova",
    "grantedEffectId": "SupportNovaProjectilesTwoPlayer",
-   "zh_hans": "新星投射物 II",
-   "zh_hant": "新星投射物II"
+   "zh_hans": "爆裂新星",
+   "zh_hant": "新星迸裂"
+  },
+  "Metadata/Items/Gems/SkillGemNullTrap": {
+   "en": "Null Trap",
+   "grantedEffectId": "NullTrapThrowPlayer",
+   "zh_hans": "虚空陷阱",
+   "zh_hant": "空無陷阱"
+  },
+  "Metadata/Items/Gems/SkillGemOakswornFlame": {
+   "en": "Oaksworn Flame",
+   "grantedEffectId": "OakswornFlamePlayer",
+   "zh_hans": "橡木炎道",
+   "zh_hant": "橡木炎道"
   },
   "Metadata/Items/Gems/SkillGemOilBarrage": {
    "en": "Oil Barrage",
@@ -3523,6 +4386,18 @@
    "zh_hans": "欧罗什的傲慢",
    "zh_hant": "奧爾羅斯的傲慢"
   },
+  "Metadata/Items/Gems/SkillGemOpenWoundSupport": {
+   "en": "Open Wound",
+   "grantedEffectId": "SupportOpenWoundPlayer",
+   "zh_hans": "开放创口",
+   "zh_hant": "開放性傷口"
+  },
+  "Metadata/Items/Gems/SkillGemOpenWoundSupportTwo": {
+   "en": "Open Wound II",
+   "grantedEffectId": "SupportOpenWoundPlayerTwo",
+   "zh_hans": "开放创口 II",
+   "zh_hant": "開放性傷口 II"
+  },
   "Metadata/Items/Gems/SkillGemOpeningMoveSupport": {
    "en": "Opening Move",
    "grantedEffectId": "SupportOpeningMovePlayer",
@@ -3535,17 +4410,29 @@
    "zh_hans": "风暴漩涡",
    "zh_hant": "風暴漩渦"
   },
+  "Metadata/Items/Gems/SkillGemOverchannelSupport": {
+   "en": "Overchannel",
+   "grantedEffectId": "SupportOverchannelPlayer",
+   "zh_hans": "超载引导",
+   "zh_hant": "過度引導"
+  },
   "Metadata/Items/Gems/SkillGemOverchargeSupport": {
    "en": "Overamplification",
    "grantedEffectId": "SupportOverchargePlayer",
-   "zh_hans": "过载",
-   "zh_hant": "強化聚能"
+   "zh_hans": "过度增幅",
+   "zh_hant": "超載增幅"
   },
   "Metadata/Items/Gems/SkillGemOverextendSupport": {
    "en": "Overextend",
    "grantedEffectId": "SupportOverextendPlayer",
    "zh_hans": "竭力痛击",
    "zh_hant": "過分擴張"
+  },
+  "Metadata/Items/Gems/SkillGemOverpoweringFurySupport": {
+   "en": "Overpowering Fury",
+   "grantedEffectId": "SupportOverpoweringFuryPlayer",
+   "zh_hans": "无上狂怒",
+   "zh_hant": "壓倒性狂怒"
   },
   "Metadata/Items/Gems/SkillGemOverreachSupport": {
    "en": "Overreach",
@@ -3571,6 +4458,12 @@
    "zh_hans": "招架",
    "zh_hant": "招架"
   },
+  "Metadata/Items/Gems/SkillGemParryArmourBreakSupport": {
+   "en": "Shattering Parry",
+   "grantedEffectId": "SupportParryArmourBreakPlayer",
+   "zh_hans": "碎裂招架",
+   "zh_hant": "碎裂招架"
+  },
   "Metadata/Items/Gems/SkillGemPayloadSupport": {
    "en": "Payload",
    "grantedEffectId": "SupportPayloadPlayer",
@@ -3583,6 +4476,12 @@
    "zh_hans": "完美耐力",
    "zh_hant": "絕對堅毅"
   },
+  "Metadata/Items/Gems/SkillGemPerfectSquall": {
+   "en": "Perfect Squall",
+   "grantedEffectId": "PerfectSquallPlayer",
+   "zh_hans": "完美颮風",
+   "zh_hant": "完美颮風"
+  },
   "Metadata/Items/Gems/SkillGemPerfectStrike": {
    "en": "Perfect Strike",
    "grantedEffectId": "PerfectStrikePlayer",
@@ -3594,6 +4493,12 @@
    "grantedEffectId": "SupportPerfectionPlayer",
    "zh_hans": "完美",
    "zh_hant": "完美"
+  },
+  "Metadata/Items/Gems/SkillGemPerforate": {
+   "en": "Perforate",
+   "grantedEffectId": "PerforatePlayer",
+   "zh_hans": "连环突刺",
+   "zh_hant": "裂地刺穿"
   },
   "Metadata/Items/Gems/SkillGemPermafrostBolts": {
    "en": "Permafrost Bolts",
@@ -3624,6 +4529,12 @@
    "grantedEffectId": "SupportPersistentGroundPlayerTwo",
    "zh_hans": "持久地面 II",
    "zh_hant": "持續地面 II"
+  },
+  "Metadata/Items/Gems/SkillGemPestilentVolley": {
+   "en": "Pestilent Volley",
+   "grantedEffectId": "PestilentVolleyPlayer",
+   "zh_hans": "瘟疫齐射",
+   "zh_hant": "染疫齊射"
   },
   "Metadata/Items/Gems/SkillGemPhantasmalArrowPlayer": {
    "en": "Phantasmal Arrow",
@@ -3664,8 +4575,8 @@
   "Metadata/Items/Gems/SkillGemPinSupport": {
    "en": "Pin",
    "grantedEffectId": "SupportPinPlayer",
-   "zh_hans": "定身 I",
-   "zh_hant": "釘身 I"
+   "zh_hans": "定身",
+   "zh_hant": "釘身"
   },
   "Metadata/Items/Gems/SkillGemPinSupportThree": {
    "en": "Pin III",
@@ -3685,6 +4596,12 @@
    "zh_hans": "力量巅峰",
    "zh_hant": "力量巔峰"
   },
+  "Metadata/Items/Gems/SkillGemPinnedSupport": {
+   "en": "Pinned",
+   "grantedEffectId": "SupportPinnedPlayer",
+   "zh_hans": "定身",
+   "zh_hant": "釘身"
+  },
   "Metadata/Items/Gems/SkillGemPinpointCritical": {
    "en": "Pinpoint Critical",
    "grantedEffectId": "SupportPinpointCriticalPlayer",
@@ -3696,6 +4613,12 @@
    "grantedEffectId": "PlagueBearerPlayer",
    "zh_hans": "瘟疫使者",
    "zh_hant": "病疫之難"
+  },
+  "Metadata/Items/Gems/SkillGemPlannedFuseSupport": {
+   "en": "Planned Fuse",
+   "grantedEffectId": "SupportPlannedFusePlayer",
+   "zh_hans": "预设引信",
+   "zh_hant": "計妥引線"
   },
   "Metadata/Items/Gems/SkillGemPlasmaBlast": {
    "en": "Plasma Blast",
@@ -3709,6 +4632,12 @@
    "zh_hans": "锤打击",
    "zh_hant": "錘之打擊"
   },
+  "Metadata/Items/Gems/SkillGemPlayerDefault1HSword": {
+   "en": "Sword Slash",
+   "grantedEffectId": "Melee1HSwordPlayer",
+   "zh_hans": "剑挥砍",
+   "zh_hant": "劍刃斬"
+  },
   "Metadata/Items/Gems/SkillGemPlayerDefaultBow": {
    "en": "Bow Shot",
    "grantedEffectId": "MeleeBowPlayer",
@@ -3720,6 +4649,12 @@
    "grantedEffectId": "MeleeCrossbowPlayer",
    "zh_hans": "战弩射击",
    "zh_hant": "十字弓射擊"
+  },
+  "Metadata/Items/Gems/SkillGemPlayerDefaultDagger": {
+   "en": "Dagger Stab",
+   "grantedEffectId": "MeleeDaggerPlayer",
+   "zh_hans": "匕首突刺",
+   "zh_hant": "匕首刺擊"
   },
   "Metadata/Items/Gems/SkillGemPlayerDefaultQuarterstaff": {
    "en": "Quarterstaff Strike",
@@ -3769,6 +4704,12 @@
    "zh_hans": "中毒 II",
    "zh_hant": "中毒 II"
   },
+  "Metadata/Items/Gems/SkillGemPoisonTrap": {
+   "en": "Poison Trap",
+   "grantedEffectId": "PoisonTrapThrowPlayer",
+   "zh_hans": "剧毒陷阱",
+   "zh_hant": "劇毒陷阱"
+  },
   "Metadata/Items/Gems/SkillGemPotentExposureSupport": {
    "en": "Potent Exposure",
    "grantedEffectId": "SupportPotentExposurePlayer",
@@ -3787,16 +4728,22 @@
    "zh_hans": "维金供能",
    "zh_hant": "維里西姆強化"
   },
+  "Metadata/Items/Gems/SkillGemPowertread": {
+   "en": "Power Leylines",
+   "grantedEffectId": "PowerLeylinesPlayer",
+   "zh_hans": "注能靈脈",
+   "zh_hant": "注能靈脈"
+  },
   "Metadata/Items/Gems/SkillGemPracticalMagicSupport": {
    "en": "Practical Magic",
    "grantedEffectId": "SupportPracticalMagicPlayer",
-   "zh_hans": "实用魔法I",
-   "zh_hant": "實用魔法 I"
+   "zh_hans": "实用魔法",
+   "zh_hant": "實用魔法"
   },
   "Metadata/Items/Gems/SkillGemPracticalMagicSupportTwo": {
    "en": "Practical Magic II",
    "grantedEffectId": "SupportPracticalMagicPlayerTwo",
-   "zh_hans": "实用魔法II",
+   "zh_hans": "实用魔法 II",
    "zh_hant": "實用魔法 II"
   },
   "Metadata/Items/Gems/SkillGemPracticedComboSupport": {
@@ -3838,44 +4785,44 @@
   "Metadata/Items/Gems/SkillGemProfanitySupport": {
    "en": "Profanity",
    "grantedEffectId": "SupportProfanityPlayer",
-   "zh_hans": "不敬 I",
-   "zh_hant": "褻瀆 I"
+   "zh_hans": "亵渎",
+   "zh_hant": "瀆神"
   },
   "Metadata/Items/Gems/SkillGemProfanitySupportTwo": {
    "en": "Pervasive Profanity",
    "grantedEffectId": "SupportProfanityPlayerTwo",
-   "zh_hans": "不敬 II",
-   "zh_hant": "褻瀆 II"
+   "zh_hans": "弥漫亵渎",
+   "zh_hant": "全境瀆神"
   },
   "Metadata/Items/Gems/SkillGemProjectileAccelerationSupport": {
    "en": "Projectile Acceleration",
    "grantedEffectId": "SupportProjectileAccelerationPlayer",
-   "zh_hans": "投射物加速 I",
-   "zh_hant": "投射物加速 I"
+   "zh_hans": "投射物加速",
+   "zh_hant": "投射物加速"
   },
   "Metadata/Items/Gems/SkillGemProjectileAccelerationSupportThree": {
    "en": "Ballistics",
    "grantedEffectId": "SupportProjectileAccelerationPlayerThree",
-   "zh_hans": "投射物加速 III",
-   "zh_hant": "投射物加速 III"
+   "zh_hans": "弹道学",
+   "zh_hant": "彈道學"
   },
   "Metadata/Items/Gems/SkillGemProjectileAccelerationSupportTwo": {
    "en": "Phasing",
    "grantedEffectId": "SupportProjectileAccelerationPlayerTwo",
-   "zh_hans": "投射物加速 II",
-   "zh_hant": "投射物加速 II"
+   "zh_hans": "迷踪",
+   "zh_hant": "相位"
   },
   "Metadata/Items/Gems/SkillGemProjectileDecelerationSupport": {
    "en": "Heavy Projectiles I",
    "grantedEffectId": "SupportProjectileDecelerationPlayer",
-   "zh_hans": "投射物减速 I",
-   "zh_hant": "投射物減速 I"
+   "zh_hans": "沉重投射物 I",
+   "zh_hant": "沉重投射物 I"
   },
   "Metadata/Items/Gems/SkillGemProjectileDecelerationSupportTwo": {
    "en": "Heavy Projectiles II",
    "grantedEffectId": "SupportProjectileDecelerationPlayerTwo",
-   "zh_hans": "投射物减速 II",
-   "zh_hant": "投射物減速 II"
+   "zh_hans": "沉重投射物 II",
+   "zh_hant": "沉重投射物 II"
   },
   "Metadata/Items/Gems/SkillGemProlongedDurationSupport": {
    "en": "Prolonged Duration I",
@@ -3889,6 +4836,12 @@
    "zh_hans": "持续时间延长 II",
    "zh_hant": "延長持續時間 II"
   },
+  "Metadata/Items/Gems/SkillGemProlongedElectrocutionSupport": {
+   "en": "Prolonged Electrocution",
+   "grantedEffectId": "SupportProlongedElectrocutionPlayer",
+   "zh_hans": "持久触电",
+   "zh_hant": "觸電延長"
+  },
   "Metadata/Items/Gems/SkillGemPrototypeSeventeenSupport": {
    "en": "Prototype Seventeen",
    "grantedEffectId": "SupportPrototypeSeventeenPlayer",
@@ -3899,7 +4852,19 @@
    "en": "Punch Through",
    "grantedEffectId": "SupportPunchThroughPlayer",
    "zh_hans": "击穿",
-   "zh_hant": "透勁拳"
+   "zh_hant": "貫穿打擊"
+  },
+  "Metadata/Items/Gems/SkillGemPuppetMasterSupport": {
+   "en": "Puppet Master I",
+   "grantedEffectId": "SupportPuppetMasterPlayer",
+   "zh_hans": "傀儡大师 I",
+   "zh_hant": "魁儡大師 I"
+  },
+  "Metadata/Items/Gems/SkillGemPuppetMasterTwoSupport": {
+   "en": "Puppet Master II",
+   "grantedEffectId": "SupportPuppetMasterTwoPlayer",
+   "zh_hans": "傀儡大师 II",
+   "zh_hant": "魁儡大師 II"
   },
   "Metadata/Items/Gems/SkillGemPurityOfFire": {
    "en": "Purity of Fire",
@@ -3937,11 +4902,29 @@
    "zh_hans": "迫近追逐 II",
    "zh_hant": "追擊 II"
   },
+  "Metadata/Items/Gems/SkillGemPyromanticPact": {
+   "en": "Pyromantic Pact",
+   "grantedEffectId": "PyromanticPactPlayer",
+   "zh_hans": "纵火之契",
+   "zh_hant": "火占誓約"
+  },
+  "Metadata/Items/Gems/SkillGemQuenchSupport": {
+   "en": "Quench",
+   "grantedEffectId": "SupportQuenchPlayer",
+   "zh_hans": "淬灭",
+   "zh_hant": "淬火"
+  },
   "Metadata/Items/Gems/SkillGemQuillburstSupport": {
    "en": "Quill Burst",
    "grantedEffectId": "SupportQuillburstPlayer",
    "zh_hans": "棘刺爆发",
    "zh_hant": "驟羽爆發"
+  },
+  "Metadata/Items/Gems/SkillGemRadiance": {
+   "en": "Radiance",
+   "grantedEffectId": "RadiancePlayer",
+   "zh_hans": "輝耀",
+   "zh_hant": "輝耀"
   },
   "Metadata/Items/Gems/SkillGemRageSupport": {
    "en": "Rage I",
@@ -3997,6 +4980,18 @@
    "zh_hans": "刀刃之雨",
    "zh_hant": "刀刃之雨"
   },
+  "Metadata/Items/Gems/SkillGemRainOfSteel": {
+   "en": "Rain of Steel",
+   "grantedEffectId": "RainOfSteelPlayer",
+   "zh_hans": "钢铁之雨",
+   "zh_hant": "鋼鐵暴雨"
+  },
+  "Metadata/Items/Gems/SkillGemRaiseHusk": {
+   "en": "Raise Husk",
+   "grantedEffectId": "RaiseHuskPlayer",
+   "zh_hans": "喚醒軀殼",
+   "zh_hant": "喚醒軀殼"
+  },
   "Metadata/Items/Gems/SkillGemRaiseZombie": {
    "en": "Raise Zombie",
    "grantedEffectId": "RaiseZombiePlayer",
@@ -4030,8 +5025,8 @@
   "Metadata/Items/Gems/SkillGemRapidAttacksSupportThree": {
    "en": "Frantic Rapid Attacks",
    "grantedEffectId": "SupportRapidAttacksPlayerThree",
-   "zh_hans": "快速攻击 III",
-   "zh_hant": "疾速攻擊 III"
+   "zh_hans": "狂乱速攻",
+   "zh_hant": "驟雨狂襲"
   },
   "Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo": {
    "en": "Rapid Attacks II",
@@ -4048,8 +5043,8 @@
   "Metadata/Items/Gems/SkillGemRapidCastingSupportThree": {
    "en": "Shifting Rapid Casting",
    "grantedEffectId": "SupportRapidCastingPlayerThree",
-   "zh_hans": "快速施法 III",
-   "zh_hant": "疾速施法 III"
+   "zh_hans": "变幻快速施法",
+   "zh_hant": "變形疾速施法"
   },
   "Metadata/Items/Gems/SkillGemRapidCastingSupportTwo": {
    "en": "Rapid Casting II",
@@ -4093,6 +5088,18 @@
    "zh_hans": "重新武装 II",
    "zh_hant": "重新佈署 II"
   },
+  "Metadata/Items/Gems/SkillGemRedbladeForge": {
+   "en": "Forge of the Molten One",
+   "grantedEffectId": "RedbladeForgePlayer",
+   "zh_hans": "熔主鍛爐",
+   "zh_hant": "熔主鍛爐"
+  },
+  "Metadata/Items/Gems/SkillGemRedirection": {
+   "en": "Redirection",
+   "grantedEffectId": "RedirectionPlayer",
+   "zh_hans": "導轉偏移",
+   "zh_hant": "導轉偏移"
+  },
   "Metadata/Items/Gems/SkillGemRefractionSupport": {
    "en": "Refraction I",
    "grantedEffectId": "SupportRefractionPlayer",
@@ -4102,8 +5109,8 @@
   "Metadata/Items/Gems/SkillGemRefractionSupportThree": {
    "en": "Subjugation",
    "grantedEffectId": "SupportRefractionPlayerThree",
-   "zh_hans": "折射 III",
-   "zh_hant": "折射 III"
+   "zh_hans": "强控",
+   "zh_hant": "征服"
   },
   "Metadata/Items/Gems/SkillGemRefractionSupportTwo": {
    "en": "Refraction II",
@@ -4129,6 +5136,12 @@
    "zh_hans": "增强图腾 II",
    "zh_hant": "強化圖騰 II"
   },
+  "Metadata/Items/Gems/SkillGemReleaseToxins": {
+   "en": "Release Toxins",
+   "grantedEffectId": "ReleaseToxinsPlayer",
+   "zh_hans": "释放毒素",
+   "zh_hant": "毒素釋放"
+  },
   "Metadata/Items/Gems/SkillGemRelentlessRageSupport": {
    "en": "Relentless Rage",
    "grantedEffectId": "SupportRelentlessRagePlayer",
@@ -4138,20 +5151,20 @@
   "Metadata/Items/Gems/SkillGemRemnantPotencySupport": {
    "en": "Remnant Potency",
    "grantedEffectId": "SupportInterludePlayer",
-   "zh_hans": "残片效能 I",
-   "zh_hant": "痕跡強度 I"
+   "zh_hans": "残片效能",
+   "zh_hant": "痕跡強度"
   },
   "Metadata/Items/Gems/SkillGemRemnantPotencySupportThree": {
    "en": "Remnant Potency III",
    "grantedEffectId": "SupportInterludePlayerThree",
    "zh_hans": "残片效能 III",
-   "zh_hant": "痕跡強度 III"
+   "zh_hant": "痕跡強度 II"
   },
   "Metadata/Items/Gems/SkillGemRemnantPotencySupportTwo": {
    "en": "Remnant Resonance",
    "grantedEffectId": "SupportInterludePlayerTwo",
-   "zh_hans": "残片效能 II",
-   "zh_hant": "痕跡強度 II"
+   "zh_hans": "残片共鸣",
+   "zh_hant": "痕跡迴響"
   },
   "Metadata/Items/Gems/SkillGemRemnantsOfKalguur": {
    "en": "Remnants of Kalguur",
@@ -4165,11 +5178,35 @@
    "zh_hans": "撕裂巅峰",
    "zh_hant": "撕裂頂點"
   },
+  "Metadata/Items/Gems/SkillGemRendingDash": {
+   "en": "Rending Dash",
+   "grantedEffectId": "RendingDashPlayer",
+   "zh_hans": "撕裂冲刺",
+   "zh_hant": "風切突刺"
+  },
+  "Metadata/Items/Gems/SkillGemReprieveSupport": {
+   "en": "Reprieve",
+   "grantedEffectId": "SupportReprievePlayer",
+   "zh_hans": "援护",
+   "zh_hant": "緩行"
+  },
   "Metadata/Items/Gems/SkillGemRepulsion": {
    "en": "Repulsion",
    "grantedEffectId": "CurseOfRepulsionPlayer",
    "zh_hans": "斥退",
    "zh_hant": "排斥"
+  },
+  "Metadata/Items/Gems/SkillGemResilientShadesSupport": {
+   "en": "Resilient Shades I",
+   "grantedEffectId": "SupportResilientShadesPlayer",
+   "zh_hans": "坚韧幽影 I",
+   "zh_hant": "頑強幽影 I"
+  },
+  "Metadata/Items/Gems/SkillGemResilientShadesSupportTwo": {
+   "en": "Resilient Shades II",
+   "grantedEffectId": "SupportResilientShadesPlayerTwo",
+   "zh_hans": "坚韧幽影 II",
+   "zh_hant": "頑強幽影 II"
   },
   "Metadata/Items/Gems/SkillGemResonatingShield": {
    "en": "Resonating Shield",
@@ -4300,7 +5337,7 @@
   "Metadata/Items/Gems/SkillGemRuptureSupport": {
    "en": "Compound Fracture",
    "grantedEffectId": "SupportRupturePlayer",
-   "zh_hans": "残破",
+   "zh_hans": "破裂之境",
    "zh_hant": "殘破"
   },
   "Metadata/Items/Gems/SkillGemRustedSpikesSupport": {
@@ -4345,6 +5382,30 @@
    "zh_hans": "齐射",
    "zh_hant": "齊射"
   },
+  "Metadata/Items/Gems/SkillGemSandCoatedSupport": {
+   "en": "Sand and Death",
+   "grantedEffectId": "SupportSandCoatedPlayer",
+   "zh_hans": "黄沙与死亡",
+   "zh_hant": "沙與死"
+  },
+  "Metadata/Items/Gems/SkillGemSandScour": {
+   "en": "Sand Scour",
+   "grantedEffectId": "ChannelledSandScourPlayer",
+   "zh_hans": "沙暴斩",
+   "zh_hant": "沙塵斬"
+  },
+  "Metadata/Items/Gems/SkillGemSandblast": {
+   "en": "Sandblast",
+   "grantedEffectId": "SandblastPlayer",
+   "zh_hans": "流沙冲击",
+   "zh_hant": "沙暴衝擊"
+  },
+  "Metadata/Items/Gems/SkillGemSandstormSupport": {
+   "en": "Sandstorm",
+   "grantedEffectId": "SupportSandstormPlayer",
+   "zh_hans": "沙暴",
+   "zh_hant": "沙塵暴"
+  },
   "Metadata/Items/Gems/SkillGemSanguineRevelry": {
    "en": "Sanguine Revelry",
    "grantedEffectId": "SanguineRevelryPlayer",
@@ -4369,6 +5430,12 @@
    "zh_hans": "涤罪之火",
    "zh_hant": "淨化烈焰"
   },
+  "Metadata/Items/Gems/SkillGemScrapCollector": {
+   "en": "Scrap Collector",
+   "grantedEffectId": "ScrapCollectorPlayer",
+   "zh_hans": "废料回收",
+   "zh_hant": "碎屑回收"
+  },
   "Metadata/Items/Gems/SkillGemSecondWindSupport": {
    "en": "Second Wind I",
    "grantedEffectId": "SupportSecondWindPlayer",
@@ -4386,6 +5453,12 @@
    "grantedEffectId": "SupportSecondWindPlayerTwo",
    "zh_hans": "助力之风 II",
    "zh_hant": "恢復 II"
+  },
+  "Metadata/Items/Gems/SkillGemSeethingMetal": {
+   "en": "Seething Metal",
+   "grantedEffectId": "SeethingMetalReservationPlayer",
+   "zh_hans": "沸腾金属",
+   "zh_hant": "狂躁金屬"
   },
   "Metadata/Items/Gems/SkillGemSeismicCry": {
    "en": "Seismic Cry",
@@ -4405,11 +5478,71 @@
    "zh_hans": "炽天使之心",
    "zh_hant": "神使之心"
   },
+  "Metadata/Items/Gems/SkillGemSerpentBearer": {
+   "en": "Serpent Bearer",
+   "grantedEffectId": "SerpentBearerPlayer",
+   "zh_hans": "懷蛇之難",
+   "zh_hant": "懷蛇之難"
+  },
+  "Metadata/Items/Gems/SkillGemSevirasHungerSupport": {
+   "en": "Silas' Hunger",
+   "grantedEffectId": "SupportSevirasHungerPlayer",
+   "zh_hans": "希拉斯的饥渴",
+   "zh_hant": "賽拉斯的饑渴"
+  },
+  "Metadata/Items/Gems/SkillGemSevirasMaliceSupport": {
+   "en": "Sevira's Malice",
+   "grantedEffectId": "SupportSevirasMalicePlayer",
+   "zh_hans": "塞维拉的恶意",
+   "zh_hant": "瑟薇拉的怨恨"
+  },
+  "Metadata/Items/Gems/SkillGemSevirasWrathSupport": {
+   "en": "Greatwolf's Bane",
+   "grantedEffectId": "SupportSevirasWrathPlayer",
+   "zh_hans": "巨狼克星",
+   "zh_hant": "巨狼之災"
+  },
+  "Metadata/Items/Gems/SkillGemShadowAssault": {
+   "en": "Shadow Assault",
+   "grantedEffectId": "ShadowAssaultPlayer",
+   "zh_hans": "暗影突袭",
+   "zh_hant": "潛影突襲"
+  },
+  "Metadata/Items/Gems/SkillGemShadowExtraction": {
+   "en": "Shadow Extraction",
+   "grantedEffectId": "ShadowExtractionPlayer",
+   "zh_hans": "暗影萃取",
+   "zh_hant": "潛影撤離"
+  },
+  "Metadata/Items/Gems/SkillGemShadowIllusion": {
+   "en": "Shadow Illusion",
+   "grantedEffectId": "ShadowIllusionPlayer",
+   "zh_hans": "暗影幻象",
+   "zh_hant": "暗影幻象"
+  },
+  "Metadata/Items/Gems/SkillGemShadowstepReservation": {
+   "en": "Shadowstep",
+   "grantedEffectId": "ShadowstepPlayer",
+   "zh_hans": "潛影步伐",
+   "zh_hant": "潛影步伐"
+  },
+  "Metadata/Items/Gems/SkillGemShardOfWinter": {
+   "en": "Shard of Winter",
+   "grantedEffectId": "ShardOfWinterPlayer",
+   "zh_hans": "凛冬碎片",
+   "zh_hant": "凜冬裂片"
+  },
   "Metadata/Items/Gems/SkillGemShardScavenger": {
    "en": "Shard Scavenger",
    "grantedEffectId": "ShardScavengerPlayer",
    "zh_hans": "碎片回收",
    "zh_hant": "碎片清除者"
+  },
+  "Metadata/Items/Gems/SkillGemSharpenedBladesSupport": {
+   "en": "Sharpened Blades",
+   "grantedEffectId": "SupportSharpenedBladesPlayer",
+   "zh_hans": "锐化之刃",
+   "zh_hant": "利刃打磨"
   },
   "Metadata/Items/Gems/SkillGemShatteringPalm": {
    "en": "Shattering Palm",
@@ -4427,7 +5560,7 @@
    "en": "Raise Shield",
    "grantedEffectId": "ShieldBlockPlayer",
    "zh_hans": "架盾",
-   "zh_hant": "展開護盾"
+   "zh_hant": "舉盾"
   },
   "Metadata/Items/Gems/SkillGemShieldCharge": {
    "en": "Shield Charge",
@@ -4435,17 +5568,29 @@
    "zh_hans": "重盾冲锋",
    "zh_hant": "重盾衝鋒"
   },
+  "Metadata/Items/Gems/SkillGemShieldThrowParryDash": {
+   "en": "Shield Throw",
+   "grantedEffectId": "ShieldThrowPlayer",
+   "zh_hans": "盾牌投擲",
+   "zh_hant": "盾牌投擲"
+  },
   "Metadata/Items/Gems/SkillGemShieldWall": {
    "en": "Shield Wall",
    "grantedEffectId": "ShieldWallPlayer",
    "zh_hans": "盾墙",
    "zh_hant": "盾牆"
   },
+  "Metadata/Items/Gems/SkillGemShockAndAwe": {
+   "en": "Shock and Awe",
+   "grantedEffectId": "ShockAndAwePlayer",
+   "zh_hans": "雷霆震慑",
+   "zh_hant": "雷霆震懾"
+  },
   "Metadata/Items/Gems/SkillGemShockConductionSupport": {
    "en": "Shock Conduction I",
    "grantedEffectId": "SupportShockConductionPlayer",
-   "zh_hans": "感电传导",
-   "zh_hant": "感電傳導"
+   "zh_hans": "感电传导 I",
+   "zh_hant": "感電傳導 I"
   },
   "Metadata/Items/Gems/SkillGemShockConductionSupportTwo": {
    "en": "Shock Conduction II",
@@ -4468,8 +5613,8 @@
   "Metadata/Items/Gems/SkillGemShockburstShards": {
    "en": "Shockburst Shards",
    "grantedEffectId": "ShockburstShardsAmmoPlayer",
-   "zh_hans": "电光散射",
-   "zh_hant": "電能碎片"
+   "zh_hans": "震爆弹片",
+   "zh_hant": "震爆碎片"
   },
   "Metadata/Items/Gems/SkillGemShockchainArrow": {
    "en": "Shockchain Arrow",
@@ -4507,6 +5652,18 @@
    "zh_hans": "短暂引信 II",
    "zh_hant": "易怒 II"
   },
+  "Metadata/Items/Gems/SkillGemShrapnelTrap": {
+   "en": "Shrapnel Trap",
+   "grantedEffectId": "ShrapnelTrapThrowPlayer",
+   "zh_hans": "破片陷阱",
+   "zh_hant": "破片陷阱"
+  },
+  "Metadata/Items/Gems/SkillGemShroud": {
+   "en": "Shroud",
+   "grantedEffectId": "ShroudPlayer",
+   "zh_hans": "幽影",
+   "zh_hant": "暗影斗篷"
+  },
   "Metadata/Items/Gems/SkillGemSiegeBallista": {
    "en": "Siege Ballista",
    "grantedEffectId": "SiegeBallistaPlayer",
@@ -4518,6 +5675,12 @@
    "grantedEffectId": "SiegeCascadeAmmoPlayer",
    "zh_hans": "摧城倾泻",
    "zh_hant": "圍城爆發"
+  },
+  "Metadata/Items/Gems/SkillGemSiegeOfSands": {
+   "en": "Siege of Sands",
+   "grantedEffectId": "SiegeOfSandsPlayer",
+   "zh_hans": "群沙狂襲",
+   "zh_hant": "群沙狂襲"
   },
   "Metadata/Items/Gems/SkillGemSigilOfLife": {
    "en": "Rite of Restoration",
@@ -4542,6 +5705,18 @@
    "grantedEffectId": "SiphoningStrikePlayer",
    "zh_hans": "汲能击",
    "zh_hant": "虹吸打擊"
+  },
+  "Metadata/Items/Gems/SkillGemSirensScales": {
+   "en": "Siren's Scales",
+   "grantedEffectId": "SirensScalesPlayer",
+   "zh_hans": "海妖之鱗",
+   "zh_hant": "海妖之鱗"
+  },
+  "Metadata/Items/Gems/SkillGemSittingDuckSupport": {
+   "en": "Sitting Duck",
+   "grantedEffectId": "SupportSittingDuckPlayer",
+   "zh_hans": "活靶子",
+   "zh_hant": "活靶"
   },
   "Metadata/Items/Gems/SkillGemSkeletalArsonist": {
    "en": "Skeletal Arsonist",
@@ -4591,6 +5766,18 @@
    "zh_hans": "魔侍武士",
    "zh_hant": "骷髏戰士"
   },
+  "Metadata/Items/Gems/SkillGemSkewer": {
+   "en": "Skewer",
+   "grantedEffectId": "SkewerPlayer",
+   "zh_hans": "穿膛",
+   "zh_hant": "無情刺穿"
+  },
+  "Metadata/Items/Gems/SkillGemSkitterbotsSupport": {
+   "en": "Skitterbots",
+   "grantedEffectId": "SupportSkitterbotsPlayer",
+   "zh_hans": "探测机兽",
+   "zh_hant": "探測機獸"
+  },
   "Metadata/Items/Gems/SkillGemSkitteringStoneSupport": {
    "en": "Skittering Stone I",
    "grantedEffectId": "SupportSkitteringStonePlayer",
@@ -4615,11 +5802,23 @@
    "zh_hans": "破釜一击",
    "zh_hant": "震波猛擊"
   },
+  "Metadata/Items/Gems/SkillGemSlicingWinds": {
+   "en": "Slicing Winds",
+   "grantedEffectId": "SlicingWindsPlayer",
+   "zh_hans": "凌迟之风",
+   "zh_hant": "風切居合"
+  },
   "Metadata/Items/Gems/SkillGemSlowPotencySupport": {
    "en": "Slow Potency",
    "grantedEffectId": "SupportSlowPotencyPlayer",
    "zh_hans": "减速效能",
    "zh_hant": "緩速強度"
+  },
+  "Metadata/Items/Gems/SkillGemSmashToSmithereens": {
+   "en": "Smash to Smithereens",
+   "grantedEffectId": "SmashToSmithereensPlayer",
+   "zh_hans": "轟碎重擊",
+   "zh_hant": "轟碎重擊"
   },
   "Metadata/Items/Gems/SkillGemSnap": {
    "en": "Snap",
@@ -4645,11 +5844,23 @@
    "zh_hans": "日曜球",
    "zh_hant": "日耀球"
   },
+  "Metadata/Items/Gems/SkillGemSoleraisSpiteSupport": {
+   "en": "Solerai's Spite",
+   "grantedEffectId": "SupportSoleraisSpitePlayer",
+   "zh_hans": "索瑞的怨怒",
+   "zh_hant": "索拉萊的憎恨"
+  },
   "Metadata/Items/Gems/SkillGemSorceryWard": {
    "en": "Sorcery Ward",
    "grantedEffectId": "SorceryWardPlayer",
    "zh_hans": "元素结界",
    "zh_hant": "巫術護盾"
+  },
+  "Metadata/Items/Gems/SkillGemSoulExtraction": {
+   "en": "Soul Extraction",
+   "grantedEffectId": "SoulExtractionPlayer",
+   "zh_hans": "灵魂萃取",
+   "zh_hant": "靈魂抽取"
   },
   "Metadata/Items/Gems/SkillGemSoulOffering": {
    "en": "Soul Offering",
@@ -4686,6 +5897,18 @@
    "grantedEffectId": "SpearfieldPlayer",
    "zh_hans": "枪林矛阵",
    "zh_hant": "長矛之錐"
+  },
+  "Metadata/Items/Gems/SkillGemSpectralStaggershotSupport": {
+   "en": "Spectral Staggershot",
+   "grantedEffectId": "SupportSpectralStaggershotPlayer",
+   "zh_hans": "幻灵搓射",
+   "zh_hant": "靈體錯射"
+  },
+  "Metadata/Items/Gems/SkillGemSpectralTwinshotSupport": {
+   "en": "Spectral Twinshot",
+   "grantedEffectId": "SupportSpectralTwinshotPlayer",
+   "zh_hans": "幻灵双射",
+   "zh_hant": "靈體雙射"
   },
   "Metadata/Items/Gems/SkillGemSpectralVolleySupport": {
    "en": "Spectral Volley",
@@ -4729,6 +5952,18 @@
    "zh_hans": "灵魂容器",
    "zh_hant": "靈魂容器"
   },
+  "Metadata/Items/Gems/SkillGemSpiritsOfSolerai": {
+   "en": "Spirits of Solerai",
+   "grantedEffectId": "SpiritsOfSoleraiPlayer",
+   "zh_hans": "索瑞之灵",
+   "zh_hant": "索拉萊之魂"
+  },
+  "Metadata/Items/Gems/SkillGemSplinteringIceSupport": {
+   "en": "Splintering Ice",
+   "grantedEffectId": "SupportSplinteringIcePlayer",
+   "zh_hans": "碎裂寒冰",
+   "zh_hant": "散碎冰晶"
+  },
   "Metadata/Items/Gems/SkillGemSplinteringTotemSupport": {
    "en": "Splinter Totem I",
    "grantedEffectId": "SupportSplinteringTotemPlayer",
@@ -4740,6 +5975,12 @@
    "grantedEffectId": "SupportSplinteringTotemPlayerTwo",
    "zh_hans": "碎片图腾 II",
    "zh_hant": "殘片圖騰 II"
+  },
+  "Metadata/Items/Gems/SkillGemSquireCompanion": {
+   "en": "Summon Squire",
+   "grantedEffectId": "SquireCompanionPlayer",
+   "zh_hans": "召唤侍从",
+   "zh_hant": "召喚侍從"
   },
   "Metadata/Items/Gems/SkillGemStaffConsecrate": {
    "en": "Consecrate",
@@ -4801,6 +6042,12 @@
    "zh_hans": "震撼大地",
    "zh_hant": "重踏地面"
   },
+  "Metadata/Items/Gems/SkillGemStoneWard": {
+   "en": "Stone Ward",
+   "grantedEffectId": "StoneWardPlayer",
+   "zh_hans": "堅石守護",
+   "zh_hant": "堅石守護"
+  },
   "Metadata/Items/Gems/SkillGemStormLance": {
    "en": "Storm Lance",
    "grantedEffectId": "StormLancePlayer",
@@ -4858,14 +6105,20 @@
   "Metadata/Items/Gems/SkillGemStunSupportThree": {
    "en": "Relentless Stun",
    "grantedEffectId": "SupportStunPlayerThree",
-   "zh_hans": "晕眩 III",
-   "zh_hant": "暈眩 III"
+   "zh_hans": "无休晕眩",
+   "zh_hant": "無情暈眩"
   },
   "Metadata/Items/Gems/SkillGemStunSupportTwo": {
    "en": "Stun II",
    "grantedEffectId": "SupportStunPlayerTwo",
    "zh_hans": "晕眩 II",
    "zh_hant": "暈眩 II"
+  },
+  "Metadata/Items/Gems/SkillGemStunforgedSupport": {
+   "en": "Stunforged",
+   "grantedEffectId": "SupportStunforgedPlayer",
+   "zh_hans": "晕眩锤锻",
+   "zh_hant": "暈眩斷造"
   },
   "Metadata/Items/Gems/SkillGemStyrnsFerocitySupport": {
    "en": "Styrn's Ferocity",
@@ -4878,6 +6131,12 @@
    "grantedEffectId": "SupportStyrnsMountain",
    "zh_hans": "斯泰恩的山岳",
    "zh_hant": "斯塔恩的山巔"
+  },
+  "Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu": {
+   "en": "Spirit of Ngamahu",
+   "grantedEffectId": "SummonSpiritOfNgamahuPlayer",
+   "zh_hans": "拿馬乎之魂",
+   "zh_hant": "拿馬乎之魂"
   },
   "Metadata/Items/Gems/SkillGemSunder": {
    "en": "Sunder",
@@ -4912,14 +6171,20 @@
   "Metadata/Items/Gems/SkillGemSwiftAfflictionSupportThree": {
    "en": "Acute Affliction",
    "grantedEffectId": "SupportSwiftAfflictionPlayerThree",
-   "zh_hans": "极速腐化 III",
-   "zh_hant": "極速苦痛 III"
+   "zh_hans": "剧烈腐化",
+   "zh_hant": "迅疾苦痛"
   },
   "Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo": {
    "en": "Swift Affliction II",
    "grantedEffectId": "SupportSwiftAfflictionPlayerTwo",
    "zh_hans": "极速腐化 II",
    "zh_hant": "極速苦痛 II"
+  },
+  "Metadata/Items/Gems/SkillGemSwordEviscerate": {
+   "en": "Eviscerate",
+   "grantedEffectId": "EvisceratePlayer",
+   "zh_hans": "剔骨",
+   "zh_hant": "剔骨"
   },
   "Metadata/Items/Gems/SkillGemSyzygySupport": {
    "en": "Syzygy",
@@ -4945,6 +6210,12 @@
    "zh_hans": "唐玛祖的香炉",
    "zh_hant": "湯馬祖的提爐"
   },
+  "Metadata/Items/Gems/SkillGemTasaliosCharge": {
+   "en": "Tasalio's Charge",
+   "grantedEffectId": "TasaliosChargePlayer",
+   "zh_hans": "塔薩里奧的衝鋒",
+   "zh_hant": "塔薩里奧的衝鋒"
+  },
   "Metadata/Items/Gems/SkillGemTasaliosRhythmSupport": {
    "en": "Tasalio's Rhythm",
    "grantedEffectId": "SupportTasaliosRhythmPlayer",
@@ -4956,6 +6227,12 @@
    "grantedEffectId": "SupportTearPlayer",
    "zh_hans": "撕扯",
    "zh_hant": "撕裂"
+  },
+  "Metadata/Items/Gems/SkillGemTearThroughReality": {
+   "en": "Tear Through Reality",
+   "grantedEffectId": "TearThroughRealityPlayer",
+   "zh_hans": "撕裂現實",
+   "zh_hant": "撕裂現實"
   },
   "Metadata/Items/Gems/SkillGemTecrodsRevengeSupport": {
    "en": "Tecrod's Revenge",
@@ -5038,14 +6315,20 @@
   "Metadata/Items/Gems/SkillGemThrillOfTheKillSupport": {
    "en": "Thrill of the Kill I",
    "grantedEffectId": "SupportThrillOfTheKillPlayer",
-   "zh_hans": "杀戮快感",
-   "zh_hant": "殺戮渴望"
+   "zh_hans": "杀戮快感 I",
+   "zh_hant": "殺戮渴望 I"
   },
   "Metadata/Items/Gems/SkillGemThrillOfTheKillSupportTwo": {
    "en": "Thrill of the Kill II",
    "grantedEffectId": "SupportThrillOfTheKillPlayerTwo",
    "zh_hans": "杀戮快感II",
    "zh_hant": "殺戮渴望II"
+  },
+  "Metadata/Items/Gems/SkillGemThunderousImpact": {
+   "en": "Thunderous Impact",
+   "grantedEffectId": "TriggeredThunderousImpactPlayer",
+   "zh_hans": "雷霆衝擊",
+   "zh_hant": "雷霆衝擊"
   },
   "Metadata/Items/Gems/SkillGemThunderousLeap": {
    "en": "Thunderous Leap",
@@ -5119,11 +6402,29 @@
    "zh_hans": "铁蒺藜之路",
    "zh_hant": "蒺藜之徑"
   },
+  "Metadata/Items/Gems/SkillGemTransience": {
+   "en": "Transience",
+   "grantedEffectId": "TransiencePlayer",
+   "zh_hans": "刹那",
+   "zh_hant": "瞬息"
+  },
+  "Metadata/Items/Gems/SkillGemTrapConduit": {
+   "en": "Conduit",
+   "grantedEffectId": "TrapConduitBeamPlayer",
+   "zh_hans": "能量连接",
+   "zh_hant": "導雷"
+  },
   "Metadata/Items/Gems/SkillGemTrickstersShardSupport": {
    "en": "Trickster's Shard",
    "grantedEffectId": "SupportTrickstersShardPlayer",
    "zh_hans": "欺诈者碎片",
    "zh_hant": "欺詐者的碎片"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal": {
+   "en": "Bloodmoon Crystals",
+   "grantedEffectId": "TriggeredBloodMoonCrystalPlayer",
+   "zh_hans": "血月結晶",
+   "zh_hant": "血月結晶"
   },
   "Metadata/Items/Gems/SkillGemTrinity": {
    "en": "Trinity",
@@ -5224,14 +6525,14 @@
   "Metadata/Items/Gems/SkillGemUpheavalSupport": {
    "en": "Upheaval",
    "grantedEffectId": "SupportUpheavalPlayer",
-   "zh_hans": "剧变 I",
-   "zh_hant": "動亂 I"
+   "zh_hans": "剧变",
+   "zh_hant": "動盪"
   },
   "Metadata/Items/Gems/SkillGemUpheavalSupportTwo": {
    "en": "Seismic Upheaval",
    "grantedEffectId": "SupportUpheavalPlayerTwo",
-   "zh_hans": "剧变 II",
-   "zh_hant": "動亂 II"
+   "zh_hans": "震地剧变",
+   "zh_hant": "地層動盪"
   },
   "Metadata/Items/Gems/SkillGemUpwellingSupport": {
    "en": "Upwelling I",
@@ -5243,7 +6544,7 @@
    "en": "Upwelling II",
    "grantedEffectId": "SupportUpwellingPlayerTwo",
    "zh_hans": "升流 II",
-   "zh_hant": "湧升流 I"
+   "zh_hant": "湧升流 II"
   },
   "Metadata/Items/Gems/SkillGemUrgentTotemsSupport": {
    "en": "Urgent Totems I",
@@ -5280,6 +6581,12 @@
    "grantedEffectId": "ValakosChargePlayer",
    "zh_hans": "瓦拉克怒冲",
    "zh_hant": "瓦拉庫的衝鋒"
+  },
+  "Metadata/Items/Gems/SkillGemVampirismSupport": {
+   "en": "Vampirism",
+   "grantedEffectId": "SupportVampirismPlayer",
+   "zh_hans": "吸血主义",
+   "zh_hant": "吸血主義"
   },
   "Metadata/Items/Gems/SkillGemVanguardSupport": {
    "en": "Vanguard I",
@@ -5329,6 +6636,24 @@
    "zh_hans": "藤缠箭",
    "zh_hant": "藤蔓箭矢"
   },
+  "Metadata/Items/Gems/SkillGemViperStrike": {
+   "en": "Viper Strike",
+   "grantedEffectId": "ViperStrikePlayer",
+   "zh_hans": "蝮蛇打击",
+   "zh_hant": "毒蛇打擊"
+  },
+  "Metadata/Items/Gems/SkillGemVipersBite": {
+   "en": "Viper's Bite",
+   "grantedEffectId": "VipersBitePlayer",
+   "zh_hans": "毒蛇之咬",
+   "zh_hant": "毒蛇噬咬"
+  },
+  "Metadata/Items/Gems/SkillGemViridisLeadSupport": {
+   "en": "Viridi's Lead",
+   "grantedEffectId": "SupportViridisLeadPlayer",
+   "zh_hans": "翠绿之引",
+   "zh_hant": "維里迪的指引"
+  },
   "Metadata/Items/Gems/SkillGemVitalitySupport": {
    "en": "Vitality I",
    "grantedEffectId": "SupportVitalityPlayer",
@@ -5351,13 +6676,19 @@
    "en": "Void Illusion",
    "grantedEffectId": "VoidIllusionPlayer",
    "zh_hans": "虚空幻影",
-   "zh_hant": "虛空幻影"
+   "zh_hant": "虛空幻象"
   },
   "Metadata/Items/Gems/SkillGemVolatileDead": {
    "en": "Volatile Dead",
    "grantedEffectId": "VolatileDeadPlayer",
    "zh_hans": "灵体火球",
    "zh_hant": "致命之息"
+  },
+  "Metadata/Items/Gems/SkillGemVolatileShadesSupport": {
+   "en": "Volatile Shades",
+   "grantedEffectId": "SupportVolatileShadesPlayer",
+   "zh_hans": "无常幽影",
+   "zh_hant": "幽影爆炸"
   },
   "Metadata/Items/Gems/SkillGemVolatilitySupport": {
    "en": "Volatility",
@@ -5461,17 +6792,47 @@
    "zh_hans": "温热血脉",
    "zh_hant": "滿腔熱血"
   },
+  "Metadata/Items/Gems/SkillGemWarmth": {
+   "en": "Warmth",
+   "grantedEffectId": "WarmthPlayer",
+   "zh_hans": "溫暖",
+   "zh_hant": "溫暖"
+  },
+  "Metadata/Items/Gems/SkillGemWastingHexSupport": {
+   "en": "Wasting Hex",
+   "grantedEffectId": "SupportWastingHexPlayer",
+   "zh_hans": "衰败魔蛊",
+   "zh_hant": "敗亡咒術"
+  },
   "Metadata/Items/Gems/SkillGemWaveOfFrost": {
    "en": "Wave of Frost",
    "grantedEffectId": "WaveOfFrostPlayer",
    "zh_hans": "寒霜浪涌",
    "zh_hant": "寒冰波"
   },
+  "Metadata/Items/Gems/SkillGemWeaverTrap": {
+   "en": "Weaver's Trap",
+   "grantedEffectId": "WeaverTrapThrowPlayer",
+   "zh_hans": "织网者陷阱",
+   "zh_hant": "編織者陷阱"
+  },
+  "Metadata/Items/Gems/SkillGemWerewolfPack": {
+   "en": "Werewolf Pack",
+   "grantedEffectId": "WerewolfPackPlayer",
+   "zh_hans": "狼人群",
+   "zh_hant": "狼人群"
+  },
   "Metadata/Items/Gems/SkillGemWhirlingAssault": {
    "en": "Whirling Assault",
    "grantedEffectId": "WhirlingAssaultPlayer",
    "zh_hans": "旋风击",
    "zh_hant": "迴旋擊"
+  },
+  "Metadata/Items/Gems/SkillGemWhirlingBlades": {
+   "en": "Whirling Blades",
+   "grantedEffectId": "WhirlingBladesPlayer",
+   "zh_hans": "回旋之刃",
+   "zh_hant": "迴旋之刃"
   },
   "Metadata/Items/Gems/SkillGemWhirlingSlash": {
    "en": "Whirling Slash",
@@ -5484,6 +6845,18 @@
    "grantedEffectId": "WhirlwindLancePlayer",
    "zh_hans": "旋风投枪",
    "zh_hant": "旋風之槍"
+  },
+  "Metadata/Items/Gems/SkillGemWhispersOfTheDamned": {
+   "en": "Whispers of the Damned",
+   "grantedEffectId": "WhispersOfTheDamnedPlayer",
+   "zh_hans": "亡者低语",
+   "zh_hant": "詛亡低語"
+  },
+  "Metadata/Items/Gems/SkillGemWideStanceSupport": {
+   "en": "Cleaving Stance",
+   "grantedEffectId": "SupportWideStancePlayer",
+   "zh_hans": "劈砍姿态",
+   "zh_hant": "斬切姿態"
   },
   "Metadata/Items/Gems/SkillGemWildProtector": {
    "en": "Wild Protector",
@@ -5514,6 +6887,12 @@
    "grantedEffectId": "SupportWildshardsPlayerTwo",
    "zh_hans": "狂野碎片 II",
    "zh_hant": "野性碎片 II"
+  },
+  "Metadata/Items/Gems/SkillGemWindBladesSupport": {
+   "en": "Wind Blades",
+   "grantedEffectId": "SupportWindBladesPlayer",
+   "zh_hans": "疾风刃",
+   "zh_hant": "疾風刀刃"
   },
   "Metadata/Items/Gems/SkillGemWindBlast": {
    "en": "Wind Blast",
@@ -5604,6 +6983,12 @@
    "grantedEffectId": "WolfShredPlayer",
    "zh_hans": "狼爪撕裂",
    "zh_hant": "裂碎"
+  },
+  "Metadata/Items/Gems/SkillGemWorldcutter": {
+   "en": "Worldcutter",
+   "grantedEffectId": "WorldcutterPlayer",
+   "zh_hans": "裂界斩",
+   "zh_hant": "滅世天切"
   },
   "Metadata/Items/Gems/SkillGemWyvernDevour": {
    "en": "Devour",
@@ -5707,6 +7092,11 @@
    "zh_hans": "先祖战士图腾",
    "zh_hant": "先祖戰士圖騰"
   },
+  "AnchorDropPlayer": {
+   "en": "Anchor Drop",
+   "zh_hans": "錨落",
+   "zh_hant": "錨落"
+  },
   "AncientGiftsPlayer": {
    "en": "Wildwood's Gifts",
    "zh_hans": "荒林之赐",
@@ -5732,6 +7122,11 @@
    "zh_hans": "电弧",
    "zh_hant": "電弧"
   },
+  "ArcaneParryPlayer": {
+   "en": "Arcane Parry",
+   "zh_hans": "奥术招架",
+   "zh_hant": "祕法招架"
+  },
   "ArchmagePlayer": {
    "en": "Archmage",
    "zh_hans": "大法师",
@@ -5747,6 +7142,16 @@
    "zh_hans": "极地装甲",
    "zh_hant": "極地裝甲"
   },
+  "ArcticCyclonePlayer": {
+   "en": "Arctic Cyclone",
+   "zh_hans": "極地冰旋",
+   "zh_hant": "極地冰旋"
+  },
+  "ArcticTombPlayer": {
+   "en": "Arctic Tomb",
+   "zh_hans": "極寒墓守",
+   "zh_hant": "極寒墓守"
+  },
   "ArmourBreakerPlayer": {
    "en": "Armour Breaker",
    "zh_hans": "摧甲重击",
@@ -5761,6 +7166,11 @@
    "en": "Artillery Ballista",
    "zh_hans": "火力弩炮",
    "zh_hant": "火砲砲塔"
+  },
+  "AssassinsMarkPlayer": {
+   "en": "Assassin's Mark",
+   "zh_hans": "暗影印记",
+   "zh_hant": "刺客印記"
   },
   "AttritionPlayer": {
    "en": "Attrition",
@@ -5787,6 +7197,16 @@
    "zh_hans": "弹幕",
    "zh_hant": "彈幕"
   },
+  "BastionOfLightPlayer": {
+   "en": "Bastion of Light",
+   "zh_hans": "光輝壁壘",
+   "zh_hant": "光輝壁壘"
+  },
+  "BatwingBrumePlayer": {
+   "en": "Batwing Brume",
+   "zh_hans": "蝠翼薄霧",
+   "zh_hant": "蝠翼薄霧"
+  },
   "BearFuryOfTheMountainPlayer": {
    "en": "Fury of the Mountain",
    "zh_hans": "山岳之怒",
@@ -5801,6 +7221,11 @@
    "en": "Rampage",
    "zh_hans": "横冲直撞",
    "zh_hant": "暴怒"
+  },
+  "BeetleSwarmPlayer": {
+   "en": "Beetle Swarm",
+   "zh_hans": "甲蟲潮群",
+   "zh_hant": "甲蟲潮群"
   },
   "BerserkPlayer": {
    "en": "Berserk",
@@ -5817,20 +7242,60 @@
    "zh_hans": "黑火药闪击",
    "zh_hant": "火藥疾行"
   },
+  "BladeConduitPlayer": {
+   "en": "Blade Conduit",
+   "zh_hans": "轰雷之剑",
+   "zh_hant": "雷刃聚導"
+  },
+  "BladeOfNightPlayer": {
+   "en": "Blade of Night",
+   "zh_hans": "暗夜之刃",
+   "zh_hant": "夜刃"
+  },
+  "BladePlungePlayer": {
+   "en": "Blade Plunge",
+   "zh_hans": "刃爆",
+   "zh_hant": "裂地刃落"
+  },
+  "BladeVortexPlayer": {
+   "en": "Blade Vortex",
+   "zh_hans": "飞刃风暴",
+   "zh_hant": "飛刃風暴"
+  },
   "BlasphemyPlayer": {
    "en": "Blasphemy",
    "zh_hans": "诅咒光环",
    "zh_hant": "瀆神"
+  },
+  "BlazingGlarePlayer": {
+   "en": "Blazing Glare",
+   "zh_hans": "怒炎之視",
+   "zh_hant": "怒炎之視"
+  },
+  "BlazingVortexPlayer": {
+   "en": "Blazing Vortex",
+   "zh_hans": "燃焰漩渦",
+   "zh_hant": "燃焰漩渦"
   },
   "BleedingConcoctionPlayer": {
    "en": "Bleeding Concoction",
    "zh_hans": "创伤灵药",
    "zh_hant": "流血混合物"
   },
+  "BlessingOfLunarisPlayer": {
+   "en": "Blessing of Lunaris",
+   "zh_hans": "月影祝福",
+   "zh_hant": "月影祝福"
+  },
   "BlinkReservationPlayer": {
    "en": "Blink",
    "zh_hans": "闪现",
    "zh_hant": "閃現"
+  },
+  "BlinkSandPlayer": {
+   "en": "Sand Blink",
+   "zh_hans": "沙之闪现",
+   "zh_hant": "沙影之瞬"
   },
   "BloodBoilPlayer": {
    "en": "Blood Boil",
@@ -5842,10 +7307,25 @@
    "zh_hans": "猎血寻腥",
    "zh_hant": "鮮血狩獵"
   },
+  "BloodRagePlayer": {
+   "en": "Blood Rage",
+   "zh_hans": "狂野怒火",
+   "zh_hant": "鮮血狂怒"
+  },
+  "BloodSacrificePlayer": {
+   "en": "Blood Sacrifice",
+   "zh_hans": "鮮血獻祭",
+   "zh_hant": "鮮血獻祭"
+  },
   "BloodhoundsMarkPlayer": {
    "en": "Bloodhound's Mark",
    "zh_hans": "血犬印记",
    "zh_hant": "鮮血獵犬印記"
+  },
+  "BloodstalkerPlayer": {
+   "en": "Bloodstalker",
+   "zh_hans": "猎血潜行",
+   "zh_hant": "嗜血潛獵"
   },
   "BoneBlastPlayer": {
    "en": "Bone Blast",
@@ -5867,6 +7347,11 @@
    "zh_hans": "七伤破",
    "zh_hant": "碎骨"
   },
+  "BonespearFieldPlayer": {
+   "en": "Bonespear Field",
+   "zh_hans": "骨矛陣",
+   "zh_hant": "骨矛陣"
+  },
   "BonestormPlayer": {
    "en": "Bonestorm",
    "zh_hans": "尖刺风暴",
@@ -5876,6 +7361,36 @@
    "en": "Briarpatch",
    "zh_hans": "荆刺之缚",
    "zh_hant": "荊棘叢"
+  },
+  "BrinerotConduitPlayer": {
+   "en": "Conduit of the Stormy Seas",
+   "zh_hans": "怒海導引",
+   "zh_hant": "怒海導引"
+  },
+  "BunkerbusterPlayer": {
+   "en": "Bunkerbuster",
+   "zh_hans": "掩體爆彈",
+   "zh_hant": "掩體爆彈"
+  },
+  "ByrnabasTornadoLightningPlayer": {
+   "en": "Storm Caster",
+   "zh_hans": "風暴施法",
+   "zh_hant": "風暴施法"
+  },
+  "CandlemakersIncineratePlayer": {
+   "en": "Candlemaker's Incinerate",
+   "zh_hans": "製燭者的焚炎",
+   "zh_hant": "製燭者的焚炎"
+  },
+  "ChannelledBloodiedBladePlayer": {
+   "en": "Bloodied Blade",
+   "zh_hans": "浸血之刃",
+   "zh_hant": "浴血之刃"
+  },
+  "ChannelledSandScourPlayer": {
+   "en": "Sand Scour",
+   "zh_hans": "沙暴斩",
+   "zh_hant": "沙塵斬"
   },
   "ChaosSpearTriggerChaosSurgePlayer": {
    "en": "Chaotic Surge",
@@ -5887,15 +7402,49 @@
    "zh_hans": "能量球调节",
    "zh_hant": "充能調節"
   },
+  "ChargedSlashPlayer": {
+   "en": "Charged Slash",
+   "zh_hans": "充能挥砍",
+   "zh_hant": "充能斬"
+  },
   "ChargedStaffPlayer": {
    "en": "Charged Staff",
    "zh_hans": "充能杖",
    "zh_hant": "充能長杖"
   },
+  "ChayulaCloneBodySwapPlayer": {
+   "en": "Dreamer's Path",
+   "zh_hans": "幻梦者之途",
+   "zh_hant": "幻夢者之徑"
+  },
+  "ChayulaClonePlayer": {
+   "en": "Keeper of the Flame",
+   "zh_hans": "守焰者",
+   "zh_hant": "黯焰看守者"
+  },
+  "ChayulasGraspPlayer": {
+   "en": "Chayula's Grasp",
+   "zh_hans": "夏烏拉之握",
+   "zh_hant": "夏烏拉之握"
+  },
+  "CloakOfDarknessPlayer": {
+   "en": "Cloak of Darkness",
+   "zh_hans": "黑暗斗篷"
+  },
   "ClusterGrenadePlayer": {
    "en": "Cluster Grenade",
    "zh_hans": "集束榴弹",
    "zh_hant": "集束擲彈"
+  },
+  "ClusterTrapThrowPlayer": {
+   "en": "Cluster Trap",
+   "zh_hans": "集束陷阱",
+   "zh_hant": "集束陷阱"
+  },
+  "CobraLashPlayer": {
+   "en": "Cobra Lash",
+   "zh_hans": "毒蛇鞭击",
+   "zh_hant": "毒蛇鞭笞"
   },
   "CoilingBoltsPlayer": {
    "en": "Coiling Bolts",
@@ -5922,6 +7471,11 @@
    "zh_hans": "持续时间压缩 II",
    "zh_hant": "縮短持續時間 II"
   },
+  "ConcussiveTrapThrowPlayer": {
+   "en": "Concussive Trap",
+   "zh_hans": "震荡陷阱",
+   "zh_hant": "震盪陷阱"
+  },
   "ConductiveRunesPlayer": {
    "en": "Conductive Runes",
    "zh_hans": "导电符文",
@@ -5931,6 +7485,11 @@
    "en": "Contagion",
    "zh_hans": "瘟疫",
    "zh_hant": "瘟疫"
+  },
+  "ContingencyPlanPlayer": {
+   "en": "Contingency Plan",
+   "zh_hans": "应急方案",
+   "zh_hant": "應急計畫"
   },
   "ConvalescencePlayer": {
    "en": "Convalescence",
@@ -5957,6 +7516,11 @@
    "zh_hans": "镇魂曲",
    "zh_hant": "安魂曲"
   },
+  "CrushingEarthPlayer": {
+   "en": "Crushing Earth",
+   "zh_hans": "撕裂大地",
+   "zh_hant": "破碎大地"
+  },
   "CrushingFearPlayer": {
    "en": "Crushing Fear",
    "zh_hans": "恐惧终结",
@@ -5971,6 +7535,21 @@
    "en": "Repulsion",
    "zh_hans": "斥退",
    "zh_hant": "排斥"
+  },
+  "CurtainCallPlayer": {
+   "en": "Curtain Call",
+   "zh_hans": "終章謝幕",
+   "zh_hant": "終章謝幕"
+  },
+  "CyclonePlayer": {
+   "en": "Cyclone",
+   "zh_hans": "旋风斩",
+   "zh_hant": "旋風斬"
+  },
+  "DancingMiragesPlayer": {
+   "en": "Dancing Mirages",
+   "zh_hans": "舞砂影",
+   "zh_hant": "舞砂影"
   },
   "DarkEffigyPlayer": {
    "en": "Dark Effigy",
@@ -5987,6 +7566,11 @@
    "zh_hans": "走火入魔",
    "zh_hant": "惡魔變身"
   },
+  "DemonMagusPlayer": {
+   "en": "Demon Magus",
+   "zh_hans": "恶魔术士",
+   "zh_hant": "惡魔瑪格思"
+  },
   "DespairPlayer": {
    "en": "Despair",
    "zh_hans": "绝望",
@@ -6001,6 +7585,11 @@
    "en": "Detonate Living",
    "zh_hans": "活体引爆",
    "zh_hant": "活體引爆"
+  },
+  "DetonatePlayer": {
+   "en": "Detonate",
+   "zh_hans": "引爆",
+   "zh_hant": "引爆"
   },
   "DetonatingArrowPlayer": {
    "en": "Detonating Arrow",
@@ -6017,25 +7606,55 @@
    "zh_hans": "退避三舍",
    "zh_hant": "脫離戰鬥"
   },
+  "DominatePlayer": {
+   "en": "Dominate",
+   "zh_hans": "支配",
+   "zh_hant": "支配"
+  },
   "DreadBannerReservationPlayer": {
    "en": "Dread Banner",
    "zh_hans": "恐怖战旗",
    "zh_hant": "恐懼之旗"
+  },
+  "DuplicityPlayer": {
+   "en": "Duplicity",
+   "zh_hans": "双面诡诈",
+   "zh_hant": "複影瞬身"
   },
   "EarthquakePlayer": {
    "en": "Earthquake",
    "zh_hans": "震地",
    "zh_hant": "震地"
   },
+  "EarthrendPlayer": {
+   "en": "Earthrend",
+   "zh_hans": "裂地斩",
+   "zh_hant": "裂地斬"
+  },
   "EarthshatterPlayer": {
    "en": "Earthshatter",
    "zh_hans": "尖刺战吼",
    "zh_hant": "碎地重擊"
   },
+  "EchoingStrikesPlayer": {
+   "en": "Echoing Strikes",
+   "zh_hans": "回音击",
+   "zh_hant": "迴響打擊"
+  },
+  "EclipsePlayer": {
+   "en": "Eclipse",
+   "zh_hans": "黑暗之蚀",
+   "zh_hant": "日蝕"
+  },
   "ElectrocutingArrowPlayer": {
    "en": "Electrocuting Arrow",
    "zh_hans": "电殛箭",
    "zh_hant": "電極箭矢"
+  },
+  "ElectrocutionTrapThrowPlayer": {
+   "en": "Electrocution Trap",
+   "zh_hans": "电殛陷阱",
+   "zh_hant": "觸電陷阱"
   },
   "ElementalConfluxPlayer": {
    "en": "Elemental Conflux",
@@ -6072,10 +7691,20 @@
    "zh_hans": "紧急装填",
    "zh_hant": "緊急裝填"
   },
+  "EmpoweredMedallionPlayer": {
+   "en": "Empower Medallion",
+   "zh_hans": "強化聖徽",
+   "zh_hant": "強化聖徽"
+  },
   "EncaseInJadePlayer": {
    "en": "Encase in Jade",
    "zh_hans": "青玉囚笼",
    "zh_hant": "包覆於翠玉中"
+  },
+  "EnduringLegacyReservationPlayer": {
+   "en": "Enduring Legacy",
+   "zh_hans": "傳承堅決",
+   "zh_hant": "傳承堅決"
   },
   "EnervatingNovaPlayer": {
    "en": "Enervating Nova",
@@ -6086,6 +7715,11 @@
    "en": "Enfeeble",
    "zh_hans": "衰弱",
    "zh_hant": "衰弱"
+  },
+  "EngagePlayer": {
+   "en": "Engage",
+   "zh_hans": "迅猛突刺",
+   "zh_hant": "無畏突刺"
   },
   "EntanglePlayer": {
    "en": "Entangle",
@@ -6111,6 +7745,21 @@
    "en": "Eternal Rage",
    "zh_hans": "永恒狂怒",
    "zh_hant": "無盡怒火"
+  },
+  "EternalScreamsPlayer": {
+   "en": "Eternal Screams",
+   "zh_hans": "永恆尖嘯",
+   "zh_hant": "永恆尖嘯"
+  },
+  "EtherealKnivesPlayer": {
+   "en": "Ethereal Knives",
+   "zh_hans": "虚空匕首",
+   "zh_hant": "虛空匕首"
+  },
+  "EvisceratePlayer": {
+   "en": "Eviscerate",
+   "zh_hans": "剔骨",
+   "zh_hant": "剔骨"
   },
   "ExplodingPoisonToadPlayer": {
    "en": "Bursting Fen Toad",
@@ -6157,6 +7806,11 @@
    "zh_hans": "霹雳闪",
    "zh_hant": "崩雷鳴"
   },
+  "FangsOfAgnarDividePlayer": {
+   "en": "Fangs of Agnar",
+   "zh_hans": "艾格納之牙",
+   "zh_hant": "艾格納之牙"
+  },
   "FangsOfFrostPlayer": {
    "en": "Fangs of Frost",
    "zh_hans": "刺骨寒冰",
@@ -6171,6 +7825,11 @@
    "en": "Ferocious Roar",
    "zh_hans": "凶蛮咆哮",
    "zh_hant": "兇猛怒吼"
+  },
+  "FireTrapThrowPlayer": {
+   "en": "Fire Trap",
+   "zh_hans": "火焰陷阱",
+   "zh_hant": "火焰陷阱"
   },
   "FireballPlayer": {
    "en": "Fireball",
@@ -6202,6 +7861,11 @@
    "zh_hans": "战争铁拳 II",
    "zh_hant": "拳霸 II"
   },
+  "FlameEffigyPlayer": {
+   "en": "Burning Effigy",
+   "zh_hans": "燃烧雕塑",
+   "zh_hant": "燃燒密偶"
+  },
   "FlameWallPlayer": {
    "en": "Flame Wall",
    "zh_hans": "烈焰之墙",
@@ -6211,6 +7875,11 @@
    "en": "Flameblast",
    "zh_hans": "烈焰爆破",
    "zh_hant": "烈焰爆破"
+  },
+  "FlamewalkerPlayer": {
+   "en": "Flamewalker",
+   "zh_hans": "火焰行者",
+   "zh_hant": "火焰行者"
   },
   "FlashGrenadePlayer": {
    "en": "Flash Grenade",
@@ -6257,6 +7926,11 @@
    "zh_hans": "急冻碎片",
    "zh_hant": "冰凍裂片"
   },
+  "FreezingTrapThrowPlayer": {
+   "en": "Freezing Trap",
+   "zh_hans": "冻结陷阱",
+   "zh_hant": "急凍陷阱"
+  },
   "FrostBombPlayer": {
    "en": "Frost Bomb",
    "zh_hans": "寒霜爆",
@@ -6282,6 +7956,11 @@
    "zh_hans": "霜焰新星",
    "zh_hant": "霜火新星"
   },
+  "FrostflameReservationPlayer": {
+   "en": "Frostflame",
+   "zh_hans": "冰炎",
+   "zh_hant": "冰炎"
+  },
   "FrozenLocusPlayer": {
    "en": "Frozen Locus",
    "zh_hans": "冰凌座",
@@ -6296,6 +7975,11 @@
    "en": "Fulmination",
    "zh_hans": "轰鸣烈焰",
    "zh_hant": "劇烈爆發"
+  },
+  "FungalTerrainPlayer": {
+   "en": "Fungal Terrain",
+   "zh_hans": "真菌領域",
+   "zh_hant": "真菌領域"
   },
   "FuriousSlamPlayer": {
    "en": "Furious Slam",
@@ -6319,8 +8003,8 @@
   },
   "GalvanicRoundsAmmoPlayer": {
    "en": "Galvanic Rounds",
-   "zh_hans": "震爆弹药",
-   "zh_hant": "震爆彈藥"
+   "zh_hans": "电能弹药",
+   "zh_hant": "電能彈藥"
   },
   "GasArrowPlayer": {
    "en": "Gas Arrow",
@@ -6332,10 +8016,20 @@
    "zh_hans": "聚风雨",
    "zh_hant": "風暴凝聚"
   },
+  "GelidPalmPlayer": {
+   "en": "Gelid Palm",
+   "zh_hans": "冰冽掌",
+   "zh_hant": "冰冽掌"
+  },
   "GeminiSurgePlayer": {
    "en": "Gemini Surge",
    "zh_hans": "双灵涌动",
    "zh_hant": "雙靈波動"
+  },
+  "GeyserPlayer": {
+   "en": "Geyser",
+   "zh_hans": "寒澈噴泉",
+   "zh_hant": "寒澈噴泉"
   },
   "GhostDancePlayer": {
    "en": "Ghost Dance",
@@ -6357,6 +8051,16 @@
    "zh_hans": "冰川长枪",
    "zh_hant": "冰川之槍"
   },
+  "GladiatorsProwessPlayer": {
+   "en": "Gladiator's Prowess",
+   "zh_hans": "角斗士的勇武",
+   "zh_hant": "角鬥士之威"
+  },
+  "GrimBargainPlayer": {
+   "en": "Grim Bargain",
+   "zh_hans": "黑暗交易",
+   "zh_hant": "幽冥血契"
+  },
   "GrimFeastPlayer": {
    "en": "Grim Feast",
    "zh_hans": "饕餮飨宴",
@@ -6366,6 +8070,16 @@
    "en": "Grim Pillars",
    "zh_hans": "阴森之柱",
    "zh_hant": "恐怖之柱"
+  },
+  "GuillotineDropPlayer": {
+   "en": "Guillotine",
+   "zh_hans": "斷頭台",
+   "zh_hant": "斷頭台"
+  },
+  "HaemorrhagePlayer": {
+   "en": "Haemorrhage",
+   "zh_hans": "血流不止",
+   "zh_hant": "弒血連斬"
   },
   "HailstormRoundsAmmoPlayer": {
    "en": "Hailstorm Rounds",
@@ -6401,6 +8115,11 @@
    "en": "Herald of Blood",
    "zh_hans": "赤血之捷",
    "zh_hant": "鮮血之捷"
+  },
+  "HeraldOfChayulaPlayer": {
+   "en": "Herald of Chayula",
+   "zh_hans": "夏乌拉之捷",
+   "zh_hant": "夏烏拉之捷"
   },
   "HeraldOfIcePlayer": {
    "en": "Herald of Ice",
@@ -6442,6 +8161,16 @@
    "zh_hans": "虚空之壳",
    "zh_hant": "空無披甲"
   },
+  "HolyflameLinkPlayer": {
+   "en": "Holyflame Link",
+   "zh_hans": "連結：聖焰",
+   "zh_hant": "連結：聖焰"
+  },
+  "HonourboundBladeEmpowermentPlayer": {
+   "en": "Honourbound Blade",
+   "zh_hans": "荣誉之刃",
+   "zh_hant": "榮耀之劍"
+  },
   "HyenaCacklePlayer": {
    "en": "Cackling Companions",
    "zh_hans": "鬣狗同伴",
@@ -6477,6 +8206,11 @@
    "zh_hans": "冰风暴",
    "zh_hant": "冰風暴"
   },
+  "IdleHandsPlayer": {
+   "en": "Idle Hands",
+   "zh_hans": "兩手空空",
+   "zh_hant": "兩手空空"
+  },
   "ImpactShockwaveSupportPlayer": {
    "en": "Impact Shockwave",
    "zh_hans": "冲击震波",
@@ -6507,15 +8241,35 @@
    "zh_hans": "炽焰战吼",
    "zh_hant": "煉獄戰吼"
   },
+  "InfernalStepPlayer": {
+   "en": "Infernal Step",
+   "zh_hans": "煉獄步伐",
+   "zh_hant": "煉獄步伐"
+  },
+  "IntimidatePlayer": {
+   "en": "Intimidate",
+   "zh_hans": "威吓",
+   "zh_hant": "威嚇"
+  },
   "IntoTheBreachPlayer": {
    "en": "Into the Breach",
    "zh_hans": "投身裂隙",
    "zh_hant": "遁入裂痕"
   },
+  "IntoTheShadowsPlayer": {
+   "en": "Into The Shadows",
+   "zh_hans": "遁入暗影",
+   "zh_hant": "步入陰影"
+  },
   "IronWardPlayer": {
    "en": "Iron Ward",
    "zh_hans": "钢铁看守",
    "zh_hant": "鋼鐵守護"
+  },
+  "JaggedEdgePlayer": {
+   "en": "Jagged Edge",
+   "zh_hans": "锯齿锋刃",
+   "zh_hant": "裂碎刺刃"
   },
   "KillingPalmPlayer": {
    "en": "Killing Palm",
@@ -6526,6 +8280,11 @@
    "en": "Leap Slam",
    "zh_hans": "跃击",
    "zh_hant": "躍擊"
+  },
+  "LeechBearerPlayer": {
+   "en": "Blood Reservoir",
+   "zh_hans": "鲜血容器",
+   "zh_hant": "蓄血儲備"
   },
   "LeylinesPlayer": {
    "en": "Leylines",
@@ -6597,6 +8356,11 @@
    "zh_hans": "怨毒",
    "zh_hant": "絕滅恨惡"
   },
+  "MaligarosPerfectionPlayer": {
+   "en": "Maligaro's Extraction",
+   "zh_hans": "马雷格罗的萃取",
+   "zh_hant": "馬雷葛蘿的抽取"
+  },
   "ManaDrainPlayer": {
    "en": "Mana Drain",
    "zh_hans": "魔力吸取",
@@ -6632,6 +8396,11 @@
    "zh_hans": "锤打击",
    "zh_hant": "錘之打擊"
   },
+  "Melee1HSwordPlayer": {
+   "en": "Sword Slash",
+   "zh_hans": "剑挥砍",
+   "zh_hant": "劍刃斬"
+  },
   "MeleeBowPlayer": {
    "en": "Bow Shot",
    "zh_hans": "弓射击",
@@ -6641,6 +8410,11 @@
    "en": "Crossbow Shot",
    "zh_hans": "战弩射击",
    "zh_hant": "十字弓射擊"
+  },
+  "MeleeDaggerPlayer": {
+   "en": "Dagger Stab",
+   "zh_hans": "匕首突刺",
+   "zh_hant": "匕首刺擊"
   },
   "MeleeQuarterstaffPlayer": {
    "en": "Quarterstaff Strike",
@@ -6689,7 +8463,7 @@
   },
   "MetaCastOnDodgePlayer": {
    "en": "Cast on Dodge",
-   "zh_hans": "躲闪时施放",
+   "zh_hans": "翻滚时施放",
    "zh_hant": "閃避時施放"
   },
   "MetaCastOnElementalAilmentPlayer": {
@@ -6724,8 +8498,8 @@
   },
   "MetaMirageArcherPlayer": {
    "en": "Projected Mirage",
-   "zh_hans": "幻影射手",
-   "zh_hant": "幻影射手"
+   "zh_hans": "蜃影射手",
+   "zh_hant": "幻影投射"
   },
   "MetaMirageDeadeyePlayer": {
    "en": "Mirage Deadeye",
@@ -6772,15 +8546,45 @@
    "zh_hans": "熔岩冲击",
    "zh_hant": "熔岩破滅"
   },
+  "MoltenForgeFallPlayer": {
+   "en": "Molten Forge",
+   "zh_hans": "熔火锻炉",
+   "zh_hant": "炎火熔爐"
+  },
   "MomentOfVulnerabilityPlayer": {
    "en": "Moment of Vulnerability",
    "zh_hans": "脆弱瞬间",
    "zh_hant": "可趁之刻"
   },
+  "MountedChargePlayer": {
+   "en": "Liberator's Chariot",
+   "zh_hans": "解放者战车",
+   "zh_hant": "解放者戰車"
+  },
+  "MutewindTempestPlayer": {
+   "en": "Tempest of the Snowy Peaks",
+   "zh_hans": "雪峰狂嵐",
+   "zh_hant": "雪峰狂嵐"
+  },
   "NightfallSoaringMidnightPlayer": {
    "en": "Soaring Midnight",
    "zh_hans": "午夜翱翔",
    "zh_hant": "午夜飛掠"
+  },
+  "NightmarePlayer": {
+   "en": "Nightmare",
+   "zh_hans": "梦魇",
+   "zh_hant": "夢魘"
+  },
+  "NullTrapThrowPlayer": {
+   "en": "Null Trap",
+   "zh_hans": "虚空陷阱",
+   "zh_hant": "空無陷阱"
+  },
+  "OakswornFlamePlayer": {
+   "en": "Oaksworn Flame",
+   "zh_hans": "橡木炎道",
+   "zh_hant": "橡木炎道"
   },
   "OilBarragePlayer": {
    "en": "Oil Barrage",
@@ -6812,15 +8616,30 @@
    "zh_hans": "招架",
    "zh_hant": "招架"
   },
+  "PerfectSquallPlayer": {
+   "en": "Perfect Squall",
+   "zh_hans": "完美颮風",
+   "zh_hant": "完美颮風"
+  },
   "PerfectStrikePlayer": {
    "en": "Perfect Strike",
    "zh_hans": "完美一击",
    "zh_hant": "完美打擊"
   },
+  "PerforatePlayer": {
+   "en": "Perforate",
+   "zh_hans": "连环突刺",
+   "zh_hant": "裂地刺穿"
+  },
   "PermafrostBoltsAmmoPlayer": {
    "en": "Permafrost Bolts",
    "zh_hans": "永冻弩箭",
    "zh_hant": "永凍弩箭"
+  },
+  "PestilentVolleyPlayer": {
+   "en": "Pestilent Volley",
+   "zh_hans": "瘟疫齐射",
+   "zh_hant": "染疫齊射"
   },
   "PhantasmalArrowPlayer": {
    "en": "Phantasmal Arrow",
@@ -6846,6 +8665,16 @@
    "en": "Poisonburst Arrow",
    "zh_hans": "毒爆箭",
    "zh_hant": "毒爆箭矢"
+  },
+  "PoisonTrapThrowPlayer": {
+   "en": "Poison Trap",
+   "zh_hans": "剧毒陷阱",
+   "zh_hant": "劇毒陷阱"
+  },
+  "PowerLeylinesPlayer": {
+   "en": "Power Leylines",
+   "zh_hans": "注能靈脈",
+   "zh_hant": "注能靈脈"
   },
   "PowerSiphonPlayer": {
    "en": "Power Siphon",
@@ -6897,6 +8726,16 @@
    "zh_hans": "闪电净化",
    "zh_hant": "閃電淨化"
   },
+  "PyromanticPactPlayer": {
+   "en": "Pyromantic Pact",
+   "zh_hans": "纵火之契",
+   "zh_hant": "火占誓約"
+  },
+  "RadiancePlayer": {
+   "en": "Radiance",
+   "zh_hans": "輝耀",
+   "zh_hant": "輝耀"
+  },
   "RagingSpiritsPlayer": {
    "en": "Raging Spirits",
    "zh_hans": "愤怒狂灵",
@@ -6911,6 +8750,16 @@
    "en": "Rain of Blades",
    "zh_hans": "刀刃之雨",
    "zh_hant": "刀刃之雨"
+  },
+  "RainOfSteelPlayer": {
+   "en": "Rain of Steel",
+   "zh_hans": "钢铁之雨",
+   "zh_hant": "鋼鐵暴雨"
+  },
+  "RaiseHuskPlayer": {
+   "en": "Raise Husk",
+   "zh_hans": "喚醒軀殼",
+   "zh_hant": "喚醒軀殼"
   },
   "RaiseZombiePlayer": {
    "en": "Raise Zombie",
@@ -6942,10 +8791,35 @@
    "zh_hans": "赤炼收割",
    "zh_hant": "收割"
   },
+  "RedbladeForgePlayer": {
+   "en": "Forge of the Molten One",
+   "zh_hans": "熔主鍛爐",
+   "zh_hant": "熔主鍛爐"
+  },
+  "RedirectionPlayer": {
+   "en": "Redirection",
+   "zh_hans": "導轉偏移",
+   "zh_hant": "導轉偏移"
+  },
   "RefutationPlayer": {
    "en": "Refutation",
    "zh_hans": "反制",
    "zh_hant": "駁斥"
+  },
+  "ReleaseDartsPlayer": {
+   "en": "Dart Traps",
+   "zh_hans": "飞镖陷阱",
+   "zh_hant": "飛鏢陷阱"
+  },
+  "ReleaseToxinsPlayer": {
+   "en": "Release Toxins",
+   "zh_hans": "释放毒素",
+   "zh_hant": "毒素釋放"
+  },
+  "RendingDashPlayer": {
+   "en": "Rending Dash",
+   "zh_hans": "撕裂冲刺",
+   "zh_hant": "風切突刺"
   },
   "ResonatingShieldPlayer": {
    "en": "Resonating Shield",
@@ -7002,6 +8876,11 @@
    "zh_hans": "替代牺牲",
    "zh_hant": "獻祭"
   },
+  "SandblastPlayer": {
+   "en": "Sandblast",
+   "zh_hans": "流沙冲击",
+   "zh_hant": "沙暴衝擊"
+  },
   "SanguineRevelryPlayer": {
    "en": "Sanguine Revelry",
    "zh_hans": "嗜血狂宴",
@@ -7012,15 +8891,65 @@
    "zh_hans": "凶蛮怒火",
    "zh_hant": "殘猛狂怒"
   },
+  "ScapegoatPlayer": {
+   "en": "Scapegoat",
+   "zh_hans": "替罪羔羊",
+   "zh_hant": "替死鬼"
+  },
   "ScavengedPlatingPlayer": {
    "en": "Scavenged Plating",
    "zh_hans": "装甲回收",
    "zh_hant": "拾荒者護板"
   },
+  "ScrapCollectorPlayer": {
+   "en": "Scrap Collector",
+   "zh_hans": "废料回收",
+   "zh_hant": "碎屑回收"
+  },
+  "SeethingMetalReservationPlayer": {
+   "en": "Seething Metal",
+   "zh_hans": "沸腾金属",
+   "zh_hant": "狂躁金屬"
+  },
   "SeismicCryPlayer": {
    "en": "Seismic Cry",
    "zh_hans": "震地战吼",
    "zh_hant": "裂地戰吼"
+  },
+  "SelfSacrificePlayer": {
+   "en": "Self Sacrifice",
+   "zh_hans": "自我獻祭",
+   "zh_hant": "自我獻祭"
+  },
+  "SerpentBearerPlayer": {
+   "en": "Serpent Bearer",
+   "zh_hans": "懷蛇之難",
+   "zh_hant": "懷蛇之難"
+  },
+  "ShadowAssaultPlayer": {
+   "en": "Shadow Assault",
+   "zh_hans": "暗影突袭",
+   "zh_hant": "潛影突襲"
+  },
+  "ShadowExtractionPlayer": {
+   "en": "Shadow Extraction",
+   "zh_hans": "暗影萃取",
+   "zh_hant": "潛影撤離"
+  },
+  "ShadowIllusionPlayer": {
+   "en": "Shadow Illusion",
+   "zh_hans": "暗影幻象",
+   "zh_hant": "暗影幻象"
+  },
+  "ShadowstepPlayer": {
+   "en": "Shadowstep",
+   "zh_hans": "潛影步伐",
+   "zh_hant": "潛影步伐"
+  },
+  "ShardOfWinterPlayer": {
+   "en": "Shard of Winter",
+   "zh_hans": "凛冬碎片",
+   "zh_hant": "凜冬裂片"
   },
   "ShardScavengerPlayer": {
    "en": "Shard Scavenger",
@@ -7045,17 +8974,27 @@
   "ShieldBlockPlayer": {
    "en": "Raise Shield",
    "zh_hans": "架盾",
-   "zh_hant": "展開護盾"
+   "zh_hant": "舉盾"
   },
   "ShieldChargePlayer": {
    "en": "Shield Charge",
    "zh_hans": "重盾冲锋",
    "zh_hant": "重盾衝鋒"
   },
+  "ShieldThrowPlayer": {
+   "en": "Shield Throw",
+   "zh_hans": "盾牌投擲",
+   "zh_hant": "盾牌投擲"
+  },
   "ShieldWallPlayer": {
    "en": "Shield Wall",
    "zh_hans": "盾墙",
    "zh_hant": "盾牆"
+  },
+  "ShockAndAwePlayer": {
+   "en": "Shock and Awe",
+   "zh_hans": "雷霆震慑",
+   "zh_hant": "雷霆震懾"
   },
   "ShockGrenadePlayer": {
    "en": "Voltaic Grenade",
@@ -7064,8 +9003,8 @@
   },
   "ShockburstShardsAmmoPlayer": {
    "en": "Shockburst Shards",
-   "zh_hans": "电光散射",
-   "zh_hant": "電能碎片"
+   "zh_hans": "震爆弹片",
+   "zh_hant": "震爆碎片"
   },
   "ShockchainArrowPlayer": {
    "en": "Shockchain Arrow",
@@ -7077,6 +9016,16 @@
    "zh_hans": "震波图腾",
    "zh_hant": "震波圖騰"
   },
+  "ShrapnelTrapThrowPlayer": {
+   "en": "Shrapnel Trap",
+   "zh_hans": "破片陷阱",
+   "zh_hant": "破片陷阱"
+  },
+  "ShroudPlayer": {
+   "en": "Shroud",
+   "zh_hans": "幽影",
+   "zh_hant": "暗影斗篷"
+  },
   "SiegeBallistaPlayer": {
    "en": "Siege Ballista",
    "zh_hans": "攻城炮台",
@@ -7086,6 +9035,11 @@
    "en": "Siege Cascade",
    "zh_hans": "摧城倾泻",
    "zh_hant": "圍城爆發"
+  },
+  "SiegeOfSandsPlayer": {
+   "en": "Siege of Sands",
+   "zh_hans": "群沙狂襲",
+   "zh_hant": "群沙狂襲"
   },
   "SigilOfPowerPlayer": {
    "en": "Sigil of Power",
@@ -7102,10 +9056,30 @@
    "zh_hans": "汲能击",
    "zh_hant": "虹吸打擊"
   },
+  "SirensScalesPlayer": {
+   "en": "Siren's Scales",
+   "zh_hans": "海妖之鱗",
+   "zh_hant": "海妖之鱗"
+  },
+  "SkewerPlayer": {
+   "en": "Skewer",
+   "zh_hans": "穿膛",
+   "zh_hant": "無情刺穿"
+  },
   "SkyfallPlayer": {
    "en": "Skyfall",
    "zh_hans": "天降杀机",
    "zh_hant": "天墜"
+  },
+  "SlicingWindsPlayer": {
+   "en": "Slicing Winds",
+   "zh_hans": "凌迟之风",
+   "zh_hant": "風切居合"
+  },
+  "SmashToSmithereensPlayer": {
+   "en": "Smash to Smithereens",
+   "zh_hans": "轟碎重擊",
+   "zh_hant": "轟碎重擊"
   },
   "SnapPlayer": {
    "en": "Snap",
@@ -7131,6 +9105,11 @@
    "en": "Sorcery Ward",
    "zh_hans": "元素结界",
    "zh_hant": "巫術護盾"
+  },
+  "SoulExtractionPlayer": {
+   "en": "Soul Extraction",
+   "zh_hans": "灵魂萃取",
+   "zh_hant": "靈魂抽取"
   },
   "SoulOfferingPlayer": {
    "en": "Soul Offering",
@@ -7172,6 +9151,16 @@
    "zh_hans": "灵魂容器",
    "zh_hant": "靈魂容器"
   },
+  "SpiritsOfSoleraiPlayer": {
+   "en": "Spirits of Solerai",
+   "zh_hans": "索瑞之灵",
+   "zh_hant": "索拉萊之魂"
+  },
+  "SquireCompanionPlayer": {
+   "en": "Summon Squire",
+   "zh_hans": "召唤侍从",
+   "zh_hant": "召喚侍從"
+  },
   "StaffConsecratePlayer": {
    "en": "Consecrate",
    "zh_hans": "奉献",
@@ -7191,6 +9180,11 @@
    "en": "Starborn Onslaught",
    "zh_hans": "星辰冲击",
    "zh_hant": "星裔猛襲"
+  },
+  "StoneWardPlayer": {
+   "en": "Stone Ward",
+   "zh_hans": "堅石守護",
+   "zh_hant": "堅石守護"
   },
   "StormLancePlayer": {
    "en": "Storm Lance",
@@ -7287,6 +9281,11 @@
    "zh_hans": "鸦群密谋",
    "zh_hant": "邪鴉旋纏"
   },
+  "SummonSpiritOfNgamahuPlayer": {
+   "en": "Spirit of Ngamahu",
+   "zh_hans": "拿馬乎之魂",
+   "zh_hant": "拿馬乎之魂"
+  },
   "SummonWaterDjinnPlayer": {
    "en": "Navira, the Last Mirage",
    "zh_hans": "纳薇拉，终末幻影",
@@ -7331,6 +9330,16 @@
    "en": "Lightning Attunement",
    "zh_hans": "闪电协调",
    "zh_hant": "閃電同調"
+  },
+  "SupportAdditionalRemnantPlayer": {
+   "en": "Abundant Remnants I",
+   "zh_hans": "丰裕残片 I",
+   "zh_hant": "豐沛痕跡 I"
+  },
+  "SupportAdditionalRemnantTwoPlayer": {
+   "en": "Abundant Remnants II",
+   "zh_hans": "丰裕残片 II",
+   "zh_hant": "豐沛痕跡 II"
   },
   "SupportAdhesiveGrenadesPlayer": {
    "en": "Adhesive Grenades I",
@@ -7394,8 +9403,8 @@
   },
   "SupportAmbrosiaPlayer": {
    "en": "Ambrosia I",
-   "zh_hans": "仙馔",
-   "zh_hant": "仙饌蜜酒"
+   "zh_hans": "仙馔 I",
+   "zh_hant": "仙饌蜜酒 I"
   },
   "SupportAmbrosiaPlayerTwo": {
    "en": "Ambrosia II",
@@ -7404,8 +9413,8 @@
   },
   "SupportAmbushPlayer": {
    "en": "Find Weakness",
-   "zh_hans": "伏击",
-   "zh_hant": "伏擊"
+   "zh_hans": "寻找弱点",
+   "zh_hant": "弱點感知"
   },
   "SupportAmmoConservationPlayer": {
    "en": "Ammo Conservation I",
@@ -7419,13 +9428,18 @@
   },
   "SupportAmmoConservationPlayerThree": {
    "en": "Measured Ammo Conservation",
-   "zh_hans": "节省弹药 III",
-   "zh_hant": "彈藥保存 III"
+   "zh_hans": "从容节省弹药",
+   "zh_hant": "記量彈藥保存"
   },
   "SupportAmmoConservationPlayerTwo": {
    "en": "Ammo Conservation II",
    "zh_hans": "节省弹药 II",
    "zh_hant": "彈藥保存 II"
+  },
+  "SupportAncestralAdvantagePlayer": {
+   "en": "Ancestral Advantage",
+   "zh_hans": "先祖优势",
+   "zh_hant": "先祖優勢"
   },
   "SupportAncestralAidPlayer": {
    "en": "Ancestral Aid",
@@ -7437,10 +9451,20 @@
    "zh_hans": "先祖召唤 I",
    "zh_hant": "先祖怒嚎 I"
   },
+  "SupportAncestralCallPlayerThree": {
+   "en": "Ahuana's Aid",
+   "zh_hans": "阿华纳的援助",
+   "zh_hant": "阿呼阿娜的援助"
+  },
   "SupportAncestralCallPlayerTwo": {
    "en": "Ancestral Call II",
    "zh_hans": "先祖召唤 II",
    "zh_hant": "先祖怒嚎 II"
+  },
+  "SupportAncestralInfernoPlayer": {
+   "en": "Ancestral Inferno",
+   "zh_hans": "先祖炼狱",
+   "zh_hant": "先祖煉獄"
   },
   "SupportArakaalisLustPlayer": {
    "en": "Arakaali's Lust",
@@ -7459,17 +9483,17 @@
   },
   "SupportArmourBreakPlayer": {
    "en": "Armour Break",
-   "zh_hans": "护甲破损 I",
-   "zh_hant": "護甲破壞 I"
+   "zh_hans": "护甲粉碎",
+   "zh_hant": "護甲破壞"
   },
   "SupportArmourBreakPlayerThree": {
    "en": "Armour Break III",
-   "zh_hans": "护甲破损 III",
+   "zh_hans": "护甲粉碎 III",
    "zh_hant": "護甲破壞 III"
   },
   "SupportArmourBreakPlayerTwo": {
    "en": "Armour Break II",
-   "zh_hans": "护甲破损 II",
+   "zh_hans": "护甲粉碎 II",
    "zh_hant": "護甲破壞 II"
   },
   "SupportArmourDemolisherPlayer": {
@@ -7487,6 +9511,11 @@
    "zh_hans": "护甲爆破",
    "zh_hant": "護甲爆破"
   },
+  "SupportArmourImplosionPlayer": {
+   "en": "Armour Implosion",
+   "zh_hans": "护甲内爆",
+   "zh_hant": "護甲內爆"
+  },
   "SupportArmsLengthPlayer": {
    "en": "Arms Length",
    "zh_hans": "一臂之隔",
@@ -7501,6 +9530,11 @@
    "en": "Atalui's Bloodletting",
    "zh_hans": "阿图鲁伊的放血术",
    "zh_hant": "阿特路伊的出血"
+  },
+  "SupportAtmosphericManaPlayer": {
+   "en": "Atmospheric Mana",
+   "zh_hans": "大气魔力",
+   "zh_hant": "魔能氣場"
   },
   "SupportAtzirisAllurePlayer": {
    "en": "Atziri's Allure",
@@ -7542,6 +9576,11 @@
    "zh_hans": "震撼战吼",
    "zh_hant": "猛擊吶喊"
   },
+  "SupportBeguilingShadesPlayer": {
+   "en": "Beguiling Shades",
+   "zh_hans": "惑敌幽影",
+   "zh_hant": "迷惑幽影"
+  },
   "SupportBeheadPlayer": {
    "en": "Behead I",
    "zh_hans": "斩首 I",
@@ -7564,8 +9603,8 @@
   },
   "SupportBiddingPlayerThree": {
    "en": "Master's Will",
-   "zh_hans": "奉命 III",
-   "zh_hant": "出價 III"
+   "zh_hans": "主宰之令",
+   "zh_hant": "主人之令"
   },
   "SupportBiddingPlayerTwo": {
    "en": "Bidding II",
@@ -7575,12 +9614,17 @@
   "SupportBitingFrostPlayer": {
    "en": "Biting Frost I",
    "zh_hans": "刺骨寒意 I",
-   "zh_hant": "刺骨冰霜I"
+   "zh_hant": "刺骨冰霜 I"
   },
   "SupportBitingFrostPlayerTwo": {
    "en": "Biting Frost II",
    "zh_hans": "刺骨寒意 II",
-   "zh_hant": "刺骨冰霜II"
+   "zh_hant": "刺骨冰霜 II"
+  },
+  "SupportBladeEruptionPlayer": {
+   "en": "Blade Eruption",
+   "zh_hans": "刀刃爆发",
+   "zh_hant": "破土刀刃"
   },
   "SupportBlazingCriticalPlayer": {
    "en": "Blazing Critical",
@@ -7609,18 +9653,23 @@
   },
   "SupportBlindPlayer": {
    "en": "Surprise Attack",
-   "zh_hans": "致盲 I",
-   "zh_hant": "致盲 I"
+   "zh_hans": "奇袭",
+   "zh_hant": "奇襲"
   },
   "SupportBlindPlayerTwo": {
    "en": "Blinding Potency",
-   "zh_hans": "致盲 II",
-   "zh_hant": "致盲 II"
+   "zh_hans": "致盲效能",
+   "zh_hant": "致盲強度"
   },
   "SupportBlindsidePlayer": {
    "en": "Blindside",
    "zh_hans": "盲点",
    "zh_hant": "偷襲"
+  },
+  "SupportBloodCoatingPlayer": {
+   "en": "Blood Reave",
+   "zh_hans": "鲜血收割",
+   "zh_hant": "鮮血掠奪"
   },
   "SupportBloodFountainPlayer": {
    "en": "Font of Blood",
@@ -7632,6 +9681,16 @@
    "zh_hans": "赤炼",
    "zh_hant": "活栓"
   },
+  "SupportBloodNovaPlayer": {
+   "en": "Sevira's Devotion",
+   "zh_hans": "塞维拉的虔诚",
+   "zh_hant": "瑟薇拉的虔誠"
+  },
+  "SupportBloodRagePlayer": {
+   "en": "Bloodthirst",
+   "zh_hans": "血气",
+   "zh_hant": "渴血"
+  },
   "SupportBloodlustPlayer": {
    "en": "Bloodlust",
    "zh_hans": "血怒",
@@ -7641,6 +9700,11 @@
    "en": "Bone Shrapnel",
    "zh_hans": "钙质碎片",
    "zh_hant": "骨片"
+  },
+  "SupportBoneSpirePlayer": {
+   "en": "Darktongue's Reproach",
+   "zh_hans": "黑舌训示",
+   "zh_hant": "禁忌祭者的再現"
   },
   "SupportBoundlessEnergyPlayer": {
    "en": "Boundless Energy I",
@@ -7654,8 +9718,8 @@
   },
   "SupportBountyPlayer": {
    "en": "Bounty",
-   "zh_hans": "丰饶 I",
-   "zh_hant": "寶物 I"
+   "zh_hans": "丰饶",
+   "zh_hant": "懸賞"
   },
   "SupportBountyPlayerTwo": {
    "en": "Bounty II",
@@ -7687,6 +9751,11 @@
    "zh_hans": "裂隙领主的分歧",
    "zh_hant": "裂痕領主的裂隙"
   },
+  "SupportBreakingPinPlayer": {
+   "en": "Breaking Pin",
+   "zh_hans": "破坏定身",
+   "zh_hant": "碎釘破身"
+  },
   "SupportBrinkPlayer": {
    "en": "Brink I",
    "zh_hans": "崩溃边缘 I",
@@ -7709,8 +9778,8 @@
   },
   "SupportBrutalityPlayerThree": {
    "en": "Pure Brutality",
-   "zh_hans": "野性残暴 III",
-   "zh_hant": "野性殘暴 III"
+   "zh_hans": "纯粹残暴",
+   "zh_hant": "純粹殘暴"
   },
   "SupportBrutalityPlayerTwo": {
    "en": "Brutality II",
@@ -7746,6 +9815,11 @@
    "en": "Cadence",
    "zh_hans": "节律",
    "zh_hant": "終止"
+  },
+  "SupportCalculatedTrapsPlayer": {
+   "en": "Calculated Traps",
+   "zh_hans": "谋定陷阱",
+   "zh_hant": "精心設陷"
   },
   "SupportCaltropsPlayer": {
    "en": "Caltrops",
@@ -7792,6 +9866,11 @@
    "zh_hans": "连锁 II",
    "zh_hant": "連鎖 II"
   },
+  "SupportChainReactionPlayer": {
+   "en": "Chain Reaction",
+   "zh_hans": "连锁反应",
+   "zh_hant": "連鎖反應"
+  },
   "SupportChaosMasteryPlayer": {
    "en": "Chaos Mastery",
    "zh_hans": "混沌专精",
@@ -7804,8 +9883,8 @@
   },
   "SupportChargeInhibitionPlayer": {
    "en": "Charge Inhibitor",
-   "zh_hans": "抑制器",
-   "zh_hant": "抑制劑"
+   "zh_hans": "能量球抑制器",
+   "zh_hant": "能量抑制"
   },
   "SupportChargeProfusionPlayer": {
    "en": "Charge Profusion I",
@@ -7872,10 +9951,20 @@
    "zh_hans": "近战 II",
    "zh_hant": "近身戰 II"
   },
+  "SupportCloudOfVipersPlayer": {
+   "en": "Cloud Of Vipers",
+   "zh_hans": "毒蛇之云",
+   "zh_hant": "毒蛇之霧"
+  },
   "SupportColdExposurePlayer": {
    "en": "Cold Exposure",
    "zh_hans": "冰霜曝露",
    "zh_hant": "冰冷曝曬"
+  },
+  "SupportColdInhibitionPlayer": {
+   "en": "Cold Inhibitor",
+   "zh_hans": "冰霜抑制器",
+   "zh_hant": "冰冷抑制"
   },
   "SupportColdMasteryPlayer": {
    "en": "Cold Mastery",
@@ -7890,12 +9979,17 @@
   "SupportComboFinisherPlayer": {
    "en": "Combo Finisher I",
    "zh_hans": "连击终结 I",
-   "zh_hant": "連擊終結輔助 I"
+   "zh_hant": "連擊終結 I"
   },
   "SupportComboFinisherPlayerTwo": {
    "en": "Combo Finisher II",
    "zh_hans": "连击终结 II",
-   "zh_hant": "連擊終結輔助 II"
+   "zh_hant": "連擊終結 II"
+  },
+  "SupportCombustionPlayer": {
+   "en": "Combustion",
+   "zh_hans": "燃烧",
+   "zh_hant": "燃燒"
   },
   "SupportCommandment": {
    "en": "Commandment",
@@ -7906,6 +10000,11 @@
    "en": "Commiserate",
    "zh_hans": "以己度人",
    "zh_hant": "憐憫"
+  },
+  "SupportConcealPlayer": {
+   "en": "Conceal",
+   "zh_hans": "隐匿",
+   "zh_hant": "隱藏"
   },
   "SupportConcentratedAreaPlayer": {
    "en": "Concentrated Area",
@@ -8002,6 +10101,11 @@
    "zh_hans": "癫狂召唤生物",
    "zh_hant": "發狂召喚物"
   },
+  "SupportCrazedMinionsTwoPlayer": {
+   "en": "From the Icy Brink",
+   "zh_hans": "自冰封边缘",
+   "zh_hant": "死凍邊緣"
+  },
   "SupportCreepingChillPlayer": {
    "en": "Creeping Chill",
    "zh_hans": "蔓延霜寒",
@@ -8014,8 +10118,8 @@
   },
   "SupportCrescendoPlayerThree": {
    "en": "Ancestral Crescendo",
-   "zh_hans": "渐入佳境 III",
-   "zh_hant": "逐漸增強 III"
+   "zh_hans": "先祖强音",
+   "zh_hant": "先祖漸強"
   },
   "SupportCrescendoPlayerTwo": {
    "en": "Crescendo II",
@@ -8067,6 +10171,11 @@
    "zh_hans": "德瑞索的热情",
    "zh_hant": "德瑞索的熱情"
   },
+  "SupportDarkTorturePlayer": {
+   "en": "Dark Torture",
+   "zh_hans": "黑暗折磨",
+   "zh_hant": "咒言"
+  },
   "SupportDauntlessPlayer": {
    "en": "Dauntless",
    "zh_hans": "不动如山",
@@ -8092,6 +10201,11 @@
    "zh_hans": "焚躯烈焰 I",
    "zh_hant": "燒灼烈焰 I"
   },
+  "SupportDeadlyIgnitesPlayerThree": {
+   "en": "Searing Flame III",
+   "zh_hans": "焚躯烈焰 III",
+   "zh_hant": "燒灼烈焰 III"
+  },
   "SupportDeadlyIgnitesPlayerTwo": {
    "en": "Searing Flame II",
    "zh_hans": "焚躯烈焰 II",
@@ -8112,14 +10226,29 @@
    "zh_hans": "致命决心",
    "zh_hant": "致死決意"
   },
+  "SupportDeatheaterPlayer": {
+   "en": "Deatheater",
+   "zh_hans": "食死徒",
+   "zh_hant": "噬亡者"
+  },
   "SupportDeathmarchPlayer": {
    "en": "Deathmarch",
    "zh_hans": "终末行军",
    "zh_hant": "死亡行進"
   },
+  "SupportDeathsFuryPlayer": {
+   "en": "Inner Rage",
+   "zh_hans": "怒火中烧",
+   "zh_hant": "壓抑怒火"
+  },
+  "SupportDecayPlayer": {
+   "en": "Decay",
+   "zh_hans": "朽坏",
+   "zh_hant": "腐化輔助"
+  },
   "SupportDecayingHexPlayer": {
    "en": "Decaying Hex",
-   "zh_hans": "衰颓魔蛊",
+   "zh_hans": "朽坏魔蛊",
    "zh_hant": "腐朽咒術"
   },
   "SupportDeepCutsPlayer": {
@@ -8131,6 +10260,11 @@
    "en": "Deep Cuts II",
    "zh_hans": "凌迟 II",
    "zh_hant": "深度切割 II"
+  },
+  "SupportDefensiveStancePlayer": {
+   "en": "Defensive Stance",
+   "zh_hans": "防御姿态",
+   "zh_hant": "防禦姿態"
   },
   "SupportDefyPlayer": {
    "en": "Defy I",
@@ -8177,6 +10311,16 @@
    "zh_hans": "蛮勇打击 II",
    "zh_hant": "極惡打擊 II"
   },
+  "SupportDismemberPlayer": {
+   "en": "Dismember I",
+   "zh_hans": "肢解 I",
+   "zh_hant": "肢解 I"
+  },
+  "SupportDismemberPlayerTwo": {
+   "en": "Dismember II",
+   "zh_hans": "肢解 II",
+   "zh_hant": "肢解 II"
+  },
   "SupportDoedresUndoingPlayer": {
    "en": "Doedre's Undoing",
    "zh_hans": "德瑞的毁灭",
@@ -8204,8 +10348,13 @@
   },
   "SupportDurabilityPlayer": {
    "en": "Durability I",
-   "zh_hans": "耐久度",
-   "zh_hant": "耐久"
+   "zh_hans": "耐久度 I",
+   "zh_hant": "耐久 I"
+  },
+  "SupportDurabilityTwoPlayer": {
+   "en": "Durability II",
+   "zh_hans": "耐久度 II",
+   "zh_hant": "耐久 II"
   },
   "SupportEchoingCryPlayer": {
    "en": "Echoing Cry",
@@ -8239,8 +10388,8 @@
   },
   "SupportElementalArmamentPlayerThree": {
    "en": "Elemental Confluence",
-   "zh_hans": "元素军械 III",
-   "zh_hant": "元素武裝 III"
+   "zh_hans": "元素汇流",
+   "zh_hant": "元素匯流"
   },
   "SupportElementalArmamentPlayerTwo": {
    "en": "Elemental Armament II",
@@ -8262,6 +10411,11 @@
    "zh_hans": "元素集中",
    "zh_hant": "元素專注"
   },
+  "SupportElementalPenetrationPlayer": {
+   "en": "Elemental Penetration",
+   "zh_hans": "元素穿透",
+   "zh_hant": "元素穿透"
+  },
   "SupportEmbitterPlayer": {
    "en": "Embitter",
    "zh_hans": "苦寒之意",
@@ -8274,13 +10428,13 @@
   },
   "SupportEmpoweredSparksPlayer": {
    "en": "Charged Sparks",
-   "zh_hans": "强化火花 I",
-   "zh_hant": "強化電球I"
+   "zh_hans": "充能电球",
+   "zh_hant": "蓄能電球"
   },
   "SupportEmpoweredSparksPlayerTwo": {
    "en": "Polar Sparks",
-   "zh_hans": "强化火花 II",
-   "zh_hant": "強化電球II"
+   "zh_hans": "极地电球",
+   "zh_hant": "極性電球"
   },
   "SupportEncroachingGroundPlayer": {
    "en": "Encroaching Ground",
@@ -8317,10 +10471,20 @@
    "zh_hans": "伊奥尼尔的雷霆",
    "zh_hant": "伊歐涅的雷霆"
   },
+  "SupportErodingSandsPlayer": {
+   "en": "Eroding Sands",
+   "zh_hans": "侵蚀之沙",
+   "zh_hant": "腐蝕沙塵"
+  },
   "SupportEscalatingPoisonPlayer": {
    "en": "Escalating Poison",
    "zh_hans": "毒性加剧",
    "zh_hant": "遞增之毒"
+  },
+  "SupportEscalatingTotemsPlayer": {
+   "en": "Escalating Totems",
+   "zh_hans": "增强图腾",
+   "zh_hant": "劇化圖騰"
   },
   "SupportEshsProwess": {
    "en": "Esh's Prowess",
@@ -8346,6 +10510,11 @@
    "en": "Excise",
    "zh_hans": "净除",
    "zh_hant": "切除"
+  },
+  "SupportExcisionPlayer": {
+   "en": "Excision",
+   "zh_hans": "剜除",
+   "zh_hant": "割除"
   },
   "SupportExecratePlayer": {
    "en": "Execrate",
@@ -8379,7 +10548,7 @@
   },
   "SupportExploitWeaknessPlayer": {
    "en": "Exploit Weakness",
-   "zh_hans": "开发要害",
+   "zh_hans": "弱点击破",
    "zh_hant": "攻其之弱"
   },
   "SupportExplosiveGrowthPlayer": {
@@ -8389,8 +10558,13 @@
   },
   "SupportExplosiveGrowthPlayerTwo": {
    "en": "Malignant Growth",
-   "zh_hans": "迅猛绽放II",
-   "zh_hant": "飛速生長II"
+   "zh_hans": "恶性生长",
+   "zh_hant": "惡性生長"
+  },
+  "SupportExplosiveRetreatPlayer": {
+   "en": "Explosive Retreat",
+   "zh_hans": "爆破撤退",
+   "zh_hant": "炸裂撤離"
   },
   "SupportExposingCryPlayer": {
    "en": "Exposing Cry",
@@ -8404,8 +10578,8 @@
   },
   "SupportFanTheFlamesPlayer": {
    "en": "Fan The Flames I",
-   "zh_hans": "煽风点火",
-   "zh_hant": "灼炎扇舞I"
+   "zh_hans": "煽风点火 I",
+   "zh_hant": "灼炎扇舞 I"
   },
   "SupportFanTheFlamesPlayerTwo": {
    "en": "Fan The Flames II",
@@ -8447,6 +10621,11 @@
    "zh_hans": "火焰曝露",
    "zh_hant": "火焰曝曬"
   },
+  "SupportFireInhibitionPlayer": {
+   "en": "Fire Inhibitor",
+   "zh_hans": "火焰抑制器",
+   "zh_hant": "火焰抑制"
+  },
   "SupportFireMasteryPlayer": {
    "en": "Fire Mastery",
    "zh_hans": "火焰专精",
@@ -8469,18 +10648,18 @@
   },
   "SupportFlamepiercePlayer": {
    "en": "Innocence's Ambition",
-   "zh_hans": "烈焰穿刺",
-   "zh_hant": "烈焰穿透"
+   "zh_hans": "无罪的野心",
+   "zh_hant": "善的雄心"
   },
   "SupportFleetingRemnantsPlayer": {
    "en": "Harmonic Remnants I",
    "zh_hans": "和谐残迹 I",
-   "zh_hant": "和諧的痕跡 I"
+   "zh_hant": "和諧痕跡 I"
   },
   "SupportFleetingRemnantsPlayerTwo": {
    "en": "Harmonic Remnants II",
    "zh_hans": "和谐残迹 II",
-   "zh_hant": "和諧的痕跡 II"
+   "zh_hant": "和諧痕跡 II"
   },
   "SupportFlukePlayer": {
    "en": "Fluke",
@@ -8497,10 +10676,15 @@
    "zh_hans": "聚焦诅咒",
    "zh_hant": "專注詛咒"
   },
+  "SupportFontofAngerPlayer": {
+   "en": "Font of Anger",
+   "zh_hans": "愤怒之泉",
+   "zh_hant": "憤怒之泉"
+  },
   "SupportForkPlayer": {
    "en": "Fork",
    "zh_hans": "分叉",
-   "zh_hant": "分岔"
+   "zh_hant": "分裂"
   },
   "SupportFreezePlayer": {
    "en": "Freeze",
@@ -8509,23 +10693,28 @@
   },
   "SupportFreezeforkPlayer": {
    "en": "Sin's Lament",
-   "zh_hans": "冻结分叉",
-   "zh_hant": "冰凍之叉"
+   "zh_hans": "罪孽的悲叹",
+   "zh_hant": "罪的哀嘆"
   },
   "SupportFrenziedRipostePlayer": {
    "en": "Frenzied Riposte",
    "zh_hans": "狂怒反击",
    "zh_hant": "狂亂反擊"
   },
+  "SupportFrenzyOnDismemberPlayer": {
+   "en": "Frenzied Slicing",
+   "zh_hans": "狂怒斩击",
+   "zh_hant": "狂怒切割"
+  },
   "SupportFreshClipPlayer": {
    "en": "Fresh Clip",
-   "zh_hans": "新装箭匣 I",
-   "zh_hant": "全新彈夾 I"
+   "zh_hans": "新装箭匣",
+   "zh_hant": "全新彈匣"
   },
   "SupportFreshClipPlayerTwo": {
    "en": "Rapid Clip",
-   "zh_hans": "新装箭匣 II",
-   "zh_hant": "全新彈夾 II"
+   "zh_hans": "快速箭匣",
+   "zh_hant": "迅敏彈匣"
   },
   "SupportFrostfirePlayer": {
    "en": "Frostfire",
@@ -8536,6 +10725,16 @@
    "en": "Frozen Spite",
    "zh_hans": "冰冻怨恨",
    "zh_hant": "凍結怨恨"
+  },
+  "SupportGalvanisingBladesPlayer": {
+   "en": "Galvanising Blades I",
+   "zh_hans": "电光之刃 I",
+   "zh_hant": "雷導利刃 I"
+  },
+  "SupportGalvanisingBladesPlayerTwo": {
+   "en": "Galvanising Blades II",
+   "zh_hans": "电光之刃 II",
+   "zh_hant": "雷導利刃 II"
   },
   "SupportGambleshotPlayer": {
    "en": "Gambleshot",
@@ -8552,10 +10751,30 @@
    "zh_hans": "冰川",
    "zh_hant": "冰河"
   },
+  "SupportGloryOnKillPlayer": {
+   "en": "Glorious Carnage",
+   "zh_hans": "光耀屠杀",
+   "zh_hant": "榮耀屠戮"
+  },
   "SupportGorgePlayer": {
    "en": "Gorge",
    "zh_hans": "狼吞虎咽",
    "zh_hant": "峽谷"
+  },
+  "SupportGougePlayer": {
+   "en": "Gouge",
+   "zh_hans": "穿凿",
+   "zh_hant": "挖鑿"
+  },
+  "SupportGroundingRodPlayer": {
+   "en": "Grounding Rod",
+   "zh_hans": "引雷之柱",
+   "zh_hant": "接地棒"
+  },
+  "SupportGrowingStormsPlayer": {
+   "en": "Growing Storm",
+   "zh_hans": "膨胀风暴",
+   "zh_hant": "成長風暴"
   },
   "SupportGuatelitzisAblationPlayer": {
    "en": "Guatelitzi's Ablation",
@@ -8655,7 +10874,7 @@
   "SupportHolyDescentPlayer": {
    "en": "Holy Descent",
    "zh_hans": "神圣降临",
-   "zh_hant": "神聖血統"
+   "zh_hant": "神聖降臨"
   },
   "SupportHourglassPlayer": {
    "en": "Hourglass",
@@ -8666,6 +10885,11 @@
    "en": "Hulking Minions",
    "zh_hans": "魁梧仆从",
    "zh_hant": "巨大召喚物"
+  },
+  "SupportHyrrisDrawPlayer": {
+   "en": "Hyrri's Draw",
+   "zh_hans": "西里之引",
+   "zh_hant": "西里的牽引"
   },
   "SupportIceBitePlayer": {
    "en": "Ice Bite I",
@@ -8689,8 +10913,8 @@
   },
   "SupportIgniteDurationPlayerThree": {
    "en": "Inferno",
-   "zh_hans": "长明烈焰 III",
-   "zh_hant": "永恆烈焰 III"
+   "zh_hans": "炼狱火海",
+   "zh_hant": "煉獄"
   },
   "SupportIgniteDurationPlayerTwo": {
    "en": "Eternal Flame II",
@@ -8714,13 +10938,33 @@
   },
   "SupportImmolatePlayer": {
    "en": "Immolate",
-   "zh_hans": "献祭",
+   "zh_hans": "焚祭",
    "zh_hant": "犧牲"
   },
   "SupportImpalePlayer": {
    "en": "Impale",
    "zh_hans": "穿刺",
    "zh_hant": "穿刺"
+  },
+  "SupportImpalingBladePlayer": {
+   "en": "Impaling Blade I",
+   "zh_hans": "穿刺之刃 I",
+   "zh_hant": "穿刺利刃 I"
+  },
+  "SupportImpalingBladePlayerThree": {
+   "en": "Impaling Blade III",
+   "zh_hans": "穿刺之刃 III",
+   "zh_hant": "穿刺利刃 III"
+  },
+  "SupportImpalingBladePlayerTwo": {
+   "en": "Impaling Blade II",
+   "zh_hans": "穿刺之刃 II",
+   "zh_hant": "穿刺利刃 II"
+  },
+  "SupportImpendingDoomTwoPlayer": {
+   "en": "Imminent Doom",
+   "zh_hans": "末日将至",
+   "zh_hant": "緊迫厄運"
   },
   "SupportIncisionPlayer": {
    "en": "Incision",
@@ -8744,13 +10988,18 @@
   },
   "SupportInevitableCriticalsPlayer": {
    "en": "Inexorable Critical",
-   "zh_hans": "命定绝杀 I",
-   "zh_hant": "無情暴擊 I"
+   "zh_hans": "无情暴击",
+   "zh_hant": "無情暴擊"
   },
   "SupportInevitableCriticalsPlayerTwo": {
    "en": "Avowed Inexorable Critical",
-   "zh_hans": "命定绝杀 II",
-   "zh_hant": "無情暴擊 II"
+   "zh_hans": "誓约无情暴击",
+   "zh_hant": "宣誓無情暴擊"
+  },
+  "SupportInfernalEmpowermentPlayer": {
+   "en": "Infernal Empowerment",
+   "zh_hans": "炼狱强化",
+   "zh_hant": "煉獄強化"
   },
   "SupportInfernalLegionPlayer": {
    "en": "Infernal Legion I",
@@ -8767,6 +11016,11 @@
    "zh_hans": "炎军 II",
    "zh_hant": "煉獄軍團 II"
   },
+  "SupportInfusionInhibitionPlayer": {
+   "en": "Infusion Inhibitor",
+   "zh_hans": "灌注抑制器",
+   "zh_hant": "灌注抑制"
+  },
   "SupportInnervatePlayer": {
    "en": "Innervate",
    "zh_hans": "闪电支配",
@@ -8779,28 +11033,33 @@
   },
   "SupportInterludePlayer": {
    "en": "Remnant Potency",
-   "zh_hans": "残片效能 I",
-   "zh_hant": "痕跡強度 I"
+   "zh_hans": "残片效能",
+   "zh_hant": "痕跡強度"
   },
   "SupportInterludePlayerThree": {
    "en": "Remnant Potency III",
    "zh_hans": "残片效能 III",
-   "zh_hant": "痕跡強度 III"
+   "zh_hant": "痕跡強度 II"
   },
   "SupportInterludePlayerTwo": {
    "en": "Remnant Resonance",
-   "zh_hans": "残片效能 II",
-   "zh_hant": "痕跡強度 II"
+   "zh_hans": "残片共鸣",
+   "zh_hant": "痕跡迴響"
   },
   "SupportJaggedGroundPlayer": {
    "en": "Jagged Ground",
-   "zh_hans": "崎岖之地 I",
-   "zh_hant": "碎裂地面 I"
+   "zh_hans": "崎岖之地",
+   "zh_hant": "碎裂地面"
   },
   "SupportJaggedGroundPlayerTwo": {
    "en": "Tectonic Ground",
-   "zh_hans": "崎岖之地 II",
-   "zh_hant": "碎裂地面 II"
+   "zh_hans": "断层地面",
+   "zh_hant": "震構地面"
+  },
+  "SupportJaggedGroundThreePlayer": {
+   "en": "Unstable Ground",
+   "zh_hans": "摇晃地面",
+   "zh_hant": "不穩定地面"
   },
   "SupportKalisasCrescendoPlayer": {
    "en": "Kalisa's Crescendo",
@@ -8887,6 +11146,11 @@
    "zh_hans": "闪电曝露",
    "zh_hant": "閃電曝曬"
   },
+  "SupportLightningInhibitionPlayer": {
+   "en": "Lightning Inhibitor",
+   "zh_hans": "闪电抑制器",
+   "zh_hant": "閃電抑制"
+  },
   "SupportLightningMasteryPlayer": {
    "en": "Lightning Mastery",
    "zh_hans": "闪电专精",
@@ -8894,13 +11158,13 @@
   },
   "SupportLivingLightningPlayer": {
    "en": "Living Lightning I",
-   "zh_hans": "活体闪电",
-   "zh_hant": "活躍閃電"
+   "zh_hans": "活体闪电 I",
+   "zh_hant": "活體閃電 I"
   },
   "SupportLivingLightningPlayerTwo": {
    "en": "Living Lightning II",
    "zh_hans": "活体闪电 II",
-   "zh_hant": "活躍閃電 II"
+   "zh_hant": "活體閃電 II"
   },
   "SupportLockdownPlayer": {
    "en": "Lockdown",
@@ -8921,6 +11185,16 @@
    "en": "Loyalty",
    "zh_hans": "忠诚",
    "zh_hant": "忠誠"
+  },
+  "SupportLunarBombardmentPlayer": {
+   "en": "Lunar Bombardment",
+   "zh_hans": "月华轰击",
+   "zh_hant": "月影轟擊"
+  },
+  "SupportLundarasGalePlayer": {
+   "en": "Lundara's Gale",
+   "zh_hans": "兰拉之飓风",
+   "zh_hant": "倫達之風"
   },
   "SupportMagneticRemnantsPlayer": {
    "en": "Magnetic Remnants",
@@ -8952,6 +11226,11 @@
    "zh_hans": "魔力耀斑",
    "zh_hant": "魔力閃焰"
   },
+  "SupportManaFlareTwoPlayer": {
+   "en": "Mana Burst",
+   "zh_hans": "魔力迸发",
+   "zh_hant": "魔力迸發"
+  },
   "SupportManaFlaskPlayer": {
    "en": "Mana Bounty",
    "zh_hans": "魔力丰沛",
@@ -8974,8 +11253,8 @@
   },
   "SupportMarkForDeathPlayer": {
    "en": "Mark for Death I",
-   "zh_hans": "死亡印记",
-   "zh_hant": "死亡標記"
+   "zh_hans": "死亡印记 I",
+   "zh_hant": "死亡標記 I"
   },
   "SupportMarkForDeathPlayerTwo": {
    "en": "Mark for Death II",
@@ -8984,8 +11263,8 @@
   },
   "SupportMarkOfSiphoningPlayer": {
    "en": "Mark of Siphoning I",
-   "zh_hans": "虹吸印记",
-   "zh_hant": "汲取印記"
+   "zh_hans": "虹吸印记 I",
+   "zh_hant": "汲取印記 I"
   },
   "SupportMarkOfSiphoningPlayerTwo": {
    "en": "Mark of Siphoning II",
@@ -9006,6 +11285,11 @@
    "en": "Medved's Felling",
    "zh_hans": "梅德维德的砍伐",
    "zh_hant": "梅德偉的殞落"
+  },
+  "SupportMeginordsPridePlayer": {
+   "en": "Meginord's Pride",
+   "zh_hans": "梅吉诺德的傲慢",
+   "zh_hant": "梅吉諾德的驕傲"
   },
   "SupportMeleePhysicalDamagePlayer": {
    "en": "Heavy Swing",
@@ -9062,6 +11346,11 @@
    "zh_hans": "莫丽根的洞察",
    "zh_hant": "莫里根的洞察"
   },
+  "SupportMultiTrapPlayer": {
+   "en": "Multitrap",
+   "zh_hans": "多重陷阱",
+   "zh_hant": "多重陷阱"
+  },
   "SupportMultishotPlayer": {
    "en": "Multishot I",
    "zh_hans": "多重射击 I",
@@ -9092,6 +11381,11 @@
    "zh_hans": "神经超载",
    "zh_hant": "神經超載"
   },
+  "SupportNgamahusFirePlayer": {
+   "en": "Ngamahu's Fire",
+   "zh_hans": "努葛玛呼之火",
+   "zh_hant": "拿瑪乎之火"
+  },
   "SupportNimbleReloadPlayer": {
    "en": "Nimble Reload",
    "zh_hans": "敏捷装填",
@@ -9099,13 +11393,13 @@
   },
   "SupportNovaProjectilesPlayer": {
    "en": "Nova Projectiles",
-   "zh_hans": "新星投射物 I",
-   "zh_hant": "新星投射物I"
+   "zh_hans": "新星投射物",
+   "zh_hant": "新星投射物"
   },
   "SupportNovaProjectilesTwoPlayer": {
    "en": "Burst Nova",
-   "zh_hans": "新星投射物 II",
-   "zh_hant": "新星投射物II"
+   "zh_hans": "爆裂新星",
+   "zh_hant": "新星迸裂"
   },
   "SupportOisinsOathPlayer": {
    "en": "Oisin's Oath",
@@ -9122,25 +11416,55 @@
    "zh_hans": "欧罗什的傲慢",
    "zh_hant": "奧爾羅斯的傲慢"
   },
+  "SupportOpenWoundPlayer": {
+   "en": "Open Wound",
+   "zh_hans": "开放创口",
+   "zh_hant": "開放性傷口"
+  },
+  "SupportOpenWoundPlayerTwo": {
+   "en": "Open Wound II",
+   "zh_hans": "开放创口 II",
+   "zh_hant": "開放性傷口 II"
+  },
   "SupportOpeningMovePlayer": {
    "en": "Opening Move",
    "zh_hans": "起手式",
    "zh_hant": "先聲奪人"
   },
+  "SupportOverchannelPlayer": {
+   "en": "Overchannel",
+   "zh_hans": "超载引导",
+   "zh_hant": "過度引導"
+  },
   "SupportOverchargePlayer": {
    "en": "Overamplification",
-   "zh_hans": "过载",
-   "zh_hant": "強化聚能"
+   "zh_hans": "过度增幅",
+   "zh_hant": "超載增幅"
+  },
+  "SupportOverchargeTwoPlayer": {
+   "en": "Amplification",
+   "zh_hans": "增幅",
+   "zh_hant": "放大增幅"
   },
   "SupportOverextendPlayer": {
    "en": "Overextend",
    "zh_hans": "竭力痛击",
    "zh_hant": "過分擴張"
   },
+  "SupportOverpoweringFuryPlayer": {
+   "en": "Overpowering Fury",
+   "zh_hans": "无上狂怒",
+   "zh_hant": "壓倒性狂怒"
+  },
   "SupportOverreachPlayer": {
    "en": "Overreach",
    "zh_hans": "过度延伸",
    "zh_hant": "無遠弗屆"
+  },
+  "SupportParryArmourBreakPlayer": {
+   "en": "Shattering Parry",
+   "zh_hans": "碎裂招架",
+   "zh_hant": "碎裂招架"
   },
   "SupportPayloadPlayer": {
    "en": "Payload",
@@ -9204,8 +11528,8 @@
   },
   "SupportPinPlayer": {
    "en": "Pin",
-   "zh_hans": "定身 I",
-   "zh_hant": "釘身 I"
+   "zh_hans": "定身",
+   "zh_hant": "釘身"
   },
   "SupportPinPlayerThree": {
    "en": "Pin III",
@@ -9217,10 +11541,20 @@
    "zh_hans": "定身 II",
    "zh_hant": "釘身 II"
   },
+  "SupportPinnedPlayer": {
+   "en": "Pinned",
+   "zh_hans": "定身",
+   "zh_hant": "釘身"
+  },
   "SupportPinpointCriticalPlayer": {
    "en": "Pinpoint Critical",
    "zh_hans": "精准暴击",
    "zh_hant": "精確暴擊"
+  },
+  "SupportPlannedFusePlayer": {
+   "en": "Planned Fuse",
+   "zh_hans": "预设引信",
+   "zh_hant": "計妥引線"
   },
   "SupportPoisonPlayer": {
    "en": "Poison I",
@@ -9249,12 +11583,12 @@
   },
   "SupportPracticalMagicPlayer": {
    "en": "Practical Magic",
-   "zh_hans": "实用魔法I",
-   "zh_hant": "實用魔法 I"
+   "zh_hans": "实用魔法",
+   "zh_hant": "實用魔法"
   },
   "SupportPracticalMagicPlayerTwo": {
    "en": "Practical Magic II",
-   "zh_hans": "实用魔法II",
+   "zh_hans": "实用魔法 II",
    "zh_hant": "實用魔法 II"
   },
   "SupportPracticedComboPlayer": {
@@ -9274,38 +11608,43 @@
   },
   "SupportProfanityPlayer": {
    "en": "Profanity",
-   "zh_hans": "不敬 I",
-   "zh_hant": "褻瀆 I"
+   "zh_hans": "亵渎",
+   "zh_hant": "瀆神"
   },
   "SupportProfanityPlayerTwo": {
    "en": "Pervasive Profanity",
-   "zh_hans": "不敬 II",
-   "zh_hant": "褻瀆 II"
+   "zh_hans": "弥漫亵渎",
+   "zh_hant": "全境瀆神"
   },
   "SupportProjectileAccelerationPlayer": {
    "en": "Projectile Acceleration",
-   "zh_hans": "投射物加速 I",
-   "zh_hant": "投射物加速 I"
+   "zh_hans": "投射物加速",
+   "zh_hant": "投射物加速"
   },
   "SupportProjectileAccelerationPlayerThree": {
    "en": "Ballistics",
-   "zh_hans": "投射物加速 III",
-   "zh_hant": "投射物加速 III"
+   "zh_hans": "弹道学",
+   "zh_hant": "彈道學"
   },
   "SupportProjectileAccelerationPlayerTwo": {
    "en": "Phasing",
-   "zh_hans": "投射物加速 II",
-   "zh_hant": "投射物加速 II"
+   "zh_hans": "迷踪",
+   "zh_hant": "相位"
   },
   "SupportProjectileDecelerationPlayer": {
    "en": "Heavy Projectiles I",
-   "zh_hans": "投射物减速 I",
-   "zh_hant": "投射物減速 I"
+   "zh_hans": "沉重投射物 I",
+   "zh_hant": "沉重投射物 I"
   },
   "SupportProjectileDecelerationPlayerTwo": {
    "en": "Heavy Projectiles II",
-   "zh_hans": "投射物减速 II",
-   "zh_hant": "投射物減速 II"
+   "zh_hans": "沉重投射物 II",
+   "zh_hant": "沉重投射物 II"
+  },
+  "SupportProlongedElectrocutionPlayer": {
+   "en": "Prolonged Electrocution",
+   "zh_hans": "持久触电",
+   "zh_hant": "觸電延長"
   },
   "SupportPrototypeSeventeenPlayer": {
    "en": "Prototype Seventeen",
@@ -9315,7 +11654,17 @@
   "SupportPunchThroughPlayer": {
    "en": "Punch Through",
    "zh_hans": "击穿",
-   "zh_hant": "透勁拳"
+   "zh_hant": "貫穿打擊"
+  },
+  "SupportPuppetMasterPlayer": {
+   "en": "Puppet Master I",
+   "zh_hans": "傀儡大师 I",
+   "zh_hant": "魁儡大師 I"
+  },
+  "SupportPuppetMasterTwoPlayer": {
+   "en": "Puppet Master II",
+   "zh_hans": "傀儡大师 II",
+   "zh_hant": "魁儡大師 II"
   },
   "SupportPursuitPlayer": {
    "en": "Pursuit I",
@@ -9331,6 +11680,11 @@
    "en": "Pursuit II",
    "zh_hans": "迫近追逐 II",
    "zh_hant": "追擊 II"
+  },
+  "SupportQuenchPlayer": {
+   "en": "Quench",
+   "zh_hans": "淬灭",
+   "zh_hant": "淬火"
   },
   "SupportQuillburstPlayer": {
    "en": "Quill Burst",
@@ -9379,8 +11733,8 @@
   },
   "SupportRapidAttacksPlayerThree": {
    "en": "Frantic Rapid Attacks",
-   "zh_hans": "快速攻击 III",
-   "zh_hant": "疾速攻擊 III"
+   "zh_hans": "狂乱速攻",
+   "zh_hant": "驟雨狂襲"
   },
   "SupportRapidAttacksPlayerTwo": {
    "en": "Rapid Attacks II",
@@ -9394,8 +11748,8 @@
   },
   "SupportRapidCastingPlayerThree": {
    "en": "Shifting Rapid Casting",
-   "zh_hans": "快速施法 III",
-   "zh_hant": "疾速施法 III"
+   "zh_hans": "变幻快速施法",
+   "zh_hant": "變形疾速施法"
   },
   "SupportRapidCastingPlayerTwo": {
    "en": "Rapid Casting II",
@@ -9419,8 +11773,8 @@
   },
   "SupportRefractionPlayerThree": {
    "en": "Subjugation",
-   "zh_hans": "折射 III",
-   "zh_hant": "折射 III"
+   "zh_hans": "强控",
+   "zh_hant": "征服"
   },
   "SupportRefractionPlayerTwo": {
    "en": "Refraction II",
@@ -9446,6 +11800,21 @@
    "en": "Rending Apex",
    "zh_hans": "撕裂巅峰",
    "zh_hant": "撕裂頂點"
+  },
+  "SupportReprievePlayer": {
+   "en": "Reprieve",
+   "zh_hans": "援护",
+   "zh_hant": "緩行"
+  },
+  "SupportResilientShadesPlayer": {
+   "en": "Resilient Shades I",
+   "zh_hans": "坚韧幽影 I",
+   "zh_hant": "頑強幽影 I"
+  },
+  "SupportResilientShadesPlayerTwo": {
+   "en": "Resilient Shades II",
+   "zh_hans": "坚韧幽影 II",
+   "zh_hant": "頑強幽影 II"
   },
   "SupportRetaliatePlayer": {
    "en": "Retaliate I",
@@ -9524,7 +11893,7 @@
   },
   "SupportRupturePlayer": {
    "en": "Compound Fracture",
-   "zh_hans": "残破",
+   "zh_hans": "破裂之境",
    "zh_hant": "殘破"
   },
   "SupportRustedSpikesPlayer": {
@@ -9551,6 +11920,16 @@
    "en": "Salvo",
    "zh_hans": "齐射",
    "zh_hant": "齊射"
+  },
+  "SupportSandCoatedPlayer": {
+   "en": "Sand and Death",
+   "zh_hans": "黄沙与死亡",
+   "zh_hant": "沙與死"
+  },
+  "SupportSandstormPlayer": {
+   "en": "Sandstorm",
+   "zh_hans": "沙暴",
+   "zh_hant": "沙塵暴"
   },
   "SupportScouringFlamePlayer": {
    "en": "Scouring Flame",
@@ -9582,10 +11961,30 @@
    "zh_hans": "炽天使之心",
    "zh_hant": "神使之心"
   },
+  "SupportSevirasHungerPlayer": {
+   "en": "Silas' Hunger",
+   "zh_hans": "希拉斯的饥渴",
+   "zh_hant": "賽拉斯的饑渴"
+  },
+  "SupportSevirasMalicePlayer": {
+   "en": "Sevira's Malice",
+   "zh_hans": "塞维拉的恶意",
+   "zh_hant": "瑟薇拉的怨恨"
+  },
+  "SupportSevirasWrathPlayer": {
+   "en": "Greatwolf's Bane",
+   "zh_hans": "巨狼克星",
+   "zh_hant": "巨狼之災"
+  },
+  "SupportSharpenedBladesPlayer": {
+   "en": "Sharpened Blades",
+   "zh_hans": "锐化之刃",
+   "zh_hant": "利刃打磨"
+  },
   "SupportShockConductionPlayer": {
    "en": "Shock Conduction I",
-   "zh_hans": "感电传导",
-   "zh_hant": "感電傳導"
+   "zh_hans": "感电传导 I",
+   "zh_hant": "感電傳導 I"
   },
   "SupportShockConductionPlayerTwo": {
    "en": "Shock Conduction II",
@@ -9617,6 +12016,16 @@
    "zh_hans": "短暂引信 II",
    "zh_hant": "易怒 II"
   },
+  "SupportSittingDuckPlayer": {
+   "en": "Sitting Duck",
+   "zh_hans": "活靶子",
+   "zh_hant": "活靶"
+  },
+  "SupportSkitterbotsPlayer": {
+   "en": "Skitterbots",
+   "zh_hans": "探测机兽",
+   "zh_hant": "探測機獸"
+  },
   "SupportSkitteringStonePlayer": {
    "en": "Skittering Stone I",
    "zh_hans": "飞掠石 I",
@@ -9637,10 +12046,25 @@
    "zh_hans": "减速效能",
    "zh_hant": "緩速強度"
   },
+  "SupportSoleraisSpitePlayer": {
+   "en": "Solerai's Spite",
+   "zh_hans": "索瑞的怨怒",
+   "zh_hant": "索拉萊的憎恨"
+  },
   "SupportSparPlayer": {
    "en": "Spar",
    "zh_hans": "角力",
    "zh_hant": "打擊練習"
+  },
+  "SupportSpectralStaggershotPlayer": {
+   "en": "Spectral Staggershot",
+   "zh_hans": "幻灵搓射",
+   "zh_hant": "靈體錯射"
+  },
+  "SupportSpectralTwinshotPlayer": {
+   "en": "Spectral Twinshot",
+   "zh_hans": "幻灵双射",
+   "zh_hant": "靈體雙射"
   },
   "SupportSpectralVolleyPlayer": {
    "en": "Spectral Volley",
@@ -9656,6 +12080,11 @@
    "en": "Spell Echo",
    "zh_hans": "施法回响",
    "zh_hant": "法術迴響"
+  },
+  "SupportSplinteringIcePlayer": {
+   "en": "Splintering Ice",
+   "zh_hans": "碎裂寒冰",
+   "zh_hant": "散碎冰晶"
   },
   "SupportSplinteringTotemPlayer": {
    "en": "Splinter Totem I",
@@ -9724,13 +12153,18 @@
   },
   "SupportStunPlayerThree": {
    "en": "Relentless Stun",
-   "zh_hans": "晕眩 III",
-   "zh_hant": "暈眩 III"
+   "zh_hans": "无休晕眩",
+   "zh_hant": "無情暈眩"
   },
   "SupportStunPlayerTwo": {
    "en": "Stun II",
    "zh_hans": "晕眩 II",
    "zh_hant": "暈眩 II"
+  },
+  "SupportStunforgedPlayer": {
+   "en": "Stunforged",
+   "zh_hans": "晕眩锤锻",
+   "zh_hant": "暈眩斷造"
   },
   "SupportStyrnsFerocity": {
    "en": "Styrn's Ferocity",
@@ -9749,8 +12183,8 @@
   },
   "SupportSwiftAfflictionPlayerThree": {
    "en": "Acute Affliction",
-   "zh_hans": "极速腐化 III",
-   "zh_hant": "極速苦痛 III"
+   "zh_hans": "剧烈腐化",
+   "zh_hant": "迅疾苦痛"
   },
   "SupportSwiftAfflictionPlayerTwo": {
    "en": "Swift Affliction II",
@@ -9804,8 +12238,8 @@
   },
   "SupportThrillOfTheKillPlayer": {
    "en": "Thrill of the Kill I",
-   "zh_hans": "杀戮快感",
-   "zh_hant": "殺戮渴望"
+   "zh_hans": "杀戮快感 I",
+   "zh_hant": "殺戮渴望 I"
   },
   "SupportThrillOfTheKillPlayerTwo": {
    "en": "Thrill of the Kill II",
@@ -9879,13 +12313,13 @@
   },
   "SupportUpheavalPlayer": {
    "en": "Upheaval",
-   "zh_hans": "剧变 I",
-   "zh_hant": "動亂 I"
+   "zh_hans": "剧变",
+   "zh_hant": "動盪"
   },
   "SupportUpheavalPlayerTwo": {
    "en": "Seismic Upheaval",
-   "zh_hans": "剧变 II",
-   "zh_hant": "動亂 II"
+   "zh_hans": "震地剧变",
+   "zh_hant": "地層動盪"
   },
   "SupportUpwellingPlayer": {
    "en": "Upwelling I",
@@ -9895,7 +12329,7 @@
   "SupportUpwellingPlayerTwo": {
    "en": "Upwelling II",
    "zh_hans": "升流 II",
-   "zh_hant": "湧升流 I"
+   "zh_hant": "湧升流 II"
   },
   "SupportUrgentTotemsPlayer": {
    "en": "Urgent Totems I",
@@ -9922,6 +12356,11 @@
    "zh_hans": "乌尔尼多的拥抱",
    "zh_hant": "烏爾尼多的擁抱"
   },
+  "SupportVampirismPlayer": {
+   "en": "Vampirism",
+   "zh_hans": "吸血主义",
+   "zh_hant": "吸血主義"
+  },
   "SupportVanguardPlayer": {
    "en": "Vanguard I",
    "zh_hans": "先锋 I",
@@ -9947,6 +12386,11 @@
    "zh_hans": "薇伦塔之推进",
    "zh_hant": "范尼達的奮進"
   },
+  "SupportViridisLeadPlayer": {
+   "en": "Viridi's Lead",
+   "zh_hans": "翠绿之引",
+   "zh_hant": "維里迪的指引"
+  },
   "SupportVitalityPlayer": {
    "en": "Vitality I",
    "zh_hans": "活力 I",
@@ -9956,6 +12400,11 @@
    "en": "Vitality II",
    "zh_hans": "活力 II",
    "zh_hant": "活力 II"
+  },
+  "SupportVolatileShadesPlayer": {
+   "en": "Volatile Shades",
+   "zh_hans": "无常幽影",
+   "zh_hant": "幽影爆炸"
   },
   "SupportVolatilityPlayer": {
    "en": "Volatility",
@@ -10002,6 +12451,16 @@
    "zh_hans": "温热血脉",
    "zh_hant": "滿腔熱血"
   },
+  "SupportWastingHexPlayer": {
+   "en": "Wasting Hex",
+   "zh_hans": "衰败魔蛊",
+   "zh_hant": "敗亡咒術"
+  },
+  "SupportWideStancePlayer": {
+   "en": "Cleaving Stance",
+   "zh_hans": "劈砍姿态",
+   "zh_hant": "斬切姿態"
+  },
   "SupportWildfirePlayer": {
    "en": "Wildfire",
    "zh_hans": "野火",
@@ -10021,6 +12480,11 @@
    "en": "Wildshards II",
    "zh_hans": "狂野碎片 II",
    "zh_hant": "野性碎片 II"
+  },
+  "SupportWindBladesPlayer": {
+   "en": "Wind Blades",
+   "zh_hans": "疾风刃",
+   "zh_hant": "疾風刀刃"
   },
   "SupportWindowOfOpportunityPlayer": {
    "en": "Window of Opportunity I",
@@ -10081,6 +12545,16 @@
    "en": "Tame Beast",
    "zh_hans": "驯服野兽",
    "zh_hant": "馴獸"
+  },
+  "TasaliosChargePlayer": {
+   "en": "Tasalio's Charge",
+   "zh_hans": "塔薩里奧的衝鋒",
+   "zh_hant": "塔薩里奧的衝鋒"
+  },
+  "TearThroughRealityPlayer": {
+   "en": "Tear Through Reality",
+   "zh_hans": "撕裂現實",
+   "zh_hant": "撕裂現實"
   },
   "TemperWeaponPlayer": {
    "en": "Temper Weapon",
@@ -10172,10 +12646,35 @@
    "zh_hans": "铁蒺藜之路",
    "zh_hant": "蒺藜之徑"
   },
+  "TransiencePlayer": {
+   "en": "Transience",
+   "zh_hans": "刹那",
+   "zh_hant": "瞬息"
+  },
+  "TrapConduitBeamPlayer": {
+   "en": "Conduit",
+   "zh_hans": "能量连接",
+   "zh_hant": "導雷"
+  },
+  "TriggeredBloodMoonCrystalPlayer": {
+   "en": "Bloodmoon Crystals",
+   "zh_hans": "血月結晶",
+   "zh_hant": "血月結晶"
+  },
   "TriggeredMoltenShowerPlayer": {
    "en": "Molten Shower",
    "zh_hans": "熔岩骤雨",
    "zh_hant": "熔火噴濺"
+  },
+  "TriggeredMountainsWakePlayer": {
+   "en": "Mountain's Wake",
+   "zh_hans": "山嶺復甦",
+   "zh_hant": "山嶺復甦"
+  },
+  "TriggeredThunderousImpactPlayer": {
+   "en": "Thunderous Impact",
+   "zh_hans": "雷霆衝擊",
+   "zh_hant": "雷霆衝擊"
   },
   "TrinityPlayer": {
    "en": "Trinity",
@@ -10232,6 +12731,16 @@
    "zh_hans": "藤缠箭",
    "zh_hant": "藤蔓箭矢"
   },
+  "ViperStrikePlayer": {
+   "en": "Viper Strike",
+   "zh_hans": "蝮蛇打击",
+   "zh_hant": "毒蛇打擊"
+  },
+  "VipersBitePlayer": {
+   "en": "Viper's Bite",
+   "zh_hans": "毒蛇之咬",
+   "zh_hant": "毒蛇噬咬"
+  },
   "VirtuousBarrierPlayer": {
    "en": "Virtuous Barrier",
    "zh_hans": "美德壁垒",
@@ -10245,7 +12754,7 @@
   "VoidIllusionPlayer": {
    "en": "Void Illusion",
    "zh_hans": "虚空幻影",
-   "zh_hant": "虛空幻影"
+   "zh_hant": "虛空幻象"
   },
   "VolatileDeadPlayer": {
    "en": "Volatile Dead",
@@ -10292,6 +12801,11 @@
    "zh_hans": "结界仆从",
    "zh_hant": "戰縛召喚物"
   },
+  "WarmthPlayer": {
+   "en": "Warmth",
+   "zh_hans": "溫暖",
+   "zh_hant": "溫暖"
+  },
   "WaveOfFrostPlayer": {
    "en": "Wave of Frost",
    "zh_hans": "寒霜浪涌",
@@ -10302,10 +12816,25 @@
    "zh_hans": "混沌箭",
    "zh_hant": "混沌弩箭"
   },
+  "WeaverTrapThrowPlayer": {
+   "en": "Weaver's Trap",
+   "zh_hans": "织网者陷阱",
+   "zh_hant": "編織者陷阱"
+  },
+  "WerewolfPackPlayer": {
+   "en": "Werewolf Pack",
+   "zh_hans": "狼人群",
+   "zh_hant": "狼人群"
+  },
   "WhirlingAssaultPlayer": {
    "en": "Whirling Assault",
    "zh_hans": "旋风击",
    "zh_hant": "迴旋擊"
+  },
+  "WhirlingBladesPlayer": {
+   "en": "Whirling Blades",
+   "zh_hans": "回旋之刃",
+   "zh_hant": "迴旋之刃"
   },
   "WhirlingSlashPlayer": {
    "en": "Whirling Slash",
@@ -10316,6 +12845,11 @@
    "en": "Whirlwind Lance",
    "zh_hans": "旋风投枪",
    "zh_hant": "旋風之槍"
+  },
+  "WhispersOfTheDamnedPlayer": {
+   "en": "Whispers of the Damned",
+   "zh_hans": "亡者低语",
+   "zh_hant": "詛亡低語"
   },
   "WildProtectorPlayer": {
    "en": "Wild Protector",
@@ -10376,6 +12910,11 @@
    "en": "Shred",
    "zh_hans": "狼爪撕裂",
    "zh_hant": "裂碎"
+  },
+  "WorldcutterPlayer": {
+   "en": "Worldcutter",
+   "zh_hans": "裂界斩",
+   "zh_hant": "滅世天切"
   },
   "WyvernDevourPlayer": {
    "en": "Devour",

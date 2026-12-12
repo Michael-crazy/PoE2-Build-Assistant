@@ -1,0 +1,680 @@
+{
+ "metadata": {
+  "version": "poe2db-1.0",
+  "item_class": "previous_gem_names",
+  "note": "Names gems had before 1.0 (PoE2DB 2026-11-17 pages), mapped to the 1.0 English name by game id. For reading older shares and item texts only; PoB shows the 1.0 names. A previous name that is a current name of a gem is left out."
+ },
+ "gems": {
+  "Accelerated_Growth_II": {
+   "en": "Malignant Growth",
+   "zh_hans": "迅猛绽放II",
+   "zh_hant": "飛速生長II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemExplosiveGrowthTwo"
+   },
+   "previous_en": "Accelerated Growth II"
+  },
+  "Ambrosia": {
+   "en": "Ambrosia I",
+   "zh_hans": "仙馔",
+   "zh_hant": "仙饌蜜酒",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemAmbrosia"
+   },
+   "previous_en": "Ambrosia"
+  },
+  "Ambush": {
+   "en": "Find Weakness",
+   "zh_hans": "伏击",
+   "zh_hant": "伏擊",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemAmbush"
+   },
+   "previous_en": "Ambush"
+  },
+  "Ammo_Conservation_III": {
+   "en": "Measured Ammo Conservation",
+   "zh_hans": "节省弹药 III",
+   "zh_hant": "彈藥保存 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemAmmoConservationThree"
+   },
+   "previous_en": "Ammo Conservation III"
+  },
+  "Armour_Break_I": {
+   "en": "Armour Break",
+   "zh_hans": "护甲破损 I",
+   "zh_hant": "護甲破壞 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemSplinter"
+   },
+   "previous_en": "Armour Break I"
+  },
+  "Armour_Break_II": {
+   "en": "Armour Break II",
+   "zh_hans": "护甲破损 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemSplinterTwo"
+   },
+   "previous_en": "Armour Break II"
+  },
+  "Armour_Break_III": {
+   "en": "Armour Break III",
+   "zh_hans": "护甲破损 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemSplinterThree"
+   },
+   "previous_en": "Armour Break III"
+  },
+  "Bidding_III": {
+   "en": "Master's Will",
+   "zh_hans": "奉命 III",
+   "zh_hant": "出價 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemBiddingThree"
+   },
+   "previous_en": "Bidding III"
+  },
+  "Biting_Frost_I": {
+   "en": "Biting Frost I",
+   "zh_hant": "刺骨冰霜I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemBitingFrost"
+   },
+   "previous_en": "Biting Frost I"
+  },
+  "Biting_Frost_II": {
+   "en": "Biting Frost II",
+   "zh_hant": "刺骨冰霜II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemBitingFrostTwo"
+   },
+   "previous_en": "Biting Frost II"
+  },
+  "Blind_I": {
+   "en": "Surprise Attack",
+   "zh_hans": "致盲 I",
+   "zh_hant": "致盲 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemBlind"
+   },
+   "previous_en": "Blind I"
+  },
+  "Blind_II": {
+   "en": "Blinding Potency",
+   "zh_hans": "致盲 II",
+   "zh_hant": "致盲 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemBlindTwo"
+   },
+   "previous_en": "Blind II"
+  },
+  "Bounty_I": {
+   "en": "Bounty",
+   "zh_hans": "丰饶 I",
+   "zh_hant": "寶物 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemBounty"
+   },
+   "previous_en": "Bounty I"
+  },
+  "Brutality_III": {
+   "en": "Pure Brutality",
+   "zh_hans": "野性残暴 III",
+   "zh_hant": "野性殘暴 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemBrutalityThree"
+   },
+   "previous_en": "Brutality III"
+  },
+  "Cast_on_Dodge": {
+   "en": "Cast on Dodge",
+   "zh_hans": "躲闪时施放",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemCastOnDodge"
+   },
+   "previous_en": "Cast on Dodge"
+  },
+  "Combo_Finisher_I": {
+   "en": "Combo Finisher I",
+   "zh_hant": "連擊終結輔助 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemComboFinisher"
+   },
+   "previous_en": "Combo Finisher I"
+  },
+  "Combo_Finisher_II": {
+   "en": "Combo Finisher II",
+   "zh_hant": "連擊終結輔助 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemComboFinisherTwo"
+   },
+   "previous_en": "Combo Finisher II"
+  },
+  "Crescendo_III": {
+   "en": "Ancestral Crescendo",
+   "zh_hans": "渐入佳境 III",
+   "zh_hant": "逐漸增強 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemCrescendoThree"
+   },
+   "previous_en": "Crescendo III"
+  },
+  "Decaying_Hex": {
+   "en": "Decaying Hex",
+   "zh_hans": "衰颓魔蛊",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemDecayingHex"
+   },
+   "previous_en": "Decaying Hex"
+  },
+  "Durability": {
+   "en": "Durability I",
+   "zh_hans": "耐久度",
+   "zh_hant": "耐久",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemDurability"
+   },
+   "previous_en": "Durability"
+  },
+  "Elemental_Armament_III": {
+   "en": "Elemental Confluence",
+   "zh_hans": "元素军械 III",
+   "zh_hant": "元素武裝 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemPrimalArmamentThree"
+   },
+   "previous_en": "Elemental Armament III"
+  },
+  "Empowered_Sparks_I": {
+   "en": "Charged Sparks",
+   "zh_hans": "强化火花 I",
+   "zh_hant": "強化電球I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemEmpoweredSparks"
+   },
+   "previous_en": "Empowered Sparks I"
+  },
+  "Empowered_Sparks_II": {
+   "en": "Polar Sparks",
+   "zh_hans": "强化火花 II",
+   "zh_hant": "強化電球II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemEmpoweredSparksTwo"
+   },
+   "previous_en": "Empowered Sparks II"
+  },
+  "Eternal_Flame_III": {
+   "en": "Inferno",
+   "zh_hans": "长明烈焰 III",
+   "zh_hant": "永恆烈焰 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemEternalFlameThree"
+   },
+   "previous_en": "Eternal Flame III"
+  },
+  "Exploit_Weakness": {
+   "en": "Exploit Weakness",
+   "zh_hans": "开发要害",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemExploitWeakness"
+   },
+   "previous_en": "Exploit Weakness"
+  },
+  "Fan_The_Flames": {
+   "en": "Fan The Flames I",
+   "zh_hans": "煽风点火",
+   "zh_hant": "灼炎扇舞I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemFanTheFlames"
+   },
+   "previous_en": "Fan The Flames"
+  },
+  "Fire_Penetration_I": {
+   "en": "Elemental Penetration",
+   "zh_hans": "火焰穿透 I",
+   "zh_hant": "火焰穿透 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemFirePenetration"
+   },
+   "previous_en": "Fire Penetration I"
+  },
+  "Flamepierce": {
+   "en": "Innocence's Ambition",
+   "zh_hans": "烈焰穿刺",
+   "zh_hant": "烈焰穿透",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemFlamepierce"
+   },
+   "previous_en": "Flamepierce"
+  },
+  "Fork": {
+   "en": "Fork",
+   "zh_hant": "分岔",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemFork"
+   },
+   "previous_en": "Fork"
+  },
+  "Freezefork": {
+   "en": "Sin's Lament",
+   "zh_hans": "冻结分叉",
+   "zh_hant": "冰凍之叉",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemFreezefork"
+   },
+   "previous_en": "Freezefork"
+  },
+  "Fresh_Clip_I": {
+   "en": "Fresh Clip",
+   "zh_hans": "新装箭匣 I",
+   "zh_hant": "全新彈夾 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemFreshClip"
+   },
+   "previous_en": "Fresh Clip I"
+  },
+  "Fresh_Clip_II": {
+   "en": "Rapid Clip",
+   "zh_hans": "新装箭匣 II",
+   "zh_hant": "全新彈夾 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemFreshClipTwo"
+   },
+   "previous_en": "Fresh Clip II"
+  },
+  "Galvanic_Shards": {
+   "en": "Shockburst Shards",
+   "zh_hans": "电光散射",
+   "zh_hant": "電能碎片",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemGalvanicShards"
+   },
+   "previous_en": "Galvanic Shards"
+  },
+  "Harmonic_Remnants_I": {
+   "en": "Harmonic Remnants I",
+   "zh_hant": "和諧的痕跡 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemDissipate"
+   },
+   "previous_en": "Harmonic Remnants I"
+  },
+  "Harmonic_Remnants_II": {
+   "en": "Harmonic Remnants II",
+   "zh_hant": "和諧的痕跡 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemDissipateTwo"
+   },
+   "previous_en": "Harmonic Remnants II"
+  },
+  "Holy_Descent": {
+   "en": "Holy Descent",
+   "zh_hant": "神聖血統",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemHolyDescent"
+   },
+   "previous_en": "Holy Descent"
+  },
+  "Immolate": {
+   "en": "Immolate",
+   "zh_hans": "献祭",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemImmolate"
+   },
+   "previous_en": "Immolate"
+  },
+  "Inexorable_Critical_I": {
+   "en": "Inexorable Critical",
+   "zh_hans": "命定绝杀 I",
+   "zh_hant": "無情暴擊 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemInevitableCritical"
+   },
+   "previous_en": "Inexorable Critical I"
+  },
+  "Inexorable_Critical_II": {
+   "en": "Avowed Inexorable Critical",
+   "zh_hans": "命定绝杀 II",
+   "zh_hant": "無情暴擊 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemInevitableCriticalTwo"
+   },
+   "previous_en": "Inexorable Critical II"
+  },
+  "Inhibitor": {
+   "en": "Charge Inhibitor",
+   "zh_hans": "抑制器",
+   "zh_hant": "抑制劑",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemInhibitor"
+   },
+   "previous_en": "Inhibitor"
+  },
+  "Jagged_Ground_I": {
+   "en": "Jagged Ground",
+   "zh_hans": "崎岖之地 I",
+   "zh_hant": "碎裂地面 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemJaggedGround"
+   },
+   "previous_en": "Jagged Ground I"
+  },
+  "Jagged_Ground_II": {
+   "en": "Tectonic Ground",
+   "zh_hans": "崎岖之地 II",
+   "zh_hant": "碎裂地面 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemJaggedGroundTwo"
+   },
+   "previous_en": "Jagged Ground II"
+  },
+  "Living_Lightning": {
+   "en": "Living Lightning I",
+   "zh_hans": "活体闪电",
+   "zh_hant": "活躍閃電",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemLivingLightning"
+   },
+   "previous_en": "Living Lightning"
+  },
+  "Living_Lightning_II": {
+   "en": "Living Lightning II",
+   "zh_hant": "活躍閃電 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemLivingLightningTwo"
+   },
+   "previous_en": "Living Lightning II"
+  },
+  "Mark_for_Death": {
+   "en": "Mark for Death I",
+   "zh_hans": "死亡印记",
+   "zh_hant": "死亡標記",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemSingleOut"
+   },
+   "previous_en": "Mark for Death"
+  },
+  "Mark_of_Siphoning": {
+   "en": "Mark of Siphoning I",
+   "zh_hans": "虹吸印记",
+   "zh_hant": "汲取印記",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemMarkOfSiphoning"
+   },
+   "previous_en": "Mark of Siphoning"
+  },
+  "Mirage_Archer": {
+   "en": "Projected Mirage",
+   "zh_hans": "幻影射手",
+   "zh_hant": "幻影射手",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemMirageArcher"
+   },
+   "previous_en": "Mirage Archer"
+  },
+  "Nova_Projectiles_I": {
+   "en": "Nova Projectiles",
+   "zh_hans": "新星投射物 I",
+   "zh_hant": "新星投射物I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemNovaProjectiles"
+   },
+   "previous_en": "Nova Projectiles I"
+  },
+  "Nova_Projectiles_II": {
+   "en": "Burst Nova",
+   "zh_hans": "新星投射物 II",
+   "zh_hant": "新星投射物II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemNovaProjectilesTwo"
+   },
+   "previous_en": "Nova Projectiles II"
+  },
+  "Overcharge": {
+   "en": "Overamplification",
+   "zh_hans": "过载",
+   "zh_hant": "強化聚能",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemOvercharge"
+   },
+   "previous_en": "Overcharge"
+  },
+  "Pin_I": {
+   "en": "Pin",
+   "zh_hans": "定身 I",
+   "zh_hant": "釘身 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemPin"
+   },
+   "previous_en": "Pin I"
+  },
+  "Practical_Magic_I": {
+   "en": "Practical Magic",
+   "zh_hans": "实用魔法I",
+   "zh_hant": "實用魔法 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemPracticalMagic"
+   },
+   "previous_en": "Practical Magic I"
+  },
+  "Practical_Magic_II": {
+   "en": "Practical Magic II",
+   "zh_hans": "实用魔法II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemPracticalMagicTwo"
+   },
+   "previous_en": "Practical Magic II"
+  },
+  "Profanity_I": {
+   "en": "Profanity",
+   "zh_hans": "不敬 I",
+   "zh_hant": "褻瀆 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemProfanity"
+   },
+   "previous_en": "Profanity I"
+  },
+  "Profanity_II": {
+   "en": "Pervasive Profanity",
+   "zh_hans": "不敬 II",
+   "zh_hant": "褻瀆 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemProfanityTwo"
+   },
+   "previous_en": "Profanity II"
+  },
+  "Projectile_Acceleration_I": {
+   "en": "Projectile Acceleration",
+   "zh_hans": "投射物加速 I",
+   "zh_hant": "投射物加速 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemAcceleration"
+   },
+   "previous_en": "Projectile Acceleration I"
+  },
+  "Projectile_Acceleration_II": {
+   "en": "Phasing",
+   "zh_hans": "投射物加速 II",
+   "zh_hant": "投射物加速 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemAccelerationTwo"
+   },
+   "previous_en": "Projectile Acceleration II"
+  },
+  "Projectile_Acceleration_III": {
+   "en": "Ballistics",
+   "zh_hans": "投射物加速 III",
+   "zh_hant": "投射物加速 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemAccelerationThree"
+   },
+   "previous_en": "Projectile Acceleration III"
+  },
+  "Projectile_Deceleration_I": {
+   "en": "Heavy Projectiles I",
+   "zh_hans": "投射物减速 I",
+   "zh_hant": "投射物減速 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemDeceleration"
+   },
+   "previous_en": "Projectile Deceleration I"
+  },
+  "Projectile_Deceleration_II": {
+   "en": "Heavy Projectiles II",
+   "zh_hans": "投射物减速 II",
+   "zh_hant": "投射物減速 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemDecelerationTwo"
+   },
+   "previous_en": "Projectile Deceleration II"
+  },
+  "Punch_Through": {
+   "en": "Punch Through",
+   "zh_hant": "透勁拳",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemPunchThrough"
+   },
+   "previous_en": "Punch Through"
+  },
+  "Raise_Shield": {
+   "en": "Raise Shield",
+   "zh_hant": "展開護盾",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemShieldBlock"
+   },
+   "previous_en": "Raise Shield"
+  },
+  "Rapid_Attacks_III": {
+   "en": "Frantic Rapid Attacks",
+   "zh_hans": "快速攻击 III",
+   "zh_hant": "疾速攻擊 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemMartialTempoThree"
+   },
+   "previous_en": "Rapid Attacks III"
+  },
+  "Rapid_Casting_III": {
+   "en": "Shifting Rapid Casting",
+   "zh_hans": "快速施法 III",
+   "zh_hant": "疾速施法 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemArcaneTempoThree"
+   },
+   "previous_en": "Rapid Casting III"
+  },
+  "Refraction_III": {
+   "en": "Subjugation",
+   "zh_hans": "折射 III",
+   "zh_hant": "折射 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemRefractionThree"
+   },
+   "previous_en": "Refraction III"
+  },
+  "Remnant_Potency_I": {
+   "en": "Remnant Potency",
+   "zh_hans": "残片效能 I",
+   "zh_hant": "痕跡強度 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemInterlude"
+   },
+   "previous_en": "Remnant Potency I"
+  },
+  "Remnant_Potency_II": {
+   "en": "Remnant Resonance",
+   "zh_hans": "残片效能 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemInterludeTwo"
+   },
+   "previous_en": "Remnant Potency II"
+  },
+  "Remnant_Potency_III": {
+   "en": "Remnant Potency III",
+   "zh_hant": "痕跡強度 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemInterludeThree"
+   },
+   "previous_en": "Remnant Potency III"
+  },
+  "Rupture": {
+   "en": "Compound Fracture",
+   "zh_hans": "残破",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemRupture"
+   },
+   "previous_en": "Rupture"
+  },
+  "Shock_Conduction": {
+   "en": "Shock Conduction I",
+   "zh_hans": "感电传导",
+   "zh_hant": "感電傳導",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemCoursingCurrent"
+   },
+   "previous_en": "Shock Conduction"
+  },
+  "Shockburst_Rounds": {
+   "en": "Galvanic Rounds",
+   "zh_hans": "震爆弹药",
+   "zh_hant": "震爆彈藥",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemShockburstRounds"
+   },
+   "previous_en": "Shockburst Rounds"
+  },
+  "Stun_III": {
+   "en": "Relentless Stun",
+   "zh_hans": "晕眩 III",
+   "zh_hant": "暈眩 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemOverpowerThree"
+   },
+   "previous_en": "Stun III"
+  },
+  "Swift_Affliction_III": {
+   "en": "Acute Affliction",
+   "zh_hans": "极速腐化 III",
+   "zh_hant": "極速苦痛 III",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemSwiftAfflictionThree"
+   },
+   "previous_en": "Swift Affliction III"
+  },
+  "Thrill_of_the_Kill": {
+   "en": "Thrill of the Kill I",
+   "zh_hans": "杀戮快感",
+   "zh_hant": "殺戮渴望",
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemThrillOfTheKill"
+   },
+   "previous_en": "Thrill of the Kill"
+  },
+  "Upheaval_I": {
+   "en": "Upheaval",
+   "zh_hans": "剧变 I",
+   "zh_hant": "動亂 I",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemUpheaval"
+   },
+   "previous_en": "Upheaval I"
+  },
+  "Upheaval_II": {
+   "en": "Seismic Upheaval",
+   "zh_hans": "剧变 II",
+   "zh_hant": "動亂 II",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SupportGemUpheavalTwo"
+   },
+   "previous_en": "Upheaval II"
+  },
+  "Void_Illusion": {
+   "en": "Void Illusion",
+   "zh_hant": "虛空幻影",
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemAscendancyVoidIllusion"
+   },
+   "previous_en": "Void Illusion"
+  }
+ }
+}

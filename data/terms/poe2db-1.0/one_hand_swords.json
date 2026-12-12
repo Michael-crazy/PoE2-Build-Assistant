@@ -59,7 +59,8 @@
      "absent": 0
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -12333,17 +12334,143 @@
    "zh_hant": "黃金之刃",
    "implicits": []
   },
+  "Gothic_Sword": {
+   "en": "Gothic Sword",
+   "zh_hans": "哥特长剑",
+   "zh_hant": "歌德長劍",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    },
+    {
+     "en": "Your Strikes are Vampirically Boosted once every # seconds",
+     "zh_hans": "你造成的打击每 # 秒受到一次吸血加持"
+    }
+   ]
+  },
+  "Imperial_Sword": {
+   "en": "Imperial Sword",
+   "zh_hans": "帝国长剑",
+   "zh_hant": "帝國之劍",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    },
+    {
+     "en": "Rallies for #% of Weapon Damage",
+     "zh_hans": "获得相当于武器伤害 #% 的奋威"
+    }
+   ]
+  },
+  "Kalguuran_Shortsword": {
+   "en": "Kalguuran Shortsword",
+   "zh_hans": "卡古兰短剑",
+   "zh_hant": "卡爾葛短劍",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    },
+    {
+     "en": "+# to maximum Sockets",
+     "zh_hans": "+# 插槽上限"
+    }
+   ]
+  },
+  "Kopis": {
+   "en": "Kopis",
+   "zh_hans": "双刃弯刀",
+   "zh_hant": "柯庇斯彎刀",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    }
+   ]
+  },
+  "Machete": {
+   "en": "Machete",
+   "zh_hans": "开山砍刀",
+   "zh_hant": "彎刀",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    }
+   ]
+  },
   "Messer": {
    "en": "Messer",
    "zh_hans": "大砍刀",
    "zh_hant": "單手刀",
    "implicits": []
   },
+  "Molten_Shortsword": {
+   "en": "Molten Shortsword",
+   "zh_hans": "熔岩短剑",
+   "zh_hant": "熔火短劍",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    },
+    {
+     "en": "Ignites you inflict deal Damage #% faster",
+     "zh_hans": "你造成的点燃的伤害生效速度加快 #%"
+    },
+    {
+     "en": "local weapon implicit hidden % base damage is fire [30]"
+    }
+   ]
+  },
+  "Mortuary_Sword": {
+   "en": "Mortuary Sword",
+   "zh_hans": "殓骨之剑",
+   "zh_hant": "哀悼長劍",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    },
+    {
+     "en": "Parried Debuff lasts for an additional +# second",
+     "zh_hans": "被招架减益额外持续 +# 秒"
+    }
+   ]
+  },
   "Runic_Shortsword": {
    "en": "Runic Shortsword",
    "zh_hans": "符文短剑",
    "zh_hant": "符文短劍",
    "implicits": []
+  },
+  "Sabre": {
+   "en": "Sabre",
+   "zh_hans": "骑兵马刀",
+   "zh_hant": "軍刀",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    }
+   ]
+  },
+  "Sanctuary_Sword": {
+   "en": "Sanctuary Sword",
+   "zh_hans": "庇护之剑",
+   "zh_hant": "聖域之劍",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    },
+    {
+     "en": "Parried Debuff lasts for an additional +# second",
+     "zh_hans": "被招架减益额外持续 +# 秒"
+    }
+   ]
   },
   "Scimitar": {
    "en": "Scimitar",
@@ -12363,6 +12490,29 @@
    "zh_hant": "鐮劍",
    "implicits": []
   },
+  "Slaughter_Blade": {
+   "en": "Slaughter Blade",
+   "zh_hans": "杀戮之刃",
+   "zh_hant": "殘暴之刃",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    }
+   ]
+  },
+  "Temporal_Blade": {
+   "en": "Temporal Blade",
+   "zh_hans": "时光之刃",
+   "zh_hant": "時空之刃",
+   "implicits": [
+    {
+     "en": "#% increased Skill Speed",
+     "zh_hans": "技能速度提高 #%",
+     "zh_hant": "增加#%技能速度"
+    }
+   ]
+  },
   "Treasured_Blade": {
    "en": "Treasured Blade",
    "zh_hans": "珍奇之刃",
@@ -12374,7 +12524,164 @@
    "zh_hans": "喋血之刃",
    "zh_hant": "嗜血之刃",
    "implicits": []
+  },
+  "Vampiric_Sword": {
+   "en": "Vampiric Sword",
+   "zh_hans": "吸血之剑",
+   "zh_hant": "血族長劍",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    },
+    {
+     "en": "Your Strikes are Vampirically Boosted once every # seconds",
+     "zh_hans": "你造成的打击每 # 秒受到一次吸血加持"
+    }
+   ]
   }
  },
- "uniques": {}
+ "uniques": {
+  "Benevolence": {
+   "en": "Benevolence",
+   "zh_hans": "仁善之心",
+   "zh_hant": "仁",
+   "base": {
+    "en": "Commander Sword",
+    "zh_hans": "统帅利剑",
+    "zh_hant": "指揮官劍"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    },
+    {
+     "en": "Grants Skill: Level 13 Tear Through Reality",
+     "zh_hans": "获得技能: 等级 13 撕裂现实"
+    },
+    {
+     "en": "Rallies for #% of Weapon Damage",
+     "zh_hans": "获得相当于武器伤害 #% 的奋威"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+#% to Critical Hit Chance",
+     "zh_hans": "暴击几率 +#%"
+    },
+    {
+     "en": "Adds # to # Chaos damage",
+     "zh_hans": "该装备附加 # - # 基础混沌伤害"
+    },
+    {
+     "en": "#% increased Magnitude of Ignite inflicted with this weapon",
+     "zh_hans": "使用该武器造成的点燃强度提高 #%"
+    },
+    {
+     "en": "Chaos Incarnate",
+     "zh_hans": "混沌化身"
+    },
+    {
+     "en": "play makoto chaos slash effects on strikes [1]"
+    }
+   ]
+  },
+  "Elysium": {
+   "en": "Elysium",
+   "zh_hans": "极乐世界",
+   "zh_hant": "至福樂土",
+   "base": {
+    "en": "Sickle Sword",
+    "zh_hans": "镰刃剑",
+    "zh_hant": "鐮劍"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    },
+    {
+     "en": "Grants Skill: Level 8 Siege of Sands",
+     "zh_hans": "获得技能: 等级 8 沙之围城"
+    },
+    {
+     "en": "#% increased Melee Strike Range with this weapon",
+     "zh_hans": "此武器的近战打击范围提高 #%"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Adds # to # Physical Damage",
+     "zh_hans": "附加 # - # 物理伤害"
+    },
+    {
+     "en": "+# to Accuracy Rating",
+     "zh_hans": "+# 命中值"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%"
+    },
+    {
+     "en": "#% increased Area of Effect",
+     "zh_hans": "效果区域提高 #%"
+    },
+    {
+     "en": "Gain Sand-Ingrained after using a Skill from Ready Stance",
+     "zh_hans": "在准备姿态下使用技能后，获得沙袭"
+    },
+    {
+     "en": "Breaks # Armour on Hit",
+     "zh_hans": "击中时粉碎敌人 # 点护甲"
+    }
+   ]
+  },
+  "Greentusk": {
+   "en": "Greentusk",
+   "zh_hans": "翠绿獠牙",
+   "zh_hant": "綠獠牙",
+   "base": {
+    "en": "Sanctuary Sword",
+    "zh_hans": "庇护之剑",
+    "zh_hant": "聖域之劍"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架"
+    },
+    {
+     "en": "Parried Debuff lasts for an additional +# second",
+     "zh_hans": "被招架减益额外持续 +# 秒"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Adds # to # Physical Damage",
+     "zh_hans": "附加 # - # 物理伤害"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%"
+    },
+    {
+     "en": "+# to Dexterity",
+     "zh_hans": "+# 敏捷"
+    },
+    {
+     "en": "Engage applies Parried on Hit while in Off-hand",
+     "zh_hans": "副手装备时，迅猛突刺击中时会施加被招架"
+    },
+    {
+     "en": "Hits do not remove the Parried Debuff while in your Main Hand",
+     "zh_hans": "主手装备时，击中时不会移除被招架减益"
+    },
+    {
+     "en": "All Hits count as Consuming the Parried Debuff while in your Main Hand",
+     "zh_hans": "主手装备时，所有击中均视作消耗了被招架减益"
+    }
+   ]
+  }
+ }
 }

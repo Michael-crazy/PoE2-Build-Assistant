@@ -59,7 +59,8 @@
      "absent": 12
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -12964,6 +12965,23 @@
     }
    ]
   },
+  "Bladed_Spear": {
+   "en": "Bladed Spear",
+   "zh_hans": "剑刃长矛",
+   "zh_hant": "劍刃長矛",
+   "implicits": [
+    {
+     "en": "Grants Skill: Spear Throw",
+     "zh_hans": "获得技能: 战矛飞掷",
+     "zh_hant": "賦予技能: 長矛投擲"
+    },
+    {
+     "en": "#% of Blood Loss on enemies Leeched as Life on Killing Blow",
+     "zh_hans": "造成致命一击时，敌人身上 #% 的失血转化为生命偷取",
+     "zh_hant": "致命一擊時會偷取等同於#%敵人失血量的生命"
+    }
+   ]
+  },
   "Branched_Spear": {
    "en": "Branched Spear",
    "zh_hans": "分叉战矛",
@@ -13438,6 +13456,27 @@
     }
    ]
   },
+  "Temple_Spear": {
+   "en": "Temple Spear",
+   "zh_hans": "圣殿战矛",
+   "zh_hant": "神廟長矛",
+   "implicits": [
+    {
+     "en": "Grants Skill: Spear Throw",
+     "zh_hans": "获得技能: 战矛飞掷",
+     "zh_hant": "賦予技能: 長矛投擲"
+    },
+    {
+     "en": "local weapon implicit hidden % base damage is lightning [50]",
+     "zh_hant": "local weapon implicit hidden % base damage is lightning [50]"
+    },
+    {
+     "en": "+# to Spirit",
+     "zh_hans": "+# 精魂",
+     "zh_hant": "+#精魂"
+    }
+   ]
+  },
   "War_Spear": {
    "en": "War Spear",
    "zh_hans": "历战长矛",
@@ -13618,6 +13657,60 @@
      "en": "#% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds",
      "zh_hans": "若你在过去 8 秒内造成过近战击中，投射物伤害提高 #%",
      "zh_hant": "如果你在過去8秒內以近戰擊中，增加#%則投射物傷害"
+    }
+   ]
+  },
+  "Riptide": {
+   "en": "Riptide",
+   "zh_hans": "激流猎手",
+   "zh_hant": "碎浪",
+   "base": {
+    "en": "Seaglass Spear",
+    "zh_hans": "海琉长矛",
+    "zh_hant": "海玻璃長矛"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Spear Throw",
+     "zh_hans": "获得技能: 战矛飞掷",
+     "zh_hant": "賦予技能: 長矛投擲"
+    },
+    {
+     "en": "Grants Skill: Level 15 Tasalio's Charge",
+     "zh_hans": "获得技能: 等级 15 塔萨里奥之冲刺",
+     "zh_hant": "賦予技能: 等級 15 塔薩里奧的衝鋒"
+    },
+    {
+     "en": "Strikes are Ancestrally Boosted, no more than once every # seconds",
+     "zh_hans": "打击获得先祖加持，每 # 秒最多获得一次",
+     "zh_hant": "打擊會受到先祖強化，每 # 秒最多一次"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Adds # to # Cold Damage",
+     "zh_hans": "附加 # - # 冰霜伤害",
+     "zh_hant": "附加#至#冰冷傷害"
+    },
+    {
+     "en": "Gain #% of Damage as Extra Cold Damage against Frozen targets",
+     "zh_hans": "敌人被冻结时，获得等同于伤害 #% 的额外冰霜伤害",
+     "zh_hant": "對冰凍目標獲得等同於#%傷害的額外冰冷傷害"
+    },
+    {
+     "en": "+#% to Critical Hit Chance",
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    {
+     "en": "+# to Dexterity",
+     "zh_hans": "+# 敏捷",
+     "zh_hant": "+#點敏捷"
+    },
+    {
+     "en": "#% increased Freeze Buildup inflicted on Parried targets",
+     "zh_hans": "对被招架目标施加的冻结积蓄提高 #%",
+     "zh_hant": "增加#%施加於被招架目標的冰凍累積"
     }
    ]
   },

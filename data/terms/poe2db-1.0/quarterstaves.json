@@ -59,7 +59,8 @@
      "absent": 11
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Dexterity1": {
@@ -12764,6 +12765,18 @@
     }
    ]
   },
+  "Aeonic_Quarterstaff": {
+   "en": "Aeonic Quarterstaff",
+   "zh_hans": "亘古节杖",
+   "zh_hant": "亙古細杖",
+   "implicits": [
+    {
+     "en": "You can apply an additional Curse",
+     "zh_hans": "你能施加一个额外诅咒",
+     "zh_hant": "你可以施加1個額外的詛咒"
+    }
+   ]
+  },
   "Anima_Quarterstaff": {
    "en": "Anima Quarterstaff",
    "zh_hans": "心能节杖",
@@ -12910,6 +12923,18 @@
    "zh_hans": "月光节杖",
    "zh_hant": "月神細杖",
    "implicits": []
+  },
+  "Pious_Quarterstaff": {
+   "en": "Pious Quarterstaff",
+   "zh_hans": "虔信节杖",
+   "zh_hant": "虔誠細杖",
+   "implicits": [
+    {
+     "en": "#% increased Spirit",
+     "zh_hans": "精魂提高 #%",
+     "zh_hant": "增加#%精魂"
+    }
+   ]
   },
   "Razor_Quarterstaff": {
    "en": "Razor Quarterstaff",
@@ -13138,6 +13163,60 @@
   }
  },
  "uniques": {
+  "Akos_Answer": {
+   "en": "Ako's Answer",
+   "zh_hans": "阿科的答案",
+   "zh_hant": "艾寇的答案",
+   "base": {
+    "en": "Barrier Quarterstaff",
+    "zh_hans": "护身节杖",
+    "zh_hant": "屏障細杖"
+   },
+   "implicits": [
+    {
+     "en": "+#% to Block chance",
+     "zh_hans": "格挡几率 +#%",
+     "zh_hant": "+#%至格擋率"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "#% increased Stun Buildup",
+     "zh_hans": "晕眩积蓄值提高 #%",
+     "zh_hant": "增加#%暈眩累積"
+    },
+    {
+     "en": "+# to Level of all Melee Skills",
+     "zh_hans": "所有近战技能等级 +#",
+     "zh_hant": "全部近戰技能的等級+#"
+    },
+    {
+     "en": "Strike skills which create Bells are Ancestrally Boosted",
+     "zh_hans": "生成钟的打击技能获得先祖加持",
+     "zh_hant": "會創造鐘的打擊技能會被先祖強化"
+    },
+    {
+     "en": "Skills which create Bells have +# to Limit",
+     "zh_hans": "+# 生成钟的技能上限",
+     "zh_hant": "會創造鐘的技能擁有+#上限"
+    },
+    {
+     "en": "Bells you create are Immune to Elemental Ailments",
+     "zh_hans": "你生成的钟免疫元素异常状态",
+     "zh_hant": "你所創造的鐘免疫元素異常狀態"
+    },
+    {
+     "en": "Hits with this weapon do not count towards the number of Hits Bells take to destroy",
+     "zh_hans": "使用该武器造成的击中不会计入摧毁钟所需的击中次数",
+     "zh_hant": "以此武器造成的擊中不會被記入鐘被摧毀所需的擊中次數"
+    }
+   ]
+  },
   "Duality": {
    "en": "Duality",
    "zh_hans": "二元一体",

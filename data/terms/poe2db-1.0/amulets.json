@@ -59,7 +59,8 @@
      "absent": 9
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -10549,6 +10550,18 @@
     }
    ]
   },
+  "Scarlet_Pendant": {
+   "en": "Scarlet Pendant",
+   "zh_hans": "猩红坠饰",
+   "zh_hant": "緋紅吊墜",
+   "implicits": [
+    {
+     "en": "#% of Skill Mana Costs Converted to Life Costs",
+     "zh_hans": "技能的魔力消耗的 #% 转化为生命消耗",
+     "zh_hant": "#%技能魔力消耗轉換為生命消耗"
+    }
+   ]
+  },
   "Solar_Amulet": {
    "en": "Solar Amulet",
    "zh_hans": "日曜项链",
@@ -10684,6 +10697,50 @@
     }
    ]
   },
+  "Bonemeld": {
+   "en": "Bonemeld",
+   "zh_hans": "熔骨",
+   "zh_hant": "骨融",
+   "base": {
+    "en": "Gold Amulet",
+    "zh_hans": "帝金项链",
+    "zh_hant": "帝金護身符"
+   },
+   "implicits": [
+    {
+     "en": "#% increased Rarity of Items found",
+     "zh_hans": "物品稀有度提高 #%",
+     "zh_hant": "增加#%找到的物品稀有度"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to Level of all Minion Skills",
+     "zh_hans": "所有召唤生物技能等级 +#",
+     "zh_hant": "+#全部召喚物技能等級"
+    },
+    {
+     "en": "+# to all Attributes",
+     "zh_hans": "+# 全属性",
+     "zh_hant": "+#點全部能力值"
+    },
+    {
+     "en": "+#% Chance to Block per Undead Minion",
+     "zh_hans": "每有一个亡灵召唤生物，格挡几率 +#%",
+     "zh_hant": "每一不死召喚物+#%格擋機率"
+    },
+    {
+     "en": "Minions Revive #% slower",
+     "zh_hans": "召唤生物的复活速度减慢 #%",
+     "zh_hant": "召喚物的復甦速度減緩#%"
+    },
+    {
+     "en": "+# to Armour per Undead Minion",
+     "zh_hans": "每有一个亡灵召唤生物，护甲 +#",
+     "zh_hant": "每一不死召喚物+#護甲"
+    }
+   ]
+  },
   "Carnage_Heart": {
    "en": "Carnage Heart",
    "zh_hans": "屠戮之心",
@@ -10806,6 +10863,65 @@
     }
    ]
   },
+  "Dreadroar": {
+   "en": "Dreadroar",
+   "zh_hans": "裂胆之吼",
+   "zh_hant": "懼吼",
+   "base": {
+    "en": "Bloodstone Amulet",
+    "zh_hans": "血岩项链",
+    "zh_hant": "血石項鍊"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 11 Maul",
+     "zh_hans": "获得技能: 等级 11 重殴",
+     "zh_hant": "賦予技能: 等級 11 爪擊"
+    },
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Adds # to # Physical Damage to Attacks",
+     "zh_hans": "攻击附加 # - # 物理伤害",
+     "zh_hant": "攻擊附加#至#物理傷害"
+    },
+    {
+     "en": "#% increased Armour",
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    {
+     "en": "#% increased Stun Buildup",
+     "zh_hans": "晕眩积蓄值提高 #%",
+     "zh_hant": "增加#%暈眩累積"
+    },
+    {
+     "en": "Lose all Rage when you use a Warcry to empower 1 additional Attack per # Rage Lost",
+     "zh_hans": "使用战吼时失去全部怒火，每失去 # 点怒火，额外强化 1 次攻击",
+     "zh_hant": "使用戰吼時失去所有盛怒，每失去 # 點盛怒便額外賦能 1 次攻擊"
+    },
+    {
+     "en": "Recover #% of maximum Life per maximum Rage over 4 seconds when you Warcry while at maximum Rage",
+     "zh_hans": "处于怒火上限并使用战吼时，每有一点怒火上限，在 4 秒内回复 #% 生命上限",
+     "zh_hant": "當你於滿盛怒時戰吼時，會於4秒內根據每1最大盛怒恢復#%最大生命"
+    },
+    {
+     "en": "Feral",
+     "zh_hans": "狂野",
+     "zh_hant": "蠻野"
+    }
+   ]
+  },
   "Eventide_Petals": {
    "en": "Eventide Petals",
    "zh_hans": "黄昏花瓣",
@@ -10881,6 +10997,65 @@
      "en": "Cannot be Light Stunned",
      "zh_hans": "无法被轻度晕眩",
      "zh_hant": "不會被輕微暈眩"
+    }
+   ]
+  },
+  "Fellflight": {
+   "en": "Fellflight",
+   "zh_hans": "凶影掠空",
+   "zh_hant": "邪掠",
+   "base": {
+    "en": "Stellar Amulet",
+    "zh_hans": "星辉项链",
+    "zh_hant": "恆星項鍊"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 11 Rend",
+     "zh_hans": "获得技能: 等级 11 龙爪撕裂",
+     "zh_hant": "賦予技能: 等級 11 撕扯"
+    },
+    {
+     "en": "+# to all Attributes",
+     "zh_hans": "+# 全属性",
+     "zh_hant": "+#點全部能力值"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Adds # to # Fire damage to Attacks",
+     "zh_hans": "攻击附加 # - # 基础火焰伤害",
+     "zh_hant": "攻擊附加#至#火焰傷害"
+    },
+    {
+     "en": "Adds # to # Lightning damage to Attacks",
+     "zh_hans": "攻击附加 # - # 基础闪电伤害",
+     "zh_hant": "攻擊附加#至#閃電傷害"
+    },
+    {
+     "en": "#% increased Flammability Magnitude",
+     "zh_hans": "易燃强度提高 #%",
+     "zh_hant": "增加#%易燃幅度"
+    },
+    {
+     "en": "#% increased chance to Shock",
+     "zh_hans": "感电几率提高 #%",
+     "zh_hant": "增加#%感電機率"
+    },
+    {
+     "en": "Gain a Power Charge every # seconds while Sprinting",
+     "zh_hans": "冲刺时每 # 秒获得一个暴击球",
+     "zh_hant": "衝刺期間每#秒獲得一顆暴擊球"
+    },
+    {
+     "en": "Gain # Rage per second while Sprinting",
+     "zh_hans": "冲刺时每秒获得 # 点怒火",
+     "zh_hant": "衝刺期間每秒獲得#盛怒"
+    },
+    {
+     "en": "Feral",
+     "zh_hans": "狂野",
+     "zh_hant": "蠻野"
     }
    ]
   },
@@ -11187,6 +11362,65 @@
     }
    ]
   },
+  "Nighthowl": {
+   "en": "Nighthowl",
+   "zh_hans": "月夜长啸",
+   "zh_hant": "夜嚎",
+   "base": {
+    "en": "Lunar Amulet",
+    "zh_hans": "月影项链",
+    "zh_hant": "月神項鍊"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 11 Shred",
+     "zh_hans": "获得技能: 等级 11 狼爪撕裂",
+     "zh_hant": "賦予技能: 等級 11 裂碎"
+    },
+    {
+     "en": "+# to maximum Energy Shield",
+     "zh_hans": "+# 能量护盾上限",
+     "zh_hant": "+#最大能量護盾"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Adds # to # Cold damage to Attacks",
+     "zh_hans": "攻击附加 # - # 基础冰霜伤害",
+     "zh_hant": "攻擊附加#至#冰冷傷害"
+    },
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    {
+     "en": "+#% to Cold Resistance",
+     "zh_hans": "冰霜抗性 +#%",
+     "zh_hant": "+#%冰冷抗性"
+    },
+    {
+     "en": "Hits that Freeze targets always inflict Bleeding",
+     "zh_hans": "冻结目标的击中必定施加流血",
+     "zh_hant": "會冰凍目標的擊中總是會施加流血"
+    },
+    {
+     "en": "Every Rage also Grants #% increased Freeze Buildup",
+     "zh_hans": "每点怒火同样使冻结积蓄值提高 #%",
+     "zh_hant": "每一盛怒同時會增加#%冰凍累積"
+    },
+    {
+     "en": "#% increased Movement Speed while Sprinting",
+     "zh_hans": "奔跑时移动速度提高 #%",
+     "zh_hant": "衝刺時增加#%移動速度"
+    },
+    {
+     "en": "Feral",
+     "zh_hans": "狂野",
+     "zh_hant": "蠻野"
+    }
+   ]
+  },
   "Revered_Resin": {
    "en": "Revered Resin",
    "zh_hans": "神圣树脂",
@@ -11440,6 +11674,55 @@
     }
    ]
   },
+  "The_Everlasting_Gaze": {
+   "en": "The Everlasting Gaze",
+   "zh_hans": "永恒凝望",
+   "zh_hant": "永恆凝視",
+   "base": {
+    "en": "Azure Amulet",
+    "zh_hans": "碧蓝项链",
+    "zh_hant": "蒼藍項鍊"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 1 Blessing of Lunaris",
+     "zh_hans": "获得技能: 等级 1 月影祝福",
+     "zh_hant": "賦予技能: 等級 1 月影祝福"
+    },
+    {
+     "en": "#% increased Mana Regeneration Rate",
+     "zh_hans": "魔力再生率提高 #%",
+     "zh_hant": "增加#%魔力回復率"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to maximum Mana",
+     "zh_hans": "+# 魔力上限",
+     "zh_hant": "+#最大魔力"
+    },
+    {
+     "en": "# Life Regeneration per second",
+     "zh_hans": "生命每秒再生 #",
+     "zh_hant": "#每秒生命回復"
+    },
+    {
+     "en": "#% increased Mana Regeneration Rate",
+     "zh_hans": "魔力再生率提高 #%",
+     "zh_hant": "增加#%魔力回復率"
+    },
+    {
+     "en": "Gain #% of maximum Mana as Extra maximum Energy Shield",
+     "zh_hans": "获得等同魔力上限 #% 的额外能量护盾",
+     "zh_hant": "獲得等同於最大魔力#%的最大能量護盾"
+    },
+    {
+     "en": "Zealot's Oath",
+     "zh_hans": "狂热誓言",
+     "zh_hant": "狂熱者的誓言"
+    }
+   ]
+  },
   "The_Pandemonius": {
    "en": "The Pandemonius",
    "zh_hans": "群魔殿",
@@ -11515,6 +11798,98 @@
      "en": "You have no Critical Damage Bonus",
      "zh_hans": "你没有暴击伤害加成",
      "zh_hant": "你沒有暴擊傷害加成"
+    }
+   ]
+  },
+  "Vile_Communion": {
+   "en": "Vile Communion",
+   "zh_hans": "邪血圣餐",
+   "zh_hant": "穢惡聖餐",
+   "base": {
+    "en": "Lapis Amulet",
+    "zh_hans": "海玉项链",
+    "zh_hant": "海玉護身符"
+   },
+   "implicits": [
+    {
+     "en": "+# to Intelligence",
+     "zh_hans": "+# 智慧",
+     "zh_hant": "+#點智慧"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to Level of all Chaos Spell Skills",
+     "zh_hans": "所有混沌法术技能等级 +#",
+     "zh_hant": "+#全部混沌法術技能等級"
+    },
+    {
+     "en": "Mana Flasks gain # charges per Second",
+     "zh_hans": "魔力药剂每秒获得 # 次充能",
+     "zh_hant": "魔力藥劑每秒獲得#充能"
+    },
+    {
+     "en": "When you cast a Spell, set a Mana Flask with greater than 50% of maximum Charges remaining to 50%",
+     "zh_hans": "你施放法术时，将剩余充能超过 50% 的魔力药剂的充能设为 50%",
+     "zh_hant": "當你施放法術時，將一個當前充能大於50%最大充能量的魔力藥劑充能設為50%"
+    },
+    {
+     "en": "That Spell deals #% more Chaos Damage over Time per Flask Charge removed this way",
+     "zh_hans": "以此方式每移除一点药剂充能，该法术造成的混沌持续伤害总增 #%",
+     "zh_hant": "該法術會根據每1以此方式移除的藥劑充能，而造成#%更多混沌持續傷害"
+    },
+    {
+     "en": "Consume all Power Charges every 8 seconds to cause Mana Flasks to gain # Flask Charges per Power Charge Consumed",
+     "zh_hans": "每 8 秒消耗所有暴击球，每消耗一个暴击球，魔力药剂获得 # 点药剂充能",
+     "zh_hant": "每8秒消耗所有暴擊球，以使所有魔力藥劑根據每一消耗的暴擊球獲得#藥劑充能"
+    },
+    {
+     "en": "feast of entropy surge [1]",
+     "zh_hant": "feast of entropy surge [1]"
+    }
+   ]
+  },
+  "Xophs_Blood": {
+   "en": "Xoph's Blood",
+   "zh_hans": "索伏之血",
+   "zh_hant": "索伏之血",
+   "base": {
+    "en": "Amber Amulet",
+    "zh_hans": "琥珀项链",
+    "zh_hant": "琥珀護身符"
+   },
+   "implicits": [
+    {
+     "en": "+# to Strength",
+     "zh_hans": "+# 力量",
+     "zh_hant": "+#點力量"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased maximum Life",
+     "zh_hans": "生命上限提高 #%",
+     "zh_hant": "增加#%最大生命"
+    },
+    {
+     "en": "+#% to Fire Resistance",
+     "zh_hans": "火焰抗性 +#%",
+     "zh_hant": "+#%火焰抗性"
+    },
+    {
+     "en": "#% of Non-Fire Damage is taken as Fire damage",
+     "zh_hans": "受到的非火焰伤害的 #% 视为火焰伤害",
+     "zh_hant": "#%的非火焰傷害承受為火焰傷害"
+    },
+    {
+     "en": "Enemies in your Presence have #% to Fire Resistance",
+     "zh_hans": "在场范围内的敌人的火焰抗性 #%",
+     "zh_hant": "你存在範圍內的敵人具有#%火焰抗性"
+    },
+    {
+     "en": "Avatar of Fire",
+     "zh_hans": "火之化身",
+     "zh_hant": "火之化身"
     }
    ]
   }

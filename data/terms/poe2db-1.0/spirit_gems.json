@@ -45,7 +45,8 @@
      "absent": 5
     }
    }
-  }
+  },
+  "added_2026_12_12": "gems from PoE2DB pages fetched 2026-12-12 (1.0 names); older entries kept only where the gem is gone from the page"
  },
  "gems": {
   "Alchemists_Boon": {
@@ -53,31 +54,23 @@
    "zh_hans": "炼金师的恩典",
    "zh_hant": "煉金師恩惠",
    "colour": "green",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Aura",
-     "en": "Aura",
-     "zh_hans": "光环",
-     "zh_hant": "光環"
-    }
-   ],
-   "gem_effect": "AlchemistsBoon",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemAlchemistsBoon",
     "variantId": "AlchemistsBoon",
     "grantedEffectId": "AlchemistsBoonPlayer"
+   }
+  },
+  "Arcane_Parry": {
+   "en": "Arcane Parry",
+   "zh_hans": "奥术招架",
+   "zh_hant": "祕法招架",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemArcaneParry",
+    "variantId": "ArcaneParry",
+    "grantedEffectId": "ArcaneParryPlayer"
    }
   },
   "Archmage": {
@@ -85,27 +78,7 @@
    "zh_hans": "大法师",
    "zh_hant": "大法師",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Lightning",
-     "en": "Lightning",
-     "zh_hans": "闪电",
-     "zh_hant": "閃電"
-    }
-   ],
-   "gem_effect": "Archmage",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemArchmage",
     "variantId": "Archmage",
@@ -117,45 +90,7 @@
    "zh_hans": "极地装甲",
    "zh_hant": "極地裝甲",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Spell",
-     "en": "Spell",
-     "zh_hans": "法术",
-     "zh_hant": "法術"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Sustained",
-     "en": "Sustained",
-     "zh_hans": "持续性技能",
-     "zh_hant": "持續性"
-    },
-    {
-     "id": "Cold",
-     "en": "Cold",
-     "zh_hans": "冰霜",
-     "zh_hant": "冰冷"
-    },
-    {
-     "id": "GainsStages",
-     "en": "Staged",
-     "zh_hans": "层数",
-     "zh_hant": "獲得疊層"
-    }
-   ],
-   "gem_effect": "ArcticArmour",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemArcticArmour",
     "variantId": "ArcticArmour",
@@ -167,21 +102,7 @@
    "zh_hans": "持久鏖战",
    "zh_hant": "損耗",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    }
-   ],
-   "gem_effect": "Attrition",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemAttrition",
     "variantId": "Attrition",
@@ -193,27 +114,7 @@
    "zh_hans": "树肤术",
    "zh_hant": "木質外膚",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    }
-   ],
-   "gem_effect": "Barkskin",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemBarkskin",
     "variantId": "Barkskin",
@@ -225,39 +126,7 @@
    "zh_hans": "屏障咒言",
    "zh_hant": "屏障祈願",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "Invocation",
-     "en": "Invocation",
-     "zh_hans": "咒祈",
-     "zh_hant": "祈願"
-    },
-    {
-     "id": "Meta",
-     "en": "Meta",
-     "zh_hans": "非凡",
-     "zh_hant": "主要"
-    }
-   ],
-   "gem_effect": "BarrierInvocation",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemBarrierInvocation",
     "variantId": "BarrierInvocation",
@@ -269,21 +138,7 @@
    "zh_hans": "盛怒",
    "zh_hant": "狂戰",
    "colour": "red",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    }
-   ],
-   "gem_effect": "Berserk",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemBerserk",
     "variantId": "Berserk",
@@ -295,38 +150,7 @@
    "zh_hans": "诅咒光环",
    "zh_hant": "瀆神",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Aura",
-     "en": "Aura",
-     "zh_hans": "光环",
-     "zh_hant": "光環"
-    },
-    {
-     "id": "Meta",
-     "en": "Meta",
-     "zh_hans": "非凡",
-     "zh_hant": "主要"
-    }
-   ],
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemBlasphemy",
     "variantId": "Blasphemy",
@@ -338,33 +162,7 @@
    "zh_hans": "闪现",
    "zh_hant": "閃現",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Spell",
-     "en": "Spell",
-     "zh_hans": "法术",
-     "zh_hant": "法術"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Travel",
-     "en": "Travel",
-     "zh_hans": "旅行",
-     "zh_hant": "快行"
-    }
-   ],
-   "gem_effect": "BlinkReservation",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemBlink",
     "variantId": "BlinkReservation",
@@ -376,57 +174,7 @@
    "zh_hans": "荆刺之缚",
    "zh_hant": "荊棘叢",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Spell",
-     "en": "Spell",
-     "zh_hans": "法术",
-     "zh_hant": "法術"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Sustained",
-     "en": "Sustained",
-     "zh_hans": "持续性技能",
-     "zh_hant": "持續性"
-    },
-    {
-     "id": "Physical",
-     "en": "Physical",
-     "zh_hans": "物理",
-     "zh_hant": "物理"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    },
-    {
-     "id": "Plant",
-     "en": "Plant",
-     "zh_hans": "植物技能与蔓生",
-     "zh_hant": "植物"
-    }
-   ],
-   "gem_effect": "Briarpatch",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemBriarpatch",
     "variantId": "Briarpatch",
@@ -438,33 +186,7 @@
    "zh_hans": "暴击时施放",
    "zh_hant": "暴擊時施放",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "Meta",
-     "en": "Meta",
-     "zh_hans": "非凡",
-     "zh_hant": "主要"
-    }
-   ],
-   "gem_effect": "CastOnCriticalStrike",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemCastOnCritical",
     "variantId": "CastOnCriticalStrike",
@@ -473,36 +195,10 @@
   },
   "Cast_on_Dodge": {
    "en": "Cast on Dodge",
-   "zh_hans": "躲闪时施放",
+   "zh_hans": "翻滚时施放",
    "zh_hant": "閃避時施放",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "Meta",
-     "en": "Meta",
-     "zh_hans": "非凡",
-     "zh_hant": "主要"
-    }
-   ],
-   "gem_effect": "CastOnDodge",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemCastOnDodge",
     "variantId": "CastOnDodge",
@@ -514,51 +210,7 @@
    "zh_hans": "元素异常状态时施放",
    "zh_hant": "元素異常狀態時施放",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "Lightning",
-     "en": "Lightning",
-     "zh_hans": "闪电",
-     "zh_hant": "閃電"
-    },
-    {
-     "id": "Cold",
-     "en": "Cold",
-     "zh_hans": "冰霜",
-     "zh_hant": "冰冷"
-    },
-    {
-     "id": "Fire",
-     "en": "Fire",
-     "zh_hans": "火焰",
-     "zh_hant": "火焰"
-    },
-    {
-     "id": "Meta",
-     "en": "Meta",
-     "zh_hans": "非凡",
-     "zh_hant": "主要"
-    }
-   ],
-   "gem_effect": "CastOnElementalAilment",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemCastOnElementalAilment",
     "variantId": "CastOnElementalAilment",
@@ -570,39 +222,7 @@
    "zh_hans": "召唤生物死亡时施放",
    "zh_hant": "召喚物死亡時施放",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Minion",
-     "en": "Minion",
-     "zh_hans": "召唤生物",
-     "zh_hant": "召喚物"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "Meta",
-     "en": "Meta",
-     "zh_hans": "非凡",
-     "zh_hant": "主要"
-    }
-   ],
-   "gem_effect": "CastOnMinionDeath",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemCastOnMinionDeath",
     "variantId": "CastOnMinionDeath",
@@ -614,25 +234,22 @@
    "zh_hans": "能量球调节",
    "zh_hant": "充能調節",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    }
-   ],
-   "gem_effect": "ChargeRegulation",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemChargeInfusion",
     "variantId": "ChargeRegulation",
     "grantedEffectId": "ChargeRegulationPlayer"
+   }
+  },
+  "Cloak_of_Darkness": {
+   "en": "Cloak of Darkness",
+   "zh_hans": "黑暗斗篷",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemCloakOfDarkness",
+    "variantId": "CloakOfDarkness",
+    "grantedEffectId": "CloakOfDarknessPlayer"
    }
   },
   "Combat_Frenzy": {
@@ -640,21 +257,7 @@
    "zh_hans": "战斗狂怒",
    "zh_hant": "戰鬥狂怒",
    "colour": "green",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    }
-   ],
-   "gem_effect": "CombatFrenzy",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemCombatFrenzy",
     "variantId": "CombatFrenzy",
@@ -666,33 +269,7 @@
    "zh_hans": "康复",
    "zh_hant": "恢復期",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Spell",
-     "en": "Spell",
-     "zh_hans": "法术",
-     "zh_hant": "法術"
-    },
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    }
-   ],
-   "gem_effect": "Convalescence",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemConvalescence",
     "variantId": "Convalescence",
@@ -704,51 +281,7 @@
    "zh_hans": "抗争战旗",
    "zh_hant": "反抗之旗",
    "colour": "",
-   "tags": [
-    {
-     "id": "Banner",
-     "en": "Banner",
-     "zh_hans": "旗帜",
-     "zh_hant": "鬥旗"
-    },
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Aura",
-     "en": "Aura",
-     "zh_hans": "光环",
-     "zh_hant": "光環"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    },
-    {
-     "id": "Conditional",
-     "en": "Conditional",
-     "zh_hans": "条件",
-     "zh_hant": "條件"
-    }
-   ],
-   "gem_effect": "DefianceBanner",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemDefianceBanner",
     "variantId": "DefianceBanner",
@@ -760,51 +293,7 @@
    "zh_hans": "恐怖战旗",
    "zh_hant": "恐懼之旗",
    "colour": "",
-   "tags": [
-    {
-     "id": "Banner",
-     "en": "Banner",
-     "zh_hans": "旗帜",
-     "zh_hant": "鬥旗"
-    },
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Aura",
-     "en": "Aura",
-     "zh_hans": "光环",
-     "zh_hant": "光環"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    },
-    {
-     "id": "Conditional",
-     "en": "Conditional",
-     "zh_hans": "条件",
-     "zh_hant": "條件"
-    }
-   ],
-   "gem_effect": "DreadBanner",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemDreadBanner",
     "variantId": "DreadBanner",
@@ -816,45 +305,7 @@
    "zh_hans": "元素汇流",
    "zh_hant": "元素匯流",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Lightning",
-     "en": "Lightning",
-     "zh_hans": "闪电",
-     "zh_hant": "閃電"
-    },
-    {
-     "id": "Cold",
-     "en": "Cold",
-     "zh_hans": "冰霜",
-     "zh_hant": "冰冷"
-    },
-    {
-     "id": "Fire",
-     "en": "Fire",
-     "zh_hans": "火焰",
-     "zh_hant": "火焰"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    }
-   ],
-   "gem_effect": "ElementalConflux",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemElementalConflux",
     "variantId": "ElementalConflux",
@@ -866,57 +317,7 @@
    "zh_hans": "元素祈求",
    "zh_hant": "元素祈願",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "Lightning",
-     "en": "Lightning",
-     "zh_hans": "闪电",
-     "zh_hant": "閃電"
-    },
-    {
-     "id": "Cold",
-     "en": "Cold",
-     "zh_hans": "冰霜",
-     "zh_hant": "冰冷"
-    },
-    {
-     "id": "Fire",
-     "en": "Fire",
-     "zh_hans": "火焰",
-     "zh_hant": "火焰"
-    },
-    {
-     "id": "Invocation",
-     "en": "Invocation",
-     "zh_hans": "咒祈",
-     "zh_hant": "祈願"
-    },
-    {
-     "id": "Meta",
-     "en": "Meta",
-     "zh_hans": "非凡",
-     "zh_hant": "主要"
-    }
-   ],
-   "gem_effect": "ElementalInvocation",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemElementalInvocation",
     "variantId": "ElementalInvocation",
@@ -928,21 +329,7 @@
    "zh_hans": "永恒狂怒",
    "zh_hant": "無盡怒火",
    "colour": "red",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    }
-   ],
-   "gem_effect": "EternalRage",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemEternalRage",
     "variantId": "EternalRage",
@@ -954,33 +341,7 @@
    "zh_hans": "野性召唤",
    "zh_hant": "野性祈求",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Invocation",
-     "en": "Invocation",
-     "zh_hans": "咒祈",
-     "zh_hant": "祈願"
-    },
-    {
-     "id": "Meta",
-     "en": "Meta",
-     "zh_hans": "非凡",
-     "zh_hant": "主要"
-    }
-   ],
-   "gem_effect": "FeralInvocation",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemFeralInvocation",
     "variantId": "FeralInvocation",
@@ -992,25 +353,23 @@
    "zh_hans": "幽灵舞步",
    "zh_hant": "鬼魂之舞",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    }
-   ],
-   "gem_effect": "GhostDance",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemGhostDance",
     "variantId": "GhostDance",
     "grantedEffectId": "GhostDancePlayer"
+   }
+  },
+  "Grim_Bargain": {
+   "en": "Grim Bargain",
+   "zh_hans": "黑暗交易",
+   "zh_hant": "幽冥血契",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemGrimBargain",
+    "variantId": "GrimBargain",
+    "grantedEffectId": "GrimBargainPlayer"
    }
   },
   "Grim_Feast": {
@@ -1018,38 +377,7 @@
    "zh_hans": "饕餮飨宴",
    "zh_hant": "冷酷之宴",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Spell",
-     "en": "Spell",
-     "zh_hans": "法术",
-     "zh_hant": "法術"
-    },
-    {
-     "id": "Minion",
-     "en": "Minion",
-     "zh_hans": "召唤生物",
-     "zh_hant": "召喚物"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Remnant",
-     "en": "Remnant",
-     "zh_hans": "残片",
-     "zh_hant": "痕跡"
-    }
-   ],
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemGrimFeast",
     "variantId": "GrimFeast",
@@ -1061,45 +389,7 @@
    "zh_hans": "灰烬之捷",
    "zh_hant": "灰燼之捷",
    "colour": "red",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Fire",
-     "en": "Fire",
-     "zh_hans": "火焰",
-     "zh_hant": "火焰"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    },
-    {
-     "id": "Herald",
-     "en": "Herald",
-     "zh_hans": "捷",
-     "zh_hant": "捷光環"
-    }
-   ],
-   "gem_effect": "HeraldOfAsh",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
     "variantId": "HeraldOfAsh",
@@ -1111,51 +401,7 @@
    "zh_hans": "赤血之捷",
    "zh_hant": "鮮血之捷",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Attack",
-     "en": "Attack",
-     "zh_hans": "攻击",
-     "zh_hant": "攻擊"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Physical",
-     "en": "Physical",
-     "zh_hans": "物理",
-     "zh_hant": "物理"
-    },
-    {
-     "id": "Herald",
-     "en": "Herald",
-     "zh_hans": "捷",
-     "zh_hant": "捷光環"
-    },
-    {
-     "id": "Payoff",
-     "en": "Payoff",
-     "zh_hans": "清算",
-     "zh_hant": "遣散"
-    }
-   ],
-   "gem_effect": "HeraldOfBlood",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemHeraldOfBlood",
     "variantId": "HeraldOfBlood",
@@ -1167,51 +413,7 @@
    "zh_hans": "寒冰之捷",
    "zh_hant": "冰霜之捷",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Attack",
-     "en": "Attack",
-     "zh_hans": "攻击",
-     "zh_hant": "攻擊"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Cold",
-     "en": "Cold",
-     "zh_hans": "冰霜",
-     "zh_hant": "冰冷"
-    },
-    {
-     "id": "Herald",
-     "en": "Herald",
-     "zh_hans": "捷",
-     "zh_hant": "捷光環"
-    },
-    {
-     "id": "Payoff",
-     "en": "Payoff",
-     "zh_hans": "清算",
-     "zh_hant": "遣散"
-    }
-   ],
-   "gem_effect": "HeraldOfIce",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemHeraldOfIce",
     "variantId": "HeraldOfIce",
@@ -1223,33 +425,7 @@
    "zh_hans": "荒芜之捷",
    "zh_hant": "瘟疫之捷",
    "colour": "green",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Chaos",
-     "en": "Chaos",
-     "zh_hans": "混沌",
-     "zh_hant": "混沌"
-    },
-    {
-     "id": "Herald",
-     "en": "Herald",
-     "zh_hans": "捷",
-     "zh_hant": "捷光環"
-    }
-   ],
-   "gem_effect": "HeraldOfPlague",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemHeraldOfPlague",
     "variantId": "HeraldOfPlague",
@@ -1261,51 +437,7 @@
    "zh_hans": "闪电之捷",
    "zh_hant": "閃電之捷",
    "colour": "green",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Attack",
-     "en": "Attack",
-     "zh_hans": "攻击",
-     "zh_hant": "攻擊"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Lightning",
-     "en": "Lightning",
-     "zh_hans": "闪电",
-     "zh_hant": "閃電"
-    },
-    {
-     "id": "Herald",
-     "en": "Herald",
-     "zh_hans": "捷",
-     "zh_hant": "捷光環"
-    },
-    {
-     "id": "Payoff",
-     "en": "Payoff",
-     "zh_hans": "清算",
-     "zh_hant": "遣散"
-    }
-   ],
-   "gem_effect": "HeraldOfThunder",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
     "variantId": "HeraldOfThunder",
@@ -1317,43 +449,23 @@
    "zh_hans": "钢铁看守",
    "zh_hant": "鋼鐵守護",
    "colour": "red",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Physical",
-     "en": "Physical",
-     "zh_hans": "物理",
-     "zh_hant": "物理"
-    },
-    {
-     "id": "Nova",
-     "en": "Nova",
-     "zh_hans": "新星",
-     "zh_hant": "新星"
-    }
-   ],
-   "gem_effect": "IronWard",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemIronWard",
     "variantId": "IronWard",
     "grantedEffectId": "IronWardPlayer"
+   }
+  },
+  "Jagged_Edge": {
+   "en": "Jagged Edge",
+   "zh_hans": "锯齿锋刃",
+   "zh_hant": "裂碎刺刃",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemJaggedEdge",
+    "variantId": "JaggedEdge",
+    "grantedEffectId": "JaggedEdgePlayer"
    }
   },
   "Lingering_Illusion": {
@@ -1361,33 +473,7 @@
    "zh_hans": "徘徊幻影",
    "zh_hant": "殘留幻象",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    },
-    {
-     "id": "Remnant",
-     "en": "Remnant",
-     "zh_hans": "残片",
-     "zh_hant": "痕跡"
-    }
-   ],
-   "gem_effect": "LingeringIllusion",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemLingeringIllusion",
     "variantId": "LingeringIllusion",
@@ -1399,51 +485,7 @@
    "zh_hans": "岩浆屏障",
    "zh_hant": "熔岩屏障",
    "colour": "red",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Attack",
-     "en": "Attack",
-     "zh_hans": "攻击",
-     "zh_hant": "攻擊"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Melee",
-     "en": "Melee",
-     "zh_hans": "近战",
-     "zh_hant": "近戰"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "Fire",
-     "en": "Fire",
-     "zh_hans": "火焰",
-     "zh_hant": "火焰"
-    }
-   ],
-   "gem_effect": "MagmaBarrier",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemMagmaBarrier",
     "variantId": "MagmaBarrier",
@@ -1455,75 +497,11 @@
    "zh_hans": "魔力残片",
    "zh_hant": "魔力痕跡",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Remnant",
-     "en": "Remnant",
-     "zh_hans": "残片",
-     "zh_hant": "痕跡"
-    }
-   ],
-   "gem_effect": "ManaRemnants",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemManaRemnants",
     "variantId": "ManaRemnants",
     "grantedEffectId": "ManaRemnantsPlayer"
-   }
-  },
-  "Mirage_Archer": {
-   "en": "Mirage Archer",
-   "zh_hans": "幻影射手",
-   "zh_hant": "幻影射手",
-   "colour": "green",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    },
-    {
-     "id": "Meta",
-     "en": "Meta",
-     "zh_hans": "非凡",
-     "zh_hant": "主要"
-    }
-   ],
-   "gem_effect": "MirageArcher",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemMirageArcher",
-    "variantId": "MirageArcher",
-    "grantedEffectId": "MetaMirageArcherPlayer"
    }
   },
   "Overwhelming_Presence": {
@@ -1531,27 +509,7 @@
    "zh_hans": "压迫气场",
    "zh_hant": "壓倒性的存在",
    "colour": "red",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Aura",
-     "en": "Aura",
-     "zh_hans": "光环",
-     "zh_hant": "光環"
-    }
-   ],
-   "gem_effect": "OverwhelmingPresence",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemOverwhelmingPresence",
     "variantId": "OverwhelmingPresence",
@@ -1563,49 +521,23 @@
    "zh_hans": "瘟疫使者",
    "zh_hant": "病疫之難",
    "colour": "green",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Physical",
-     "en": "Physical",
-     "zh_hans": "物理",
-     "zh_hant": "物理"
-    },
-    {
-     "id": "Chaos",
-     "en": "Chaos",
-     "zh_hans": "混沌",
-     "zh_hant": "混沌"
-    },
-    {
-     "id": "Nova",
-     "en": "Nova",
-     "zh_hans": "新星",
-     "zh_hant": "新星"
-    }
-   ],
-   "gem_effect": "PlagueBearer",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemPlagueBearer",
     "variantId": "PlagueBearer",
     "grantedEffectId": "PlagueBearerPlayer"
+   }
+  },
+  "Projected_Mirage": {
+   "en": "Projected Mirage",
+   "zh_hans": "蜃影射手",
+   "zh_hant": "幻影投射",
+   "colour": "green",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemMirageArcher",
+    "variantId": "MirageArcher",
+    "grantedEffectId": "MetaMirageArcherPlayer"
    }
   },
   "Raging_Spirits": {
@@ -1613,39 +545,7 @@
    "zh_hans": "愤怒狂灵",
    "zh_hant": "憤怒狂靈",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Minion",
-     "en": "Minion",
-     "zh_hans": "召唤生物",
-     "zh_hant": "召喚物"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Fire",
-     "en": "Fire",
-     "zh_hans": "火焰",
-     "zh_hant": "火焰"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    }
-   ],
-   "gem_effect": "RagingSpirits",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemRagingSpirits",
     "variantId": "RagingSpirits",
@@ -1657,45 +557,7 @@
    "zh_hans": "饕餮虫群",
    "zh_hant": "貪婪蟲群",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Minion",
-     "en": "Minion",
-     "zh_hans": "召唤生物",
-     "zh_hant": "召喚物"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Physical",
-     "en": "Physical",
-     "zh_hans": "物理",
-     "zh_hant": "物理"
-    },
-    {
-     "id": "Chaos",
-     "en": "Chaos",
-     "zh_hans": "混沌",
-     "zh_hant": "混沌"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    }
-   ],
-   "gem_effect": "RavenousSwarm",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemRavenousSwarm",
     "variantId": "RavenousSwarm",
@@ -1707,39 +569,7 @@
    "zh_hans": "收割祈求",
    "zh_hant": "收割者的祈願",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "Invocation",
-     "en": "Invocation",
-     "zh_hans": "咒祈",
-     "zh_hant": "祈願"
-    },
-    {
-     "id": "Meta",
-     "en": "Meta",
-     "zh_hans": "非凡",
-     "zh_hant": "主要"
-    }
-   ],
-   "gem_effect": "ReapersInvocation",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemReapersInvocation",
     "variantId": "ReapersInvocation",
@@ -1751,33 +581,7 @@
    "zh_hans": "恐喙鸟坐骑",
    "zh_hant": "恐喙鳥坐騎",
    "colour": "green",
-   "tags": [
-    {
-     "id": "Minion",
-     "en": "Minion",
-     "zh_hans": "召唤生物",
-     "zh_hant": "召喚物"
-    },
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Companion",
-     "en": "Companion",
-     "zh_hans": "伙伴",
-     "zh_hant": "盟友"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    }
-   ],
-   "gem_effect": "RhoaMount",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemRhoaMount",
     "variantId": "RhoaMount",
@@ -1789,27 +593,7 @@
    "zh_hans": "替代牺牲",
    "zh_hant": "獻祭",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Minion",
-     "en": "Minion",
-     "zh_hans": "召唤生物",
-     "zh_hant": "召喚物"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    }
-   ],
-   "gem_effect": "Sacrifice",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemSacrifice",
     "variantId": "Sacrifice",
@@ -1821,27 +605,7 @@
    "zh_hans": "凶蛮怒火",
    "zh_hant": "殘猛狂怒",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    }
-   ],
-   "gem_effect": "SavageFury",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemSavageFury",
     "variantId": "SavageFury",
@@ -1853,37 +617,35 @@
    "zh_hans": "装甲回收",
    "zh_hant": "拾荒者護板",
    "colour": "red",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Physical",
-     "en": "Physical",
-     "zh_hans": "物理",
-     "zh_hant": "物理"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    }
-   ],
-   "gem_effect": "ScavengedPlating",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemScavengedPlating",
     "variantId": "ScavengedPlating",
     "grantedEffectId": "ScavengedPlatingPlayer"
+   }
+  },
+  "Scrap_Collector": {
+   "en": "Scrap Collector",
+   "zh_hans": "废料回收",
+   "zh_hant": "碎屑回收",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemScrapCollector",
+    "variantId": "ScrapCollector",
+    "grantedEffectId": "ScrapCollectorPlayer"
+   }
+  },
+  "Seething_Metal": {
+   "en": "Seething Metal",
+   "zh_hans": "沸腾金属",
+   "zh_hant": "狂躁金屬",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemSeethingMetal",
+    "variantId": "SeethingMetal",
+    "grantedEffectId": "SeethingMetalReservationPlayer"
    }
   },
   "Shard_Scavenger": {
@@ -1891,51 +653,7 @@
    "zh_hans": "碎片回收",
    "zh_hant": "碎片清除者",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Physical",
-     "en": "Physical",
-     "zh_hans": "物理",
-     "zh_hant": "物理"
-    },
-    {
-     "id": "Lightning",
-     "en": "Lightning",
-     "zh_hans": "闪电",
-     "zh_hant": "閃電"
-    },
-    {
-     "id": "Cold",
-     "en": "Cold",
-     "zh_hans": "冰霜",
-     "zh_hant": "冰冷"
-    },
-    {
-     "id": "Fire",
-     "en": "Fire",
-     "zh_hans": "火焰",
-     "zh_hant": "火焰"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    }
-   ],
-   "gem_effect": "ShardScavenger",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemShardScavenger",
     "variantId": "ShardScavenger",
@@ -1947,49 +665,23 @@
    "zh_hans": "汲取元素",
    "zh_hant": "虹吸元素",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Lightning",
-     "en": "Lightning",
-     "zh_hans": "闪电",
-     "zh_hant": "閃電"
-    },
-    {
-     "id": "Cold",
-     "en": "Cold",
-     "zh_hans": "冰霜",
-     "zh_hant": "冰冷"
-    },
-    {
-     "id": "Fire",
-     "en": "Fire",
-     "zh_hans": "火焰",
-     "zh_hant": "火焰"
-    },
-    {
-     "id": "Remnant",
-     "en": "Remnant",
-     "zh_hans": "残片",
-     "zh_hant": "痕跡"
-    }
-   ],
-   "gem_effect": "SiphonElements",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemSiphonElements",
     "variantId": "SiphonElements",
     "grantedEffectId": "SiphonElementsPlayer"
+   }
+  },
+  "Spirits_of_Solerai": {
+   "en": "Spirits of Solerai",
+   "zh_hans": "索瑞之灵",
+   "zh_hant": "索拉萊之魂",
+   "colour": "blue",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemSpiritsOfSolerai",
+    "variantId": "SpiritsOfSolerai",
+    "grantedEffectId": "SpiritsOfSoleraiPlayer"
    }
   },
   "Time_of_Need": {
@@ -1997,21 +689,7 @@
    "zh_hans": "紧急时刻",
    "zh_hant": "緊急時刻",
    "colour": "red",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    }
-   ],
-   "gem_effect": "TimeOfNeed",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemTimeOfNeed",
     "variantId": "TimeOfNeed",
@@ -2023,63 +701,7 @@
    "zh_hans": "铁蒺藜之路",
    "zh_hant": "蒺藜之徑",
    "colour": "green",
-   "tags": [
-    {
-     "id": "Attack",
-     "en": "Attack",
-     "zh_hans": "攻击",
-     "zh_hant": "攻擊"
-    },
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Projectile",
-     "en": "Projectile",
-     "zh_hans": "投射物",
-     "zh_hant": "投射物"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "Physical",
-     "en": "Physical",
-     "zh_hans": "物理",
-     "zh_hant": "物理"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    },
-    {
-     "id": "Hazard",
-     "en": "Hazard",
-     "zh_hans": "危害",
-     "zh_hant": "危險"
-    }
-   ],
-   "gem_effect": "TrailOfCaltrops",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemTrailOfCaltrops",
     "variantId": "TrailOfCaltrops",
@@ -2091,39 +713,7 @@
    "zh_hans": "三位一体",
    "zh_hant": "三相",
    "colour": "",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Lightning",
-     "en": "Lightning",
-     "zh_hans": "闪电",
-     "zh_hant": "閃電"
-    },
-    {
-     "id": "Cold",
-     "en": "Cold",
-     "zh_hans": "冰霜",
-     "zh_hant": "冰冷"
-    },
-    {
-     "id": "Fire",
-     "en": "Fire",
-     "zh_hans": "火焰",
-     "zh_hant": "火焰"
-    }
-   ],
-   "gem_effect": "Trinity",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemTrinity",
     "variantId": "Trinity",
@@ -2135,51 +725,7 @@
    "zh_hans": "战旗",
    "zh_hant": "戰爭之旗",
    "colour": "",
-   "tags": [
-    {
-     "id": "Banner",
-     "en": "Banner",
-     "zh_hans": "旗帜",
-     "zh_hant": "鬥旗"
-    },
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Aura",
-     "en": "Aura",
-     "zh_hans": "光环",
-     "zh_hant": "光環"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    },
-    {
-     "id": "Conditional",
-     "en": "Conditional",
-     "zh_hans": "条件",
-     "zh_hant": "條件"
-    }
-   ],
-   "gem_effect": "WarBanner",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemWarBanner",
     "variantId": "WarBanner",
@@ -2191,51 +737,7 @@
    "zh_hans": "风舞者",
    "zh_hant": "風魔舞者",
    "colour": "green",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Attack",
-     "en": "Attack",
-     "zh_hans": "攻击",
-     "zh_hant": "攻擊"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "AoESkill",
-     "en": "AoE",
-     "zh_hans": "效果区域",
-     "zh_hant": "範圍效果"
-    },
-    {
-     "id": "Melee",
-     "en": "Melee",
-     "zh_hans": "近战",
-     "zh_hant": "近戰"
-    },
-    {
-     "id": "Trigger",
-     "en": "Trigger",
-     "zh_hans": "触发",
-     "zh_hant": "觸發"
-    },
-    {
-     "id": "GainsStages",
-     "en": "Staged",
-     "zh_hans": "层数",
-     "zh_hant": "獲得疊層"
-    }
-   ],
-   "gem_effect": "WindDancer",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemWindDancer",
     "variantId": "WindDancer",
@@ -2247,39 +749,7 @@
    "zh_hans": "凋零姿态",
    "zh_hant": "凋零光環",
    "colour": "blue",
-   "tags": [
-    {
-     "id": "Buff",
-     "en": "Buff",
-     "zh_hans": "增益",
-     "zh_hant": "增益效果"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Aura",
-     "en": "Aura",
-     "zh_hans": "光环",
-     "zh_hant": "光環"
-    },
-    {
-     "id": "Chaos",
-     "en": "Chaos",
-     "zh_hans": "混沌",
-     "zh_hant": "混沌"
-    },
-    {
-     "id": "DurationSkill",
-     "en": "Duration",
-     "zh_hans": "持续时间",
-     "zh_hant": "持續時間"
-    }
-   ],
-   "gem_effect": "WitheringPresence",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SkillGemWitheringPresence",
     "variantId": "WitheringPresence",
@@ -2291,33 +761,7 @@
    "zh_hans": "狼群",
    "zh_hant": "召喚惡狼",
    "colour": "",
-   "tags": [
-    {
-     "id": "Minion",
-     "en": "Minion",
-     "zh_hans": "召唤生物",
-     "zh_hant": "召喚物"
-    },
-    {
-     "id": "Companion",
-     "en": "Companion",
-     "zh_hans": "伙伴",
-     "zh_hant": "盟友"
-    },
-    {
-     "id": "Persistent",
-     "en": "Persistent",
-     "zh_hans": "永久性",
-     "zh_hant": "持續"
-    },
-    {
-     "id": "Physical",
-     "en": "Physical",
-     "zh_hans": "物理",
-     "zh_hant": "物理"
-    }
-   ],
-   "gem_effect": "WolfPack",
+   "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemWolfPack",
     "variantId": "WolfPack",

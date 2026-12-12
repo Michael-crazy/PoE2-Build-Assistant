@@ -59,7 +59,8 @@
      "absent": 23
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "CharmGainLifeOnUse1": {
@@ -2126,6 +2127,23 @@
     }
    ]
   },
+  "Rune_of_Liberation": {
+   "en": "Rune of Liberation",
+   "zh_hans": "解放符文",
+   "zh_hant": "崇敬解放符文",
+   "implicits": [
+    {
+     "en": "Weapon: +# Charm Slots",
+     "zh_hans": "武器: 咒符栏 +#",
+     "zh_hant": "武器: +#護符欄位"
+    },
+    {
+     "en": "Boots: +# metres to Dodge Roll distance",
+     "zh_hans": "鞋子: 闪避翻滚距离 +# 米",
+     "zh_hant": "鞋子: 閃避翻滾距離+#公尺"
+    }
+   ]
+  },
   "Runemastered_Heavy_Belt": {
    "en": "Runemastered Heavy Belt",
    "zh_hans": "符文师匠重革腰带",
@@ -3147,6 +3165,55 @@
      "en": "#% increased bonuses gained from right Equipped Ring",
      "zh_hans": "装备右边戒指获得的加成提高 #%",
      "zh_hant": "增加#%自已裝備右手戒指獲得的加成"
+    }
+   ]
+  },
+  "Mageblood": {
+   "en": "Mageblood",
+   "zh_hans": "法师之血",
+   "zh_hant": "魔血",
+   "base": {
+    "en": "Utility Belt",
+    "zh_hans": "万用腰带",
+    "zh_hant": "實用腰帶"
+   },
+   "implicits": [
+    {
+     "en": "Has # Charm Slots",
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    {
+     "en": "#% of Flask Recovery applied Instantly",
+     "zh_hans": "#% 的药剂回复量立即生效",
+     "zh_hant": "#%的藥劑回復立即生效"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Legacy of Mage's Legacy",
+     "zh_hans": "Mage's Legacy 继承",
+     "zh_hant": "Mage's Legacy之遺"
+    },
+    {
+     "en": "Legacy of Mage's Legacy",
+     "zh_hans": "Mage's Legacy 继承",
+     "zh_hant": "Mage's Legacy之遺"
+    },
+    {
+     "en": "Legacy of Mage's Legacy",
+     "zh_hans": "Mage's Legacy 继承",
+     "zh_hant": "Mage's Legacy之遺"
+    },
+    {
+     "en": "Legacy of Mage's Legacy",
+     "zh_hans": "Mage's Legacy 继承",
+     "zh_hant": "Mage's Legacy之遺"
+    },
+    {
+     "en": "All Mage's Legacies have #% increased effect per duplicate Mage's Legacy you have",
+     "zh_hans": "你每拥有一个重复的法师遗产，所有法师遗产效果提高 #%",
+     "zh_hant": "你每擁有一個重複的魔遺，即增加#%所有魔遺效果"
     }
    ]
   },

@@ -149,7 +149,8 @@
      "absent": 146
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -42359,6 +42360,12 @@
    "zh_hant": "輕蔑之面",
    "implicits": []
   },
+  "Plumed_Cap": {
+   "en": "Plumed Cap",
+   "zh_hans": "羽饰便帽",
+   "zh_hant": "羽毛便帽",
+   "implicits": []
+  },
   "Rotted_Hood": {
    "en": "Rotted Hood",
    "zh_hans": "腐烂兜帽",
@@ -42755,6 +42762,12 @@
    "zh_hant": "符鍛輕蔑之面",
    "implicits": []
   },
+  "Runeforged_Plumed_Cap": {
+   "en": "Runeforged Plumed Cap",
+   "zh_hans": "符文羽饰便帽",
+   "zh_hant": "符鍛羽毛便帽",
+   "implicits": []
+  },
   "Runeforged_Rusted_Greathelm": {
    "en": "Runeforged Rusted Greathelm",
    "zh_hans": "符文锈蚀巨盔",
@@ -43097,6 +43110,12 @@
    "zh_hant": "符煉翠玉頭冠",
    "implicits": []
   },
+  "Runemastered_Lace_Hood": {
+   "en": "Runemastered Lace Hood",
+   "zh_hans": "符文师匠花边兜帽",
+   "zh_hant": "符煉綁帶兜帽",
+   "implicits": []
+  },
   "Runemastered_Leatherbound_Hood": {
    "en": "Runemastered Leatherbound Hood",
    "zh_hans": "符文师匠皮缚兜帽",
@@ -43113,6 +43132,12 @@
    "en": "Runemastered Martyr Crown",
    "zh_hans": "符文师匠英烈之冠",
    "zh_hant": "符煉殉難之冠",
+   "implicits": []
+  },
+  "Runemastered_Plumed_Cap": {
+   "en": "Runemastered Plumed Cap",
+   "zh_hans": "符文师匠羽饰便帽",
+   "zh_hant": "符煉羽毛便帽",
    "implicits": []
   },
   "Runemastered_Rusted_Greathelm": {
@@ -43487,6 +43512,110 @@
   }
  },
  "uniques": {
+  "Abyssus": {
+   "en": "Abyssus",
+   "zh_hans": "深渊之唤",
+   "zh_hant": "深淵之喚",
+   "base": {
+    "en": "Goliath Greathelm",
+    "zh_hans": "歌利亚巨盔",
+    "zh_hant": "巨靈巨盔"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Armour",
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    {
+     "en": "#% increased Critical Hit Chance",
+     "zh_hans": "暴击率提高 #%",
+     "zh_hant": "增加#%暴擊率"
+    },
+    {
+     "en": "+# to all Attributes",
+     "zh_hans": "+# 全属性",
+     "zh_hant": "+#點全部能力值"
+    },
+    {
+     "en": "Every Rage also grants # to # Added Physical Damage to Melee Attacks",
+     "zh_hans": "每点怒火还会为近战攻击附加 # 到 # 点物理伤害",
+     "zh_hant": "每1盛怒同時會賦予近戰攻擊附加#至#物理傷害"
+    },
+    {
+     "en": "Every Rage also grants #% increased physical Damage Taken",
+     "zh_hans": "每点怒火还会使受到的物理伤害提高 #%",
+     "zh_hant": "每點盛怒也會使你增加#%承受物理傷害"
+    },
+    {
+     "en": "Every Rage also grants # Life gained per enemy killed",
+     "zh_hans": "每击败一个敌人，每点怒火还会使你获得 # 点生命",
+     "zh_hant": "每1盛怒同時會賦予擊殺敵人時獲得#生命"
+    },
+    {
+     "en": "Extra gore",
+     "zh_hans": "更明显打击效果",
+     "zh_hant": "更多鮮血"
+    }
+   ]
+  },
+  "Alphas_Howl": {
+   "en": "Alpha's Howl",
+   "zh_hans": "极地之眼",
+   "zh_hant": "極地之嗥",
+   "base": {
+    "en": "Plumed Cap",
+    "zh_hans": "羽饰便帽",
+    "zh_hant": "羽毛便帽"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 14 Werewolf Pack",
+     "zh_hans": "获得技能: 等级 14 狼人兽群",
+     "zh_hant": "賦予技能: 等級 14 狼人群"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Evasion Rating",
+     "zh_hans": "闪避值提高 #%",
+     "zh_hant": "增加#%閃避值"
+    },
+    {
+     "en": "+# to Spirit",
+     "zh_hans": "+# 精魂",
+     "zh_hant": "+#精魂"
+    },
+    {
+     "en": "+#% to Cold Resistance",
+     "zh_hans": "冰霜抗性 +#%",
+     "zh_hant": "+#%冰冷抗性"
+    },
+    {
+     "en": "Presence Radius is doubled",
+     "zh_hans": "在场范围翻倍",
+     "zh_hant": "存在範圍的範圍加倍"
+    },
+    {
+     "en": "Packleader",
+     "zh_hans": "怪物群首领",
+     "zh_hant": "盟群領袖"
+    },
+    {
+     "en": "can have unlimited pack companions [1]",
+     "zh_hant": "can have unlimited pack companions [1]"
+    },
+    {
+     "en": "pack companion damage +% final per parent melee attack [6]",
+     "zh_hant": "pack companion damage +% final per parent melee attack [6]"
+    },
+    {
+     "en": "pack companion damage +% final per parent melee attack max [30]",
+     "zh_hant": "pack companion damage +% final per parent melee attack max [30]"
+    }
+   ]
+  },
   "Assailum": {
    "en": "Assailum",
    "zh_hans": "千里狙敌",
@@ -44191,6 +44320,54 @@
     }
    ]
   },
+  "Fidelio": {
+   "en": "Fidelio",
+   "zh_hans": "费德里奥",
+   "zh_hant": "費德里歐",
+   "base": {
+    "en": "Shaded Mask",
+    "zh_hans": "影蔽之面",
+    "zh_hant": "陰影之面"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 13 Curtain Call",
+     "zh_hans": "获得技能: 等级 13 华丽谢幕",
+     "zh_hant": "賦予技能: 等級 13 終章謝幕"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Evasion and Energy Shield",
+     "zh_hans": "闪避与能量护盾提高 #%",
+     "zh_hant": "增加#%閃避和能量護盾"
+    },
+    {
+     "en": "+# to Dexterity and Intelligence",
+     "zh_hans": "+# 敏捷和智慧",
+     "zh_hant": "+#點敏捷與智慧"
+    },
+    {
+     "en": "Chance to Deflect Hits is Lucky if Stealth has broken Recently",
+     "zh_hans": "若近期打破过潜行状态，受到偏转击中的几率为幸运",
+     "zh_hant": "若你近期脫離了潛行狀態，你偏斜擊中的機率很幸運"
+    },
+    {
+     "en": "Surprise enemies in your Presence when you break Stealth",
+     "zh_hans": "打破潜行状态时，使在场的敌人惊愕",
+     "zh_hant": "當你脫離潛行時使你存在範圍內的敵人驚嚇"
+    },
+    {
+     "en": "Trigger Curtain Call when your Marks Activate",
+     "zh_hans": "你的印记激活时，触发谢幕",
+     "zh_hant": "當你的印記啟動時觸發終章謝幕"
+    },
+    {
+     "en": "spotlight marked targets and self while not in stealth [1]",
+     "zh_hant": "spotlight marked targets and self while not in stealth [1]"
+    }
+   ]
+  },
   "Glimpse_of_Chaos": {
    "en": "Glimpse of Chaos",
    "zh_hans": "混沌一瞥",
@@ -44340,6 +44517,44 @@
      "en": "Gain #% of Cold damage as Extra Fire damage per 1% Chill Magnitude on enemy",
      "zh_hans": "敌人身上每有 1% 的冰缓强度，获得相当于 #% 冰霜伤害的额外火焰伤害",
      "zh_hant": "敵人身上每有1%冰緩幅度，便獲得等同於#%冰冷傷害的額外火焰傷害"
+    }
+   ]
+  },
+  "Horns_of_Brynden": {
+   "en": "Horns of Brynden",
+   "zh_hans": "柏安登的犄角",
+   "zh_hant": "賓登之角",
+   "base": {
+    "en": "Rusted Greathelm",
+    "zh_hans": "锈蚀巨盔",
+    "zh_hant": "鏽蝕巨盔"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "+# to Armour",
+     "zh_hans": "+# 护甲",
+     "zh_hant": "+#護甲值"
+    },
+    {
+     "en": "#% increased Rarity of Items found",
+     "zh_hans": "物品稀有度提高 #%",
+     "zh_hant": "增加#%找到的物品稀有度"
+    },
+    {
+     "en": "+# to Strength",
+     "zh_hans": "+# 力量",
+     "zh_hant": "+#點力量"
+    },
+    {
+     "en": "Every Rage also grants #% increased Armour",
+     "zh_hans": "每一点怒火还会使护甲提高 #%",
+     "zh_hant": "每層盛怒增加#%護甲"
+    },
+    {
+     "en": "Gain # Rage on Melee Hit",
+     "zh_hans": "近战击中时获得 # 怒火",
+     "zh_hant": "近戰擊中時，獲得#層盛怒"
     }
    ]
   },
@@ -44723,6 +44938,55 @@
     }
    ]
   },
+  "Radiant_Grief": {
+   "en": "Radiant Grief",
+   "zh_hans": "辉煌遗恨",
+   "zh_hant": "聖光哀痛",
+   "base": {
+    "en": "Lace Hood",
+    "zh_hans": "花边兜帽",
+    "zh_hant": "綁帶兜帽"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 5 Radiance",
+     "zh_hans": "获得技能: 等级 5 阳炎辐照",
+     "zh_hant": "賦予技能: 等級 5 輝耀"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Evasion Rating",
+     "zh_hans": "闪避值提高 #%",
+     "zh_hant": "增加#%閃避值"
+    },
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    {
+     "en": "+#% to Fire Resistance",
+     "zh_hans": "火焰抗性 +#%",
+     "zh_hant": "+#%火焰抗性"
+    },
+    {
+     "en": "#% increased Light Radius",
+     "zh_hans": "照亮范围提高 #%",
+     "zh_hant": "增加#%照亮範圍"
+    },
+    {
+     "en": "Increases and Reductions to Light Radius also",
+     "zh_hans": "照亮范围的提高和降低同样",
+     "zh_hant": "對照亮範圍的增減同時"
+    },
+    {
+     "en": "apply to Ignite Magnitude",
+     "zh_hans": "作用于点燃强度",
+     "zh_hant": "套用至點燃幅度"
+    }
+   ]
+  },
   "Sandstorm_Visage": {
    "en": "Sandstorm Visage",
    "zh_hans": "禁域面容",
@@ -44999,6 +45263,50 @@
     }
    ]
   },
+  "The_Hallowed_Monarch": {
+   "en": "The Hallowed Monarch",
+   "zh_hans": "圣洁君临",
+   "zh_hant": "受祈聖君",
+   "base": {
+    "en": "Lavish Crown",
+    "zh_hans": "奢华王冠",
+    "zh_hant": "奢華之冠"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 13 Holyflame Link",
+     "zh_hans": "获得技能: 等级 13 圣焰羁绊",
+     "zh_hant": "賦予技能: 等級 13 連結：聖焰"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Armour and Energy Shield",
+     "zh_hans": "护甲与能量护盾提高 #%",
+     "zh_hant": "增加#%護甲值和能量護盾"
+    },
+    {
+     "en": "+# to all Attributes",
+     "zh_hans": "+# 全属性",
+     "zh_hant": "+#點全部能力值"
+    },
+    {
+     "en": "+#% to all Elemental Resistances",
+     "zh_hans": "所有元素抗性 +#%",
+     "zh_hant": "+#%全元素抗性"
+    },
+    {
+     "en": "#% increased Light Radius",
+     "zh_hans": "照亮范围提高 #%",
+     "zh_hant": "增加#%照亮範圍"
+    },
+    {
+     "en": "On Killing a Rare monster, a random Linked Minion gains its Modifiers for # seconds",
+     "zh_hans": "击败稀有怪物时，一个随机受到羁绊的召唤生物获得其词缀，持续 # 秒",
+     "zh_hant": "擊殺一名稀有怪物時，一名隨機的已連結召喚物會獲得其詞綴，持續#秒"
+    }
+   ]
+  },
   "The_Hollow_Mask": {
    "en": "The Hollow Mask",
    "zh_hans": "空洞面罩",
@@ -45045,6 +45353,53 @@
      "en": "#% increased Reservation Efficiency of Remnant Skills",
      "zh_hans": "残片技能的保留效能提高 #%",
      "zh_hant": "增加#%痕跡技能的保留效用"
+    }
+   ]
+  },
+  "The_Honoured_Dead": {
+   "en": "The Honoured Dead",
+   "zh_hans": "以死为荣",
+   "zh_hant": "光榮死者",
+   "base": {
+    "en": "Closed Helm",
+    "zh_hans": "封闭之盔",
+    "zh_hant": "緊閉之盔"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Movement Speed",
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    {
+     "en": "#% increased Armour and Evasion",
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    {
+     "en": "+#% to Chaos Resistance",
+     "zh_hans": "混沌抗性 +#%",
+     "zh_hant": "+#%混沌抗性"
+    },
+    {
+     "en": "Targets you Fully Armour Break count as on Full Life",
+     "zh_hans": "被你完全粉碎护甲的目标视作满血",
+     "zh_hant": "被你完全破壞護甲的敵人視為滿血"
+    },
+    {
+     "en": "Critical Hits Break # Armour",
+     "zh_hans": "暴击击中会粉碎 # 点护甲",
+     "zh_hant": "暴擊會破壞#護甲"
+    },
+    {
+     "en": "banished knight armour break art variation [1]",
+     "zh_hant": "banished knight armour break art variation [1]"
     }
    ]
   },

@@ -59,7 +59,8 @@
      "absent": 5
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Intelligence1": {
@@ -13210,6 +13211,18 @@
    "zh_hant": "符文尖叉",
    "implicits": []
   },
+  "Searing_Wand": {
+   "en": "Searing Wand",
+   "zh_hans": "灼热法杖",
+   "zh_hant": "熾炎法杖",
+   "implicits": [
+    {
+     "en": "Grants Skill: Burning Effigy",
+     "zh_hans": "获得技能: 燃烧雕塑",
+     "zh_hant": "賦予技能: 燃燒密偶"
+    }
+   ]
+  },
   "Siphoning_Wand": {
    "en": "Siphoning Wand",
    "zh_hans": "虹吸法杖",
@@ -13328,6 +13341,55 @@
      "en": "visual use power charges elemental epk [1]",
      "zh_hans": "visual use power charges elemental epk [1]",
      "zh_hant": "visual use power charges elemental epk [1]"
+    }
+   ]
+  },
+  "Ashcaller": {
+   "en": "Ashcaller",
+   "zh_hans": "灰烬行者",
+   "zh_hant": "灰燼行者",
+   "base": {
+    "en": "Searing Wand",
+    "zh_hans": "灼热法杖",
+    "zh_hant": "熾炎法杖"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Burning Effigy",
+     "zh_hans": "获得技能: 燃烧雕塑",
+     "zh_hant": "賦予技能: 燃燒密偶"
+    },
+    {
+     "en": "Grants Skill: Level 11 Spirit of Ngamahu",
+     "zh_hans": "获得技能: 等级 11 努葛玛呼之灵",
+     "zh_hant": "賦予技能: 等級 11 拿馬乎之魂"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "获得等同于#%伤害的额外火焰伤害",
+     "zh_hant": "獲得等同於傷害#%的額外火焰傷害"
+    },
+    {
+     "en": "#% more Spell Fire Damage",
+     "zh_hans": "法术火焰伤害总增 #%",
+     "zh_hant": "#%更多法術火焰傷害"
+    },
+    {
+     "en": "The next # Fire Spells you cast after gaining a Fire Infusion are Ancestrally Boosted",
+     "zh_hans": "获得火焰灌注后，你施放的下 # 个火焰法术会获得先祖加持",
+     "zh_hant": "你在獲得火焰灌注後接下來的#次火焰法術會被先祖強化"
+    },
+    {
+     "en": "Ancestral Boost has #% increased effect on your skills per summoned Spirit of Ngamahu",
+     "zh_hans": "每有一个召唤出的努葛玛呼之魂，先祖加持使你的技能效果提高 #%",
+     "zh_hant": "你每有一個已召喚的拿馬乎之魂，即增加#%作用於你技能的先祖強化效果"
+    },
+    {
+     "en": "+# to maximum Fire Infusions",
+     "zh_hans": "火焰灌注上限 +#",
+     "zh_hant": "+#最大火焰灌注"
     }
    ]
   },
@@ -13572,6 +13634,55 @@
      "en": "#% of Spell Mana Cost Converted to Life Cost",
      "zh_hans": "法术魔力消耗的 #% 转化为生命消耗",
      "zh_hant": "#%法術魔力消耗轉換為生命消耗"
+    }
+   ]
+  },
+  "Shattered_Moon": {
+   "en": "Shattered Moon",
+   "zh_hans": "裂月",
+   "zh_hant": "破碎之月",
+   "base": {
+    "en": "Frigid Wand",
+    "zh_hans": "严寒法杖",
+    "zh_hant": "冰冷法杖"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Shard of Winter",
+     "zh_hans": "获得技能: 凛冬碎片",
+     "zh_hant": "賦予技能: 凜冬裂片"
+    },
+    {
+     "en": "Grants Skill: Level 11 Bloodmoon Crystals",
+     "zh_hans": "获得技能: 等级 11 血月晶体",
+     "zh_hant": "賦予技能: 等級 11 血月結晶"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Trigger Blood Moon Crystals on Hitting a Bleeding and Frozen target",
+     "zh_hans": "击中同时流血和冻结的目标时，触发血月水晶",
+     "zh_hant": "會於擊中一名流血和冰凍的目標時觸發血月結晶"
+    },
+    {
+     "en": "#% more Spell Cold Damage",
+     "zh_hans": "法术冰霜伤害总增 #%",
+     "zh_hant": "#%更多法術冰冷傷害"
+    },
+    {
+     "en": "#% chance to inflict Bleeding on Critical Hit with Spells",
+     "zh_hans": "法术暴击击中时有 #% 的几率施加流血",
+     "zh_hant": "以法術暴擊時有#%機率施加流血"
+    },
+    {
+     "en": "Cold Damage also Contributes to Bleeding Magnitude",
+     "zh_hans": "冰霜伤害也作用于流血强度",
+     "zh_hant": "冰冷傷害同時會貢獻至流血幅度"
+    },
+    {
+     "en": "Aggravate Bleeding on targets you Freeze",
+     "zh_hans": "使你冻结的目标身上的流血效果变为恶性",
+     "zh_hant": "使你冰凍目標身上的流血加劇"
     }
    ]
   },

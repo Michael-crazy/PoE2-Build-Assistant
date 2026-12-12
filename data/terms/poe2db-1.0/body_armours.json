@@ -164,7 +164,8 @@
      "absent": 205
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -46681,6 +46682,18 @@
    "zh_hant": "信徒之衣",
    "implicits": []
   },
+  "Adorned_Coat": {
+   "en": "Adorned Coat",
+   "zh_hans": "华丽外套",
+   "zh_hant": "飾裝大衣",
+   "implicits": [
+    {
+     "en": "You are Immune to Bleeding",
+     "zh_hans": "免疫流血",
+     "zh_hant": "免疫流血"
+    }
+   ]
+  },
   "Altar_Robe": {
    "en": "Altar Robe",
    "zh_hans": "祭坛长袍",
@@ -46782,6 +46795,18 @@
    "zh_hans": "熊皮斗篷",
    "zh_hant": "熊皮披肩",
    "implicits": []
+  },
+  "Belted_Coat": {
+   "en": "Belted Coat",
+   "zh_hans": "束带外套",
+   "zh_hant": "束帶外套",
+   "implicits": [
+    {
+     "en": "Charms applied to you have #% increased Effect",
+     "zh_hans": "对你生效的咒符效果提高 #%",
+     "zh_hant": "增加#%對你生效的護符效果"
+    }
+   ]
   },
   "Bone_Raiment": {
    "en": "Bone Raiment",
@@ -47268,6 +47293,12 @@
    "zh_hant": "鎖甲法衣",
    "implicits": []
   },
+  "Maji_Platemail": {
+   "en": "Maji Platemail",
+   "zh_hans": "众神板甲",
+   "zh_hant": "聖賢重鎧",
+   "implicits": []
+  },
   "Mantled_Mail": {
    "en": "Mantled Mail",
    "zh_hans": "斗篷锁甲",
@@ -47327,6 +47358,18 @@
    "zh_hans": "华饰环甲",
    "zh_hant": "華貴環甲",
    "implicits": []
+  },
+  "Overclad_Armour": {
+   "en": "Overclad Armour",
+   "zh_hans": "厚重护甲",
+   "zh_hant": "超載護甲",
+   "implicits": [
+    {
+     "en": "Gain #% of Evasion Rating as extra Armour",
+     "zh_hans": "获得 #%的闪避值作为额外护甲",
+     "zh_hant": "獲得等同於#%閃避值的額外護甲值"
+    }
+   ]
   },
   "Patchwork_Vest": {
    "en": "Patchwork Vest",
@@ -47391,6 +47434,18 @@
      "en": "+#% to Chaos Resistance",
      "zh_hans": "混沌抗性 +#%",
      "zh_hant": "+#%混沌抗性"
+    }
+   ]
+  },
+  "Reckoner_Jacket": {
+   "en": "Reckoner Jacket",
+   "zh_hans": "清算外衣",
+   "zh_hant": "制裁者外衣",
+   "implicits": [
+    {
+     "en": "Gain # Tailwind when you enter Stealth",
+     "zh_hans": "进入潜行状态时获得 # 层提速尾流",
+     "zh_hant": "當你進入潛行時獲得#層流順之風"
     }
    ]
   },
@@ -47477,6 +47532,18 @@
    "zh_hant": "符鍛信徒之衣",
    "implicits": []
   },
+  "Runeforged_Adorned_Coat": {
+   "en": "Runeforged Adorned Coat",
+   "zh_hans": "符文华丽外套",
+   "zh_hant": "符鍛飾裝大衣",
+   "implicits": [
+    {
+     "en": "You are Immune to Bleeding",
+     "zh_hans": "免疫流血",
+     "zh_hant": "免疫流血"
+    }
+   ]
+  },
   "Runeforged_Altar_Robe": {
    "en": "Runeforged Altar Robe",
    "zh_hans": "符文祭坛长袍",
@@ -47546,6 +47613,18 @@
      "en": "#% reduced Elemental Ailment Duration on you",
      "zh_hans": "自身受到的元素异常状态时间降低 #%",
      "zh_hant": "減少#%身上元素異常狀態時間"
+    }
+   ]
+  },
+  "Runeforged_Belted_Coat": {
+   "en": "Runeforged Belted Coat",
+   "zh_hans": "符文束带外套",
+   "zh_hant": "符鍛束帶外套",
+   "implicits": [
+    {
+     "en": "Charms applied to you have #% increased Effect",
+     "zh_hans": "对你生效的咒符效果提高 #%",
+     "zh_hant": "增加#%對你生效的護符效果"
     }
    ]
   },
@@ -48097,6 +48176,18 @@
     }
    ]
   },
+  "Runeforged_Overclad_Armour": {
+   "en": "Runeforged Overclad Armour",
+   "zh_hans": "符文厚重护甲",
+   "zh_hant": "符鍛處刑者護甲",
+   "implicits": [
+    {
+     "en": "Gain #% of Evasion Rating as extra Armour",
+     "zh_hans": "获得 #%的闪避值作为额外护甲",
+     "zh_hant": "獲得等同於#%閃避值的額外護甲值"
+    }
+   ]
+  },
   "Runeforged_Pathfinder_Coat": {
    "en": "Runeforged Pathfinder Coat",
    "zh_hans": "符文寻路者外套",
@@ -48154,6 +48245,18 @@
      "en": "+#% to Chaos Resistance",
      "zh_hans": "混沌抗性 +#%",
      "zh_hant": "+#%混沌抗性"
+    }
+   ]
+  },
+  "Runeforged_Reckoner_Jacket": {
+   "en": "Runeforged Reckoner Jacket",
+   "zh_hans": "符文清算外衣",
+   "zh_hant": "符鍛苦難外衣",
+   "implicits": [
+    {
+     "en": "Gain # Tailwind when you enter Stealth",
+     "zh_hans": "进入潜行状态时获得 # 层提速尾流",
+     "zh_hant": "當你進入潛行時獲得#層流順之風"
     }
    ]
   },
@@ -48290,6 +48393,12 @@
    "en": "Runeforged Scalper's Jacket",
    "zh_hans": "符文猎头者外衣",
    "zh_hant": "符鍛投機者外衣",
+   "implicits": []
+  },
+  "Runeforged_Scholars_Raiment": {
+   "en": "Runeforged Scholar's Raiment",
+   "zh_hans": "符文学者法衣",
+   "zh_hant": "符鍛學士法衣",
    "implicits": []
   },
   "Runeforged_Scoundrel_Jacket": {
@@ -48514,6 +48623,18 @@
    "zh_hant": "符鍛開拓者護甲",
    "implicits": []
   },
+  "Runeforged_Umbral_Garb": {
+   "en": "Runeforged Umbral Garb",
+   "zh_hans": "符文黑影束衣",
+   "zh_hant": "符鍛虔誠裝束",
+   "implicits": [
+    {
+     "en": "Gain Accuracy Rating equal to your Intelligence",
+     "zh_hans": "获得等同于智慧的命中值",
+     "zh_hant": "獲得等同於你的智慧的命中值"
+    }
+   ]
+  },
   "Runeforged_Utzaal_Cuirass": {
    "en": "Runeforged Utzaal Cuirass",
    "zh_hans": "符文乌扎尔胸甲",
@@ -48604,6 +48725,18 @@
    "zh_hant": "符鍛極盛法衣",
    "implicits": []
   },
+  "Runemastered_Adorned_Coat": {
+   "en": "Runemastered Adorned Coat",
+   "zh_hans": "符文师匠华丽外套",
+   "zh_hant": "符煉飾裝大衣",
+   "implicits": [
+    {
+     "en": "#% increased Elemental Ailment Threshold",
+     "zh_hans": "元素异常状态阈值提高 #%",
+     "zh_hant": "增加#%元素異常狀態門檻"
+    }
+   ]
+  },
   "Runemastered_Altar_Robe": {
    "en": "Runemastered Altar Robe",
    "zh_hans": "符文师匠祭坛长袍",
@@ -48627,6 +48760,18 @@
    "zh_hans": "符文师匠远古链甲",
    "zh_hant": "符煉遠古鎖甲",
    "implicits": []
+  },
+  "Runemastered_Arcane_Raiment": {
+   "en": "Runemastered Arcane Raiment",
+   "zh_hans": "符文师匠秘法之衣",
+   "zh_hant": "符煉奧術之衣",
+   "implicits": [
+    {
+     "en": "#% increased Mana Regeneration Rate",
+     "zh_hans": "魔力再生率提高 #%",
+     "zh_hant": "增加#%魔力回復率"
+    }
+   ]
   },
   "Runemastered_Armoured_Vest": {
    "en": "Runemastered Armoured Vest",
@@ -49030,6 +49175,12 @@
    "zh_hant": "符煉投機者外衣",
    "implicits": []
   },
+  "Runemastered_Scholars_Raiment": {
+   "en": "Runemastered Scholar's Raiment",
+   "zh_hans": "符文师匠学者法衣",
+   "zh_hant": "符煉學士法衣",
+   "implicits": []
+  },
   "Runemastered_Scouts_Vest": {
    "en": "Runemastered Scout's Vest",
    "zh_hans": "符文师匠斥候背心",
@@ -49095,6 +49246,18 @@
    "zh_hans": "符文师匠潮贤斗篷",
    "zh_hant": "符煉潮汐先知披肩",
    "implicits": []
+  },
+  "Runemastered_Torment_Jacket": {
+   "en": "Runemastered Torment Jacket",
+   "zh_hans": "符文师匠磨难外衣",
+   "zh_hant": "符煉苦難外衣",
+   "implicits": [
+    {
+     "en": "Gain # Tailwind when you enter Stealth",
+     "zh_hans": "进入潜行状态时获得 # 层提速尾流",
+     "zh_hant": "當你進入潛行時獲得#層流順之風"
+    }
+   ]
   },
   "Runemastered_Vaal_Cuirass": {
    "en": "Runemastered Vaal Cuirass",
@@ -49184,6 +49347,12 @@
    "en": "Scalper's Jacket",
    "zh_hans": "猎头者外衣",
    "zh_hant": "投機者外衣",
+   "implicits": []
+  },
+  "Scholars_Raiment": {
+   "en": "Scholar's Raiment",
+   "zh_hans": "学者法衣",
+   "zh_hant": "學士法衣",
    "implicits": []
   },
   "Scoundrel_Armour": {
@@ -49420,6 +49589,18 @@
    "zh_hant": "開拓者護甲",
    "implicits": []
   },
+  "Umbral_Garb": {
+   "en": "Umbral Garb",
+   "zh_hans": "黑影束衣",
+   "zh_hant": "虔誠裝束",
+   "implicits": [
+    {
+     "en": "Gain Accuracy Rating equal to your Intelligence",
+     "zh_hans": "获得等同于智慧的命中值",
+     "zh_hant": "獲得等同於你的智慧的命中值"
+    }
+   ]
+  },
   "Utzaal_Cuirass": {
    "en": "Utzaal Cuirass",
    "zh_hans": "乌扎尔胸甲",
@@ -49518,6 +49699,45 @@
   }
  },
  "uniques": {
+  "Apron_of_Emiran": {
+   "en": "Apron of Emiran",
+   "zh_hans": "艾米兰的兜裙",
+   "zh_hant": "埃米蘭之裙",
+   "base": {
+    "en": "Hermit Garb",
+    "zh_hans": "隐士束衣",
+    "zh_hant": "隱士裝束"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 1 Guillotine",
+     "zh_hans": "获得技能: 等级 1 断头台",
+     "zh_hant": "賦予技能: 等級 1 斷頭台"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Evasion and Energy Shield",
+     "zh_hans": "闪避与能量护盾提高 #%",
+     "zh_hant": "增加#%閃避和能量護盾"
+    },
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    {
+     "en": "+# to Dexterity",
+     "zh_hans": "+# 敏捷",
+     "zh_hant": "+#點敏捷"
+    },
+    {
+     "en": "Bleeding you inflict is Aggravated",
+     "zh_hans": "你造成的流血效果为恶性",
+     "zh_hant": "你造成的流血會加劇"
+    }
+   ]
+  },
   "Ashrend": {
    "en": "Ashrend",
    "zh_hans": "拂烬",
@@ -50029,6 +50249,50 @@
     }
    ]
   },
+  "Daressos_Defiance": {
+   "en": "Daresso's Defiance",
+   "zh_hans": "德瑞索的卫衣",
+   "zh_hant": "德瑞索的衛衣",
+   "base": {
+    "en": "Gladiator Armour",
+    "zh_hans": "角斗士护甲",
+    "zh_hant": "衛士護甲"
+   },
+   "implicits": [
+    {
+     "en": "Generate # Glory when Hit by an Enemy",
+     "zh_hans": "被敌人击中时产生 # 点荣耀",
+     "zh_hant": "被一名敵人擊中時生成#榮耀"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Armour and Evasion",
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    {
+     "en": "+# to Strength and Dexterity",
+     "zh_hans": "+# 力量和敏捷",
+     "zh_hant": "+#點力量與敏捷"
+    },
+    {
+     "en": "Gain # Daresso's Dance whenever you Consume a Frenzy Charge",
+     "zh_hans": "每当你消耗一个狂怒球，获得 # 点德瑞索之舞",
+     "zh_hant": "當你消耗一顆狂怒球時，獲得#德瑞索之舞"
+    },
+    {
+     "en": "Lose # Daresso's Dance when you take damage from a Hit",
+     "zh_hans": "受到击中的伤害时，失去 # 点德瑞索之舞",
+     "zh_hant": "當你承受擊中傷害時，失去#德瑞索之舞"
+    },
+    {
+     "en": "+#% of Armour also applies to Elemental Damage per 5% Chance to Deflect that Hit",
+     "zh_hans": "每有 5% 的几率偏转该击中，+#% 的护甲同样作用于元素伤害",
+     "zh_hant": "每有5%偏斜該擊中的機率，+#%護甲同時會套用至元素傷害"
+    }
+   ]
+  },
   "Decree_of_Loyalty": {
    "en": "Decree of Loyalty",
    "zh_hans": "忠诚法令",
@@ -50155,6 +50419,39 @@
      "en": "Gain # Fragile Regrowth each second",
      "zh_hans": "每秒获得 # 层脆弱重生",
      "zh_hant": "每秒獲得#脆弱生長"
+    }
+   ]
+  },
+  "Edyrns_Tusks": {
+   "en": "Edyrn's Tusks",
+   "zh_hans": "艾丁的獠牙",
+   "zh_hant": "埃狄恩的曲牙",
+   "base": {
+    "en": "Iron Cuirass",
+    "zh_hans": "铁锻胸甲",
+    "zh_hant": "鍛鐵胸甲"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Armour",
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    {
+     "en": "Cannot be Heavy Stunned while Sprinting",
+     "zh_hans": "奔跑时无法被重度晕眩",
+     "zh_hant": "衝刺時無法被沉重暈眩"
+    },
+    {
+     "en": "Possessed by Spirit Of The Boar",
+     "zh_hans": "被野猪之灵附身",
+     "zh_hant": "受到野豬之魂附身"
+    },
+    {
+     "en": "# to # Physical Thorns damage",
+     "zh_hans": "# - # 物理荆棘伤害",
+     "zh_hant": "#至#點物理荊棘傷害"
     }
    ]
   },
@@ -51382,6 +51679,44 @@
     }
    ]
   },
+  "Sorrowshroud": {
+   "en": "Sorrowshroud",
+   "zh_hans": "哀痛裹纱",
+   "zh_hant": "哀傷幽影",
+   "base": {
+    "en": "Ascetic Garb",
+    "zh_hans": "苦修束衣",
+    "zh_hant": "苦行者裝束"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Evasion and Energy Shield",
+     "zh_hans": "闪避与能量护盾提高 #%",
+     "zh_hant": "增加#%閃避和能量護盾"
+    },
+    {
+     "en": "+# to Dexterity",
+     "zh_hans": "+# 敏捷",
+     "zh_hant": "+#點敏捷"
+    },
+    {
+     "en": "#% increased Critical Hit chance with Ambushing Skills",
+     "zh_hans": "伏击技能的暴击率提高 #%",
+     "zh_hant": "伏擊技能增加#%暴擊率"
+    },
+    {
+     "en": "Shades cannot be damaged by enemies while you have no Equipped Helmet",
+     "zh_hans": "当你没有已装备的头盔时，[shade|幽影]不会受到敌人伤害",
+     "zh_hant": "當你沒有裝備頭盔時，幽影無法受到敵人的傷害"
+    },
+    {
+     "en": "Shade duration is infinite",
+     "zh_hans": "[shade|幽影]持续时间为无限",
+     "zh_hant": "幽影擁有無限的持續時間"
+    }
+   ]
+  },
   "Soul_Mantle": {
    "en": "Soul Mantle",
    "zh_hans": "祖灵之约",
@@ -51650,6 +51985,53 @@
     }
    ]
   },
+  "The_Biting_Gale": {
+   "en": "The Biting Gale",
+   "zh_hans": "刺骨狂风",
+   "zh_hant": "噬咬狂風",
+   "base": {
+    "en": "Full Plate",
+    "zh_hans": "连身铠甲",
+    "zh_hant": "連身鎧甲"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Armour",
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    {
+     "en": "+#% to all Elemental Resistances",
+     "zh_hans": "所有元素抗性 +#%",
+     "zh_hant": "+#%全元素抗性"
+    },
+    {
+     "en": "Deflect all Hits you take while you have Endurance Charges",
+     "zh_hans": "拥有耐力球时偏转所受的全部击中",
+     "zh_hant": "當你擁有耐力球時，偏斜所有你承受的擊中"
+    },
+    {
+     "en": "#% to amount of Damage Prevented by Deflection",
+     "zh_hans": "偏转阻挡的伤害#%",
+     "zh_hant": "#%偏斜抵禦傷害量"
+    },
+    {
+     "en": "Lose # Endurance Charge when you take Damage from a Deflected Hit",
+     "zh_hans": "受到偏转击中伤害时失去 # 个耐力球",
+     "zh_hant": "當你承受一次偏斜的擊中時，失去#個耐力球"
+    },
+    {
+     "en": "unique kingsguard endurance art variation [1]",
+     "zh_hant": "unique kingsguard endurance art variation [1]"
+    }
+   ]
+  },
   "The_Black_Doubt": {
    "en": "The Black Doubt",
    "zh_hans": "疑心暗惑",
@@ -51842,6 +52224,108 @@
     }
    ]
   },
+  "The_Fallen_Formation": {
+   "en": "The Fallen Formation",
+   "zh_hans": "溃灭之阵",
+   "zh_hant": "殞落之形",
+   "base": {
+    "en": "Lamellar Mail",
+    "zh_hans": "层叠锁甲",
+    "zh_hant": "分層鎖甲"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 13 Enduring Legacy",
+     "zh_hans": "获得技能: 等级 13 不灭传承",
+     "zh_hant": "賦予技能: 等級 13 傳承堅決"
+    },
+    {
+     "en": "#% increased Cooldown Recovery Rate",
+     "zh_hans": "冷却回复速度提高 #%",
+     "zh_hant": "增加#%冷卻時間恢復率"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Armour and Evasion",
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    {
+     "en": "+# to Spirit",
+     "zh_hans": "+# 精魂",
+     "zh_hant": "+#精魂"
+    },
+    {
+     "en": "+# to Strength",
+     "zh_hans": "+# 力量",
+     "zh_hant": "+#點力量"
+    },
+    {
+     "en": "+# to Dexterity",
+     "zh_hans": "+# 敏捷",
+     "zh_hant": "+#點敏捷"
+    },
+    {
+     "en": "# Life Regeneration per second",
+     "zh_hans": "生命每秒再生 #",
+     "zh_hant": "#每秒生命回復"
+    },
+    {
+     "en": "Allies in your Presence gain #% of the total Armour on your equipped Armour Items",
+     "zh_hans": "在场的友军获得你已装备护甲物品总护甲值的 #%",
+     "zh_hant": "你存在範圍內的友方 獲得等同於#%總裝備護甲物品的護甲"
+    },
+    {
+     "en": "Allies in your Presence gain #% of the total Evasion on your equipped Armour Items",
+     "zh_hans": "在场的友军获得你已装备护甲物品总闪避值的 #%",
+     "zh_hant": "你存在範圍內的友方 獲得等同於#%總裝備護甲物品的閃避"
+    }
+   ]
+  },
+  "The_Leviathan": {
+   "en": "The Leviathan",
+   "zh_hans": "海怪",
+   "zh_hant": "利維坦",
+   "base": {
+    "en": "Chieftain Cuirass",
+    "zh_hans": "酋长胸甲",
+    "zh_hant": "酋長胸甲"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Armour",
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    {
+     "en": "+# to Spirit",
+     "zh_hans": "+# 精魂",
+     "zh_hant": "+#精魂"
+    },
+    {
+     "en": "+#% to Fire and Cold Resistances",
+     "zh_hans": "+#% 火焰与冰霜抗性",
+     "zh_hant": "+#%火焰與冰冷抗性"
+    },
+    {
+     "en": "Gain 1 Leviathan Scale every # seconds",
+     "zh_hans": "每 # 秒获得 1 层利维坦之铠",
+     "zh_hant": "每#秒獲得1層利維坦鱗片"
+    },
+    {
+     "en": "Gain # Leviathan Scales for each Endurance Charge you consume",
+     "zh_hans": "每消耗一个耐力球获得 # 层利维坦之铠",
+     "zh_hant": "每消耗一顆耐力球，獲得#層利維坦鱗片"
+    },
+    {
+     "en": "You have no Lightning Resistance",
+     "zh_hans": "你没有闪电抗性",
+     "zh_hant": "你沒有閃電抗性"
+    }
+   ]
+  },
   "The_Mutable_Star": {
    "en": "The Mutable Star",
    "zh_hans": "易变星辰",
@@ -52005,6 +52489,49 @@
     }
    ]
   },
+  "The_Wanderer": {
+   "en": "The Wanderer",
+   "zh_hans": "游荡者",
+   "zh_hant": "漂泊旅者",
+   "base": {
+    "en": "Leather Vest",
+    "zh_hans": "皮革背心",
+    "zh_hant": "皮革背心"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Experience gain",
+     "zh_hans": "获得的经验值提高 #%",
+     "zh_hant": "增加#%獲得的經驗"
+    },
+    {
+     "en": "#% reduced Experience gained per 5 Player levels",
+     "zh_hans": "每有 5 级玩家等级，获得的经验值降低 #%",
+     "zh_hant": "每5玩家等級，即減少#%經驗值獲取"
+    },
+    {
+     "en": "Ignore all Movement Penalties from Armour",
+     "zh_hans": "无视护甲所带来的移动速度降低效果",
+     "zh_hant": "無視穿著護甲所帶來的護甲移動懲罰"
+    },
+    {
+     "en": "You cannot increase the Rarity of Items found",
+     "zh_hans": "你无法提高物品稀有度",
+     "zh_hant": "你不能增加掉落物品稀有度"
+    },
+    {
+     "en": "+# to Ailment Threshold",
+     "zh_hans": "异常状态阈值 +#",
+     "zh_hant": "+#至元素異常狀態門檻"
+    },
+    {
+     "en": "Wayfarer",
+     "zh_hans": "远行者",
+     "zh_hant": "旅行者"
+    }
+   ]
+  },
   "Titanrot_Cataphract": {
    "en": "Titanrot Cataphract",
    "zh_hans": "巨人灾星甲胄",
@@ -52106,6 +52633,45 @@
      "en": "#% chance to gain a Power Charge on Critical Hit",
      "zh_hans": "暴击时有 #% 的几率获得暴击球",
      "zh_hant": "暴擊時有#%機率獲得一顆暴擊球"
+    }
+   ]
+  },
+  "Vow_of_Naoma": {
+   "en": "Vow of Naoma",
+   "zh_hans": "娜奥玛之誓",
+   "zh_hant": "納歐瑪之誓",
+   "base": {
+    "en": "Wayfarer Jacket",
+    "zh_hans": "远行者外衣",
+    "zh_hant": "旅人外衣"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 8 Dancing Mirages",
+     "zh_hans": "获得技能: 等级 8 蜃景之舞",
+     "zh_hant": "賦予技能: 等級 8 舞砂影"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Evasion and Energy Shield",
+     "zh_hans": "闪避与能量护盾提高 #%",
+     "zh_hant": "增加#%閃避和能量護盾"
+    },
+    {
+     "en": "+#% to Lightning Resistance",
+     "zh_hans": "闪电抗性 +#%",
+     "zh_hant": "+#%閃電抗性"
+    },
+    {
+     "en": "#% less Damage taken if you have not been Hit Recently",
+     "zh_hans": "若你近期内未被击中，则受到的伤害总降 #%",
+     "zh_hant": "若你近期沒有被擊中，承受#%更少傷害"
+    },
+    {
+     "en": "#% increased Evasion Rating if you have been Hit Recently",
+     "zh_hans": "若你近期内被击中，则闪避值提高 #%",
+     "zh_hant": "若你近期被擊中，增加#%閃避值"
     }
    ]
   },

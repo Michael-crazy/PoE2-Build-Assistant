@@ -59,7 +59,8 @@
      "absent": 0
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Dexterity1": {
@@ -5668,11 +5669,81 @@
   }
  },
  "base_types": {
+  "Amphora_Trap": {
+   "en": "Amphora Trap",
+   "zh_hans": "土罐陷阱",
+   "zh_hant": "陶罐陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Grants Skill: Release Toxins",
+     "zh_hans": "获得技能: 释放毒素"
+    }
+   ]
+  },
+  "Arsonists_Trap": {
+   "en": "Arsonist's Trap",
+   "zh_hans": "纵火陷阱",
+   "zh_hant": "縱火陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Ignites you inflict spread to other Enemies that",
+     "zh_hans": "你施加的点燃会扩散至"
+    },
+    {
+     "en": "stay within 1.5 metres for 0.5 seconds",
+     "zh_hans": "在 1.5 米范围内停留 0.5 秒的其他敌人身上"
+    },
+    {
+     "en": "local weapon implicit hidden % base damage is fire [35]"
+    }
+   ]
+  },
+  "Basket_Trap": {
+   "en": "Basket Trap",
+   "zh_hans": "篮式陷阱",
+   "zh_hant": "編籠陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    }
+   ]
+  },
   "Bladed_Trap": {
    "en": "Bladed Trap",
    "zh_hans": "利刃陷阱",
    "zh_hant": "刀刃陷阱",
    "implicits": []
+  },
+  "Brazier_Trap": {
+   "en": "Brazier Trap",
+   "zh_hans": "火盆陷阱",
+   "zh_hant": "火盆陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Ignites you inflict spread to other Enemies that",
+     "zh_hans": "你施加的点燃会扩散至"
+    },
+    {
+     "en": "stay within 1.5 metres for 0.5 seconds",
+     "zh_hans": "在 1.5 米范围内停留 0.5 秒的其他敌人身上"
+    },
+    {
+     "en": "local weapon implicit hidden % base damage is fire [35]"
+    }
+   ]
   },
   "Clamping_Trap": {
    "en": "Clamping Trap",
@@ -5686,17 +5757,84 @@
    "zh_hant": "黏土陷阱",
    "implicits": []
   },
+  "Clockwork_Trap": {
+   "en": "Clockwork Trap",
+   "zh_hans": "发条陷阱",
+   "zh_hant": "發條陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Skills which Throw Traps have +# Cooldown Uses",
+     "zh_hans": "陷阱投掷技能 +# 冷却时间次数"
+    }
+   ]
+  },
   "Coiled_Trap": {
    "en": "Coiled Trap",
    "zh_hans": "盘曲陷阱",
    "zh_hant": "纏繞陷阱",
    "implicits": []
   },
+  "Conduit_Trap": {
+   "en": "Conduit Trap",
+   "zh_hans": "导管陷阱",
+   "zh_hant": "導能陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Grants Skill: Conduit",
+     "zh_hans": "获得技能: 能量连接"
+    },
+    {
+     "en": "local weapon implicit hidden % base damage is lightning [25]"
+    }
+   ]
+  },
   "Dart_Trap": {
    "en": "Dart Trap",
    "zh_hans": "飞镖陷阱",
    "zh_hant": "飛鏢陷阱",
    "implicits": []
+  },
+  "Heavy_Trap": {
+   "en": "Heavy Trap",
+   "zh_hans": "重型陷阱",
+   "zh_hant": "重型陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Trap Rearm time is # seconds",
+     "zh_hans": "陷阱重新武装时间为 # 秒"
+    },
+    {
+     "en": "Traps have #% Surpassing Chance to Rearm",
+     "zh_hans": "陷阱有 #% 溢出几率重新武装"
+    }
+   ]
+  },
+  "Hook_Trap": {
+   "en": "Hook Trap",
+   "zh_hans": "钩式陷阱",
+   "zh_hant": "鉤索陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Snares targets Hit",
+     "zh_hans": "诱捕击中的目标"
+    }
+   ]
   },
   "Incense_Trap": {
    "en": "Incense Trap",
@@ -5728,11 +5866,67 @@
    "zh_hant": "複雜陷阱",
    "implicits": []
   },
+  "Jaw_Trap": {
+   "en": "Jaw Trap",
+   "zh_hans": "颚式陷阱",
+   "zh_hant": "捕獸陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Physical Damage is Pinning",
+     "zh_hans": "物理伤害可以造成定身"
+    }
+   ]
+  },
   "Lead_Trap": {
    "en": "Lead Trap",
    "zh_hans": "铅链陷阱",
    "zh_hant": "誘導陷阱",
    "implicits": []
+  },
+  "Lethal_Trap": {
+   "en": "Lethal Trap",
+   "zh_hans": "致命陷阱",
+   "zh_hant": "致命陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    }
+   ]
+  },
+  "Masterwork_Trap": {
+   "en": "Masterwork Trap",
+   "zh_hans": "大师陷阱",
+   "zh_hant": "傑作陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "+# to Trap Limit",
+     "zh_hans": "+# 陷阱上限"
+    }
+   ]
+  },
+  "Mechanised_Trap": {
+   "en": "Mechanised Trap",
+   "zh_hans": "机械陷阱",
+   "zh_hant": "機械陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Skills which Throw Traps have +# Cooldown Uses",
+     "zh_hans": "陷阱投掷技能 +# 冷却时间次数"
+    }
+   ]
   },
   "Medallion_Trap": {
    "en": "Medallion Trap",
@@ -5752,6 +5946,21 @@
    "zh_hant": "彈片陷阱",
    "implicits": []
   },
+  "Snare_Trap": {
+   "en": "Snare Trap",
+   "zh_hans": "套索陷阱",
+   "zh_hant": "絆索陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Snares targets Hit",
+     "zh_hans": "诱捕击中的目标"
+    }
+   ]
+  },
   "Spike_Trap": {
    "en": "Spike Trap",
    "zh_hans": "尖刺陷阱",
@@ -5763,6 +5972,24 @@
    "zh_hans": "古瓮陷阱",
    "zh_hant": "甕陷阱",
    "implicits": []
+  },
+  "Voltaic_Trap": {
+   "en": "Voltaic Trap",
+   "zh_hans": "电能陷阱",
+   "zh_hant": "電流陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱"
+    },
+    {
+     "en": "Grants Skill: Conduit",
+     "zh_hans": "获得技能: 能量连接"
+    },
+    {
+     "en": "local weapon implicit hidden % base damage is lightning [25]"
+    }
+   ]
   }
  },
  "uniques": {}

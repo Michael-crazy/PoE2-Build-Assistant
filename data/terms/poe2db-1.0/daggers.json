@@ -59,7 +59,8 @@
      "absent": 0
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Dexterity1": {
@@ -12229,11 +12230,39 @@
     }
    ]
   },
+  "Charged_Dirk": {
+   "en": "Charged Dirk",
+   "zh_hans": "充能短剑",
+   "zh_hant": "充能短劍",
+   "implicits": [
+    {
+     "en": "Impales inflicted with this Weapon are Electrified",
+     "zh_hans": "使用此武器施加的穿刺为电化穿刺",
+     "zh_hant": "以此武器施加的穿刺為觸電穿刺"
+    },
+    {
+     "en": "local weapon implicit hidden % base damage is lightning [30]",
+     "zh_hant": "local weapon implicit hidden % base damage is lightning [30]"
+    }
+   ]
+  },
   "Cinquedea": {
    "en": "Cinquedea",
    "zh_hans": "五指剑",
    "zh_hant": "五指短劍",
    "implicits": []
+  },
+  "Crescent_Dagger": {
+   "en": "Crescent Dagger",
+   "zh_hans": "新月匕首",
+   "zh_hant": "新月匕首",
+   "implicits": [
+    {
+     "en": "Ambushing Strikes are Lunaris Boosted",
+     "zh_hans": "伏击打击获得月影加持",
+     "zh_hant": "伏擊打擊會受到月影強化"
+    }
+   ]
   },
   "Crone_Knife": {
    "en": "Crone Knife",
@@ -12265,6 +12294,23 @@
    "zh_hant": "玻璃利片",
    "implicits": []
   },
+  "Hexed_Blade": {
+   "en": "Hexed Blade",
+   "zh_hans": "巫蛊之刃",
+   "zh_hant": "詛咒之刃",
+   "implicits": [
+    {
+     "en": "local weapon implicit hidden % base damage is cold [25]",
+     "zh_hant": "local weapon implicit hidden % base damage is cold [25]"
+    }
+   ]
+  },
+  "Honed_Dagger": {
+   "en": "Honed Dagger",
+   "zh_hans": "磨砺匕首",
+   "zh_hant": "砥鋒匕首",
+   "implicits": []
+  },
   "Kris_Knife": {
    "en": "Kris Knife",
    "zh_hans": "波刃小刀",
@@ -12280,6 +12326,18 @@
      "en": "Breaks # Armour on Critical Hit",
      "zh_hans": "暴击时粉碎 # 护甲",
      "zh_hant": "暴擊時破壞#點護甲值"
+    }
+   ]
+  },
+  "Midnight_Dirk": {
+   "en": "Midnight Dirk",
+   "zh_hans": "午夜短剑",
+   "zh_hant": "午夜短劍",
+   "implicits": [
+    {
+     "en": "Ambushing Hits with this weapon inflict Bleeding",
+     "zh_hans": "伏击使用该武器击中时，施加流血",
+     "zh_hant": "以此武器造成的伏擊擊中會施加流血"
     }
    ]
   },
@@ -12301,11 +12359,64 @@
    "zh_hant": "黑曜石匕首",
    "implicits": []
   },
+  "Ornate_Knife": {
+   "en": "Ornate Knife",
+   "zh_hans": "华丽小刀",
+   "zh_hant": "華麗獵刀",
+   "implicits": [
+    {
+     "en": "Damage of Ambushing Hits with this weapon is Lucky",
+     "zh_hans": "伏击使用该武器击中造成的伤害为幸运",
+     "zh_hant": "以此武器造成的伏擊擊中傷害很幸運"
+    }
+   ]
+  },
   "Parrying_Dagger": {
    "en": "Parrying Dagger",
    "zh_hans": "格挡匕首",
    "zh_hant": "格擋匕首",
    "implicits": []
+  },
+  "Phantom_Kris": {
+   "en": "Phantom Kris",
+   "zh_hans": "幻影短剑",
+   "zh_hant": "幻影曲刃",
+   "implicits": [
+    {
+     "en": "+# to Maximum Darkness",
+     "zh_hans": "黑暗上限 +#",
+     "zh_hant": "+#最大黑暗"
+    }
+   ]
+  },
+  "Plate_Piercer": {
+   "en": "Plate Piercer",
+   "zh_hans": "破甲刺刃",
+   "zh_hant": "穿甲匕首",
+   "implicits": [
+    {
+     "en": "Ambushing Hits with this weapon Break # Armour",
+     "zh_hans": "伏击使用该武器击中时，粉碎 # 点护甲",
+     "zh_hant": "以此武器造成的伏擊擊中會破壞#護甲"
+    }
+   ]
+  },
+  "Ritual_Dagger": {
+   "en": "Ritual Dagger",
+   "zh_hans": "仪式匕首",
+   "zh_hant": "儀式匕首",
+   "implicits": [
+    {
+     "en": "Ambushing Hits with this Weapon inflict Corrupted Blood on",
+     "zh_hans": "伏击使用此武器击中会在击中时",
+     "zh_hant": "以此武器造成的伏擊擊中會於擊中時施加"
+    },
+    {
+     "en": "Hit equal to #% of Damage dealt",
+     "zh_hans": "施加等同于所造成伤害 #% 的腐化之血",
+     "zh_hant": "等同於#%造成傷害的腐化之血"
+    }
+   ]
   },
   "Simple_Dagger": {
    "en": "Simple Dagger",
@@ -12318,7 +12429,204 @@
    "zh_hans": "剥皮刀",
    "zh_hant": "剝皮刀",
    "implicits": []
+  },
+  "Spectral_Kris": {
+   "en": "Spectral Kris",
+   "zh_hans": "灵体短剑",
+   "zh_hant": "靈體曲刃",
+   "implicits": [
+    {
+     "en": "+# to Maximum Darkness",
+     "zh_hans": "黑暗上限 +#",
+     "zh_hant": "+#最大黑暗"
+    }
+   ]
+  },
+  "Storm_Dagger": {
+   "en": "Storm Dagger",
+   "zh_hans": "风暴匕首",
+   "zh_hant": "風暴匕首",
+   "implicits": [
+    {
+     "en": "Impales inflicted with this Weapon are Electrified",
+     "zh_hans": "使用此武器施加的穿刺为电化穿刺",
+     "zh_hant": "以此武器施加的穿刺為觸電穿刺"
+    },
+    {
+     "en": "local weapon implicit hidden % base damage is lightning [30]",
+     "zh_hant": "local weapon implicit hidden % base damage is lightning [30]"
+    }
+   ]
+  },
+  "Winged_Dagger": {
+   "en": "Winged Dagger",
+   "zh_hans": "翼形匕首",
+   "zh_hant": "羽翼匕首",
+   "implicits": [
+    {
+     "en": "Projectile Attacks Chain an additional time",
+     "zh_hans": "投射物攻击额外连锁一次",
+     "zh_hant": "投射物攻擊會額外連鎖一次"
+    }
+   ]
   }
  },
- "uniques": {}
+ "uniques": {
+  "Belmunds_Bane": {
+   "en": "Belmund's Bane",
+   "zh_hans": "贝尔蒙德之厄",
+   "zh_hant": "貝爾蒙德之災",
+   "base": {
+    "en": "Winged Dagger",
+    "zh_hans": "翼形匕首",
+    "zh_hant": "羽翼匕首"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 14 Batwing Brume",
+     "zh_hans": "获得技能: 等级 14 蝠翼迷雾",
+     "zh_hant": "賦予技能: 等級 14 蝠翼薄霧"
+    },
+    {
+     "en": "Projectile Attacks Chain an additional time",
+     "zh_hans": "投射物攻击额外连锁一次",
+     "zh_hant": "投射物攻擊會額外連鎖一次"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "+#% to Critical Hit Chance",
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    {
+     "en": "Hits with this Weapon Impale # times",
+     "zh_hans": "使用此武器击中时穿刺 # 次",
+     "zh_hant": "以此MartialWeapon造成的擊中會穿刺#次"
+    },
+    {
+     "en": "Extracting Impales causes you to recover #% of Extracted damage as life over 4 seconds",
+     "zh_hans": "提取穿刺时，你在 4 秒内提取的伤害的 #% 将回复为生命",
+     "zh_hant": "抽取穿刺會使你在4秒內恢復等同於#%抽取傷害的生命"
+    },
+    {
+     "en": "Targets you have Extracted Impale from cannot ever recover life",
+     "zh_hans": "被你提取穿刺的目标无法回复生命",
+     "zh_hant": "被你抽取穿刺的目標會再也無法恢復生命"
+    },
+    {
+     "en": "Projectiles from Spells Chain +# times",
+     "zh_hans": "法术的投射物会额外连锁 # 次",
+     "zh_hant": "來自法術的投射物額外+#連鎖"
+    }
+   ]
+  },
+  "Seskes_Spoon": {
+   "en": "Seske's Spoon",
+   "zh_hans": "塞丝克的汤匙",
+   "zh_hant": "瑟絲可的湯匙",
+   "base": {
+    "en": "Crone Knife",
+    "zh_hans": "巫妪小刀",
+    "zh_hant": "巫婆小刀"
+   },
+   "implicits": [
+    {
+     "en": "local weapon implicit hidden % base damage is cold [25]",
+     "zh_hant": "local weapon implicit hidden % base damage is cold [25]"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Adds # to # Physical Damage",
+     "zh_hans": "附加 # - # 物理伤害",
+     "zh_hant": "附加#至#物理傷害"
+    },
+    {
+     "en": "+#% to Critical Hit Chance",
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    {
+     "en": "#% increased Critical Hit chance with Ambushing Skills",
+     "zh_hans": "伏击技能的暴击率提高 #%",
+     "zh_hant": "伏擊技能增加#%暴擊率"
+    },
+    {
+     "en": "Hits Daze enemies that are on full life",
+     "zh_hans": "击中满血的敌人会使其恍惚",
+     "zh_hant": "擊中會使滿血的敵人目眩"
+    },
+    {
+     "en": "Recover # Mana when you Kill an Enemy with a Critical Hit",
+     "zh_hans": "使用暴击击败敌人时，回复 # 点魔力",
+     "zh_hant": "當你以暴擊擊殺一名敵人時，恢復#魔力"
+    }
+   ]
+  },
+  "Vipers_Pledge": {
+   "en": "Viper's Pledge",
+   "zh_hans": "毒蛇之誓",
+   "zh_hant": "毒蛇之誓",
+   "base": {
+    "en": "Bloodletting Dagger",
+    "zh_hans": "放血匕首",
+    "zh_hant": "出血匕首"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 10 Blood Sacrifice",
+     "zh_hans": "获得技能: 等级 10 鲜血献祭",
+     "zh_hant": "賦予技能: 等級 10 鮮血獻祭"
+    },
+    {
+     "en": "Ambushing Hits with this Weapon inflict Corrupted Blood on",
+     "zh_hans": "伏击使用此武器击中会在击中时",
+     "zh_hant": "以此武器造成的伏擊擊中會於擊中時施加"
+    },
+    {
+     "en": "Hit equal to #% of Damage dealt",
+     "zh_hans": "施加等同于所造成伤害 #% 的腐化之血",
+     "zh_hant": "等同於#%造成傷害的腐化之血"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "#% increased Presence Area of Effect",
+     "zh_hans": "在场范围提高 #%",
+     "zh_hant": "增加#%存在範圍的範圍效果"
+    },
+    {
+     "en": "+#% to Critical Hit Chance",
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    {
+     "en": "Regenerate # Life per second per 10 Corrupted Blood removed by your Hits Recently",
+     "zh_hans": "近期你的击中每移除 10 点腐化之血，每秒回复 # 点生命",
+     "zh_hant": "你近期每以擊中移除10腐化之血，即每秒回復#生命"
+    },
+    {
+     "en": "#% chance to inflict Bleeding on Hit",
+     "zh_hans": "击中有 #% 的几率造成流血",
+     "zh_hant": "擊中時有#%機率造成流血"
+    },
+    {
+     "en": "Projectiles from Dagger Skills can Chain from any number of Bleeding targets",
+     "zh_hans": "匕首技能的投射物可从任意数量的流血目标处连锁",
+     "zh_hant": "來自匕首技能的投射物可以從任意數量的流血目標連鎖"
+    }
+   ]
+  }
+ }
 }

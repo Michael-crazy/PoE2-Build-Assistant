@@ -15,7 +15,7 @@ can replace any file; all paths relative to the package root):
                           the player's live build and WeGame files in <user dir>/Assistant, and
                           Windows names are case-insensitive)
         python/           official Python embeddable package
-        backend/          scripts/, data/terms/poe2db-1.0, data/terms/pob-localization/passives.json, sources/
+        backend/          scripts/, data/terms/poe2db-1.0, data/terms/previous-names, data/terms/pob-localization/passives.json, sources/
         pobg/             POBG (A01) at sources/pobg.json's commit, lib/ with its dependencies,
                           run_pobg.py to start it with python/, mcp_config.py to print client settings
         licenses/         this project's licence, third-party notices, the data licence
@@ -379,6 +379,7 @@ def build(pob, assistant, ee2_commit, out, cache, pobg, pob_commit=None, make_zi
     for name in backend_scripts() + BACKEND_FILES:
         shutil.copy2(ROOT / "scripts" / name, backend / "scripts" / name)
     shutil.copytree(ROOT / "data/terms/poe2db-1.0", backend / "data/terms/poe2db-1.0")
+    shutil.copytree(ROOT / "data/terms/previous-names", backend / "data/terms/previous-names")  # pre-1.0 gem names
     (backend / "data/terms/pob-localization").mkdir(parents=True, exist_ok=True)
     shutil.copy2(ROOT / "data/terms/pob-localization/passives.json", backend / "data/terms/pob-localization/passives.json")  # U07 anoints
     (backend / "sources").mkdir()

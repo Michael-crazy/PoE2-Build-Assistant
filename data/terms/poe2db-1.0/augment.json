@@ -55,7 +55,8 @@
      "absent": 306
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {},
  "socketables": {},
@@ -186,6 +187,30 @@
     }
    ]
   },
+  "Ancient_Rune_of_Blades": {
+   "en": "Ancient Rune of Blades",
+   "zh_hans": "利刃之远古符文",
+   "zh_hant": "遠古刀刃符文",
+   "implicits": [
+    {
+     "en": "Sword: #% reduced Movement Speed Penalty while Readied",
+     "zh_hans": "剑类: 移动时使用预备姿态的移动速度惩罚降低 #%",
+     "zh_hant": "劍: 減少#%在準備姿態下移動的移動速度懲罰"
+    }
+   ]
+  },
+  "Ancient_Rune_of_Blades#2": {
+   "en": "Ancient Rune of Blades",
+   "zh_hans": "利刃之远古符文",
+   "zh_hant": "遠古刀刃符文",
+   "implicits": [
+    {
+     "en": "Sword: #% reduced Movement Speed Penalty while Readied",
+     "zh_hans": "剑类: 移动时使用预备姿态的移动速度惩罚降低 #%",
+     "zh_hant": "劍: 減少#%在準備姿態下移動的移動速度懲罰"
+    }
+   ]
+  },
   "Ancient_Rune_of_Control": {
    "en": "Ancient Rune of Control",
    "zh_hans": "操控之远古符文",
@@ -303,6 +328,54 @@
      "en": "Bucklers: #% increased Parried Debuff Magnitude",
      "zh_hans": "轻盾: 被招架减益状态强度提高 #%",
      "zh_hant": "輕盾: 增加#%受招架減益效果的幅度"
+    }
+   ]
+  },
+  "Ancient_Rune_of_Extraction": {
+   "en": "Ancient Rune of Extraction",
+   "zh_hans": "提取之远古符文",
+   "zh_hant": "遠古榨取符文",
+   "implicits": [
+    {
+     "en": "Daggers: #% Surpassing chance to extract an additional Impale",
+     "zh_hans": "匕首: 有 #% 溢出几率额外提取一层穿刺",
+     "zh_hant": "匕首: #%滿溢機率穿刺可以被額外抽取一次"
+    }
+   ]
+  },
+  "Ancient_Rune_of_Extraction#2": {
+   "en": "Ancient Rune of Extraction",
+   "zh_hans": "提取之远古符文",
+   "zh_hant": "遠古榨取符文",
+   "implicits": [
+    {
+     "en": "Daggers: #% Surpassing chance to extract an additional Impale",
+     "zh_hans": "匕首: 有 #% 溢出几率额外提取一层穿刺",
+     "zh_hant": "匕首: #%滿溢機率穿刺可以被額外抽取一次"
+    }
+   ]
+  },
+  "Ancient_Rune_of_Mechanism": {
+   "en": "Ancient Rune of Mechanism",
+   "zh_hans": "机关之远古符文",
+   "zh_hant": "遠古機關符文",
+   "implicits": [
+    {
+     "en": "Traps: Traps have #% Surpassing Chance to Rearm",
+     "zh_hans": "陷阱: 陷阱有 #% 溢出几率重新武装",
+     "zh_hant": "陷阱: 陷阱有#%滿溢機率會於觸發後再次武裝"
+    }
+   ]
+  },
+  "Ancient_Rune_of_Mechanism#2": {
+   "en": "Ancient Rune of Mechanism",
+   "zh_hans": "机关之远古符文",
+   "zh_hant": "遠古機關符文",
+   "implicits": [
+    {
+     "en": "Traps: Traps have #% Surpassing Chance to Rearm",
+     "zh_hans": "陷阱: 陷阱有 #% 溢出几率重新武装",
+     "zh_hant": "陷阱: 陷阱有#%滿溢機率會於觸發後再次武裝"
     }
    ]
   },
@@ -3806,6 +3879,18 @@
     }
    ]
   },
+  "Legacy_of_Aegis_Aurora": {
+   "en": "Legacy of Aegis Aurora",
+   "zh_hans": "幻芒圣盾之遗产",
+   "zh_hant": "傳承．幻芒聖盾",
+   "implicits": [
+    {
+     "en": "Shields: +#% Chance to Block",
+     "zh_hans": "盾牌: 该装备 +#% 攻击格挡率",
+     "zh_hant": "盾牌: +#%格擋率"
+    }
+   ]
+  },
   "Legacy_of_Alkem_Eira": {
    "en": "Legacy of Alkem Eira",
    "zh_hans": "神谕之遗产",
@@ -3899,6 +3984,18 @@
      "en": "Body Armours: +#% of Armour also applies to Elemental Damage",
      "zh_hans": "护甲: +#% 的护甲同样作用于元素伤害",
      "zh_hant": "胸甲: +#%的護甲值也會套用至元素傷害"
+    }
+   ]
+  },
+  "Legacy_of_Bluetongue": {
+   "en": "Legacy of Bluetongue",
+   "zh_hans": "幽蓝毒舌之遗产",
+   "zh_hant": "傳承．藍舌",
+   "implicits": [
+    {
+     "en": "One Hand Swords: #% increased Damage while on Low Mana",
+     "zh_hans": "单手剑: 伤害在低魔时提高 #%",
+     "zh_hant": "單手劍: 貧魔時增加#%傷害"
     }
    ]
   },
@@ -4382,6 +4479,42 @@
     }
    ]
   },
+  "Legacy_of_Ervigs_Cane": {
+   "en": "Legacy of Ervig's Cane",
+   "zh_hans": "厄维格之杖之遗产",
+   "zh_hant": "傳承．厄維格之杖",
+   "implicits": [
+    {
+     "en": "Staves: Enemies you Heavy Stun are permanently Crushed",
+     "zh_hans": "长杖: 被你重度晕眩的敌人永久被碾压",
+     "zh_hant": "長杖: 被你沉重暈眩的敵人會被永久壓碎"
+    }
+   ]
+  },
+  "Legacy_of_Eyes_of_the_Runefather": {
+   "en": "Legacy of Eyes of the Runefather",
+   "zh_hans": "符父之眼之遗产",
+   "zh_hant": "傳承．符文之父的視界",
+   "implicits": [
+    {
+     "en": "Shields: Off-hand Hits inflict Runefather's Challenge",
+     "zh_hans": "盾牌: 副手武器击中会施加符文先祖的挑战",
+     "zh_hant": "盾牌: 副手擊中施加符文之父的挑戰"
+    }
+   ]
+  },
+  "Legacy_of_Eyes_of_the_Runefather#2": {
+   "en": "Legacy of Eyes of the Runefather",
+   "zh_hans": "符父之眼之遗产",
+   "zh_hant": "傳承．符文之父的視界",
+   "implicits": [
+    {
+     "en": "Shields: Off-hand Hits inflict Runefather's Challenge",
+     "zh_hans": "盾牌: 副手武器击中会施加符文先祖的挑战",
+     "zh_hant": "盾牌: 副手擊中施加符文之父的挑戰"
+    }
+   ]
+  },
   "Legacy_of_Ezomyte_Peak": {
    "en": "Legacy of Ezomyte Peak",
    "zh_hans": "艾兹麦的荣光之遗产",
@@ -4454,6 +4587,30 @@
     }
    ]
   },
+  "Legacy_of_Gatecrasher": {
+   "en": "Legacy of Gatecrasher",
+   "zh_hans": "破门者之遗产",
+   "zh_hant": "傳承．破門者",
+   "implicits": [
+    {
+     "en": "Crossbows: Physical Damage from Hits also Contributes to Shock Chance",
+     "zh_hans": "战弩: 击中造成的物理伤害也会作用于感电几率",
+     "zh_hant": "十字弓: 擊中的物理傷害也會貢獻至感電機率"
+    }
+   ]
+  },
+  "Legacy_of_Greentusk": {
+   "en": "Legacy of Greentusk",
+   "zh_hans": "翠绿獠牙之遗产",
+   "zh_hant": "傳承．綠獠牙",
+   "implicits": [
+    {
+     "en": "One Hand Swords: Parried Debuff lasts for an additional +# second",
+     "zh_hans": "单手剑: 被招架减益额外持续 +# 秒",
+     "zh_hant": "單手劍: 受招架減益會額外+#秒持續時間"
+    }
+   ]
+  },
   "Legacy_of_Greymake": {
    "en": "Legacy of Greymake",
    "zh_hans": "苍髯皓首之遗产",
@@ -4499,6 +4656,30 @@
      "en": "Two Hand Maces: +#% to Critical Hit Chance, Maim on Critical Hit",
      "zh_hans": "双手锤: 暴击几率 +#%, 暴击造成瘫痪",
      "zh_hant": "雙手錘: +#%暴擊率, 暴擊時癱瘓"
+    }
+   ]
+  },
+  "Legacy_of_Horns_of_Brynden": {
+   "en": "Legacy of Horns of Brynden",
+   "zh_hans": "柏安登的犄角之遗产",
+   "zh_hant": "傳承．賓登之角",
+   "implicits": [
+    {
+     "en": "Helmets: Every Rage also grants #% increased Armour, Gain # Rage on Melee Hit",
+     "zh_hans": "头盔: 每一点怒火还会使护甲提高 #%, 近战击中时获得 # 怒火",
+     "zh_hant": "頭部: 每層盛怒增加#%護甲, 近戰擊中時，獲得#層盛怒"
+    }
+   ]
+  },
+  "Legacy_of_Horns_of_Brynden#2": {
+   "en": "Legacy of Horns of Brynden",
+   "zh_hans": "柏安登的犄角之遗产",
+   "zh_hant": "傳承．賓登之角",
+   "implicits": [
+    {
+     "en": "Helmets: Every Rage also grants #% increased Armour, Gain # Rage on Melee Hit",
+     "zh_hans": "头盔: 每一点怒火还会使护甲提高 #%, 近战击中时获得 # 怒火",
+     "zh_hant": "頭部: 每層盛怒增加#%護甲, 近戰擊中時，獲得#層盛怒"
     }
    ]
   },
@@ -4840,6 +5021,18 @@
     }
    ]
   },
+  "Legacy_of_Redbeak": {
+   "en": "Legacy of Redbeak",
+   "zh_hans": "赤红短刃之遗产",
+   "zh_hant": "傳承．赤紅短刃",
+   "implicits": [
+    {
+     "en": "One Hand Swords: #% increased Damage while on Low Life",
+     "zh_hans": "单手剑: 伤害在低血时提高 #%",
+     "zh_hant": "單手劍: 貧血狀態時增加#%傷害"
+    }
+   ]
+  },
   "Legacy_of_Rondel_de_Ezo": {
    "en": "Legacy of Rondel de Ezo",
    "zh_hans": "艾佐的诗篇之遗产",
@@ -4909,6 +5102,30 @@
      "en": "One Hand Maces: Maximum Quality is #%",
      "zh_hans": "单手锤: 品质上限为 #%",
      "zh_hant": "單手錘: 最大品質為#%"
+    }
+   ]
+  },
+  "Legacy_of_Seskes_Spoon": {
+   "en": "Legacy of Seske's Spoon",
+   "zh_hans": "塞丝克的汤匙之遗产",
+   "zh_hant": "傳承．瑟絲可的湯匙",
+   "implicits": [
+    {
+     "en": "Daggers: Hits Daze enemies that are on full life",
+     "zh_hans": "匕首: 击中满血的敌人会使其恍惚",
+     "zh_hant": "匕首: 擊中會使滿血的敵人目眩"
+    }
+   ]
+  },
+  "Legacy_of_Shiversting": {
+   "en": "Legacy of Shiversting",
+   "zh_hans": "寒光剑之遗产",
+   "zh_hant": "傳承．寒光劍",
+   "implicits": [
+    {
+     "en": "Two Hand Swords: Cannot be Frozen",
+     "zh_hans": "双手剑: 无法被冻结",
+     "zh_hant": "雙手劍: 無法被冰凍"
     }
    ]
   },
@@ -5005,6 +5222,18 @@
      "en": "Quarterstaves: Adds # to # Physical Damage, Causes Bleeding on Hit",
      "zh_hans": "节杖: 附加 # - # 物理伤害, 击中造成流血",
      "zh_hant": "細杖: 附加#至#物理傷害, 擊中時會造成流血"
+    }
+   ]
+  },
+  "Legacy_of_The_Fallen_Formation": {
+   "en": "Legacy of The Fallen Formation",
+   "zh_hans": "溃灭之阵之遗产",
+   "zh_hant": "傳承．殞落之形",
+   "implicits": [
+    {
+     "en": "Body Armours: Allies in your Presence Regenerate Life equal to #% of your maximum Life per second, Allies in your Presence Regenerate Mana equal to #% of your maximum Mana per second",
+     "zh_hans": "护甲: 在场的友军每秒回复等同于你生命上限 #% 的生命, 在场的友军每秒回复等同于你魔力上限 #% 的魔力",
+     "zh_hant": "胸甲: 你存在範圍內的友方會每秒回復等同於你#%最大生命的生命, 你存在範圍內的友方會每秒回復等同於你#%最大魔力的魔力"
     }
    ]
   },
@@ -5269,6 +5498,18 @@
      "en": "Helmets: Gain # Rage on Melee Hit, Every Rage also grants #% increased Stun Threshold",
      "zh_hans": "头盔: 近战击中时获得 # 怒火, 每一点怒火还会使晕眩阈值提高 #%",
      "zh_hant": "頭部: 近戰擊中時，獲得#層盛怒, 每一層盛怒也會增加#%暈眩門檻"
+    }
+   ]
+  },
+  "Legacy_of_Winters_Bite": {
+   "en": "Legacy of Winter's Bite",
+   "zh_hans": "寒冬噬咬之遗产",
+   "zh_hant": "傳承．寒冬嚙蝕",
+   "implicits": [
+    {
+     "en": "Daggers: Treat Cold Damage as though it was Physical for determining Impale Magnitude",
+     "zh_hans": "匕首: 计算穿刺强度时，将冰霜伤害视作物理伤害",
+     "zh_hant": "匕首: 判定穿刺幅度時會將冰冷傷害視同為物理"
     }
    ]
   },
@@ -7135,6 +7376,40 @@
      "en": "Body Armours: +# to Armour, +# to Evasion Rating, +# to maximum Energy Shield",
      "zh_hans": "护甲: +# 护甲, +# 点闪避值, +# 能量护盾上限",
      "zh_hant": "胸甲: +#護甲值, +#閃避值, +#最大能量護盾"
+    }
+   ]
+  },
+  "Rune_of_Liberation": {
+   "en": "Rune of Liberation",
+   "zh_hans": "解放符文",
+   "zh_hant": "崇敬解放符文",
+   "implicits": [
+    {
+     "en": "Weapon: +# Charm Slots",
+     "zh_hans": "武器: 咒符栏 +#",
+     "zh_hant": "武器: +#護符欄位"
+    },
+    {
+     "en": "Boots: +# metres to Dodge Roll distance",
+     "zh_hans": "鞋子: 闪避翻滚距离 +# 米",
+     "zh_hant": "鞋子: 閃避翻滾距離+#公尺"
+    }
+   ]
+  },
+  "Rune_of_Liberation#2": {
+   "en": "Rune of Liberation",
+   "zh_hans": "解放符文",
+   "zh_hant": "崇敬解放符文",
+   "implicits": [
+    {
+     "en": "Weapon: +# Charm Slots",
+     "zh_hans": "武器: 咒符栏 +#",
+     "zh_hant": "武器: +#護符欄位"
+    },
+    {
+     "en": "Boots: +# metres to Dodge Roll distance",
+     "zh_hans": "鞋子: 闪避翻滚距离 +# 米",
+     "zh_hant": "鞋子: 閃避翻滾距離+#公尺"
     }
    ]
   },

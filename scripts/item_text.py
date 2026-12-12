@@ -175,23 +175,26 @@ class Terms:
                     if name:
                         self.currencies.setdefault(name.casefold(), record)
             for gem in table.get("gems", {}).values():
-                for lang in LANGS:
-                    self.skills.setdefault((lang, gem[lang]), gem["en"])
+                for lang in LANGS:  # item-granted skills may have one language only
+                    if gem.get(lang):
+                        self.skills.setdefault((lang, gem[lang]), gem["en"])
                 self.names["skill"].setdefault(gem["en"], gem)
             for key, base in table.get("base_types", {}).items():
-                record = {"key": key, "class": item_class, **{lang: base[lang] for lang in LANGS}}
+                record = {"key": key, "class": item_class, **{lang: base.get(lang) for lang in LANGS}}
                 self.names["base"].setdefault(base["en"], record)
                 for lang in LANGS:
-                    self.bases.setdefault((lang, base[lang]), []).append(record)
+                    if base.get(lang):
+                        self.bases.setdefault((lang, base[lang]), []).append(record)
                 for number, implicit in enumerate(base["implicits"]):
                     self.add("implicit", f"{key}#{number}",
                              {lang: [implicit[lang]] for lang in LANGS if implicit.get(lang)}, [], {item_class})
             for key, unique in table.get("uniques", {}).items():
                 record = {"key": key, "class": item_class, "base": unique["base"],
-                          **{lang: unique[lang] for lang in LANGS}}
+                          **{lang: unique.get(lang) for lang in LANGS}}
                 self.names["unique"].setdefault(key, record)
                 for lang in LANGS:
-                    self.uniques.setdefault((lang, unique[lang]), []).append(record)
+                    if unique.get(lang):
+                        self.uniques.setdefault((lang, unique[lang]), []).append(record)
                 for number, line in enumerate(unique["implicits"] + unique["explicits"]):
                     entry = self.add("unique", key, {lang: [line[lang]] for lang in LANGS if line.get(lang)},
                                      [], {item_class})
@@ -204,6 +207,14 @@ class Terms:
                     else:
                         socketables[key] = self.add("socketable", rune_id, line, line["ranges"], {item_class},
                                                     section=line["section"])
+        # Gem names from before 1.0 (older shares), mapped to the 1.0 English name; read after the
+        # current names, so a current name always wins.
+        previous = directory.parent / "previous-names/gems_before_1_0.json"
+        if previous.exists():
+            for gem in json.loads(previous.read_text(encoding="utf-8"))["gems"].values():
+                for lang in LANGS:
+                    if gem.get(lang):
+                        self.skills.setdefault((lang, gem[lang]), gem["en"])
 
     def add(self, kind, entry_id, texts, ranges, classes, gen=None, section=None):
         entry = {"kind": kind, "id": entry_id, "texts": {lang: list(texts.get(lang) or []) for lang in LANGS},

@@ -59,7 +59,8 @@
      "absent": 5
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -10325,6 +10326,28 @@
     }
    ]
   },
+  "Loaded_Belt": {
+   "en": "Loaded Belt",
+   "zh_hans": "满载腰带",
+   "zh_hant": "負載重腰",
+   "implicits": [
+    {
+     "en": "Has # Charm Slots",
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    {
+     "en": "Grenade Skills have +# Cooldown Uses",
+     "zh_hans": "榴弹技能拥有 +# 次冷却使用次数",
+     "zh_hant": "擲彈技能有+#次冷卻使用次數"
+    },
+    {
+     "en": "Ammunition Skills load #% increased number of Bolts",
+     "zh_hans": "弹药技能装填的弩箭数量提高 #%",
+     "zh_hant": "增加#%彈藥技能裝填的弩箭數量"
+    }
+   ]
+  },
   "Long_Belt": {
    "en": "Long Belt",
    "zh_hans": "加长腰带",
@@ -10722,6 +10745,65 @@
      "en": "Cannot be Shocked",
      "zh_hans": "无法被感电",
      "zh_hant": "不會被感電"
+    }
+   ]
+  },
+  "Byrnabas#2": {
+   "en": "Byrnabas",
+   "zh_hans": "伯纳巴斯",
+   "zh_hant": "布萊納巴斯",
+   "base": {
+    "en": "Wide Belt",
+    "zh_hans": "宽大腰带",
+    "zh_hant": "寬大腰帶"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 5 Storm Caster",
+     "zh_hans": "获得技能: 等级 5 风暴歌者",
+     "zh_hant": "賦予技能: 等級 5 風暴施法"
+    },
+    {
+     "en": "Has # Charm Slots",
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    {
+     "en": "#% increased Flask Charges gained",
+     "zh_hans": "获得的药剂充能提高 #%",
+     "zh_hant": "增加#%藥劑充能獲取"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to maximum Mana",
+     "zh_hans": "+# 魔力上限",
+     "zh_hant": "+#最大魔力"
+    },
+    {
+     "en": "+#% to Cold Resistance",
+     "zh_hans": "冰霜抗性 +#%",
+     "zh_hant": "+#%冰冷抗性"
+    },
+    {
+     "en": "# Life Regeneration per second",
+     "zh_hans": "生命每秒再生 #",
+     "zh_hant": "#每秒生命回復"
+    },
+    {
+     "en": "Cannot be Chilled",
+     "zh_hans": "无法被冰缓",
+     "zh_hant": "不能被冰緩"
+    },
+    {
+     "en": "Cannot be Shocked",
+     "zh_hans": "无法被感电",
+     "zh_hant": "不會被感電"
+    },
+    {
+     "en": "Storm Skills have +# to Limit",
+     "zh_hans": "风暴技能的上限 +#",
+     "zh_hant": "技能上限+#"
     }
    ]
   },
@@ -11145,6 +11227,109 @@
     }
    ]
   },
+  "Keelhaul": {
+   "en": "Keelhaul",
+   "zh_hans": "罪罚拖绳",
+   "zh_hant": "船拖刑",
+   "base": {
+    "en": "Linen Belt",
+    "zh_hans": "亚麻腰带",
+    "zh_hant": "麻布腰帶"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 1 Geyser",
+     "zh_hans": "获得技能: 等级 1 间歇冰泉",
+     "zh_hant": "賦予技能: 等級 1 寒澈噴泉"
+    },
+    {
+     "en": "Has # Charm Slots",
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    {
+     "en": "#% increased Mana Recovery from Flasks",
+     "zh_hans": "药剂的魔力回复提高 #%",
+     "zh_hant": "增加#%藥劑的魔力恢復"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% reduced Flask Life Recovery rate",
+     "zh_hans": "药剂生命回复速度降低 #%",
+     "zh_hant": "減少#%藥劑生命恢復率"
+    },
+    {
+     "en": "#% reduced Flask Mana Recovery rate",
+     "zh_hans": "药剂魔力回复速度降低 #%",
+     "zh_hant": "減少#%藥劑魔力恢復率"
+    },
+    {
+     "en": "Life Flasks gain # charges per Second",
+     "zh_hans": "生命药剂每秒获得 # 次充能",
+     "zh_hant": "生命藥劑每秒獲得#充能"
+    },
+    {
+     "en": "Mana Flasks gain # charges per Second",
+     "zh_hans": "魔力药剂每秒获得 # 次充能",
+     "zh_hant": "魔力藥劑每秒獲得#充能"
+    },
+    {
+     "en": "Trigger Geyser Skill when you use a Flask",
+     "zh_hans": "使用药剂时触发地泉技能",
+     "zh_hant": "當你使用藥劑時觸發噴泉技能"
+    }
+   ]
+  },
+  "Mageblood": {
+   "en": "Mageblood",
+   "zh_hans": "法师之血",
+   "zh_hant": "魔血",
+   "base": {
+    "en": "Utility Belt",
+    "zh_hans": "万用腰带",
+    "zh_hant": "實用腰帶"
+   },
+   "implicits": [
+    {
+     "en": "Has # Charm Slots",
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    {
+     "en": "#% of Flask Recovery applied Instantly",
+     "zh_hans": "#% 的药剂回复量立即生效",
+     "zh_hant": "#%的藥劑回復立即生效"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Legacy of Mage's Legacy",
+     "zh_hans": "Mage's Legacy 继承",
+     "zh_hant": "Mage's Legacy之遺"
+    },
+    {
+     "en": "Legacy of Mage's Legacy",
+     "zh_hans": "Mage's Legacy 继承",
+     "zh_hant": "Mage's Legacy之遺"
+    },
+    {
+     "en": "Legacy of Mage's Legacy",
+     "zh_hans": "Mage's Legacy 继承",
+     "zh_hant": "Mage's Legacy之遺"
+    },
+    {
+     "en": "Legacy of Mage's Legacy",
+     "zh_hans": "Mage's Legacy 继承",
+     "zh_hant": "Mage's Legacy之遺"
+    },
+    {
+     "en": "All Mage's Legacies have #% increased effect per duplicate Mage's Legacy you have",
+     "zh_hans": "你每拥有一个重复的法师遗产，所有法师遗产效果提高 #%",
+     "zh_hant": "你每擁有一個重複的魔遺，即增加#%所有魔遺效果"
+    }
+   ]
+  },
   "Meginords_Girdle": {
    "en": "Meginord's Girdle",
    "zh_hans": "梅吉诺德的力量泉源",
@@ -11225,6 +11410,60 @@
      "en": "#% of Damage taken Recouped as Mana",
      "zh_hans": "将所受伤害的#%吸纳为魔力",
      "zh_hant": "承受的#%傷害補償為魔力"
+    }
+   ]
+  },
+  "Molten_Tenet": {
+   "en": "Molten Tenet",
+   "zh_hans": "熔火信条",
+   "zh_hant": "熔火信條",
+   "base": {
+    "en": "Plate Belt",
+    "zh_hans": "嵌板腰带",
+    "zh_hant": "板甲腰帶"
+   },
+   "implicits": [
+    {
+     "en": "Has # Charm Slots",
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    {
+     "en": "+# to Armour",
+     "zh_hans": "+# 护甲",
+     "zh_hant": "+#護甲值"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Gain #% of Physical Damage as Extra Fire Damage",
+     "zh_hans": "获得等同于#%物理伤害的额外火焰伤害",
+     "zh_hant": "獲得等同於#%物理傷害的額外火焰傷害"
+    },
+    {
+     "en": "+# to Strength",
+     "zh_hans": "+# 力量",
+     "zh_hant": "+#點力量"
+    },
+    {
+     "en": "+#% to Fire Resistance",
+     "zh_hans": "火焰抗性 +#%",
+     "zh_hant": "+#%火焰抗性"
+    },
+    {
+     "en": "+#% of Armour also applies to Fire Damage",
+     "zh_hans": "+#% 的护甲同样作用于火焰伤害",
+     "zh_hant": "+#%的護甲值也會套用至火焰傷害"
+    },
+    {
+     "en": "Enemies in your Presence Gain #% of their Physical Damage as Extra Fire Damage",
+     "zh_hans": "在场的敌人获得等同于物理伤害 #% 的额外火焰伤害",
+     "zh_hant": "你存在範圍內的敵人擁有等同於其#%物理傷害的額外火焰傷害"
+    },
+    {
+     "en": "#% of Fire Damage prevented Recouped as Life",
+     "zh_hans": "将避免的火焰伤害的 #% 吸纳为生命",
+     "zh_hant": "被避免的#%火焰傷害會補償為生命"
     }
    ]
   },
@@ -11313,6 +11552,109 @@
      "en": "Life Recovery from Flasks also applies to Energy Shield",
      "zh_hans": "药剂的生命回复效果也作用于能量护盾",
      "zh_hant": "藥劑的生命恢復同時套用至能量護盾"
+    }
+   ]
+  },
+  "Siegebreaker": {
+   "en": "Siegebreaker",
+   "zh_hans": "突围者",
+   "zh_hant": "突圍",
+   "base": {
+    "en": "Ornate Belt",
+    "zh_hans": "华丽腰带",
+    "zh_hant": "華麗腰帶"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 12 Bunkerbuster",
+     "zh_hans": "获得技能: 等级 12 地堡克星",
+     "zh_hant": "賦予技能: 等級 12 掩體爆彈"
+    },
+    {
+     "en": "Has # Charm Slots",
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    {
+     "en": "#% reduced Charm Charges used",
+     "zh_hans": "使用的咒符充能降低 #%",
+     "zh_hant": "減少#%護符充能使用"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    {
+     "en": "+# to Strength",
+     "zh_hans": "+# 力量",
+     "zh_hant": "+#點力量"
+    },
+    {
+     "en": "Minions have #% increased maximum Life",
+     "zh_hans": "召唤生物的生命上限提高 #%",
+     "zh_hant": "召喚物增加#%最大生命"
+    },
+    {
+     "en": "Minions Regenerate #% of maximum Life per second",
+     "zh_hans": "召唤生物每秒回复 #% 生命",
+     "zh_hant": "召喚物每秒回復#%最大生命"
+    },
+    {
+     "en": "-# seconds to Minion Revival timer when you cast Bunkerbuster",
+     "zh_hans": "施放堡垒粉碎者时，召唤生物复活计时器 -# 秒",
+     "zh_hant": "施放掩體爆彈時-#秒復甦召喚物的倒數"
+    }
+   ]
+  },
+  "Solerais_Radiance": {
+   "en": "Solerai's Radiance",
+   "zh_hans": "索瑞的辉光",
+   "zh_hant": "索拉萊的輝耀",
+   "base": {
+    "en": "Plate Belt",
+    "zh_hans": "嵌板腰带",
+    "zh_hant": "板甲腰帶"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 11 Blazing Glare",
+     "zh_hans": "获得技能: 等级 11 炽燃怒视",
+     "zh_hant": "賦予技能: 等級 11 怒炎之視"
+    },
+    {
+     "en": "Has # Charm Slots",
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    {
+     "en": "+# to Armour",
+     "zh_hans": "+# 护甲",
+     "zh_hant": "+#護甲值"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+#% to Fire Resistance",
+     "zh_hans": "火焰抗性 +#%",
+     "zh_hant": "+#%火焰抗性"
+    },
+    {
+     "en": "#% increased Light Radius",
+     "zh_hans": "照亮范围提高 #%",
+     "zh_hant": "增加#%照亮範圍"
+    },
+    {
+     "en": "Ignites you inflict on Blinded targets deal Damage #% faster",
+     "zh_hans": "你对被致盲的目标施加的点燃造成伤害的速度提高 #%",
+     "zh_hant": "加快#%你施加於被致盲目標上的點燃造成傷害的速度"
+    },
+    {
+     "en": "Targets Blinded by you cannot inflict Damaging Ailments",
+     "zh_hans": "被你致盲的目标无法施加伤害性异常状态",
+     "zh_hant": "被你致盲的目標無法施加傷害型異常狀態"
     }
    ]
   },

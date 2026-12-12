@@ -59,7 +59,8 @@
      "absent": 1
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -9579,6 +9580,18 @@
     }
    ]
   },
+  "Chronal_Sceptre": {
+   "en": "Chronal Sceptre",
+   "zh_hans": "时序权杖",
+   "zh_hant": "時序權杖",
+   "implicits": [
+    {
+     "en": "Grants Skill: Transience",
+     "zh_hans": "获得技能: 刹那",
+     "zh_hant": "賦予技能: 瞬息"
+    }
+   ]
+  },
   "Clasped_Sceptre": {
    "en": "Clasped Sceptre",
    "zh_hans": "握扣权杖",
@@ -9761,6 +9774,65 @@
   }
  },
  "uniques": {
+  "Deaths_Hand": {
+   "en": "Death's Hand",
+   "zh_hans": "死神之手",
+   "zh_hant": "死神之手",
+   "base": {
+    "en": "Clasped Sceptre",
+    "zh_hans": "握扣权杖",
+    "zh_hant": "握扣權杖"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Heart of Ice",
+     "zh_hans": "获得技能: 冰雪之心",
+     "zh_hant": "賦予技能: 冰雪之心"
+    },
+    {
+     "en": "Grants Skill: Level 13 Heart of Ice",
+     "zh_hans": "获得技能: 等级 13 冰雪之心",
+     "zh_hant": "賦予技能: 等級 13 冰雪之心"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Spirit",
+     "zh_hans": "该装备精魂提高 #%",
+     "zh_hant": "增加#%精魂"
+    },
+    {
+     "en": "Minions have #% reduced maximum Life",
+     "zh_hans": "召唤生物的生命上限降低 #%",
+     "zh_hant": "召喚物減少#%最大生命"
+    },
+    {
+     "en": "Grants Skill: Heart of Ice",
+     "zh_hans": "获得技能：冰雪之心",
+     "zh_hant": "Grants Skill: Heart of Ice"
+    },
+    {
+     "en": "Gain Unholy Might for # seconds when your Minions Revive",
+     "zh_hans": "你的召唤生物复活时，获得不洁之力，持续 # 秒",
+     "zh_hant": "當你的召喚物復甦時，獲得不潔之力，持續#秒"
+    },
+    {
+     "en": "Your Minions Gain Unholy Might for # seconds when they Revive",
+     "zh_hans": "你的召唤生物复活时，会获得不洁之力，持续 # 秒",
+     "zh_hant": "當你的召喚物復甦時獲得不潔之力，持續#秒"
+    },
+    {
+     "en": "Minions Revive #% faster",
+     "zh_hans": "召唤生物的复活速度加快 #%",
+     "zh_hant": "召喚物的復甦速度加快#%"
+    },
+    {
+     "en": "All Damage dealt by Minions Contributes to Freeze Buildup",
+     "zh_hans": "召唤生物造成的所有伤害都会作用于冻结积蓄值",
+     "zh_hant": "所有由召喚物造成的傷害都會貢獻至冰凍累積"
+    }
+   ]
+  },
   "Font_of_Power": {
    "en": "Font of Power",
    "zh_hans": "力量的源泉",
@@ -9949,6 +10021,55 @@
      "en": "Grants effect of Guided Tempest Shrine",
      "zh_hans": "获得导引风暴神龛的效果",
      "zh_hant": "賦予引導暴風神殿的效果"
+    }
+   ]
+  },
+  "Hand_of_Weeping_Black": {
+   "en": "Hand of Weeping Black",
+   "zh_hans": "漆黑鸣泣之手",
+   "zh_hant": "潸黯之手",
+   "base": {
+    "en": "Rattling Sceptre",
+    "zh_hans": "罪孽权杖",
+    "zh_hant": "雜響權杖"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Skeletal Warrior",
+     "zh_hans": "获得技能: 魔侍武士",
+     "zh_hant": "賦予技能: 骷髏戰士"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Has No Spirit",
+     "zh_hans": "没有可用精魂",
+     "zh_hant": "沒有精魂"
+    },
+    {
+     "en": "Allies in your Presence deal # to # added Attack Physical Damage",
+     "zh_hans": "在场的友军附加 # - # 攻击物理伤害",
+     "zh_hant": "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+    },
+    {
+     "en": "Raise Zombie does not Consume a Corpse or Power Charge",
+     "zh_hans": "魔卫复苏不会消耗灵柩或暴击球",
+     "zh_hant": "殭屍復甦不會消耗屍體或暴擊球"
+    },
+    {
+     "en": "Take Physical Damage equal to #% of your maximum Life plus maximum Energy Shield when you Raise a Zombie",
+     "zh_hans": "复苏魔卫时，受到等同于你生命上限与能量护盾上限之和 #% 的物理伤害",
+     "zh_hant": "當你復甦一名殭屍時，承受等同於你#%最大生命和最大能量護盾的物理傷害"
+    },
+    {
+     "en": "Raised Zombies are always empowered",
+     "zh_hans": "复苏的魔卫必定被强化",
+     "zh_hant": "殭屍復甦總是會被強化"
+    },
+    {
+     "en": "Raised Zombies have infinite Duration",
+     "zh_hans": "复苏的魔卫拥有无限持续时间",
+     "zh_hant": "殭屍復甦擁有無限的持續時間"
     }
    ]
   },

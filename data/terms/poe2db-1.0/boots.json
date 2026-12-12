@@ -149,7 +149,8 @@
      "absent": 103
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -37220,6 +37221,12 @@
    "zh_hant": "羽毛便鞋",
    "implicits": []
   },
+  "Featherweight_Boots": {
+   "en": "Featherweight Boots",
+   "zh_hans": "轻羽长靴",
+   "zh_hant": "羽翼輕鞋",
+   "implicits": []
+  },
   "Flared_Boots": {
    "en": "Flared Boots",
    "zh_hans": "宽口靴",
@@ -37790,6 +37797,12 @@
    "zh_hant": "符鍛鑲釘長靴",
    "implicits": []
   },
+  "Runeforged_Studded_Boots#2": {
+   "en": "Runeforged Studded Boots",
+   "zh_hans": "符文镶钉长靴",
+   "zh_hant": "符鍛鑲釘長靴",
+   "implicits": []
+  },
   "Runeforged_Studded_Sandals": {
    "en": "Runeforged Studded Sandals",
    "zh_hans": "符文镶钉鞋履",
@@ -38060,6 +38073,12 @@
     }
    ]
   },
+  "Runemastered_Studded_Boots": {
+   "en": "Runemastered Studded Boots",
+   "zh_hans": "符文师匠镶钉长靴",
+   "zh_hant": "符煉鉚釘長靴",
+   "implicits": []
+  },
   "Runemastered_Threaded_Shoes": {
    "en": "Runemastered Threaded Shoes",
    "zh_hans": "符文师匠线缝便鞋",
@@ -38187,6 +38206,12 @@
    "implicits": []
   },
   "Studded_Boots": {
+   "en": "Studded Boots",
+   "zh_hans": "镶钉长靴",
+   "zh_hant": "鑲釘長靴",
+   "implicits": []
+  },
+  "Studded_Boots#2": {
    "en": "Studded Boots",
    "zh_hans": "镶钉长靴",
    "zh_hant": "鑲釘長靴",
@@ -38356,6 +38381,50 @@
      "en": "Cannot be Light Stunned by Deflected Hits",
      "zh_hans": "偏转击中无法造成轻度晕眩",
      "zh_hant": "無法被偏斜的擊中輕微暈眩"
+    }
+   ]
+  },
+  "Beetlebite": {
+   "en": "Beetlebite",
+   "zh_hans": "甲虫之口",
+   "zh_hant": "甲蟲噬咬",
+   "base": {
+    "en": "Threaded Shoes",
+    "zh_hans": "线缝便鞋",
+    "zh_hant": "縫紉輕鞋"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 5 Beetle Swarm",
+     "zh_hans": "获得技能: 等级 5 硬壳虫群",
+     "zh_hant": "賦予技能: 等級 5 甲蟲潮群"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Movement Speed",
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    {
+     "en": "#% increased Evasion and Energy Shield",
+     "zh_hans": "闪避与能量护盾提高 #%",
+     "zh_hant": "增加#%閃避和能量護盾"
+    },
+    {
+     "en": "Adds # to # Physical Damage to Attacks",
+     "zh_hans": "攻击附加 # - # 物理伤害",
+     "zh_hant": "攻擊附加#至#物理傷害"
+    },
+    {
+     "en": "Aggravate Bleeding on Enemies when they Enter your Presence",
+     "zh_hans": "敌人进入在场范围时使流血效果变为恶性",
+     "zh_hant": "敵人進入你的存在範圍時，加劇其身上的流血"
+    },
+    {
+     "en": "#% chance to Knock Back Bleeding Enemies with Hits",
+     "zh_hans": "击中时有 #% 的几率击退流血的敌人",
+     "zh_hant": "以擊中使敵人流血時，有#%機率擊退敵人"
     }
    ]
   },
@@ -38626,6 +38695,55 @@
     }
    ]
   },
+  "Duskblight": {
+   "en": "Duskblight",
+   "zh_hans": "幽暗凋零",
+   "zh_hant": "日落破滅",
+   "base": {
+    "en": "Bold Sabatons",
+    "zh_hans": "光鲜战靴",
+    "zh_hant": "醒目鎧靴"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 14 Impurity",
+     "zh_hans": "获得技能: 等级 14 不净",
+     "zh_hant": "賦予技能: 等級 14 不淨"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Movement Speed",
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    {
+     "en": "#% increased Armour and Evasion",
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    {
+     "en": "#% increased Light Radius",
+     "zh_hans": "照亮范围提高 #%",
+     "zh_hant": "增加#%照亮範圍"
+    },
+    {
+     "en": "+#% of Armour also applies to Chaos Damage",
+     "zh_hans": "+#% 的护甲同样作用于混沌伤害",
+     "zh_hant": "+#%的護甲值也會套用至混沌傷害"
+    },
+    {
+     "en": "#% of Evasion Rating also grants Chaos Damage reduction",
+     "zh_hans": "闪避值的 #% 同样提供混沌伤害减免",
+     "zh_hant": "#%的閃避值同時會賦予混沌傷害減免"
+    },
+    {
+     "en": "Grants Skill: Impurity",
+     "zh_hans": "获得技能：不净",
+     "zh_hant": "Grants Skill: Impurity"
+    }
+   ]
+  },
   "Gamblesprint": {
    "en": "Gamblesprint",
    "zh_hans": "博运步伐",
@@ -38702,6 +38820,55 @@
     }
    ]
   },
+  "Kaoms_Roots": {
+   "en": "Kaom's Roots",
+   "zh_hans": "冈姆的稳重之靴",
+   "zh_hant": "岡姆的穩重之靴",
+   "base": {
+    "en": "Monument Greaves",
+    "zh_hans": "典范胫甲",
+    "zh_hant": "豐碑脛甲"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 13 Mountain's Wake",
+     "zh_hans": "获得技能: 等级 13 山岳之醒",
+     "zh_hant": "賦予技能: 等級 13 山嶺復甦"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    {
+     "en": "Cannot be Knocked Back",
+     "zh_hans": "无法被击退",
+     "zh_hant": "不能被擊退"
+    },
+    {
+     "en": "Cannot be Light Stunned",
+     "zh_hans": "无法被轻度晕眩",
+     "zh_hant": "不會被輕微暈眩"
+    },
+    {
+     "en": "Your speed is unaffected by Slows",
+     "zh_hans": "你的速度不受减速效果影响",
+     "zh_hant": "你的速度不受緩速影響"
+    },
+    {
+     "en": "Gain 1 Crushing Pressure every # seconds while stationary, up to a maximum of 15",
+     "zh_hans": "静止时每 # 秒获得 1 层碾迫，最多 15 层",
+     "zh_hant": "處於靜止狀態時，每#秒獲得1層猛碎壓迫，最多15層"
+    },
+    {
+     "en": "Consume 1 Crushing Pressure to Trigger Mountain's Wake every # seconds while moving",
+     "zh_hans": "移动时每 # 秒消耗 1 层碾迫并触发山岳醒觉",
+     "zh_hant": "移動時每#秒消耗1層猛碎壓迫以觸發山巔甦醒"
+    }
+   ]
+  },
   "Legionstride": {
    "en": "Legionstride",
    "zh_hans": "军团的进击",
@@ -38770,6 +38937,58 @@
      "en": "#% faster start of Energy Shield Recharge",
      "zh_hans": "能量护盾充能时间提前 #%",
      "zh_hant": "能量護盾開始充能速度加快#%"
+    }
+   ]
+  },
+  "Nightwalker": {
+   "en": "Nightwalker",
+   "zh_hans": "循影步",
+   "zh_hant": "夜行者",
+   "base": {
+    "en": "Frayed Shoes",
+    "zh_hans": "磨损便鞋",
+    "zh_hant": "磨損輕鞋"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 2 Shadowstep",
+     "zh_hans": "获得技能: 等级 2 暗影步",
+     "zh_hant": "賦予技能: 等級 2 潛影步伐"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Movement Speed",
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    {
+     "en": "+# to Evasion Rating",
+     "zh_hans": "+# 点闪避值",
+     "zh_hant": "+#閃避值"
+    },
+    {
+     "en": "+# to maximum Energy Shield",
+     "zh_hans": "+# 能量护盾上限",
+     "zh_hant": "+#最大能量護盾"
+    },
+    {
+     "en": "#% increased Damage with Ambushing Skills",
+     "zh_hans": "伏击技能的伤害提高 #%",
+     "zh_hant": "增加#%伏擊技能的傷害"
+    },
+    {
+     "en": "#% increased Movement Speed while in Stealth",
+     "zh_hans": "潜行时移动速度提高 #%",
+     "zh_hant": "潛行時增加#%移動速度"
+    },
+    {
+     "en": "unique shadowstep [1]",
+     "zh_hant": "unique shadowstep [1]"
+    },
+    {
+     "en": "+23 to Evasion Rating",
+     "zh_hant": "+23 to Evasion Rating"
     }
    ]
   },
@@ -38851,6 +39070,24 @@
      "en": "#% increased Critical Damage Bonus per Power Charge",
      "zh_hans": "每个暴击球使暴击伤害加成提高 #%",
      "zh_hant": "增加#%每顆暴擊球使暴擊傷害加成"
+    }
+   ]
+  },
+  "Seven-League_Step": {
+   "en": "Seven-League Step",
+   "zh_hans": "神行靴",
+   "zh_hant": "盟誓之跡",
+   "base": {
+    "en": "Featherweight Boots",
+    "zh_hans": "轻羽长靴",
+    "zh_hant": "羽翼輕鞋"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Movement Speed",
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
     }
    ]
   },
@@ -38986,6 +39223,93 @@
      "en": "Iron Reflexes",
      "zh_hans": "霸体",
      "zh_hant": "霸體"
+    }
+   ]
+  },
+  "Thunderstep": {
+   "en": "Thunderstep",
+   "zh_hans": "雷鸣步伐",
+   "zh_hant": "雷霆步伐",
+   "base": {
+    "en": "Studded Boots",
+    "zh_hans": "镶钉长靴",
+    "zh_hant": "鉚釘長靴"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 8 Thunderous Impact",
+     "zh_hans": "获得技能: 等级 8 雷霆冲击",
+     "zh_hant": "賦予技能: 等級 8 雷霆衝擊"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Movement Speed",
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    {
+     "en": "#% increased Evasion Rating",
+     "zh_hans": "闪避值提高 #%",
+     "zh_hant": "增加#%閃避值"
+    },
+    {
+     "en": "+#% to Maximum Lightning Resistance",
+     "zh_hans": "+#%闪电抗性上限",
+     "zh_hant": "+#%最大閃電抗性"
+    },
+    {
+     "en": "+#% to Lightning Resistance",
+     "zh_hans": "闪电抗性 +#%",
+     "zh_hant": "+#%閃電抗性"
+    },
+    {
+     "en": "Skills which leap into the air Trigger Thunderous Impact when you land",
+     "zh_hans": "会跳跃的技能在落地时触发雷鸣冲击",
+     "zh_hant": "會躍至空中的技能會於落地時觸發雷霆衝擊"
+    }
+   ]
+  },
+  "Torchoak_Step": {
+   "en": "Torchoak Step",
+   "zh_hans": "火柳胫甲",
+   "zh_hant": "火柳之步",
+   "base": {
+    "en": "Reefsteel Greaves",
+    "zh_hans": "卷钢胫甲",
+    "zh_hant": "礁鋼脛甲"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Movement Speed",
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    {
+     "en": "#% increased Armour",
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    {
+     "en": "+#% to Fire Resistance",
+     "zh_hans": "火焰抗性 +#%",
+     "zh_hant": "+#%火焰抗性"
+    },
+    {
+     "en": "#% increased Totem Placement speed",
+     "zh_hans": "你的图腾放置速度提高 #%",
+     "zh_hant": "增加#%圖騰設置速度"
+    },
+    {
+     "en": "Totems gain Fire Thorns damage equal to #% of their maximum Life",
+     "zh_hans": "图腾获得等同于其生命上限 #% 的火焰荆棘伤害",
+     "zh_hant": "圖騰獲得等同於其#%最大生命的火焰荊棘傷害"
+    },
+    {
+     "en": "Your Totems Ignite Enemies within a radius of 2 metres as though dealing Base Fire Damage equal to #% of their maximum Life",
+     "zh_hans": "你的图腾会点燃 2 米范围内的敌人，视作造成等同于其生命上限 #% 的基础火焰伤害",
+     "zh_hant": "你的圖騰會點燃範圍2公尺內的敵人，視同造成等同於其#%最大生命的基礎火焰傷害"
     }
    ]
   },

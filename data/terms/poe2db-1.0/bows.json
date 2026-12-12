@@ -59,7 +59,8 @@
      "absent": 9
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Dexterity1": {
@@ -12315,6 +12316,18 @@
    "zh_hant": "騎兵之弓",
    "implicits": []
   },
+  "Chieftain_Bow": {
+   "en": "Chieftain Bow",
+   "zh_hans": "酋长之弓",
+   "zh_hant": "酋長長弓",
+   "implicits": [
+    {
+     "en": "Targets can be affected by +# of your Poisons at the same time",
+     "zh_hans": "目标可以同时受到你造成的 +# 个中毒效果影响",
+     "zh_hant": "目標可同時受到你的+#個中毒影響"
+    }
+   ]
+  },
   "Composite_Bow": {
    "en": "Composite Bow",
    "zh_hans": "复合弓",
@@ -12579,6 +12592,23 @@
      "en": "+#% Surpassing chance to fire an additional Arrow",
      "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
      "zh_hant": "+#%滿溢機率發射額外一枚箭矢"
+    }
+   ]
+  },
+  "Warbow": {
+   "en": "Warbow",
+   "zh_hans": "战弓",
+   "zh_hant": "戰弓",
+   "implicits": [
+    {
+     "en": "+#% to Maximum Quality",
+     "zh_hans": "品质上限 +#%",
+     "zh_hant": "+#%最大品質"
+    },
+    {
+     "en": "#% reduced Projectile Range",
+     "zh_hans": "投射物射程降低 #%",
+     "zh_hant": "減少#%投射物範圍"
     }
    ]
   },
@@ -12989,6 +13019,69 @@
     }
    ]
   },
+  "The_Flame_of_Hope": {
+   "en": "The Flame of Hope",
+   "zh_hans": "希望之火",
+   "zh_hant": "希望之火",
+   "base": {
+    "en": "Tribal Bow",
+    "zh_hans": "部族弓",
+    "zh_hant": "部落弓"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 12 Blazing Vortex",
+     "zh_hans": "获得技能: 等级 12 炽焰漩涡",
+     "zh_hant": "賦予技能: 等級 12 燃焰漩渦"
+    },
+    {
+     "en": "Targets can be affected by +# of your Poisons at the same time",
+     "zh_hans": "目标可以同时受到你造成的 +# 个中毒效果影响",
+     "zh_hant": "目標可同時受到你的+#個中毒影響"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Adds # to # Fire Damage",
+     "zh_hans": "附加 # - # 火焰伤害",
+     "zh_hant": "附加#至#火焰傷害"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "Ignites inflicted with this Weapon Spread to other",
+     "zh_hans": "使用该战斗武器施加的点燃会扩散至",
+     "zh_hant": "由此武器施加的點燃會擴散至在2 公尺內停留"
+    },
+    {
+     "en": "Enemies that stay within 2 metres for 0.5 seconds",
+     "zh_hans": "在 2 米范围内停留 0.5 秒的其他敌人身上",
+     "zh_hant": "0.5 秒的其他敵人"
+    },
+    {
+     "en": "Modifiers which make Ignite deal damage faster also affect how quickly it Spreads",
+     "zh_hans": "修正点燃并使其造成伤害速度更快的词缀同样影响其扩散速度",
+     "zh_hant": "使點燃更快造成傷害的詞綴同時會影響其擴散的速度"
+    },
+    {
+     "en": "Ignites you inflict deal Damage #% faster",
+     "zh_hans": "你造成的点燃的伤害生效速度加快 #%",
+     "zh_hant": "加快#%你造成的點燃造成傷害的速度"
+    },
+    {
+     "en": "Avatar of Fire",
+     "zh_hans": "火之化身",
+     "zh_hant": "火之化身"
+    },
+    {
+     "en": "visual flaming arrows [1]",
+     "zh_hant": "visual flaming arrows [1]"
+    }
+   ]
+  },
   "The_Lethal_Draw": {
    "en": "The Lethal Draw",
    "zh_hans": "攫命",
@@ -13087,6 +13180,65 @@
      "en": "#% increased bonuses gained from Equipped Quiver",
      "zh_hans": "装备箭袋获得的加成提高 #%",
      "zh_hant": "增加#%從已裝備箭袋獲得的加成"
+    }
+   ]
+  },
+  "Windripper": {
+   "en": "Windripper",
+   "zh_hans": "裂风",
+   "zh_hant": "裂風",
+   "base": {
+    "en": "Double Limb Bow",
+    "zh_hans": "双臂弓",
+    "zh_hant": "巨弓"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 13 Perfect Squall",
+     "zh_hans": "获得技能: 等级 13 完美风暴",
+     "zh_hant": "賦予技能: 等級 13 完美颮風"
+    },
+    {
+     "en": "Repeatable Attacks have #% chance to Repeat an additional time",
+     "zh_hans": "可重复的攻击有 #% 的几率额外重复一次",
+     "zh_hant": "可重複攻擊有#%機率額外重複一次"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "Gain #% of Damage as Extra Lightning Damage",
+     "zh_hans": "获得等同于#%伤害的额外闪电伤害",
+     "zh_hant": "獲得等同於傷害#%的額外閃電傷害"
+    },
+    {
+     "en": "Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "获得等同于#%伤害的额外冰霜伤害",
+     "zh_hant": "獲得等同於傷害#%的額外冰冷傷害"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "Hits with this weapon Penetrate infinite Lightning Resistance of Shocked monsters",
+     "zh_hans": "使用该武器击中时无限穿透感电怪物的闪电抗性",
+     "zh_hant": "以此武器造成的擊中會穿透感電怪物無限的閃電抗性"
+    },
+    {
+     "en": "Hits with this weapon Penetrate infinite Cold Resistance of Chilled monsters",
+     "zh_hans": "使用该武器击中时无限穿透冰缓怪物的冰霜抗性",
+     "zh_hant": "以此武器所造成的擊中會穿透冰緩怪物無限的冰冷抗性"
+    },
+    {
+     "en": "#% increased Magnitude of Non-Damaging Ailments you inflict",
+     "zh_hans": "你造成的非伤害性异常状态强度提高 #%",
+     "zh_hant": "增加#%你所施加之非傷害型異常狀態的幅度"
     }
    ]
   }

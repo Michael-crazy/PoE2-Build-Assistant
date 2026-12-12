@@ -59,7 +59,8 @@
      "absent": 0
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -12143,16 +12144,58 @@
   }
  },
  "base_types": {
+  "Ancestral_Sword": {
+   "en": "Ancestral Sword",
+   "zh_hans": "先祖之剑",
+   "zh_hant": "先祖之劍",
+   "implicits": [
+    {
+     "en": "Buried Blades are Ancestrally Boosted",
+     "zh_hans": "埋藏之刃获得先祖加持",
+     "zh_hant": "埋藏之刃會受到先祖強化"
+    }
+   ]
+  },
   "Ancient_Greatblade": {
    "en": "Ancient Greatblade",
    "zh_hans": "上古巨剑",
    "zh_hant": "遠古巨刃",
    "implicits": []
   },
+  "Arced_Blade": {
+   "en": "Arced Blade",
+   "zh_hans": "弧刃长剑",
+   "zh_hant": "弧形彎刀",
+   "implicits": []
+  },
   "Arced_Longsword": {
    "en": "Arced Longsword",
    "zh_hans": "弧刃长剑",
    "zh_hant": "弧形長劍",
+   "implicits": []
+  },
+  "Arming_Longsword": {
+   "en": "Arming Longsword",
+   "zh_hans": "护身长剑",
+   "zh_hant": "武裝長劍",
+   "implicits": []
+  },
+  "Balanced_Longsword": {
+   "en": "Balanced Longsword",
+   "zh_hans": "平衡长剑",
+   "zh_hant": "平衡長劍",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "local grants skill parry two handed sword [1]"
+    }
+   ]
+  },
+  "Bastard_Sword": {
+   "en": "Bastard Sword",
+   "zh_hans": "步兵巨剑",
+   "zh_hant": "半手劍",
    "implicits": []
   },
   "Blessed_Claymore": {
@@ -12167,11 +12210,71 @@
    "zh_hant": "闊刃巨劍",
    "implicits": []
   },
+  "Chieftain_Sword": {
+   "en": "Chieftain Sword",
+   "zh_hans": "酋长之剑",
+   "zh_hant": "酋長長劍",
+   "implicits": [
+    {
+     "en": "Buried Blades are Ancestrally Boosted",
+     "zh_hans": "埋藏之刃获得先祖加持",
+     "zh_hant": "埋藏之刃會受到先祖強化"
+    }
+   ]
+  },
+  "Claymore": {
+   "en": "Claymore",
+   "zh_hans": "双刃砍刀",
+   "zh_hant": "雙手大劍",
+   "implicits": [
+    {
+     "en": "Culling Strike against Unique Enemies",
+     "zh_hans": "对传奇的敌人造成终结打击",
+     "zh_hant": "撲殺傳奇敵人"
+    }
+   ]
+  },
   "Corroded_Longsword": {
    "en": "Corroded Longsword",
    "zh_hans": "锈斑长剑",
    "zh_hant": "腐蝕長劍",
    "implicits": []
+  },
+  "Covetous_Blade": {
+   "en": "Covetous Blade",
+   "zh_hans": "贪欲之刃",
+   "zh_hant": "貪婪之劍",
+   "implicits": [
+    {
+     "en": "Leeches #% of Physical Damage as Life",
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    }
+   ]
+  },
+  "Cursed_Blade": {
+   "en": "Cursed Blade",
+   "zh_hans": "诅咒之刃",
+   "zh_hant": "詛咒之刃",
+   "implicits": [
+    {
+     "en": "#% increased Parried Debuff Magnitude",
+     "zh_hans": "被招架减益状态强度提高 #%",
+     "zh_hant": "增加#%受招架減益效果的幅度"
+    }
+   ]
+  },
+  "Dread_Longsword": {
+   "en": "Dread Longsword",
+   "zh_hans": "恐惧长剑",
+   "zh_hant": "恐懼長劍",
+   "implicits": [
+    {
+     "en": "Intimidate enemies in your Presence on kill",
+     "zh_hans": "击败敌人时，威吓在场的敌人",
+     "zh_hant": "擊殺時威嚇處於你存在範圍中的敵人"
+    }
+   ]
   },
   "Energy_Blade": {
    "en": "Energy Blade",
@@ -12185,11 +12288,71 @@
     }
    ]
   },
+  "Flamberge": {
+   "en": "Flamberge",
+   "zh_hans": "焰形长剑",
+   "zh_hant": "焰形巨劍",
+   "implicits": [
+    {
+     "en": "Hits have #% chance to refresh Bleeding Duration",
+     "zh_hans": "击中时有 #% 的几率刷新流血持续时间",
+     "zh_hant": "擊中有#% 機率刷新流血持續時間"
+    }
+   ]
+  },
   "Flanged_Greatblade": {
    "en": "Flanged Greatblade",
    "zh_hans": "焰刃巨剑",
    "zh_hant": "凸緣巨刃",
    "implicits": []
+  },
+  "Flourished_Longsword": {
+   "en": "Flourished Longsword",
+   "zh_hans": "华彩长剑",
+   "zh_hant": "華飾長劍",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "local grants skill parry two handed sword [1]"
+    }
+   ]
+  },
+  "Greatsword": {
+   "en": "Greatsword",
+   "zh_hans": "双手巨剑",
+   "zh_hant": "宏偉巨劍",
+   "implicits": [
+    {
+     "en": "#% increased Melee Strike Range with this weapon",
+     "zh_hans": "此武器的近战打击范围提高 #%",
+     "zh_hant": "此武器增加#%近戰打擊範圍"
+    }
+   ]
+  },
+  "Holy_Longsword": {
+   "en": "Holy Longsword",
+   "zh_hans": "神祝长剑",
+   "zh_hant": "神聖長劍",
+   "implicits": [
+    {
+     "en": "Purifies on Killing Blow",
+     "zh_hans": "造成最后一击时进行净化",
+     "zh_hant": "致命一擊時淨化"
+    }
+   ]
+  },
+  "Hungering_Longsword": {
+   "en": "Hungering Longsword",
+   "zh_hans": "饥渴长剑",
+   "zh_hant": "饑渴長劍",
+   "implicits": [
+    {
+     "en": "Leeches #% of Physical Damage as Life",
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    }
+   ]
   },
   "Iron_Greatsword": {
    "en": "Iron Greatsword",
@@ -12203,11 +12366,77 @@
    "zh_hant": "鋒利巨劍",
    "implicits": []
   },
+  "Khanda": {
+   "en": "Khanda",
+   "zh_hans": "坎达之剑",
+   "zh_hant": "坎達劍",
+   "implicits": [
+    {
+     "en": "Breaks # Armour on Hit",
+     "zh_hans": "击中时粉碎敌人 # 点护甲",
+     "zh_hant": "擊中時破壞#護甲"
+    }
+   ]
+  },
+  "Lithe_Blade": {
+   "en": "Lithe Blade",
+   "zh_hans": "轻盈之刃",
+   "zh_hant": "輕盈之刃",
+   "implicits": []
+  },
+  "Montante": {
+   "en": "Montante",
+   "zh_hans": "蒙坦特剑",
+   "zh_hant": "蒙坦特大劍",
+   "implicits": [
+    {
+     "en": "#% increased Area of Effect for Attacks",
+     "zh_hans": "攻击技能的效果区域提高 #%",
+     "zh_hant": "攻擊增加#%範圍效果"
+    }
+   ]
+  },
+  "Montante#2": {
+   "en": "Montante",
+   "zh_hans": "蒙坦特剑",
+   "zh_hant": "蒙坦特大劍",
+   "implicits": [
+    {
+     "en": "Bejewelled",
+     "zh_hans": "镶嵌宝石",
+     "zh_hant": "滿飾"
+    }
+   ]
+  },
   "Obsidian_Greatsword": {
    "en": "Obsidian Greatsword",
    "zh_hans": "黑曜巨剑",
    "zh_hant": "黑曜石巨劍",
    "implicits": []
+  },
+  "Ornate_Longsword": {
+   "en": "Ornate Longsword",
+   "zh_hans": "华丽长剑",
+   "zh_hant": "華貴長劍",
+   "implicits": [
+    {
+     "en": "Bejewelled",
+     "zh_hans": "镶嵌宝石",
+     "zh_hant": "滿飾"
+    }
+   ]
+  },
+  "Primordial_Blade": {
+   "en": "Primordial Blade",
+   "zh_hans": "始源之刃",
+   "zh_hant": "原始大劍",
+   "implicits": [
+    {
+     "en": "Bejewelled",
+     "zh_hans": "镶嵌宝石",
+     "zh_hant": "滿飾"
+    }
+   ]
   },
   "Regalia_Longsword": {
    "en": "Regalia Longsword",
@@ -12221,18 +12450,359 @@
    "zh_hant": "波紋巨劍",
    "implicits": []
   },
+  "Rippled_Longsword": {
+   "en": "Rippled Longsword",
+   "zh_hans": "涟漪长剑",
+   "zh_hant": "波紋長劍",
+   "implicits": [
+    {
+     "en": "Hits have #% chance to refresh Bleeding Duration",
+     "zh_hans": "击中时有 #% 的几率刷新流血持续时间",
+     "zh_hant": "擊中有#% 機率刷新流血持續時間"
+    }
+   ]
+  },
+  "Ritual_Sword": {
+   "en": "Ritual Sword",
+   "zh_hans": "仪式之剑",
+   "zh_hant": "祭儀長劍",
+   "implicits": [
+    {
+     "en": "Breaks # Armour on Hit",
+     "zh_hans": "击中时粉碎敌人 # 点护甲",
+     "zh_hant": "擊中時破壞#護甲"
+    }
+   ]
+  },
+  "Runeforged_Arced_Blade": {
+   "en": "Runeforged Arced Blade",
+   "zh_hans": "符文弧刃长剑",
+   "zh_hant": "符鍛弧形彎刀",
+   "implicits": []
+  },
+  "Runeforged_Bastard_Sword": {
+   "en": "Runeforged Bastard Sword",
+   "zh_hans": "符文步兵巨剑",
+   "zh_hant": "符鍛半手劍",
+   "implicits": []
+  },
+  "Runemastered_Vampiric_Longsword": {
+   "en": "Runemastered Vampiric Longsword",
+   "zh_hans": "符文师匠吸血长剑",
+   "zh_hant": "符鍛吸血長劍",
+   "implicits": [
+    {
+     "en": "Leeches #% of Physical Damage as Life",
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    },
+    {
+     "en": "local weapon implicit hidden % base damage is cold [100]",
+     "zh_hant": "local weapon implicit hidden % base damage is cold [100]"
+    }
+   ]
+  },
+  "Runemastered_Vampiric_Longsword#2": {
+   "en": "Runemastered Vampiric Longsword",
+   "zh_hans": "符文师匠吸血长剑",
+   "zh_hant": "符煉吸血長劍",
+   "implicits": [
+    {
+     "en": "Leeches #% of Physical Damage as Life",
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    },
+    {
+     "en": "Cold Damage also Contributes to Bleeding Magnitude",
+     "zh_hans": "冰霜伤害也作用于流血强度",
+     "zh_hant": "冰冷傷害同時會貢獻至流血幅度"
+    },
+    {
+     "en": "Fangs of Agnar inflicts Bleeding",
+     "zh_hans": "阿格纳之牙施加流血",
+     "zh_hant": "艾格納之牙會施加流血"
+    }
+   ]
+  },
+  "Runemastered_Vampiric_Longsword#3": {
+   "en": "Runemastered Vampiric Longsword",
+   "zh_hans": "符文师匠吸血长剑",
+   "zh_hant": "符煉吸血長劍",
+   "implicits": [
+    {
+     "en": "Leeches #% of Physical Damage as Life",
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    },
+    {
+     "en": "Your Sand Disks deal #% more Damage against Frozen enemies",
+     "zh_hans": "你的沙盘对冻结敌人造成的伤害总增 #%",
+     "zh_hant": "你的沙盤會對被冰凍的敵人造成#%更多傷害"
+    }
+   ]
+  },
+  "Runemastered_Vampiric_Longsword#4": {
+   "en": "Runemastered Vampiric Longsword",
+   "zh_hans": "符文师匠吸血长剑",
+   "zh_hant": "符煉吸血長劍",
+   "implicits": [
+    {
+     "en": "Leeches #% of Physical Damage as Life",
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    }
+   ]
+  },
+  "Saw_Blade": {
+   "en": "Saw Blade",
+   "zh_hans": "锯刃长剑",
+   "zh_hant": "鋸齒大劍",
+   "implicits": [
+    {
+     "en": "Skills used while Readied have #% increased Area of Effect",
+     "zh_hans": "蓄势状态下使用的技能效果区域提高 #%",
+     "zh_hant": "增加#%你在準備時所使用技能的範圍效果"
+    }
+   ]
+  },
   "Stone_Greatsword": {
    "en": "Stone Greatsword",
    "zh_hans": "磐石巨剑",
    "zh_hant": "岩石巨劍",
    "implicits": []
   },
+  "Twilight_Longsword": {
+   "en": "Twilight Longsword",
+   "zh_hans": "暮光长剑",
+   "zh_hant": "暮光長劍",
+   "implicits": [
+    {
+     "en": "Bejewelled",
+     "zh_hans": "镶嵌宝石",
+     "zh_hant": "滿飾"
+    }
+   ]
+  },
+  "Tyrant_Blade": {
+   "en": "Tyrant Blade",
+   "zh_hans": "暴君之刃",
+   "zh_hant": "暴君重劍",
+   "implicits": [
+    {
+     "en": "Intimidate enemies in your Presence on kill",
+     "zh_hans": "击败敌人时，威吓在场的敌人",
+     "zh_hant": "擊殺時威嚇處於你存在範圍中的敵人"
+    }
+   ]
+  },
   "Ultra_Greatsword": {
    "en": "Ultra Greatsword",
    "zh_hans": "超凡巨剑",
    "zh_hant": "終極巨劍",
    "implicits": []
+  },
+  "Vampiric_Longsword": {
+   "en": "Vampiric Longsword",
+   "zh_hans": "吸血长剑",
+   "zh_hant": "吸血長劍",
+   "implicits": [
+    {
+     "en": "Leeches #% of Physical Damage as Life",
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    }
+   ]
   }
  },
- "uniques": {}
+ "uniques": {
+  "Agnar": {
+   "en": "Agnar",
+   "zh_hans": "阿格纳",
+   "zh_hant": "艾格納",
+   "base": {
+    "en": "Vampiric Longsword",
+    "zh_hans": "吸血长剑",
+    "zh_hant": "吸血長劍"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 3 Fangs of Agnar",
+     "zh_hans": "获得技能: 等级 3 阿格纳之牙",
+     "zh_hant": "賦予技能: 等級 3 艾格納之牙"
+    },
+    {
+     "en": "Leeches #% of Physical Damage as Life",
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Hits with this Weapon have # to # Added Cold Damage per Player Level",
+     "zh_hans": "使用该武器击中时，每有一级玩家等级，附加 # - # 的冰霜伤害",
+     "zh_hant": "每一玩家等級，以此武器造成的擊中即擁有#至#附加冰冷傷害"
+    },
+    {
+     "en": "+#% to Critical Hit Chance",
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    {
+     "en": "+#% to Critical Damage Bonus",
+     "zh_hans": "+#% 暴击伤害加成",
+     "zh_hant": "+#%的暴擊傷害加成"
+    },
+    {
+     "en": "Hits with this Weapon Penetrate #% Cold Resistance against Frozen Enemies",
+     "zh_hans": "使用该武器击中时穿透被冻结敌人 #% 的冰霜抗性",
+     "zh_hant": "以此武器對冰凍目標造成的擊中會穿透#%冰冷抗性"
+    },
+    {
+     "en": "#% increased Immobilisation Buildup",
+     "zh_hans": "不可移动积蓄提高 #%",
+     "zh_hant": "增加#%禁錮累積"
+    }
+   ]
+  },
+  "Edge_of_Confluence": {
+   "en": "Edge of Confluence",
+   "zh_hans": "汇流之锋",
+   "zh_hant": "匯流之刃",
+   "base": {
+    "en": "Arced Blade",
+    "zh_hans": "弧刃长剑",
+    "zh_hant": "弧形彎刀"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "Hits from your Sand Disks inflict # Wind Blades",
+     "zh_hans": "你的沙盘击中时会施加 # 层疾风刃",
+     "zh_hant": "你沙盤的擊中會施加#疾風刀刃"
+    },
+    {
+     "en": "Hits which inflict Wind Blades on Unique targets inflict +# Wind Blades",
+     "zh_hans": "击中传奇目标并施加风刃时会施加 +# 层风刃",
+     "zh_hant": "會施加疾風刀刃的擊中會為傳奇目標施加+#把疾風刀刃"
+    },
+    {
+     "en": "Gain Sand-Ingrained after inflicting a total of # Wind Blades",
+     "zh_hans": "总共施加 # 层风刃后获得沙袭",
+     "zh_hant": "在施加總數為#的疾風刀刃後，獲得沙埋"
+    }
+   ]
+  },
+  "Oros_Sacrifice": {
+   "en": "Oro's Sacrifice",
+   "zh_hans": "欧罗的贡品",
+   "zh_hant": "歐羅的貢品",
+   "base": {
+    "en": "Twilight Longsword",
+    "zh_hans": "暮光长剑",
+    "zh_hant": "暮光長劍"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 13 Infernal Step",
+     "zh_hans": "获得技能: 等级 13 地狱阔步",
+     "zh_hant": "賦予技能: 等級 13 煉獄步伐"
+    },
+    {
+     "en": "Bejewelled",
+     "zh_hans": "镶嵌宝石",
+     "zh_hant": "滿飾"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "No Physical Damage",
+     "zh_hans": "没有物理伤害",
+     "zh_hant": "無物理傷害"
+    },
+    {
+     "en": "Adds # to # Fire Damage",
+     "zh_hans": "附加 # - # 火焰伤害",
+     "zh_hant": "附加#至#火焰傷害"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "Hits with this Weapon always Ignite targets that are on Full Life",
+     "zh_hans": "使用该武器击中时必定点燃满血目标",
+     "zh_hant": "以此武器造成的擊中總是會點燃滿血的目標"
+    },
+    {
+     "en": "Gain #% of Damage as Extra Fire Damage per Sacrificial Flame",
+     "zh_hans": "每有一层奉献之焰，获得等同于伤害 #% 的额外火焰伤害",
+     "zh_hant": "每層獻祭之火會獲得等同於#%傷害的額外火焰傷害"
+    },
+    {
+     "en": "Gain 1 Frenzy Charge every # second while at maximum Sacrificial Flame",
+     "zh_hans": "奉献之焰达到上限时，每 # 秒获得 1 个狂怒球",
+     "zh_hant": "處於最大獻祭之火層數時，每#秒獲得1顆狂怒球"
+    },
+    {
+     "en": "unique oros sacrifice frenzy art variation [1]",
+     "zh_hant": "unique oros sacrifice frenzy art variation [1]"
+    }
+   ]
+  },
+  "Shiversting": {
+   "en": "Shiversting",
+   "zh_hans": "寒光剑",
+   "zh_hant": "寒光劍",
+   "base": {
+    "en": "Bastard Sword",
+    "zh_hans": "步兵巨剑",
+    "zh_hant": "半手劍"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 2 Arctic Cyclone",
+     "zh_hans": "获得技能: 等级 2 极寒旋风斩",
+     "zh_hant": "賦予技能: 等級 2 極地冰旋"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "Adds # to # Cold Damage",
+     "zh_hans": "附加 # - # 冰霜伤害",
+     "zh_hant": "附加#至#冰冷傷害"
+    },
+    {
+     "en": "Leeches #% of Physical Damage as Mana",
+     "zh_hans": "物理伤害的 #% 转化为魔力偷取",
+     "zh_hant": "以#%物理傷害偷取魔力"
+    },
+    {
+     "en": "#% increased Freeze Buildup",
+     "zh_hans": "冻结积蓄值提高 #%",
+     "zh_hant": "增加#%冰凍累積"
+    },
+    {
+     "en": "Cannot be Frozen",
+     "zh_hans": "无法被冻结",
+     "zh_hant": "無法被冰凍"
+    }
+   ]
+  }
+ }
 }

@@ -59,7 +59,8 @@
      "absent": 3
     }
    }
-  }
+  },
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
  },
  "mods": {
   "Intelligence1": {
@@ -12857,6 +12858,18 @@
     }
    ]
   },
+  "DNT-UNUSED_Unused_Staff": {
+   "en": "[DNT-UNUSED] Unused Staff",
+   "zh_hans": "敬请期待",
+   "zh_hant": "[DNT-UNUSED] Unused Staff",
+   "implicits": [
+    {
+     "en": "Grants Skill: Firebolt",
+     "zh_hans": "获得技能: 火焰弹",
+     "zh_hant": "賦予技能: 火彈"
+    }
+   ]
+  },
   "Dark_Staff": {
    "en": "Dark Staff",
    "zh_hans": "暗黑长杖",
@@ -12866,6 +12879,18 @@
      "en": "Grants Skill: Dark Pact",
      "zh_hans": "获得技能: 暗夜契约",
      "zh_hant": "賦予技能: 暗夜血契"
+    }
+   ]
+  },
+  "Druidic_Staff": {
+   "en": "Druidic Staff",
+   "zh_hans": "德鲁伊长杖",
+   "zh_hant": "德魯伊長杖",
+   "implicits": [
+    {
+     "en": "Grants Skill: Crushing Earth",
+     "zh_hans": "获得技能: 撕裂大地",
+     "zh_hant": "賦予技能: 破碎大地"
     }
    ]
   },
@@ -12998,6 +13023,18 @@
      "en": "Grants Skill: Unleash",
      "zh_hans": "获得技能: 释出",
      "zh_hant": "賦予技能: 釋放"
+    }
+   ]
+  },
+  "Rotwood_Oar": {
+   "en": "Rotwood Oar",
+   "zh_hans": "朽木长桨",
+   "zh_hant": "腐木槳",
+   "implicits": [
+    {
+     "en": "Grants Skill: Abyssal Pact",
+     "zh_hans": "获得技能: 深渊契约",
+     "zh_hant": "賦予技能: 深淵冥約"
     }
    ]
   },
@@ -13178,6 +13215,134 @@
      "en": "Trigger Spark Skill on killing a Shocked Enemy",
      "zh_hans": "击败感电的敌人时触发电球技能",
      "zh_hant": "擊殺感電敵人時觸發電球技能"
+    }
+   ]
+  },
+  "Ervigs_Cane": {
+   "en": "Ervig's Cane",
+   "zh_hans": "厄维格之杖",
+   "zh_hant": "厄維格之杖",
+   "base": {
+    "en": "Druidic Staff",
+    "zh_hans": "德鲁伊长杖",
+    "zh_hant": "德魯伊長杖"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Crushing Earth",
+     "zh_hans": "获得技能: 撕裂大地",
+     "zh_hant": "賦予技能: 破碎大地"
+    },
+    {
+     "en": "Grants Skill: Level 4 Fungal Terrain",
+     "zh_hans": "获得技能: 等级 4 真菌地带",
+     "zh_hant": "賦予技能: 等級 4 真菌領域"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# Strength Requirement",
+     "zh_hans": "+# 力量需求",
+     "zh_hant": "+#點力量需求"
+    },
+    {
+     "en": "#% more Spell Physical Damage",
+     "zh_hans": "法术物理伤害总增 #%",
+     "zh_hant": "#%更多法術物理傷害"
+    },
+    {
+     "en": "#% increased Stun Buildup",
+     "zh_hans": "晕眩积蓄值提高 #%",
+     "zh_hant": "增加#%暈眩累積"
+    },
+    {
+     "en": "#% increased Cast Speed",
+     "zh_hans": "施法速度提高 #%",
+     "zh_hant": "增加#%施法速度"
+    },
+    {
+     "en": "#% increased Area of Effect",
+     "zh_hans": "效果区域提高 #%",
+     "zh_hant": "增加#%範圍效果"
+    },
+    {
+     "en": "Cannot be Light Stunned while Channeling",
+     "zh_hans": "吟唱时无法被轻度晕眩",
+     "zh_hant": "引導期間無法被輕微暈眩"
+    },
+    {
+     "en": "Enemies you Heavy Stun are permanently Crushed",
+     "zh_hans": "被你重度晕眩的敌人永久被碾压",
+     "zh_hant": "被你沉重暈眩的敵人會被永久壓碎"
+    },
+    {
+     "en": "Enemies you Hinder are Dazed",
+     "zh_hans": "被你缓速的敌人陷入恍惚",
+     "zh_hant": "被你阻礙的敵人會目眩"
+    }
+   ]
+  },
+  "Screamcatcher": {
+   "en": "Screamcatcher",
+   "zh_hans": "囚啸之杖",
+   "zh_hant": "捕嘯者",
+   "base": {
+    "en": "Roaring Staff",
+    "zh_hans": "咆哮长杖",
+    "zh_hant": "咆哮長杖"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Unleash",
+     "zh_hans": "获得技能: 释出",
+     "zh_hant": "賦予技能: 釋放"
+    },
+    {
+     "en": "Grants Skill: Level 12 Eternal Screams",
+     "zh_hans": "获得技能: 等级 12 无尽尖啸",
+     "zh_hant": "賦予技能: 等級 12 永恆尖嘯"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% more Spell Damage",
+     "zh_hans": "法术伤害总增 #%",
+     "zh_hant": "#%更多法術傷害"
+    },
+    {
+     "en": "+# to Intelligence",
+     "zh_hans": "+# 智慧",
+     "zh_hant": "+#點智慧"
+    },
+    {
+     "en": "+# to Level of all Physical Spell Skills",
+     "zh_hans": "所有物理法术技能等级 +#",
+     "zh_hant": "+#全部物理法術技能等級"
+    },
+    {
+     "en": "Debuffs you inflict have #% increased Slow Magnitude",
+     "zh_hans": "你造成的减益的减速强度提高 #%",
+     "zh_hant": "你施加的減益效果增加#%緩速幅度"
+    },
+    {
+     "en": "Deal no Elemental Damage",
+     "zh_hans": "无法造成元素伤害",
+     "zh_hant": "不能造成元素傷害"
+    },
+    {
+     "en": "Enemies Pinned by you are Pacified",
+     "zh_hans": "被你定身的敌人获得平静",
+     "zh_hant": "被你釘身的敵人會被平靜"
+    },
+    {
+     "en": "#% increased Pin Buildup",
+     "zh_hans": "定身积蓄值提高 #%",
+     "zh_hant": "增加#%釘身累積"
+    },
+    {
+     "en": "Trigger Eternal Screams when you Pin a target",
+     "zh_hans": "你定身目标时，触发永恒尖啸",
+     "zh_hant": "當你釘身一名目標時觸發永恆尖嘯"
     }
    ]
   },
