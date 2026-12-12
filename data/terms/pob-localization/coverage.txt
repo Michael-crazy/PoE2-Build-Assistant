@@ -4,7 +4,7 @@ gems            970      947       23          0           66
 mods           9059     2455     6589         15            9
 bases          1773     1757       16          0          315
 uniques         433      404       28          1            9
-passives       5422     5303      119          0          170
+passives       5422     5390       32          0          170
   ModItem             2550     1713      830          7
   ModJewel             377      168      209          0
   ModCorrupted         127      113       13          1
@@ -15,14 +15,14 @@ passives       5422     5303      119          0          170
   ModItemExclusive    5500      110     5390          0
 passives: PoB tree 1_0 vs https://poe2db.tw/data/passive-skill-tree/1.0/data_{us,cn,tw}.json (matched = name and every stat line)
   kind          pob_total  matched  name_matched  lines_total  lines_matched
-  ascendancy          506      429           506          659            570
-  keystone             38       35            38           94             85
-  notable            1066     1036          1066         1963           1919
+  ascendancy          506      497           506          659            644
+  keystone             38       37            38           94             88
+  notable            1066     1050          1066         1963           1939
   jewel_socket         66       66            66            1              1
-  small              3305     3296          3305         3851           3831
+  small              3305     3299          3305         3851           3839
   mastery             435      435           435            0              0
   class_start           6        6             6            0              0
-  reasons: stat_lines_differ 73, zh_line_count_differs 14, zh_numbers_differ 34
+  reasons: stat_lines_differ 8, zh_line_count_differs 7, zh_numbers_differ 17
   ascendancy names: 27/27
   class names: 10/10
   node options: 489 host nodes, 1149 slots (47 overlay-only); distinct options 166/237, names 166, lines 329/344

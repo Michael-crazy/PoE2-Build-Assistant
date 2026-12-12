@@ -128,7 +128,7 @@ class BuildTests(unittest.TestCase):
         self.assertEqual((cov["bases"]["matched"], cov["bases"]["missing_names"]), (1, ["Fishing Rod"]))
         self.assertEqual(cov["uniques"]["ambiguous"], 1)
         self.assertIn("gems", (self.out / "coverage.txt").read_text(encoding="utf-8"))
-        self.assertEqual((cov["passives"]["pob_tree_version"], cov["passives"]["matched"]), ("0_5", 7))
+        self.assertEqual((cov["passives"]["pob_tree_version"], cov["passives"]["matched"]), ("0_5", 8))
         self.assertEqual(self.read("passives")["nodes"]["4"]["zh_hans"], "感电几率")
 
 
@@ -176,13 +176,16 @@ class PassiveTreeTests(unittest.TestCase):
     def test_version_differences_stay_english(self):
         self.assertNotIn("zh_hans", self.nodes["9994"])             # renamed in PoE2DB
         self.assertEqual(self.nodes["11335"]["lines"][0]["zh_hans"], "赋予 # 天赋点数")  # "Point" vs "Points"
-        self.assertEqual(self.nodes["14226"]["lines"], [None, None])  # wrapped stat, zh moves the number
+        # wrapped stat whose zh puts the number elsewhere: the zh sentence is cut at the PoB line (R07)
+        self.assertEqual([line.get("zh_hant") for line in self.nodes["14226"]["lines"]],
+                         ["副手無裝備且你的主手裝備單手軍用武器時，得到#%", "更多技能速度"])
+        self.assertNotIn("zh_hans", self.nodes["14226"]["lines"][1])  # the zh_hans sentence ends with the number
         self.assertNotIn("52", self.nodes)
 
     def test_coverage(self):
         r = self.report
-        self.assertEqual((r["pob_total"], r["matched"], r["poe2db_only"]), (14, 7, 4))
-        self.assertEqual(r["reasons"], {"name_differs": 1, "not_in_poe2db": 5, "zh_numbers_differ": 1})
+        self.assertEqual((r["pob_total"], r["matched"], r["poe2db_only"]), (14, 8, 4))
+        self.assertEqual(r["reasons"], {"name_differs": 1, "not_in_poe2db": 5})
         self.assertEqual(self.table["ascendancies"]["Invoker"], {"zh_hans": "祈求者", "zh_hant": "祈靈者"})
 
     def test_node_options_by_name_and_line(self):
@@ -306,6 +309,49 @@ class Tree10Test(unittest.TestCase):
         self.assertEqual(new["nodes"]["7"]["lines"][0], {"key": "a", "zh_hant": "甲#", "zh_hans": "#甲", "order": {"zh_hans": [1, 0]}})
         self.assertEqual(loc.fill_simplified(new), 2)  # the new line and the renamed node
         self.assertEqual((new["nodes"]["7"]["lines"][1]["zh_hans"], new["nodes"]["8"]["zh_hans"]), ("新", "改名"))
+
+    def test_underlined_skill_name_is_plain_text(self):
+        self.assertEqual(loc._plain("賦予技能: <underline>{替死鬼}"), "賦予技能: 替死鬼")
+        self.assertEqual(loc._plain("Grants Skill: <underline>{[Scapegoat]}"), "Grants Skill: Scapegoat")
+
+    def test_unit_written_only_in_zh_stays_literal(self):
+        self.assertEqual(loc._zh_template("+3 to Stun Threshold per Strength", "每1點力量使暈眩門檻+3"), ("每1點力量使暈眩門檻#", None))
+        self.assertEqual(loc._zh_template("Gain 1 Reaper\x27s Touch per Power of slain Rare or Unique Enemies",
+                                          "擊殺的稀有或傳奇敵人每1強度獲得1死神之觸"), ("擊殺的稀有或傳奇敵人每1強度獲得#死神之觸", None))
+        self.assertEqual(loc._zh_template("Take 50% less Damage over Time if you\x27ve started taking Damage over Time in the past second",
+                                          "若在過去1秒內開始受到持續傷害，則減少50%受到的持續傷害"),
+                         ("若在過去1秒內開始受到持續傷害，則減少#%受到的持續傷害", None))
+        self.assertIsNone(loc._zh_template("Create 3 Tempests with 40% less Durability", "創造3道擁有50%更少耐久的風暴"))
+        self.assertEqual(loc.localize_line("+2 to Stun Threshold per Strength", "每1點力量使暈眩門檻#"), "每1點力量使暈眩門檻2")
+
+    def _rewrapped(self, pob_lines, en_stats, tw_stats):
+        found = {"en": {"name": "N", "stats": en_stats}, "zh_hans": {"name": "N", "stats": en_stats},
+                 "zh_hant": {"name": "名", "stats": tw_stats}}
+        entry, problems = loc._join_node("N", pob_lines, found)
+        return [line and (line.get("zh_hant"), (line.get("order") or {}).get("zh_hant")) for line in entry["lines"]], problems
+
+    def test_zh_sentence_wrapped_elsewhere_is_cut_at_pob_lines(self):
+        pob = ["Bolts fired by Crossbow Attacks have 30% chance to not", "expend Ammunition if you've Reloaded Recently"]
+        lines, problems = self._rewrapped(pob, ["\n".join(pob)], ["若你近期裝填過時，十字弓攻擊發射的弩箭有30%機率不會消耗彈藥"])
+        self.assertEqual(lines, [("若你近期裝填過時，十字弓攻擊發射的弩箭有#%", None), ("機率不會消耗彈藥", None)])
+        self.assertEqual(problems, set())
+        self.assertEqual("".join(loc.localize_line(e, z) for e, (z, _) in zip(pob, lines)),
+                         "若你近期裝填過時，十字弓攻擊發射的弩箭有30%機率不會消耗彈藥")
+
+    def test_zh_sentence_with_numbers_on_other_lines(self):
+        pob = ["10% chance for Enemies you Kill to Explode, dealing 100%", "of their maximum Life as Physical Damage",
+               "Chance is doubled against Undead and Demons"]
+        lines, _ = self._rewrapped(pob, ["\n".join(pob[:2]), pob[2]],
+                                   ["你擊殺的敵人有10%機率爆炸，造成等同於\n其最大生命100%的物理傷害", "對於不死族和惡魔，該機率加倍"])
+        self.assertEqual(lines[0][0] + lines[1][0], "你擊殺的敵人有#%機率爆炸，造成等同於其最大生命#%的物理傷害")
+        self.assertEqual(lines[0][0].count("#"), 2)
+        self.assertEqual(lines[2], ("對於不死族和惡魔，該機率加倍", None))
+
+    def test_zh_sentence_with_numbers_in_the_other_line_order_stays_english(self):
+        pob = ["25% increased Mana Cost Efficiency of Attacks if you've", "used a Mana Flask in the past 8 seconds"]
+        lines, problems = self._rewrapped(pob, ["\n".join(pob)], ["若你在過去8秒內使用過魔力藥劑，\n增加25%攻擊魔力消耗效用"])
+        self.assertEqual(lines, [None, None])
+        self.assertTrue(problems)
 
     def test_fill_simplified_per_entry(self):
         table = {"a": {"en": "Blade Vortex", "zh_hans": "Blade Vortex", "zh_hant": "刀鋒漩渦"},

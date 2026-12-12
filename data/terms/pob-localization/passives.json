@@ -6332,7 +6332,11 @@
    "en": "Navira's Fracturing",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: navira's fracturing",
+     "zh_hans": " 获得技能: 纳薇拉之裂",
+     "zh_hant": "賦予技能: 納維拉的封凍"
+    }
    ],
    "zh_hans": "纳薇拉之裂",
    "zh_hant": "納維拉的分裂"
@@ -7250,7 +7254,11 @@
    "en": "Into the Shadows",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: into the shadows",
+     "zh_hans": "賦予技能: 步入陰影",
+     "zh_hant": "賦予技能: 步入陰影"
+    }
    ],
    "zh_hans": "步入陰影",
    "zh_hant": "步入陰影"
@@ -7740,7 +7748,11 @@
    "en": "Essence of Virtue",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: virtuous barrier",
+     "zh_hans": " 获得技能: 美德壁垒",
+     "zh_hant": "賦予技能: 高尚禦盾"
+    }
    ],
    "zh_hans": "美德精华",
    "zh_hant": "結晶美德"
@@ -8666,7 +8678,11 @@
      "zh_hans": "承受擊中傷害的#%會先由離你最近的幽影生命扣除",
      "zh_hant": "承受擊中傷害的#%會先由離你最近的幽影生命扣除"
     },
-    null
+    {
+     "key": "grants skill: scapegoat",
+     "zh_hans": "賦予技能: 替死鬼",
+     "zh_hant": "賦予技能: 替死鬼"
+    }
    ],
    "zh_hans": "完美犯罪",
    "zh_hant": "完美犯罪"
@@ -8727,8 +8743,16 @@
    "en": "Infusion Chance",
    "kind": "small",
    "lines": [
-    null,
-    null
+    {
+     "key": "#% chance when collecting an elemental infusion to gain an",
+     "zh_hans": "收集元素灌注时有 #%",
+     "zh_hant": "拾取元素灌注時，有#%"
+    },
+    {
+     "key": "additional elemental infusion of the same type",
+     "zh_hans": " 的几率额外获得一个同类型的元素灌注",
+     "zh_hant": "機率獲得額外一個同類型的元素灌注"
+    }
    ],
    "zh_hans": "灌注几率",
    "zh_hant": "灌注機率"
@@ -9144,7 +9168,11 @@
    "en": "Reaper's Touch",
    "kind": "ascendancy",
    "lines": [
-    null,
+    {
+     "key": "gain # reaper's touch per power of slain rare or unique enemies",
+     "zh_hans": "擊殺的稀有或傳奇敵人每1強度獲得#死神之觸",
+     "zh_hant": "擊殺的稀有或傳奇敵人每1強度獲得#死神之觸"
+    },
     {
      "key": "#% more damage against rare and unique enemies",
      "zh_hans": "對稀有和傳奇敵人造成#%更多傷害",
@@ -9241,7 +9269,11 @@
    "en": "Faith is a Choice",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: meditate",
+     "zh_hans": " 获得技能: 凝神思",
+     "zh_hant": "賦予技能: 冥想"
+    }
    ],
    "zh_hans": "选择信念",
    "zh_hant": "信仰即為抉擇"
@@ -9255,7 +9287,11 @@
      "zh_hans": "法术暴击时触发元素风暴",
      "zh_hant": "法術暴擊時觸發元素風暴"
     },
-    null
+    {
+     "key": "grants skill: elemental storm",
+     "zh_hans": " 获得技能: 元素风暴",
+     "zh_hant": "賦予技能: 元素風暴"
+    }
    ],
    "zh_hans": "风暴呼唤者",
    "zh_hant": "暴風召喚者"
@@ -9548,7 +9584,11 @@
    "en": "Vassal of K'Tash",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: demon magus",
+     "zh_hans": "賦予技能: 惡魔瑪格思",
+     "zh_hant": "賦予技能: 惡魔瑪格思"
+    }
    ],
    "zh_hans": "克塔什的臣僕",
    "zh_hant": "克塔什的臣僕"
@@ -9559,12 +9599,12 @@
    "lines": [
     {
      "key": "#% chance that if you would gain power charges, you instead gain up to",
-     "zh_hans": "若你會獲得暴擊球，有#%的機率改為獲得",
+     "zh_hans": "当你可能获得暴击球时，有 #%",
      "zh_hant": "若你會獲得暴擊球，有#%的機率改為獲得"
     },
     {
      "key": "your maximum number of power charges",
-     "zh_hans": "最大數量的暴擊球",
+     "zh_hans": " 的几率直接获得达到数量上限的暴击球",
      "zh_hant": "最大數量的暴擊球"
     }
    ],
@@ -9619,7 +9659,11 @@
    "en": "Barya of Kelari",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: kelari, the tainted sands",
+     "zh_hans": " 获得技能: 凯拉里，污秽沙暴",
+     "zh_hant": "賦予技能: 黯染飛砂．克拉里"
+    }
    ],
    "zh_hans": "凯拉里之巴雅",
    "zh_hant": "克拉里的巨靈之幣"
@@ -10822,7 +10866,11 @@
    "en": "Ruzhan's Fury",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: ruzhan's fury",
+     "zh_hans": " 获得技能: 鲁詹之怒火",
+     "zh_hant": "賦予技能: 魯兹安的怒火"
+    }
    ],
    "zh_hans": "鲁詹之怒火",
    "zh_hant": "魯兹安的狂怒"
@@ -11514,7 +11562,11 @@
    "en": "Prospero's Due",
    "kind": "notable",
    "lines": [
-    null,
+    {
+     "key": "when you create a shade consume all your power charges to create an additional shade per power charge consumed",
+     "zh_hans": "當你創造一道幽影時，消耗你所有的暴擊球，並根據每1消耗的暴擊球創造一道額外幽影",
+     "zh_hant": "當你創造一道幽影時，消耗你所有的暴擊球，並根據每1消耗的暴擊球創造一道額外幽影"
+    },
     {
      "key": "#% chance to gain a power charge when your shades die",
      "zh_hans": "當你的幽影死亡時，有#%機率獲得一顆暴擊球",
@@ -14912,7 +14964,11 @@
    "en": "Hollow Resonance Technique",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: hollow resonance",
+     "zh_hans": " 获得技能: 虚空和鸣",
+     "zh_hant": "賦予技能: 空無共鳴"
+    }
    ],
    "zh_hans": "鸣虚式",
    "zh_hant": "空無共鳴之技"
@@ -14995,7 +15051,11 @@
    "en": "Hollow Form Technique",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: hollow form",
+     "zh_hans": " 获得技能: 虚空魅影",
+     "zh_hant": "賦予技能: 空無型態"
+    }
    ],
    "zh_hans": "形虚式",
    "zh_hant": "空無型態之技"
@@ -15515,7 +15575,11 @@
    "en": "Loyal Hellhound",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: summon infernal hound",
+     "zh_hans": " 获得技能: 召唤炽焰猎犬",
+     "zh_hant": "賦予技能: 召喚獄炎獵犬"
+    }
    ],
    "zh_hans": "忠诚的炽焰猎犬",
    "zh_hant": "忠誠獄犬"
@@ -17004,7 +17068,11 @@
    "en": "Order of the Keepers",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: keeper of the flame",
+     "zh_hans": "賦予技能: 黯焰看守者",
+     "zh_hant": "賦予技能: 黯焰看守者"
+    }
    ],
    "zh_hans": "看守者教團",
    "zh_hant": "看守者教團"
@@ -17874,7 +17942,11 @@
    "en": "Hollow Focus Technique",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: hollow focus",
+     "zh_hans": " 获得技能: 虚空钟灵",
+     "zh_hant": "賦予技能: 空無專注"
+    }
    ],
    "zh_hans": "凝虚式",
    "zh_hant": "空無專注之技"
@@ -18007,7 +18079,11 @@
    "en": "First Blood",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: bloodstalker",
+     "zh_hans": "賦予技能: 嗜血潛獵",
+     "zh_hant": "賦予技能: 嗜血潛獵"
+    }
    ],
    "zh_hans": "第一滴血",
    "zh_hant": "第一滴血"
@@ -18332,7 +18408,11 @@
    "en": "Unleash Hell!",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: supporting fire",
+     "zh_hans": " 获得技能: 支援火力",
+     "zh_hant": "賦予技能: 支援火力"
+    }
    ],
    "zh_hans": "倾泻火力！",
    "zh_hant": "火力全開！"
@@ -18603,7 +18683,11 @@
    "en": "Marked for Death",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: assassin's mark",
+     "zh_hans": "賦予技能: 刺客印記",
+     "zh_hant": "賦予技能: 刺客印記"
+    }
    ],
    "zh_hans": "銘記死亡",
    "zh_hant": "銘記死亡"
@@ -19794,9 +19878,21 @@
    "en": "Explosive Impact",
    "kind": "notable",
    "lines": [
-    null,
-    null,
-    null
+    {
+     "key": "#% increased area of effect",
+     "zh_hans": "效果区域提高 #%",
+     "zh_hant": "增加#%範圍效果"
+    },
+    {
+     "key": "burning enemies you kill have a #% chance to explode, dealing a",
+     "zh_hans": "被你击败的燃烧敌人有 #% 的几率爆炸，",
+     "zh_hant": "你擊殺的燃燒敵人有#%機率爆炸，"
+    },
+    {
+     "key": "tenth of their maximum life as fire damage",
+     "zh_hans": "造成其生命上限十分之一的火焰伤害",
+     "zh_hant": "造成等同於其最大生命十分之一的火焰傷害"
+    }
    ],
    "zh_hans": "暴烈冲击",
    "zh_hant": "暴烈衝擊"
@@ -21343,7 +21439,11 @@
    "en": "Heat of the Forge",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: fire spell on hit",
+     "zh_hans": " 获得技能: 击中时火焰法术",
+     "zh_hant": "賦予技能: 擊中時火焰法術"
+    }
    ],
    "zh_hans": "锻炉的热浪",
    "zh_hant": "熔爐熱力"
@@ -22108,7 +22208,11 @@
    "en": "Kelari's Deception",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: kelari's deception",
+     "zh_hans": " 获得技能: 凯拉里之诡计",
+     "zh_hant": "賦予技能: 克拉里的欺瞞"
+    }
    ],
    "zh_hans": "凯拉里之诡计",
    "zh_hant": "克拉里的欺瞞"
@@ -23977,8 +24081,16 @@
    "en": "Infusing Power",
    "kind": "notable",
    "lines": [
-    null,
-    null
+    {
+     "key": "#% chance when collecting an elemental infusion to gain an",
+     "zh_hans": "收集元素灌注时有 #%",
+     "zh_hant": "拾取元素灌注時，有#%"
+    },
+    {
+     "key": "additional elemental infusion of the same type",
+     "zh_hans": " 的几率额外获得一个同类型的元素灌注",
+     "zh_hant": "機率獲得額外一個同類型的元素灌注"
+    }
    ],
    "zh_hans": "灌注之力",
    "zh_hant": "灌注力量"
@@ -24572,7 +24684,11 @@
    "en": "Demonic Possession",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: demon form",
+     "zh_hans": " 获得技能: 走火入魔",
+     "zh_hant": "賦予技能: 惡魔變身"
+    }
    ],
    "zh_hans": "修罗入魔",
    "zh_hant": "惡魔附身"
@@ -24722,7 +24838,11 @@
      "zh_hans": "攻击伤害提高 #%",
      "zh_hant": "增加#%攻擊傷害"
     },
-    null
+    {
+     "key": "skills deal #% increased damage per combo consumed, up to #%",
+     "zh_hans": "技能每消耗一个连击，伤害提高 #%，最多 #%",
+     "zh_hant": "每消耗1個連擊，增加#%技能造成的傷害，最高#%"
+    }
    ],
    "zh_hans": "冲击脉轮",
    "zh_hant": "衝擊脈輪"
@@ -25076,7 +25196,11 @@
    "en": "Kelari's Judgement",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: kelari's judgement",
+     "zh_hans": "賦予技能: 克拉里的審判",
+     "zh_hant": "賦予技能: 克拉里的審判"
+    }
    ],
    "zh_hans": "克拉里的審判",
    "zh_hant": "克拉里的審判"
@@ -25108,7 +25232,11 @@
    "en": "Ruzhan's Reckoning",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: ruzhan's reckoning",
+     "zh_hans": " 获得技能: 鲁詹之清算",
+     "zh_hant": "賦予技能: 魯兹安的清算"
+    }
    ],
    "zh_hans": "鲁詹之清算",
    "zh_hant": "魯兹安的清算"
@@ -25896,7 +26024,11 @@
    "en": "Blood Barbs",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: exsanguinate",
+     "zh_hans": "賦予技能: 抽血",
+     "zh_hant": "賦予技能: 抽血"
+    }
    ],
    "zh_hans": "赤红刀锋",
    "zh_hant": "鮮血荊棘"
@@ -26434,7 +26566,11 @@
    "en": "Footprints in the Sand",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: temporal rift",
+     "zh_hans": " 获得技能: 时空裂隙",
+     "zh_hant": "賦予技能: 時空裂隙"
+    }
    ],
    "zh_hans": "涉沙留痕",
    "zh_hant": "沙中足跡"
@@ -27917,7 +28053,11 @@
    "en": "Physical Damage and Ailment Chance",
    "kind": "small",
    "lines": [
-    null
+    {
+     "key": "projectiles deal #% increased damage with hits for each time they have pierced",
+     "zh_hans": "投射物每穿透1次，增加#%造成的擊中傷害",
+     "zh_hant": "投射物每穿透1次，增加#%造成的擊中傷害"
+    }
    ],
    "zh_hans": "物理伤害和异常状态几率",
    "zh_hant": "物理傷害和異常狀態機率"
@@ -28475,7 +28615,11 @@
    "en": "Invigorating Hate",
    "kind": "notable",
    "lines": [
-    null
+    {
+     "key": "consume all rage when shapeshifting to human form to recover #% of maximum life per rage consumed",
+     "zh_hans": "變形回人類型態時會消耗所有盛怒並根據每1消耗的盛怒恢復#%最大生命",
+     "zh_hant": "變形回人類型態時會消耗所有盛怒並根據每1消耗的盛怒恢復#%最大生命"
+    }
    ],
    "zh_hans": "激生恨意",
    "zh_hant": "激發仇恨"
@@ -28994,7 +29138,11 @@
    "en": "Bringer of the Apocalypse",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: apocalypse",
+     "zh_hans": " 获得技能: 天灾",
+     "zh_hant": "賦予技能: 壞滅災變"
+    }
    ],
    "zh_hans": "天启使者",
    "zh_hant": "災厄信使"
@@ -29401,8 +29549,16 @@
    "en": "From the Ashes",
    "kind": "ascendancy",
    "lines": [
-    null,
-    null
+    {
+     "key": "ignites you inflict spread to other enemies that",
+     "zh_hans": "你施加的點燃會擴散至在 ",
+     "zh_hant": "你施加的點燃會擴散至在 "
+    },
+    {
+     "key": "stay within # metres for # seconds",
+     "zh_hans": "# 公尺內停留 # 秒的其他敵人",
+     "zh_hant": "# 公尺內停留 # 秒的其他敵人"
+    }
    ],
    "zh_hans": "灰燼重生",
    "zh_hant": "灰燼重生"
@@ -29642,7 +29798,11 @@
    "en": "Soul Collector",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "gain # killstreak per power of slain enemies",
+     "zh_hans": "每1擊殺敵人的強度都會獲得#連殺",
+     "zh_hant": "每1擊殺敵人的強度都會獲得#連殺"
+    }
    ],
    "zh_hans": "魂魄蒐集者",
    "zh_hant": "魂魄蒐集者"
@@ -30218,7 +30378,7 @@
     },
     {
      "key": "warcries debilitate enemies",
-     "zh_hans": "戰吼會虛弱敵人",
+     "zh_hans": "战吼使敌人疲惫1秒",
      "zh_hant": "戰吼會虛弱敵人"
     },
     {
@@ -30328,8 +30488,16 @@
    "en": "Surging Beast",
    "kind": "notable",
    "lines": [
-    null,
-    null
+    {
+     "key": "gain arcane surge when you shapeshift to human form after",
+     "zh_hans": "变形至少 ",
+     "zh_hant": "若你至少變形了"
+    },
+    {
+     "key": "being shapeshifted for at least # seconds",
+     "zh_hans": "# 秒后变形成人类形态时，获得秘术增强",
+     "zh_hant": "#秒，在變形回人類型態時獲得秘能波動"
+    }
    ],
    "zh_hans": "奔涌兽灵",
    "zh_hant": "洶湧野獸"
@@ -30769,7 +30937,11 @@
    "en": "As the Whispers Demand",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: ritual sacrifice",
+     "zh_hans": " 获得技能: 秘法奉献",
+     "zh_hant": "賦予技能: 儀式獻祭"
+    }
    ],
    "zh_hans": "如低语所愿",
    "zh_hant": "正如低語所求"
@@ -31678,8 +31850,16 @@
    "en": "Infusion Chance",
    "kind": "small",
    "lines": [
-    null,
-    null
+    {
+     "key": "#% chance when collecting an elemental infusion to gain an",
+     "zh_hans": "收集元素灌注时有 #%",
+     "zh_hant": "拾取元素灌注時，有#%"
+    },
+    {
+     "key": "additional elemental infusion of the same type",
+     "zh_hans": " 的几率额外获得一个同类型的元素灌注",
+     "zh_hant": "機率獲得額外一個同類型的元素灌注"
+    }
    ],
    "zh_hans": "灌注几率",
    "zh_hant": "灌注機率"
@@ -31827,7 +32007,11 @@
    "en": "Grasp of the Void",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: void illusion",
+     "zh_hans": " 获得技能: 虚空幻影",
+     "zh_hant": "賦予技能: 虛空幻象"
+    }
    ],
    "zh_hans": "虚空之握",
    "zh_hant": "虛空之握"
@@ -34136,7 +34320,11 @@
    "en": "Barya of Navira",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: navira, the last mirage",
+     "zh_hans": " 获得技能: 纳薇拉，终末幻影",
+     "zh_hant": "賦予技能: 最終幻象．納維拉"
+    }
    ],
    "zh_hans": "纳薇拉之巴雅",
    "zh_hant": "納維拉的巨靈之幣"
@@ -36418,7 +36606,11 @@
    "en": "Barya of Ruzhan",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: ruzhan, the blazing sword",
+     "zh_hans": " 获得技能: 鲁詹，炽焰之剑",
+     "zh_hant": "賦予技能: 赤炎利劍．魯兹安"
+    }
    ],
    "zh_hans": "鲁詹之巴雅",
    "zh_hant": "魯兹安的巨靈之幣"
@@ -36824,7 +37016,11 @@
      "zh_hans": "獲得等同於傷害#%的額外火焰傷害",
      "zh_hant": "獲得等同於傷害#%的額外火焰傷害"
     },
-    null
+    {
+     "key": "grants skill: pyromantic pact",
+     "zh_hans": "賦予技能: 火占誓約",
+     "zh_hant": "賦予技能: 火占誓約"
+    }
    ],
    "zh_hans": "火占誓約",
    "zh_hant": "火占誓約"
@@ -37001,8 +37197,16 @@
    "en": "Heartstopper",
    "kind": "keystone",
    "lines": [
-    null,
-    null
+    {
+     "key": "take #% less damage over time if you've started taking damage over time in the past second",
+     "zh_hans": "若过去一秒内开始受到持续伤害，受到的持续伤害总降 #%",
+     "zh_hant": "若在過去1秒內開始受到持續傷害，則減少#%受到的持續傷害"
+    },
+    {
+     "key": "take #% more damage over time if you haven't started taking damage over time in the past second",
+     "zh_hans": "若过去一秒内未开始受到持续伤害，受到的持续伤害总增 #%",
+     "zh_hant": "若過去1秒內沒有開始受到持續傷害，則增加#%受到的持續傷害"
+    }
    ],
    "zh_hans": "凝心者",
    "zh_hant": "心靈永止"
@@ -37149,7 +37353,11 @@
    "en": "Archon of Chayula",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: archon of chayula",
+     "zh_hans": " 获得技能: 夏乌拉执政官",
+     "zh_hant": "賦予技能: 夏烏拉統治者"
+    }
    ],
    "zh_hans": "夏乌拉执政官",
    "zh_hant": "夏烏拉統治者"
@@ -37430,7 +37638,11 @@
    "en": "Herald of the Dreamer",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: herald of chayula",
+     "zh_hans": "賦予技能: 夏烏拉之捷",
+     "zh_hant": "賦予技能: 夏烏拉之捷"
+    }
    ],
    "zh_hans": "幻夢者之捷",
    "zh_hant": "幻夢者之捷"
@@ -39110,7 +39322,11 @@
    "en": "Unbound Encore",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: time snap",
+     "zh_hans": " 获得技能: 时间捕捉",
+     "zh_hant": "賦予技能: 時間短縮"
+    }
    ],
    "zh_hans": "不羁再现",
    "zh_hant": "無縛安可"
@@ -39201,7 +39417,11 @@
    "en": "Kelari's Malediction",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: kelari's malediction",
+     "zh_hans": " 获得技能: 凯拉里之诅咒",
+     "zh_hant": "賦予技能: 克拉里的惡言"
+    }
    ],
    "zh_hans": "凯拉里之诅咒",
    "zh_hant": "克拉里的惡咒"
@@ -40589,7 +40809,11 @@
      "zh_hans": "对受到血沸影响的敌人造成的伤害总增 #%",
      "zh_hant": "對被鮮血沸騰影響的敵人造成#%更多傷害"
     },
-    null
+    {
+     "key": "grants skill: blood boil",
+     "zh_hans": " 获得技能: 血沸",
+     "zh_hant": "賦予技能: 鮮血沸騰"
+    }
    ],
    "zh_hans": "被腐化的命能",
    "zh_hant": "腐化生命力"
@@ -41636,7 +41860,11 @@
    "en": "Fateful Vision",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: align fate",
+     "zh_hans": " 获得技能: 命运同调",
+     "zh_hant": "賦予技能: 命運同調"
+    }
    ],
    "zh_hans": "命定视界",
    "zh_hant": "命見視野"
@@ -41645,7 +41873,11 @@
    "en": "Mana Flask Recovery and Damage from Mana",
    "kind": "small",
    "lines": [
-    null,
+    {
+     "key": "#% increased mana recovery from flasks",
+     "zh_hans": "增加#%藥劑的魔力恢復",
+     "zh_hant": "增加#%藥劑的魔力恢復"
+    },
     null,
     null
    ],
@@ -42272,7 +42504,11 @@
      "zh_hant": "你秘密進入了帝王的迷宮，將其中的防禦工事佔為己用："
     },
     null,
-    null
+    {
+     "key": "grants skill: dart traps",
+     "zh_hans": "賦予技能: 飛鏢陷阱",
+     "zh_hant": "賦予技能: 飛鏢陷阱"
+    }
    ],
    "zh_hans": "目標：帝王試煉迷宮",
    "zh_hant": "目標：帝王試煉迷宮"
@@ -42680,7 +42916,11 @@
    "en": "Mana Flask Recovery and Damage from Mana",
    "kind": "small",
    "lines": [
-    null,
+    {
+     "key": "#% increased mana recovery from flasks",
+     "zh_hans": "增加#%藥劑的魔力恢復",
+     "zh_hant": "增加#%藥劑的魔力恢復"
+    },
     null,
     null
    ],
@@ -42772,7 +43012,11 @@
      "zh_hans": "护甲和闪避值总降 #%",
      "zh_hant": "#%更少護甲值和閃避值"
     },
-    null
+    {
+     "key": "grants skill: sorcery ward",
+     "zh_hans": " 获得技能: 元素结界",
+     "zh_hant": "賦予技能: 巫術護盾"
+    }
    ],
    "zh_hans": "痴狂仪式",
    "zh_hant": "執著祭儀"
@@ -43067,7 +43311,11 @@
    "en": "Devotion to the King",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: queen's procession",
+     "zh_hans": " 获得技能: 女王冲锋",
+     "zh_hant": "賦予技能: 女王進軍"
+    }
    ],
    "zh_hans": "献身于王",
    "zh_hant": "誓忠於王"
@@ -43445,12 +43693,12 @@
    "lines": [
     {
      "key": "#% chance that if you would gain power charges, you instead gain up to",
-     "zh_hans": "若你會獲得暴擊球，有#%的機率改為獲得",
+     "zh_hans": "当你可能获得暴击球时，有 #%",
      "zh_hant": "若你會獲得暴擊球，有#%的機率改為獲得"
     },
     {
      "key": "your maximum number of power charges",
-     "zh_hans": "最大數量的暴擊球",
+     "zh_hans": " 的几率直接获得达到数量上限的暴击球",
      "zh_hant": "最大數量的暴擊球"
     }
    ],
@@ -43627,7 +43875,11 @@
      "zh_hans": "每消耗#榮耀，即獲得#勇氣",
      "zh_hant": "每消耗#榮耀，即獲得#勇氣"
     },
-    null
+    {
+     "key": "grants skill: honourbound blade",
+     "zh_hans": "賦予技能: 榮耀之劍",
+     "zh_hant": "賦予技能: 榮耀之劍"
+    }
    ],
    "zh_hans": "榮譽附體",
    "zh_hant": "榮譽附體"
@@ -43801,7 +44053,11 @@
      "zh_hans": "当你召唤图腾时触发先祖之灵",
      "zh_hant": "當你召喚一個圖騰時，觸發先祖之靈"
     },
-    null
+    {
+     "key": "grants skill: ancestral spirits",
+     "zh_hans": " 获得技能: 先祖之灵",
+     "zh_hant": "賦予技能: 先祖之魂"
+    }
    ],
    "zh_hans": "呼求回应",
    "zh_hant": "先祖之引"
@@ -45772,7 +46028,11 @@
      "zh_hans": "你和你黯焰看守者的近戰擊中會賦予另一方黯焰訓練",
      "zh_hant": "你和你黯焰看守者的近戰擊中會賦予另一方黯焰訓練"
     },
-    null
+    {
+     "key": "grants skill: dreamer's path",
+     "zh_hans": "賦予技能: 幻夢者之徑",
+     "zh_hant": "賦予技能: 幻夢者之徑"
+    }
    ],
    "zh_hans": "共享教誨",
    "zh_hant": "共享教誨"
@@ -46134,7 +46394,11 @@
      "zh_hans": "攻击时，消耗所有的活性鬼灵以触发雄鹿践踏",
      "zh_hant": "攻擊時消耗所有靈現靈火以觸發靈現奔竄"
     },
-    null
+    {
+     "key": "grants skill: vivid stampede",
+     "zh_hans": " 获得技能: 雄鹿践踏",
+     "zh_hant": "賦予技能: 靈現奔竄"
+    }
    ],
    "zh_hans": "雄鹿践踏",
    "zh_hant": "靈現奔竄"
@@ -46824,7 +47088,11 @@
    "en": "Converging Paths",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: moment of vulnerability",
+     "zh_hans": " 获得技能: 脆弱瞬间",
+     "zh_hant": "賦予技能: 可趁之刻"
+    }
    ],
    "zh_hans": "万径归流",
    "zh_hant": "交錯道途"
@@ -46941,7 +47209,11 @@
    "en": "Inevitability",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: inevitable agony",
+     "zh_hans": " 获得技能: 命定苦痛",
+     "zh_hant": "賦予技能: 命定苦痛"
+    }
    ],
    "zh_hans": "无可违逆",
    "zh_hant": "不可避免"
@@ -47771,7 +48043,11 @@
      "zh_hans": "晕眩回复提高 #%",
      "zh_hant": "增加#%暈眩恢復"
     },
-    null,
+    {
+     "key": "# to stun threshold per dexterity",
+     "zh_hans": "每点敏捷使晕眩阈值 #",
+     "zh_hant": "每1敏捷使暈眩門檻#"
+    },
     {
      "key": "regenerate #% of maximum life over # second when stunned",
      "order": {
@@ -48659,7 +48935,11 @@
    "en": "Navira's Well",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: navira's well",
+     "zh_hans": " 获得技能: 纳薇拉之井",
+     "zh_hant": "賦予技能: 納維拉的水井"
+    }
    ],
    "zh_hans": "纳薇拉之井",
    "zh_hant": "納維拉之井"
@@ -48783,12 +49063,12 @@
    "lines": [
     {
      "key": "#% chance that if you would gain power charges, you instead gain up to",
-     "zh_hans": "若你會獲得暴擊球，有#%的機率改為獲得",
+     "zh_hans": "当你可能获得暴击球时，有 #%",
      "zh_hant": "若你會獲得暴擊球，有#%的機率改為獲得"
     },
     {
      "key": "your maximum number of power charges",
-     "zh_hans": "最大數量的暴擊球",
+     "zh_hans": " 的几率直接获得达到数量上限的暴击球",
      "zh_hant": "最大數量的暴擊球"
     }
    ],
@@ -51842,7 +52122,11 @@
    "en": "Navira's Oasis",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: navira's oasis",
+     "zh_hans": " 获得技能: 纳薇拉之绿洲",
+     "zh_hant": "賦予技能: 納維拉的綠洲"
+    }
    ],
    "zh_hans": "纳薇拉之绿洲",
    "zh_hant": "納維拉綠洲"
@@ -52065,7 +52349,11 @@
    "en": "Straight Shot",
    "kind": "notable",
    "lines": [
-    null
+    {
+     "key": "projectiles deal #% increased damage with hits for each time they have pierced",
+     "zh_hans": "投射物每穿透1次，增加#%造成的擊中傷害",
+     "zh_hant": "投射物每穿透1次，增加#%造成的擊中傷害"
+    }
    ],
    "zh_hans": "直線射擊",
    "zh_hant": "直線射擊"
@@ -52420,7 +52708,11 @@
      "zh_hans": "翻滾時會消耗一片貓頭鷹羽毛以觸發原始賞金",
      "zh_hant": "翻滾時會消耗一片貓頭鷹羽毛以觸發原始賞金"
     },
-    null
+    {
+     "key": "grants skill: primal bounty",
+     "zh_hans": " 获得技能: 枭羽馈赠",
+     "zh_hant": "賦予技能: 原始賞金"
+    }
    ],
    "zh_hans": "枭羽馈赠",
    "zh_hant": "原始賞金"
@@ -53743,7 +54035,11 @@
    "en": "Living Weapon",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: manifest weapon",
+     "zh_hans": " 获得技能: 显化武器",
+     "zh_hant": "賦予技能: 幻化武器"
+    }
    ],
    "zh_hans": "活体武器",
    "zh_hant": "活體武器"
@@ -55157,7 +55453,11 @@
    "en": "Hefty Unit",
    "kind": "notable",
    "lines": [
-    null
+    {
+     "key": "# to stun threshold per strength",
+     "zh_hans": "每点力量使晕眩阈值 #",
+     "zh_hant": "每1點力量使暈眩門檻#"
+    }
    ],
    "zh_hans": "魁梧壮士",
    "zh_hant": "重型單位"
@@ -56883,7 +57183,11 @@
    "en": "Scarred Faith",
    "kind": "keystone",
    "lines": [
-    null,
+    {
+     "key": "#% of physical damage prevented recouped as energy shield per monster power",
+     "zh_hans": "每1敵人強度使#%減免的物理傷害補償為能量護盾",
+     "zh_hant": "每1敵人強度使#%減免的物理傷害補償為能量護盾"
+    },
     {
      "key": "energy shield does not recharge",
      "zh_hans": "能量护盾不会充能",
@@ -57520,7 +57824,11 @@
    "en": "Waking Dream",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: into the breach",
+     "zh_hans": " 获得技能: 投身裂隙",
+     "zh_hant": "賦予技能: 遁入裂痕"
+    }
    ],
    "zh_hans": "清醒沉梦",
    "zh_hant": "夢醒"
@@ -60015,7 +60323,11 @@
    "en": "Esteemed Mentor",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: summon squire",
+     "zh_hans": "賦予技能: 召喚侍從",
+     "zh_hant": "賦予技能: 召喚侍從"
+    }
    ],
    "zh_hans": "尊崇導師",
    "zh_hant": "尊崇導師"
@@ -60458,8 +60770,16 @@
      "zh_hans": "當你召喚一根圖騰時獲得#盛怒",
      "zh_hant": "當你召喚一根圖騰時獲得#盛怒"
     },
-    null,
-    null
+    {
+     "key": "every rage also grants #% increased totem damage",
+     "zh_hans": "每1盛怒會同時賦予增加#%圖騰傷害",
+     "zh_hant": "每1盛怒會同時賦予增加#%圖騰傷害"
+    },
+    {
+     "key": "every rage also grants #% increased totem stun buildup",
+     "zh_hans": "每1盛怒同時會賦予增加#%圖騰暈眩累積",
+     "zh_hant": "每1盛怒同時會賦予增加#%圖騰暈眩累積"
+    }
    ],
    "zh_hans": "圖克哈瑪之怒",
    "zh_hant": "圖克哈瑪之怒"
@@ -60689,7 +61009,11 @@
      "zh_hans": "近战暴击时触发元素表现",
      "zh_hant": "近戰暴擊觸發元素顯現"
     },
-    null
+    {
+     "key": "grants skill: elemental expression",
+     "zh_hans": " 获得技能: 元素表现",
+     "zh_hant": "賦予技能: 元素表現"
+    }
    ],
    "zh_hans": "风卷残云",
    "zh_hant": "……並驅散於長風之中"
@@ -61011,7 +61335,11 @@
      "zh_hans": "未保留的生命已滿時，生命偷取效果不會被移除",
      "zh_hant": "未保留的生命已滿時，生命偷取效果不會被移除"
     },
-    null
+    {
+     "key": "grants skill: blood reservoir",
+     "zh_hans": "賦予技能: 蓄血儲備",
+     "zh_hant": "賦予技能: 蓄血儲備"
+    }
    ],
    "zh_hans": "血紅之潮",
    "zh_hant": "血紅之潮"
@@ -61059,7 +61387,11 @@
    "en": "Mystical Rage",
    "kind": "notable",
    "lines": [
-    null
+    {
+     "key": "every rage also grants #% increased spell damage",
+     "zh_hans": "每一点怒火还会使法术伤害提高 #%",
+     "zh_hant": "每1盛怒同時增加#%法術傷害"
+    }
    ],
    "zh_hans": "神秘狂怒",
    "zh_hant": "神秘盛怒"
@@ -62726,7 +63058,11 @@
    "en": "The Great Boar",
    "kind": "notable",
    "lines": [
-    null,
+    {
+     "key": "# to stun threshold per dexterity",
+     "zh_hans": "每点敏捷使晕眩阈值 #",
+     "zh_hant": "每1敏捷使暈眩門檻#"
+    },
     {
      "key": "# life per # dexterity",
      "order": {
@@ -63044,12 +63380,12 @@
    "lines": [
     {
      "key": "#% chance that if you would gain power charges, you instead gain up to",
-     "zh_hans": "若你會獲得暴擊球，有#%的機率改為獲得",
+     "zh_hans": "当你可能获得暴击球时，有 #%",
      "zh_hant": "若你會獲得暴擊球，有#%的機率改為獲得"
     },
     {
      "key": "your maximum number of power charges",
-     "zh_hans": "最大數量的暴擊球",
+     "zh_hans": " 的几率直接获得达到数量上限的暴击球",
      "zh_hant": "最大數量的暴擊球"
     }
    ],
@@ -66459,8 +66795,16 @@
    "en": "Sacred Rituals",
    "kind": "ascendancy",
    "lines": [
-    null,
-    null
+    {
+     "key": "#% of your current energy shield is added to your armour for",
+     "zh_hans": "你当前能量护盾的 #% 会计入你的护甲，用于",
+     "zh_hant": "當你判定來自護甲的物理傷害減免時將你當前能量護盾的#%"
+    },
+    {
+     "key": "determining your physical damage reduction from armour",
+     "zh_hans": "计算护甲提供的物理伤害减免",
+     "zh_hant": "加入護甲值進行計算"
+    }
    ],
    "zh_hans": "神圣仪式",
    "zh_hant": "神聖儀式"
@@ -68269,7 +68613,11 @@
    "en": "Mirage Deadeye",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: mirage deadeye",
+     "zh_hans": " 获得技能: 蜃影神射",
+     "zh_hant": "賦予技能: 幻影銳眼"
+    }
    ],
    "zh_hans": "蜃影神射",
    "zh_hant": "幻影銳眼"
@@ -68851,7 +69199,11 @@
    "en": "Ultimate Command",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: time freeze",
+     "zh_hans": " 获得技能: 时间冻结",
+     "zh_hant": "賦予技能: 時間凍結"
+    }
    ],
    "zh_hans": "极限掌控",
    "zh_hant": "終極指令"
@@ -69093,7 +69445,7 @@
    "lines": [
     {
      "key": "sacrificing energy shield does not interrupt recharge",
-     "zh_hans": "獻祭能量護盾不會中斷充能",
+     "zh_hans": "献祭能量护盾不会打断充能",
      "zh_hant": "獻祭能量護盾不會中斷充能"
     },
     {
@@ -70256,7 +70608,11 @@
    "en": "Called Shots",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: called shots",
+     "zh_hans": " 获得技能: 言出箭随",
+     "zh_hant": "賦予技能: 預告射擊"
+    }
    ],
    "zh_hans": "言出箭随",
    "zh_hant": "預告射擊"
@@ -70766,7 +71122,11 @@
    "en": "Against the Anvil",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: temper weapon",
+     "zh_hans": " 获得技能: 淬炼武器",
+     "zh_hant": "賦予技能: 鍛鍊武器"
+    }
    ],
    "zh_hans": "迎砧击打",
    "zh_hant": "千錘百鍊"
@@ -71769,7 +72129,11 @@
      "zh_hans": "每秒获得一层青玉护身",
      "zh_hant": "每秒獲得一層翠玉"
     },
-    null
+    {
+     "key": "grants skill: encase in jade",
+     "zh_hans": " 获得技能: 青玉囚笼",
+     "zh_hant": "賦予技能: 包覆於翠玉中"
+    }
    ],
    "zh_hans": "青玉传承",
    "zh_hant": "玉石之護"
@@ -73772,7 +74136,11 @@
    "en": "Wild Protector",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: wild protector",
+     "zh_hans": " 获得技能: 野性守护",
+     "zh_hant": "賦予技能: 荒野守護"
+    }
    ],
    "zh_hans": "野性守护",
    "zh_hant": "荒野守護"
@@ -75227,7 +75595,11 @@
    "en": "...and I Shall Rage",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: unbound avatar",
+     "zh_hans": " 获得技能: 不羁化身",
+     "zh_hant": "賦予技能: 無縛化身"
+    }
    ],
    "zh_hans": "我即怒火",
    "zh_hant": "……而我將怒號"
@@ -75917,7 +76289,11 @@
    "en": "Ruzhan's Gambit",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: ruzhan's gambit",
+     "zh_hans": "賦予技能: 魯兹安的豪賭",
+     "zh_hant": "賦予技能: 魯兹安的豪賭"
+    }
    ],
    "zh_hans": "魯兹安的詭計",
    "zh_hant": "魯兹安的詭計"
@@ -77183,7 +77559,11 @@
    "en": "Dominion of Blood",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: dominate",
+     "zh_hans": "賦予技能: 支配",
+     "zh_hant": "賦予技能: 支配"
+    }
    ],
    "zh_hans": "鮮血統御",
    "zh_hant": "鮮血統御"
@@ -77359,7 +77739,11 @@
    "en": "Mana Flask Recovery and Damage from Mana",
    "kind": "small",
    "lines": [
-    null,
+    {
+     "key": "#% increased mana recovery from flasks",
+     "zh_hans": "增加#%藥劑的魔力恢復",
+     "zh_hant": "增加#%藥劑的魔力恢復"
+    },
     null,
     null
    ],
@@ -77764,7 +78148,11 @@
    "en": "Glorious Entrance",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "grants skill: liberator's chariot",
+     "zh_hans": "賦予技能: 解放者戰車",
+     "zh_hant": "賦予技能: 解放者戰車"
+    }
    ],
    "zh_hans": "榮耀登場",
    "zh_hant": "榮耀登場"
@@ -77817,8 +78205,16 @@
    "en": "Reusable Ammunition",
    "kind": "notable",
    "lines": [
-    null,
-    null
+    {
+     "key": "bolts fired by crossbow attacks have #% chance to not",
+     "zh_hans": "若你近期内装填过弹药则获得战弩攻击有 #%",
+     "zh_hant": "若你近期裝填過時，十字弓攻擊發射的弩箭有#%"
+    },
+    {
+     "key": "expend ammunition if you've reloaded recently",
+     "zh_hans": " 几率不消耗弹药",
+     "zh_hant": "機率不會消耗彈藥"
+    }
    ],
    "zh_hans": "复用式弹药",
    "zh_hant": "可重複使用的彈藥"
@@ -78914,7 +79310,11 @@
      "zh_hans": "消耗能量球时，触发元素涌动以获得 # 点闪电增强",
      "zh_hant": "當你消耗能量球時，觸發元素波動以獲得#閃電波動"
     },
-    null
+    {
+     "key": "grants skill: elemental surge",
+     "zh_hans": " 获得技能: 元素涌动",
+     "zh_hant": "賦予技能: 元素波動"
+    }
    ],
    "zh_hans": "元素涌动",
    "zh_hant": "元素湧動"
@@ -79250,7 +79650,11 @@
      "zh_hans": "技能获得等于基础魔力消耗的基础生命消耗",
      "zh_hant": "技能獲得等同於基礎魔力消耗的基礎生命消耗"
     },
-    null
+    {
+     "key": "grants skill: life remnants",
+     "zh_hans": " 获得技能: 生命残片",
+     "zh_hant": "賦予技能: 生命痕跡"
+    }
    ],
    "zh_hans": "滴血为咒",
    "zh_hant": "占血術"
@@ -79310,9 +79714,21 @@
    "en": "Weapon Mastery: Malice",
    "kind": "ascendancy",
    "lines": [
-    null,
-    null,
-    null
+    {
+     "key": "hits with empowered attacks impale",
+     "zh_hans": "賦能攻擊的擊中會穿刺",
+     "zh_hant": "賦能攻擊的擊中會穿刺"
+    },
+    {
+     "key": "ambushing hits inflict corrupted blood equal to #% of damage",
+     "zh_hans": "伏擊擊中會施加等同於#%擊中傷害的腐化之血",
+     "zh_hant": "伏擊擊中會施加等同於#%擊中傷害的腐化之血"
+    },
+    {
+     "key": "# to maximum darkness",
+     "zh_hans": "#最大黑暗",
+     "zh_hant": "#最大黑暗"
+    }
    ],
    "zh_hans": "武器專精：惡意",
    "zh_hant": "武器專精：惡意"
@@ -80758,7 +81174,11 @@
    "en": "Natural Immunity",
    "kind": "notable",
    "lines": [
-    null,
+    {
+     "key": "# to stun threshold per strength",
+     "zh_hans": "每1點力量使暈眩門檻#",
+     "zh_hant": "每1點力量使暈眩門檻#"
+    },
     {
      "key": "# to ailment threshold per dexterity",
      "zh_hans": "每有一点敏捷，# 异常状态阈值",

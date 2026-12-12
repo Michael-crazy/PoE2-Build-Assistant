@@ -317,8 +317,11 @@ def tree_node_kind(node):
     return "small"
 
 
+_UNDERLINE = re.compile(r"<underline>\{([^}]*)\}")  # tree 1.0: Grants Skill: <underline>{Scapegoat}
+
+
 def _plain(text):
-    return _MARKUP.sub(r"\1", text)
+    return _MARKUP.sub(r"\1", _UNDERLINE.sub(r"\1", text))
 
 
 def _stat_lines(node):
@@ -335,7 +338,23 @@ def _zh_template(en_line, zh_line):
         return _VALUE.sub("#", zh_line), None
     if sorted(zh_values) == sorted(en_values) and len(set(en_values)) == len(en_values):
         return _VALUE.sub("#", zh_line), [en_values.index(v) for v in zh_values]
-    return _zh_template_words(en_line, zh_line)
+    return _zh_template_words(en_line, zh_line) or _zh_template_unit(en_line, zh_line, en_values)
+
+
+_PER_ONE = re.compile(r"(?<=每)1(?![\d.%])")
+_ONE = re.compile(r"(?<![\d.+-])1(?![\d.%])")
+
+
+def _zh_template_unit(en_line, zh_line, en_values):
+    """_zh_template for a zh line that writes a unit the en line leaves out: 每1點力量 for
+    \"per Strength\", 過去1秒 for \"in the past second\". That 1 stays literal in the template."""
+    for pattern in (_PER_ONE,) + ((_ONE,) if "1" not in en_values else ()):
+        masked = pattern.sub("\0", zh_line)
+        if masked != zh_line:
+            found = _zh_template(en_line, masked)
+            if found:
+                return found[0].replace("\0", "1"), found[1]
+    return None
 
 
 _NUMBER_WORDS = {"a": "1", "an": "1", "one": "1", "two": "2", "three": "3", "four": "4", "five": "5",
@@ -450,8 +469,82 @@ def _join_node(name, pob_lines, found):
             if order:
                 templates[n]["order"] = order
         _whole_stats(pob_lines, templates)
+    if None in templates and _rewrap(pob_lines, templates, found):
+        problems -= {"zh_numbers_differ", "zh_line_count_differs", "stat_lines_differ"}
     entry["lines"] = templates
     return entry, problems
+
+
+def _groups(pob_lines):
+    """(start, end) of each stat: a continuation line starts lower case."""
+    starts = [n for n, line in enumerate(pob_lines) if n == 0 or not line[:1].islower()]
+    return list(zip(starts, starts[1:] + [len(pob_lines)]))
+
+
+def _cut(template, owners, count):
+    """Cut a zh stat template into `count` pieces for PoB's lines: owners[i] is the PoB line of the
+    i-th '#'. A piece ends after the last '#' of its line (and the unit glued to it), at the next
+    comma when there is one; a piece is never empty or punctuation alone. None when that cannot be done."""
+    if owners != sorted(owners):
+        return None
+    marks = [m.start() for m in re.finditer("#", template)]
+    pieces, start = [], 0
+    for line in range(count - 1):
+        own = [marks[i] for i, o in enumerate(owners) if o <= line]
+        later = [marks[i] for i, o in enumerate(owners) if o > line]
+        low = max((own[-1] + 1) if own else 0, start + 1)
+        high = later[0] if later else len(template) - 1
+        while low < high and template[low] in "%秒層点點個个次倍":
+            low += 1
+        if low > high:
+            return None
+        comma = template.find("，", low, high)
+        cut = comma + 1 if comma != -1 else low if own else high
+        pieces.append(template[start:cut])
+        start = cut
+    pieces.append(template[start:])
+    return pieces if all(re.search(r"\w", piece) for piece in pieces) else None
+
+
+def _rewrap(pob_lines, templates, found):
+    """Stats PoE2DB's zh text wraps at other places than PoB's English: join the stat as a whole and
+    give each PoB line the piece of the zh sentence that holds that line's numbers. Returns True
+    when no line is left without a template."""
+    entries = {lang: [_plain(stat) for stat in found[lang].get("stats", [])] for lang in found}
+    if len({len(v) for v in entries.values()}) != 1:
+        return False
+    joined = defaultdict(list)
+    for i, stat in enumerate(entries["en"]):
+        joined[number_key(stat.replace("\n", " "))].append(i)
+    for start, end in _groups(pob_lines):
+        if None not in templates[start:end]:
+            continue
+        lines = pob_lines[start:end]
+        hits = joined.get(number_key(" ".join(lines)), [])
+        if len(hits) != 1:
+            continue
+        en = entries["en"][hits[0]].replace("\n", " ")
+        owners_by_value = [n for n, line in enumerate(lines) for _ in _VALUE.findall(line)]
+        made = [{"key": number_key(line)} for line in lines]
+        for lang in LANGS:
+            zh = _translated({lang: _zh_template(en, entries[lang][hits[0]].replace("\n", ""))}).get(lang)
+            if not zh or zh[0].count("#") != len(owners_by_value):
+                continue
+            order = zh[1] or list(range(len(owners_by_value)))
+            pieces = _cut(zh[0], [owners_by_value[i] for i in order], len(lines))
+            if not pieces:
+                continue
+            taken = 0
+            for n, piece in enumerate(pieces):
+                first = owners_by_value.index(n) if n in owners_by_value else 0
+                local = [i - first for i in order[taken:taken + piece.count("#")]]
+                taken += piece.count("#")
+                made[n][lang] = piece
+                if local != sorted(local):
+                    made[n].setdefault("order", {})[lang] = local
+        if all(any(lang in line for lang in LANGS) for line in made):
+            templates[start:end] = made
+    return None not in templates
 
 
 def _translated(zh):
