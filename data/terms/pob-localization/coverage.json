@@ -2,64 +2,454 @@
  "bases": {
   "ambiguous": 0,
   "ambiguous_names": {},
-  "matched": 1757,
-  "missing": 16,
+  "matched": 1713,
+  "missing": 129,
   "missing_names": [
+   "Adorned Coat",
+   "Aeonic Quarterstaff",
+   "Amphora Trap",
+   "Ancestral Sword",
+   "Anemic Flask",
+   "Arced Blade",
+   "Arming Longsword",
+   "Arsonist's Trap",
+   "Balanced Longsword",
+   "Basket Trap",
+   "Bastard Sword",
+   "Belted Coat",
+   "Bladed Spear",
+   "Brazier Trap",
    "Calm Leg",
    "Caster Arm",
+   "Charged Dirk",
+   "Chieftain Bow",
+   "Chieftain Sword",
+   "Chronal Sceptre",
+   "Claymore",
+   "Clockwork Trap",
    "Combat Arm",
    "Commanding Arm",
+   "Conduit Trap",
+   "Conscripted Instrument",
+   "Covetous Blade",
+   "Crescent Dagger",
+   "Cursed Blade",
    "Decrepifying Arm",
    "Deflective Arm",
+   "Destroyer Mitts",
+   "Dread Longsword",
+   "Druidic Staff",
    "Energy Blade One Handed",
    "Energy Blade Two Handed",
    "Evasive Leg",
+   "Extravagant Crossbow",
+   "Featherweight Boots",
    "Fishing Rod",
+   "Flamberge",
+   "Flourished Longsword",
+   "Gothic Sword",
+   "Greatsword",
    "Guarding Arm",
+   "Heavy Trap",
+   "Hexed Blade",
+   "Holy Longsword",
+   "Honed Dagger",
+   "Hook Trap",
+   "Hungering Longsword",
+   "Imperial Sword",
+   "Infernal Crossbow",
+   "Intricate Crossbow",
+   "Jaw Trap",
+   "Kalguuran Shortsword",
    "Keyblade",
+   "Khanda",
+   "Kopis",
+   "Lethal Trap",
+   "Lithe Blade",
+   "Loaded Belt",
+   "Machete",
+   "Maji Platemail",
+   "Masterwork Trap",
+   "Mechanised Trap",
+   "Midnight Dirk",
+   "Molten Shortsword",
+   "Montante",
+   "Mortuary Sword",
+   "Oracular Focus",
+   "Ornate Knife",
+   "Ornate Longsword",
+   "Overclad Armour",
+   "Phantom Kris",
+   "Pious Quarterstaff",
+   "Plate Piercer",
+   "Plumed Cap",
+   "Primordial Blade",
+   "Prospero's Coin",
+   "Radiant Focus",
+   "Reckoner Jacket",
    "Restorative Leg",
+   "Rippled Longsword",
+   "Ritual Dagger",
+   "Ritual Sword",
+   "Rotwood Oar",
+   "Runeforged Adorned Coat",
+   "Runeforged Arced Blade",
+   "Runeforged Bastard Sword",
+   "Runeforged Belted Coat",
+   "Runeforged Destroyer Mitts",
+   "Runeforged Overclad Armour",
+   "Runeforged Plumed Cap",
+   "Runeforged Reckoner Jacket",
+   "Runeforged Scholar's Raiment",
+   "Runeforged Umbral Garb",
+   "Runemastered Adorned Coat",
+   "Runemastered Arcane Raiment",
+   "Runemastered Buckled Wraps",
+   "Runemastered Lace Hood",
+   "Runemastered Plumed Cap",
+   "Runemastered Scholar's Raiment",
+   "Runemastered Studded Boots",
+   "Runemastered Torment Jacket",
+   "Runemastered Vampiric Longsword",
+   "Sabre",
+   "Sanctuary Sword",
+   "Saw Blade",
+   "Scarlet Pendant",
+   "Scholar's Raiment",
+   "Searing Wand",
+   "Slaughter Blade",
+   "Snare Trap",
+   "Spectral Kris",
    "Sprinters Leg",
+   "Storm Dagger",
    "Sturdy Leg",
-   "Surefooted Leg"
+   "Surefooted Leg",
+   "Temple Spear",
+   "Temporal Blade",
+   "Twilight Longsword",
+   "Tyrant Blade",
+   "Umbral Garb",
+   "Vampiric Longsword",
+   "Vampiric Sword",
+   "Voltaic Trap",
+   "Warbow",
+   "Winged Dagger"
   ],
-  "pob_total": 1773,
-  "poe2db_only": 315,
+  "pob_total": 1842,
+  "poe2db_only": 359,
   "zh_hans_from_zh_hant": 0
  },
  "format": "poe2-pob-localization/1",
  "gems": {
   "ambiguous": 0,
   "ambiguous_ids": {},
-  "matched": 947,
-  "missing": 23,
-  "missing_ascendancy_or_default": 4,
+  "matched": 944,
+  "missing": 300,
+  "missing_ascendancy_or_default": 16,
   "missing_ids": [
+   "Metadata/Items/Gems/SkillGemAdditionalRemnantSupport",
+   "Metadata/Items/Gems/SkillGemAdditionalRemnantTwoSupport",
+   "Metadata/Items/Gems/SkillGemAmplificationSupport",
+   "Metadata/Items/Gems/SkillGemAncestralAdvantageSupport",
+   "Metadata/Items/Gems/SkillGemAncestralCallSupportThree",
+   "Metadata/Items/Gems/SkillGemAncestralInfernoSupport",
+   "Metadata/Items/Gems/SkillGemAnchorDrop",
+   "Metadata/Items/Gems/SkillGemArcaneParry",
+   "Metadata/Items/Gems/SkillGemArcticCyclone",
+   "Metadata/Items/Gems/SkillGemArcticTomb",
+   "Metadata/Items/Gems/SkillGemArmourImplosionSupport",
+   "Metadata/Items/Gems/SkillGemArohonguiBloodMoon",
+   "Metadata/Items/Gems/SkillGemAscendancyBloodstalker",
+   "Metadata/Items/Gems/SkillGemAscendancyCovenantOfBeidat",
+   "Metadata/Items/Gems/SkillGemAscendancyCovenantOfGhorr",
+   "Metadata/Items/Gems/SkillGemAscendancyCovenantOfKtash",
+   "Metadata/Items/Gems/SkillGemAscendancyReleaseDarts",
+   "Metadata/Items/Gems/SkillGemAscendancyScapegoat",
+   "Metadata/Items/Gems/SkillGemAssassinsMark",
+   "Metadata/Items/Gems/SkillGemAtmosphericManaSupport",
+   "Metadata/Items/Gems/SkillGemBastionOfLight",
+   "Metadata/Items/Gems/SkillGemBatwingBrume",
+   "Metadata/Items/Gems/SkillGemBeetleSwarm",
+   "Metadata/Items/Gems/SkillGemBeguilingShadesSupport",
+   "Metadata/Items/Gems/SkillGemBladeConduit",
+   "Metadata/Items/Gems/SkillGemBladeEruptionSupport",
+   "Metadata/Items/Gems/SkillGemBladeOfNight",
+   "Metadata/Items/Gems/SkillGemBladePlunge",
+   "Metadata/Items/Gems/SkillGemBladeVortex",
+   "Metadata/Items/Gems/SkillGemBlazingGlare",
+   "Metadata/Items/Gems/SkillGemBlazingVortex",
+   "Metadata/Items/Gems/SkillGemBlessingOfLunaris",
+   "Metadata/Items/Gems/SkillGemBlinkSandPlayer",
+   "Metadata/Items/Gems/SkillGemBloodCoatingSupport",
+   "Metadata/Items/Gems/SkillGemBloodHarvestReservation",
+   "Metadata/Items/Gems/SkillGemBloodNovaSupport",
+   "Metadata/Items/Gems/SkillGemBloodRage",
+   "Metadata/Items/Gems/SkillGemBloodRageSupport",
+   "Metadata/Items/Gems/SkillGemBloodSacrifice",
+   "Metadata/Items/Gems/SkillGemBloodiedBlade",
+   "Metadata/Items/Gems/SkillGemBlueflameBracersChargedflame",
+   "Metadata/Items/Gems/SkillGemBlueflameBracersFrostfire",
+   "Metadata/Items/Gems/SkillGemBoneSpireSupport",
+   "Metadata/Items/Gems/SkillGemBonespearField",
+   "Metadata/Items/Gems/SkillGemBreakingPinSupport",
+   "Metadata/Items/Gems/SkillGemBrinerotConduit",
+   "Metadata/Items/Gems/SkillGemBunkerbuster",
+   "Metadata/Items/Gems/SkillGemByrnabasTornadoCold",
+   "Metadata/Items/Gems/SkillGemByrnabasTornadoLightning",
+   "Metadata/Items/Gems/SkillGemCadigansMasterwork",
+   "Metadata/Items/Gems/SkillGemCalculatedTrapsSupport",
+   "Metadata/Items/Gems/SkillGemCandlemakersIncinerate",
    "Metadata/Items/Gems/SkillGemCastCurseOnBlock",
    "Metadata/Items/Gems/SkillGemCastOnMeleeKill",
    "Metadata/Items/Gems/SkillGemCastOnMeleeStun",
+   "Metadata/Items/Gems/SkillGemChainReactionSupport",
+   "Metadata/Items/Gems/SkillGemChargedSlash",
+   "Metadata/Items/Gems/SkillGemChayulaClone",
+   "Metadata/Items/Gems/SkillGemChayulaCloneBodySwap",
+   "Metadata/Items/Gems/SkillGemChayulasGrasp",
+   "Metadata/Items/Gems/SkillGemCloakOfDarkness",
+   "Metadata/Items/Gems/SkillGemCloudOfVipersSupport",
+   "Metadata/Items/Gems/SkillGemClusterTrap",
+   "Metadata/Items/Gems/SkillGemCobraLash",
+   "Metadata/Items/Gems/SkillGemColdInhibitionSupport",
+   "Metadata/Items/Gems/SkillGemCombustionSupport",
+   "Metadata/Items/Gems/SkillGemCommandSquireLeapSlam",
+   "Metadata/Items/Gems/SkillGemCommandSquireShieldWall",
+   "Metadata/Items/Gems/SkillGemCommandSquireWarcry",
+   "Metadata/Items/Gems/SkillGemConcealSupport",
+   "Metadata/Items/Gems/SkillGemConcussiveTrap",
+   "Metadata/Items/Gems/SkillGemContingencyPlan",
    "Metadata/Items/Gems/SkillGemCorpsewadeCorpseCloud",
+   "Metadata/Items/Gems/SkillGemCrazedMinionsTwoSupport",
+   "Metadata/Items/Gems/SkillGemCrushingEarth",
+   "Metadata/Items/Gems/SkillGemCulturalBannerEzomyte",
+   "Metadata/Items/Gems/SkillGemCulturalBannerKalguur",
+   "Metadata/Items/Gems/SkillGemCulturalBannerKarui",
+   "Metadata/Items/Gems/SkillGemCulturalBannerMaraketh",
+   "Metadata/Items/Gems/SkillGemCulturalBannerVaal",
+   "Metadata/Items/Gems/SkillGemCurtainCall",
+   "Metadata/Items/Gems/SkillGemCyclone",
+   "Metadata/Items/Gems/SkillGemDancingMirages",
+   "Metadata/Items/Gems/SkillGemDarkTortureSupport",
+   "Metadata/Items/Gems/SkillGemDeadRinger",
+   "Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportThree",
+   "Metadata/Items/Gems/SkillGemDeatheaterSupport",
+   "Metadata/Items/Gems/SkillGemDeathsFurySupport",
+   "Metadata/Items/Gems/SkillGemDecaySupport",
+   "Metadata/Items/Gems/SkillGemDefensiveStanceSupport",
+   "Metadata/Items/Gems/SkillGemDemonMagus",
+   "Metadata/Items/Gems/SkillGemDetonate",
    "Metadata/Items/Gems/SkillGemDetonateMinion",
+   "Metadata/Items/Gems/SkillGemDismemberSupport",
+   "Metadata/Items/Gems/SkillGemDismemberSupportTwo",
+   "Metadata/Items/Gems/SkillGemDominate",
+   "Metadata/Items/Gems/SkillGemDuplicity",
+   "Metadata/Items/Gems/SkillGemDurabilityTwoSupport",
+   "Metadata/Items/Gems/SkillGemEarthrend",
+   "Metadata/Items/Gems/SkillGemEchoingStrikes",
+   "Metadata/Items/Gems/SkillGemEclipse",
+   "Metadata/Items/Gems/SkillGemElectrocutionTrap",
+   "Metadata/Items/Gems/SkillGemElementalPenetrationSupport",
+   "Metadata/Items/Gems/SkillGemEmpoweredMedallion",
+   "Metadata/Items/Gems/SkillGemEnduringLegacyReservation",
+   "Metadata/Items/Gems/SkillGemEngage",
+   "Metadata/Items/Gems/SkillGemEngulfInDarknessFromHitWithChaosSkillsPlayer",
+   "Metadata/Items/Gems/SkillGemErodingSandsSupport",
+   "Metadata/Items/Gems/SkillGemEscalatingTotemsSupport",
+   "Metadata/Items/Gems/SkillGemEternalManaTempest",
+   "Metadata/Items/Gems/SkillGemEternalScreams",
+   "Metadata/Items/Gems/SkillGemEtherealKnives",
+   "Metadata/Items/Gems/SkillGemExcisionSupport",
+   "Metadata/Items/Gems/SkillGemExplosiveRetreatSupport",
+   "Metadata/Items/Gems/SkillGemFangsOfAgnar",
+   "Metadata/Items/Gems/SkillGemFireInhibitionSupport",
+   "Metadata/Items/Gems/SkillGemFireTrap",
+   "Metadata/Items/Gems/SkillGemFlameEffigy",
+   "Metadata/Items/Gems/SkillGemFlamewalker",
+   "Metadata/Items/Gems/SkillGemFontofAngerSupport",
+   "Metadata/Items/Gems/SkillGemFreezingTrap",
+   "Metadata/Items/Gems/SkillGemFrenzyOnDismemberSupport",
+   "Metadata/Items/Gems/SkillGemFungalTerrain",
+   "Metadata/Items/Gems/SkillGemGalvanisingBladesSupport",
+   "Metadata/Items/Gems/SkillGemGalvanisingBladesSupportTwo",
    "Metadata/Items/Gems/SkillGemGelidPalm",
+   "Metadata/Items/Gems/SkillGemGeyser",
+   "Metadata/Items/Gems/SkillGemGladiatorsProwess",
+   "Metadata/Items/Gems/SkillGemGloryOnKillSupport",
+   "Metadata/Items/Gems/SkillGemGougeSupport",
+   "Metadata/Items/Gems/SkillGemGravenStakes",
+   "Metadata/Items/Gems/SkillGemGrimBargain",
+   "Metadata/Items/Gems/SkillGemGroundingRodSupport",
+   "Metadata/Items/Gems/SkillGemGrowingStormsSupport",
+   "Metadata/Items/Gems/SkillGemGuillotineDrop",
+   "Metadata/Items/Gems/SkillGemHaemorrhage",
+   "Metadata/Items/Gems/SkillGemHeraldOfChayula",
    "Metadata/Items/Gems/SkillGemHisFoulEmergence",
    "Metadata/Items/Gems/SkillGemHisWinnowingFlame",
+   "Metadata/Items/Gems/SkillGemHolyflameLink",
+   "Metadata/Items/Gems/SkillGemHonourboundBlade",
+   "Metadata/Items/Gems/SkillGemHyrrisDrawSupport",
    "Metadata/Items/Gems/SkillGemIceFragments",
+   "Metadata/Items/Gems/SkillGemIdleHands",
+   "Metadata/Items/Gems/SkillGemImpalingBladeSupport",
+   "Metadata/Items/Gems/SkillGemImpalingBladeSupportThree",
+   "Metadata/Items/Gems/SkillGemImpalingBladeSupportTwo",
+   "Metadata/Items/Gems/SkillGemImpendingDoomTwoSupport",
+   "Metadata/Items/Gems/SkillGemInfernalEmpowermentSupport",
+   "Metadata/Items/Gems/SkillGemInfernalStep",
+   "Metadata/Items/Gems/SkillGemInfusionInhibitionSupport",
+   "Metadata/Items/Gems/SkillGemIntimidate",
+   "Metadata/Items/Gems/SkillGemIntoTheShadows",
+   "Metadata/Items/Gems/SkillGemIzarosPrototype",
+   "Metadata/Items/Gems/SkillGemJaggedEdge",
+   "Metadata/Items/Gems/SkillGemJaggedGroundThreeSupport",
+   "Metadata/Items/Gems/SkillGemKineticOverload",
+   "Metadata/Items/Gems/SkillGemLeechBearer",
+   "Metadata/Items/Gems/SkillGemLightlessStalker",
+   "Metadata/Items/Gems/SkillGemLightningInhibitionSupport",
+   "Metadata/Items/Gems/SkillGemLiguriumSelfSacrifice",
+   "Metadata/Items/Gems/SkillGemLunarBombardmentSupport",
+   "Metadata/Items/Gems/SkillGemLundarasGaleSupport",
+   "Metadata/Items/Gems/SkillGemMaligarosPerfection",
+   "Metadata/Items/Gems/SkillGemManaFlareTwoSupport",
+   "Metadata/Items/Gems/SkillGemMeginordsPrideSupport",
+   "Metadata/Items/Gems/SkillGemMoltenForge",
+   "Metadata/Items/Gems/SkillGemMountainsWake",
+   "Metadata/Items/Gems/SkillGemMountedCharge",
+   "Metadata/Items/Gems/SkillGemMultiTrapSupport",
+   "Metadata/Items/Gems/SkillGemMutewindTempest",
+   "Metadata/Items/Gems/SkillGemNgamahusFireSupport",
+   "Metadata/Items/Gems/SkillGemNightmare",
+   "Metadata/Items/Gems/SkillGemNullTrap",
+   "Metadata/Items/Gems/SkillGemOakswornFlame",
+   "Metadata/Items/Gems/SkillGemOpenWoundSupport",
+   "Metadata/Items/Gems/SkillGemOpenWoundSupportTwo",
+   "Metadata/Items/Gems/SkillGemOverchannelSupport",
+   "Metadata/Items/Gems/SkillGemOverpoweringFurySupport",
+   "Metadata/Items/Gems/SkillGemParryArmourBreakSupport",
+   "Metadata/Items/Gems/SkillGemParryDagger",
+   "Metadata/Items/Gems/SkillGemParrySword",
+   "Metadata/Items/Gems/SkillGemParrySwordTwoHand",
+   "Metadata/Items/Gems/SkillGemPerfectDraw",
+   "Metadata/Items/Gems/SkillGemPerfectSquall",
+   "Metadata/Items/Gems/SkillGemPerforate",
+   "Metadata/Items/Gems/SkillGemPestilentVolley",
+   "Metadata/Items/Gems/SkillGemPinnedSupport",
+   "Metadata/Items/Gems/SkillGemPlannedFuseSupport",
+   "Metadata/Items/Gems/SkillGemPlayerDefault1HSword",
    "Metadata/Items/Gems/SkillGemPlayerDefault2HMace",
+   "Metadata/Items/Gems/SkillGemPlayerDefault2HSword",
+   "Metadata/Items/Gems/SkillGemPlayerDefaultDagger",
+   "Metadata/Items/Gems/SkillGemPlayerDefaultDaggerDagger",
    "Metadata/Items/Gems/SkillGemPlayerDefaultGrenadeLauncher",
    "Metadata/Items/Gems/SkillGemPlayerDefaultMaceMace",
    "Metadata/Items/Gems/SkillGemPlayerDefaultSpearOffHand",
+   "Metadata/Items/Gems/SkillGemPlayerDefaultSwordShield",
+   "Metadata/Items/Gems/SkillGemPlayerDefaultSwordSword",
+   "Metadata/Items/Gems/SkillGemPoisonTrap",
+   "Metadata/Items/Gems/SkillGemPowertread",
+   "Metadata/Items/Gems/SkillGemProlongedElectrocutionSupport",
+   "Metadata/Items/Gems/SkillGemPuppetMasterSupport",
+   "Metadata/Items/Gems/SkillGemPuppetMasterTwoSupport",
+   "Metadata/Items/Gems/SkillGemPyromanticPact",
+   "Metadata/Items/Gems/SkillGemQuenchSupport",
+   "Metadata/Items/Gems/SkillGemRadiance",
+   "Metadata/Items/Gems/SkillGemRainOfSteel",
+   "Metadata/Items/Gems/SkillGemRaiseHusk",
+   "Metadata/Items/Gems/SkillGemRedbladeForge",
+   "Metadata/Items/Gems/SkillGemRedirection",
+   "Metadata/Items/Gems/SkillGemReflection",
+   "Metadata/Items/Gems/SkillGemReleaseToxins",
+   "Metadata/Items/Gems/SkillGemRendingDash",
+   "Metadata/Items/Gems/SkillGemReprieveSupport",
+   "Metadata/Items/Gems/SkillGemResilientShadesSupport",
+   "Metadata/Items/Gems/SkillGemResilientShadesSupportTwo",
+   "Metadata/Items/Gems/SkillGemSandCoatedSupport",
+   "Metadata/Items/Gems/SkillGemSandScour",
+   "Metadata/Items/Gems/SkillGemSandblast",
+   "Metadata/Items/Gems/SkillGemSandstormSupport",
    "Metadata/Items/Gems/SkillGemScatteringCalamity",
+   "Metadata/Items/Gems/SkillGemScrapCollector",
+   "Metadata/Items/Gems/SkillGemSeethingMetal",
+   "Metadata/Items/Gems/SkillGemSerpentBearer",
+   "Metadata/Items/Gems/SkillGemSevirasHungerSupport",
+   "Metadata/Items/Gems/SkillGemSevirasMaliceSupport",
+   "Metadata/Items/Gems/SkillGemSevirasWrathSupport",
+   "Metadata/Items/Gems/SkillGemShadowAssault",
+   "Metadata/Items/Gems/SkillGemShadowExtraction",
+   "Metadata/Items/Gems/SkillGemShadowIllusion",
+   "Metadata/Items/Gems/SkillGemShadowstepReservation",
+   "Metadata/Items/Gems/SkillGemShardOfWinter",
+   "Metadata/Items/Gems/SkillGemSharpenedBladesSupport",
+   "Metadata/Items/Gems/SkillGemShieldThrowParryDash",
+   "Metadata/Items/Gems/SkillGemShockAndAwe",
+   "Metadata/Items/Gems/SkillGemShrapnelTrap",
+   "Metadata/Items/Gems/SkillGemShroud",
+   "Metadata/Items/Gems/SkillGemSiegeOfSands",
+   "Metadata/Items/Gems/SkillGemSiegeOfTime",
+   "Metadata/Items/Gems/SkillGemSirensScales",
+   "Metadata/Items/Gems/SkillGemSittingDuckSupport",
+   "Metadata/Items/Gems/SkillGemSkewer",
+   "Metadata/Items/Gems/SkillGemSkitterbotsSupport",
+   "Metadata/Items/Gems/SkillGemSlicingWinds",
    "Metadata/Items/Gems/SkillGemSmashToSmithereens",
+   "Metadata/Items/Gems/SkillGemSoleraisSpiteSupport",
+   "Metadata/Items/Gems/SkillGemSoulCrystal",
+   "Metadata/Items/Gems/SkillGemSoulExtraction",
+   "Metadata/Items/Gems/SkillGemSpectralStaggershotSupport",
+   "Metadata/Items/Gems/SkillGemSpectralTwinshotSupport",
+   "Metadata/Items/Gems/SkillGemSpiritsOfSolerai",
+   "Metadata/Items/Gems/SkillGemSplinteringIceSupport",
+   "Metadata/Items/Gems/SkillGemSquireCompanion",
+   "Metadata/Items/Gems/SkillGemStoneWard",
+   "Metadata/Items/Gems/SkillGemStormhunt",
+   "Metadata/Items/Gems/SkillGemStunforgedSupport",
+   "Metadata/Items/Gems/SkillGemSulphiteGrenade",
    "Metadata/Items/Gems/SkillGemSummonBeast",
    "Metadata/Items/Gems/SkillGemSummonSpectre",
+   "Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu",
+   "Metadata/Items/Gems/SkillGemSuspendInTime",
+   "Metadata/Items/Gems/SkillGemSwordEviscerate",
+   "Metadata/Items/Gems/SkillGemTasaliosCharge",
+   "Metadata/Items/Gems/SkillGemTearThroughReality",
+   "Metadata/Items/Gems/SkillGemThunderousImpact",
+   "Metadata/Items/Gems/SkillGemTransience",
+   "Metadata/Items/Gems/SkillGemTrapConduit",
    "Metadata/Items/Gems/SkillGemTriggeredAbyssalApparition",
+   "Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal",
+   "Metadata/Items/Gems/SkillGemTriggeredBloodNovaFromLifeFlask",
+   "Metadata/Items/Gems/SkillGemTriggeredBuriedBladeFromFrenzyCharge",
+   "Metadata/Items/Gems/SkillGemTriggeredFleshChunksOnKill",
+   "Metadata/Items/Gems/SkillGemTriggeredImpalingBladeOnStun",
+   "Metadata/Items/Gems/SkillGemTriggeredMoonbeamFromPowerCharge",
+   "Metadata/Items/Gems/SkillGemTriggeredSandDiskBloodGround",
+   "Metadata/Items/Gems/SkillGemTriggeredSkitteringStoneOnSlam",
+   "Metadata/Items/Gems/SkillGemTriggeredToxicPustuleOnPoison",
    "Metadata/Items/Gems/SkillGemUniqueBreachLightningBolt",
    "Metadata/Items/Gems/SkillGemUniqueDuskVigilTriggeredBlazingCluster",
    "Metadata/Items/Gems/SkillGemUniqueEarthboundTriggeredSpark",
    "Metadata/Items/Gems/SkillGemUnleash",
-   "Metadata/Items/Gems/SkillGemVileDisruption"
+   "Metadata/Items/Gems/SkillGemVampirismSupport",
+   "Metadata/Items/Gems/SkillGemVileDisruption",
+   "Metadata/Items/Gems/SkillGemViperStrike",
+   "Metadata/Items/Gems/SkillGemVipersBite",
+   "Metadata/Items/Gems/SkillGemViridisLeadSupport",
+   "Metadata/Items/Gems/SkillGemVolatileShadesSupport",
+   "Metadata/Items/Gems/SkillGemWarmth",
+   "Metadata/Items/Gems/SkillGemWastingHexSupport",
+   "Metadata/Items/Gems/SkillGemWeaponmasterBloodLossReservation",
+   "Metadata/Items/Gems/SkillGemWeaponmasterEncrust",
+   "Metadata/Items/Gems/SkillGemWeaponmasterTriggeredBladePillar",
+   "Metadata/Items/Gems/SkillGemWeaverTrap",
+   "Metadata/Items/Gems/SkillGemWerewolfPack",
+   "Metadata/Items/Gems/SkillGemWhirlingBlades",
+   "Metadata/Items/Gems/SkillGemWhispersOfTheDamned",
+   "Metadata/Items/Gems/SkillGemWideStanceSupport",
+   "Metadata/Items/Gems/SkillGemWindBladesSupport",
+   "Metadata/Items/Gems/SkillGemWorldcutter"
   ],
-  "pob_total": 970,
-  "poe2db_only": 66,
+  "pob_total": 1244,
+  "poe2db_only": 69,
   "poe2db_only_names": [
    "Abyssal Pact",
    "Adhesive Grenades III",
@@ -72,6 +462,7 @@
    "Break Posture",
    "Chance to Freeze",
    "Claw Stab",
+   "Cold Penetration",
    "Dagger Stab",
    "Dark Pact",
    "Dazing Cry",
@@ -82,6 +473,7 @@
    "Energy Barrier",
    "Enervation",
    "Excoriate",
+   "Fire Penetration I",
    "First Blood",
    "Flail Strike",
    "Flow",
@@ -96,6 +488,7 @@
    "Kelari's Deception",
    "Kelari's Judgment",
    "Leverage",
+   "Lightning Penetration",
    "Nadir",
    "Navira's Fracturing",
    "Navira's Oasis",
@@ -128,8 +521,8 @@
    "Volatile Power",
    "[DNT] Crushing Earth"
   ],
-  "skills_ambiguous": 1,
-  "skills_by_granted_effect": 945,
+  "skills_ambiguous": 0,
+  "skills_by_granted_effect": 944,
   "zh_hans_from_zh_hant": 0
  },
  "languages": [
@@ -137,14 +530,46 @@
   "zh_hant"
  ],
  "mods": {
-  "ambiguous": 15,
+  "ambiguous": 73,
   "ambiguous_ids": {
+   "AbyssMod1HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks": {
+    "pob": [
+     "(14-20)% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock"
+    ],
+    "poe2db": [
+     "#% chance for Mace Slam Skills you use yourself to cause an additional Aftershock"
+    ]
+   },
+   "AbyssMod2HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks": {
+    "pob": [
+     "(20-27)% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock"
+    ],
+    "poe2db": [
+     "#% chance for Mace Slam Skills you use yourself to cause an additional Aftershock"
+    ]
+   },
+   "AbyssModAllMacesUlamanPrefixMaximumMeleeAttackTotems": {
+    "pob": [
+     "+1 to maximum number of Summoned Totems which use Melee Attacks"
+    ],
+    "poe2db": [
+     "Melee Attack Skills have +# to maximum number of Summoned Totems"
+    ]
+   },
    "AbyssModBodyArmourAmanamuSuffixSpiritReservationEfficiency": {
     "pob": [
      "(6-12)% increased Spirit Reservation Efficiency"
     ],
     "poe2db": [
      "#% increased Spirit Reservation Efficiency of Skills"
+    ]
+   },
+   "AbyssModBowSpearAmanamuSuffixChancePierceAdditionalTime": {
+    "pob": [
+     "+(40-60)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
     ]
    },
    "AbyssModCrossbowAmanamuPrefixGrenadeAdditionalCooldown": {
@@ -155,6 +580,24 @@
      "Grenade Skills have +# Cooldown Uses"
     ]
    },
+   "AbyssModCrossbowAmanamuPrefixGrenadeDamageAndDuration": {
+    "pob": [
+     "(101-121)% increased Grenade Damage",
+     "(20-30)% increased Skill Effect Duration for Grenade Skills"
+    ],
+    "poe2db": [
+     "#% increased Grenade Damage",
+     "#% increased Grenade Duration"
+    ]
+   },
+   "AbyssModCrossbowUlamanPrefixMaximumRangedAttackTotems": {
+    "pob": [
+     "+1 to Ballista Totem Limit"
+    ],
+    "poe2db": [
+     "+# to maximum number of Summoned Ballista Totems"
+    ]
+   },
    "AbyssModCrossbowUlamanSuffixAttacksChainAdditionalTime": {
     "pob": [
      "Attacks Chain an additional time"
@@ -163,12 +606,52 @@
      "Attacks Chain # additional times"
     ]
    },
+   "AbyssModFocusUlamanPrefixMaximumSpellTotems": {
+    "pob": [
+     "+1 to maximum number of Summoned Totems which cast Spells"
+    ],
+    "poe2db": [
+     "Spell Skills have +# to maximum number of Summoned Totems"
+    ]
+   },
+   "AbyssModGenWeaponAmanamuPrefixFirePenetration": {
+    "pob": [
+     "Hits with this Weapon Penetrate (15-25)% Fire Resistance"
+    ],
+    "poe2db": [
+     "Attacks with this Weapon Penetrate #% Fire Resistance"
+    ]
+   },
    "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
     "pob": [
      "(5-10)% increased Spirit Reservation Efficiency"
     ],
     "poe2db": [
      "#% increased Spirit Reservation Efficiency of Skills"
+    ]
+   },
+   "AbyssModGenWeaponKurgalPrefixColdPenetration": {
+    "pob": [
+     "Hits with this Weapon Penetrate (15-25)% Cold Resistance"
+    ],
+    "poe2db": [
+     "Attacks with this Weapon Penetrate #% Cold Resistance"
+    ]
+   },
+   "AbyssModGenWeaponUlamanPrefixLightningPenetration": {
+    "pob": [
+     "Hits with this Weapon Penetrate (15-25)% Lightning Resistance"
+    ],
+    "poe2db": [
+     "Attacks with this Weapon Penetrate #% Lightning Resistance"
+    ]
+   },
+   "AbyssModGlovesUlamanSuffixBleedChance": {
+    "pob": [
+     "(20-30)% chance to Aggravate Bleeding on targets you Hit with Attacks"
+    ],
+    "poe2db": [
+     "#% increased chance to inflict Bleeding"
     ]
    },
    "AbyssModHelmAmanamuSuffixSpiritReservationEfficiency": {
@@ -189,6 +672,16 @@
      "#% increased chance to inflict Bleeding"
     ]
    },
+   "AbyssModShieldUlamanSuffixLightningTakenAsPhysAndGlancingWhileActiveBlocking": {
+    "pob": [
+     "(30-40)% of Physical damage taken as Lightning damage while Blocking",
+     "You take {0:+%}% of damage from Blocked Hits while Blocking"
+    ],
+    "poe2db": [
+     "#% of Physical Damage taken as Lightning while your Shield is raised",
+     "You take #% of damage from Blocked Hits with a raised Shield"
+    ]
+   },
    "AbyssModTalismanKurgalPrefixWarcriesEmpowerXAdditionalAttacks": {
     "pob": [
      "Warcries Empower an additional Attack"
@@ -197,12 +690,208 @@
      "Warcries Empower # additional Attacks"
     ]
    },
+   "AbyssModWandUlamanPrefixBleedMagnitude": {
+    "pob": [
+     "(74-89)% increased Damage over Time"
+    ],
+    "poe2db": [
+     "#% increased Magnitude of Bleeding you inflict"
+    ]
+   },
+   "AdditionalArrowChance1": {
+    "pob": [
+     "Bow Attacks have +(25-50)% Surpassing chance to fire an additional Projectile"
+    ],
+    "poe2db": [
+     "+#% Surpassing chance to fire an additional Arrow"
+    ]
+   },
+   "AdditionalArrowChance2": {
+    "pob": [
+     "Bow Attacks have +(75-100)% Surpassing chance to fire an additional Projectile"
+    ],
+    "poe2db": [
+     "+#% Surpassing chance to fire an additional Arrow"
+    ]
+   },
+   "AdditionalArrowChance3": {
+    "pob": [
+     "Bow Attacks have +(125-150)% Surpassing chance to fire an additional Projectile"
+    ],
+    "poe2db": [
+     "+#% Surpassing chance to fire an additional Arrow"
+    ]
+   },
+   "AdditionalArrowChance4": {
+    "pob": [
+     "Bow Attacks have +(175-200)% Surpassing chance to fire an additional Projectile"
+    ],
+    "poe2db": [
+     "+#% Surpassing chance to fire an additional Arrow"
+    ]
+   },
+   "AdditionalArrowChanceQuiver1": {
+    "pob": [
+     "Bow Attacks have +(25-40)% Surpassing chance to fire an additional Projectile"
+    ],
+    "poe2db": [
+     "+#% Surpassing chance to fire an additional Arrow"
+    ]
+   },
+   "AdditionalArrowChanceQuiver2": {
+    "pob": [
+     "Bow Attacks have +(41-60)% Surpassing chance to fire an additional Projectile"
+    ],
+    "poe2db": [
+     "+#% Surpassing chance to fire an additional Arrow"
+    ]
+   },
+   "AlloyBallistaLimit1": {
+    "pob": [
+     "+2 to Ballista Totem Limit"
+    ],
+    "poe2db": [
+     "+# to maximum number of Summoned Ballista Totems"
+    ]
+   },
+   "AlloyCastSpeedDamageAsExtraColdHybrid1": {
+    "pob": [
+     "Gain (11-16)% of Elemental Damage as Extra Cold Damage",
+     "(39-47)% increased Cast Speed"
+    ],
+    "poe2db": [
+     "#% increased Cast Speed",
+     "Gain #% of Elemental Damage as Extra Cold Damage"
+    ]
+   },
+   "AlloyCastSpeedDamageAsExtraColdHybridOneHand1": {
+    "pob": [
+     "Gain (7-11)% of Elemental Damage as Extra Cold Damage",
+     "(26-31)% increased Cast Speed"
+    ],
+    "poe2db": [
+     "#% increased Cast Speed",
+     "Gain #% of Elemental Damage as Extra Cold Damage"
+    ]
+   },
+   "AlloyChanceToChain1": {
+    "pob": [
+     "Projectile Attacks have (25-35)% chance to Chain"
+    ],
+    "poe2db": [
+     "#% chance to Chain an additional time"
+    ]
+   },
+   "ArrowPierceChance1": {
+    "pob": [
+     "+(12-14)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
+    ]
+   },
+   "ArrowPierceChance2": {
+    "pob": [
+     "+(15-17)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
+    ]
+   },
+   "ArrowPierceChance3": {
+    "pob": [
+     "+(18-20)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
+    ]
+   },
+   "ArrowPierceChance4": {
+    "pob": [
+     "+(21-23)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
+    ]
+   },
+   "ArrowPierceChance5": {
+    "pob": [
+     "+(24-26)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
+    ]
+   },
+   "CastSpeedDuringManaFlaskEffect1": {
+    "pob": [
+     "(8-10)% increased Cast Speed during any Mana Flask Effect"
+    ],
+    "poe2db": [
+     "#% increased Cast Speed during any Flask Effect"
+    ]
+   },
+   "CastSpeedDuringManaFlaskEffect2": {
+    "pob": [
+     "(11-13)% increased Cast Speed during any Mana Flask Effect"
+    ],
+    "poe2db": [
+     "#% increased Cast Speed during any Flask Effect"
+    ]
+   },
+   "CastSpeedDuringManaFlaskEffect3": {
+    "pob": [
+     "(14-16)% increased Cast Speed during any Mana Flask Effect"
+    ],
+    "poe2db": [
+     "#% increased Cast Speed during any Flask Effect"
+    ]
+   },
+   "CastSpeedDuringManaFlaskEffect4": {
+    "pob": [
+     "(17-19)% increased Cast Speed during any Mana Flask Effect"
+    ],
+    "poe2db": [
+     "#% increased Cast Speed during any Flask Effect"
+    ]
+   },
    "CorruptionAdditionalArrows1": {
     "pob": [
      "Bow Attacks fire an additional Arrow"
     ],
     "poe2db": [
      "Bow Attacks fire # additional Arrows"
+    ]
+   },
+   "CorruptionChanceToPierce1": {
+    "pob": [
+     "+(20-30)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
+    ]
+   },
+   "CorruptionLocalChanceToBleed1": {
+    "pob": [
+     "(10-15)% chance to inflict Bleeding on Hit"
+    ],
+    "poe2db": [
+     "#% chance to cause Bleeding on Hit"
+    ]
+   },
+   "CorruptionUpgradeChanceToPierce1": {
+    "pob": [
+     "+(50-75)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
+    ]
+   },
+   "CorruptionUpgradeLocalChanceToBleed1": {
+    "pob": [
+     "(25-50)% chance to inflict Bleeding on Hit"
+    ],
+    "poe2db": [
+     "#% chance to cause Bleeding on Hit"
     ]
    },
    "EssenceAbyssPrefix": {
@@ -235,6 +924,135 @@
     ],
     "poe2db": null
    },
+   "FlaskExtraCharges1": {
+    "pob": [
+     "(23-30)% increased maximum Charges"
+    ],
+    "poe2db": [
+     "#% increased Charges"
+    ]
+   },
+   "FlaskExtraCharges2__": {
+    "pob": [
+     "(31-38)% increased maximum Charges"
+    ],
+    "poe2db": [
+     "#% increased Charges"
+    ]
+   },
+   "FlaskExtraCharges3_": {
+    "pob": [
+     "(39-46)% increased maximum Charges"
+    ],
+    "poe2db": [
+     "#% increased Charges"
+    ]
+   },
+   "FlaskExtraCharges4__": {
+    "pob": [
+     "(47-54)% increased maximum Charges"
+    ],
+    "poe2db": [
+     "#% increased Charges"
+    ]
+   },
+   "FlaskExtraCharges5": {
+    "pob": [
+     "(55-62)% increased maximum Charges"
+    ],
+    "poe2db": [
+     "#% increased Charges"
+    ]
+   },
+   "FlaskExtraCharges6": {
+    "pob": [
+     "(63-70)% increased maximum Charges"
+    ],
+    "poe2db": [
+     "#% increased Charges"
+    ]
+   },
+   "GenesisTreeAmuletAnaemiaOnHit": {
+    "pob": [
+     "Inflict Anaemia on Hit, increasing additional Life Loss from Corrupted Blood by (2-3)%"
+    ],
+    "poe2db": [
+     "Inflict Anaemia on Hit",
+     "Anaemia allows +# Corrupted Blood debuffs to be inflicted on enemies"
+    ]
+   },
+   "GenesisTreeBeltArchonUndeathOnOfferingUse": {
+    "pob": [
+     "(35-50)% chance to gain Archon of Undeath when you create an Offering"
+    ],
+    "poe2db": [
+     "#% to gain Archon of Undeath when you create an Offering"
+    ]
+   },
+   "GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8Seconds": {
+    "pob": [
+     "(41-59)% increased Cold Damage if you've collected a Cold Infusion in the past 8 seconds"
+    ],
+    "poe2db": [
+     "#% increased Cold Damage if you've collected a Cold Infusion in the last 8 seconds"
+    ]
+   },
+   "GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8Seconds": {
+    "pob": [
+     "(41-59)% increased Fire Damage if you've collected a Fire Infusion in the past 8 seconds"
+    ],
+    "poe2db": [
+     "#% increased Fire Damage if you've collected a Fire Infusion in the last 8 seconds"
+    ]
+   },
+   "GenesisTreeBeltLightningDamageIfLightningInfusionCollectedLast8Seconds": {
+    "pob": [
+     "(41-59)% increased Lightning Damage if you've collected a Lightning Infusion in the past 8 seconds"
+    ],
+    "poe2db": [
+     "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
+    ]
+   },
+   "GlobalTrapSkillGemLevelWeapon1": {
+    "pob": [
+     "+1 to Level of all Trap Skills"
+    ],
+    "poe2db": [
+     "+# to Level of all Trap Skill Gems"
+    ]
+   },
+   "GlobalTrapSkillGemLevelWeapon2": {
+    "pob": [
+     "+2 to Level of all Trap Skills"
+    ],
+    "poe2db": [
+     "+# to Level of all Trap Skill Gems"
+    ]
+   },
+   "GlobalTrapSkillGemLevelWeapon3": {
+    "pob": [
+     "+3 to Level of all Trap Skills"
+    ],
+    "poe2db": [
+     "+# to Level of all Trap Skill Gems"
+    ]
+   },
+   "GlobalTrapSkillGemLevelWeapon4": {
+    "pob": [
+     "+4 to Level of all Trap Skills"
+    ],
+    "poe2db": [
+     "+# to Level of all Trap Skill Gems"
+    ]
+   },
+   "GlobalTrapSkillGemLevelWeapon5": {
+    "pob": [
+     "+5 to Level of all Trap Skills"
+    ],
+    "poe2db": [
+     "+# to Level of all Trap Skill Gems"
+    ]
+   },
    "GrenadeSkillAdditionalCooldownUse1": {
     "pob": [
      "Grenade Skills have +1 Cooldown Use"
@@ -250,66 +1068,114 @@
     "poe2db": [
      "Grenade Skills Fire # additional Projectiles"
     ]
+   },
+   "JewelAilmentThresholdfromEnergyShield": {
+    "pob": [
+     "Add (8-12)% of maximum Energy Shield to your Ailment Threshold"
+    ],
+    "poe2db": [
+     "Gain additional Ailment Threshold equal to #% of maximum Energy Shield"
+    ]
+   },
+   "JewelBleedingChance": {
+    "pob": [
+     "(4-6)% chance to inflict Bleeding"
+    ],
+    "poe2db": [
+     "#% chance to inflict Bleeding on Hit"
+    ]
+   },
+   "JewelPiercingProjectiles": {
+    "pob": [
+     "+(12-18)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
+    ]
+   },
+   "JewelStunThresholdfromEnergyShield": {
+    "pob": [
+     "Add (8-12)% of maximum Energy Shield to your Stun Threshold"
+    ],
+    "poe2db": [
+     "Gain additional Stun Threshold equal to #% of maximum Energy Shield"
+    ]
+   },
+   "MarksmanInfluenceChanceToPierce1": {
+    "pob": [
+     "+(25-50)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
+    ]
+   },
+   "MarksmanInfluenceChanceToPierce2": {
+    "pob": [
+     "+(51-100)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "#% chance to Pierce an Enemy"
+    ]
    }
   },
   "by_file": {
    "ModCharm": {
-    "ambiguous": 0,
-    "matched": 51,
+    "ambiguous": 6,
+    "matched": 45,
     "missing": 0,
     "pob_total": 51
    },
    "ModCorrupted": {
-    "ambiguous": 1,
-    "matched": 113,
+    "ambiguous": 3,
+    "matched": 111,
     "missing": 13,
     "pob_total": 127
    },
    "ModFlask": {
-    "ambiguous": 0,
-    "matched": 67,
+    "ambiguous": 6,
+    "matched": 61,
     "missing": 11,
     "pob_total": 78
    },
    "ModIncursionLimb": {
     "ambiguous": 0,
     "matched": 0,
-    "missing": 12,
-    "pob_total": 12
+    "missing": 0,
+    "pob_total": 0
    },
    "ModItem": {
-    "ambiguous": 7,
-    "matched": 1713,
-    "missing": 830,
-    "pob_total": 2550
+    "ambiguous": 33,
+    "matched": 1660,
+    "missing": 979,
+    "pob_total": 2672
    },
    "ModItemExclusive": {
-    "ambiguous": 0,
-    "matched": 110,
-    "missing": 5390,
-    "pob_total": 5500
+    "ambiguous": 2,
+    "matched": 108,
+    "missing": 6317,
+    "pob_total": 6427
    },
    "ModJewel": {
-    "ambiguous": 0,
-    "matched": 168,
-    "missing": 209,
-    "pob_total": 377
+    "ambiguous": 4,
+    "matched": 164,
+    "missing": 230,
+    "pob_total": 398
    },
    "ModVeiled": {
-    "ambiguous": 7,
-    "matched": 257,
-    "missing": 124,
-    "pob_total": 388
+    "ambiguous": 25,
+    "matched": 239,
+    "missing": 179,
+    "pob_total": 443
    }
   },
   "line_index": {
    "ambiguous": 4,
-   "keys": 527
+   "keys": 495
   },
-  "matched": 2455,
-  "missing": 6589,
-  "pob_total": 9059,
-  "poe2db_only": 9,
+  "matched": 2370,
+  "missing": 7729,
+  "pob_total": 10172,
+  "poe2db_only": 36,
   "zh_hans_from_zh_hant": 0
  },
  "passives": {
@@ -973,7 +1839,7 @@
   "zh_hans_from_previous_tree": 10172,
   "zh_hans_from_zh_hant": 2294
  },
- "pob_commit": "9a094f80853e72e5ca4a71530363dd5ea478dcb0",
+ "pob_commit": "63297b17c6e29e346ce0db3cccc4a8b1691f0991",
  "terms_version": "poe2db-1.0",
  "uniques": {
   "ambiguous": 1,

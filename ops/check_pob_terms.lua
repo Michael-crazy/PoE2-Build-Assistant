@@ -40,6 +40,9 @@ end
 local WORDS = { zero = "0", a = "1", an = "1", one = "1", two = "2", three = "3", four = "4", five = "5",
 	six = "6", seven = "7", eight = "8", nine = "9", ten = "10", twice = "2", once = "1" }
 
+-- Official Chinese lines with a number the English line does not show (4.5 Simplified tree).
+local OFFICIAL_EXTRA = { ["战吼使敌人疲惫1秒"] = "1" }
+
 -- Every English value appears in the Chinese line; any extra Chinese number is one of the
 -- English number words.
 local function sameNumbers(english, chinese)
@@ -52,6 +55,12 @@ local function sameNumbers(english, chinese)
 			words[#words + 1] = WORDS[word]
 		end
 	end
+	-- A unit the Chinese line writes and the English leaves out: "每1點力量" (per Strength),
+	-- "每穿透1次" (each time it has Pierced); and official lines in OFFICIAL_EXTRA.
+	local text = " " .. strip(chinese) .. " "
+	for _ in text:gmatch("每1[^%d%.%%]") do words[#words + 1] = "1" end
+	for _ in text:gmatch("[^%d%.]1次") do words[#words + 1] = "1" end
+	for v in (OFFICIAL_EXTRA[strip(chinese)] or ""):gmatch("%S+") do words[#words + 1] = v end
 	local pool = { }
 	for v in shown(chinese):gmatch("%S+") do pool[#pool + 1] = v end
 	local function take(list, v)

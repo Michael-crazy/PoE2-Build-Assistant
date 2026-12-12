@@ -113,10 +113,6 @@
    "zh_hans": "所有法术技能等级 +#",
    "zh_hant": "全部法術技能等級+#"
   },
-  "# to level of all trap skill gems": {
-   "zh_hans": "所有陷阱技能宝石等级提高 +#",
-   "zh_hant": "全部陷阱技能寶石的等級+#"
-  },
   "# to limit for elemental skills": {
    "zh_hans": "元素技能上限 +#",
    "zh_hant": "元素技能的上限+#"
@@ -144,10 +140,6 @@
   "# to maximum number of elemental infusions": {
    "zh_hans": "元素灌注数量上限 +#",
    "zh_hant": "+#最大元素灌注數量"
-  },
-  "# to maximum number of summoned ballista totems": {
-   "zh_hans": "+# 召唤弩炮图腾数量上限",
-   "zh_hant": "召喚砲塔圖騰最大數量+#"
   },
   "# to maximum power charges": {
    "zh_hans": "暴击球数量上限 +#",
@@ -201,10 +193,6 @@
    "zh_hans": "你使用药剂时有 #% 的几率不消耗次数",
    "zh_hant": "當你使用藥劑時，有#%機率不消耗充能"
   },
-  "#% chance for mace slam skills you use yourself to cause an additional aftershock": {
-   "zh_hans": "你对自己使用的锤类猛击技能有 #% 的几率造成一次额外余震",
-   "zh_hant": "你自身使用的錘重擊技能有#%機率造成額外一次餘震"
-  },
   "#% chance for remnants you pick up to count as picking up an additional remnant": {
    "zh_hans": "你拾取的残片有 #% 的几率视作拾取了一个额外残片",
    "zh_hant": "你拾起痕跡時，有#%機率視為拾起額外一個痕跡"
@@ -229,14 +217,6 @@
    "zh_hans": "击中时有 #% 的几率额外积累一次连击",
    "zh_hant": "擊中時有#%機率額外累積一個連擊"
   },
-  "#% chance to cause bleeding on hit": {
-   "zh_hans": "击中有 #% 的几率造成流血",
-   "zh_hant": "擊中時有#%機率造成流血"
-  },
-  "#% chance to chain an additional time": {
-   "zh_hans": "#% 的几率额外连锁一次",
-   "zh_hant": "有#%機率額外連鎖一次"
-  },
   "#% chance to daze on hit": {
    "zh_hans": "击中时有 #% 的几率使目标恍惚",
    "zh_hant": "擊中時有#%機率造成目眩"
@@ -257,17 +237,9 @@
    "zh_hans": "此武器进行造成最后一击时有 #% 的几率获得猛攻",
    "zh_hant": "以此武器擊中且為最後一擊時，有#%機率獲得猛攻"
   },
-  "#% chance to inflict bleeding on hit": {
-   "zh_hans": "击中时有 #% 的几率造成流血",
-   "zh_hant": "擊中時有#%機率造成流血"
-  },
   "#% chance to maim on hit": {
    "zh_hans": "击中时有 #% 的几率造成瘫痪",
    "zh_hant": "擊中時有#%機率造成癱瘓"
-  },
-  "#% chance to pierce an enemy": {
-   "zh_hans": "#% 的几率穿透一个敌人",
-   "zh_hant": "有#%機率穿透一個敵人"
   },
   "#% chance to poison on hit": {
    "zh_hans": "击中时有 #% 的几率使目标中毒",
@@ -405,10 +377,6 @@
    "zh_hans": "施法速度提高 #%",
    "zh_hant": "增加#%施法速度"
   },
-  "#% increased cast speed during any flask effect": {
-   "zh_hans": "药剂持续期间，施法速度提高 #%",
-   "zh_hant": "在任何藥劑效果期間，增加#%施放速度"
-  },
   "#% increased cast speed for each different non-instant spell you've cast recently": {
    "zh_hans": "近期每施放一个不同的非瞬发法术，施法速度提高 #%",
    "zh_hant": "你近期每施放一個不同的非瞬發法術，增加#%施法速度"
@@ -429,10 +397,6 @@
    "zh_hans": "造成异常状态的几率提高 #%",
    "zh_hant": "增加#%造成異常狀態的機率"
   },
-  "#% increased chance to inflict bleeding": {
-   "zh_hans": "造成流血的几率提高 #%",
-   "zh_hant": "增加#%造成流血的機率"
-  },
   "#% increased chance to poison": {
    "zh_hans": "中毒几率提高 #%",
    "zh_hant": "增加#%中毒機率"
@@ -444,10 +408,6 @@
   "#% increased chaos damage": {
    "zh_hans": "混沌伤害提高 #%",
    "zh_hant": "增加#%混沌傷害"
-  },
-  "#% increased charges": {
-   "zh_hans": "充能次数提高 #%",
-   "zh_hant": "增加#%充能"
   },
   "#% increased charges gained": {
    "zh_hans": "获得的充能提高 #%",
@@ -468,10 +428,6 @@
   "#% increased cold damage": {
    "zh_hans": "冰霜伤害提高 #%",
    "zh_hant": "增加#%冰冷傷害"
-  },
-  "#% increased cold damage if you've collected a cold infusion in the last # seconds": {
-   "zh_hans": "若你在过去 8 秒内收集了一个冰霜灌注，冰霜伤害提高 #%",
-   "zh_hant": "若你在過去8秒內拾起了冰冷灌注，增加#%冰冷傷害"
   },
   "#% increased cooldown recovery rate": {
    "zh_hans": "冷却回复速度提高 #%",
@@ -516,10 +472,6 @@
   "#% increased critical hit chance for spells": {
    "zh_hans": "法术暴击率提高 #%",
    "zh_hant": "增加#%法術暴擊率"
-  },
-  "#% increased critical hit chance with traps": {
-   "zh_hans": "陷阱暴击率提高 #%",
-   "zh_hant": "增加#%陷阱的暴擊率"
   },
   "#% increased critical spell damage bonus": {
    "zh_hans": "法术暴击伤害加成提高 #%",
@@ -737,10 +689,6 @@
    "zh_hans": "火焰伤害提高 #%",
    "zh_hant": "增加#%火焰傷害"
   },
-  "#% increased fire damage if you've collected a fire infusion in the last # seconds": {
-   "zh_hans": "若你在过去 8 秒内收集了一个火焰灌注，火焰伤害提高 #%",
-   "zh_hant": "若你在過去8秒內拾起了火焰灌注，增加#%火焰傷害"
-  },
   "#% increased flammability magnitude": {
    "zh_hans": "易燃强度提高 #%",
    "zh_hant": "增加#%易燃幅度"
@@ -792,14 +740,6 @@
   "#% increased glory generation for banner skills": {
    "zh_hans": "旗帜技能的荣耀产生速度提高 #%",
    "zh_hant": "鬥旗技能增加#%生成的榮耀"
-  },
-  "#% increased grenade damage": {
-   "zh_hans": "榴弹伤害提高 #%",
-   "zh_hant": "增加#%擲彈傷害"
-  },
-  "#% increased grenade duration": {
-   "zh_hans": "榴弹持续时间提高 #%",
-   "zh_hant": "增加#%擲彈持續時間"
   },
   "#% increased hazard damage": {
    "zh_hans": "危害伤害提高 #%",
@@ -856,10 +796,6 @@
   "#% increased lightning damage": {
    "zh_hans": "闪电伤害提高 #%",
    "zh_hant": "增加#%閃電傷害"
-  },
-  "#% increased lightning damage if you've collected a lightning infusion in the last # seconds": {
-   "zh_hans": "若你在过去 8 秒内收集了一个闪电灌注，闪电伤害提高 #%",
-   "zh_hant": "若你在過去8秒內拾起了閃電灌注，增加#%閃電傷害"
   },
   "#% increased magnitude of abyssal wasting you inflict": {
    "zh_hans": "你施加的深渊损耗强度提高 #%",
@@ -1161,10 +1097,6 @@
    "zh_hans": "你的图腾放置速度提高 #%",
    "zh_hant": "增加#%圖騰設置速度"
   },
-  "#% increased trap damage": {
-   "zh_hans": "陷阱伤害提高 #%",
-   "zh_hant": "增加#%陷阱傷害"
-  },
   "#% increased warcry buff effect": {
    "zh_hans": "战吼的增益效果提高 #%",
    "zh_hant": "增加#%戰吼增益效果"
@@ -1232,10 +1164,6 @@
   "#% of physical damage from hits taken as chaos damage": {
    "zh_hans": "受到击中物理伤害的 #% 转化为混沌伤害",
    "zh_hant": "承受#%的擊中物理傷害視為混沌傷害"
-  },
-  "#% of physical damage taken as lightning while your shield is raised": {
-   "zh_hans": "举起盾牌时，受到物理伤害的 #% 转化为闪电伤害",
-   "zh_hant": "當你舉起盾牌時，你承受的#%物理傷害視為閃電傷害"
   },
   "#% of recovery applied instantly": {
    "zh_hans": "立即回复#% 回复量",
@@ -1313,10 +1241,6 @@
    "zh_hans": "若你近期使用过咒符，你受到的减益的减速强度降低 #%",
    "zh_hant": "若你近期使用過護符，減少#%你身上的減益效果緩速程度"
   },
-  "#% surpassing chance to fire an additional arrow": {
-   "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
-   "zh_hant": "+#%滿溢機率發射額外一枚箭矢"
-  },
   "#% surpassing chance to fire an additional projectile": {
    "zh_hans": "+#% 的溢出几率发射一个额外投射物",
    "zh_hant": "+#%滿溢機率發射一發額外投射物"
@@ -1357,10 +1281,6 @@
    "zh_hans": "+#% 暴击伤害加成",
    "zh_hant": "+#%的暴擊傷害加成"
   },
-  "#% to critical damage bonus with traps": {
-   "zh_hans": "+#% 陷阱暴击伤害加成",
-   "zh_hant": "+#%陷阱暴擊傷害加成"
-  },
   "#% to critical hit chance": {
    "zh_hans": "暴击几率 +#%",
    "zh_hant": "+#%暴擊率"
@@ -1376,10 +1296,6 @@
   "#% to fire spell critical hit chance": {
    "zh_hans": "火焰法术暴击率提高 +#%",
    "zh_hant": "火焰法術暴擊機率+#%"
-  },
-  "#% to gain archon of undeath when you create an offering": {
-   "zh_hans": "你生成奉献时，有 #% 的几率获得亡灵执政官",
-   "zh_hant": "當你創造一個奉獻時，有#%機率獲得亡靈統治者"
   },
   "#% to lightning and chaos resistances": {
    "zh_hans": "+#% 闪电与混沌抗性",
@@ -1505,25 +1421,9 @@
    "zh_hans": "同时获得 # 防卫",
    "zh_hant": "同時賦予#層守護"
   },
-  "anaemia allows # corrupted blood debuffs to be inflicted on enemies": {
-   "zh_hans": "贫血使敌人可被额外施加 +# 层腐化之血减益",
-   "zh_hant": "缺血允許敵人被施加+#層腐化之血減益"
-  },
   "archon recovery period expires #% faster": {
    "zh_hans": "执政官间隔期的消减速度加快 #%",
    "zh_hant": "統治者增益效果恢復期加快#%"
-  },
-  "attacks with this weapon penetrate #% cold resistance": {
-   "zh_hans": "该武器的攻击穿透 #% 的冰霜抗性",
-   "zh_hant": "此武器的攻擊穿透#%的冰冷抗性"
-  },
-  "attacks with this weapon penetrate #% fire resistance": {
-   "zh_hans": "该武器的攻击穿透 #% 的火焰抗性",
-   "zh_hant": "此武器的攻擊穿透#%的火焰抗性"
-  },
-  "attacks with this weapon penetrate #% lightning resistance": {
-   "zh_hans": "该武器的攻击穿透 #% 的闪电抗性",
-   "zh_hant": "此武器的攻擊穿透#%的閃電抗性"
   },
   "aura skills have #% increased magnitudes": {
    "zh_hans": "光环技能的强度提高 #%",
@@ -1697,10 +1597,6 @@
    "zh_hans": "获得相当于伤害 #% 的额外物理伤害",
    "zh_hant": "獲得等同於傷害#%的額外物理傷害"
   },
-  "gain #% of elemental damage as extra cold damage": {
-   "zh_hans": "获得相当于元素伤害 #% 的额外冰霜伤害",
-   "zh_hant": "獲得等同於#%元素傷害的額外冰冷傷害"
-  },
   "gain #% of maximum mana as armour": {
    "zh_hans": "获得魔力上限 #% 的护甲",
    "zh_hant": "獲得等同於最大魔力#%的護甲值"
@@ -1708,14 +1604,6 @@
   "gain #% of physical damage as extra cold damage": {
    "zh_hans": "获得额外冰霜伤害， 其数值等同于物理伤害的 #%",
    "zh_hant": "獲得等同於#%物理傷害的額外冰冷傷害"
-  },
-  "gain additional ailment threshold equal to #% of maximum energy shield": {
-   "zh_hans": "获得额外异常状态阈值，相当于能量护盾上限的 #%",
-   "zh_hant": "獲得等同於最大能量護盾#%的額外異常狀態門檻"
-  },
-  "gain additional stun threshold equal to #% of maximum energy shield": {
-   "zh_hans": "获得相当于能量护盾上限 #% 的晕眩阈值",
-   "zh_hant": "獲得等同於最大能量護盾#%的額外暈眩門檻"
   },
   "gain deflection rating equal to #% of evasion rating": {
    "zh_hans": "获得相当于闪避值 #% 的偏转值",
@@ -1768,10 +1656,6 @@
   "increases and reductions to projectile speed also apply to damage with bows": {
    "zh_hans": "投射物速度的增幅和减益也会作用于弓类伤害",
    "zh_hant": "投射物速度增減也會套用於弓的傷害"
-  },
-  "inflict anaemia on hit": {
-   "zh_hans": "击中时施加贫血",
-   "zh_hant": "擊中時施加缺血"
   },
   "inflict elemental exposure on hit while you have a ruby and an emerald socketed in your tree": {
    "zh_hans": "当你镶嵌有一颗红玉和一颗翡翠时，击中会施加元素曝露",
@@ -1852,10 +1736,6 @@
   "mark skills have #% increased use speed": {
    "zh_hans": "印记技能的施法速度提高 #%",
    "zh_hant": "增加#%印記技能的施法速度"
-  },
-  "melee attack skills have # to maximum number of summoned totems": {
-   "zh_hans": "近战攻击技能获得 +# 召唤图腾数量上限",
-   "zh_hant": "近戰攻擊技能+#召喚圖騰的最大數量"
   },
   "meta skills gain #% increased energy": {
    "zh_hans": "非凡技能获得的能量提高 #%",
@@ -2065,10 +1945,6 @@
    "zh_hans": "生成裂缝的技能有 #% 几率生成一道额外裂缝",
    "zh_hant": "創造裂縫的技能有#%機率創造額外一道裂縫"
   },
-  "spell skills have # to maximum number of summoned totems": {
-   "zh_hans": "法术技能获得 +# 召唤图腾数量上限",
-   "zh_hant": "法術技能+#召喚圖騰的最大數量"
-  },
   "spell skills have #% increased area of effect": {
    "zh_hans": "法术技能的效果区域提高 #%",
    "zh_hant": "法術技能增加#%範圍效果"
@@ -2100,10 +1976,6 @@
   "you cannot be hindered": {
    "zh_hans": "你无法被缓速",
    "zh_hant": "你不能被阻礙"
-  },
-  "you take #% of damage from blocked hits with a raised shield": {
-   "zh_hans": "主动举起盾牌格挡时，被格挡的击中对你造成 #% 伤害",
-   "zh_hant": "你僅承受舉起盾牌格檔的#%擊中傷害。"
   },
   "your heavy stun buildup empties #% faster": {
    "zh_hans": "你的重度晕眩积蓄清空速度加快 #%",
@@ -2157,21 +2029,6 @@
      "key": "break armour equal to #% of physical damage dealt",
      "zh_hans": "粉碎护甲，相当于造成物理伤害的 #%",
      "zh_hant": "破壞的護甲值等同於造成的#%物理傷害"
-    }
-   ]
-  },
-  "AbyssMod1HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks": {
-   "affix": {
-    "en": "of Amanamu",
-    "zh_hans": "阿曼娜姆之",
-    "zh_hant": "阿姆那姆之"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% chance for mace slam skills you use yourself to cause an additional aftershock",
-     "zh_hans": "你对自己使用的锤类猛击技能有 #% 的几率造成一次额外余震",
-     "zh_hant": "你自身使用的錘重擊技能有#%機率造成額外一次餘震"
     }
    ]
   },
@@ -2280,21 +2137,6 @@
     }
    ]
   },
-  "AbyssMod2HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks": {
-   "affix": {
-    "en": "of Amanamu",
-    "zh_hans": "阿曼娜姆之",
-    "zh_hant": "阿姆那姆之"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% chance for mace slam skills you use yourself to cause an additional aftershock",
-     "zh_hans": "你对自己使用的锤类猛击技能有 #% 的几率造成一次额外余震",
-     "zh_hant": "你自身使用的錘重擊技能有#%機率造成額外一次餘震"
-    }
-   ]
-  },
   "AbyssMod2HMaceKurgalPrefixEmpoweredAttackDamage": {
    "affix": {
     "en": "Kurgal's",
@@ -2387,21 +2229,6 @@
      "key": "#% increased cost efficiency of attacks",
      "zh_hans": "攻击的消耗效能提高 #%",
      "zh_hant": "增加#%攻擊消耗效用"
-    }
-   ]
-  },
-  "AbyssModAllMacesUlamanPrefixMaximumMeleeAttackTotems": {
-   "affix": {
-    "en": "Ulaman's",
-    "zh_hans": "乌拉曼的",
-    "zh_hant": "烏拉曼的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "melee attack skills have # to maximum number of summoned totems",
-     "zh_hans": "近战攻击技能获得 +# 召唤图腾数量上限",
-     "zh_hant": "近戰攻擊技能+#召喚圖騰的最大數量"
     }
    ]
   },
@@ -3205,21 +3032,6 @@
     }
    ]
   },
-  "AbyssModBowSpearAmanamuSuffixChancePierceAdditionalTime": {
-   "affix": {
-    "en": "of Amanamu",
-    "zh_hans": "阿曼娜姆之",
-    "zh_hant": "阿姆那姆之"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
-    }
-   ]
-  },
   "AbyssModBowSpearAmanamuSuffixCompanionAndLocalAttackSpeed": {
    "affix": {
     "en": "of Amanamu",
@@ -3335,26 +3147,6 @@
     }
    ]
   },
-  "AbyssModCrossbowAmanamuPrefixGrenadeDamageAndDuration": {
-   "affix": {
-    "en": "Amanamu's",
-    "zh_hans": "阿曼娜姆的",
-    "zh_hant": "阿姆那姆的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% increased grenade damage",
-     "zh_hans": "榴弹伤害提高 #%",
-     "zh_hant": "增加#%擲彈傷害"
-    },
-    {
-     "key": "#% increased grenade duration",
-     "zh_hans": "榴弹持续时间提高 #%",
-     "zh_hant": "增加#%擲彈持續時間"
-    }
-   ]
-  },
   "AbyssModCrossbowAmanamuSuffixAdditionalGrenadeTriggerChance": {
    "affix": {
     "en": "of Amanamu",
@@ -3412,21 +3204,6 @@
      "key": "#% increased reload speed",
      "zh_hans": "装填速度提高 #%",
      "zh_hant": "增加#%裝填速度"
-    }
-   ]
-  },
-  "AbyssModCrossbowUlamanPrefixMaximumRangedAttackTotems": {
-   "affix": {
-    "en": "Ulaman's",
-    "zh_hans": "乌拉曼的",
-    "zh_hant": "烏拉曼的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "# to maximum number of summoned ballista totems",
-     "zh_hans": "+# 召唤弩炮图腾数量上限",
-     "zh_hant": "召喚砲塔圖騰最大數量+#"
     }
    ]
   },
@@ -3535,21 +3312,6 @@
     }
    ]
   },
-  "AbyssModFocusUlamanPrefixMaximumSpellTotems": {
-   "affix": {
-    "en": "Ulaman's",
-    "zh_hans": "乌拉曼的",
-    "zh_hant": "烏拉曼的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "spell skills have # to maximum number of summoned totems",
-     "zh_hans": "法术技能获得 +# 召唤图腾数量上限",
-     "zh_hant": "法術技能+#召喚圖騰的最大數量"
-    }
-   ]
-  },
   "AbyssModFocusUlamanPrefixSpellDamageWhileWieldingMeleeWeapon": {
    "affix": {
     "en": "Ulaman's",
@@ -3610,36 +3372,6 @@
     }
    ]
   },
-  "AbyssModGenWeaponAmanamuPrefixFirePenetration": {
-   "affix": {
-    "en": "Amanamu's",
-    "zh_hans": "阿曼娜姆的",
-    "zh_hant": "阿姆那姆的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "attacks with this weapon penetrate #% fire resistance",
-     "zh_hans": "该武器的攻击穿透 #% 的火焰抗性",
-     "zh_hant": "此武器的攻擊穿透#%的火焰抗性"
-    }
-   ]
-  },
-  "AbyssModGenWeaponKurgalPrefixColdPenetration": {
-   "affix": {
-    "en": "Kurgal's",
-    "zh_hans": "古加尔的",
-    "zh_hant": "柯戈的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "attacks with this weapon penetrate #% cold resistance",
-     "zh_hans": "该武器的攻击穿透 #% 的冰霜抗性",
-     "zh_hant": "此武器的攻擊穿透#%的冰冷抗性"
-    }
-   ]
-  },
   "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
    "affix": {
     "en": "of Kurgal",
@@ -3652,21 +3384,6 @@
      "key": "#% increased cost efficiency of attacks",
      "zh_hans": "攻击的消耗效能提高 #%",
      "zh_hant": "增加#%攻擊消耗效用"
-    }
-   ]
-  },
-  "AbyssModGenWeaponUlamanPrefixLightningPenetration": {
-   "affix": {
-    "en": "Ulaman's",
-    "zh_hans": "乌拉曼的",
-    "zh_hant": "烏拉曼的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "attacks with this weapon penetrate #% lightning resistance",
-     "zh_hans": "该武器的攻击穿透 #% 的闪电抗性",
-     "zh_hant": "此武器的攻擊穿透#%的閃電抗性"
     }
    ]
   },
@@ -3772,21 +3489,6 @@
      "key": "#% increased magnitude of ailments you inflict",
      "zh_hans": "你造成的异常状态强度提高 #%",
      "zh_hant": "增加#%你所施加之異常狀態的幅度"
-    }
-   ]
-  },
-  "AbyssModGlovesUlamanSuffixBleedChance": {
-   "affix": {
-    "en": "of Ulaman",
-    "zh_hans": "乌拉曼之",
-    "zh_hant": "烏拉曼之"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% increased chance to inflict bleeding",
-     "zh_hans": "造成流血的几率提高 #%",
-     "zh_hant": "增加#%造成流血的機率"
     }
    ]
   },
@@ -5040,26 +4742,6 @@
     }
    ]
   },
-  "AbyssModShieldUlamanSuffixLightningTakenAsPhysAndGlancingWhileActiveBlocking": {
-   "affix": {
-    "en": "of Ulaman",
-    "zh_hans": "乌拉曼之",
-    "zh_hant": "烏拉曼之"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% of physical damage taken as lightning while your shield is raised",
-     "zh_hans": "举起盾牌时，受到物理伤害的 #% 转化为闪电伤害",
-     "zh_hant": "當你舉起盾牌時，你承受的#%物理傷害視為閃電傷害"
-    },
-    {
-     "key": "you take #% of damage from blocked hits with a raised shield",
-     "zh_hans": "主动举起盾牌格挡时，被格挡的击中对你造成 #% 伤害",
-     "zh_hant": "你僅承受舉起盾牌格檔的#%擊中傷害。"
-    }
-   ]
-  },
   "AbyssModShieldUlamanSuffixMaximumBlockChance": {
    "affix": {
     "en": "of Ulaman",
@@ -5532,21 +5214,6 @@
      "key": "enemies hindered by you take #% increased chaos damage",
      "zh_hans": "被你缓速的敌人受到的混沌伤害提高 #%",
      "zh_hant": "被你阻礙的敵人增加承受#%混沌傷害"
-    }
-   ]
-  },
-  "AbyssModWandUlamanPrefixBleedMagnitude": {
-   "affix": {
-    "en": "Ulaman's",
-    "zh_hans": "乌拉曼的",
-    "zh_hant": "烏拉曼的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% increased magnitude of bleeding you inflict",
-     "zh_hans": "你造成的流血强度提高 #%",
-     "zh_hant": "增加#%你所施加之流血的幅度"
     }
    ]
   },
@@ -6180,96 +5847,6 @@
     }
    ]
   },
-  "AdditionalArrowChance1": {
-   "affix": {
-    "en": "of Surplus",
-    "zh_hans": "盈余之",
-    "zh_hant": "剩餘之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% surpassing chance to fire an additional arrow",
-     "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
-     "zh_hant": "+#%滿溢機率發射額外一枚箭矢"
-    }
-   ]
-  },
-  "AdditionalArrowChance2": {
-   "affix": {
-    "en": "of Splintering",
-    "zh_hans": "碎片之",
-    "zh_hant": "分裂之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% surpassing chance to fire an additional arrow",
-     "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
-     "zh_hant": "+#%滿溢機率發射額外一枚箭矢"
-    }
-   ]
-  },
-  "AdditionalArrowChance3": {
-   "affix": {
-    "en": "of Shards",
-    "zh_hans": "碎屑之",
-    "zh_hant": "碎片之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% surpassing chance to fire an additional arrow",
-     "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
-     "zh_hant": "+#%滿溢機率發射額外一枚箭矢"
-    }
-   ]
-  },
-  "AdditionalArrowChance4": {
-   "affix": {
-    "en": "of Many",
-    "zh_hans": "繁多之",
-    "zh_hant": "眾多之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% surpassing chance to fire an additional arrow",
-     "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
-     "zh_hant": "+#%滿溢機率發射額外一枚箭矢"
-    }
-   ]
-  },
-  "AdditionalArrowChanceQuiver1": {
-   "affix": {
-    "en": "of Surplus",
-    "zh_hans": "盈余之",
-    "zh_hant": "剩餘之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% surpassing chance to fire an additional arrow",
-     "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
-     "zh_hant": "+#%滿溢機率發射額外一枚箭矢"
-    }
-   ]
-  },
-  "AdditionalArrowChanceQuiver2": {
-   "affix": {
-    "en": "of Splintering",
-    "zh_hans": "碎片之",
-    "zh_hant": "分裂之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% surpassing chance to fire an additional arrow",
-     "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
-     "zh_hant": "+#%滿溢機率發射額外一枚箭矢"
-    }
-   ]
-  },
   "AdditionalPhysicalDamageReduction1": {
    "affix": {
     "en": "of the Watchman",
@@ -6650,16 +6227,6 @@
     }
    ]
   },
-  "AlloyBallistaLimit1": {
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "# to maximum number of summoned ballista totems",
-     "zh_hans": "+# 召唤弩炮图腾数量上限",
-     "zh_hant": "召喚砲塔圖騰最大數量+#"
-    }
-   ]
-  },
   "AlloyBellLimit1": {
    "file": "ModItem",
    "lines": [
@@ -6670,36 +6237,6 @@
     }
    ]
   },
-  "AlloyCastSpeedDamageAsExtraColdHybrid1": {
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased cast speed",
-     "zh_hans": "施法速度提高 #%",
-     "zh_hant": "增加#%施法速度"
-    },
-    {
-     "key": "gain #% of elemental damage as extra cold damage",
-     "zh_hans": "获得相当于元素伤害 #% 的额外冰霜伤害",
-     "zh_hant": "獲得等同於#%元素傷害的額外冰冷傷害"
-    }
-   ]
-  },
-  "AlloyCastSpeedDamageAsExtraColdHybridOneHand1": {
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased cast speed",
-     "zh_hans": "施法速度提高 #%",
-     "zh_hant": "增加#%施法速度"
-    },
-    {
-     "key": "gain #% of elemental damage as extra cold damage",
-     "zh_hans": "获得相当于元素伤害 #% 的额外冰霜伤害",
-     "zh_hant": "獲得等同於#%元素傷害的額外冰冷傷害"
-    }
-   ]
-  },
   "AlloyCastSpeedGloves1": {
    "file": "ModItem",
    "lines": [
@@ -6707,16 +6244,6 @@
      "key": "#% increased cast speed",
      "zh_hans": "施法速度提高 #%",
      "zh_hant": "增加#%施法速度"
-    }
-   ]
-  },
-  "AlloyChanceToChain1": {
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% chance to chain an additional time",
-     "zh_hans": "#% 的几率额外连锁一次",
-     "zh_hant": "有#%機率額外連鎖一次"
     }
    ]
   },
@@ -7212,81 +6739,6 @@
      "key": "#% of armour also applies to elemental damage",
      "zh_hans": "+#% 的护甲同样作用于元素伤害",
      "zh_hant": "+#%的護甲值也會套用至元素傷害"
-    }
-   ]
-  },
-  "ArrowPierceChance1": {
-   "affix": {
-    "en": "of Piercing",
-    "zh_hans": "刺穿之",
-    "zh_hant": "刺穿之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
-    }
-   ]
-  },
-  "ArrowPierceChance2": {
-   "affix": {
-    "en": "of Drilling",
-    "zh_hans": "钻取之",
-    "zh_hant": "訓練之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
-    }
-   ]
-  },
-  "ArrowPierceChance3": {
-   "affix": {
-    "en": "of Puncturing",
-    "zh_hans": "穿孔之",
-    "zh_hant": "穿孔之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
-    }
-   ]
-  },
-  "ArrowPierceChance4": {
-   "affix": {
-    "en": "of Skewering",
-    "zh_hans": "穿钩之",
-    "zh_hant": "串起之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
-    }
-   ]
-  },
-  "ArrowPierceChance5": {
-   "affix": {
-    "en": "of Penetrating",
-    "zh_hans": "穿透之",
-    "zh_hant": "穿透之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
     }
    ]
   },
@@ -8637,66 +8089,6 @@
      "key": "#% increased warcry speed",
      "zh_hans": "战吼速度提高 #%",
      "zh_hant": "增加#%戰吼速度"
-    }
-   ]
-  },
-  "CastSpeedDuringManaFlaskEffect1": {
-   "affix": {
-    "en": "of Hurrying",
-    "zh_hans": "匆忙之",
-    "zh_hant": "匆忙之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased cast speed during any flask effect",
-     "zh_hans": "药剂持续期间，施法速度提高 #%",
-     "zh_hant": "在任何藥劑效果期間，增加#%施放速度"
-    }
-   ]
-  },
-  "CastSpeedDuringManaFlaskEffect2": {
-   "affix": {
-    "en": "of Quickening",
-    "zh_hans": "提速之",
-    "zh_hant": "靈動之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased cast speed during any flask effect",
-     "zh_hans": "药剂持续期间，施法速度提高 #%",
-     "zh_hant": "在任何藥劑效果期間，增加#%施放速度"
-    }
-   ]
-  },
-  "CastSpeedDuringManaFlaskEffect3": {
-   "affix": {
-    "en": "of Hastening",
-    "zh_hans": "急速之",
-    "zh_hant": "急速之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased cast speed during any flask effect",
-     "zh_hans": "药剂持续期间，施法速度提高 #%",
-     "zh_hant": "在任何藥劑效果期間，增加#%施放速度"
-    }
-   ]
-  },
-  "CastSpeedDuringManaFlaskEffect4": {
-   "affix": {
-    "en": "of Accelerating",
-    "zh_hans": "促进之",
-    "zh_hant": "加速之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased cast speed during any flask effect",
-     "zh_hans": "药剂持续期间，施法速度提高 #%",
-     "zh_hant": "在任何藥劑效果期間，增加#%施放速度"
     }
    ]
   },
@@ -10165,16 +9557,6 @@
     }
    ]
   },
-  "CorruptionChanceToPierce1": {
-   "file": "ModCorrupted",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
-    }
-   ]
-  },
   "CorruptionChaosResistance1": {
    "file": "ModCorrupted",
    "lines": [
@@ -10795,16 +10177,6 @@
     }
    ]
   },
-  "CorruptionLocalChanceToBleed1": {
-   "file": "ModCorrupted",
-   "lines": [
-    {
-     "key": "#% chance to cause bleeding on hit",
-     "zh_hans": "击中有 #% 的几率造成流血",
-     "zh_hant": "擊中時有#%機率造成流血"
-    }
-   ]
-  },
   "CorruptionLocalChanceToBlind1": {
    "file": "ModCorrupted",
    "lines": [
@@ -11282,16 +10654,6 @@
      "key": "projectiles have #% chance to chain an additional time from terrain",
      "zh_hans": "投射物击中地形时有 #% 的几率额外连锁一次",
      "zh_hant": "投射物有#%機率從地形額外連鎖一次"
-    }
-   ]
-  },
-  "CorruptionUpgradeChanceToPierce1": {
-   "file": "ModItemExclusive",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
     }
    ]
   },
@@ -11872,16 +11234,6 @@
      "key": "#% increased block chance",
      "zh_hans": "格挡几率提高 #%",
      "zh_hant": "增加#%格擋率"
-    }
-   ]
-  },
-  "CorruptionUpgradeLocalChanceToBleed1": {
-   "file": "ModItemExclusive",
-   "lines": [
-    {
-     "key": "#% chance to cause bleeding on hit",
-     "zh_hans": "击中有 #% 的几率造成流血",
-     "zh_hant": "擊中時有#%機率造成流血"
     }
    ]
   },
@@ -14670,96 +14022,6 @@
     }
    ]
   },
-  "FlaskExtraCharges1": {
-   "affix": {
-    "en": "of the Wide",
-    "zh_hans": "宽大之",
-    "zh_hant": "寬的"
-   },
-   "file": "ModCharm",
-   "lines": [
-    {
-     "key": "#% increased charges",
-     "zh_hans": "充能次数提高 #%",
-     "zh_hant": "增加#%充能"
-    }
-   ]
-  },
-  "FlaskExtraCharges2__": {
-   "affix": {
-    "en": "of the Copious",
-    "zh_hans": "丰富之",
-    "zh_hant": "豐產的"
-   },
-   "file": "ModCharm",
-   "lines": [
-    {
-     "key": "#% increased charges",
-     "zh_hans": "充能次数提高 #%",
-     "zh_hant": "增加#%充能"
-    }
-   ]
-  },
-  "FlaskExtraCharges3_": {
-   "affix": {
-    "en": "of the Plentiful",
-    "zh_hans": "丰厚之",
-    "zh_hant": "充足的"
-   },
-   "file": "ModCharm",
-   "lines": [
-    {
-     "key": "#% increased charges",
-     "zh_hans": "充能次数提高 #%",
-     "zh_hant": "增加#%充能"
-    }
-   ]
-  },
-  "FlaskExtraCharges4__": {
-   "affix": {
-    "en": "of the Bountiful",
-    "zh_hans": "充裕之",
-    "zh_hant": "富裕的"
-   },
-   "file": "ModCharm",
-   "lines": [
-    {
-     "key": "#% increased charges",
-     "zh_hans": "充能次数提高 #%",
-     "zh_hant": "增加#%充能"
-    }
-   ]
-  },
-  "FlaskExtraCharges5": {
-   "affix": {
-    "en": "of the Abundant",
-    "zh_hans": "充足之",
-    "zh_hant": "富裕之"
-   },
-   "file": "ModCharm",
-   "lines": [
-    {
-     "key": "#% increased charges",
-     "zh_hans": "充能次数提高 #%",
-     "zh_hant": "增加#%充能"
-    }
-   ]
-  },
-  "FlaskExtraCharges6": {
-   "affix": {
-    "en": "of the Ample",
-    "zh_hans": "丰沛之",
-    "zh_hant": "慷慨之"
-   },
-   "file": "ModCharm",
-   "lines": [
-    {
-     "key": "#% increased charges",
-     "zh_hans": "充能次数提高 #%",
-     "zh_hant": "增加#%充能"
-    }
-   ]
-  },
   "FlaskExtraLifeCostsMana1": {
    "affix": {
     "en": "Impairing",
@@ -15595,26 +14857,6 @@
     }
    ]
   },
-  "GenesisTreeAmuletAnaemiaOnHit": {
-   "affix": {
-    "en": "Uul-Netol's",
-    "zh_hans": "乌尔尼多的",
-    "zh_hant": "烏爾尼多的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "inflict anaemia on hit",
-     "zh_hans": "击中时施加贫血",
-     "zh_hant": "擊中時施加缺血"
-    },
-    {
-     "key": "anaemia allows # corrupted blood debuffs to be inflicted on enemies",
-     "zh_hans": "贫血使敌人可被额外施加 +# 层腐化之血减益",
-     "zh_hant": "缺血允許敵人被施加+#層腐化之血減益"
-    }
-   ]
-  },
   "GenesisTreeAmuletColdDamageAsPortionOfDamage": {
    "affix": {
     "en": "Tul's",
@@ -15660,21 +14902,6 @@
     }
    ]
   },
-  "GenesisTreeBeltArchonUndeathOnOfferingUse": {
-   "affix": {
-    "en": "of Unending",
-    "zh_hans": "不断之",
-    "zh_hant": "無盡之"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% to gain archon of undeath when you create an offering",
-     "zh_hans": "你生成奉献时，有 #% 的几率获得亡灵执政官",
-     "zh_hant": "當你創造一個奉獻時，有#%機率獲得亡靈統治者"
-    }
-   ]
-  },
   "GenesisTreeBeltChanceToNotConsumeInfusionIfLostArchonPast6Seconds": {
    "affix": {
     "en": "of Reverberation",
@@ -15690,21 +14917,6 @@
     }
    ]
   },
-  "GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8Seconds": {
-   "affix": {
-    "en": "Glacial",
-    "zh_hans": "冰川的",
-    "zh_hant": "冰川的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% increased cold damage if you've collected a cold infusion in the last # seconds",
-     "zh_hans": "若你在过去 8 秒内收集了一个冰霜灌注，冰霜伤害提高 #%",
-     "zh_hant": "若你在過去8秒內拾起了冰冷灌注，增加#%冰冷傷害"
-    }
-   ]
-  },
   "GenesisTreeBeltDamageRemovedFromSpectres": {
    "affix": {
     "en": "Underling's",
@@ -15717,36 +14929,6 @@
      "key": "#% of damage from hits is taken from your spectres' life before you",
      "zh_hans": "有 #% 被击中的伤害优先由你的灵体承受",
      "zh_hant": "被擊中時，生命值所受的#%傷害由你的幽魂扣除"
-    }
-   ]
-  },
-  "GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8Seconds": {
-   "affix": {
-    "en": "Erupting",
-    "zh_hans": "喷发的",
-    "zh_hant": "噴發的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% increased fire damage if you've collected a fire infusion in the last # seconds",
-     "zh_hans": "若你在过去 8 秒内收集了一个火焰灌注，火焰伤害提高 #%",
-     "zh_hant": "若你在過去8秒內拾起了火焰灌注，增加#%火焰傷害"
-    }
-   ]
-  },
-  "GenesisTreeBeltLightningDamageIfLightningInfusionCollectedLast8Seconds": {
-   "affix": {
-    "en": "Energising",
-    "zh_hans": "活力的",
-    "zh_hant": "充能的"
-   },
-   "file": "ModVeiled",
-   "lines": [
-    {
-     "key": "#% increased lightning damage if you've collected a lightning infusion in the last # seconds",
-     "zh_hans": "若你在过去 8 秒内收集了一个闪电灌注，闪电伤害提高 #%",
-     "zh_hant": "若你在過去8秒內拾起了閃電灌注，增加#%閃電傷害"
     }
    ]
   },
@@ -17487,81 +16669,6 @@
      "key": "# to level of all spell skills",
      "zh_hans": "所有法术技能等级 +#",
      "zh_hant": "全部法術技能等級+#"
-    }
-   ]
-  },
-  "GlobalTrapSkillGemLevelWeapon1": {
-   "affix": {
-    "en": "of Explosives",
-    "zh_hans": "炸药之",
-    "zh_hant": "爆裂之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "# to level of all trap skill gems",
-     "zh_hans": "所有陷阱技能宝石等级提高 +#",
-     "zh_hant": "全部陷阱技能寶石的等級+#"
-    }
-   ]
-  },
-  "GlobalTrapSkillGemLevelWeapon2": {
-   "affix": {
-    "en": "of Shrapnel",
-    "zh_hans": "破片之",
-    "zh_hant": "彈片之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "# to level of all trap skill gems",
-     "zh_hans": "所有陷阱技能宝石等级提高 +#",
-     "zh_hant": "全部陷阱技能寶石的等級+#"
-    }
-   ]
-  },
-  "GlobalTrapSkillGemLevelWeapon3": {
-   "affix": {
-    "en": "of Sabotage",
-    "zh_hans": "残害之",
-    "zh_hant": "破壞之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "# to level of all trap skill gems",
-     "zh_hans": "所有陷阱技能宝石等级提高 +#",
-     "zh_hant": "全部陷阱技能寶石的等級+#"
-    }
-   ]
-  },
-  "GlobalTrapSkillGemLevelWeapon4": {
-   "affix": {
-    "en": "of Detonation",
-    "zh_hans": "引爆之",
-    "zh_hant": "爆破之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "# to level of all trap skill gems",
-     "zh_hans": "所有陷阱技能宝石等级提高 +#",
-     "zh_hant": "全部陷阱技能寶石的等級+#"
-    }
-   ]
-  },
-  "GlobalTrapSkillGemLevelWeapon5": {
-   "affix": {
-    "en": "of Pyrotechnics",
-    "zh_hans": "烟火之",
-    "zh_hant": "煙花之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "# to level of all trap skill gems",
-     "zh_hans": "所有陷阱技能宝石等级提高 +#",
-     "zh_hant": "全部陷阱技能寶石的等級+#"
     }
    ]
   },
@@ -19875,21 +18982,6 @@
     }
    ]
   },
-  "JewelAilmentThresholdfromEnergyShield": {
-   "affix": {
-    "en": "of Inuring",
-    "zh_hans": "侵略之",
-    "zh_hant": "習慣之"
-   },
-   "file": "ModJewel",
-   "lines": [
-    {
-     "key": "gain additional ailment threshold equal to #% of maximum energy shield",
-     "zh_hans": "获得额外异常状态阈值，相当于能量护盾上限的 #%",
-     "zh_hant": "獲得等同於最大能量護盾#%的額外異常狀態門檻"
-    }
-   ]
-  },
   "JewelAreaofEffect": {
    "affix": {
     "en": "Blasting",
@@ -20052,21 +19144,6 @@
      "key": "#% increased glory generation for banner skills",
      "zh_hans": "旗帜技能的荣耀产生速度提高 #%",
      "zh_hant": "鬥旗技能增加#%生成的榮耀"
-    }
-   ]
-  },
-  "JewelBleedingChance": {
-   "affix": {
-    "en": "Bleeding",
-    "zh_hans": "流血的",
-    "zh_hant": "流血的"
-   },
-   "file": "ModJewel",
-   "lines": [
-    {
-     "key": "#% chance to inflict bleeding on hit",
-     "zh_hans": "击中时有 #% 的几率造成流血",
-     "zh_hant": "擊中時有#%機率造成流血"
     }
    ]
   },
@@ -21570,21 +20647,6 @@
     }
    ]
   },
-  "JewelPiercingProjectiles": {
-   "affix": {
-    "en": "of Piercing",
-    "zh_hans": "刺穿之",
-    "zh_hant": "刺痛之"
-   },
-   "file": "ModJewel",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
-    }
-   ]
-  },
   "JewelPinBuildup": {
    "affix": {
     "en": "of Pinning",
@@ -22062,21 +21124,6 @@
      "key": "#% increased stun threshold if you haven't been stunned recently",
      "zh_hans": "若你近期未被晕眩，晕眩阈值提高 #%",
      "zh_hant": "若你近期未遭暈眩，增加#%暈眩門檻"
-    }
-   ]
-  },
-  "JewelStunThresholdfromEnergyShield": {
-   "affix": {
-    "en": "of Barriers",
-    "zh_hans": "屏障之",
-    "zh_hant": "屏障之"
-   },
-   "file": "ModJewel",
-   "lines": [
-    {
-     "key": "gain additional stun threshold equal to #% of maximum energy shield",
-     "zh_hans": "获得相当于能量护盾上限 #% 的晕眩阈值",
-     "zh_hant": "獲得等同於最大能量護盾#%的額外暈眩門檻"
     }
    ]
   },
@@ -30840,36 +29887,6 @@
     }
    ]
   },
-  "MarksmanInfluenceChanceToPierce1": {
-   "affix": {
-    "en": "of the Hunt",
-    "zh_hans": "of the Hunt",
-    "zh_hant": "of the Hunt"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
-    }
-   ]
-  },
-  "MarksmanInfluenceChanceToPierce2": {
-   "affix": {
-    "en": "of the Hunt",
-    "zh_hans": "of the Hunt",
-    "zh_hant": "of the Hunt"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% chance to pierce an enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
-    }
-   ]
-  },
   "MarksmanInfluenceCriticalHitChance1": {
    "affix": {
     "en": "of the Hunt",
@@ -38340,446 +37357,6 @@
     }
    ]
   },
-  "TrapCriticalStrikeChance1": {
-   "affix": {
-    "en": "of Menace",
-    "zh_hans": "威胁之",
-    "zh_hant": "威脅之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased critical hit chance with traps",
-     "zh_hans": "陷阱暴击率提高 #%",
-     "zh_hant": "增加#%陷阱的暴擊率"
-    }
-   ]
-  },
-  "TrapCriticalStrikeChance2": {
-   "affix": {
-    "en": "of Havoc",
-    "zh_hans": "浩劫之",
-    "zh_hant": "浩劫之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased critical hit chance with traps",
-     "zh_hans": "陷阱暴击率提高 #%",
-     "zh_hant": "增加#%陷阱的暴擊率"
-    }
-   ]
-  },
-  "TrapCriticalStrikeChance3": {
-   "affix": {
-    "en": "of Disaster",
-    "zh_hans": "灾害之",
-    "zh_hant": "災害之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased critical hit chance with traps",
-     "zh_hans": "陷阱暴击率提高 #%",
-     "zh_hant": "增加#%陷阱的暴擊率"
-    }
-   ]
-  },
-  "TrapCriticalStrikeChance4": {
-   "affix": {
-    "en": "of Calamity",
-    "zh_hans": "灾难之",
-    "zh_hant": "血禍之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased critical hit chance with traps",
-     "zh_hans": "陷阱暴击率提高 #%",
-     "zh_hant": "增加#%陷阱的暴擊率"
-    }
-   ]
-  },
-  "TrapCriticalStrikeChance5": {
-   "affix": {
-    "en": "of Ruin",
-    "zh_hans": "灭绝之",
-    "zh_hant": "滅絕之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased critical hit chance with traps",
-     "zh_hans": "陷阱暴击率提高 #%",
-     "zh_hant": "增加#%陷阱的暴擊率"
-    }
-   ]
-  },
-  "TrapCriticalStrikeChance6": {
-   "affix": {
-    "en": "of Unmaking",
-    "zh_hans": "解构之",
-    "zh_hant": "奪位之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased critical hit chance with traps",
-     "zh_hans": "陷阱暴击率提高 #%",
-     "zh_hant": "增加#%陷阱的暴擊率"
-    }
-   ]
-  },
-  "TrapCriticalStrikeMultiplier1": {
-   "affix": {
-    "en": "of Ire",
-    "zh_hans": "怒火之",
-    "zh_hant": "怒火之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% to critical damage bonus with traps",
-     "zh_hans": "+#% 陷阱暴击伤害加成",
-     "zh_hant": "+#%陷阱暴擊傷害加成"
-    }
-   ]
-  },
-  "TrapCriticalStrikeMultiplier2": {
-   "affix": {
-    "en": "of Anger",
-    "zh_hans": "愤怒之",
-    "zh_hant": "憤怒之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% to critical damage bonus with traps",
-     "zh_hans": "+#% 陷阱暴击伤害加成",
-     "zh_hant": "+#%陷阱暴擊傷害加成"
-    }
-   ]
-  },
-  "TrapCriticalStrikeMultiplier3": {
-   "affix": {
-    "en": "of Rage",
-    "zh_hans": "震怒之",
-    "zh_hant": "狂怒之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% to critical damage bonus with traps",
-     "zh_hans": "+#% 陷阱暴击伤害加成",
-     "zh_hant": "+#%陷阱暴擊傷害加成"
-    }
-   ]
-  },
-  "TrapCriticalStrikeMultiplier4": {
-   "affix": {
-    "en": "of Fury",
-    "zh_hans": "狂暴之",
-    "zh_hant": "憤恨之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% to critical damage bonus with traps",
-     "zh_hans": "+#% 陷阱暴击伤害加成",
-     "zh_hant": "+#%陷阱暴擊傷害加成"
-    }
-   ]
-  },
-  "TrapCriticalStrikeMultiplier5": {
-   "affix": {
-    "en": "of Ferocity",
-    "zh_hans": "凶暴之",
-    "zh_hant": "狂暴之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% to critical damage bonus with traps",
-     "zh_hans": "+#% 陷阱暴击伤害加成",
-     "zh_hant": "+#%陷阱暴擊傷害加成"
-    }
-   ]
-  },
-  "TrapCriticalStrikeMultiplier6": {
-   "affix": {
-    "en": "of Destruction",
-    "zh_hans": "毁灭之",
-    "zh_hant": "毀滅之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% to critical damage bonus with traps",
-     "zh_hans": "+#% 陷阱暴击伤害加成",
-     "zh_hant": "+#%陷阱暴擊傷害加成"
-    }
-   ]
-  },
-  "TrapDamageAndManaOnWeapon1": {
-   "affix": {
-    "en": "Sapper's",
-    "zh_hans": "工兵的",
-    "zh_hant": "工兵的"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    },
-    {
-     "key": "# to maximum mana",
-     "zh_hans": "+# 魔力上限",
-     "zh_hant": "+#最大魔力"
-    }
-   ]
-  },
-  "TrapDamageAndManaOnWeapon2": {
-   "affix": {
-    "en": "Saboteur's",
-    "zh_hans": "爆破者的",
-    "zh_hant": "破壞者的"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    },
-    {
-     "key": "# to maximum mana",
-     "zh_hans": "+# 魔力上限",
-     "zh_hant": "+#最大魔力"
-    }
-   ]
-  },
-  "TrapDamageAndManaOnWeapon3": {
-   "affix": {
-    "en": "Tinkerer's",
-    "zh_hans": "修补匠的",
-    "zh_hant": "修補匠的"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    },
-    {
-     "key": "# to maximum mana",
-     "zh_hans": "+# 魔力上限",
-     "zh_hant": "+#最大魔力"
-    }
-   ]
-  },
-  "TrapDamageAndManaOnWeapon4": {
-   "affix": {
-    "en": "Mechanic's",
-    "zh_hans": "机械师的",
-    "zh_hant": "技士的"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    },
-    {
-     "key": "# to maximum mana",
-     "zh_hans": "+# 魔力上限",
-     "zh_hant": "+#最大魔力"
-    }
-   ]
-  },
-  "TrapDamageAndManaOnWeapon5": {
-   "affix": {
-    "en": "Engineer's",
-    "zh_hans": "工程师的",
-    "zh_hant": "工程之"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    },
-    {
-     "key": "# to maximum mana",
-     "zh_hans": "+# 魔力上限",
-     "zh_hant": "+#最大魔力"
-    }
-   ]
-  },
-  "TrapDamageAndManaOnWeapon6": {
-   "affix": {
-    "en": "Inventor's",
-    "zh_hans": "发明家的",
-    "zh_hant": "發明者的"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    },
-    {
-     "key": "# to maximum mana",
-     "zh_hans": "+# 魔力上限",
-     "zh_hant": "+#最大魔力"
-    }
-   ]
-  },
-  "TrapDamageAndManaOnWeapon7": {
-   "affix": {
-    "en": "Artificer's",
-    "zh_hans": "巧匠的",
-    "zh_hant": "工匠的"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    },
-    {
-     "key": "# to maximum mana",
-     "zh_hans": "+# 魔力上限",
-     "zh_hant": "+#最大魔力"
-    }
-   ]
-  },
-  "TrapDamageOnWeapon1": {
-   "affix": {
-    "en": "Explosive",
-    "zh_hans": "炸药的",
-    "zh_hant": "炸藥的"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    }
-   ]
-  },
-  "TrapDamageOnWeapon2": {
-   "affix": {
-    "en": "Eviscerating",
-    "zh_hans": "裂骨的",
-    "zh_hant": "裂臟"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    }
-   ]
-  },
-  "TrapDamageOnWeapon3": {
-   "affix": {
-    "en": "Crippling",
-    "zh_hans": "跛足的",
-    "zh_hant": "跛足的"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    }
-   ]
-  },
-  "TrapDamageOnWeapon4": {
-   "affix": {
-    "en": "Disabling",
-    "zh_hans": "致残的",
-    "zh_hant": "傷殘"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    }
-   ]
-  },
-  "TrapDamageOnWeapon5": {
-   "affix": {
-    "en": "Decimating",
-    "zh_hans": "灭除的",
-    "zh_hant": "屠戮"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    }
-   ]
-  },
-  "TrapDamageOnWeapon6": {
-   "affix": {
-    "en": "Demolishing",
-    "zh_hans": "破灭的",
-    "zh_hant": "破壞"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    }
-   ]
-  },
-  "TrapDamageOnWeapon7": {
-   "affix": {
-    "en": "Obliterating",
-    "zh_hans": "湮灭的",
-    "zh_hant": "抹殺的"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    }
-   ]
-  },
-  "TrapDamageOnWeapon8": {
-   "affix": {
-    "en": "Shattering",
-    "zh_hans": "碎离的",
-    "zh_hant": "粉碎的"
-   },
-   "file": "ModItem",
-   "lines": [
-    {
-     "key": "#% increased trap damage",
-     "zh_hans": "陷阱伤害提高 #%",
-     "zh_hant": "增加#%陷阱傷害"
-    }
-   ]
-  },
   "WeaponElementalDamage1": {
    "affix": {
     "en": "Catalysing",
@@ -38961,6 +37538,6 @@
    ]
   }
  },
- "pob_commit": "9a094f80853e72e5ca4a71530363dd5ea478dcb0",
+ "pob_commit": "63297b17c6e29e346ce0db3cccc4a8b1691f0991",
  "terms_version": "poe2db-1.0"
 }
