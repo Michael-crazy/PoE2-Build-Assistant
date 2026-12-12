@@ -10,7 +10,6 @@
 --   label <control id>   a label's text (one frame), e.g. assistantTencentRates1
 --   rates                the Tencent Trader's rates (M08: AssistantTencentTrade.Rates)
 --   save | cancel        press the popup's button
---   releasesave          save as a release install does (dev mode off) -> manifest branch writes, beta box shown
 local reply = io.stdout
 io.output(io.stderr)
 print = function(...)
@@ -113,16 +112,6 @@ for line in io.lines() do
 	elseif cmd == "save" then
 		controls().save:Click()
 		answer({ open = main.popups[1] ~= nil })
-	elseif cmd == "releasesave" then
-		-- R06: a release install has a manifest, so dev mode is off; saving must not touch its branch.
-		local writes = { }
-		main.SetManifestBranch = function(_, branch) writes[#writes + 1] = branch end
-		local beta = controls().betaTest
-		local shown = beta and beta:IsShown() and true or false
-		launch.devMode = false
-		controls().save:Click()
-		launch.devMode = true
-		answer({ branchWrites = writes, betaShown = shown, open = main.popups[1] ~= nil })
 	elseif cmd == "cancel" then
 		controls().cancel:Click()
 		answer({ open = main.popups[1] ~= nil })

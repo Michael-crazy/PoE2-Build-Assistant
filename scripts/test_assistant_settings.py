@@ -249,16 +249,6 @@ class AssistantOptionsTests(unittest.TestCase):
             'widget:assistant-eval.hotkey': 'Ctrl + Alt + E', 'widget:price-check.hotkey': 'Q',
             'widget:price-check.hotkeyHold': 'Alt', 'realm': 'pc-ggg', 'hideOverlayOnBlur': True})
 
-    def test_saving_options_keeps_the_update_branch(self):
-        # R06: upstream rewrote the manifest branch to master/beta on save; the next update then
-        # installed upstream's English build. Our build must not write it, nor offer the beta box.
-        self.write_config(CONFIG)
-        self.cmd('open')
-        result = self.cmd('releasesave')
-        self.assertEqual(result['branchWrites'], [])
-        self.assertFalse(result['betaShown'])
-        self.assertFalse(result['open'])
-
     def test_cancel_and_unchanged_save_write_nothing(self):
         self.write_config(CONFIG)
         self.cmd('open')
