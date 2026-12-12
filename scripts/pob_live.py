@@ -96,7 +96,8 @@ def read_snapshot(path, attempts=5):
 
 
 def find(directories, started=process_started, include_closed=False):
-    """Newest live snapshot of a running PoB, as {'file', 'pid', 'seq', 'mtime_ns', 'closed'}; None if none.
+    """Newest live snapshot of a running PoB, as {'file', 'pid', 'seq', 'mtime_ns', 'closed', 'path', 'name'};
+    None if none.
     A PoB showing its build list has a closed snapshot, counted only with include_closed."""
     best = None
     for directory in directories:
@@ -122,5 +123,5 @@ def find(directories, started=process_started, include_closed=False):
                 continue
             if best is None or info.st_mtime_ns > best['mtime_ns']:
                 best = {'file': file, 'pid': int(file.stem), 'seq': meta.get('seq'), 'mtime_ns': info.st_mtime_ns,
-                        'closed': bool(meta.get('closed'))}
+                        'closed': bool(meta.get('closed')), 'path': meta.get('path'), 'name': meta.get('name')}
     return best

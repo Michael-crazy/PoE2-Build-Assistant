@@ -184,6 +184,13 @@ def trade_names(parsed):
     return pairs
 
 
+def same_build(evaluated, open_now):
+    """Whether the build file PoB has open is the one an evaluation used (None: a new build never saved)."""
+    if not evaluated or not open_now:
+        return not evaluated and not open_now
+    return os.path.normcase(str(Path(evaluated).resolve())) == os.path.normcase(str(Path(open_now).resolve()))
+
+
 class Backend:
     def __init__(self, engine_dir, build=None, pob_user_dir=None, engine_factory=LuaEngine):
         self.engine_dir = engine_dir
@@ -256,6 +263,48 @@ class Backend:
         return {"status": status, "name": name, "message": message, "pob_pid": snapshot["pid"],
                 "item_id": result.get("itemId"), "unrecognized": parsed["unrecognized"]}
 
+    def replace_in_pob(self, params):
+        """M12: equip the item in one slot of the build open in PoB (unsaved; Ctrl+Z on PoB's items tab undoes it).
+        params: item_text, game as for evaluate-item; slot (PoB slot name from the evaluation), slot_label,
+        build_path (the evaluation's build.path: refused when PoB has another build open)."""
+        parsed = parse_params(params)
+        slot = params.get("slot")
+        if not isinstance(slot, str) or not slot:
+            raise BackendError("bad-request", "没有收到要替换的槽位")
+        label = params.get("slot_label") or SLOT_LABELS.get(slot, slot)
+        names = [line["text"] for line in parsed["lines"] if line["kind"] == "name"]
+        name = names[0] if names else (local_name("base", parsed["base"], parsed["language"]) or "装备")
+        if parsed["rarity"] is None and parsed["base"] is None:
+            raise BackendError("not-equippable", "这件物品不能装备，无法替换")
+        try:
+            snapshot = pob_command.find_pob(self.pob_user_dir, action="替换")
+            if "build_path" in params and not same_build(params["build_path"], snapshot.get("path")):
+                raise BackendError("build-changed", "PoB 当前打开的 BD 不是评估时的 BD，请重新评估后再替换")
+            result = pob_command.send(snapshot, {"command": "replace-item", "slot": slot,
+                                                 "item_text": pob_item_text(parsed)}, action="替换")
+        except pob_command.CommandError as error:
+            raise BackendError(error.code, str(error)) from error
+        status = result.get("status")
+        language = parsed["language"]
+        if status == "replaced":
+            previous = result.get("previous") or {}
+            old = item_display_name(previous.get("name"), previous.get("title"), previous.get("baseName"),
+                                    previous.get("rarity"), language)
+            message = f"已替换{label}：{name}" + (f"（原为 {old}）" if old else "")
+            displaced = result.get("displaced")
+            if displaced:
+                other = item_display_name(displaced.get("name"), displaced.get("title"), displaced.get("baseName"),
+                                          displaced.get("rarity"), language)
+                message += f"，已卸下{SLOT_LABELS.get(displaced.get('slot'), displaced.get('slot'))}：{other}"
+            message += "。BD 未保存，可在 PoB 装备页按 Ctrl+Z 撤销"
+        elif status == "equipped":
+            message = f"{label}已经是这件装备：{name}"
+        else:
+            raise BackendError(result.get("code") or "pob-error", result.get("message") or "PoB 没能替换这件装备")
+        return {"status": status, "name": name, "slot": slot, "label": label, "message": message,
+                "pob_pid": snapshot["pid"], "item_id": result.get("itemId"), "added": bool(result.get("added")),
+                "unrecognized": parsed["unrecognized"]}
+
     def configure_web_preview(self, params):
         """M09a: on/off, port and exchange rates for the trade-site extension (sources/web-preview.md)."""
         try:
@@ -321,6 +370,7 @@ class Backend:
         if request.get("protocol") != PROTOCOL:
             return {"error": {"code": "bad-protocol", "message": f"需要 {PROTOCOL}"}}
         methods = {"evaluate-item": self.evaluate_item, "add-to-pob": self.add_to_pob,
+                   "replace-in-pob": self.replace_in_pob,
                    "web-preview": self.configure_web_preview, "trade-preview": self.trade_preview,
                    "translate-item": self.translate_item,
                    "translate-trade-query": self.translate_trade_query,

@@ -30,13 +30,14 @@ class CommandError(Exception):
         self.code = code
 
 
-def find_pob(user_dir=None, started=pob_live.process_started):
-    """The running PoB with an open build: its live snapshot ({'file', 'pid', ...})."""
+def find_pob(user_dir=None, started=pob_live.process_started, action='加入'):
+    """The running PoB with an open build: its live snapshot ({'file', 'pid', 'path', ...}).
+    `action` is the verb of the error messages (加入, M12 替换)."""
     snapshot = pob_live.find(pob_live.live_dirs(user_dir), started=started, include_closed=True)
     if snapshot is None:
-        raise CommandError('pob-not-running', 'PoB 未运行，无法加入')
+        raise CommandError('pob-not-running', f'PoB 未运行，无法{action}')
     if snapshot['closed']:
-        raise CommandError('pob-no-build', 'PoB 没有打开 BD，无法加入')
+        raise CommandError('pob-no-build', f'PoB 没有打开 BD，无法{action}')
     return snapshot
 
 
@@ -62,7 +63,7 @@ def _result(path, seq):
     return data if isinstance(data, dict) and data.get('seq') == seq else None
 
 
-def send(snapshot, command, started=pob_live.process_started, timeout=TIMEOUT, grace=GRACE):
+def send(snapshot, command, started=pob_live.process_started, timeout=TIMEOUT, grace=GRACE, action='加入'):
     """Write one command for the PoB of `snapshot` and return its result dict."""
     pid = snapshot['pid']
     directory = snapshot['file'].parent.parent / COMMAND_DIR.name
@@ -77,14 +78,14 @@ def send(snapshot, command, started=pob_live.process_started, timeout=TIMEOUT, g
             return result  # the file stays: the next command's seq follows it
         if started(pid) is None:
             request.unlink(missing_ok=True)
-            raise CommandError('pob-not-running', 'PoB 未运行，无法加入')
+            raise CommandError('pob-not-running', f'PoB 未运行，无法{action}')
         if time.monotonic() > deadline:
             if taken:
-                raise CommandError('pob-timeout', 'PoB 收到了命令但没有返回结果，请在 PoB 里查看是否已加入')
+                raise CommandError('pob-timeout', f'PoB 收到了命令但没有返回结果，请在 PoB 里查看是否已{action}')
             try:
                 request.unlink()  # withdraw it, so it is not added later by surprise
             except FileNotFoundError:  # PoB took it just now: its result follows
                 deadline, taken = time.monotonic() + grace, True
             else:
-                raise CommandError('pob-timeout', 'PoB 没有响应（可能正忙），未加入，请稍后再试')
+                raise CommandError('pob-timeout', f'PoB 没有响应（可能正忙），未{action}，请稍后再试')
         time.sleep(POLL)

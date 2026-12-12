@@ -6,6 +6,8 @@
 --   frame   run one frame (takes a pending command)
 --   items   print the item list as one JSON line, then run a frame
 --   close   close the build (back to the build list)
+--   undo    Ctrl+Z on the items tab (M12)
+--   load F  open the build file F instead (M12)
 assistantLiveDir = arg[1]
 assistantCommandDir = arg[2]
 local buildFile = arg[3]
@@ -44,14 +46,27 @@ local function items()
 		list[#list + 1] = { id = id, title = item.title or dkjson.null, name = item.name, baseName = item.baseName,
 			equipped = equipped, raw = item:BuildRaw() }
 	end
+	local slots = { }
+	for name, slot in pairs(itemsTab.slots) do
+		if slot.selItemId and slot.selItemId ~= 0 then
+			slots[name] = slot.selItemId
+		end
+	end
 	local selected = itemsTab.controls.itemList.selValue
-	return dkjson.encode({ items = list, unsaved = build.unsaved and true or false,
+	return dkjson.encode({ items = list, slots = slots, unsaved = build.unsaved and true or false,
 		itemsModified = itemsTab.modFlag and true or false, selected = selected or dkjson.null })
 end
 
 for line in io.lines() do
 	if line == "items" then
 		reply:write(items(), "\n")
+	elseif line:match("^load ") then
+		local other = assert(io.open(line:sub(6), "rb"))
+		loadBuildFromXML(other:read("*a"), "command-test")
+		other:close()
+	elseif line == "undo" then
+		build.itemsTab:Undo()
+		build.buildFlag = true
 	elseif line == "close" then
 		__mainObject__.main:SetMode("LIST")
 	end

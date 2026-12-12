@@ -72,6 +72,14 @@
 - 错误码：`pob-not-running`（“PoB 未运行，无法加入”）、`pob-no-build`（PoB 停在 BD 列表）、`pob-timeout`、`not-equippable`、`unknown-base`（PoB 不认识基底）、`add-failed`，以及 `bad-request`、`parse-failed`。
 - 浮层：不抢游戏焦点，在 `assistant-eval` 位置显示一行提示（标题“加入 PoB”），成功 2.5 秒、失败 5 秒后自动隐藏。鼠标没指着装备、剪贴板里也没有装备时提示“没有可加入的装备……”。
 
+## `replace-in-pob`（M12）
+
+评估浮层每个槽位下有“替换进 PoB（<槽位>）”按钮，按当前选中的槽位标签把这件装备换进 PoB 当前打开的 BD。参数：`item_text`、`game`（同 `evaluate-item`；国服文本同样经 P05 转成英文）、`slot`（评估结果里的 PoB 槽位名，如 `Ring 2`、`Weapon 1 Swap`、`Jewel 60735`）、`slot_label`（浮层显示的槽位名，用于提示）、可选 `build_path`（评估时的 `build.path`，新 BD 为 `null`；给了就要求 PoB 当前打开的仍是这个 BD 文件，否则报 `build-changed`）。经 [PoB 命令通道](pob-trial-contract.md) 的 `replace-item` 执行：装备列表里已有完全相同的装备就直接穿上它，否则先加入；BD 变为未保存，不写 BD 文件；在 PoB 装备页按 Ctrl+Z 一步撤销（换回原装备，并从列表去掉新加的那件）。
+
+- `result`：`status`（`replaced` / `equipped`＝该槽位本来就是这件，什么都没改）、`name`、`slot`、`label`、`message`（浮层直接显示，如 `已替换戒指 2：<名称>（原为 <原装备>）。BD 未保存，可在 PoB 装备页按 Ctrl+Z 撤销`；双手武器挤掉副手时加 `，已卸下武器 2：<名称>`）、`pob_pid`、`item_id`、`added`（是否新加入列表）、`unrecognized`。
+- 错误码：`add-to-pob` 的那些（文字里“加入”换成“替换”），另有 `build-changed`、`unknown-slot`、`slot-unavailable`（该槽位未启用，如没有第三戒指天赋、珠宝槽未点亮）、`slot-mismatch`、`replace-failed`；缺 `slot` 为 `bad-request`。
+- 浮层：按钮旁显示“正在替换…”和结果（绿 / 红），结果跟着槽位走；不隐藏浮层、不抢焦点。替换后浮层上的数值仍是替换前的对比，再评估一次即按新 BD 计算。
+
 ## `web-preview`（M09a）
 
 浮层把网页市集预览的开关、端口和 poe.ninja 汇率发给后端，后端据此在 `127.0.0.1` 上为浏览器扩展提供试算接口，见 [网页市集预览接口](web-preview.md)。
