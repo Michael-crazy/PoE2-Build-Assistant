@@ -22,6 +22,7 @@
 | U01 | `launch:OnInit` 拉起旁边的助手 | `ops/hook_pob_assistant.py` |
 | U04 包模式 | 有 `poe2-assistant/package-mode.txt` 时（B03 补全，见下）不显示红色“Developer Mode active”、Dev Mode 标签和“(dev)”，不在退出时自动保存；仍保留开发模式的两点：用户数据在脚本目录、不连上游自动更新 | 直接提交 |
 | U02 | `src/Modules/AssistantLiveBuild.lua`；`Build.lua` 加载模块、`OnFrame` 末尾发布、`Shutdown` 标记关闭，共 3 行 | 直接提交 |
+| R06 | `Main.lua`：保存“选项”时不再把 manifest 的分支改写成 master/beta（上游的测试版开关；改写后下一次更新会装成上游英文原版并删除助手文件），并隐藏测试版勾选项 | 直接提交 |
 | U06 | `src/Modules/AssistantCommands.lua` 命令通道（加入装备、后台保持跑帧）；`Build.lua` 3 行；`Common.lua` 在 `sanitiseText` 外包一层保留 CJK 文字；`AssistantSettings.lua` 一项 | 直接提交 |
 | B03 | 包模式下 `devModeAlt` 恒为 false，F5/F6/Pause、Ctrl 重建缓存、Shift 复制 XML、JSON 导入、节点 ID 搜索、`DEV[...]` 帮助、后台协程报错与正式版一致；`src/Modules/AssistantBuildFixes.lua` 在 `buildMode:LoadDB` 纠正 `X Resistance is ±N%`（与 `pob_server.correct_build` 同一规则） | 直接提交 |
 

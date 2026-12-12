@@ -4,7 +4,7 @@ gems            970      947       23          0           66
 mods           9059     2455     6589         15            9
 bases          1773     1757       16          0          315
 uniques         433      404       28          1            9
-passives       5422     4123     1299          0          317
+passives       5422     5303      119          0          170
   ModItem             2550     1713      830          7
   ModJewel             377      168      209          0
   ModCorrupted         127      113       13          1
@@ -13,31 +13,30 @@ passives       5422     4123     1299          0          317
   ModIncursionLimb      12        0       12          0
   ModVeiled            388      257      124          7
   ModItemExclusive    5500      110     5390          0
-passives: PoB tree 1_0 vs https://poe2db.tw/data/passive-skill-tree/4.5/data_{us,cn,tw}.json (matched = name and every stat line)
+passives: PoB tree 1_0 vs https://poe2db.tw/data/passive-skill-tree/1.0/data_{us,cn,tw}.json (matched = name and every stat line)
   kind          pob_total  matched  name_matched  lines_total  lines_matched
-  ascendancy          506      354           387          627            438
-  keystone             38        3            32           38              3
-  notable            1066      758           909         1934           1516
-  jewel_socket         66       18            18            1              1
-  small              3305     2634          2699         3843           3189
-  mastery             435      350           350            0              0
+  ascendancy          506      429           506          659            570
+  keystone             38       35            38           94             85
+  notable            1066     1036          1066         1963           1919
+  jewel_socket         66       66            66            1              1
+  small              3305     3296          3305         3851           3831
+  mastery             435      435           435            0              0
   class_start           6        6             6            0              0
-  reasons: name_differs 434, not_in_poe2db 587, stat_lines_differ 615, zh_line_count_differs 16, zh_numbers_differ 13
-  ascendancy names: 23/27
+  reasons: stat_lines_differ 73, zh_line_count_differs 14, zh_numbers_differ 34
+  ascendancy names: 27/27
   class names: 10/10
-  node options: 489 host nodes, 1149 slots (47 overlay-only); distinct options 158/237, names 158, lines 327/344
-    unjoined 363 Careful Planning [name_not_in_poe2db]
+  node options: 489 host nodes, 1149 slots (47 overlay-only); distinct options 166/237, names 166, lines 329/344
     unjoined 390 Rupture the Flesh [name_not_in_poe2db, lines_unjoined]: Cursed Enemies Killed by you, or by Allies in your Presence, have a 33% chance to Explode, dealing a quarter of their maximum Life as Physical Damage
     unjoined 1907 Attack Damage [name_ambiguous]
     unjoined 3448 Shadewalk [name_not_in_poe2db]
-    unjoined 3680 From the Shadows [name_not_in_poe2db, lines_unjoined]: 30% increased Damage with Ambushing Skills / 30% increased Evasion Rating if Stealth has broken Recently / 6% increased Movement Speed while in Stealth
+    unjoined 3680 From the Shadows [name_not_in_poe2db, lines_unjoined]: 30% increased Evasion Rating if Stealth has broken Recently
     unjoined 5788 Raw Destruction [name_not_in_poe2db]
     unjoined 5847 Mana Regeneration [name_ambiguous]
     unjoined 6751 Attack Speed [name_ambiguous]
     unjoined 7130 Bastion of the Forest [name_not_in_poe2db]
     unjoined 7197 Guardian of the Wilds [name_not_in_poe2db]
     unjoined 8656 Attack Damage [name_ambiguous]
-    unjoined 9452 Life Regeneration [name_ambiguous]
+    unjoined 10097 Freeze Buildup [name_ambiguous]
     unjoined 10850 Block and Parry Debuff Magnitude [name_not_in_poe2db]
     unjoined 10941 Entropy [name_not_in_poe2db]
     unjoined 11489 Reaping [name_not_in_poe2db, lines_unjoined]: Gain 10 Life on dealing an Opening Blow
@@ -51,7 +50,6 @@ passives: PoB tree 1_0 vs https://poe2db.tw/data/passive-skill-tree/4.5/data_{us
     unjoined 16160 Skill Speed while Shapeshifted [name_not_in_poe2db]
     unjoined 17021 Attack Damage [name_ambiguous]
     unjoined 17324 Power of the Dead [name_not_in_poe2db]
-    unjoined 18313 Life Regeneration [name_ambiguous]
     unjoined 19902 Attack Damage [name_ambiguous]
     unjoined 20509 Attack Damage [name_ambiguous]
     unjoined 22193 Attack Damage [name_ambiguous]
@@ -65,7 +63,7 @@ passives: PoB tree 1_0 vs https://poe2db.tw/data/passive-skill-tree/4.5/data_{us
     unjoined 32062 Primal Instinct [name_not_in_poe2db]
     unjoined 32558 Attack Damage [name_ambiguous]
     unjoined 33232 Untouchable [name_not_in_poe2db]
-    unjoined 33858 Armed to the Teeth [name_not_in_poe2db, lines_unjoined]: 15% increased Area of Effect while wielding a Two Handed Melee Weapon
+    unjoined 33858 Armed to the Teeth [name_not_in_poe2db, lines_unjoined]: 15% increased Critical Hit Chance with One Handed Melee Weapons
     unjoined 35114 Attack Damage [name_ambiguous]
     unjoined 36863 Unwilling Offering [name_not_in_poe2db, lines_unjoined]: Your Offerings can target Enemies in Culling range / Your Offerings affect you instead of your Minions / Offerings created by Culling Enemies have 1% increased Effect per Power of Culled Enemy
     unjoined 38496 Block and Parry Debuff Magnitude [name_not_in_poe2db]
@@ -77,29 +75,23 @@ passives: PoB tree 1_0 vs https://poe2db.tw/data/passive-skill-tree/4.5/data_{us
     unjoined 39740 Attack Damage [name_ambiguous]
     unjoined 40009 Energy Shield Delay [name_ambiguous]
     unjoined 41162 Umbral Well [name_not_in_poe2db, lines_unjoined]: Skeletal Minions you would create instead grant you Umbral Souls for each Minion you would have created
-    unjoined 41568 Life Regeneration [name_ambiguous]
-    unjoined 41976 Life Regeneration [name_ambiguous]
     unjoined 42895 Stalk and Leap [name_not_in_poe2db]
-    unjoined 43611 Life Regeneration [name_ambiguous]
     unjoined 44961 Assassinate [name_not_in_poe2db, lines_unjoined]: 10% increased Critical Hit Chance against targets that are on Low Life / Recover 10 Mana when you Kill an Enemy with a Critical Hit
     unjoined 45654 Energy Shield Delay [name_ambiguous]
     unjoined 49869 Effortless Grace [name_not_in_poe2db]
-    unjoined 50065 Life Regeneration [name_ambiguous]
-    unjoined 50301 Life Regeneration [name_ambiguous]
     unjoined 50624 Attack Damage [name_ambiguous]
     unjoined 50882 Primal Spirit [name_not_in_poe2db]
     unjoined 53055 Attack Damage [name_ambiguous]
-    unjoined 53204 Paralysed in Fear [name_not_in_poe2db]
+    unjoined 53204 Paralysed in Fear [name_not_in_poe2db, lines_unjoined]: 20% increased Blind Duration
     unjoined 54594 Natural Essence [name_not_in_poe2db]
     unjoined 55535 Attuned with Nature [name_not_in_poe2db]
     unjoined 55896 Attack Damage [name_ambiguous]
     unjoined 56845 Harbinger of Disaster [name_not_in_poe2db]
-    unjoined 57331 Life Regeneration [name_ambiguous]
-    unjoined 57726 Life Regeneration [name_ambiguous]
     unjoined 59576 Attack Speed [name_ambiguous]
     unjoined 59974 Attack Damage [name_ambiguous]
     unjoined 60883 Attack Speed [name_ambiguous]
-    unjoined 63630 Guts and Glory [name_not_in_poe2db, lines_unjoined]: 10% increased Damage if you've Killed Recently
+    unjoined 62211 Freeze Buildup [name_ambiguous]
+    unjoined 63630 Guts and Glory [name_not_in_poe2db]
     unjoined 64346 Combatant [name_not_in_poe2db]
     unjoined 64393 Mana Regeneration [name_ambiguous]
     unjoined 64678 Attack Damage [name_ambiguous]

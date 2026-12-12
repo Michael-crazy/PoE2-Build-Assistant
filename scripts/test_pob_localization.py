@@ -255,5 +255,70 @@ class LocalizeLineTests(unittest.TestCase):
                          "Attacks Chain an additional time")
 
 
+
+class Tree10Test(unittest.TestCase):
+    """PoE2DB tree 1.0 at launch: data_cn.json is the English file, classes list unnamed ascendancies,
+    and PoB tree 1_0 keeps several lines in one stat."""
+
+    def _tree(self, tmp, cn_names):
+        def data(names, asc):
+            return {"classes": [{"name": names[0], "ascendancies": [{"id": "Ranger1", "name": asc},
+                                                                    {"id": "Ranger2", "name": None}]}],
+                    "nodes": {"7": {"skill": 7, "name": names[1], "stats": [names[2]]}}}
+        en = ("Ranger", "Avatar of Fire", "75% of Damage Converted to Fire Damage\nDeal no Non-Fire Damage")
+        tw = ("遊俠", "火之化身", "75%傷害轉換為火焰傷害\n不造成非火焰傷害")
+        for code, names, asc in (("us", en, "Deadeye"), ("tw", tw, "銳眼"), ("cn", cn_names or en, "Deadeye" if not cn_names else "锐眼")):
+            (Path(tmp) / f"data_{code}.json").write_text(json.dumps(data(names, asc)), encoding="utf-8")
+        return loc.load_poe2db_tree(tmp)
+
+    def test_untranslated_simplified_tree_shows_traditional(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db = self._tree(tmp, None)
+        nodes = {"7": {"name": "Avatar of Fire", "isKeystone": True,
+                       "stats": ["75% of Damage Converted to Fire Damage", "Deal no Non-Fire Damage"]}}
+        table, report = loc.build_passives(nodes, {"Ranger1": "Deadeye"}, db)
+        self.assertEqual(table["nodes"]["7"]["zh_hans"], "Avatar of Fire")  # PoE2DB's cn file as it is
+        self.assertEqual(loc.fill_simplified(table), 4)  # name, two lines, ascendancy
+        self.assertEqual(table["nodes"]["7"]["zh_hans"], "火之化身")
+        self.assertEqual([line["zh_hans"] for line in table["nodes"]["7"]["lines"]],
+                         ["#%傷害轉換為火焰傷害", "不造成非火焰傷害"])
+        self.assertEqual(table["ascendancies"], {"Deadeye": {"zh_hans": "銳眼", "zh_hant": "銳眼"}})
+        self.assertEqual(report["matched"], 1)
+
+    def test_translated_simplified_tree_is_kept(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db = self._tree(tmp, ("游侠", "火之化身", "75%伤害转换为火焰伤害\n不造成非火焰伤害"))
+        nodes = {"7": {"name": "Avatar of Fire", "stats": ["75% of Damage Converted to Fire Damage", "Deal no Non-Fire Damage"]}}
+        table, _ = loc.build_passives(nodes, {"Ranger1": "Deadeye"}, db)
+        self.assertEqual(loc.fill_simplified(table), 0)
+        self.assertEqual(table["nodes"]["7"]["zh_hans"], "火之化身")
+        self.assertEqual(table["nodes"]["7"]["lines"][1]["zh_hans"], "不造成非火焰伤害")
+
+    def test_keep_simplified_from_the_previous_tree(self):
+        new = {"nodes": {"7": {"en": "Avatar of Fire", "zh_hans": "Avatar of Fire", "zh_hant": "火之化身",
+                               "lines": [{"key": "a", "zh_hant": "甲#"}, {"key": "new", "zh_hant": "新"}]},
+                         "8": {"en": "Renamed", "zh_hant": "改名"}}}
+        old = {"nodes": {"7": {"en": "Avatar of Fire", "zh_hans": "火之化身", "zh_hant": "火之化身",
+                               "lines": [{"key": "gone", "zh_hans": "旧"}, {"key": "a", "zh_hans": "#甲", "order": {"zh_hans": [1, 0]}}]},
+                         "8": {"en": "Old Name", "zh_hans": "旧名"}}}
+        self.assertEqual(loc.keep_simplified(new, old), 2)
+        self.assertEqual(new["nodes"]["7"]["zh_hans"], "火之化身")
+        self.assertEqual(new["nodes"]["7"]["lines"][0], {"key": "a", "zh_hant": "甲#", "zh_hans": "#甲", "order": {"zh_hans": [1, 0]}})
+        self.assertEqual(loc.fill_simplified(new), 2)  # the new line and the renamed node
+        self.assertEqual((new["nodes"]["7"]["lines"][1]["zh_hans"], new["nodes"]["8"]["zh_hans"]), ("新", "改名"))
+
+    def test_fill_simplified_per_entry(self):
+        table = {"a": {"en": "Blade Vortex", "zh_hans": "Blade Vortex", "zh_hant": "刀鋒漩渦"},
+                 "b": {"en": "Spark", "zh_hans": "电球", "zh_hant": "電球"},
+                 "c": {"en": "X", "zh_hant": "甲"},
+                 "lines": [{"key": "k", "zh_hans": "# to Life", "zh_hant": "#生命", "order": {"zh_hant": [1, 0]}},
+                           {"key": "n", "zh_hans": "#", "zh_hant": "#"}]}
+        self.assertEqual(loc.fill_simplified(table), 3)
+        self.assertEqual((table["a"]["zh_hans"], table["b"]["zh_hans"], table["c"]["zh_hans"]), ("刀鋒漩渦", "电球", "甲"))
+        self.assertEqual(table["lines"][0], {"key": "k", "zh_hans": "#生命", "zh_hant": "#生命",
+                                             "order": {"zh_hant": [1, 0], "zh_hans": [1, 0]}})
+        self.assertEqual(table["lines"][1]["zh_hans"], "#")
+
+
 if __name__ == "__main__":
     unittest.main()

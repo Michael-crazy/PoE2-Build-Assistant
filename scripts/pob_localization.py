@@ -250,8 +250,9 @@ def build_line_index(mods):
 
 # --- passive tree -------------------------------------------------------------
 
+_CJK = re.compile(r"[\u3400-\u9fff]")
 _MARKUP = re.compile(r"\[(?:[^\]|]*\|)?([^\]]*)\]")
-POE2DB_TREE_URL = "https://poe2db.tw/data/passive-skill-tree/4.5/data_{us,cn,tw}.json"
+POE2DB_TREE_URL = "https://poe2db.tw/data/passive-skill-tree/1.0/data_{us,cn,tw}.json"
 TREE_KINDS = ("ascendancy", "keystone", "notable", "jewel_socket", "small", "mastery", "class_start")
 
 
@@ -268,7 +269,8 @@ def load_pob_tree(pob_root, version):
     nodes = {}
     for key, node in table_at(text, start, path, escaped_strings=True)["fields"].items():
         fields = {k: v["fields"] if isinstance(v, dict) else v for k, v in node["fields"].items()}
-        fields["stats"] = [fields["stats"][i] for i in sorted(fields.get("stats") or {})]
+        # A 1_0 stat can hold several lines; PoB splits them when it loads the tree.
+        fields["stats"] = [line for i in sorted(fields.get("stats") or {}) for line in fields["stats"][i].split("\n")]
         nodes[str(key)] = fields
     ascendancies = {asc["internal_id"]: asc["name_en"] for cls in parse_classes(text, path) for asc in cls["ascendancies"]}
     return nodes, ascendancies
@@ -437,11 +439,12 @@ def _join_node(name, pob_lines, found):
                     problems.add("stat_lines_differ")
                     continue
                 zh = {lang: _loose_template(line, lines["en"][hits[0]], lines[lang][hits[0]]) for lang in LANGS}
+            zh = _translated(zh)
             if None in zh.values():
                 problems.add("zh_numbers_differ")
                 zh = {lang: t for lang, t in zh.items() if t is not None}
-                if not zh:
-                    continue
+            if not zh:
+                continue
             templates[n] = {"key": number_key(line), **{lang: t for lang, (t, _) in zh.items()}}
             order = {lang: o for lang, (_, o) in zh.items() if o}
             if order:
@@ -449,6 +452,12 @@ def _join_node(name, pob_lines, found):
         _whole_stats(pob_lines, templates)
     entry["lines"] = templates
     return entry, problems
+
+
+def _translated(zh):
+    """zh templates without the languages PoE2DB still serves in English for this line (its cn tree
+    at a season start); fill_simplified gives those the Traditional text."""
+    return {lang: t for lang, t in zh.items() if t is None or _CJK.search(t[0]) or not re.search("[A-Za-z]{2}", t[0])}
 
 
 def _whole_stats(pob_lines, templates):
@@ -491,8 +500,8 @@ def build_node_options(pob_nodes, db):
         if len({len(v) for v in lines.values()}) != 1:
             continue
         for i, line in enumerate(lines["en"]):
-            zh = {lang: _zh_template(line, lines[lang][i]) for lang in LANGS}
-            if None in zh.values():
+            zh = _translated({lang: _zh_template(line, lines[lang][i]) for lang in LANGS})
+            if not zh or None in zh.values():
                 continue
             template = {"key": number_key(line), **{lang: t for lang, (t, _) in zh.items()}}
             order = {lang: o for lang, (_, o) in zh.items() if o}
@@ -573,7 +582,7 @@ def build_passives(pob_nodes, pob_ascendancies, db, pob_classes=None):
         stats["lines_matched"] += sum(t is not None for t in entry["lines"])
         if not problems:
             stats["matched"] += 1
-    db_asc = {lang: {a["id"]: _plain(a["name"]) for c in data["classes"] for a in c["ascendancies"]}
+    db_asc = {lang: {a["id"]: _plain(a["name"]) for c in data["classes"] for a in c["ascendancies"] if a.get("name")}
               for lang, data in db.items()}
     ascendancies = {name: {lang: db_asc[lang][internal] for lang in LANGS}
                     for internal, name in pob_ascendancies.items()
@@ -609,9 +618,61 @@ def build(terms_dir, pob_root, pob_commit, tree_dir=None):
         passives, passive_report = build_passives(*load_pob_tree(pob_root, version), db,
                                                   pob_classes=load_pob_classes(pob_root, version))
         tree_meta = {"pob_tree_version": version, "poe2db_tree": POE2DB_TREE_URL}
+        previous = Path(tree_dir) / "previous"
+        if previous.is_dir():  # the tree files of the season before, kept by hand at a season start
+            pob_tree = load_pob_tree(pob_root, version)
+            older, _ = build_passives(*pob_tree, load_poe2db_tree(previous),
+                                      pob_classes=load_pob_classes(pob_root, version))
+            passive_report["zh_hans_from_previous_tree"] = keep_simplified(passives, older)
         out["passives"] = {**meta, **tree_meta, **passives}
         coverage["passives"] = {**tree_meta, **passive_report}
+    for name, table in out.items():
+        coverage[name]["zh_hans_from_zh_hant"] = fill_simplified(table)
     return out, coverage
+
+
+def keep_simplified(new, old):
+    """Simplified text PoE2DB had for the same English text in the tree of the season before, for
+    entries its current cn tree leaves in English: same node name, same stat line key. Returns the count."""
+    kept = 0
+    if isinstance(new, dict) and isinstance(old, dict):
+        hans = old.get("zh_hans")
+        if (isinstance(hans, str) and _CJK.search(hans) and not _CJK.search(new.get("zh_hans") or "")
+                and (new.get("en"), new.get("key")) == (old.get("en"), old.get("key"))):
+            new["zh_hans"] = hans
+            order = (old.get("order") or {}).get("zh_hans")
+            if order:
+                new.setdefault("order", {})["zh_hans"] = order
+            elif isinstance(new.get("order"), dict):
+                new["order"].pop("zh_hans", None)
+            kept += 1
+        kept += sum(keep_simplified(v, old[k]) for k, v in new.items() if k in old)
+    elif isinstance(new, list) and isinstance(old, list):
+        by_key = {item["key"]: item for item in old if isinstance(item, dict) and "key" in item}
+        kept += sum(keep_simplified(item, by_key[item["key"]]) for item in new
+                    if isinstance(item, dict) and item.get("key") in by_key)
+    return kept
+
+
+def fill_simplified(value):
+    """Simplified where PoE2DB has it, else Traditional: an entry whose zh_hans is absent or still
+    English (PoE2DB's cn pages at a season start) shows its zh_hant text. Returns how many were filled.
+    Rerunning after PoE2DB translates the entry puts the Simplified text back."""
+    filled = 0
+    if isinstance(value, dict):
+        hant = value.get("zh_hant")
+        if isinstance(hant, str) and _CJK.search(hant) and not _CJK.search(value.get("zh_hans") or ""):
+            value["zh_hans"] = hant
+            order = value.get("order")
+            if isinstance(order, dict):
+                order.pop("zh_hans", None)
+                if "zh_hant" in order:
+                    order["zh_hans"] = order["zh_hant"]
+            filled += 1
+        filled += sum(fill_simplified(v) for v in value.values())
+    elif isinstance(value, list):
+        filled += sum(fill_simplified(v) for v in value)
+    return filled
 
 
 def summary_lines(coverage):
