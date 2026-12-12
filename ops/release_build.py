@@ -101,7 +101,6 @@ def build_ee2(checkout):
     """EE2's win-unpacked folder, built as for U01 (Node 24; unsigned, no resource editing)."""
     for part in ("renderer", "main"):
         run("npm", "ci", "--no-audit", "--no-fund", cwd=checkout / part)
-    run("npm", "run", "make-index-files", cwd=checkout / "renderer")
     run("npm", "run", "build", cwd=checkout / "renderer")
     run("npm", "run", "build", cwd=checkout / "main")
     run("npx", "electron-builder", "build", "--win", "dir", "--x64", "-c.win.signAndEditExecutable=false",
