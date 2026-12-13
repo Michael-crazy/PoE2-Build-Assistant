@@ -353,6 +353,9 @@ KIND_ORDER = {
 }
 
 
+CLIENT_WORDINGS = {"zh_hans": [(re.compile(r"个咒符栏$"), "个咒符位")]}
+
+
 def lookup(body, lang):
     """Index hits for a line: (body as matched, hits, singular). Besides the plain skeleton this
     tries the client's other wordings of a PoE2DB template."""
@@ -367,6 +370,12 @@ def lookup(body, lang):
     counted = ONE_COUNT.sub("1", body)
     if counted != body and skeleton(counted) in index:
         return counted, index[skeleton(counted)], True
+    # The client's wording differs from PoE2DB's for a few lines (Tencent 1.0 belts:
+    # "具有 1 个咒符栏", PoE2DB "具有 # 个咒符位").
+    for pattern, replacement in CLIENT_WORDINGS.get(lang, ()):
+        reworded = pattern.sub(replacement, body)
+        if reworded != body and skeleton(reworded) in index:
+            return reworded, index[skeleton(reworded)], False
     return body, [], False
 
 

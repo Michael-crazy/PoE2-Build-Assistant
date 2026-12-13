@@ -159,6 +159,20 @@ class TreeAndSkillTests(unittest.TestCase):
             self.assertIn('GetTalentTree', json.loads(out.read_text(encoding='utf-8'))['error'])
 
 
+class Tencent10WordingTests(unittest.TestCase):
+    """Lines the Tencent 1.0 client writes differently from PoE2DB (R09)."""
+
+    def test_charm_slot_written_as_zhoufulan(self):
+        english, _, status, _ = w.match_line('具有 1 个咒符栏', ['implicit'], 'zh_hans', {'class': 'Belts'})
+        self.assertEqual((english, status), ('Has 1 Charm Slots', 'matched'))
+
+    def test_boss_faces_sent_in_english(self):
+        report = {'lines': []}
+        self.assertEqual(w.convert_quest_stats(['10 Broken Boss Faces', '55 个毁面首领'], report),
+                         ['10 Broken Boss Faces', '55 Broken Boss Faces'])
+        self.assertEqual(report['lines'], [])
+
+
 class RealShareTests(unittest.TestCase):
     """The user's own Tencent character (share of 2026-11-21), anonymised."""
 

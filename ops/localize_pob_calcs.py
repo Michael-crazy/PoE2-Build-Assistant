@@ -192,7 +192,7 @@ REPLACEMENTS = {
     ) + (('end, [[\nThis controls the calculation',
           'end, calcLabel([[\nThis controls the calculation', 1),
          ('This estimates your true DPS.]])', 'This estimates your true DPS.]], "modeHint"))', 1),
-         ('"", "Search", "%c"', '"", calcLabel("Search"), "%c"', 1),
+         ('"", "Search", nil', '"", calcLabel("Search"), nil', 1),
          ('end, "Show stats for the minion instead of the player.")',
           'end, calcLabel("Show stats for the minion instead of the player."))', 1),
          ('}, "Manage Spectres...", function()', '}, calcLabel("Manage Spectres..."), function()', 1),

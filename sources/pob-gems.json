@@ -3,11 +3,11 @@
   "source": {
     "repository": "https://github.com/Michael-crazy/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "63297b17c6e29e346ce0db3cccc4a8b1691f0991",
+    "commit": "868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9",
     "files": [
       {
         "path": "src/Modules/Data.lua",
-        "sha256": "41eaa0a99f4214417aaba0c2050e875a46d081fea3eab1559e088d2ba04e893d"
+        "sha256": "e349b2a2e4ea00ce0d763b52dbcba57ea67291b6c1e3b9cb4baa82e439690772"
       },
       {
         "path": "src/Data/Skills/act_str.lua",
@@ -35,7 +35,7 @@
       },
       {
         "path": "src/Data/Skills/sup_str.lua",
-        "sha256": "5695842c57c46a3a07e3970be1d1178a85358c04a1f19e2ba4801f15d76540b8"
+        "sha256": "caeb8490733f830ed85d01e8c337266170db79d07994322166a8314aa05b008a"
       },
       {
         "path": "src/Data/Skills/sup_dex.lua",
@@ -43,7 +43,7 @@
       },
       {
         "path": "src/Data/Skills/sup_int.lua",
-        "sha256": "2505a2a71d610b74c6e0572b207ee304061937b5c2a140bef3a873671107235d"
+        "sha256": "1fc3e91d57bcd2f85d214d18f7f7de754d24d8b3910d0f5d9e997f8176736194"
       },
       {
         "path": "src/Data/Gems.lua",
@@ -51,7 +51,7 @@
       },
       {
         "path": "src/Classes/SkillsTab.lua",
-        "sha256": "075e35e7639888162c69b860d8063b2236d66b71e7a249075e8a2dfbb0ef7141"
+        "sha256": "06addcea4084b0efa2f7c05d38fe7fb119b8d58160285f1fe7285769fd82ad3c"
       },
       {
         "path": "src/Modules/CalcTools.lua",
@@ -64,48 +64,30 @@
       {
         "path": "skill_gems.json",
         "version": "poe2db-1.0",
-        "sha256": "fb9f0a06942cf32c89f9395de1cce4af65c24d0ecc0cfe87227b07905d1f44cc"
+        "sha256": "38be2800606140f2c139375b4c4b5c66b2ccd3cbe0aa8c2d000bd2cb3303ab7c"
       },
       {
         "path": "spirit_gems.json",
         "version": "poe2db-1.0",
-        "sha256": "f21bdc03bd7908d8d494adf90ef1138d7803f28c13555181aa4f71c67071e0c5"
+        "sha256": "496551b354ff7479d50594e7ab0bb4e6befca1306cb60591a60849a4c648c7af"
       },
       {
         "path": "meta_skill_gem.json",
         "version": "poe2db-1.0",
-        "sha256": "526f2874d4927fe63069e46502cedae63dc3aeaa3ae0bf1d57825592e994027f"
+        "sha256": "0252c9ca9afe1326b7b6722d5244536e6c5375caa53a30f005526ed2d972ce8c"
       },
       {
         "path": "support_gems.json",
         "version": "poe2db-1.0",
-        "sha256": "c7d81f02ff918b4844486a5e662c1297002d840520e083773f4a3f0916d6d919"
+        "sha256": "1c0397b78784e01ae1c7459563dba11af1548c44d1af694a1c0313701f6499f4"
       },
       {
         "path": "lineage_supports.json",
         "version": "poe2db-1.0",
-        "sha256": "ffd96f260bc3cd8f9b55c0ff39f7530cbdd933d18a1658ea20c6b72c63df4365"
+        "sha256": "0ed7525a2d707ae3a5e0cf408e0b09e61f3f04545b51ac38efecfcaa7cbe4282"
       }
     ],
     "unjoined": [
-      {
-        "file": "skill_gems.json",
-        "slug": "Galvanic_Shards",
-        "pob": {
-          "gameId": "Metadata/Items/Gem/SkillGemGalvanicShards",
-          "variantId": "GalvanicShards",
-          "grantedEffectId": "GalvanicShardsAmmoPlayer"
-        }
-      },
-      {
-        "file": "skill_gems.json",
-        "slug": "Shockburst_Rounds",
-        "pob": {
-          "gameId": "Metadata/Items/Gem/SkillGemShockburstRounds",
-          "variantId": "ShockburstRounds",
-          "grantedEffectId": "ShockburstRoundsAmmoPlayer"
-        }
-      },
       {
         "file": "skill_gems.json",
         "slug": "Skeletal_Sniper",
@@ -126,20 +108,11 @@
       },
       {
         "file": "support_gems.json",
-        "slug": "Empowered_Sparks_II",
-        "pob": {
-          "gameId": "Metadata/Items/Gems/SupportGemEmpoweredSparksTwo",
-          "variantId": "EmpoweredSparksSupportTwo",
-          "grantedEffectId": "SupportEmpoweredSparksPlayer"
-        }
-      },
-      {
-        "file": "support_gems.json",
-        "slug": "Fire_Penetration_I",
+        "slug": "Elemental_Penetration",
         "pob": {
           "gameId": "Metadata/Items/Gems/SupportGemFirePenetration",
-          "variantId": "FirePenetrationSupport",
-          "grantedEffectId": "SupportFirePenetrationPlayer"
+          "variantId": "ElementalPenetrationSupport",
+          "grantedEffectId": "SupportElementalPenetrationPlayer"
         }
       },
       {
@@ -149,15 +122,6 @@
           "gameId": "Metadata/Items/Gems/SupportGemLightningPenetration",
           "variantId": "LightningPenetrationSupport",
           "grantedEffectId": "SupportLightningPenetrationPlayer"
-        }
-      },
-      {
-        "file": "support_gems.json",
-        "slug": "Poison_Spores",
-        "pob": {
-          "gameId": "Metadata/Items/Gem/SupportGemPoisonSpores",
-          "variantId": "PoisonSporesSupport",
-          "grantedEffectId": "SupportPoisonSpores"
         }
       }
     ]
@@ -181,8 +145,8 @@
     "gem_declaration_count": 1248,
     "unresolved_additional_effect_gem_count": 8,
     "eligible_primary_gem_count": 586,
-    "named_gem_count": 939,
-    "named_eligible_primary_gem_count": 376,
+    "named_gem_count": 1117,
+    "named_eligible_primary_gem_count": 460,
     "multiple_variant_game_id_count": 0
   },
   "gems": [
@@ -434,8 +398,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "丰裕残片 I",
+        "zh_hant": "豐沛痕跡 I"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Abundant_Remnants_I"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAdditionalRemnantTwoSupport",
@@ -463,8 +435,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "丰裕残片 II",
+        "zh_hant": "豐沛痕跡 II"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Abundant_Remnants_II"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAdhesiveGrenadesSupport",
@@ -988,13 +968,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "仙馔",
-        "zh_hant": "仙饌蜜酒"
+        "zh_hans": "仙馔 I",
+        "zh_hant": "仙饌蜜酒 I"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Ambrosia"
+          "slug": "Ambrosia_I"
         }
       ]
     },
@@ -1062,13 +1042,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "伏击",
-        "zh_hant": "伏擊"
+        "zh_hans": "寻找弱点",
+        "zh_hant": "弱點感知"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Ambush"
+          "slug": "Find_Weakness"
         }
       ]
     },
@@ -1177,13 +1157,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "节省弹药 III",
-        "zh_hant": "彈藥保存 III"
+        "zh_hans": "从容节省弹药",
+        "zh_hant": "記量彈藥保存"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Ammo_Conservation_III"
+          "slug": "Measured_Ammo_Conservation"
         }
       ]
     },
@@ -1250,8 +1230,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "增幅",
+        "zh_hant": "放大增幅"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Amplification"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAncestralAdvantageSupport",
@@ -1279,8 +1267,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "先祖优势",
+        "zh_hant": "先祖優勢"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Ancestral_Advantage"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAncestralAidSupport",
@@ -1382,8 +1378,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "阿华纳的援助",
+        "zh_hant": "阿呼阿娜的援助"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Ahuanas_Aid"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAncestralCallSupportTwo",
@@ -1488,8 +1492,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "先祖炼狱",
+        "zh_hant": "先祖煉獄"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Ancestral_Inferno"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAncestralSpriits",
@@ -1934,8 +1946,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "奥术招架",
+        "zh_hant": "祕法招架"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Arcane_Parry"
+        },
+        {
+          "file": "spirit_gems.json",
+          "slug": "Arcane_Parry"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemArcaneSurgeSupport",
@@ -2177,13 +2201,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "护甲破损 I",
-        "zh_hant": "護甲破壞 I"
+        "zh_hans": "护甲粉碎",
+        "zh_hant": "護甲破壞"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Armour_Break_I"
+          "slug": "Armour_Break"
         }
       ]
     },
@@ -2214,7 +2238,7 @@
         "support"
       ],
       "names": {
-        "zh_hans": "护甲破损 III",
+        "zh_hans": "护甲粉碎 III",
         "zh_hant": "護甲破壞 III"
       },
       "term_refs": [
@@ -2251,7 +2275,7 @@
         "support"
       ],
       "names": {
-        "zh_hans": "护甲破损 II",
+        "zh_hans": "护甲粉碎 II",
         "zh_hant": "護甲破壞 II"
       },
       "term_refs": [
@@ -2439,8 +2463,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "护甲内爆",
+        "zh_hant": "護甲內爆"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Armour_Implosion"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemArmourPiercingRounds",
@@ -2685,8 +2717,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "猎血潜行",
+        "zh_hant": "嗜血潛獵"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Bloodstalker"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAscendancyCorpseBeetles",
@@ -3194,8 +3234,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "飞镖陷阱",
+        "zh_hant": "飛鏢陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Dart_Traps"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAscendancyScapegoat",
@@ -3224,8 +3272,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "替罪羔羊",
+        "zh_hant": "替死鬼"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Scapegoat"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAscendancyShatteringConcoction",
@@ -3511,8 +3567,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "暗影印记",
+        "zh_hant": "刺客印記"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Assassins_Mark"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAstralProjectionSupport",
@@ -3618,8 +3682,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "大气魔力",
+        "zh_hant": "魔能氣場"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Atmospheric_Mana"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAttrition",
@@ -4423,8 +4495,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "惑敌幽影",
+        "zh_hant": "迷惑幽影"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Beguiling_Shades"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBeheadSupport",
@@ -4644,13 +4724,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "奉命 III",
-        "zh_hant": "出價 III"
+        "zh_hans": "主宰之令",
+        "zh_hant": "主人之令"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Bidding_III"
+          "slug": "Masters_Will"
         }
       ]
     },
@@ -4719,7 +4799,7 @@
       ],
       "names": {
         "zh_hans": "刺骨寒意 I",
-        "zh_hant": "刺骨冰霜I"
+        "zh_hant": "刺骨冰霜 I"
       },
       "term_refs": [
         {
@@ -4756,7 +4836,7 @@
       ],
       "names": {
         "zh_hans": "刺骨寒意 II",
-        "zh_hant": "刺骨冰霜II"
+        "zh_hant": "刺骨冰霜 II"
       },
       "term_refs": [
         {
@@ -4868,8 +4948,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "轰雷之剑",
+        "zh_hant": "雷刃聚導"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Blade_Conduit"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBladeEruptionSupport",
@@ -4900,8 +4988,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "刀刃爆发",
+        "zh_hant": "破土刀刃"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Blade_Eruption"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBladeOfNight",
@@ -4933,8 +5029,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "暗夜之刃",
+        "zh_hant": "夜刃"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Blade_of_Night"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBladePlunge",
@@ -4968,8 +5072,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "刃爆",
+        "zh_hant": "裂地刃落"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Blade_Plunge"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBladeVortex",
@@ -4998,8 +5110,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "飞刃风暴",
+        "zh_hant": "飛刃風暴"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Blade_Vortex"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBlasphemy",
@@ -5345,13 +5465,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "致盲 I",
-        "zh_hant": "致盲 I"
+        "zh_hans": "奇袭",
+        "zh_hant": "奇襲"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Blind_I"
+          "slug": "Surprise_Attack"
         }
       ]
     },
@@ -5382,13 +5502,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "致盲 II",
-        "zh_hant": "致盲 II"
+        "zh_hans": "致盲效能",
+        "zh_hant": "致盲強度"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Blind_II"
+          "slug": "Blinding_Potency"
         }
       ]
     },
@@ -5495,8 +5615,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "沙之闪现",
+        "zh_hant": "沙影之瞬"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Sand_Blink"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBloodBoil",
@@ -5559,8 +5687,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "鲜血收割",
+        "zh_hant": "鮮血掠奪"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Blood_Reave"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBloodFountainSupport",
@@ -5729,8 +5865,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "塞维拉的虔诚",
+        "zh_hant": "瑟薇拉的虔誠"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Seviras_Devotion"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Seviras_Devotion"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBloodRage",
@@ -5756,8 +5904,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "狂野怒火",
+        "zh_hant": "鮮血狂怒"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Blood_Rage"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBloodRageSupport",
@@ -5785,8 +5941,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "血气",
+        "zh_hant": "渴血"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Bloodthirst"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBloodSacrifice",
@@ -5882,8 +6046,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "浸血之刃",
+        "zh_hant": "浴血之刃"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Bloodied_Blade"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBloodlustSupport",
@@ -6122,6 +6294,10 @@
       },
       "term_refs": [
         {
+          "file": "skill_gems.json",
+          "slug": "Bone_Shrapnel"
+        },
+        {
           "file": "support_gems.json",
           "slug": "Bone_Shrapnel"
         }
@@ -6156,8 +6332,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "黑舌训示",
+        "zh_hant": "禁忌祭者的再現"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Darktongues_Reproach"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Darktongues_Reproach"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBoneshatter",
@@ -6363,13 +6551,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "丰饶 I",
-        "zh_hant": "寶物 I"
+        "zh_hans": "丰饶",
+        "zh_hant": "懸賞"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Bounty_I"
+          "slug": "Bounty"
         }
       ]
     },
@@ -6632,8 +6820,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "破坏定身",
+        "zh_hant": "碎釘破身"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Breaking_Pin"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemBriarpatch",
@@ -6885,13 +7081,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "野性残暴 III",
-        "zh_hant": "野性殘暴 III"
+        "zh_hans": "纯粹残暴",
+        "zh_hant": "純粹殘暴"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Brutality_III"
+          "slug": "Pure_Brutality"
         }
       ]
     },
@@ -7264,8 +7460,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "谋定陷阱",
+        "zh_hant": "精心設陷"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Calculated_Traps"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemCaltropsSupport",
@@ -7680,7 +7884,7 @@
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
       "names": {
-        "zh_hans": "躲闪时施放",
+        "zh_hans": "翻滚时施放",
         "zh_hant": "閃避時施放"
       },
       "term_refs": [
@@ -7996,8 +8200,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "连锁反应",
+        "zh_hant": "連鎖反應"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Chain_Reaction"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemChainSupport",
@@ -8281,13 +8493,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "抑制器",
-        "zh_hant": "抑制劑"
+        "zh_hans": "能量球抑制器",
+        "zh_hant": "能量抑制"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Inhibitor"
+          "slug": "Charge_Inhibitor"
         }
       ]
     },
@@ -8545,8 +8757,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "充能挥砍",
+        "zh_hant": "充能斬"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Charged_Slash"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemChargedStaff",
@@ -8650,8 +8870,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "守焰者",
+        "zh_hant": "黯焰看守者"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Keeper_of_the_Flame"
+        },
+        {
+          "file": "meta_skill_gem.json",
+          "slug": "Keeper_of_the_Flame"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemChayulaCloneBodySwap",
@@ -8677,8 +8909,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "幻梦者之途",
+        "zh_hant": "幻夢者之徑"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Dreamers_Path"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemChayulasGrasp",
@@ -8922,8 +9162,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "黑暗斗篷",
+        "zh_hant": null
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Cloak_of_Darkness"
+        },
+        {
+          "file": "spirit_gems.json",
+          "slug": "Cloak_of_Darkness"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemCloseCombatSupport",
@@ -9030,8 +9282,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "毒蛇之云",
+        "zh_hant": "毒蛇之霧"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Cloud_Of_Vipers"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemClusterGrenade",
@@ -9100,8 +9360,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "集束陷阱",
+        "zh_hant": "集束陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Cluster_Trap"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemCobraLash",
@@ -9127,8 +9395,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "毒蛇鞭击",
+        "zh_hant": "毒蛇鞭笞"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Cobra_Lash"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemCoilingBolts",
@@ -9230,8 +9506,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "冰霜抑制器",
+        "zh_hant": "冰冷抑制"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Cold_Inhibitor"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemColdMasterySupport",
@@ -9378,7 +9662,7 @@
       ],
       "names": {
         "zh_hans": "连击终结 I",
-        "zh_hant": "連擊終結輔助 I"
+        "zh_hant": "連擊終結 I"
       },
       "term_refs": [
         {
@@ -9415,7 +9699,7 @@
       ],
       "names": {
         "zh_hans": "连击终结 II",
-        "zh_hant": "連擊終結輔助 II"
+        "zh_hant": "連擊終結 II"
       },
       "term_refs": [
         {
@@ -9450,8 +9734,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "燃烧",
+        "zh_hant": "燃燒"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Combustion"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemComet",
@@ -9745,8 +10037,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "隐匿",
+        "zh_hant": "隱藏"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Conceal"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemConcentratedAreaSupport",
@@ -9967,8 +10267,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "震荡陷阱",
+        "zh_hant": "震盪陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Concussive_Trap"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemConductiveRunes",
@@ -10103,8 +10411,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "应急方案",
+        "zh_hant": "應急計畫"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Contingency_Plan"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemControlledDestructionSupport",
@@ -10706,6 +11022,10 @@
       },
       "term_refs": [
         {
+          "file": "skill_gems.json",
+          "slug": "Crater"
+        },
+        {
           "file": "support_gems.json",
           "slug": "Crater"
         }
@@ -10774,8 +11094,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "自冰封边缘",
+        "zh_hant": "死凍邊緣"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "From_the_Icy_Brink"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemCreepingChillSupport",
@@ -10881,13 +11209,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "渐入佳境 III",
-        "zh_hant": "逐漸增強 III"
+        "zh_hans": "先祖强音",
+        "zh_hant": "先祖漸強"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Crescendo_III"
+          "slug": "Ancestral_Crescendo"
         }
       ]
     },
@@ -10993,8 +11321,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "撕裂大地",
+        "zh_hant": "破碎大地"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Crushing_Earth"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemCrushingFear",
@@ -11534,8 +11870,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "旋风斩",
+        "zh_hant": "旋風斬"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Cyclone"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDancingMirages",
@@ -11746,8 +12090,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "黑暗折磨",
+        "zh_hant": "咒言"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Dark_Torture"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDauntlessSupport",
@@ -11995,8 +12347,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "焚躯烈焰 III",
+        "zh_hant": "燒灼烈焰 III"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Searing_Flame_III"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDeadlyIgnitesSupportTwo",
@@ -12135,8 +12495,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "食死徒",
+        "zh_hant": "噬亡者"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Deatheater"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDeathmarchSupport",
@@ -12201,8 +12569,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "怒火中烧",
+        "zh_hant": "壓抑怒火"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Inner_Rage"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDecaySupport",
@@ -12230,8 +12606,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "朽坏",
+        "zh_hant": "腐化輔助"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Decay"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDecayingHexSupport",
@@ -12263,7 +12647,7 @@
         "support"
       ],
       "names": {
-        "zh_hans": "衰颓魔蛊",
+        "zh_hans": "朽坏魔蛊",
         "zh_hant": "腐朽咒術"
       },
       "term_refs": [
@@ -12373,8 +12757,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "防御姿态",
+        "zh_hant": "防禦姿態"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Defensive_Stance"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDefianceBanner",
@@ -12668,8 +13060,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "恶魔术士",
+        "zh_hant": "惡魔瑪格思"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Demon_Magus"
+        },
+        {
+          "file": "meta_skill_gem.json",
+          "slug": "Demon_Magus"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDerangeSupport",
@@ -12767,8 +13171,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "引爆",
+        "zh_hant": "引爆"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Detonate"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDetonateDead",
@@ -13122,8 +13534,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "肢解 I",
+        "zh_hant": "肢解 I"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Dismember_I"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDismemberSupportTwo",
@@ -13154,8 +13574,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "肢解 II",
+        "zh_hant": "肢解 II"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Dismember_II"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDoedresUndoingSupport",
@@ -13228,8 +13656,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "支配",
+        "zh_hant": "支配"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Dominate"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDoubleBarrelSupport",
@@ -13451,8 +13887,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "双面诡诈",
+        "zh_hant": "複影瞬身"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Duplicity"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDurabilitySupport",
@@ -13481,13 +13925,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "耐久度",
-        "zh_hant": "耐久"
+        "zh_hans": "耐久度 I",
+        "zh_hant": "耐久 I"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Durability"
+          "slug": "Durability_I"
         }
       ]
     },
@@ -13517,8 +13961,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "耐久度 II",
+        "zh_hant": "耐久 II"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Durability_II"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemEarthquake",
@@ -13586,8 +14038,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "裂地斩",
+        "zh_hant": "裂地斬"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Earthrend"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemEarthshatter",
@@ -13687,8 +14147,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "回音击",
+        "zh_hant": "迴響打擊"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Echoing_Strikes"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemEclipse",
@@ -13714,8 +14182,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "黑暗之蚀",
+        "zh_hant": "日蝕"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Eclipse"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemEfficiencySupport",
@@ -13934,8 +14410,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "电殛陷阱",
+        "zh_hant": "觸電陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Electrocution_Trap"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemElementalArmamentSupport",
@@ -14001,13 +14485,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "元素军械 III",
-        "zh_hant": "元素武裝 III"
+        "zh_hans": "元素汇流",
+        "zh_hant": "元素匯流"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Elemental_Armament_III"
+          "slug": "Elemental_Confluence"
         }
       ]
     },
@@ -14158,6 +14642,10 @@
         "zh_hant": "元素解放"
       },
       "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Elemental_Discharge"
+        },
         {
           "file": "support_gems.json",
           "slug": "Elemental_Discharge"
@@ -14566,13 +15054,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "强化火花 I",
-        "zh_hant": "強化電球I"
+        "zh_hans": "充能电球",
+        "zh_hant": "蓄能電球"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Empowered_Sparks_I"
+          "slug": "Charged_Sparks"
         }
       ]
     },
@@ -14605,8 +15093,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "极地电球",
+        "zh_hant": "極性電球"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Polar_Sparks"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemEncroachingGroundSupport",
@@ -14882,8 +15378,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "迅猛突刺",
+        "zh_hant": "無畏突刺"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Engage"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemEngulfInDarknessFromHitWithChaosSkillsPlayer",
@@ -15093,8 +15597,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "侵蚀之沙",
+        "zh_hant": "腐蝕沙塵"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Eroding_Sands"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemEscalatingPoisonSupport",
@@ -15159,8 +15671,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "增强图腾",
+        "zh_hant": "劇化圖騰"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Escalating_Totems"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemEscapeShot",
@@ -15547,8 +16067,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "虚空匕首",
+        "zh_hant": "虛空匕首"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Ethereal_Knives"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemExciseSupport",
@@ -15613,8 +16141,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "剜除",
+        "zh_hant": "割除"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Excision"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemExecrateSupport",
@@ -15900,7 +16436,7 @@
         "support"
       ],
       "names": {
-        "zh_hans": "开发要害",
+        "zh_hans": "弱点击破",
         "zh_hant": "攻其之弱"
       },
       "term_refs": [
@@ -15982,6 +16518,10 @@
       },
       "term_refs": [
         {
+          "file": "skill_gems.json",
+          "slug": "Accelerated_Growth"
+        },
+        {
           "file": "support_gems.json",
           "slug": "Accelerated_Growth"
         }
@@ -16019,13 +16559,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "迅猛绽放II",
-        "zh_hant": "飛速生長II"
+        "zh_hans": "恶性生长",
+        "zh_hant": "惡性生長"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Accelerated_Growth_II"
+          "slug": "Malignant_Growth"
         }
       ]
     },
@@ -16058,8 +16598,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "爆破撤退",
+        "zh_hant": "炸裂撤離"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Explosive_Retreat"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemExplosiveShot",
@@ -16391,13 +16939,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "煽风点火",
-        "zh_hant": "灼炎扇舞I"
+        "zh_hans": "煽风点火 I",
+        "zh_hant": "灼炎扇舞 I"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Fan_The_Flames"
+          "slug": "Fan_The_Flames_I"
         }
       ]
     },
@@ -16921,8 +17469,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "火焰抑制器",
+        "zh_hant": "火焰抑制"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Fire_Inhibitor"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemFireMasterySupport",
@@ -17028,8 +17584,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "火焰陷阱",
+        "zh_hant": "火焰陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Fire_Trap"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemFireball",
@@ -17322,8 +17886,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "燃烧雕塑",
+        "zh_hant": "燃燒密偶"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Burning_Effigy"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemFlamePillarSupport",
@@ -17465,13 +18037,17 @@
         "support"
       ],
       "names": {
-        "zh_hans": "烈焰穿刺",
-        "zh_hant": "烈焰穿透"
+        "zh_hans": "无罪的野心",
+        "zh_hant": "善的雄心"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Flamepierce"
+          "slug": "Innocences_Ambition"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Innocences_Ambition"
         }
       ]
     },
@@ -17565,7 +18141,7 @@
       ],
       "names": {
         "zh_hans": "和谐残迹 I",
-        "zh_hant": "和諧的痕跡 I"
+        "zh_hant": "和諧痕跡 I"
       },
       "term_refs": [
         {
@@ -17602,7 +18178,7 @@
       ],
       "names": {
         "zh_hans": "和谐残迹 II",
-        "zh_hant": "和諧的痕跡 II"
+        "zh_hant": "和諧痕跡 II"
       },
       "term_refs": [
         {
@@ -17787,8 +18363,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "愤怒之泉",
+        "zh_hant": "憤怒之泉"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Font_of_Anger"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemForgeHammer",
@@ -17856,7 +18440,7 @@
       ],
       "names": {
         "zh_hans": "分叉",
-        "zh_hant": "分岔"
+        "zh_hant": "分裂"
       },
       "term_refs": [
         {
@@ -18009,13 +18593,17 @@
         "support"
       ],
       "names": {
-        "zh_hans": "冻结分叉",
-        "zh_hant": "冰凍之叉"
+        "zh_hans": "罪孽的悲叹",
+        "zh_hant": "罪的哀嘆"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Freezefork"
+          "slug": "Sins_Lament"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Sins_Lament"
         }
       ]
     },
@@ -18194,8 +18782,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "冻结陷阱",
+        "zh_hant": "急凍陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Freezing_Trap"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemFrenziedRiposteSupport",
@@ -18260,8 +18856,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "狂怒斩击",
+        "zh_hant": "狂怒切割"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Frenzied_Slicing"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemFreshClipSupport",
@@ -18290,13 +18894,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "新装箭匣 I",
-        "zh_hant": "全新彈夾 I"
+        "zh_hans": "新装箭匣",
+        "zh_hant": "全新彈匣"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Fresh_Clip_I"
+          "slug": "Fresh_Clip"
         }
       ]
     },
@@ -18327,13 +18931,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "新装箭匣 II",
-        "zh_hant": "全新彈夾 II"
+        "zh_hans": "快速箭匣",
+        "zh_hant": "迅敏彈匣"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Fresh_Clip_II"
+          "slug": "Rapid_Clip"
         }
       ]
     },
@@ -18838,8 +19442,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "电能弹药",
+        "zh_hant": "電能彈藥"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Galvanic_Rounds"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemGalvanisingBladesSupport",
@@ -18867,8 +19479,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "电光之刃 I",
+        "zh_hant": "雷導利刃 I"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Galvanising_Blades_I"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemGalvanisingBladesSupportTwo",
@@ -18896,8 +19516,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "电光之刃 II",
+        "zh_hant": "雷導利刃 II"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Galvanising_Blades_II"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemGambleshotSupport",
@@ -19368,8 +19996,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "角斗士的勇武",
+        "zh_hant": "角鬥士之威"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Gladiators_Prowess"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemGloryOnKillSupport",
@@ -19397,8 +20033,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "光耀屠杀",
+        "zh_hant": "榮耀屠戮"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Glorious_Carnage"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemGorgeSupport",
@@ -19466,8 +20110,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "穿凿",
+        "zh_hant": "挖鑿"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Gouge"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemGravenStakes",
@@ -19526,8 +20178,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "黑暗交易",
+        "zh_hant": "幽冥血契"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Grim_Bargain"
+        },
+        {
+          "file": "spirit_gems.json",
+          "slug": "Grim_Bargain"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemGrimFeast",
@@ -19637,8 +20301,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "引雷之柱",
+        "zh_hant": "接地棒"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Grounding_Rod"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemGrowingStormsSupport",
@@ -19666,8 +20338,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "膨胀风暴",
+        "zh_hant": "成長風暴"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Growing_Storm"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemGuatelitzisAblationSupport",
@@ -19804,8 +20484,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "血流不止",
+        "zh_hant": "弒血連斬"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Haemorrhage"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemHailstormRounds",
@@ -20612,8 +21300,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "夏乌拉之捷",
+        "zh_hant": "夏烏拉之捷"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Herald_of_Chayula"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemHeraldOfIce",
@@ -21194,7 +21890,7 @@
       ],
       "names": {
         "zh_hans": "神圣降临",
-        "zh_hant": "神聖血統"
+        "zh_hant": "神聖降臨"
       },
       "term_refs": [
         {
@@ -21257,8 +21953,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "荣誉之刃",
+        "zh_hant": "榮耀之劍"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Honourbound_Blade"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemHourglassSupport",
@@ -21395,8 +22099,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "西里之引",
+        "zh_hant": "西里的牽引"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Hyrris_Draw"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Hyrris_Draw"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemIceBiteSupport",
@@ -21855,13 +22571,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "长明烈焰 III",
-        "zh_hant": "永恆烈焰 III"
+        "zh_hans": "炼狱火海",
+        "zh_hant": "煉獄"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Eternal_Flame_III"
+          "slug": "Inferno"
         }
       ]
     },
@@ -22040,7 +22756,7 @@
         "support"
       ],
       "names": {
-        "zh_hans": "献祭",
+        "zh_hans": "焚祭",
         "zh_hant": "犧牲"
       },
       "term_refs": [
@@ -22153,8 +22869,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "穿刺之刃 I",
+        "zh_hant": "穿刺利刃 I"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Impaling_Blade_I"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemImpalingBladeSupportThree",
@@ -22185,8 +22909,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "穿刺之刃 III",
+        "zh_hant": "穿刺利刃 III"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Impaling_Blade_III"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemImpalingBladeSupportTwo",
@@ -22217,8 +22949,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "穿刺之刃 II",
+        "zh_hant": "穿刺利刃 II"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Impaling_Blade_II"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemImpendingDoomSupport",
@@ -22289,8 +23029,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "末日将至",
+        "zh_hant": "緊迫厄運"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Imminent_Doom"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemImpurity",
@@ -22615,13 +23363,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "命定绝杀 I",
-        "zh_hant": "無情暴擊 I"
+        "zh_hans": "无情暴击",
+        "zh_hant": "無情暴擊"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Inexorable_Critical_I"
+          "slug": "Inexorable_Critical"
         }
       ]
     },
@@ -22652,13 +23400,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "命定绝杀 II",
-        "zh_hant": "無情暴擊 II"
+        "zh_hans": "誓约无情暴击",
+        "zh_hant": "宣誓無情暴擊"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Inexorable_Critical_II"
+          "slug": "Avowed_Inexorable_Critical"
         }
       ]
     },
@@ -22691,8 +23439,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "炼狱强化",
+        "zh_hant": "煉獄強化"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Infernal_Empowerment"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemInfernalLegionSupport",
@@ -22896,8 +23652,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "灌注抑制器",
+        "zh_hant": "灌注抑制"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Infusion_Inhibitor"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemInnervateSupport",
@@ -23000,8 +23764,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "威吓",
+        "zh_hant": "威嚇"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Intimidate"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemIntoTheBreach",
@@ -23062,8 +23834,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "遁入暗影",
+        "zh_hant": "步入陰影"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Into_The_Shadows"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemIronWard",
@@ -23161,8 +23941,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "锯齿锋刃",
+        "zh_hant": "裂碎刺刃"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Jagged_Edge"
+        },
+        {
+          "file": "spirit_gems.json",
+          "slug": "Jagged_Edge"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemJaggedGroundSupport",
@@ -23191,13 +23983,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "崎岖之地 I",
-        "zh_hant": "碎裂地面 I"
+        "zh_hans": "崎岖之地",
+        "zh_hant": "碎裂地面"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Jagged_Ground_I"
+          "slug": "Jagged_Ground"
         }
       ]
     },
@@ -23228,13 +24020,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "崎岖之地 II",
-        "zh_hant": "碎裂地面 II"
+        "zh_hans": "断层地面",
+        "zh_hant": "震構地面"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Jagged_Ground_II"
+          "slug": "Tectonic_Ground"
         }
       ]
     },
@@ -23264,8 +24056,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "摇晃地面",
+        "zh_hant": "不穩定地面"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Unstable_Ground"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemKalisasCrescendoSupport",
@@ -23821,8 +24621,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "鲜血容器",
+        "zh_hant": "蓄血儲備"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Blood_Reservoir"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemLeylines",
@@ -24244,8 +25052,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "闪电抑制器",
+        "zh_hant": "閃電抑制"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Lightning_Inhibitor"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemLightningMasterySupport",
@@ -24536,13 +25352,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "活体闪电",
-        "zh_hant": "活躍閃電"
+        "zh_hans": "活体闪电 I",
+        "zh_hant": "活體閃電 I"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Living_Lightning"
+          "slug": "Living_Lightning_I"
         }
       ]
     },
@@ -24588,7 +25404,7 @@
       ],
       "names": {
         "zh_hans": "活体闪电 II",
-        "zh_hant": "活躍閃電 II"
+        "zh_hant": "活體閃電 II"
       },
       "term_refs": [
         {
@@ -24809,8 +25625,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "月华轰击",
+        "zh_hant": "月影轟擊"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Lunar_Bombardment"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemLundarasGaleSupport",
@@ -24841,8 +25665,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "兰拉之飓风",
+        "zh_hant": "倫達之風"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Lundaras_Gale"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Lundaras_Gale"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemMagmaBarrier",
@@ -25169,8 +26005,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "马雷格罗的萃取",
+        "zh_hant": "馬雷葛蘿的抽取"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Maligaros_Extraction"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemManaDrain",
@@ -25280,8 +26124,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "魔力迸发",
+        "zh_hant": "魔力迸發"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Mana_Burst"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemManaFlaskSupport",
@@ -25602,13 +26454,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "死亡印记",
-        "zh_hant": "死亡標記"
+        "zh_hans": "死亡印记 I",
+        "zh_hant": "死亡標記 I"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Mark_for_Death"
+          "slug": "Mark_for_Death_I"
         }
       ]
     },
@@ -25676,13 +26528,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "虹吸印记",
-        "zh_hant": "汲取印記"
+        "zh_hans": "虹吸印记 I",
+        "zh_hant": "汲取印記 I"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Mark_of_Siphoning"
+          "slug": "Mark_of_Siphoning_I"
         }
       ]
     },
@@ -25864,8 +26716,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "梅吉诺德的傲慢",
+        "zh_hant": "梅吉諾德的驕傲"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Meginords_Pride"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Meginords_Pride"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport",
@@ -26280,21 +27144,21 @@
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
       "names": {
-        "zh_hans": "幻影射手",
-        "zh_hant": "幻影射手"
+        "zh_hans": "蜃影射手",
+        "zh_hant": "幻影投射"
       },
       "term_refs": [
         {
           "file": "skill_gems.json",
-          "slug": "Mirage_Archer"
+          "slug": "Projected_Mirage"
         },
         {
           "file": "spirit_gems.json",
-          "slug": "Mirage_Archer"
+          "slug": "Projected_Mirage"
         },
         {
           "file": "meta_skill_gem.json",
-          "slug": "Mirage_Archer"
+          "slug": "Projected_Mirage"
         }
       ]
     },
@@ -26556,8 +27420,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "熔火锻炉",
+        "zh_hant": "炎火熔爐"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Molten_Forge"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemMoltenShower",
@@ -26812,8 +27684,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "解放者战车",
+        "zh_hant": "解放者戰車"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Liberators_Chariot"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemMultiTrapSupport",
@@ -26841,8 +27721,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "多重陷阱",
+        "zh_hant": "多重陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Multitrap"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemMultishotSupport",
@@ -27124,8 +28012,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "努葛玛呼之火",
+        "zh_hant": "拿瑪乎之火"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Ngamahus_Fire"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Ngamahus_Fire"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemNightfallShieldThrow",
@@ -27192,8 +28092,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "梦魇",
+        "zh_hant": "夢魘"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Nightmare"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemNimbleReloadSupport",
@@ -27259,13 +28167,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "新星投射物 I",
-        "zh_hant": "新星投射物I"
+        "zh_hans": "新星投射物",
+        "zh_hant": "新星投射物"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Nova_Projectiles_I"
+          "slug": "Nova_Projectiles"
         }
       ]
     },
@@ -27296,13 +28204,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "新星投射物 II",
-        "zh_hant": "新星投射物II"
+        "zh_hans": "爆裂新星",
+        "zh_hant": "新星迸裂"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Nova_Projectiles_II"
+          "slug": "Burst_Nova"
         }
       ]
     },
@@ -27339,8 +28247,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "虚空陷阱",
+        "zh_hant": "空無陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Null_Trap"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemOakswornFlame",
@@ -27593,8 +28509,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "开放创口",
+        "zh_hant": "開放性傷口"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Open_Wound"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemOpenWoundSupportTwo",
@@ -27622,8 +28546,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "开放创口 II",
+        "zh_hant": "開放性傷口 II"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Open_Wound_II"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemOpeningMoveSupport",
@@ -27728,8 +28660,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "超载引导",
+        "zh_hant": "過度引導"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Overchannel"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemOverchargeSupport",
@@ -27758,13 +28698,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "过载",
-        "zh_hant": "強化聚能"
+        "zh_hans": "过度增幅",
+        "zh_hant": "超載增幅"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Overcharge"
+          "slug": "Overamplification"
         }
       ]
     },
@@ -27831,8 +28771,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "无上狂怒",
+        "zh_hant": "壓倒性狂怒"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Overpowering_Fury"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemOverreachSupport",
@@ -28010,8 +28958,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "碎裂招架",
+        "zh_hant": "碎裂招架"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Shattering_Parry"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemParryDagger",
@@ -28331,8 +29287,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "连环突刺",
+        "zh_hant": "裂地刺穿"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Perforate"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPermafrostBolts",
@@ -28551,8 +29515,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "瘟疫齐射",
+        "zh_hant": "染疫齊射"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Pestilent_Volley"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPhantasmalArrowPlayer",
@@ -28807,13 +29779,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "定身 I",
-        "zh_hant": "釘身 I"
+        "zh_hans": "定身",
+        "zh_hant": "釘身"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Pin_I"
+          "slug": "Pin"
         }
       ]
     },
@@ -28952,8 +29924,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "定身",
+        "zh_hant": "釘身"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Pinned"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPinpointCritical",
@@ -29060,8 +30040,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "预设引信",
+        "zh_hant": "計妥引線"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Planned_Fuse"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPlasmaBlast",
@@ -29167,8 +30155,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "剑挥砍",
+        "zh_hant": "劍刃斬"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Sword_Slash"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPlayerDefault2HMace",
@@ -29325,8 +30321,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "匕首突刺",
+        "zh_hant": "匕首刺擊"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Dagger_Stab"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPlayerDefaultDaggerDagger",
@@ -29671,8 +30675,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "毒孢迸溅",
+        "zh_hant": "劇毒孢子"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Poison_Spores"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPoisonSupport",
@@ -29815,8 +30827,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "剧毒陷阱",
+        "zh_hant": "劇毒陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Poison_Trap"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPotentExposureSupport",
@@ -29979,13 +30999,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "实用魔法I",
-        "zh_hant": "實用魔法 I"
+        "zh_hans": "实用魔法",
+        "zh_hant": "實用魔法"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Practical_Magic_I"
+          "slug": "Practical_Magic"
         }
       ]
     },
@@ -30016,7 +31036,7 @@
         "support"
       ],
       "names": {
-        "zh_hans": "实用魔法II",
+        "zh_hans": "实用魔法 II",
         "zh_hant": "實用魔法 II"
       },
       "term_refs": [
@@ -30273,13 +31293,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "不敬 I",
-        "zh_hant": "褻瀆 I"
+        "zh_hans": "亵渎",
+        "zh_hant": "瀆神"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Profanity_I"
+          "slug": "Profanity"
         }
       ]
     },
@@ -30310,13 +31330,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "不敬 II",
-        "zh_hant": "褻瀆 II"
+        "zh_hans": "弥漫亵渎",
+        "zh_hant": "全境瀆神"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Profanity_II"
+          "slug": "Pervasive_Profanity"
         }
       ]
     },
@@ -30347,13 +31367,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "投射物加速 I",
-        "zh_hant": "投射物加速 I"
+        "zh_hans": "投射物加速",
+        "zh_hant": "投射物加速"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Projectile_Acceleration_I"
+          "slug": "Projectile_Acceleration"
         }
       ]
     },
@@ -30384,13 +31404,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "投射物加速 III",
-        "zh_hant": "投射物加速 III"
+        "zh_hans": "弹道学",
+        "zh_hant": "彈道學"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Projectile_Acceleration_III"
+          "slug": "Ballistics"
         }
       ]
     },
@@ -30421,13 +31441,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "投射物加速 II",
-        "zh_hant": "投射物加速 II"
+        "zh_hans": "迷踪",
+        "zh_hant": "相位"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Projectile_Acceleration_II"
+          "slug": "Phasing"
         }
       ]
     },
@@ -30458,13 +31478,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "投射物减速 I",
-        "zh_hant": "投射物減速 I"
+        "zh_hans": "沉重投射物 I",
+        "zh_hant": "沉重投射物 I"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Projectile_Deceleration_I"
+          "slug": "Heavy_Projectiles_I"
         }
       ]
     },
@@ -30495,13 +31515,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "投射物减速 II",
-        "zh_hant": "投射物減速 II"
+        "zh_hans": "沉重投射物 II",
+        "zh_hant": "沉重投射物 II"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Projectile_Deceleration_II"
+          "slug": "Heavy_Projectiles_II"
         }
       ]
     },
@@ -30605,8 +31625,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "持久触电",
+        "zh_hant": "觸電延長"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Prolonged_Electrocution"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPrototypeSeventeenSupport",
@@ -30677,7 +31705,7 @@
       ],
       "names": {
         "zh_hans": "击穿",
-        "zh_hant": "透勁拳"
+        "zh_hant": "貫穿打擊"
       },
       "term_refs": [
         {
@@ -30712,8 +31740,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "傀儡大师 I",
+        "zh_hant": "魁儡大師 I"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Puppet_Master_I"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPuppetMasterTwoSupport",
@@ -30741,8 +31777,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "傀儡大师 II",
+        "zh_hant": "魁儡大師 II"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Puppet_Master_II"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemPurityOfFire",
@@ -30984,8 +32028,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "纵火之契",
+        "zh_hant": "火占誓約"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Pyromantic_Pact"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemQuenchSupport",
@@ -31013,8 +32065,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "淬灭",
+        "zh_hant": "淬火"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Quench"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemQuillburstSupport",
@@ -31444,8 +32504,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "钢铁之雨",
+        "zh_hant": "鋼鐵暴雨"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Rain_of_Steel"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemRaiseHusk",
@@ -31687,13 +32755,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "快速攻击 III",
-        "zh_hant": "疾速攻擊 III"
+        "zh_hans": "狂乱速攻",
+        "zh_hant": "驟雨狂襲"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Rapid_Attacks_III"
+          "slug": "Frantic_Rapid_Attacks"
         }
       ]
     },
@@ -31798,13 +32866,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "快速施法 III",
-        "zh_hant": "疾速施法 III"
+        "zh_hans": "变幻快速施法",
+        "zh_hant": "變形疾速施法"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Rapid_Casting_III"
+          "slug": "Shifting_Rapid_Casting"
         }
       ]
     },
@@ -32232,13 +33300,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "折射 III",
-        "zh_hant": "折射 III"
+        "zh_hans": "强控",
+        "zh_hant": "征服"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Refraction_III"
+          "slug": "Subjugation"
         }
       ]
     },
@@ -32414,8 +33482,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "释放毒素",
+        "zh_hant": "毒素釋放"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Release_Toxins"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemRelentlessRageSupport",
@@ -32481,13 +33557,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "残片效能 I",
-        "zh_hant": "痕跡強度 I"
+        "zh_hans": "残片效能",
+        "zh_hant": "痕跡強度"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Remnant_Potency_I"
+          "slug": "Remnant_Potency"
         }
       ]
     },
@@ -32519,7 +33595,7 @@
       ],
       "names": {
         "zh_hans": "残片效能 III",
-        "zh_hant": "痕跡強度 III"
+        "zh_hant": "痕跡強度 II"
       },
       "term_refs": [
         {
@@ -32555,13 +33631,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "残片效能 II",
-        "zh_hant": "痕跡強度 II"
+        "zh_hans": "残片共鸣",
+        "zh_hant": "痕跡迴響"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Remnant_Potency_II"
+          "slug": "Remnant_Resonance"
         }
       ]
     },
@@ -32661,8 +33737,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "撕裂冲刺",
+        "zh_hant": "風切突刺"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Rending_Dash"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemReprieveSupport",
@@ -32693,8 +33777,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "援护",
+        "zh_hant": "緩行"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Reprieve"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemRepulsion",
@@ -32760,8 +33852,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "坚韧幽影 I",
+        "zh_hant": "頑強幽影 I"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Resilient_Shades_I"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemResilientShadesSupportTwo",
@@ -32789,8 +33889,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "坚韧幽影 II",
+        "zh_hant": "頑強幽影 II"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Resilient_Shades_II"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemResonatingShield",
@@ -33600,13 +34708,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "残破",
+        "zh_hans": "破裂之境",
         "zh_hant": "殘破"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Rupture"
+          "slug": "Compound_Fracture"
         }
       ]
     },
@@ -33897,8 +35005,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "黄沙与死亡",
+        "zh_hant": "沙與死"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Sand_and_Death"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSandScour",
@@ -33929,8 +35045,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "沙暴斩",
+        "zh_hant": "沙塵斬"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Sand_Scour"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSandblast",
@@ -33958,8 +35082,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "流沙冲击",
+        "zh_hant": "沙暴衝擊"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Sandblast"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSandstormSupport",
@@ -33987,8 +35119,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "沙暴",
+        "zh_hant": "沙塵暴"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Sandstorm"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSanguineRevelry",
@@ -34196,8 +35336,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "废料回收",
+        "zh_hant": "碎屑回收"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Scrap_Collector"
+        },
+        {
+          "file": "spirit_gems.json",
+          "slug": "Scrap_Collector"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSecondWindSupport",
@@ -34337,8 +35489,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "沸腾金属",
+        "zh_hant": "狂躁金屬"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Seething_Metal"
+        },
+        {
+          "file": "spirit_gems.json",
+          "slug": "Seething_Metal"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSeismicCry",
@@ -34509,8 +35673,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "希拉斯的饥渴",
+        "zh_hant": "賽拉斯的饑渴"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Silas_Hunger"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Silas_Hunger"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSevirasMaliceSupport",
@@ -34538,8 +35714,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "塞维拉的恶意",
+        "zh_hant": "瑟薇拉的怨恨"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Seviras_Malice"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Seviras_Malice"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSevirasWrathSupport",
@@ -34570,8 +35758,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "巨狼克星",
+        "zh_hant": "巨狼之災"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Greatwolfs_Bane"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Greatwolfs_Bane"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemShadowAssault",
@@ -34602,8 +35802,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "暗影突袭",
+        "zh_hant": "潛影突襲"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Shadow_Assault"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemShadowExtraction",
@@ -34632,8 +35840,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "暗影萃取",
+        "zh_hant": "潛影撤離"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Shadow_Extraction"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemShadowIllusion",
@@ -34721,8 +35937,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "凛冬碎片",
+        "zh_hant": "凜冬裂片"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Shard_of_Winter"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemShardScavenger",
@@ -34789,8 +36013,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "锐化之刃",
+        "zh_hant": "利刃打磨"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Sharpened_Blades"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemShatteringPalm",
@@ -34891,7 +36123,7 @@
       "ineligible_reasons": [],
       "names": {
         "zh_hans": "架盾",
-        "zh_hant": "展開護盾"
+        "zh_hant": "舉盾"
       },
       "term_refs": [
         {
@@ -35026,8 +36258,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "雷霆震慑",
+        "zh_hant": "雷霆震懾"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Shock_and_Awe"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemShockConductionSupport",
@@ -35056,13 +36296,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "感电传导",
-        "zh_hant": "感電傳導"
+        "zh_hans": "感电传导 I",
+        "zh_hant": "感電傳導 I"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Shock_Conduction"
+          "slug": "Shock_Conduction_I"
         }
       ]
     },
@@ -35205,8 +36445,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "震爆弹片",
+        "zh_hant": "震爆碎片"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Shockburst_Shards"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemShockchainArrow",
@@ -35466,8 +36714,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "破片陷阱",
+        "zh_hant": "破片陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Shrapnel_Trap"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemShroud",
@@ -35493,8 +36749,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "幽影",
+        "zh_hant": "暗影斗篷"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Shroud"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSiegeBallista",
@@ -35840,8 +37104,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "活靶子",
+        "zh_hant": "活靶"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Sitting_Duck"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSkeletalArsonist",
@@ -36167,8 +37439,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "穿膛",
+        "zh_hant": "無情刺穿"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Skewer"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSkitterbotsSupport",
@@ -36196,8 +37476,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "探测机兽",
+        "zh_hant": "探測機獸"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Skitterbots"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSkitteringStoneSupport",
@@ -36380,8 +37668,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "凌迟之风",
+        "zh_hant": "風切居合"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Slicing_Winds"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSlowPotencySupport",
@@ -36624,8 +37920,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "索瑞的怨怒",
+        "zh_hant": "索拉萊的憎恨"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Solerais_Spite"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Solerais_Spite"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSorceryWard",
@@ -36713,8 +38021,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "灵魂萃取",
+        "zh_hant": "靈魂抽取"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Soul_Extraction"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSoulOffering",
@@ -36963,8 +38279,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "幻灵搓射",
+        "zh_hant": "靈體錯射"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Spectral_Staggershot"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSpectralTwinshotSupport",
@@ -36992,8 +38316,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "幻灵双射",
+        "zh_hant": "靈體雙射"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Spectral_Twinshot"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSpectralVolleySupport",
@@ -37217,7 +38549,7 @@
       "term_refs": [
         {
           "file": "skill_gems.json",
-          "slug": "Spiraling_Conspiracy"
+          "slug": "Spiralling_Conspiracy"
         }
       ]
     },
@@ -37290,8 +38622,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "索瑞之灵",
+        "zh_hant": "索拉萊之魂"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Spirits_of_Solerai"
+        },
+        {
+          "file": "spirit_gems.json",
+          "slug": "Spirits_of_Solerai"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSplinteringIceSupport",
@@ -37324,8 +38668,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "碎裂寒冰",
+        "zh_hant": "散碎冰晶"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Splintering_Ice"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSplinteringTotemSupport",
@@ -37428,8 +38780,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "召唤侍从",
+        "zh_hant": "召喚侍從"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Summon_Squire"
+        },
+        {
+          "file": "meta_skill_gem.json",
+          "slug": "Summon_Squire"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemStaffConsecrate",
@@ -38233,13 +39597,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "晕眩 III",
-        "zh_hant": "暈眩 III"
+        "zh_hans": "无休晕眩",
+        "zh_hant": "無情暈眩"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Stun_III"
+          "slug": "Relentless_Stun"
         }
       ]
     },
@@ -38306,8 +39670,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "晕眩锤锻",
+        "zh_hant": "暈眩斷造"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Stunforged"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemStyrnsFerocitySupport",
@@ -38746,13 +40118,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "极速腐化 III",
-        "zh_hant": "極速苦痛 III"
+        "zh_hans": "剧烈腐化",
+        "zh_hant": "迅疾苦痛"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Swift_Affliction_III"
+          "slug": "Acute_Affliction"
         }
       ]
     },
@@ -38817,8 +40189,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "剔骨",
+        "zh_hant": "剔骨"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Eviscerate"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemSyzygySupport",
@@ -39621,13 +41001,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "杀戮快感",
-        "zh_hant": "殺戮渴望"
+        "zh_hans": "杀戮快感 I",
+        "zh_hant": "殺戮渴望 I"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Thrill_of_the_Kill"
+          "slug": "Thrill_of_the_Kill_I"
         }
       ]
     },
@@ -40162,8 +41542,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "刹那",
+        "zh_hant": "瞬息"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Transience"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemTrapConduit",
@@ -40189,8 +41577,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "能量连接",
+        "zh_hant": "導雷"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Conduit"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemTrickstersShardSupport",
@@ -41268,13 +42664,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "剧变 I",
-        "zh_hant": "動亂 I"
+        "zh_hans": "剧变",
+        "zh_hant": "動盪"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Upheaval_I"
+          "slug": "Upheaval"
         }
       ]
     },
@@ -41305,13 +42701,13 @@
         "support"
       ],
       "names": {
-        "zh_hans": "剧变 II",
-        "zh_hant": "動亂 II"
+        "zh_hans": "震地剧变",
+        "zh_hant": "地層動盪"
       },
       "term_refs": [
         {
           "file": "support_gems.json",
-          "slug": "Upheaval_II"
+          "slug": "Seismic_Upheaval"
         }
       ]
     },
@@ -41380,7 +42776,7 @@
       ],
       "names": {
         "zh_hans": "升流 II",
-        "zh_hant": "湧升流 I"
+        "zh_hant": "湧升流 II"
       },
       "term_refs": [
         {
@@ -41645,8 +43041,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "吸血主义",
+        "zh_hant": "吸血主義"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Vampirism"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemVanguardSupport",
@@ -42009,8 +43413,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "蝮蛇打击",
+        "zh_hant": "毒蛇打擊"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Viper_Strike"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemVipersBite",
@@ -42038,8 +43450,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "毒蛇之咬",
+        "zh_hant": "毒蛇噬咬"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Vipers_Bite"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemViridisLeadSupport",
@@ -42067,8 +43487,20 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "翠绿之引",
+        "zh_hant": "維里迪的指引"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Viridis_Lead"
+        },
+        {
+          "file": "lineage_supports.json",
+          "slug": "Viridis_Lead"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemVitalitySupport",
@@ -42210,7 +43642,7 @@
       "ineligible_reasons": [],
       "names": {
         "zh_hans": "虚空幻影",
-        "zh_hant": "虛空幻影"
+        "zh_hant": "虛空幻象"
       },
       "term_refs": [
         {
@@ -42286,8 +43718,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "无常幽影",
+        "zh_hant": "幽影爆炸"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Volatile_Shades"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemVolatilitySupport",
@@ -42992,8 +44432,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "衰败魔蛊",
+        "zh_hant": "敗亡咒術"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Wasting_Hex"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemWaveOfFrost",
@@ -43140,8 +44588,20 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "织网者陷阱",
+        "zh_hant": "編織者陷阱"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Weavers_Trap"
+        },
+        {
+          "file": "meta_skill_gem.json",
+          "slug": "Weavers_Trap"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemWerewolfPack",
@@ -43229,8 +44689,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "回旋之刃",
+        "zh_hant": "迴旋之刃"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Whirling_Blades"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemWhirlingSlash",
@@ -43330,8 +44798,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "亡者低语",
+        "zh_hant": "詛亡低語"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Whispers_of_the_Damned"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemWideStanceSupport",
@@ -43359,8 +44835,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "劈砍姿态",
+        "zh_hant": "斬切姿態"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Cleaving_Stance"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemWildProtector",
@@ -43575,8 +45059,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "疾风刃",
+        "zh_hant": "疾風刀刃"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Wind_Blades"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemWindBlast",
@@ -44181,8 +45673,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "裂界斩",
+        "zh_hant": "滅世天切"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Worldcutter"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemWyvernDevour",
@@ -54963,7 +56463,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3136
+          "source_line": 3142
         }
       ],
       "primary_gem_ids": [],
@@ -63992,7 +65492,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5883
+          "source_line": 5889
         }
       ],
       "primary_gem_ids": [],
@@ -64093,7 +65593,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10627
+          "source_line": 10626
         }
       ],
       "primary_gem_ids": [],
@@ -66478,7 +67978,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4356
+          "source_line": 4362
         }
       ],
       "primary_gem_ids": [
@@ -114691,7 +116191,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1729
+          "source_line": 1735
         }
       ],
       "primary_gem_ids": [
@@ -114716,7 +116216,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1902
+          "source_line": 1908
         }
       ],
       "primary_gem_ids": [
@@ -114791,7 +116291,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9273
+          "source_line": 9272
         }
       ],
       "primary_gem_ids": [
@@ -114816,7 +116316,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9303
+          "source_line": 9302
         }
       ],
       "primary_gem_ids": [
@@ -115995,7 +117495,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9449
+          "source_line": 9448
         }
       ],
       "primary_gem_ids": [
@@ -116322,7 +117822,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9479
+          "source_line": 9478
         }
       ],
       "primary_gem_ids": [
@@ -116949,7 +118449,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10575
+          "source_line": 10579
         }
       ],
       "primary_gem_ids": [
@@ -117049,7 +118549,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9990
+          "source_line": 9989
         }
       ],
       "primary_gem_ids": [
@@ -117074,7 +118574,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1037
+          "source_line": 1043
         }
       ],
       "primary_gem_ids": [
@@ -117099,7 +118599,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1067
+          "source_line": 1073
         }
       ],
       "primary_gem_ids": [
@@ -117374,7 +118874,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1097
+          "source_line": 1103
         }
       ],
       "primary_gem_ids": [
@@ -117499,7 +118999,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1128
+          "source_line": 1134
         }
       ],
       "primary_gem_ids": [
@@ -117524,7 +119024,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1168
+          "source_line": 1174
         }
       ],
       "primary_gem_ids": [
@@ -117549,7 +119049,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1208
+          "source_line": 1214
         }
       ],
       "primary_gem_ids": [
@@ -117624,7 +119124,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9509
+          "source_line": 9508
         }
       ],
       "primary_gem_ids": [
@@ -117724,7 +119224,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1361
+          "source_line": 1367
         }
       ],
       "primary_gem_ids": [
@@ -117749,7 +119249,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1701
+          "source_line": 1707
         }
       ],
       "primary_gem_ids": [
@@ -117899,7 +119399,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1768
+          "source_line": 1774
         }
       ],
       "primary_gem_ids": [
@@ -117924,7 +119424,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1798
+          "source_line": 1804
         }
       ],
       "primary_gem_ids": [
@@ -118124,7 +119624,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5193
+          "source_line": 5199
         }
       ],
       "primary_gem_ids": [
@@ -118174,7 +119674,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1832
+          "source_line": 1838
         }
       ],
       "primary_gem_ids": [
@@ -118199,7 +119699,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1867
+          "source_line": 1873
         }
       ],
       "primary_gem_ids": [
@@ -118324,7 +119824,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1940
+          "source_line": 1946
         }
       ],
       "primary_gem_ids": [
@@ -118349,7 +119849,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9841
+          "source_line": 9840
         }
       ],
       "primary_gem_ids": [
@@ -118374,7 +119874,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1970
+          "source_line": 1976
         }
       ],
       "primary_gem_ids": [
@@ -118399,7 +119899,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2000
+          "source_line": 2006
         }
       ],
       "primary_gem_ids": [],
@@ -118523,7 +120023,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2032
+          "source_line": 2038
         }
       ],
       "primary_gem_ids": [
@@ -118598,7 +120098,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2069
+          "source_line": 2075
         }
       ],
       "primary_gem_ids": [
@@ -118698,7 +120198,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2109
+          "source_line": 2115
         }
       ],
       "primary_gem_ids": [
@@ -118723,7 +120223,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2137
+          "source_line": 2143
         }
       ],
       "primary_gem_ids": [
@@ -118748,7 +120248,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2177
+          "source_line": 2183
         }
       ],
       "primary_gem_ids": [
@@ -118873,7 +120373,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2213
+          "source_line": 2219
         }
       ],
       "primary_gem_ids": [
@@ -118998,7 +120498,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2395
+          "source_line": 2401
         }
       ],
       "primary_gem_ids": [
@@ -119048,7 +120548,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2433
+          "source_line": 2439
         }
       ],
       "primary_gem_ids": [
@@ -119073,7 +120573,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10386
+          "source_line": 10385
         }
       ],
       "primary_gem_ids": [
@@ -119098,7 +120598,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2464
+          "source_line": 2470
         }
       ],
       "primary_gem_ids": [
@@ -119123,7 +120623,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2613
+          "source_line": 2619
         }
       ],
       "primary_gem_ids": [
@@ -119148,7 +120648,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2677
+          "source_line": 2683
         }
       ],
       "primary_gem_ids": [
@@ -119173,7 +120673,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2641
+          "source_line": 2647
         }
       ],
       "primary_gem_ids": [
@@ -119198,7 +120698,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2705
+          "source_line": 2711
         }
       ],
       "primary_gem_ids": [
@@ -119425,7 +120925,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5612
+          "source_line": 5618
         }
       ],
       "primary_gem_ids": [
@@ -119450,7 +120950,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2738
+          "source_line": 2744
         }
       ],
       "primary_gem_ids": [
@@ -119475,7 +120975,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2769
+          "source_line": 2775
         }
       ],
       "primary_gem_ids": [
@@ -119702,7 +121202,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2243
+          "source_line": 2249
         }
       ],
       "primary_gem_ids": [
@@ -119777,7 +121277,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10544
+          "source_line": 10548
         }
       ],
       "primary_gem_ids": [
@@ -119927,7 +121427,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2809
+          "source_line": 2815
         }
       ],
       "primary_gem_ids": [
@@ -119952,7 +121452,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10320
+          "source_line": 10324
         }
       ],
       "primary_gem_ids": [
@@ -119977,7 +121477,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10141
+          "source_line": 10140
         }
       ],
       "primary_gem_ids": [
@@ -120002,7 +121502,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2840
+          "source_line": 2846
         }
       ],
       "primary_gem_ids": [
@@ -120329,7 +121829,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3021
+          "source_line": 3027
         }
       ],
       "primary_gem_ids": [
@@ -120354,7 +121854,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3059
+          "source_line": 3065
         }
       ],
       "primary_gem_ids": [
@@ -120479,7 +121979,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3092
+          "source_line": 3098
         }
       ],
       "primary_gem_ids": [
@@ -120579,7 +122079,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3396
+          "source_line": 3402
         }
       ],
       "primary_gem_ids": [
@@ -120854,7 +122354,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3659
+          "source_line": 3665
         }
       ],
       "primary_gem_ids": [
@@ -120879,7 +122379,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3689
+          "source_line": 3695
         }
       ],
       "primary_gem_ids": [
@@ -120904,7 +122404,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3874
+          "source_line": 3880
         }
       ],
       "primary_gem_ids": [
@@ -121031,7 +122531,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10356
+          "source_line": 10355
         }
       ],
       "primary_gem_ids": [
@@ -121056,7 +122556,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3910
+          "source_line": 3916
         }
       ],
       "primary_gem_ids": [
@@ -121106,7 +122606,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3943
+          "source_line": 3949
         }
       ],
       "primary_gem_ids": [
@@ -121131,7 +122631,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3973
+          "source_line": 3979
         }
       ],
       "primary_gem_ids": [
@@ -121156,7 +122656,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4265
+          "source_line": 4271
         }
       ],
       "primary_gem_ids": [
@@ -121283,7 +122783,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4296
+          "source_line": 4302
         }
       ],
       "primary_gem_ids": [
@@ -121308,7 +122808,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4326
+          "source_line": 4332
         }
       ],
       "primary_gem_ids": [
@@ -121333,7 +122833,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8207
+          "source_line": 8206
         }
       ],
       "primary_gem_ids": [
@@ -121533,7 +123033,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4489
+          "source_line": 4495
         }
       ],
       "primary_gem_ids": [
@@ -121558,7 +123058,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4522
+          "source_line": 4528
         }
       ],
       "primary_gem_ids": [
@@ -121583,7 +123083,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4553
+          "source_line": 4559
         }
       ],
       "primary_gem_ids": [
@@ -121608,7 +123108,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4581
+          "source_line": 4587
         }
       ],
       "primary_gem_ids": [
@@ -121658,7 +123158,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4618
+          "source_line": 4624
         }
       ],
       "primary_gem_ids": [
@@ -121758,7 +123258,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4658
+          "source_line": 4664
         }
       ],
       "primary_gem_ids": [
@@ -121783,7 +123283,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4700
+          "source_line": 4706
         }
       ],
       "primary_gem_ids": [
@@ -121933,7 +123433,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4737
+          "source_line": 4743
         }
       ],
       "primary_gem_ids": [
@@ -122058,7 +123558,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4769
+          "source_line": 4775
         }
       ],
       "primary_gem_ids": [
@@ -122083,7 +123583,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4808
+          "source_line": 4814
         }
       ],
       "primary_gem_ids": [
@@ -122337,7 +123837,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4847
+          "source_line": 4853
         }
       ],
       "primary_gem_ids": [
@@ -122387,7 +123887,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 9777
+          "source_line": 9781
         }
       ],
       "primary_gem_ids": [
@@ -122412,7 +123912,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4917
+          "source_line": 4923
         }
       ],
       "primary_gem_ids": [
@@ -122561,7 +124061,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5297
+          "source_line": 5303
         }
       ],
       "primary_gem_ids": [
@@ -122586,7 +124086,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5327
+          "source_line": 5333
         }
       ],
       "primary_gem_ids": [
@@ -122611,7 +124111,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4947
+          "source_line": 4953
         }
       ],
       "primary_gem_ids": [
@@ -122636,7 +124136,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6134
+          "source_line": 6140
         }
       ],
       "primary_gem_ids": [
@@ -122661,7 +124161,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4980
+          "source_line": 4986
         }
       ],
       "primary_gem_ids": [
@@ -122686,7 +124186,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 9809
+          "source_line": 9813
         }
       ],
       "primary_gem_ids": [
@@ -122736,7 +124236,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5128
+          "source_line": 5134
         }
       ],
       "primary_gem_ids": [
@@ -122761,7 +124261,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5158
+          "source_line": 5164
         }
       ],
       "primary_gem_ids": [
@@ -122886,7 +124386,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5224
+          "source_line": 5230
         }
       ],
       "primary_gem_ids": [
@@ -122986,7 +124486,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5357
+          "source_line": 5363
         }
       ],
       "primary_gem_ids": [
@@ -123036,7 +124536,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5262
+          "source_line": 5268
         }
       ],
       "primary_gem_ids": [
@@ -123061,7 +124561,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 9840
+          "source_line": 9844
         }
       ],
       "primary_gem_ids": [
@@ -123086,7 +124586,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5390
+          "source_line": 5396
         }
       ],
       "primary_gem_ids": [
@@ -123111,7 +124611,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 9870
+          "source_line": 9874
         }
       ],
       "primary_gem_ids": [
@@ -123136,7 +124636,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10419
+          "source_line": 10418
         }
       ],
       "primary_gem_ids": [
@@ -123161,7 +124661,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10563
+          "source_line": 10562
         }
       ],
       "primary_gem_ids": [
@@ -123186,7 +124686,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5421
+          "source_line": 5427
         }
       ],
       "primary_gem_ids": [
@@ -123413,7 +124913,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5455
+          "source_line": 5461
         }
       ],
       "primary_gem_ids": [
@@ -123713,7 +125213,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5642
+          "source_line": 5648
         }
       ],
       "primary_gem_ids": [
@@ -123890,7 +125390,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5672
+          "source_line": 5678
         }
       ],
       "primary_gem_ids": [
@@ -123915,7 +125415,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5709
+          "source_line": 5715
         }
       ],
       "primary_gem_ids": [
@@ -123965,7 +125465,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5737
+          "source_line": 5743
         }
       ],
       "primary_gem_ids": [
@@ -123990,7 +125490,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5778
+          "source_line": 5784
         }
       ],
       "primary_gem_ids": [
@@ -124015,7 +125515,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5819
+          "source_line": 5825
         }
       ],
       "primary_gem_ids": [
@@ -124315,7 +125815,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10594
+          "source_line": 10593
         }
       ],
       "primary_gem_ids": [
@@ -124415,7 +125915,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8579
+          "source_line": 8578
         }
       ],
       "primary_gem_ids": [
@@ -124440,7 +125940,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6005
+          "source_line": 6011
         }
       ],
       "primary_gem_ids": [
@@ -124465,7 +125965,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6046
+          "source_line": 6052
         }
       ],
       "primary_gem_ids": [
@@ -124490,7 +125990,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10171
+          "source_line": 10175
         }
       ],
       "primary_gem_ids": [
@@ -124590,7 +126090,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10747
+          "source_line": 10746
         }
       ],
       "primary_gem_ids": [
@@ -124640,7 +126140,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6095
+          "source_line": 6101
         }
       ],
       "primary_gem_ids": [
@@ -124790,7 +126290,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10783
+          "source_line": 10787
         }
       ],
       "primary_gem_ids": [
@@ -124815,7 +126315,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6173
+          "source_line": 6179
         }
       ],
       "primary_gem_ids": [
@@ -124865,7 +126365,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6206
+          "source_line": 6212
         }
       ],
       "primary_gem_ids": [
@@ -124940,7 +126440,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6236
+          "source_line": 6242
         }
       ],
       "primary_gem_ids": [
@@ -124965,7 +126465,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6269
+          "source_line": 6275
         }
       ],
       "primary_gem_ids": [
@@ -124990,7 +126490,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6302
+          "source_line": 6308
         }
       ],
       "primary_gem_ids": [
@@ -125015,7 +126515,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2991
+          "source_line": 2997
         }
       ],
       "primary_gem_ids": [
@@ -125265,7 +126765,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6332
+          "source_line": 6338
         }
       ],
       "primary_gem_ids": [
@@ -125314,7 +126814,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6362
+          "source_line": 6368
         }
       ],
       "primary_gem_ids": [
@@ -125339,7 +126839,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6643
+          "source_line": 6649
         }
       ],
       "primary_gem_ids": [
@@ -125439,7 +126939,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6924
+          "source_line": 6930
         }
       ],
       "primary_gem_ids": [
@@ -125464,7 +126964,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10779
+          "source_line": 10778
         }
       ],
       "primary_gem_ids": [
@@ -125489,7 +126989,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10928
+          "source_line": 10927
         }
       ],
       "primary_gem_ids": [
@@ -125514,7 +127014,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6960
+          "source_line": 6966
         }
       ],
       "primary_gem_ids": [
@@ -125539,7 +127039,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6990
+          "source_line": 6996
         }
       ],
       "primary_gem_ids": [
@@ -125564,7 +127064,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7021
+          "source_line": 7027
         }
       ],
       "primary_gem_ids": [
@@ -125639,7 +127139,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7057
+          "source_line": 7063
         }
       ],
       "primary_gem_ids": [
@@ -125664,7 +127164,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11208
+          "source_line": 11217
         }
       ],
       "primary_gem_ids": [
@@ -125714,7 +127214,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5015
+          "source_line": 5021
         }
       ],
       "primary_gem_ids": [
@@ -125739,7 +127239,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7131
+          "source_line": 7130
         }
       ],
       "primary_gem_ids": [
@@ -125839,7 +127339,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7193
+          "source_line": 7192
         }
       ],
       "primary_gem_ids": [
@@ -125864,7 +127364,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7162
+          "source_line": 7161
         }
       ],
       "primary_gem_ids": [
@@ -125964,7 +127464,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10350
+          "source_line": 10354
         }
       ],
       "primary_gem_ids": [
@@ -127184,7 +128684,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7223
+          "source_line": 7222
         }
       ],
       "primary_gem_ids": [
@@ -127209,7 +128709,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7259
+          "source_line": 7258
         }
       ],
       "primary_gem_ids": [
@@ -127284,7 +128784,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7289
+          "source_line": 7288
         }
       ],
       "primary_gem_ids": [
@@ -127309,7 +128809,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7326
+          "source_line": 7325
         }
       ],
       "primary_gem_ids": [
@@ -127588,7 +129088,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7363
+          "source_line": 7362
         }
       ],
       "primary_gem_ids": [
@@ -127815,7 +129315,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7408
+          "source_line": 7407
         }
       ],
       "primary_gem_ids": [
@@ -127840,7 +129340,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7443
+          "source_line": 7442
         }
       ],
       "primary_gem_ids": [
@@ -127865,7 +129365,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7479
+          "source_line": 7478
         }
       ],
       "primary_gem_ids": [
@@ -127915,7 +129415,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10386
+          "source_line": 10390
         }
       ],
       "primary_gem_ids": [
@@ -128015,11 +129515,11 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7516
+          "source_line": 7515
         },
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7546
+          "source_line": 7545
         }
       ],
       "primary_gem_ids": [
@@ -128094,7 +129594,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10449
+          "source_line": 10453
         }
       ],
       "primary_gem_ids": [
@@ -128119,7 +129619,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10418
+          "source_line": 10422
         }
       ],
       "primary_gem_ids": [
@@ -128269,7 +129769,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10479
+          "source_line": 10483
         }
       ],
       "primary_gem_ids": [
@@ -128419,7 +129919,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7582
+          "source_line": 7581
         }
       ],
       "primary_gem_ids": [
@@ -128519,7 +130019,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7612
+          "source_line": 7611
         }
       ],
       "primary_gem_ids": [
@@ -128719,7 +130219,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11340
+          "source_line": 11354
         }
       ],
       "primary_gem_ids": [
@@ -128744,7 +130244,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7642
+          "source_line": 7641
         }
       ],
       "primary_gem_ids": [
@@ -128769,7 +130269,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10512
+          "source_line": 10516
         }
       ],
       "primary_gem_ids": [
@@ -128894,7 +130394,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7681
+          "source_line": 7680
         }
       ],
       "primary_gem_ids": [
@@ -128919,7 +130419,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7711
+          "source_line": 7710
         }
       ],
       "primary_gem_ids": [
@@ -128944,7 +130444,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7742
+          "source_line": 7741
         }
       ],
       "primary_gem_ids": [
@@ -129044,7 +130544,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7773
+          "source_line": 7772
         }
       ],
       "primary_gem_ids": [
@@ -129069,7 +130569,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7806
+          "source_line": 7805
         }
       ],
       "primary_gem_ids": [
@@ -129219,7 +130719,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11370
+          "source_line": 11384
         }
       ],
       "primary_gem_ids": [
@@ -129294,7 +130794,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11402
+          "source_line": 11416
         }
       ],
       "primary_gem_ids": [
@@ -129319,7 +130819,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11432
+          "source_line": 11446
         }
       ],
       "primary_gem_ids": [
@@ -129719,7 +131219,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7839
+          "source_line": 7838
         }
       ],
       "primary_gem_ids": [
@@ -129744,7 +131244,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7901
+          "source_line": 7900
         }
       ],
       "primary_gem_ids": [
@@ -129769,7 +131269,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7870
+          "source_line": 7869
         }
       ],
       "primary_gem_ids": [
@@ -130121,7 +131621,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11462
+          "source_line": 11476
         }
       ],
       "primary_gem_ids": [
@@ -130146,7 +131646,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11525
+          "source_line": 11539
         }
       ],
       "primary_gem_ids": [
@@ -130171,7 +131671,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11555
+          "source_line": 11569
         }
       ],
       "primary_gem_ids": [
@@ -130446,7 +131946,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7968
+          "source_line": 7967
         }
       ],
       "primary_gem_ids": [
@@ -130471,7 +131971,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8004
+          "source_line": 8003
         }
       ],
       "primary_gem_ids": [
@@ -130621,7 +132121,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8106
+          "source_line": 8105
         }
       ],
       "primary_gem_ids": [
@@ -130646,7 +132146,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8043
+          "source_line": 8042
         }
       ],
       "primary_gem_ids": [
@@ -130671,7 +132171,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8074
+          "source_line": 8073
         }
       ],
       "primary_gem_ids": [
@@ -130946,7 +132446,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11586
+          "source_line": 11600
         }
       ],
       "primary_gem_ids": [
@@ -130971,7 +132471,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10020
+          "source_line": 10024
         }
       ],
       "primary_gem_ids": [
@@ -131021,7 +132521,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8143
+          "source_line": 8142
         }
       ],
       "primary_gem_ids": [
@@ -131046,7 +132546,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8174
+          "source_line": 8173
         }
       ],
       "primary_gem_ids": [
@@ -131121,7 +132621,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3431
+          "source_line": 3437
         }
       ],
       "primary_gem_ids": [
@@ -131221,7 +132721,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11620
+          "source_line": 11634
         }
       ],
       "primary_gem_ids": [
@@ -131471,7 +132971,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8277
+          "source_line": 8276
         }
       ],
       "primary_gem_ids": [
@@ -131496,7 +132996,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8318
+          "source_line": 8317
         }
       ],
       "primary_gem_ids": [
@@ -131623,7 +133123,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11652
+          "source_line": 11666
         }
       ],
       "primary_gem_ids": [
@@ -131698,7 +133198,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8356
+          "source_line": 8355
         }
       ],
       "primary_gem_ids": [
@@ -131873,7 +133373,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8514
+          "source_line": 8513
         }
       ],
       "primary_gem_ids": [
@@ -131923,7 +133423,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8544
+          "source_line": 8543
         }
       ],
       "primary_gem_ids": [
@@ -132023,7 +133523,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10750
+          "source_line": 10754
         }
       ],
       "primary_gem_ids": [
@@ -132298,7 +133798,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8616
+          "source_line": 8615
         }
       ],
       "primary_gem_ids": [
@@ -132323,7 +133823,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7932
+          "source_line": 7931
         }
       ],
       "primary_gem_ids": [
@@ -132398,7 +133898,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8650
+          "source_line": 8649
         }
       ],
       "primary_gem_ids": [
@@ -132423,7 +133923,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8682
+          "source_line": 8681
         }
       ],
       "primary_gem_ids": [
@@ -132576,7 +134076,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5489
+          "source_line": 5495
         }
       ],
       "primary_gem_ids": [],
@@ -132824,7 +134324,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8715
+          "source_line": 8714
         }
       ],
       "primary_gem_ids": [
@@ -132924,7 +134424,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8753
+          "source_line": 8752
         }
       ],
       "primary_gem_ids": [
@@ -132949,7 +134449,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8783
+          "source_line": 8782
         }
       ],
       "primary_gem_ids": [
@@ -133174,7 +134674,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8813
+          "source_line": 8812
         }
       ],
       "primary_gem_ids": [
@@ -133199,7 +134699,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8846
+          "source_line": 8845
         }
       ],
       "primary_gem_ids": [
@@ -133224,7 +134724,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8878
+          "source_line": 8877
         }
       ],
       "primary_gem_ids": [
@@ -133324,7 +134824,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 12099
+          "source_line": 12113
         }
       ],
       "primary_gem_ids": [
@@ -133349,7 +134849,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8910
+          "source_line": 8909
         }
       ],
       "primary_gem_ids": [
@@ -133499,7 +134999,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5051
+          "source_line": 5057
         }
       ],
       "primary_gem_ids": [
@@ -133524,7 +135024,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5088
+          "source_line": 5094
         }
       ],
       "primary_gem_ids": [
@@ -133574,7 +135074,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 12240
+          "source_line": 12254
         }
       ],
       "primary_gem_ids": [
@@ -133726,7 +135226,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8941
+          "source_line": 8940
         }
       ],
       "primary_gem_ids": [
@@ -133751,7 +135251,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8971
+          "source_line": 8970
         }
       ],
       "primary_gem_ids": [
@@ -133776,7 +135276,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8243
+          "source_line": 8242
         }
       ],
       "primary_gem_ids": [
@@ -133801,7 +135301,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9001
+          "source_line": 9000
         }
       ],
       "primary_gem_ids": [
@@ -133901,7 +135401,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9031
+          "source_line": 9030
         }
       ],
       "primary_gem_ids": [
@@ -134028,7 +135528,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9068
+          "source_line": 9067
         }
       ],
       "primary_gem_ids": [
@@ -134078,7 +135578,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9136
+          "source_line": 9135
         }
       ],
       "primary_gem_ids": [
@@ -134103,7 +135603,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9170
+          "source_line": 9169
         }
       ],
       "primary_gem_ids": [
@@ -134128,7 +135628,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9210
+          "source_line": 9209
         }
       ],
       "primary_gem_ids": [
@@ -134153,7 +135653,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9241
+          "source_line": 9240
         }
       ],
       "primary_gem_ids": [
@@ -138565,7 +140065,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10606
+          "source_line": 10610
         }
       ],
       "primary_gem_ids": [],
@@ -138790,7 +140290,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10021
+          "source_line": 10020
         }
       ],
       "primary_gem_ids": [],
@@ -139093,7 +140593,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1236
+          "source_line": 1242
         }
       ],
       "primary_gem_ids": [],
@@ -139295,7 +140795,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9541
+          "source_line": 9540
         }
       ],
       "primary_gem_ids": [],
@@ -139396,7 +140896,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 1389
+          "source_line": 1395
         }
       ],
       "primary_gem_ids": [],
@@ -140204,7 +141704,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2494
+          "source_line": 2500
         }
       ],
       "primary_gem_ids": [],
@@ -140305,7 +141805,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3275
+          "source_line": 3281
         }
       ],
       "primary_gem_ids": [],
@@ -140406,7 +141906,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9873
+          "source_line": 9872
         }
       ],
       "primary_gem_ids": [],
@@ -140507,7 +142007,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2273
+          "source_line": 2279
         }
       ],
       "primary_gem_ids": [],
@@ -140709,7 +142209,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 2877
+          "source_line": 2883
         }
       ],
       "primary_gem_ids": [],
@@ -140911,7 +142411,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3719
+          "source_line": 3725
         }
       ],
       "primary_gem_ids": [],
@@ -141012,7 +142512,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4003
+          "source_line": 4009
         }
       ],
       "primary_gem_ids": [],
@@ -141113,7 +142613,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4134
+          "source_line": 4140
         }
       ],
       "primary_gem_ids": [],
@@ -141214,7 +142714,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9333
+          "source_line": 9332
         }
       ],
       "primary_gem_ids": [],
@@ -141315,7 +142815,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11091
+          "source_line": 11100
         }
       ],
       "primary_gem_ids": [],
@@ -142123,7 +143623,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 9655
+          "source_line": 9657
         }
       ],
       "primary_gem_ids": [],
@@ -142146,7 +143646,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4877
+          "source_line": 4883
         }
       ],
       "primary_gem_ids": [],
@@ -143303,7 +144803,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10200
+          "source_line": 10204
         }
       ],
       "primary_gem_ids": [],
@@ -143505,7 +145005,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10448
+          "source_line": 10447
         }
       ],
       "primary_gem_ids": [],
@@ -143707,7 +145207,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6391
+          "source_line": 6397
         }
       ],
       "primary_gem_ids": [],
@@ -143808,7 +145308,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6672
+          "source_line": 6678
         }
       ],
       "primary_gem_ids": [],
@@ -143909,7 +145409,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6517
+          "source_line": 6523
         }
       ],
       "primary_gem_ids": [],
@@ -144010,7 +145510,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6798
+          "source_line": 6804
         }
       ],
       "primary_gem_ids": [],
@@ -144111,7 +145611,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10809
+          "source_line": 10808
         }
       ],
       "primary_gem_ids": [],
@@ -144212,7 +145712,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10961
+          "source_line": 10960
         }
       ],
       "primary_gem_ids": [],
@@ -144235,7 +145735,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11305
+          "source_line": 11314
         }
       ],
       "primary_gem_ids": [],
@@ -144258,7 +145758,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7086
+          "source_line": 7092
         }
       ],
       "primary_gem_ids": [],
@@ -144281,7 +145781,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11270
+          "source_line": 11279
         }
       ],
       "primary_gem_ids": [],
@@ -144304,7 +145804,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11237
+          "source_line": 11246
         }
       ],
       "primary_gem_ids": [],
@@ -145057,7 +146557,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11490
+          "source_line": 11504
         }
       ],
       "primary_gem_ids": [],
@@ -145360,7 +146860,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 10052
+          "source_line": 10056
         }
       ],
       "primary_gem_ids": [],
@@ -145461,7 +146961,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10171
+          "source_line": 10170
         }
       ],
       "primary_gem_ids": [],
@@ -145562,7 +147062,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3462
+          "source_line": 3468
         }
       ],
       "primary_gem_ids": [],
@@ -145989,7 +147489,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11974
+          "source_line": 11988
         }
       ],
       "primary_gem_ids": [],
@@ -146090,7 +147590,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8387
+          "source_line": 8386
         }
       ],
       "primary_gem_ids": [],
@@ -146315,7 +147815,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_str.lua",
-          "source_line": 9900
+          "source_line": 9904
         }
       ],
       "primary_gem_ids": [],
@@ -146416,7 +147916,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11850
+          "source_line": 11864
         }
       ],
       "primary_gem_ids": [],
@@ -146517,7 +148017,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11719
+          "source_line": 11733
         }
       ],
       "primary_gem_ids": [],
@@ -147022,7 +148522,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 12127
+          "source_line": 12141
         }
       ],
       "primary_gem_ids": [],
@@ -147224,7 +148724,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 12268
+          "source_line": 12282
         }
       ],
       "primary_gem_ids": [],
@@ -147348,7 +148848,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9098
+          "source_line": 9097
         }
       ],
       "primary_gem_ids": [],
@@ -149148,7 +150648,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5854
+          "source_line": 5860
         }
       ],
       "primary_gem_ids": [

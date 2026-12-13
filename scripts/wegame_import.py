@@ -324,7 +324,7 @@ GEM_LEVEL = re.compile(r"技能石等级(?:（最大）|\(最大\))?\s*(\d+)")
 ATTRIBUTE_EN = {"Str": "Strength", "Dex": "Dexterity", "Int": "Intelligence"}
 
 
-BOSS_FACES = re.compile(r"^(\d+)\s*个毁面首领$")  # PoB reads "# broken boss faces"
+BOSS_FACES = re.compile(r"^(\d+)\s*(?:个毁面首领|Broken Boss Faces)$", re.I)  # PoB reads "# broken boss faces"; Tencent 1.0 sends English
 
 
 def convert_quest_stats(lines, report):

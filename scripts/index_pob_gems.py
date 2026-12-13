@@ -224,12 +224,14 @@ def join_terms(gems, terms_dir):
                           sha256=hashlib.sha256(content).hexdigest()))
         for slug, entry in sorted(data['gems'].items()):
             ref = entry.get('pob')
+            if ref and 'variantId' not in ref:
+                continue  # item-granted skill (R09), not a gem
             gem = ref and by_pair.get((ref['gameId'], ref['variantId']))
             if not gem or gem['grantedEffectId'] != ref['grantedEffectId']:
                 if ref:
                     unjoined.append(dict(file=f'{name}.json', slug=slug, pob=ref))
                 continue
-            names = dict(zh_hans=entry['zh_hans'], zh_hant=entry['zh_hant'])
+            names = dict(zh_hans=entry.get('zh_hans'), zh_hant=entry.get('zh_hant'))
             if gem.setdefault('names', names) != names:
                 raise ValueError(f'conflicting term names for gem: {gem["id"]}')
             gem.setdefault('term_refs', []).append(dict(file=f'{name}.json', slug=slug))
