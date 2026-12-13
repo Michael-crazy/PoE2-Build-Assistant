@@ -6,10 +6,18 @@ dofile('HeadlessWrapper.lua')
 assert(build and not __mainObject__.promptMsg, 'engine startup failed')
 local dkjson = require('dkjson')
 
+-- Upstream names a few scopes with a capital ("Skewer") while the file is lower case; Windows does
+-- not mind, Linux does. Try the scope as written, then lower case.
+local function describe(stats, scope, ...)
+    local ok, lines = pcall(data.describeStats, stats, scope, ...)
+    if ok then return lines end
+    return data.describeStats(stats, scope:lower(), ...)
+end
+
 local function statLines(grantedEffect, statSet, level)
     local instance = { quality = 0, level = level }
     local stats = calcLib.buildSkillInstanceStats(instance, grantedEffect, statSet)
-    local lines = data.describeStats(stats, statSet.statDescriptionScope)
+    local lines = describe(stats, statSet.statDescriptionScope)
     local out = { }
     for i, line in ipairs(lines) do out[i] = line end
     return out
@@ -19,7 +27,7 @@ local function qualityLines(grantedEffect)
     local out = { }
     for _, stat in ipairs(grantedEffect.qualityStats or { }) do
         local statSet = grantedEffect.statSets[(stat[3] and stat[3][1] or 0) + 1] or grantedEffect.statSets[1]
-        for _, line in ipairs(data.describeStats({ [stat[1]] = 20 * stat[2] }, statSet.statDescriptionScope, true)) do
+        for _, line in ipairs(describe({ [stat[1]] = 20 * stat[2] }, statSet.statDescriptionScope, true)) do
             out[#out + 1] = line
         end
     end
