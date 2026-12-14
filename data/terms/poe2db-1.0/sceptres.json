@@ -60,7 +60,8 @@
     }
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -10251,6 +10252,55 @@
      "en": "Gain #% of Damage as Chaos Damage per Undead Minion",
      "zh_hans": "每个亡灵召唤生物使你获得相当于 #% 伤害的混沌伤害",
      "zh_hant": "每擁有一個不死召喚物，獲得等同於傷害#%的混沌傷害"
+    }
+   ]
+  },
+  "The_Sands_of_Time": {
+   "en": "The Sands of Time",
+   "zh_hans": "时之沙",
+   "zh_hant": "時間之砂",
+   "base": {
+    "en": "Chronal Sceptre",
+    "zh_hans": "时序权杖",
+    "zh_hant": "時序權杖"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Transience",
+     "zh_hans": "获得技能: 刹那",
+     "zh_hant": "賦予技能: 瞬息"
+    },
+    {
+     "en": "Grants Skill: Level 14 Suspend in Time",
+     "zh_hans": "获得技能: 等级 14 时空凝滞",
+     "zh_hant": "賦予技能: 等級 14 時禁凝滯"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% reduced Spirit",
+     "zh_hans": "该装备精魂降低 #%",
+     "zh_hant": "減少#%精魂"
+    },
+    {
+     "en": "#% increased Cast Speed for each different Non-Instant Spell you've Cast Recently",
+     "zh_hans": "近期每施放一个不同的非瞬发法术，施法速度提高 #%",
+     "zh_hant": "你近期每施放一個不同的非瞬發法術，增加#%施法速度"
+    },
+    {
+     "en": "#% increased Mana Regeneration Rate per 10 Reserved Spirit",
+     "zh_hans": "每有 10 点已保留的精魂，魔力再生速度提高 #%",
+     "zh_hant": "每10保留精魂，增加#%魔力回復率"
+    },
+    {
+     "en": "#% increased Spell Damage per 10 Unreserved Spirit",
+     "zh_hans": "每有 10 点未保留的精魂，法术伤害提高 #%",
+     "zh_hant": "每10未保留的精魂，即增加#%法術傷害"
+    },
+    {
+     "en": "Trigger Suspend in Time on casting a Spell",
+     "zh_hans": "施放法术时，触发时空凝滞",
+     "zh_hant": "在施放法術時觸發時禁凝滯"
     }
    ]
   }

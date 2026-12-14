@@ -60,7 +60,8 @@
     }
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "FlaskChanceRechargeOnKill1": {
@@ -2047,6 +2048,44 @@
   }
  },
  "uniques": {
+  "Cradle_of_Blood": {
+   "en": "Cradle of Blood",
+   "zh_hans": "血色摇篮",
+   "zh_hant": "鮮血搖籃",
+   "base": {
+    "en": "Anemic Flask",
+    "zh_hans": "贫血药剂",
+    "zh_hant": "貧血藥劑"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "No Mana Recovery",
+     "zh_hans": "无法回复魔力",
+     "zh_hant": "沒有魔力恢復"
+    },
+    {
+     "en": "Gains # Charges when you use a skill per 1% of maximum Life in that Skill's Upfront Cost",
+     "zh_hans": "使用技能时，该技能的预支花费每占生命上限 1%，获得 # 个能量球",
+     "zh_hant": "當你使用技能時，其每有1%最大生命的前期消耗，即獲得#充能"
+    },
+    {
+     "en": "#% increased maximum Charges",
+     "zh_hans": "能量球上限提高 #%",
+     "zh_hant": "增加#%最大充能"
+    },
+    {
+     "en": "Requires no charge to use",
+     "zh_hans": "使用时无需能量球",
+     "zh_hant": "不需充能即可使用"
+    },
+    {
+     "en": "Consumes all charges when used to grant Bloodwell for # seconds",
+     "zh_hans": "使用时消耗全部能量球，获得血井，持续 # 秒",
+     "zh_hant": "使用時消耗所有充能以獲得鮮血之井，持續#秒"
+    }
+   ]
+  },
   "Laviangas_Spirits": {
    "en": "Lavianga's Spirits",
    "zh_hans": "拉维安加之灵",

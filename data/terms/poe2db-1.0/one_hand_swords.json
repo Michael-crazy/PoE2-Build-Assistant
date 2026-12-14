@@ -60,7 +60,8 @@
     }
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -12294,8 +12295,8 @@
   },
   "Dark_Blade": {
    "en": "Dark Blade",
-   "zh_hans": "黑暗之锋",
-   "zh_hant": "黑暗之刃",
+   "zh_hans": "黑暗之刃",
+   "zh_hant": "黑暗劍",
    "implicits": []
   },
   "Energy_Blade": {
@@ -12313,7 +12314,7 @@
   "Falchion": {
    "en": "Falchion",
    "zh_hans": "弯刃大刀",
-   "zh_hant": "彎刃劍",
+   "zh_hant": "厚背刀",
    "implicits": []
   },
   "Golden_Blade": {
@@ -12403,8 +12404,8 @@
   },
   "Messer": {
    "en": "Messer",
-   "zh_hans": "大砍刀",
-   "zh_hant": "單手刀",
+   "zh_hans": "梅塞尔剑",
+   "zh_hant": "梅瑟劍",
    "implicits": []
   },
   "Molten_Shortsword": {
@@ -12587,6 +12588,55 @@
     }
    ]
   },
+  "Bluetongue": {
+   "en": "Bluetongue",
+   "zh_hans": "幽蓝毒舌",
+   "zh_hant": "藍舌",
+   "base": {
+    "en": "Shortsword",
+    "zh_hans": "短剑",
+    "zh_hant": "短劍"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Adds # to # Physical Damage",
+     "zh_hans": "附加 # - # 物理伤害",
+     "zh_hant": "附加#至#物理傷害"
+    },
+    {
+     "en": "+#% to Critical Hit Chance",
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "Insufficient Mana doesn't prevent your Sword Skills",
+     "zh_hans": "魔力不足不会阻止你使用剑类技能",
+     "zh_hant": "魔力不足仍然可以使用劍技能"
+    },
+    {
+     "en": "#% increased Damage while on Low Mana",
+     "zh_hans": "伤害在低魔时提高 #%",
+     "zh_hant": "貧魔時增加#%傷害"
+    },
+    {
+     "en": "bluetongue sword glows blue [1]",
+     "zh_hans": "bluetongue sword glows blue [1]",
+     "zh_hant": "bluetongue sword glows blue [1]"
+    }
+   ]
+  },
   "Elysium": {
    "en": "Elysium",
    "zh_hans": "极乐世界",
@@ -12680,6 +12730,55 @@
     {
      "en": "All Hits count as Consuming the Parried Debuff while in your Main Hand",
      "zh_hans": "主手装备时，所有击中均视作消耗了被招架减益"
+    }
+   ]
+  },
+  "Redbeak": {
+   "en": "Redbeak",
+   "zh_hans": "赤红短刃",
+   "zh_hant": "赤紅短刃",
+   "base": {
+    "en": "Shortsword",
+    "zh_hans": "短剑",
+    "zh_hant": "短劍"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Adds # to # Physical Damage",
+     "zh_hans": "附加 # - # 物理伤害",
+     "zh_hant": "附加#至#物理傷害"
+    },
+    {
+     "en": "+#% to Critical Hit Chance",
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "You count as on Low Life if you reached Low Life in the past # seconds",
+     "zh_hans": "若你在过去 # 秒内曾达到低血，则仍被视为处于低血",
+     "zh_hant": "若你在過去#秒內達到貧血狀態，你視為處於貧血狀態"
+    },
+    {
+     "en": "#% increased Damage while on Low Life",
+     "zh_hans": "伤害在低血时提高 #%",
+     "zh_hant": "貧血狀態時增加#%傷害"
+    },
+    {
+     "en": "redbeak sword glows red [1]",
+     "zh_hans": "redbeak sword glows red [1]",
+     "zh_hant": "redbeak sword glows red [1]"
     }
    ]
   }

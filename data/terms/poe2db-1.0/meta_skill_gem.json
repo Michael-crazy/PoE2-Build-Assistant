@@ -46,7 +46,8 @@
     }
    }
   },
-  "added_2026_12_12": "gems from PoE2DB pages fetched 2026-12-12 (1.0 names); older entries kept only where the gem is gone from the page"
+  "added_2026_12_12": "gems from PoE2DB pages fetched 2026-12-12 (1.0 names); older entries kept only where the gem is gone from the page",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "gems": {
   "Ancestral_Warrior_Totem": {
@@ -210,6 +211,13 @@
     "grantedEffectId": "MetaElementalInvocationPlayer"
    }
   },
+  "Enduring_Legacy": {
+   "en": "Enduring Legacy",
+   "zh_hans": "不灭传承",
+   "zh_hant": "傳承堅決",
+   "colour": "",
+   "tags": []
+  },
   "Feral_Invocation": {
    "en": "Feral Invocation",
    "zh_hans": "野性召唤",
@@ -357,7 +365,7 @@
   "Spellslinger": {
    "en": "Spellslinger",
    "zh_hans": "法术节魔",
-   "zh_hant": "拋法者",
+   "zh_hant": "法術回音",
    "colour": "blue",
    "tags": [],
    "pob": {

@@ -60,7 +60,8 @@
     }
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -12440,7 +12441,7 @@
   },
   "Regalia_Longsword": {
    "en": "Regalia Longsword",
-   "zh_hans": "君威长剑",
+   "zh_hans": "王权长剑",
    "zh_hant": "王權長劍",
    "implicits": []
   },
@@ -12702,6 +12703,70 @@
     }
    ]
   },
+  "Makoto": {
+   "en": "Makoto",
+   "zh_hans": "诚之刃",
+   "zh_hant": "誠",
+   "base": {
+    "en": "Cursed Blade",
+    "zh_hans": "诅咒之刃",
+    "zh_hant": "詛咒之刃"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 15 Perfect Draw",
+     "zh_hans": "获得技能: 等级 15 完美引弓",
+     "zh_hant": "賦予技能: 等級 15 完美拔刀"
+    },
+    {
+     "en": "#% increased Parried Debuff Magnitude",
+     "zh_hans": "被招架减益状态强度提高 #%",
+     "zh_hant": "增加#%受招架減益效果的幅度"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "Take # Chaos Damage per second per Entropic Wasting while not on Low Life",
+     "zh_hans": "未处于低血时，每层熵能耗散每秒受到 # 点混沌伤害",
+     "zh_hant": "當你不為貧血時，每1熵蝕會使你每秒承受#混沌傷害"
+    },
+    {
+     "en": "Gain 1 Entropic Wasting every # seconds if you haven't Perfectly Timed a Skill Recently",
+     "zh_hans": "若你近期未以完美时机使用技能，每 # 秒获得 1 层熵能耗散",
+     "zh_hant": "若你近期並未捕捉技能的完美時機，每#秒獲得1熵蝕"
+    },
+    {
+     "en": "Lose all Entropic Wasting when you Perfectly Time a Skill",
+     "zh_hans": "你以完美时机使用技能时，失去全部熵能耗散",
+     "zh_hant": "當你在完美時機下使用技能時，失去所有熵蝕"
+    },
+    {
+     "en": "Sword Skills Convert #% of Physical Damage to Chaos Damage",
+     "zh_hans": "剑技能将 #% 的物理伤害转化为混沌伤害",
+     "zh_hant": "劍技能會將#%的物理傷害轉換為混沌傷害"
+    },
+    {
+     "en": "local sheath displays as if one handed [1]",
+     "zh_hans": "local sheath displays as if one handed [1]",
+     "zh_hant": "local sheath displays as if one handed [1]"
+    },
+    {
+     "en": "play makoto chaos slash effects on strikes [1]",
+     "zh_hans": "play makoto chaos slash effects on strikes [1]",
+     "zh_hant": "play makoto chaos slash effects on strikes [1]"
+    }
+   ]
+  },
   "Oros_Sacrifice": {
    "en": "Oro's Sacrifice",
    "zh_hans": "欧罗的贡品",
@@ -12757,6 +12822,60 @@
     {
      "en": "unique oros sacrifice frenzy art variation [1]",
      "zh_hant": "unique oros sacrifice frenzy art variation [1]"
+    }
+   ]
+  },
+  "Sable_Edge": {
+   "en": "Sable Edge",
+   "zh_hans": "玄锋",
+   "zh_hant": "漆黑之刃",
+   "base": {
+    "en": "Covetous Blade",
+    "zh_hans": "贪欲之刃",
+    "zh_hant": "貪婪之劍"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 15 Feasting Blade",
+     "zh_hans": "获得技能: 等级 15 噬血之刃",
+     "zh_hant": "賦予技能: 等級 15 狂宴之刃"
+    },
+    {
+     "en": "Leeches #% of Physical Damage as Life",
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "+# to Level of all Melee Skills",
+     "zh_hans": "所有近战技能等级 +#",
+     "zh_hant": "全部近戰技能的等級+#"
+    },
+    {
+     "en": "+# to Strength and Dexterity",
+     "zh_hans": "+# 力量和敏捷",
+     "zh_hant": "+#點力量與敏捷"
+    },
+    {
+     "en": "Bleeding you inflict deals damage #% faster",
+     "zh_hans": "你造成的流血伤害生效速度加快 #%",
+     "zh_hant": "你造成的流血傷害加速#%"
+    },
+    {
+     "en": "#% increased Attack Speed while Leeching",
+     "zh_hans": "生命偷取时攻击速度提高 #%",
+     "zh_hant": "增加#%偷取時攻擊速度"
+    },
+    {
+     "en": "Life Leech effects are not removed when Unreserved Life is Filled",
+     "zh_hans": "未保留的生命全满时不移除生命偷取效果",
+     "zh_hant": "未保留的生命已滿時，生命偷取效果不會被移除"
     }
    ]
   },

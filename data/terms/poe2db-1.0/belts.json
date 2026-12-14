@@ -60,7 +60,8 @@
     }
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -10601,6 +10602,55 @@
   }
  },
  "uniques": {
+  "Belmunds_Bandolier": {
+   "en": "Belmund's Bandolier",
+   "zh_hans": "贝尔蒙德的弹药带",
+   "zh_hant": "貝爾蒙德的彈袋",
+   "base": {
+    "en": "Loaded Belt",
+    "zh_hans": "满载腰带",
+    "zh_hant": "負載重腰"
+   },
+   "implicits": [
+    {
+     "en": "Has # Charm Slots",
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    {
+     "en": "Grenade Skills have +# Cooldown Uses",
+     "zh_hans": "榴弹技能拥有 +# 次冷却使用次数",
+     "zh_hant": "擲彈技能有+#次冷卻使用次數"
+    },
+    {
+     "en": "Ammunition Skills load #% increased number of Bolts",
+     "zh_hans": "弹药技能装填的弩箭数量提高 #%",
+     "zh_hant": "增加#%彈藥技能裝填的弩箭數量"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to Strength and Dexterity",
+     "zh_hans": "+# 力量和敏捷",
+     "zh_hant": "+#點力量與敏捷"
+    },
+    {
+     "en": "+# to Armour and Evasion Rating",
+     "zh_hans": "护甲与闪避值 +#",
+     "zh_hant": "+#護甲和閃避值"
+    },
+    {
+     "en": "#% chance when you Reload an empty clip for that Crossbow skill to not expend Ammunition for 4 seconds",
+     "zh_hans": "为该战弩技能装填空弹匣时，有 #% 的几率不消耗弹药，持续 4 秒",
+     "zh_hant": "當你裝填空彈匣時，有#%機率使該十字弓技能在 4 秒內不消耗彈藥"
+    },
+    {
+     "en": "#% increased Crossbow Reload speed",
+     "zh_hans": "战弩装填速度提高 #%",
+     "zh_hant": "增加#%十字弓裝填速度"
+    }
+   ]
+  },
   "Bijouborne": {
    "en": "Bijouborne",
    "zh_hans": "珠宝承载者",

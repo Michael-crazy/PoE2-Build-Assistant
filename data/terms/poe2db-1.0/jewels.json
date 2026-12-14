@@ -149,7 +149,8 @@
      "absent": 2
     }
    }
-  }
+  },
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "JewelAreaofEffect": {
@@ -7811,6 +7812,29 @@
      "en": "Allocates Passive Skill",
      "zh_hans": "配置 Passive Skill",
      "zh_hant": "配置Passive Skill"
+    }
+   ]
+  },
+  "Pale_Sovereigns_Demand": {
+   "en": "Pale Sovereign's Demand",
+   "zh_hans": "苍白王谕",
+   "zh_hant": "蒼白君主的號令",
+   "base": {
+    "en": "Diamond",
+    "zh_hans": "宝钻",
+    "zh_hant": "鑽石"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "Grants a random Lesser Affinity",
+     "zh_hans": "Grants a random Lesser Affinity",
+     "zh_hant": "Grants a random Lesser Affinity"
+    },
+    {
+     "en": "Grants a random Moderate Affinity",
+     "zh_hans": "Grants a random Moderate Affinity",
+     "zh_hant": "Grants a random Moderate Affinity"
     }
    ]
   },

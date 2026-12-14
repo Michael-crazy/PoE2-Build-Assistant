@@ -42,8 +42,8 @@
  "gems": {
   "ambiguous": 0,
   "ambiguous_ids": {},
-  "matched": 1175,
-  "missing": 69,
+  "matched": 1177,
+  "missing": 67,
   "missing_ascendancy_or_default": 11,
   "missing_ids": [
    "Metadata/Items/Gems/SkillGemArohonguiBloodMoon",
@@ -76,7 +76,6 @@
    "Metadata/Items/Gems/SkillGemIceFragments",
    "Metadata/Items/Gems/SkillGemIzarosPrototype",
    "Metadata/Items/Gems/SkillGemKineticOverload",
-   "Metadata/Items/Gems/SkillGemLightlessStalker",
    "Metadata/Items/Gems/SkillGemParryDagger",
    "Metadata/Items/Gems/SkillGemParrySword",
    "Metadata/Items/Gems/SkillGemParrySwordTwoHand",
@@ -97,7 +96,6 @@
    "Metadata/Items/Gems/SkillGemSulphiteGrenade",
    "Metadata/Items/Gems/SkillGemSummonBeast",
    "Metadata/Items/Gems/SkillGemSummonSpectre",
-   "Metadata/Items/Gems/SkillGemSuspendInTime",
    "Metadata/Items/Gems/SkillGemTriggeredAbyssalApparition",
    "Metadata/Items/Gems/SkillGemTriggeredBloodNovaFromLifeFlask",
    "Metadata/Items/Gems/SkillGemTriggeredBuriedBladeFromFrenzyCharge",
@@ -117,7 +115,7 @@
    "Metadata/Items/Gems/SkillGemWeaponmasterTriggeredBladePillar"
   ],
   "pob_total": 1244,
-  "poe2db_only": 101,
+  "poe2db_only": 102,
   "poe2db_only_names": [
    "Abyssal Pact",
    "Adhesive Grenades III",
@@ -194,6 +192,7 @@
    "[DNT-UNUSED] From the Grave",
    "[DNT-UNUSED] Iron Grip",
    "[DNT-UNUSED] Iron Will",
+   "[DNT-UNUSED] Maelstrom Of Blades Support",
    "[DNT-UNUSED] Spectral Palm",
    "[DNT-UNUSED] Spiral Projectiles I",
    "[DNT-UNUSED] Stone Slam Aegis",
@@ -222,8 +221,8 @@
    "[DNT] Wendigo's Pareidolia"
   ],
   "skills_ambiguous": 0,
-  "skills_by_granted_effect": 1175,
-  "zh_hans_from_zh_hant": 112
+  "skills_by_granted_effect": 1177,
+  "zh_hans_from_zh_hant": 14
  },
  "languages": [
   "zh_hans",
@@ -1546,7 +1545,7 @@
   "ambiguous_names": {
    "Thunderfist": [
     {
-     "zh_hans": "轰天雷",
+     "zh_hans": "雷拳",
      "zh_hant": "雷拳"
     },
     {
@@ -1555,11 +1554,10 @@
     }
    ]
   },
-  "matched": 418,
-  "missing": 14,
+  "matched": 419,
+  "missing": 13,
   "missing_names": [
    "Blessed Bonds",
-   "Bloodbarrier",
    "Collapsing Horizon",
    "Eyes of the Runefather",
    "Forbidden Gaze",
@@ -1574,7 +1572,7 @@
    "Yoke of Suffering"
   ],
   "pob_total": 433,
-  "poe2db_only": 59,
+  "poe2db_only": 73,
   "zh_hans_from_zh_hant": 0
  }
 }

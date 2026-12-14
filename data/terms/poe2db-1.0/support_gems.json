@@ -46,7 +46,8 @@
     }
    }
   },
-  "added_2026_12_12": "gems from PoE2DB pages fetched 2026-12-12 (1.0 names); older entries kept only where the gem is gone from the page"
+  "added_2026_12_12": "gems from PoE2DB pages fetched 2026-12-12 (1.0 names); older entries kept only where the gem is gone from the page",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "gems": {
   "Abiding_Hex": {
@@ -1104,7 +1105,7 @@
   "Bone_Shrapnel": {
    "en": "Bone Shrapnel",
    "zh_hans": "钙质碎片",
-   "zh_hant": "骨片",
+   "zh_hant": "骨片爆炸",
    "colour": "blue",
    "tags": [],
    "pob": {
@@ -2157,7 +2158,7 @@
   "Crater": {
    "en": "Crater",
    "zh_hans": "陨坑",
-   "zh_hant": "隕石坑",
+   "zh_hant": "隕坑衝擊",
    "colour": "red",
    "tags": [],
    "pob": {
@@ -2336,6 +2337,24 @@
     ],
     "en": [
      "[DNT-UNUSED] Modifiers to Melee damage also apply to Spell damage for Supported Skill"
+    ]
+   }
+  },
+  "DNT-UNUSED_Maelstrom_Of_Blades_Support": {
+   "en": "[DNT-UNUSED] Maelstrom Of Blades Support",
+   "zh_hans": "敬请期待",
+   "zh_hant": "[DNT-UNUSED] Maelstrom Of Blades Support",
+   "colour": "",
+   "tags": [],
+   "description": {
+    "zh_hans": [
+     "[DNT] Maelstrom Of Blades Support"
+    ],
+    "zh_hant": [
+     "[DNT] Maelstrom Of Blades Support"
+    ],
+    "en": [
+     "[DNT] Maelstrom Of Blades Support"
     ]
    }
   },
@@ -2751,7 +2770,7 @@
   "Decay": {
    "en": "Decay",
    "zh_hans": "朽坏",
-   "zh_hant": "腐化輔助",
+   "zh_hant": "衰敗",
    "colour": "blue",
    "tags": [],
    "pob": {

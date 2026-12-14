@@ -75,7 +75,8 @@
     }
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -15930,7 +15931,7 @@
   },
   "Robust_Crossbow": {
    "en": "Robust Crossbow",
-   "zh_hans": "坚固战弩",
+   "zh_hans": "强固战弩",
    "zh_hant": "強健十字弓",
    "implicits": []
   },
@@ -16078,6 +16079,65 @@
   }
  },
  "uniques": {
+  "Ancestral_Arbalest": {
+   "en": "Ancestral Arbalest",
+   "zh_hans": "先祖劲弩",
+   "zh_hant": "先祖鋼弩",
+   "base": {
+    "en": "Piercing Crossbow",
+    "zh_hans": "穿刺战弩",
+    "zh_hant": "穿刺十字弓"
+   },
+   "implicits": [
+    {
+     "en": "Bolts Pierce # additional targets",
+     "zh_hans": "弩箭穿透 # 个额外目标",
+     "zh_hant": "弩箭會額外穿透#名目標"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "+# to Spirit",
+     "zh_hans": "+# 精魂",
+     "zh_hant": "+#精魂"
+    },
+    {
+     "en": "#% increased Totem Life",
+     "zh_hans": "图腾的生命提高 #%",
+     "zh_hant": "增加#%圖騰生命"
+    },
+    {
+     "en": "Hits with this weapon have # to # Added Physical Damage per 10 Spirit",
+     "zh_hans": "使用该武器击中时，每有 10 点精魂，附加 # 到 # 点物理伤害",
+     "zh_hant": "以此武器造成的擊中每有10精魂，即擁有#至#附加物理傷害"
+    },
+    {
+     "en": "#% increased Reservation Efficiency of Totem Skills",
+     "zh_hans": "图腾技能的保留效能提高 #%",
+     "zh_hant": "增加#%圖騰技能的保留效用"
+    },
+    {
+     "en": "Place up to your Totem Limit when placing a Ballista Totem",
+     "zh_hans": "放置弩炮图腾时，可一次放至你的图腾上限。",
+     "zh_hant": "放置砲塔圖騰時會放置至你的圖騰上限"
+    },
+    {
+     "en": "Ancestral Bond",
+     "zh_hans": "先祖魂约",
+     "zh_hant": "先祖魂約"
+    },
+    {
+     "en": "totem art variation from ancestral commander unique [10]",
+     "zh_hans": "totem art variation from ancestral commander unique [10]",
+     "zh_hant": "totem art variation from ancestral commander unique [10]"
+    }
+   ]
+  },
   "Double_Vision": {
    "en": "Double Vision",
    "zh_hans": "双生视界",
@@ -16167,6 +16227,55 @@
      "en": "Attacks Chain # additional times",
      "zh_hans": "攻击有额外 # 次连锁弹射",
      "zh_hant": "攻擊會額外連鎖#次"
+    }
+   ]
+  },
+  "Penance": {
+   "en": "Penance",
+   "zh_hans": "悔恨",
+   "zh_hant": "贖罪",
+   "base": {
+    "en": "Conscripted Instrument",
+    "zh_hans": "征召之器",
+    "zh_hant": "徵召樂器"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Graven Stakes",
+     "zh_hans": "获得技能: 刻纹尖桩",
+     "zh_hant": "賦予技能: 銘文樁矢"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "#% increased Projectile Speed",
+     "zh_hans": "投射物速度提高 #%",
+     "zh_hant": "增加#%投射物速度"
+    },
+    {
+     "en": "#% reduced Attack Speed",
+     "zh_hans": "攻击速度降低 #%",
+     "zh_hant": "減少#%攻擊速度"
+    },
+    {
+     "en": "You can apply +# Maximum Impales on targets",
+     "zh_hans": "你可以对目标施加的穿刺上限 +#",
+     "zh_hant": "+#你可以在目標身上施加的最大穿刺數量"
+    },
+    {
+     "en": "Inactive Ammunition Skills Overload a bolt every second",
+     "zh_hans": "未激活的弹药技能每秒超载一支弩箭",
+     "zh_hant": "未啟用的彈藥技能會每秒過載裝填一發箭矢"
+    },
+    {
+     "en": "Enemies killed with this Weapon explode, dealing #% of their maximum Life as Physical Damage per Impale on them to targets within 2 metres",
+     "zh_hans": "被此武器击败的敌人会爆炸，并且该敌人身上每有一层穿刺，对 2 米范围内的目标造成等同于其生命上限 #% 的物理伤害",
+     "zh_hant": "使用此武器擊殺的敵人會爆炸，使 2 公尺內的目標每有一層穿刺，即造成等同於其#%最大生命的物理傷害"
     }
    ]
   },

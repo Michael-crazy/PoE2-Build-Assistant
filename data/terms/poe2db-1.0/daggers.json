@@ -60,7 +60,8 @@
     }
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "Dexterity1": {
@@ -12248,7 +12249,7 @@
   },
   "Cinquedea": {
    "en": "Cinquedea",
-   "zh_hans": "五指剑",
+   "zh_hans": "五指短剑",
    "zh_hant": "五指短劍",
    "implicits": []
   },
@@ -12319,7 +12320,7 @@
   },
   "Mail_Breaker": {
    "en": "Mail Breaker",
-   "zh_hans": "拆信刀",
+   "zh_hans": "拆信小刀",
    "zh_hant": "鎖甲破壞者",
    "implicits": [
     {
@@ -12426,7 +12427,7 @@
   },
   "Skinning_Knife": {
    "en": "Skinning Knife",
-   "zh_hans": "剥皮刀",
+   "zh_hans": "剥皮小刀",
    "zh_hant": "剝皮刀",
    "implicits": []
   },
@@ -12625,6 +12626,108 @@
      "en": "Projectiles from Dagger Skills can Chain from any number of Bleeding targets",
      "zh_hans": "匕首技能的投射物可从任意数量的流血目标处连锁",
      "zh_hant": "來自匕首技能的投射物可以從任意數量的流血目標連鎖"
+    }
+   ]
+  },
+  "Vipers_Pledge#2": {
+   "en": "Viper's Pledge",
+   "zh_hans": "毒蛇之誓",
+   "zh_hant": "毒蛇之誓",
+   "base": {
+    "en": "Bloodletting Dagger",
+    "zh_hans": "放血匕首",
+    "zh_hant": "出血匕首"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 10 Blood Sacrifice",
+     "zh_hans": "获得技能: 等级 10 鲜血献祭",
+     "zh_hant": "賦予技能: 等級 10 鮮血獻祭"
+    },
+    {
+     "en": "Ambushing Hits with this Weapon inflict Corrupted Blood on",
+     "zh_hans": "伏击使用此武器击中会在击中时",
+     "zh_hant": "以此武器造成的伏擊擊中會於擊中時施加"
+    },
+    {
+     "en": "Hit equal to #% of Damage dealt",
+     "zh_hans": "施加等同于所造成伤害 #% 的腐化之血",
+     "zh_hant": "等同於#%造成傷害的腐化之血"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "#% increased Presence Area of Effect",
+     "zh_hans": "在场范围提高 #%",
+     "zh_hant": "增加#%存在範圍的範圍效果"
+    },
+    {
+     "en": "+#% to Critical Hit Chance",
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    {
+     "en": "Regenerate # Life per second per 10 Corrupted Blood removed by your Hits Recently",
+     "zh_hans": "近期你的击中每移除 10 点腐化之血，每秒回复 # 点生命",
+     "zh_hant": "你近期每以擊中移除10腐化之血，即每秒回復#生命"
+    },
+    {
+     "en": "#% chance to inflict Bleeding on Hit",
+     "zh_hans": "击中有 #% 的几率造成流血",
+     "zh_hant": "擊中時有#%機率造成流血"
+    },
+    {
+     "en": "Projectiles from Dagger Skills can Chain from any number of Bleeding targets",
+     "zh_hans": "匕首技能的投射物可从任意数量的流血目标处连锁",
+     "zh_hant": "來自匕首技能的投射物可以從任意數量的流血目標連鎖"
+    }
+   ]
+  },
+  "Winters_Bite": {
+   "en": "Winter's Bite",
+   "zh_hans": "寒冬噬咬",
+   "zh_hant": "寒冬嚙蝕",
+   "base": {
+    "en": "Glass Shank",
+    "zh_hans": "玻璃利片",
+    "zh_hant": "玻璃利片"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "No Physical Damage",
+     "zh_hans": "没有物理伤害",
+     "zh_hant": "無物理傷害"
+    },
+    {
+     "en": "Adds # to # Cold Damage",
+     "zh_hans": "附加 # - # 冰霜伤害",
+     "zh_hant": "附加#至#冰冷傷害"
+    },
+    {
+     "en": "Hits with this Weapon Impale Frozen Enemies # times",
+     "zh_hans": "使用此武器击中时会穿刺冻结的敌人 # 次",
+     "zh_hant": "以此武器所造成的擊中會穿刺冰凍敵人#次"
+    },
+    {
+     "en": "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
+     "zh_hans": "计算穿刺强度时，将冰霜伤害视作物理伤害",
+     "zh_hant": "判定穿刺幅度時會將冰冷傷害視同為物理"
+    },
+    {
+     "en": "Freezes targets with Opening Blows",
+     "zh_hans": "起手重击会冻结目标",
+     "zh_hant": "起手打擊目標時造成冰凍"
+    },
+    {
+     "en": "#% less Freeze Duration on Enemies",
+     "zh_hans": "敌人被冻结的持续时间总降 #%",
+     "zh_hant": "#%更少作用於敵人的冰凍持續時間"
     }
    ]
   }

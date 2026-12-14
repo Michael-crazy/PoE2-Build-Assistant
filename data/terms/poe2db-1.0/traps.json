@@ -60,7 +60,8 @@
     }
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "Dexterity1": {
@@ -5684,6 +5685,18 @@
     }
    ]
   },
+  "Ancient_Rune_of_Mechanism": {
+   "en": "Ancient Rune of Mechanism",
+   "zh_hans": "机关之远古符文",
+   "zh_hant": "遠古機關符文",
+   "implicits": [
+    {
+     "en": "Traps: Traps have #% Surpassing Chance to Rearm",
+     "zh_hans": "陷阱: 陷阱有 #% 溢出几率重新武装",
+     "zh_hant": "陷阱: 陷阱有#%滿溢機率會於觸發後再次武裝"
+    }
+   ]
+  },
   "Arsonists_Trap": {
    "en": "Arsonist's Trap",
    "zh_hans": "纵火陷阱",
@@ -5748,13 +5761,13 @@
   "Clamping_Trap": {
    "en": "Clamping Trap",
    "zh_hans": "铁颚陷阱",
-   "zh_hant": "猛夾陷阱",
+   "zh_hant": "鉗咬陷阱",
    "implicits": []
   },
   "Clay_Trap": {
    "en": "Clay Trap",
    "zh_hans": "黏土陷阱",
-   "zh_hant": "黏土陷阱",
+   "zh_hant": "陶泥陷阱",
    "implicits": []
   },
   "Clockwork_Trap": {
@@ -5769,6 +5782,23 @@
     {
      "en": "Skills which Throw Traps have +# Cooldown Uses",
      "zh_hans": "陷阱投掷技能 +# 冷却时间次数"
+    }
+   ]
+  },
+  "Clockwork_Trap#2": {
+   "en": "Clockwork Trap",
+   "zh_hans": "发条陷阱",
+   "zh_hant": "發條陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "Skills which Throw Traps have +# Cooldown Uses",
+     "zh_hans": "陷阱投掷技能 +# 冷却时间次数",
+     "zh_hant": "投擲陷阱的技能+#冷卻使用次數"
     }
    ]
   },
@@ -5818,6 +5848,28 @@
     {
      "en": "Traps have #% Surpassing Chance to Rearm",
      "zh_hans": "陷阱有 #% 溢出几率重新武装"
+    }
+   ]
+  },
+  "Heavy_Trap#2": {
+   "en": "Heavy Trap",
+   "zh_hans": "重型陷阱",
+   "zh_hant": "重型陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "Trap Rearm time is # seconds",
+     "zh_hans": "陷阱重新武装时间为 # 秒",
+     "zh_hant": "陷阱再次武裝時間為#秒"
+    },
+    {
+     "en": "Traps have #% Surpassing Chance to Rearm",
+     "zh_hans": "陷阱有 #% 溢出几率重新武装",
+     "zh_hant": "陷阱有#%滿溢機率會於觸發後再次武裝"
     }
    ]
   },
@@ -5887,6 +5939,28 @@
    "zh_hant": "誘導陷阱",
    "implicits": []
   },
+  "Lead_Trap#2": {
+   "en": "Lead Trap",
+   "zh_hans": "铅链陷阱",
+   "zh_hant": "誘導陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "Trap Rearm time is # seconds",
+     "zh_hans": "陷阱重新武装时间为 # 秒",
+     "zh_hant": "陷阱再次武裝時間為#秒"
+    },
+    {
+     "en": "Traps have #% Surpassing Chance to Rearm",
+     "zh_hans": "陷阱有 #% 溢出几率重新武装",
+     "zh_hant": "陷阱有#%滿溢機率會於觸發後再次武裝"
+    }
+   ]
+  },
   "Lethal_Trap": {
    "en": "Lethal Trap",
    "zh_hans": "致命陷阱",
@@ -5913,6 +5987,23 @@
     }
    ]
   },
+  "Masterwork_Trap#2": {
+   "en": "Masterwork Trap",
+   "zh_hans": "大师陷阱",
+   "zh_hant": "傑作陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "+# to Trap Limit",
+     "zh_hans": "+# 陷阱上限",
+     "zh_hant": "+#陷阱上限"
+    }
+   ]
+  },
   "Mechanised_Trap": {
    "en": "Mechanised Trap",
    "zh_hans": "机械陷阱",
@@ -5928,6 +6019,23 @@
     }
    ]
   },
+  "Mechanised_Trap#2": {
+   "en": "Mechanised Trap",
+   "zh_hans": "机械陷阱",
+   "zh_hant": "機械陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "Skills which Throw Traps have +# Cooldown Uses",
+     "zh_hans": "陷阱投掷技能 +# 冷却时间次数",
+     "zh_hant": "投擲陷阱的技能+#冷卻使用次數"
+    }
+   ]
+  },
   "Medallion_Trap": {
    "en": "Medallion Trap",
    "zh_hans": "纹章陷阱",
@@ -5939,6 +6047,23 @@
    "zh_hans": "精工陷阱",
    "zh_hant": "精製陷阱",
    "implicits": []
+  },
+  "Refined_Trap#2": {
+   "en": "Refined Trap",
+   "zh_hans": "精工陷阱",
+   "zh_hant": "精製陷阱",
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "+# to Trap Limit",
+     "zh_hans": "+# 陷阱上限",
+     "zh_hant": "+#陷阱上限"
+    }
+   ]
   },
   "Shrapnel_Trap": {
    "en": "Shrapnel Trap",

@@ -59,7 +59,8 @@
      "absent": 49
     }
    }
-  }
+  },
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "Dexterity1": {
@@ -11229,6 +11230,50 @@
   }
  },
  "uniques": {
+  "Bloodbarrier": {
+   "en": "Bloodbarrier",
+   "zh_hans": "血垒障壁",
+   "zh_hant": "鮮血屏障",
+   "base": {
+    "en": "Iron Buckler",
+    "zh_hans": "锻铁轻盾",
+    "zh_hant": "鍛鐵輕盾"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Block chance",
+     "zh_hans": "格挡几率提高 #%",
+     "zh_hant": "增加#%格擋率"
+    },
+    {
+     "en": "+#% to Chaos Resistance",
+     "zh_hans": "混沌抗性 +#%",
+     "zh_hant": "+#%混沌抗性"
+    },
+    {
+     "en": "# Life Regeneration per second",
+     "zh_hans": "生命每秒再生 #",
+     "zh_hant": "#每秒生命回復"
+    },
+    {
+     "en": "Inflict Corrupted Blood equal to #% of your maximum Life when you Block",
+     "zh_hans": "格挡时施加等同于你生命上限 #% 的腐化之血",
+     "zh_hant": "格擋時施加等同於你#%最大生命的腐化之血"
+    },
+    {
+     "en": "Deal Physical damage equal to #% of target's Corrupted Blood when inflicting Parried",
+     "zh_hans": "施加被招架时，造成等同于目标腐化之血 #% 的物理伤害",
+     "zh_hant": "施加受招架時造成等同於#%目標腐化之血的物理傷害"
+    }
+   ]
+  },
   "Calgyras_Arc": {
    "en": "Calgyra's Arc",
    "zh_hans": "凯尔格拉的弧光",
@@ -11495,6 +11540,50 @@
      "en": "#% increased Parry Damage",
      "zh_hans": "招架伤害提高 #%",
      "zh_hant": "增加#%招架傷害"
+    }
+   ]
+  },
+  "Stalwart_Ode": {
+   "en": "Stalwart Ode",
+   "zh_hans": "坚毅颂歌",
+   "zh_hant": "堅毅頌歌",
+   "base": {
+    "en": "Laminate Buckler",
+    "zh_hans": "合板轻盾",
+    "zh_hant": "層壓輕盾"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to maximum Energy Shield",
+     "zh_hans": "+# 能量护盾上限",
+     "zh_hant": "+#最大能量護盾"
+    },
+    {
+     "en": "#% increased Evasion Rating",
+     "zh_hans": "闪避值提高 #%",
+     "zh_hant": "增加#%閃避值"
+    },
+    {
+     "en": "+#% to all Elemental Resistances",
+     "zh_hans": "所有元素抗性 +#%",
+     "zh_hant": "+#%全元素抗性"
+    },
+    {
+     "en": "Prevent +#% of Damage from Deflected Hits while you have a Magic Barrier",
+     "zh_hans": "当你有魔法屏障时，抵挡 +#% 的偏转击中伤害",
+     "zh_hant": "當你擁有魔法護盾時，避免來自承受偏斜擊中的+#%傷害"
+    },
+    {
+     "en": "Gain 1 Magic Barrier when you inflict Parried",
+     "zh_hans": "施加被招架时获得 1 层魔法屏障",
+     "zh_hant": "當你施加受招架時獲得1魔法護盾"
     }
    ]
   },

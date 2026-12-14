@@ -60,7 +60,8 @@
     }
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional"
+  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
+  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
  },
  "mods": {
   "Strength1": {
@@ -11186,6 +11187,55 @@
     }
    ]
   },
+  "Hinekoras_Will": {
+   "en": "Hinekora's Will",
+   "zh_hans": "辛格拉的旨意",
+   "zh_hant": "悉妮蔻拉之志",
+   "base": {
+    "en": "Stellar Amulet",
+    "zh_hans": "星辉项链",
+    "zh_hant": "恆星項鍊"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 11 Future-Past",
+     "zh_hans": "获得技能: 等级 11 未来的过去",
+     "zh_hant": "賦予技能: 等級 11 未來昔日"
+    },
+    {
+     "en": "+# to all Attributes",
+     "zh_hans": "+# 全属性",
+     "zh_hant": "+#點全部能力值"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to Level of all Spell Skills",
+     "zh_hans": "所有法术技能等级 +#",
+     "zh_hant": "+#全部法術技能等級"
+    },
+    {
+     "en": "#% of Damage taken Recouped as Life",
+     "zh_hans": "将所受伤害的#%吸纳为生命",
+     "zh_hant": "承受的#%傷害補償為生命"
+    },
+    {
+     "en": "#% of Damage taken Recouped as Mana",
+     "zh_hans": "将所受伤害的#%吸纳为魔力",
+     "zh_hant": "承受的#%傷害補償為魔力"
+    },
+    {
+     "en": "Skills have #% chance to not expend their Cooldowns when used",
+     "zh_hans": "使用技能时有 #% 的几率不消耗冷却次数",
+     "zh_hant": "使用技能時有#%機率不消耗其冷卻時間"
+    },
+    {
+     "en": "#% chance for Recouped Life or Mana to have #% increased Recoup Speed",
+     "zh_hans": "有 #% 的几率使吸纳的生命或魔力的吸纳速度提高 #%",
+     "zh_hant": "#% 機率使補償的生命或魔力擁有增加 #% 補償速度"
+    }
+   ]
+  },
   "Idol_of_Uldurn": {
    "en": "Idol of Uldurn",
    "zh_hans": "乌尔顿的雕像",
@@ -11418,6 +11468,55 @@
      "en": "Feral",
      "zh_hans": "狂野",
      "zh_hant": "蠻野"
+    }
+   ]
+  },
+  "Reins_of_the_Lord": {
+   "en": "Reins of the Lord",
+   "zh_hans": "君王之缰",
+   "zh_hant": "君主之韁",
+   "base": {
+    "en": "Scarlet Pendant",
+    "zh_hans": "猩红坠饰",
+    "zh_hant": "緋紅吊墜"
+   },
+   "implicits": [
+    {
+     "en": "#% of Skill Mana Costs Converted to Life Costs",
+     "zh_hans": "技能的魔力消耗的 #% 转化为生命消耗",
+     "zh_hant": "#%技能魔力消耗轉換為生命消耗"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Armour",
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    {
+     "en": "#% increased Magnitude of Bleeding you inflict",
+     "zh_hans": "你造成的流血强度提高 #%",
+     "zh_hant": "增加#%你所施加之流血的幅度"
+    },
+    {
+     "en": "Losing Life causes you to gain that much Corrupted Blood",
+     "zh_hans": "损失生命时，你会获得等量的腐化之血",
+     "zh_hant": "失去生命會使你獲得等量的腐化之血"
+    },
+    {
+     "en": "#% reduced additional Life Loss from Corrupted Blood",
+     "zh_hans": "腐化之血造成的额外生命损失降低 #%",
+     "zh_hant": "減少#%來自腐化之血的額外生命失去"
+    },
+    {
+     "en": "When Corrupted Blood reaches half your maximum Life, remove it to gain Petrified Blood",
+     "zh_hans": "当腐化之血达到你生命上限的一半时，可将其移除并获得赤血凝结",
+     "zh_hant": "當腐化之血抵達你最大生命的一半時，將其移除以獲得石化之血"
     }
    ]
   },
