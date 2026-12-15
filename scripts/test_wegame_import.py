@@ -305,7 +305,9 @@ class EngineImportTests(unittest.TestCase):
 
     def test_import_runs_without_errors(self):
         self.assertTrue(self.result['ok'], self.result.get('error'))
-        self.assertTrue(self.result['status'].endswith('3 处未转换（见控制台）'), self.result['status'])
+        # 664 (a 0.x node in this fixture) is not in PoB's 1.0 tree.
+        self.assertTrue(self.result['status'].endswith('3 处未转换（见控制台），^xFF99221 个天赋点 PoB 天赋树里没有（见控制台）'),
+                        self.result['status'])
         self.assertIn('导入完成：装备 4 件，珠宝 1，宝石 5', self.result['status'])
         self.assertEqual(self.leftovers, [])
 
@@ -334,11 +336,40 @@ class EngineImportTests(unittest.TestCase):
         self.assertIn(['Herald of Ash', 'Ignite III'], gems)
         self.assertTrue(all(g['ok'] for group in imported['groups'] for g in group))
         self.assertGreater(imported['output']['Life'], 0)
-        self.assertEqual(len(self.result['console']), 3)
+        self.assertEqual(len(self.result['console']), 4)
 
     def test_saved_build_reloads_the_same(self):
         self.assertTrue(self.result['reloadOk'], self.result.get('reloadError'))
         self.assertEqual(self.result['reloaded'], self.result['imported'])
+
+
+@unittest.skipUnless(ENGINE_READY, 'POB_ENGINE has no AssistantWeGameImport.lua, or luajit missing')
+class UnknownTreeNodeTests(unittest.TestCase):
+    """A share from a newer game patch than PoB's tree data: hashes PoB does not know are named, not dropped silently."""
+
+    @classmethod
+    def setUpClass(cls):
+        data = bundle()
+        tree = data['talent_tree']['talent_tree']
+        tree['hashes'] = list(tree['hashes']) + [1, 2]
+        tree['specialisations'] = {'set1': [2, 3]}
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'share.json'
+            path.write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
+            cls.result, cls.leftovers = run_driver(path)
+
+    def test_status_counts_unknown_nodes(self):
+        self.assertTrue(self.result['ok'], self.result.get('error'))
+        # 1, 2, 3 are not passive hashes in any tree; 664 is the fixture's own 0.x node.
+        self.assertIn('4 个天赋点 PoB 天赋树里没有（见控制台）', self.result['status'])
+
+    def test_console_lists_them(self):
+        lines = [line for line in self.result['console'] if '天赋树里没有' in line]
+        self.assertEqual(lines, ['WeGame 导入天赋点 PoB 天赋树里没有（4 个，未分配）：1, 2, 3, 664'])
+
+    def test_known_nodes_still_import(self):
+        plain, _ = run_driver(SYNTHETIC)
+        self.assertEqual(self.result['imported']['allocated'], plain['imported']['allocated'])
 
 
 if __name__ == '__main__':
