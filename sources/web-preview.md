@@ -1,6 +1,6 @@
 # 网页市集预览接口（M09a）
 
-浏览器扩展（[Michael-crazy/poe-trade2text](https://github.com/Michael-crazy/poe-trade2text)，fork 自 `intGus/poe-trade2text`，MIT）在国际服 `www.pathofexile.com/trade2` 每条结果旁显示本机助手的试算。扩展把结果转成物品文本（上游 `parseItemData`），经后台脚本发到助手后端；后端用和游戏内浮层同一条评估流程（`Backend.evaluate_item`：U02 当前 BD、M06 指标），性价比与 M08b 相同。
+浏览器扩展（[Michael-crazy/poe-trade2text](https://github.com/Michael-crazy/poe-trade2text)，fork 自 `intGus/poe-trade2text`，MIT）在国际服 `www.pathofexile.com/trade2`（上游 1.3.3 起也包括 `pathofexile2.com/trade`）每条结果旁显示本机助手的试算。扩展把结果转成物品文本（上游 `parseItemData`），经后台脚本发到助手后端；后端用和游戏内浮层同一条评估流程（`Backend.evaluate_item`：U02 当前 BD、M06 指标），性价比与 M08b 相同。
 
 ## 开关、端口和汇率：浮层 → 后端
 
@@ -52,7 +52,7 @@ PoB 选项“游戏内助手”有对应两行（“网页市集预览”“网�
 ## 助手自带市集窗口（M09b）
 
 - EE2 在自己的窗口里打开当前服的 trade2（国际服 `www.pathofexile.com`，持久分区 `persist:trade-ggg`；国服 `poe.game.qq.com`，与查价登录同一会话），把扩展的 `content.js`、`assistant/preview.js`、`preview.css` 原样（EE2 `main/trade-preview/`，哈希在测试里核对）注入一个隔离世界；preload 只向这个隔离世界暴露 `poe2AssistantTransport.evaluate`，网站自己的脚本拿不到。
-- 请求经 Electron IPC 到主进程（只认本窗口、页面在本站 `/trade2` 下的请求，一次一条），再经 stdio 方法 `trade-preview` 到后端；不走 `127.0.0.1`，扩展端口关闭时也能用。
+- 请求经 Electron IPC 到主进程（只认本窗口、页面在本站 `/trade2` 下的请求，国际服另认 `pathofexile2.com` 的 `/trade`、`/trade2`，一次一条），再经 stdio 方法 `trade-preview` 到后端；不走 `127.0.0.1`，扩展端口关闭时也能用。
 - 语言按站点：国服页面是“上游导出的英文段名 + 简中名称和词缀”，以 `zh_hans`（P05，`game.language = cmn-Hans`）解析。
 - 汇率按服：浮层每次推送 `web-preview` 时带 `currencies`（poe.ninja）和 `tencent_currencies`（国服汇率：M08 起为助手从 poecurrency.top 取的值，缺项或超过 24 小时用 M08b 手填的后备汇率；可换算的通货不止四种），开关关闭时也推；国服价格的通货名是简中，按 `name` 匹配。国服缺汇率时提示 poecurrency.top 暂未取到、可在 PoB 选项里填写后备汇率。
 
