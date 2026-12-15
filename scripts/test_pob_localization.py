@@ -90,7 +90,7 @@ class BuildTests(unittest.TestCase):
         cls.out = root / "out"
         with contextlib.redirect_stdout(io.StringIO()):
             loc.main(["--terms", str(terms), "--pob", str(root / "pob"), "--pob-commit", "abc1234",
-                      "--out", str(cls.out), "--tree", str(TREE_FIXTURE / "poe2db")])
+                      "--out", str(cls.out), "--tree", str(TREE_FIXTURE / "poe2db"), "--trade=", "--zh-tw="])
 
     @classmethod
     def tearDownClass(cls):
@@ -244,6 +244,59 @@ class LooseLineTests(unittest.TestCase):
         table, report = loc.build_classes({"Warrior": ["Warrior1"], "Witch": ["Witch1"]}, db)
         self.assertEqual(table, {"Warrior": {"zh_hans": "战士", "zh_hant": "戰士"}})
         self.assertEqual(report, {"pob_total": 2, "matched": 1, "unjoined": ["Witch"]})
+
+
+class OppositeLineTests(unittest.TestCase):
+    def test_reduced_from_increased_and_less_from_more(self):
+        lines = {"#% increased cooldown recovery rate": {"zh_hans": "冷却回复速度提高 #%", "source": "tencent-trade"},
+                 "#% more cast speed": {"zh_hans": "施法速度总增 #%", "zh_hant": "施放速度總增 #%"},
+                 "#% increased fire damage taken": {"zh_hans": "#%火焰承受傷害", "source": "i18n-zh_TW"},
+                 "#% increased spell damage": {"zh_hans": "法术伤害提高 #%"},
+                 "#% reduced spell damage": {"zh_hans": "法术伤害降低 #%"}}
+        out = loc.build_opposite_lines(lines, set())
+        self.assertEqual(out["#% reduced cooldown recovery rate"],
+                         {"zh_hans": "冷却回复速度降低 #%", "source": "tencent-trade-opposite"})
+        self.assertEqual(out["#% less cast speed"],
+                         {"zh_hans": "施法速度总降 #%", "zh_hant": "施放速度總降 #%", "source": "poe2db-opposite"})
+        self.assertNotIn("#% reduced fire damage taken", out)
+        self.assertEqual(len(out), 2)
+
+
+class TradeTemplateTests(unittest.TestCase):
+    def test_plain_line(self):
+        self.assertEqual(loc.trade_template("#% reduced Mana Cost of Skills", "技能魔力消耗降低 #%"),
+                         ("#% reduced mana cost of skills", {"zh_hans": "技能魔力消耗降低 #%"}))
+
+    def test_plus_of_the_english_value_is_kept(self):
+        key, entry = loc.trade_template("+# to maximum Spirit per 25 maximum Life", "每 25 生命上限使精魂上限 #")
+        self.assertEqual(key, "# to maximum spirit per # maximum life")
+        self.assertEqual(entry, {"zh_hans": "每 # 生命上限使精魂上限 +#", "order": {"zh_hans": [1, 0]}})
+        self.assertEqual(loc.localize_line("+5 to maximum Spirit per 30 maximum Life", entry["zh_hans"],
+                                           entry["order"]["zh_hans"]), "每 30 生命上限使精魂上限 +5")
+
+    def test_written_numbers_become_values(self):
+        key, entry = loc.trade_template("Projectiles deal #% increased Damage with Hits against Enemies further than 6m",
+                                        "投射物对 6 米外的\n敌人造成的击中伤害提高 #%")
+        self.assertEqual(entry["zh_hans"], "投射物对 # 米外的敌人造成的击中伤害提高 #%")
+        self.assertEqual(entry["order"], {"zh_hans": [1, 0]})
+
+    def test_ranges_only_as_x_to_y(self):
+        self.assertEqual(loc.trade_template("Adds # to # Fire Damage", "附加 # - # 基础火焰伤害")[1],
+                         {"zh_hans": "附加 # - # 基础火焰伤害"})
+        self.assertIsNone(loc.trade_template("# Life and # Mana", "# 魔力和 # 生命"))
+
+    def test_unmatched_numbers_or_english_text_are_skipped(self):
+        self.assertIsNone(loc.trade_template("#% increased Damage per 5 Strength", "每 10 点力量使伤害提高 #%"))
+        self.assertIsNone(loc.trade_template("#% increased Damage", "#% increased Damage"))
+        self.assertIsNone(loc.trade_template("# to # in 2 or 2 seconds", "2 秒或 2 秒 # - #"))
+
+    def test_trade_lines_only_where_poe2db_has_none(self):
+        trade = {"# to strength": {"zh_hans": "+# 力量"}, "#% reduced mana cost of skills": {"zh_hans": "技能魔力消耗降低 #%"}}
+        table, report = loc.build_trade_lines(trade, ["+5 to Strength", "8% reduced Mana Cost of Skills", "Unknown"],
+                                              {"# to strength"})
+        self.assertEqual(table, {"#% reduced mana cost of skills": {"zh_hans": "技能魔力消耗降低 #%",
+                                                                     "source": "tencent-trade"}})
+        self.assertEqual(report, {"pob_keys_without_poe2db": 2, "from_tencent_trade": 1, "trade_only_keys": 0})
 
 
 class LocalizeLineTests(unittest.TestCase):

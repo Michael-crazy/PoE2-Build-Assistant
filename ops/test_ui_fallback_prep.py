@@ -50,5 +50,18 @@ class NormalizeTests(unittest.TestCase):
         self.assertEqual(prep.site_kind('{ var = "x", label = "Is the enemy Moving?" }', "ConfigOptions.lua"), "config")
 
 
+class CarryOverTests(unittest.TestCase):
+    def test_unchanged_entries_keep_the_earlier_review(self):
+        result = {"stats": {}, "entries": [
+            {"key": "Power is 20", "zh": "力量為 20", "review": [{"term": "power", "poe2db": "能量"}], "status": "manual"},
+            {"key": "New text", "zh": "新", "review": [], "status": "ok"}]}
+        previous = {"entries": [{"key": "Power is 20", "zh": "力量為 20", "review": [], "status": "ok"}]}
+        out = prep.carry_over(result, previous)
+        self.assertEqual(out["entries"][0]["status"], "ok")
+        self.assertEqual(out["entries"][0]["review"], [])
+        self.assertEqual(out["stats"]["carried_over"], 1)
+        self.assertEqual(out["stats"]["needs_review"], 0)
+
+
 if __name__ == "__main__":
     unittest.main()
