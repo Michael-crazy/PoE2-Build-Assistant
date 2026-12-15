@@ -41,6 +41,15 @@ PoE2助手/
 
 唯一来源是 `release/changelog.txt` 顶部的 `VERSION[x.y.z][yyyy/mm/dd]`（PoB 更新弹窗按这个格式列出新版本的更新内容，包里的 `changelog.txt` 是它加上游 PoB 的 changelog）。tag `v0.1.0` → manifest `number="0.1.0"`、`PoE2助手-v0.1.0.zip`、`版本.json` 的 `version`、PoB 左下“版本：0.1.0”。
 
+## 怎么发版
+
+改好后在 PR 里把新版本写到 `release/changelog.txt` 顶部（`VERSION[x.y.z][yyyy/mm/dd]` 加更新内容）。PR 合入 `main` 后，`.github/workflows/release.yml` 自动构建，成功后由 GitHub 在这个合并提交上创建 tag `vx.y.z` 和 Release，再推发布分支。不用再手动推 tag。
+
+- 判断逻辑在 `ops/release_plan.py`：`main` 上 changelog 有改动、最新版本还没有 tag 才发布；只改了已发布版本的文字不会再发。已有的 tag 和 Release 不会被移动或重发。
+- 手动推 `v*` tag 仍然可以发布（旧做法），同一版本不会发两次。
+- 构建失败时不会留下 tag；修好后再合一个 PR（或在 Actions 页手动运行 release 并勾选“publish”）即可重试。
+- 还没准备发布的 PR 不要加新的 `VERSION[...]` 行：合入就会发布。
+
 ## 已知限制
 
 - 每次检查更新都对全部登记文件重算 sha1（PoB 自带的纯 Lua 实现，约 63 MB/s），约 960 MB，后台线程约 14 秒。

@@ -1,6 +1,6 @@
 """Build (and optionally publish) a release: the steps .github/workflows/release.yml runs (R04).
 
-    python -B ops/release_build.py --work <dir> [--tag v0.1.0] [--publish]
+    python -B ops/release_build.py --work <dir> [--tag v0.1.0] [--publish [--target <commit>]]
 
 1. Version: `--tag` must be `v` + the newest entry of release/changelog.txt.
 2. Sources: PoB, EE2 and POBG at the commits pinned in sources/pob-branch.json (head), ee2.json
@@ -13,13 +13,16 @@
    `assistant-release` (the files PoB's updater fetches one by one).
 6. Notes: <work>/out/notes.md from release/notes.md.
 7. With --publish: create the GitHub release with the assets, then push the release branch. The
-   release goes first so the branch's manifest never points at a missing assistant zip.
+   release goes first so the branch's manifest never points at a missing assistant zip. Without
+   --target the tag must exist already (a pushed tag); with --target the release creates the tag at
+   that commit (the workflow after a version change on main), or uses it when it already points there.
 """
 
 import argparse
 import io
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -159,6 +162,21 @@ def notes(out, version, date, reused):
     return out / "notes.md"
 
 
+def tag_target(tag, target, remote="origin"):
+    """gh flags for a release whose tag is created at `target`; stop when the tag points elsewhere."""
+    if not re.fullmatch(r"[0-9a-f]{40}", target):
+        raise SystemExit(f"--target 要完整的提交号：{target}")
+    lines = run("git", "ls-remote", "--tags", remote, f"refs/tags/{tag}", f"refs/tags/{tag}^{{}}",
+                cwd=ROOT, capture=True).splitlines()
+    found = {name: sha for sha, name in (line.split("\t") for line in lines)}
+    current = found.get(f"refs/tags/{tag}^{{}}") or found.get(f"refs/tags/{tag}")
+    if current is None:
+        return ["--target", target]
+    if current != target:
+        raise SystemExit(f"{tag} 已存在，指向 {current[:10]} 而不是 {target[:10]}：不移动已有 tag")
+    return ["--verify-tag"]
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--work", type=Path, required=True, help="工作目录（源码、缓存、输出）")
@@ -175,6 +193,7 @@ def main():
     parser.add_argument("--no-reuse", action="store_true", help="不复用已发布的助手 zip，总是构建 EE2")
     parser.add_argument("--assistant", type=Path, help="直接用这个 EE2 win-unpacked 目录（本机演练），不构建也不复用")
     parser.add_argument("--publish", action="store_true", help="建 Release、上传、推发布分支")
+    parser.add_argument("--target", help="与 --publish 一起用：tag 还不存在时由 Release 在这个提交上创建")
     args = parser.parse_args()
 
     work = args.work.resolve()
@@ -182,6 +201,11 @@ def main():
     tag = f"v{version}"
     if args.tag and args.tag != tag:
         raise SystemExit(f"tag {args.tag} 与 release/changelog.txt 最新版本 {tag} 不一致")
+    if args.target and not args.publish:
+        raise SystemExit("--target 只和 --publish 一起用")
+    tag_flags = ["--verify-tag"]
+    if args.target:  # checked before building: an existing tag is never moved
+        tag_flags = tag_target(tag, args.target)
     release_base = args.release_base or f"https://github.com/{args.release_repo}/releases/download"
     log(f"版本 {tag}（{date}）")
 
@@ -228,8 +252,10 @@ def main():
     if not args.publish:
         log("未加 --publish：不建 Release、不推发布分支")
         return
+    if args.target:
+        tag_flags = tag_target(tag, args.target)  # again: a tag may have been pushed during the build
     run("gh", "release", "create", tag, *assets, "--title", f"{package.NAME} {tag}", "--notes-file", notes_file,
-        "--verify-tag", "-R", args.release_repo)
+        *tag_flags, "-R", args.release_repo)
     run("git", "push", "origin", f"HEAD:refs/heads/{args.branch}", cwd=repo)
     log("已发布")
 
