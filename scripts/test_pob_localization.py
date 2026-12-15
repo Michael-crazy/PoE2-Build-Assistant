@@ -150,7 +150,7 @@ class PassiveTreeTests(unittest.TestCase):
     """Fixture: 14 nodes cut from PoB 601768b tree.lua 0_5 and the PoE2DB tree 4.5 cache; node 52 removed
     from the PoE2DB side, node 70000 is PoE2DB-only. Option hosts 59 (overlay only), 722 (attributes),
     1143 (Druid) and 2516 (Abyssal Lich) are PoB-only; PoE2DB 51690/20303 (Life Regeneration, two zh
-    names) and 38776 (Dexterity) supply option text."""
+    names, one per stat line) and 38776 (Dexterity) supply option text."""
 
     @classmethod
     def setUpClass(cls):
@@ -194,8 +194,10 @@ class PassiveTreeTests(unittest.TestCase):
                                             "1143": {"Druid": "57726"}, "2516": {"Abyssal Lich": "11705"}})
         dex = options["options"]["14927"]
         self.assertEqual((dex["zh_hans"], dex["lines"][0]["zh_hans"]), ("敏捷", "# 敏捷"))
-        regen = options["options"]["57726"]  # PoE2DB names differ; the line comes from a 0.5% node
-        self.assertNotIn("zh_hans", regen)
+        # Two PoE2DB "Life Regeneration" nodes with different zh names: the option takes the name of the one
+        # with its own line (51690, per second), and the line comes from that 0.5% node
+        regen = options["options"]["57726"]
+        self.assertEqual((regen["zh_hans"], regen["zh_hant"]), ("生命回复", "生命回復"))
         self.assertEqual(loc.localize_line("Regenerate 0.2% of maximum Life per second", regen["lines"][0]["zh_hans"]),
                          "生命每秒再生 0.2%")
         self.assertEqual(options["options"]["11705"]["lines"], [None])
@@ -204,9 +206,9 @@ class PassiveTreeTests(unittest.TestCase):
         o = self.report["options"]
         self.assertEqual({k: o[k] for k in ("hosts", "option_slots", "overlay_only", "pob_total", "matched",
                                             "lines_total", "lines_matched")},
-                         {"hosts": 4, "option_slots": 5, "overlay_only": 1, "pob_total": 5, "matched": 1,
+                         {"hosts": 4, "option_slots": 5, "overlay_only": 1, "pob_total": 5, "matched": 2,
                           "lines_total": 5, "lines_matched": 2})
-        self.assertEqual(o["unjoined"]["57726"], {"en": "Life Regeneration", "problems": ["name_ambiguous"], "lines": []})
+        self.assertNotIn("57726", o["unjoined"])
         self.assertEqual(o["unjoined"]["11705"]["problems"], ["name_not_in_poe2db", "lines_unjoined"])
 
 
