@@ -24,7 +24,7 @@ python3 -B -m unittest discover -s ops -p 'test_*.py'
 2. Linux 按 [sources/pob-user-runtime.md](sources/pob-user-runtime.md) 准备 LuaJIT 与 lua-utf8；
 3. 再跑上面两条命令，被跳过的引擎测试就会执行。
 
-PoB 或 EE2 分支变基后的整体回归用 `python3 -B ops/rebase_check.py --work <临时目录> --pob-suite`（需要 Node 22；两个 fork 的裸仓库默认在 `~/git/PathOfBuilding-PoE2.git`、`~/git/Exiled-Exchange-2.git`，即 `sources/pob-branch.json`、`sources/ee2.json` 的 `home`；耗时较长）。MCP 测试（`tests/test_guide_mcp.py`）需要先 `pip install -r requirements-mcp.txt`。
+PoB 或 EE2 分支合并上游后的整体回归用 `python3 -B ops/rebase_check.py --work <临时目录> --pob-suite`（需要 Node 22；两个 fork 的裸仓库默认在 `~/git/PathOfBuilding-PoE2.git`、`~/git/Exiled-Exchange-2.git`，即 `sources/pob-branch.json`、`sources/ee2.json` 的 `home`；耗时较长）。MCP 测试（`tests/test_guide_mcp.py`）需要先 `pip install -r requirements-mcp.txt`。
 
 ## 术语只用编年史
 

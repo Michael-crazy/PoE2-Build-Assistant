@@ -415,5 +415,42 @@ class ReleaseFlowTests(unittest.TestCase):
         self.assertIsNone(request.get_header("Authorization"))
 
 
+class PushTests(unittest.TestCase):
+    """Publishing is a normal push: a fast-forward goes out, a rewritten branch stops the run."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        root = Path(self.tmp.name)
+        self.remote = root / "fork.git"
+        git("init", "-q", "--bare", str(self.remote))
+        self.repo = root / "work"
+        self.repo.mkdir()
+        git("init", "-q", cwd=self.repo)
+        git("commit", "-q", "--allow-empty", "-m", "ours", cwd=self.repo)
+        self.old = git("rev-parse", "HEAD", cwd=self.repo)
+        git("push", "-q", str(self.remote), "HEAD:refs/heads/poe2-assistant", cwd=self.repo)
+        self.w = uw.Watcher({**uw.load_config("/nonexistent.json"), "state": str(root / "state")}, log=lambda m: None)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def head(self):
+        return git("ls-remote", str(self.remote), "refs/heads/poe2-assistant").split()[0]
+
+    def test_merge_on_top_is_pushed_without_force(self):
+        git("commit", "-q", "--allow-empty", "-m", "merge upstream", cwd=self.repo)
+        new = git("rev-parse", "HEAD", cwd=self.repo)
+        self.assertEqual(self.w.push(self.repo, str(self.remote), "poe2-assistant", new, self.old, None), "已推送")
+        self.assertEqual(self.head(), new)
+        self.assertEqual(self.w.push(self.repo, str(self.remote), "poe2-assistant", new, self.old, None), "已是目标")
+
+    def test_rewritten_branch_stops(self):
+        git("commit", "-q", "--amend", "--allow-empty", "-m", "rewritten", cwd=self.repo)
+        new = git("rev-parse", "HEAD", cwd=self.repo)
+        with self.assertRaisesRegex(uw.StepFailed, "不强推"):
+            self.w.push(self.repo, str(self.remote), "poe2-assistant", new, self.old, None)
+        self.assertEqual(self.head(), self.old)
+
+
 if __name__ == "__main__":
     unittest.main()

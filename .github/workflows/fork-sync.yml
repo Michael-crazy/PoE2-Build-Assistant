@@ -1,0 +1,45 @@
+name: fork-sync
+
+# Keeps the PoB and EE2 forks up with upstream without a force push (ops/fork_sync.py,
+# sources/pob-branch.md "定时同步上游"):
+#   - the forks' mirror branches (PoB dev, EE2 master) are fast-forwarded to upstream;
+#   - a new upstream release tag becomes a PR (sync/upstream-<tag> -> poe2-assistant) in the fork,
+#     to be merged with "Create a merge commit" after the checks. Nothing is merged here.
+# Needs the secret FORK_SYNC_TOKEN: a fine-grained token for the two forks only, with Contents,
+# Pull requests and Workflows read/write (upstream commits may change their workflow files).
+
+on:
+  schedule:
+    - cron: "17 1 * * *"  # daily, 09:17 Beijing time
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "只看不改（演练）"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read  # this repository only; the forks are reached with FORK_SYNC_TOKEN
+
+concurrency:
+  group: fork-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync forks
+        env:
+          FORK_SYNC_TOKEN: ${{ secrets.FORK_SYNC_TOKEN }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ -z "$FORK_SYNC_TOKEN" ]; then
+            echo "::error::secret FORK_SYNC_TOKEN is missing (fine-grained token for Michael-crazy/PathOfBuilding-PoE2 and Michael-crazy/Exiled-Exchange-2: Contents, Pull requests, Workflows read/write)"
+            exit 1
+          fi
+          args=()
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          python3 -B ops/fork_sync.py "${args[@]}"

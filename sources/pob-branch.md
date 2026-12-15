@@ -1,6 +1,6 @@
 # PoB 与 EE2 定制分支（U04）
 
-我们对 PoB 和 EE2 的改动都以提交的形式放在专用分支 `poe2-assistant` 上，叠在固定的上游提交之上，跟随上游时用变基。固定值记在 `pob-branch.json` 和 `ee2.json`（`pob.json` 仍只记基线，离线索引按它核对，不要往里加字段）。
+我们对 PoB 和 EE2 的改动都以提交的形式放在专用分支 `poe2-assistant` 上，叠在上游之上。跟随上游时把上游的发布 tag **合并**进分支（合并提交，不改写历史），所以新分支头总是旧分支头的后继，普通推送就能发布，不需要强推。2026-12-15 之前用的是变基，旧的历史保持原样。固定值记在 `pob-branch.json` 和 `ee2.json`：`base` 是最近一次合并进来的上游提交，`head` 是分支头（`pob.json` 仍只记基线，离线索引按它核对，不要往里加字段）。
 
 ## 仓库
 
@@ -35,24 +35,32 @@
 1. 在工作副本从 `poe2-assistant` 开始改，一个任务一个或几个小提交，标题 `<任务号>: <做了什么>`（英文），提交署名见 [CONTRIBUTING.md](../CONTRIBUTING.md)。
 2. 改动集中：新逻辑放新文件（`src/Modules/Assistant*.lua`，数据和说明放 `poe2-assistant/`），上游文件只改调用点的少数几行；不重排、不格式化上游代码；保持 LF；不提交用户状态（`src/Builds`、`Settings.xml`、`*.cfg` 已被上游忽略）。
 3. 中文只来自 PoE2DB 数据（P03 的 `data/terms/pob-localization/`），生成的数据文件和生成它的项目脚本提交号一起写进 `poe2-assistant/`。
-4. 跑 `python3 -B ops/rebase_check.py --work <临时目录> --skip-ee2 --pob-suite`（见下），全部通过后推送 `poe2-assistant`（经 PR），再把新的分支头写进 `pob-branch.json` 的 `head`（试算引擎只接受固定提交或这个分支头），和项目改动一起提交。
+4. 跑 `python3 -B ops/rebase_check.py --work <临时目录> --skip-ee2 --pob-suite`（见下），全部通过后推送 `poe2-assistant`（经 PR，或普通推送，不强推），再把新的分支头写进 `pob-branch.json` 的 `head`（试算引擎只接受固定提交或这个分支头），和项目改动一起提交。
 5. 如果新补丁有意改动了旧脚本也改的位置，重放检查会失败：在 `rebase_check.py` 里去掉对应脚本的重放并在提交说明里写明。
 
-## 变基检查
+## 跟随上游的检查
 
-`python3 -B ops/rebase_check.py --work <临时目录> [--fetch] [--pob-onto upstream/dev] [--ee2-onto upstream/master] [--pob-suite]`
+`python3 -B ops/rebase_check.py --work <临时目录> [--fetch] [--mode merge|rebase] [--pob-onto upstream/dev] [--ee2-onto upstream/master] [--pob-suite] [--no-replay]`
 
-在临时目录克隆两个 fork 仓库，把分支从基线变基到指定上游提交。有冲突就报告冲突的提交和文件并放弃变基；EE2 只有 `renderer/package-lock.json` 冲突时，取上游的锁文件并用 `npm install --package-lock-only` 重新生成。主仓库和分支不会被修改。
+在临时目录克隆两个 fork 仓库，默认把指定上游提交合并进分支（`--mode merge`，合并提交在分支头之上）；`--mode rebase` 是旧做法（从基线变基，需要强推，不再使用）。有冲突就报告冲突的文件并放弃合并；EE2 只有 `renderer/package-lock.json` 冲突时，取上游的锁文件并用 `npm install --package-lock-only` 重新生成。主仓库和分支不会被修改。真正跟随时在工作副本做同样的合并，冲突在合并提交里解决并在提交说明里写明。
 
 变基成功后的检查：
-- PoB：旧安装脚本重放无改动、i18n 运行库核对、改动过的 Lua 能编译、`ops/check_pob_unicode_paste.lua`（P07）、`ops/test_hook_pob_assistant.py`、真实引擎 `test_pob_server`；`--pob-suite` 再以变基后的树为 `POB_ENGINE` 跑全部 `scripts/test_*.py`。
+- PoB：旧安装脚本重放无改动（合并模式下把前 5 个迁移提交在临时工作树里摘到新上游上再比较；如果因为有意的改动冲突，例如上游换了 DLL，确认后加 `--no-replay` 并写明原因）、i18n 运行库核对、改动过的 Lua 能编译、`ops/check_pob_unicode_paste.lua`（P07）、`ops/test_hook_pob_assistant.py`、真实引擎 `test_pob_server`；`--pob-suite` 再以变基后的树为 `POB_ENGINE` 跑全部 `scripts/test_*.py`。
 - EE2：`main` 和 `renderer` 各自 `npm ci`，`tsc --noEmit` / `vue-tsc --noEmit`、`eslint`、`prettier --check src`。
 
-结果写 `<临时目录>/report.json`，全部通过退出码为 0。我们仍停在固定版本；真正升级时在工作副本做同样的变基，旧分支头打标签保留，更新 `pob.json` 的 `commit`、`pob-branch.json` / `ee2.json` 的 `base` 和 `head`（改基线还要重建离线索引）。
+结果写 `<临时目录>/report.json`，全部通过退出码为 0。我们仍停在固定版本；真正升级时在工作副本做同样的合并，普通推送分支（旧分支头仍在历史里，不用再打标签保留），更新 `pob.json` 的 `commit`、`pob-branch.json` / `ee2.json` 的 `base`（合并进来的上游提交）和 `head`（改基线还要重建离线索引）。
+
+## 定时同步上游
+
+主仓库的 `.github/workflows/fork-sync.yml` 每天运行 `ops/fork_sync.py`（也可在 Actions 页手动运行）：
+
+- 镜像分支：PoB fork 的 `dev`、EE2 fork 的 `master` 只比上游落后时普通推送跟上（快进）；有上游没有的提交就不动并报告。
+- `poe2-assistant`：上游有比已合并的更新的发布 tag（PoB `v0.x.y`，EE2 `v1.x.y` 等）时，把这个 tag 推成 fork 里的分支 `sync/upstream-<tag>`，并开一个合并进 `poe2-assistant` 的 PR，正文写明能否干净合并。PR 不会自动合入：先跑上面的检查和数据更新，再用 **Create a merge commit** 合并（不要用 Squash 或 Rebase，会丢掉上游历史，下次合并又要重来），然后照常更新 pin。
+- 从不强推，不改 `poe2-assistant` 本身。需要仓库密钥 `FORK_SYNC_TOKEN`（只授权两个 fork 的细粒度令牌：Contents、Pull requests、Workflows 读写）。
 
 ## EE2 分支
 
-`poe2-assistant` 已经是 `cca30662` 上的线性提交（9 个），没有合并上游的提交，因此不改写历史（U01 包的 `版本.json` 引用 `ed93eea9`）。第一个提交只重新生成 `renderer/package-lock.json`（Node 22），变基时由检查脚本自动处理；其余是助手功能。新改动同样直接加提交。
+`poe2-assistant` 起初是 `cca30662` 上的线性提交（9 个）；之后跟随上游同样用合并。第一个提交只重新生成 `renderer/package-lock.json`（Node 22），合并冲突只在这个文件时由检查脚本自动处理；其余是助手功能。新改动同样直接加提交。
 
 ## 打包
 
