@@ -1,29 +1,64 @@
 name: release
 
-# A version tag (v0.1.0, matching the newest entry of release/changelog.txt) builds the Windows
-# package from the commits pinned in sources/*.json, creates the GitHub release with its assets and
-# pushes the update files to the PoB fork's branch assistant-release (PoB's updater reads them).
-# Run it by hand (workflow_dispatch) to build without publishing; the outputs are kept as an artifact.
-# All steps are in ops/release_build.py, which runs the same way on a local Windows machine.
+# Builds the Windows package from the commits pinned in sources/*.json, creates the GitHub release with
+# its assets and pushes the update files to the PoB fork's branch assistant-release (PoB's updater
+# reads them). All build steps are in ops/release_build.py, which runs the same way on Windows.
+#
+# When it publishes (ops/release_plan.py decides):
+#   - a PR that adds a new VERSION[x.y.z] on top of release/changelog.txt lands on main: the tag
+#     v<x.y.z> is created here, on that commit, when the release is created after a good build.
+#     Nobody pushes a tag. A changelog edit without a new version publishes nothing.
+#   - a tag v* is pushed (the old way, still works).
+#   - run by hand (workflow_dispatch) with "publish" ticked on main: as a version change on main.
+# Run by hand without "publish" to build only; the outputs are kept as an artifact.
+# A tag or release that already exists is never moved or published again.
 
 on:
   push:
     tags: ["v*"]
+    branches: [main]
+    paths: ["release/changelog.txt"]
   workflow_dispatch:
+    inputs:
+      publish:
+        description: "在 main 上发布 changelog 最新版本（没有 tag 时在当前提交创建）"
+        type: boolean
+        default: false
 
 permissions:
-  contents: write  # create the release in this repository
+  contents: write  # create the release (and its tag) in this repository
 
 concurrency:
   group: release
   cancel-in-progress: false
 
 jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      tag: ${{ steps.plan.outputs.tag }}
+      publish: ${{ steps.plan.outputs.publish }}
+      target: ${{ steps.plan.outputs.target }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PUBLISH_INPUT: ${{ inputs.publish }}
+        run: |
+          python3 -B ops/release_plan.py >> "$GITHUB_OUTPUT"
+          grep '^reason=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2- >> "$GITHUB_STEP_SUMMARY"
+
   release:
+    needs: plan
+    if: needs.plan.outputs.publish == 'true' || github.event_name == 'workflow_dispatch'
     runs-on: windows-2022
     timeout-minutes: 120
     env:
-      PUBLISH: ${{ github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v') }}
+      PUBLISH: ${{ needs.plan.outputs.publish }}
+      TAG: ${{ needs.plan.outputs.tag }}
+      TARGET: ${{ needs.plan.outputs.target }}
       GH_TOKEN: ${{ github.token }}
       PYTHONUTF8: "1"
     steps:
@@ -58,7 +93,11 @@ jobs:
 
       - name: Build and publish
         if: env.PUBLISH == 'true'
-        run: python -B ops/release_build.py --work "${{ runner.temp }}\rel" --tag "${{ github.ref_name }}" --publish
+        shell: bash
+        run: |
+          args=(--work "$RUNNER_TEMP/rel" --tag "$TAG" --publish)
+          if [ -n "$TARGET" ]; then args+=(--target "$TARGET"); fi
+          python -B ops/release_build.py "${args[@]}"
 
       - name: Build only
         if: env.PUBLISH != 'true'
@@ -68,7 +107,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: release-${{ github.ref_name }}
+          name: release-${{ needs.plan.outputs.tag }}
           path: |
             ${{ runner.temp }}\rel\out\*.zip
             ${{ runner.temp }}\rel\out\SHA256SUMS.txt

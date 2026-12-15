@@ -1,4 +1,6 @@
-"""R04: the release script reads its pins and fills the release notes."""
+"""R04: the release script reads its pins, fills the release notes and never moves a tag."""
+import os
+import subprocess
 import tempfile
 from pathlib import Path
 import unittest
@@ -28,6 +30,47 @@ class ReleaseBuildTests(unittest.TestCase):
             self.assertNotIn("VERSION[", text)
             for word in ("镜像", "国内下载", "网盘"):
                 self.assertNotIn(word, text)
+
+
+class TagTargetTests(unittest.TestCase):
+    """--target: the release creates the tag only where none exists, never moves one."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = Path(self.tmp.name)
+        env = {**os.environ, "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@example.invalid",
+               "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@example.invalid"}
+        self.git = lambda *a: subprocess.run(["git", "-C", str(self.repo), *a], check=True, env=env, text=True,
+                                             capture_output=True).stdout.strip()
+        self.git("init", "-q")
+        self.git("commit", "-q", "--allow-empty", "-m", "one")
+        self.first = self.git("rev-parse", "HEAD")
+        self.git("commit", "-q", "--allow-empty", "-m", "two")
+        self.second = self.git("rev-parse", "HEAD")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def target(self, tag, commit):
+        return release_build.tag_target(tag, commit, remote=str(self.repo))
+
+    def test_missing_tag_is_created_at_the_target(self):
+        self.assertEqual(self.target("v9.9.9", self.second), ["--target", self.second])
+
+    def test_tag_already_at_the_target_is_used(self):
+        self.git("tag", "v9.9.9", self.second)
+        self.assertEqual(self.target("v9.9.9", self.second), ["--verify-tag"])
+        self.git("tag", "-a", "v9.9.8", "-m", "annotated", self.second)
+        self.assertEqual(self.target("v9.9.8", self.second), ["--verify-tag"])
+
+    def test_tag_elsewhere_stops(self):
+        self.git("tag", "-a", "v9.9.9", "-m", "annotated", self.first)
+        with self.assertRaises(SystemExit):
+            self.target("v9.9.9", self.second)
+
+    def test_short_commit_is_refused(self):
+        with self.assertRaises(SystemExit):
+            self.target("v9.9.9", self.second[:10])
 
 
 if __name__ == "__main__":
