@@ -20,7 +20,7 @@ local main = __mainObject__.main
 main.userPath = os.getenv("U07_USER") .. "/"
 
 local file = assert(io.open(os.getenv("U07_BUNDLE"), "rb"))
-local bundle = dkjson.decode(file:read("*a"))
+local bundle = dkjson.decode(file:read("*a"), 1, dkjson.null) -- keep talent_tree's empty skill overrides
 file:close()
 local answers = { GetRoleInfo = "role_info", GetEquipments = "equipments", GetTalentTree = "talent_tree", GetJewels = "jewels", GetSkills = "skills" }
 local requests = { }
