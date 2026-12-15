@@ -12,7 +12,7 @@ import argparse
 import json
 import re
 import sys
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 from index_pob_classes import parse_classes, parse_versions, table_at
@@ -416,6 +416,7 @@ def build_opposite_lines(lines, known):
 
 
 ZH_TW_SOURCE = "i18n-zh_TW"
+PAGE_SOURCE = "poe2db-page"  # ops/poe2db_passive_pages.py "items": an item's own PoE2DB cn page
 _GRANTS_EN = re.compile(r"^Grants Skill: Level # (.+)$")
 _GRANTS_ZH = re.compile(r"^获得技能: 等级 # (.+)$")
 
@@ -430,10 +431,10 @@ def load_trade_skill_names(path):
     return _resolve(found)[0]
 
 
-def add_name_fallbacks(table, names, simplified=None):
-    """Names PoE2DB has none for: Simplified first (the trade site's skill names), else Traditional
-    (i18n zh_TW). names: {English: zh_hant}. table: {key: entry with 'en'} or {English: entry}.
-    Returns {source: count}."""
+def add_name_fallbacks(table, names, simplified=None, pages=None):
+    """Names PoE2DB's item class tables have none for: Simplified first (the trade site's skill names,
+    as items name the skills they grant, then PoE2DB's own cn page of the item), else Traditional (i18n zh_TW). names: {English: zh_hant}.
+    table: {key: entry with 'en'} or {English: entry}. Returns {source: count}."""
     counts = {}
     for key, entry in table.items():
         en = entry.get("en", key)
@@ -441,6 +442,10 @@ def add_name_fallbacks(table, names, simplified=None):
             continue
         if simplified and en in simplified:
             entry.update(zh_hans=simplified[en], source=TRADE_SOURCE)
+        elif pages and en in pages:
+            entry.update(zh_hans=pages[en], source=PAGE_SOURCE)
+            if en in names:
+                entry["zh_hant"] = names[en]
         elif en in names:
             entry.update(zh_hant=names[en], source=ZH_TW_SOURCE)
         else:
@@ -505,6 +510,63 @@ def load_poe2db_tree(tree_dir):
     """PoE2DB passive tree data (/data/passive-skill-tree/<ver>/data_<lang>.json) for us/cn/tw."""
     return {lang: json.loads((Path(tree_dir) / f"data_{code}.json").read_text(encoding="utf-8"))
             for lang, code in (("en", "us"), ("zh_hans", "cn"), ("zh_hant", "tw"))}
+
+
+def overlay_tree_pages(db, pages):
+    """Lay PoE2DB's cn pages (ops/poe2db_passive_pages.py) over its cn tree file where that file still has
+    English names (the 1.0 data_cn.json is the us file): node pages by skill id, then ascendancy notables by
+    ascendancy and English name, then the anoint list's notables by English name. The page's English name
+    must be the tree node's. Stat lines are taken only when the page has as many lines as the us node, so
+    the per-line join stays aligned; otherwise the name alone. Returns {source: nodes} counts."""
+    counts = defaultdict(int)
+    us_nodes, cn_nodes = db["en"]["nodes"], db["zh_hans"]["nodes"]
+    ascendancies = {a.get("id"): _plain(a.get("name") or "") for c in db["en"].get("classes") or []
+                    for a in c.get("ascendancies") or [] if isinstance(a, dict)}
+    for ident, node in us_nodes.items():
+        cn = cn_nodes.get(ident)
+        name = _plain(node.get("name") or "")
+        if cn is None or not name or _CJK.search(cn.get("name") or ""):
+            continue
+        entry = pages.get("nodes", {}).get(str(ident))
+        if not entry and node.get("ascendancyName"):
+            asc = ascendancies.get(node["ascendancyName"], node["ascendancyName"])
+            entry = pages.get("ascendancies", {}).get(f"{asc}/{name}")
+        if not entry and (node.get("isNotable") or node.get("isKeystone")) and not node.get("ascendancyName"):
+            entry = pages.get("notables", {}).get(name)
+        if not entry or entry.get("en") != name or not _CJK.search(entry.get("zh_hans") or ""):
+            continue
+        new = dict(cn, name=entry["zh_hans"])
+        stats = _page_stats([_plain(stat) for stat in node.get("stats", [])], entry)
+        if stats:
+            new["stats"] = stats
+        counts[entry.get("source", "pages") + ("+lines" if stats else "")] += 1
+        cn_nodes[ident] = new
+    return dict(sorted(counts.items()))
+
+
+def _page_stats(us_lines, entry):
+    """The page's cn lines in the tree's stat order. Pages list a node's lines in another order than the
+    tree file, so each us stat takes the cn line whose English line on the page has the same number_key;
+    a stat without one, or wrapped over several lines in the tree file, stays English (the per-line join
+    needs the same line count in every language). A page without English lines is used only for
+    one-line nodes."""
+    zh, en = entry.get("lines") or [], entry.get("en_lines")
+    if en is None:
+        return list(zh) if len(zh) == len(us_lines) == 1 and "\n" not in us_lines[0] else None
+    if len(en) != len(zh):
+        return None
+    index = defaultdict(list)
+    for i, line in enumerate(en):
+        index[number_key(_plain(line))].append(i)
+    out, used = [], 0
+    for line in us_lines:
+        hits = [] if "\n" in line else index.get(number_key(line), [])
+        if len(hits) == 1:
+            out.append(zh[hits[0]])
+            used += 1
+        else:
+            out.append(line)
+    return out if used else None
 
 
 def tree_node_kind(node):
@@ -783,24 +845,26 @@ def build_node_options(pob_nodes, db):
     nodes with the same English name and each stat line from PoE2DB tree lines with the same
     number_key; either is used only when every PoE2DB occurrence gives the same zh text."""
     db_nodes = {lang: data["nodes"] for lang, data in db.items()}
-    names, line_index = defaultdict(set), defaultdict(set)
+    # Per language: a language PoE2DB still serves in English on some nodes (its cn tree at a season
+    # start, partly filled from its cn pages) does not make the other nodes' text ambiguous.
+    names = defaultdict(lambda: defaultdict(set))
+    line_index = defaultdict(lambda: defaultdict(set))
     for ident, node in db_nodes["en"].items():
         found = {lang: nodes.get(ident) for lang, nodes in db_nodes.items()}
         if "name" not in node or None in found.values():
             continue
-        names[_plain(node["name"])].add(tuple(_plain(found[lang]["name"]) for lang in LANGS))
+        for lang in LANGS:
+            zh_name = _plain(found[lang]["name"])
+            if _CJK.search(zh_name):
+                names[_plain(node["name"])][lang].add(zh_name)
         lines = {lang: _stat_lines(found[lang]) for lang in found}
-        if len({len(v) for v in lines.values()}) != 1:
-            continue
         for i, line in enumerate(lines["en"]):
-            zh = _translated({lang: _zh_template(line, lines[lang][i]) for lang in LANGS})
-            if not zh or None in zh.values():
-                continue
-            template = {"key": number_key(line), **{lang: t for lang, (t, _) in zh.items()}}
-            order = {lang: o for lang, (_, o) in zh.items() if o}
-            if order:
-                template["order"] = order
-            line_index[template["key"]].add(json.dumps(template, ensure_ascii=False, sort_keys=True))
+            for lang in LANGS:
+                if len(lines[lang]) != len(lines["en"]):
+                    continue
+                zh = _translated({lang: _zh_template(line, lines[lang][i])})
+                if zh.get(lang):
+                    line_index[number_key(line)][lang].add(json.dumps(zh[lang], ensure_ascii=False))
     hosts, options = {}, {}
     overlay_only = 0
     for host, node in sorted(pob_nodes.items(), key=lambda kv: int(kv[0])):
@@ -820,16 +884,25 @@ def build_node_options(pob_nodes, db):
         pob_lines = [line for i in sorted(option.get("stats") or {}) for line in option["stats"][i].split("\n")]
         entry = {"en": option["name"]}
         problems = []
-        zh_names = names.get(option["name"], set())
-        if len(zh_names) == 1:
-            entry.update(zip(LANGS, next(iter(zh_names))))
+        zh_names = names.get(option["name"], {})
+        unique = {lang: next(iter(v)) for lang, v in zh_names.items() if len(v) == 1}
+        if unique and len(unique) == len(zh_names):
+            entry.update(unique)
             names_matched += 1
         else:
             problems.append("name_ambiguous" if zh_names else "name_not_in_poe2db")
         templates = []
         for line in pob_lines:
-            hits = line_index.get(number_key(line), set())
-            templates.append(json.loads(next(iter(hits))) if len(hits) == 1 else None)
+            key = number_key(line)
+            found = line_index.get(key, {})
+            hits = {lang: json.loads(next(iter(v))) for lang, v in found.items() if len(v) == 1}
+            template = None
+            if hits and len(hits) == len(found):
+                template = {"key": key, **{lang: t for lang, (t, _) in hits.items()}}
+                order = {lang: o for lang, (_, o) in hits.items() if o}
+                if order:
+                    template["order"] = order
+            templates.append(template)
         _whole_stats(pob_lines, templates)
         missing = [line for line, t in zip(pob_lines, templates) if t is None]
         if missing:
@@ -892,7 +965,7 @@ def build_passives(pob_nodes, pob_ascendancies, db, pob_classes=None):
     return {"nodes": table, "ascendancies": ascendancies, "classes": classes, "node_options": node_options}, report
 
 
-def build(terms_dir, pob_root, pob_commit, tree_dir=None, trade=None, zh_tw=None):
+def build(terms_dir, pob_root, pob_commit, tree_dir=None, trade=None, zh_tw=None, tree_pages=None):
     tables = load_terms(terms_dir)
     mods_table = tables.pop("mods")["mods"]
     gems, gem_report = build_gems(tables, load_pob_gem_keys(pob_root))
@@ -915,11 +988,55 @@ def build(terms_dir, pob_root, pob_commit, tree_dir=None, trade=None, zh_tw=None
         trade_report["skill_levels_from_gem_names"] = len(skill_levels)
         mod_report["line_index"]["tencent_trade"] = {**trade_report, "trade_templates": len(templates),
                                                      "trade_ambiguous": len(trade_conflicts)}
+    bases, base_report = _by_name(tables, "base_types", load_pob_base_names(pob_root))
+    uniques, unique_report = build_uniques(tables, load_pob_unique_names(pob_root))
+    meta = {"format": FORMAT, "pob_commit": pob_commit, "terms_version": "poe2db-1.0", "languages": list(LANGS)}
+    passives = passive_report = None
+    if tree_dir:
+        version = pob_tree_version(pob_root)
+        db = load_poe2db_tree(tree_dir)
+        pages_report = None
+        if tree_pages and Path(tree_pages).is_file():
+            pages_report = overlay_tree_pages(db, json.loads(Path(tree_pages).read_text(encoding="utf-8")))
+        passives, passive_report = build_passives(*load_pob_tree(pob_root, version), db,
+                                                  pob_classes=load_pob_classes(pob_root, version))
+        tree_meta = {"pob_tree_version": version, "poe2db_tree": POE2DB_TREE_URL}
+        if pages_report is not None:
+            passive_report["zh_hans_from_pages"] = pages_report
+        previous = Path(tree_dir) / "previous"
+        if previous.is_dir():  # the tree files of the season before, kept by hand at a season start
+            pob_tree = load_pob_tree(pob_root, version)
+            older, _ = build_passives(*pob_tree, load_poe2db_tree(previous),
+                                      pob_classes=load_pob_classes(pob_root, version))
+            passive_report["zh_hans_from_previous_tree"] = keep_simplified(passives, older)
+        passives = {**meta, **tree_meta, **passives}
+        passive_report = {**tree_meta, **passive_report}
+    # Lines PoE2DB translates in another table (a passive's stat line, a unique's line) but has no item
+    # mod template for: the same PoE2DB text, marked "poe2db-tree" / "poe2db-uniques".
+    table_lines = build_table_lines(passives, uniques, set(lines) | known_keys)
+    lines.update(table_lines)
+    mod_report["line_index"]["poe2db_tables"] = dict(sorted(Counter(e["source"] for e in table_lines.values()).items()))
     opposite = build_opposite_lines(lines, known_keys)
     lines.update(opposite)
     mod_report["line_index"]["opposite_verb"] = len(opposite)
-    bases, base_report = _by_name(tables, "base_types", load_pob_base_names(pob_root))
-    uniques, unique_report = build_uniques(tables, load_pob_unique_names(pob_root))
+    item_pages = (json.loads(Path(tree_pages).read_text(encoding="utf-8")).get("items", {})
+                  if tree_pages and Path(tree_pages).is_file() else {})
+
+    def page_names(kind):
+        return {en: e["zh_hans"] for en, e in item_pages.items() if e.get("kind") == kind and _CJK.search(e.get("zh_hans") or "")}
+
+    # Names the item class pages left in English on the cn side: the item's own cn page, else (below) Traditional.
+    for report, kind, entries in ((gem_report, "gem", list(gems["gems"].values()) + list(gems["skills"].values())),
+                                  (base_report, "base", list(bases.values())), (unique_report, "unique", list(uniques.values()))):
+        pages, english = page_names(kind), set()
+        for entry in entries:
+            en = entry.get("en")
+            if en and not _CJK.search(entry.get("zh_hans") or "") and _CJK.search(entry.get("zh_hant") or ""):
+                if en in pages:
+                    entry.update(zh_hans=pages[en], zh_hans_source=PAGE_SOURCE)
+                else:
+                    english.add(en)
+        report["zh_hans_english_names"] = sorted(english)
     fallback = None
     if zh_tw and Path(zh_tw).is_file():
         # Last source, for what PoE2DB and the trade site leave out: Traditional (i18n zh_TW), each
@@ -930,49 +1047,107 @@ def build(terms_dir, pob_root, pob_commit, tree_dir=None, trade=None, zh_tw=None
         missing_gems = {key: {"en": fields.get("name"), "grantedEffectId": fields.get("grantedEffectId")}
                         for key, fields in load_pob_gem_keys(pob_root).items()
                         if key not in gems["gems"] and fields.get("name") and "{" not in fields["name"]}
-        gem_report["fallback"] = add_name_fallbacks(missing_gems, names["gems"], skill_names)
+        gem_report["missing_names"] = sorted({e["en"] for e in missing_gems.values()})
+        gem_report["fallback"] = add_name_fallbacks(missing_gems, names["gems"], skill_names, page_names("gem"))
         added = {k: v for k, v in missing_gems.items() if "source" in v}
         gems["gems"].update(added)
         for entry in added.values():
             if entry["grantedEffectId"] and entry["grantedEffectId"] not in gems["skills"]:
                 gems["skills"][entry["grantedEffectId"]] = {k: entry[k] for k in ("en",) + LANGS if k in entry}
         missing = {n: {} for n in base_report["missing_names"]}
-        base_report["fallback"] = add_name_fallbacks(missing, names["bases"])
+        base_report["fallback"] = add_name_fallbacks(missing, names["bases"], pages=page_names("base"))
         bases.update({k: v for k, v in missing.items() if v})
         missing = {n: {"lines": {}} for n in unique_report["missing_names"]}
-        unique_report["fallback"] = add_name_fallbacks(missing, names["uniques"])
+        unique_report["fallback"] = add_name_fallbacks(missing, names["uniques"], pages=page_names("unique"))
         uniques.update({k: v for k, v in missing.items() if "source" in v})
         taken = {key: {**entry, "source": ZH_TW_SOURCE} for key, entry in candidates["lines"].items()
                  if key not in lines and key not in known_keys}
         lines.update(taken)
         mod_report["line_index"]["zh_tw_fallback"] = len(taken)
-        fallback = {"source": candidates["source"],
-                    "node_names": {en: {"zh_hant": zh, "source": ZH_TW_SOURCE}
-                                   for en, zh in sorted(names["node_names"].items())}}
-    meta = {"format": FORMAT, "pob_commit": pob_commit, "terms_version": "poe2db-1.0", "languages": list(LANGS)}
+        # Node names PoB shows under another id than the tree's: PoE2DB's text for the same English name
+        # where the tree has one translation, else the Traditional name.
+        tree_names = tree_name_index(passives)
+        node_names = {}
+        for en, zh in sorted(names["node_names"].items()):
+            found = tree_names.get(en)
+            node_names[en] = ({**found, "source": "poe2db-tree"} if found
+                              else {"zh_hant": zh, "source": ZH_TW_SOURCE})
+        fallback = {"source": candidates["source"], "node_names": node_names}
     out = {"gems": {**meta, **gems}, "mods": {**meta, "mods": mods, "lines": lines},
            "bases": {**meta, "bases": bases}, "uniques": {**meta, "uniques": uniques}}
     coverage = {**meta, "gems": gem_report, "mods": mod_report, "bases": base_report, "uniques": unique_report}
     if fallback:
         out["fallback"] = {**meta, **fallback}
-        coverage["fallback"] = {"node_names": len(fallback["node_names"])}
-    if tree_dir:
-        version = pob_tree_version(pob_root)
-        db = load_poe2db_tree(tree_dir)
-        passives, passive_report = build_passives(*load_pob_tree(pob_root, version), db,
-                                                  pob_classes=load_pob_classes(pob_root, version))
-        tree_meta = {"pob_tree_version": version, "poe2db_tree": POE2DB_TREE_URL}
-        previous = Path(tree_dir) / "previous"
-        if previous.is_dir():  # the tree files of the season before, kept by hand at a season start
-            pob_tree = load_pob_tree(pob_root, version)
-            older, _ = build_passives(*pob_tree, load_poe2db_tree(previous),
-                                      pob_classes=load_pob_classes(pob_root, version))
-            passive_report["zh_hans_from_previous_tree"] = keep_simplified(passives, older)
-        out["passives"] = {**meta, **tree_meta, **passives}
-        coverage["passives"] = {**tree_meta, **passive_report}
+        coverage["fallback"] = {"node_names": len(fallback["node_names"]),
+                                "by_source": dict(sorted(Counter(e["source"] for e in fallback["node_names"].values())
+                                                         .items()))}
+    if passives is not None:
+        out["passives"] = passives
+        coverage["passives"] = passive_report
     for name, table in out.items():
         coverage[name]["zh_hans_from_zh_hant"] = fill_simplified(table)
     return out, coverage
+
+
+def _genuine(entry, lang="zh_hans"):
+    text = entry.get(lang) if isinstance(entry, dict) else None
+    return text if isinstance(text, str) and _CJK.search(text) else None
+
+
+def tree_name_index(passives):
+    """English node name -> {zh_hans, zh_hant} when every tree node and option with that name that has
+    PoE2DB text agrees (Simplified required). Read before fill_simplified."""
+    found = defaultdict(lambda: defaultdict(set))
+    if passives:
+        entries = list(passives.get("nodes", {}).values()) + list(passives.get("node_options", {}).get("options", {}).values())
+        for entry in entries:
+            for lang in LANGS:
+                if entry.get("en") and _genuine(entry, lang):
+                    found[entry["en"]][lang].add(entry[lang])
+    out = {}
+    for en, langs in found.items():
+        if len(langs.get("zh_hans", ())) == 1:
+            out[en] = {lang: next(iter(v)) for lang, v in langs.items() if len(v) == 1}
+    return out
+
+
+def build_table_lines(passives, uniques, known):
+    """Item line keys no mod template covers, from PoE2DB's passive lines (tree, cn pages, the season
+    before) and unique lines with the same number_key. Only a key with one Simplified text (and order)
+    across all of them, and as many '#' as the key. Read before fill_simplified, so the text is PoE2DB's."""
+    found = defaultdict(lambda: defaultdict(set))
+    if passives:
+        entries = list(passives.get("nodes", {}).values()) + list(passives.get("node_options", {}).get("options", {}).values())
+        for entry in entries:
+            for line in entry.get("lines") or []:
+                if isinstance(line, dict) and _genuine(line):
+                    found[line["key"]]["poe2db-tree"].add(_line_value(line))
+    for unique in (uniques or {}).values():
+        for key, line in (unique.get("lines") or {}).items():
+            if _genuine(line):
+                found[key]["poe2db-uniques"].add(_line_value(line))
+    table = {}
+    for key, by_source in sorted(found.items()):
+        if key in known:
+            continue
+        values = {v for vs in by_source.values() for v in vs}
+        hans = {(json.loads(v)["zh_hans"], str(json.loads(v).get("order", {}).get("zh_hans"))) for v in values}
+        if len(hans) != 1:
+            continue
+        value = json.loads(next(v for v in sorted(values)))
+        if value["zh_hans"].count("#") != key.count("#"):
+            continue
+        source = "poe2db-tree" if "poe2db-tree" in by_source else "poe2db-uniques"
+        table[key] = {**value, "source": source}
+    return table
+
+
+def _line_value(line):
+    value = {lang: line[lang] for lang in LANGS if _genuine(line, lang)}
+    order = {lang: o for lang, o in (line.get("order") or {}).items() if lang in value}
+    if order:
+        value["order"] = order
+    return json.dumps(value, ensure_ascii=False, sort_keys=True)
 
 
 def keep_simplified(new, old):
@@ -1067,6 +1242,10 @@ def main(argv=None):
     parser.add_argument("--pob-commit", default=None, help="defaults to sources/pob.json commit")
     parser.add_argument("--out", required=True)
     parser.add_argument("--tree", help="dir with PoE2DB data_us/cn/tw.json passive tree files")
+    parser.add_argument("--tree-pages", default=str(Path(__file__).resolve().parent.parent / "data" / "terms" / "poe2db-1.0"
+                                                    / "pages" / "passive_pages.json"),
+                        help="Simplified passive names/lines and item names from PoE2DB's cn pages (ops/poe2db_passive_pages.py), "
+                             "laid over a cn tree file that is still English")
     parser.add_argument("--trade", default=str(Path(__file__).resolve().parent.parent / "data" / "trade" / "stats.json"),
                         help="Tencent trade stats (en/zh with '#') for lines PoE2DB has no template for")
     parser.add_argument("--zh-tw", default=str(Path(__file__).resolve().parent.parent / "data" / "terms" / "zh-tw-fallback"
@@ -1075,7 +1254,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
     commit = args.pob_commit or json.loads(
         (Path(__file__).resolve().parent.parent / "sources" / "pob.json").read_text(encoding="utf-8"))["commit"]
-    out, coverage = build(args.terms, args.pob, commit, args.tree, args.trade, args.zh_tw)
+    out, coverage = build(args.terms, args.pob, commit, args.tree, args.trade, args.zh_tw, args.tree_pages)
     dest = Path(args.out)
     dest.mkdir(parents=True, exist_ok=True)
     for name, data in {**out, "coverage": coverage}.items():

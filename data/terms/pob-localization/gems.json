@@ -385,6 +385,12 @@
    "zh_hans": "一臂之隔",
    "zh_hant": "伸手可及"
   },
+  "Metadata/Items/Gems/SkillGemArohonguiBloodMoon": {
+   "en": "Arohongui's Bloodmoon",
+   "grantedEffectId": "ArohonguiBloodMoonPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "亚欧红古的血月"
+  },
   "Metadata/Items/Gems/SkillGemArtilleryBallista": {
    "en": "Artillery Ballista",
    "grantedEffectId": "ArtilleryBallistaPlayer",
@@ -414,6 +420,24 @@
    "grantedEffectId": "CorpseBeetlesPlayer",
    "zh_hans": "凯拉里之诅咒",
    "zh_hant": "克拉里的惡言"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyCovenantOfBeidat": {
+   "en": "Covenant of Beidat",
+   "grantedEffectId": "CovenantOfBeidatPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "贝达特契约"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyCovenantOfGhorr": {
+   "en": "Covenant of Ghorr",
+   "grantedEffectId": "CovenantOfGhorrPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "咕尔契约"
+  },
+  "Metadata/Items/Gems/SkillGemAscendancyCovenantOfKtash": {
+   "en": "Covenant of K'Tash",
+   "grantedEffectId": "CovenantOfKtashPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "科塔席契约"
   },
   "Metadata/Items/Gems/SkillGemAscendancyElementalExpression": {
    "en": "Elemental Expression",
@@ -883,6 +907,12 @@
    "zh_hans": "血脉源泉",
    "zh_hant": "鮮血器皿"
   },
+  "Metadata/Items/Gems/SkillGemBloodHarvestReservation": {
+   "en": "Feasting Blade",
+   "grantedEffectId": "BloodHarvestReservationPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "噬血之刃"
+  },
   "Metadata/Items/Gems/SkillGemBloodHunt": {
    "en": "Blood Hunt",
    "grantedEffectId": "BloodHuntPlayer",
@@ -936,6 +966,12 @@
    "grantedEffectId": "SupportBloodlustPlayer",
    "zh_hans": "血怒",
    "zh_hant": "嗜血"
+  },
+  "Metadata/Items/Gems/SkillGemBlueflameBracersChargedflame": {
+   "en": "Chargedflame",
+   "grantedEffectId": "ChargedflameReservationPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "充能烈焰"
   },
   "Metadata/Items/Gems/SkillGemBlueflameBracersFrostfire": {
    "en": "Frostflame",
@@ -1060,7 +1096,8 @@
   "Metadata/Items/Gems/SkillGemBrinerotConduit": {
    "en": "Conduit of the Stormy Seas",
    "grantedEffectId": "BrinerotConduitPlayer",
-   "zh_hans": "怒海導引",
+   "zh_hans": "怒海导体",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "怒海導引"
   },
   "Metadata/Items/Gems/SkillGemBrinkSupport": {
@@ -1129,6 +1166,12 @@
    "zh_hans": "燃烧铭文",
    "zh_hant": "爆燃銘文"
   },
+  "Metadata/Items/Gems/SkillGemByrnabasTornadoCold": {
+   "en": "Storm Caster",
+   "grantedEffectId": "ByrnabasTornadoColdPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "风暴歌者"
+  },
   "Metadata/Items/Gems/SkillGemByrnabasTornadoLightning": {
    "en": "Storm Caster",
    "grantedEffectId": "ByrnabasTornadoLightningPlayer",
@@ -1140,6 +1183,12 @@
    "grantedEffectId": "SupportCadencePlayer",
    "zh_hans": "节律",
    "zh_hant": "終止"
+  },
+  "Metadata/Items/Gems/SkillGemCadigansMasterwork": {
+   "en": "Cadigan's Masterwork",
+   "grantedEffectId": "CadigansMasterworkPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "卡迪甘的杰作"
   },
   "Metadata/Items/Gems/SkillGemCalculatedTrapsSupport": {
    "en": "Calculated Traps",
@@ -1174,8 +1223,8 @@
   "Metadata/Items/Gems/SkillGemCastCurseOnBlock": {
    "en": "Curse on Block",
    "grantedEffectId": "MetaCastCurseOnBlockPlayer",
-   "source": "i18n-zh_TW",
-   "zh_hans": "格擋時詛咒",
+   "source": "poe2db-page",
+   "zh_hans": "格挡时施放诅咒",
    "zh_hant": "格擋時詛咒"
   },
   "Metadata/Items/Gems/SkillGemCastFireSpellOnHit": {
@@ -1223,15 +1272,15 @@
   "Metadata/Items/Gems/SkillGemCastOnMeleeKill": {
    "en": "Cast on Melee Kill",
    "grantedEffectId": "MetaCastOnMeleeKillPlayer",
-   "source": "i18n-zh_TW",
-   "zh_hans": "近戰擊殺時施放",
+   "source": "poe2db-page",
+   "zh_hans": "近战击败时施放",
    "zh_hant": "近戰擊殺時施放"
   },
   "Metadata/Items/Gems/SkillGemCastOnMeleeStun": {
    "en": "Cast on Melee Stun",
    "grantedEffectId": "MetaCastOnMeleeStunPlayer",
-   "source": "i18n-zh_TW",
-   "zh_hans": "近戰擊暈時施放",
+   "source": "poe2db-page",
+   "zh_hans": "近战击晕时施放",
    "zh_hant": "近戰擊暈時施放"
   },
   "Metadata/Items/Gems/SkillGemCastOnMinionDeath": {
@@ -1509,6 +1558,24 @@
    "zh_hans": "彗星落",
    "zh_hant": "彗星"
   },
+  "Metadata/Items/Gems/SkillGemCommandSquireLeapSlam": {
+   "en": "Rapid Reposition",
+   "grantedEffectId": "CommandSquireLeapSlamPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "快速换位"
+  },
+  "Metadata/Items/Gems/SkillGemCommandSquireShieldWall": {
+   "en": "Bolstered Bulwark",
+   "grantedEffectId": "CommandSquireShieldWallPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "强化壁垒"
+  },
+  "Metadata/Items/Gems/SkillGemCommandSquireWarcry": {
+   "en": "Fervent Cry",
+   "grantedEffectId": "CommandSquireWarcryPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "狂热战吼"
+  },
   "Metadata/Items/Gems/SkillGemCommandmentSupport": {
    "en": "Commandment",
    "grantedEffectId": "SupportCommandment",
@@ -1785,6 +1852,36 @@
    "zh_hans": "登峰造极 II",
    "zh_hant": "頂點 II"
   },
+  "Metadata/Items/Gems/SkillGemCulturalBannerEzomyte": {
+   "en": "Ezomyte Standard",
+   "grantedEffectId": "CulturalBannerEzomytePlayer",
+   "source": "poe2db-page",
+   "zh_hans": "艾兹麦战旗"
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerKalguur": {
+   "en": "Kalguuran Standard",
+   "grantedEffectId": "CulturalBannerKalguurPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "卡古兰战旗"
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerKarui": {
+   "en": "Karui Standard",
+   "grantedEffectId": "CulturalBannerKaruiPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "卡鲁战旗"
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerMaraketh": {
+   "en": "Maraketh Standard",
+   "grantedEffectId": "CulturalBannerMarakethPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "马拉克斯战旗"
+  },
+  "Metadata/Items/Gems/SkillGemCulturalBannerVaal": {
+   "en": "Vaal Standard",
+   "grantedEffectId": "CulturalBannerVaalPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "瓦尔战旗"
+  },
   "Metadata/Items/Gems/SkillGemCurseEffectSupport": {
    "en": "Heightened Curse",
    "grantedEffectId": "SupportCurseEffectPlayer",
@@ -1856,6 +1953,12 @@
    "grantedEffectId": "SupportDazePlayer",
    "zh_hans": "恍惚",
    "zh_hant": "目眩"
+  },
+  "Metadata/Items/Gems/SkillGemDeadRinger": {
+   "en": "Dead Ringer",
+   "grantedEffectId": "DeadRingerPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "亡者替身"
   },
   "Metadata/Items/Gems/SkillGemDeadlyCurrentSupport": {
    "en": "Coursing Current",
@@ -2028,8 +2131,8 @@
   "Metadata/Items/Gems/SkillGemDetonateMinion": {
    "en": "Detonate Minion",
    "grantedEffectId": "DestructiveLinkSkeletonBombadierMinion",
-   "source": "i18n-zh_TW",
-   "zh_hans": "引爆召喚物",
+   "source": "poe2db-page",
+   "zh_hans": "引爆召唤生物",
    "zh_hant": "引爆召喚物"
   },
   "Metadata/Items/Gems/SkillGemDetonatingArrow": {
@@ -2368,6 +2471,12 @@
    "zh_hans": "迅猛突刺",
    "zh_hant": "無畏突刺"
   },
+  "Metadata/Items/Gems/SkillGemEngulfInDarknessFromHitWithChaosSkillsPlayer": {
+   "en": "Engulf in Darkness",
+   "grantedEffectId": "EngulfedInDarknessFromHitWithChaosSkillsPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "黑暗吞噬"
+  },
   "Metadata/Items/Gems/SkillGemEnragedWarcrySupport": {
    "en": "Enraged Warcry I",
    "grantedEffectId": "SupportEnragedWarcryPlayer",
@@ -2439,6 +2548,12 @@
    "grantedEffectId": "SupportEssenceHarvestPlayer",
    "zh_hans": "收割精华",
    "zh_hant": "精髓收割"
+  },
+  "Metadata/Items/Gems/SkillGemEternalManaTempest": {
+   "en": "Mana Battery",
+   "grantedEffectId": "EternalManaTempestPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "魔力蓄能"
   },
   "Metadata/Items/Gems/SkillGemEternalMarch": {
    "en": "Eternal March",
@@ -3049,7 +3164,8 @@
   "Metadata/Items/Gems/SkillGemGelidPalm": {
    "en": "Gelid Palm",
    "grantedEffectId": "GelidPalmPlayer",
-   "zh_hans": "冰冽掌",
+   "zh_hans": "寒冰掌",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "冰冽掌"
   },
   "Metadata/Items/Gems/SkillGemGeminiSurge": {
@@ -3117,6 +3233,12 @@
    "grantedEffectId": "SupportGougePlayer",
    "zh_hans": "穿凿",
    "zh_hant": "挖鑿"
+  },
+  "Metadata/Items/Gems/SkillGemGravenStakes": {
+   "en": "Graven Stakes",
+   "grantedEffectId": "GravenStakesAmmoPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "刻纹尖桩"
   },
   "Metadata/Items/Gems/SkillGemGrimBargain": {
    "en": "Grim Bargain",
@@ -3445,8 +3567,8 @@
   "Metadata/Items/Gems/SkillGemIceFragments": {
    "en": "Ice Fragments",
    "grantedEffectId": "IceFragmentsPlayer",
-   "source": "i18n-zh_TW",
-   "zh_hans": "寒冰碎片",
+   "source": "poe2db-page",
+   "zh_hans": "冰霜碎片",
    "zh_hant": "寒冰碎片"
   },
   "Metadata/Items/Gems/SkillGemIceNova": {
@@ -3719,6 +3841,12 @@
    "zh_hans": "钢铁看守",
    "zh_hant": "鋼鐵守護"
   },
+  "Metadata/Items/Gems/SkillGemIzarosPrototype": {
+   "en": "Izaro's Prototype",
+   "grantedEffectId": "IzarosPrototypePlayer",
+   "source": "poe2db-page",
+   "zh_hans": "伊泽洛的原型"
+  },
   "Metadata/Items/Gems/SkillGemJaggedEdge": {
    "en": "Jagged Edge",
    "grantedEffectId": "JaggedEdgePlayer",
@@ -3766,6 +3894,12 @@
    "grantedEffectId": "KillingPalmPlayer",
    "zh_hans": "终结掌",
    "zh_hant": "摧命之掌"
+  },
+  "Metadata/Items/Gems/SkillGemKineticOverload": {
+   "en": "Kinetic Overload",
+   "grantedEffectId": "KineticOverloadPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "动能过载"
   },
   "Metadata/Items/Gems/SkillGemKnockbackSupport": {
    "en": "Knockback",
@@ -4340,7 +4474,8 @@
   "Metadata/Items/Gems/SkillGemMutewindTempest": {
    "en": "Tempest of the Snowy Peaks",
    "grantedEffectId": "MutewindTempestPlayer",
-   "zh_hans": "雪峰狂嵐",
+   "zh_hans": "雪峰风暴",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "雪峰狂嵐"
   },
   "Metadata/Items/Gems/SkillGemMysticismSupport": {
@@ -4541,6 +4676,12 @@
    "zh_hans": "子母弹",
    "zh_hant": "承載"
   },
+  "Metadata/Items/Gems/SkillGemPerfectDraw": {
+   "en": "Perfect Draw",
+   "grantedEffectId": "PerfectDrawPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "完美引弓"
+  },
   "Metadata/Items/Gems/SkillGemPerfectEnduranceSupport": {
    "en": "Perfected Endurance",
    "grantedEffectId": "SupportPerfectEndurancePlayer",
@@ -4712,9 +4853,15 @@
   "Metadata/Items/Gems/SkillGemPlayerDefault2HMace": {
    "en": "Mace Strike",
    "grantedEffectId": "Melee2HMacePlayer",
-   "source": "i18n-zh_TW",
-   "zh_hans": "錘之打擊",
+   "source": "poe2db-page",
+   "zh_hans": "锤打击",
    "zh_hant": "錘之打擊"
+  },
+  "Metadata/Items/Gems/SkillGemPlayerDefault2HSword": {
+   "en": "Sword Slash",
+   "grantedEffectId": "Melee2HSwordPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "剑挥砍"
   },
   "Metadata/Items/Gems/SkillGemPlayerDefaultBow": {
    "en": "Bow Shot",
@@ -4734,18 +4881,24 @@
    "zh_hans": "匕首突刺",
    "zh_hant": "匕首刺擊"
   },
+  "Metadata/Items/Gems/SkillGemPlayerDefaultDaggerDagger": {
+   "en": "Dagger Stab",
+   "grantedEffectId": "MeleeDaggerDaggerPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "匕首突刺"
+  },
   "Metadata/Items/Gems/SkillGemPlayerDefaultGrenadeLauncher": {
    "en": "Grenade",
    "grantedEffectId": "MeleeGrenadeLauncherPlayer",
-   "source": "i18n-zh_TW",
-   "zh_hans": "爆彈投擲",
+   "source": "poe2db-page",
+   "zh_hans": "榴弹",
    "zh_hant": "爆彈投擲"
   },
   "Metadata/Items/Gems/SkillGemPlayerDefaultMaceMace": {
    "en": "Mace Strike",
    "grantedEffectId": "MeleeMaceMacePlayer",
-   "source": "i18n-zh_TW",
-   "zh_hans": "錘之打擊",
+   "source": "poe2db-page",
+   "zh_hans": "锤打击",
    "zh_hant": "錘之打擊"
   },
   "Metadata/Items/Gems/SkillGemPlayerDefaultQuarterstaff": {
@@ -4763,8 +4916,8 @@
   "Metadata/Items/Gems/SkillGemPlayerDefaultSpearOffHand": {
    "en": "Spear Stab",
    "grantedEffectId": "MeleeSpearOffHandPlayer",
-   "source": "i18n-zh_TW",
-   "zh_hans": "長矛刺擊",
+   "source": "poe2db-page",
+   "zh_hans": "战矛突刺",
    "zh_hant": "長矛刺擊"
   },
   "Metadata/Items/Gems/SkillGemPlayerDefaultSpearThrow": {
@@ -4772,6 +4925,18 @@
    "grantedEffectId": "SpearThrowPlayer",
    "zh_hans": "战矛飞掷",
    "zh_hant": "長矛投擲"
+  },
+  "Metadata/Items/Gems/SkillGemPlayerDefaultSwordShield": {
+   "en": "Sword Slash",
+   "grantedEffectId": "MeleeSwordShieldPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "剑挥砍"
+  },
+  "Metadata/Items/Gems/SkillGemPlayerDefaultSwordSword": {
+   "en": "Sword Slash",
+   "grantedEffectId": "MeleeSwordSwordPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "剑挥砍"
   },
   "Metadata/Items/Gems/SkillGemPoisonBurstArrow": {
    "en": "Poisonburst Arrow",
@@ -5190,14 +5355,22 @@
   "Metadata/Items/Gems/SkillGemRedbladeForge": {
    "en": "Forge of the Molten One",
    "grantedEffectId": "RedbladeForgePlayer",
-   "zh_hans": "熔主鍛爐",
+   "zh_hans": "熔岩者的锻炉",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "熔主鍛爐"
   },
   "Metadata/Items/Gems/SkillGemRedirection": {
    "en": "Redirection",
    "grantedEffectId": "RedirectionPlayer",
-   "zh_hans": "導轉偏移",
+   "zh_hans": "借力打力",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "導轉偏移"
+  },
+  "Metadata/Items/Gems/SkillGemReflection": {
+   "en": "Reflection",
+   "grantedEffectId": "ReflectionPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "镜像"
   },
   "Metadata/Items/Gems/SkillGemRefractionSupport": {
    "en": "Refraction I",
@@ -5676,7 +5849,8 @@
   "Metadata/Items/Gems/SkillGemShieldThrowParryDash": {
    "en": "Shield Throw",
    "grantedEffectId": "ShieldThrowPlayer",
-   "zh_hans": "盾牌投擲",
+   "zh_hans": "盾牌投掷",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "盾牌投擲"
   },
   "Metadata/Items/Gems/SkillGemShieldWall": {
@@ -5786,6 +5960,12 @@
    "grantedEffectId": "SiegeOfSandsPlayer",
    "zh_hans": "沙之围城",
    "zh_hant": "群沙狂襲"
+  },
+  "Metadata/Items/Gems/SkillGemSiegeOfTime": {
+   "en": "Siege of Time",
+   "grantedEffectId": "SiegeOfTimePlayer",
+   "source": "poe2db-page",
+   "zh_hans": "时之围城"
   },
   "Metadata/Items/Gems/SkillGemSigilOfLife": {
    "en": "Rite of Restoration",
@@ -5922,7 +6102,8 @@
   "Metadata/Items/Gems/SkillGemSmashToSmithereens": {
    "en": "Smash to Smithereens",
    "grantedEffectId": "SmashToSmithereensPlayer",
-   "zh_hans": "轟碎重擊",
+   "zh_hans": "碎甲崩灭",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "轟碎重擊"
   },
   "Metadata/Items/Gems/SkillGemSnap": {
@@ -6189,6 +6370,12 @@
    "zh_hans": "风暴之炎",
    "zh_hant": "烈風暴"
   },
+  "Metadata/Items/Gems/SkillGemStormhunt": {
+   "en": "Stormhunt",
+   "grantedEffectId": "StormhuntPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "风暴猎袭"
+  },
   "Metadata/Items/Gems/SkillGemStreamlinedRoundsSupport": {
    "en": "Streamlined Rounds",
    "grantedEffectId": "SupportStreamlinedRoundsPlayer",
@@ -6236,6 +6423,12 @@
    "grantedEffectId": "SupportStyrnsMountain",
    "zh_hans": "斯泰恩的山岳",
    "zh_hant": "斯塔恩的山巔"
+  },
+  "Metadata/Items/Gems/SkillGemSulphiteGrenade": {
+   "en": "Sulphite Grenade",
+   "grantedEffectId": "SulphiteGrenadePlayer",
+   "source": "poe2db-page",
+   "zh_hans": "亚硫酸榴弹"
   },
   "Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu": {
    "en": "Spirit of Ngamahu",
@@ -6534,8 +6727,8 @@
   "Metadata/Items/Gems/SkillGemTriggeredAbyssalApparition": {
    "en": "Abyssal Apparition",
    "grantedEffectId": "TriggeredAbyssalApparitionPlayer",
-   "source": "i18n-zh_TW",
-   "zh_hans": "深淵幻象",
+   "source": "poe2db-page",
+   "zh_hans": "深渊幻象",
    "zh_hant": "深淵幻象"
   },
   "Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal": {
@@ -6544,12 +6737,54 @@
    "zh_hans": "血月晶体",
    "zh_hant": "血月結晶"
   },
+  "Metadata/Items/Gems/SkillGemTriggeredBloodNovaFromLifeFlask": {
+   "en": "Blood Nova",
+   "grantedEffectId": "TriggeredBloodNovaFromLifeFlaskPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "鲜血新星"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredBuriedBladeFromFrenzyCharge": {
+   "en": "Buried Blade",
+   "grantedEffectId": "TriggeredBuriedBladeFromFrenzyChargePlayer",
+   "source": "poe2db-page",
+   "zh_hans": "埋藏之刃"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredFleshChunksOnKill": {
+   "en": "Flesh Chunks",
+   "grantedEffectId": "TriggeredFleshChunksOnKillPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "血肉块"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredImpalingBladeOnStun": {
+   "en": "Impaling Blade",
+   "grantedEffectId": "TriggeredImpalingBladeOnStunPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "穿刺之刃"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredMoonbeamFromPowerCharge": {
+   "en": "Moonbeams",
+   "grantedEffectId": "TriggeredMoonbeamFromPowerChargePlayer",
+   "source": "poe2db-page",
+   "zh_hans": "月华碎影"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredSandDiskBloodGround": {
+   "en": "Blood Pool",
+   "grantedEffectId": "TriggeredSandDiskBloodGroundPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "鲜血地面"
+  },
   "Metadata/Items/Gems/SkillGemTriggeredSkitteringStoneOnSlam": {
    "en": "Skittering Stone",
    "grantedEffectId": "TriggeredSkitteringStoneOnSlamPlayer",
-   "source": "i18n-zh_TW",
-   "zh_hans": "飛掠之石",
+   "source": "poe2db-page",
+   "zh_hans": "飞掠石",
    "zh_hant": "飛掠之石"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredToxicPustuleOnPoison": {
+   "en": "Toxic Pustules",
+   "grantedEffectId": "TriggeredToxicPustuleOnPoisonPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "剧毒芽孢"
   },
   "Metadata/Items/Gems/SkillGemTrinity": {
    "en": "Trinity",
@@ -6965,6 +7200,24 @@
    "zh_hans": "寒霜浪涌",
    "zh_hant": "寒冰波"
   },
+  "Metadata/Items/Gems/SkillGemWeaponmasterBloodLossReservation": {
+   "en": "Blood of the Arena",
+   "grantedEffectId": "WeaponmasterBloodLossReservationPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "斗场之血"
+  },
+  "Metadata/Items/Gems/SkillGemWeaponmasterEncrust": {
+   "en": "Sand of the Dunes",
+   "grantedEffectId": "SandDiskPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "大漠之沙"
+  },
+  "Metadata/Items/Gems/SkillGemWeaponmasterTriggeredBladePillar": {
+   "en": "Blades of the Blackguard",
+   "grantedEffectId": "WeaponmasterTriggeredBladePillarPlayer",
+   "source": "poe2db-page",
+   "zh_hans": "乌旗守卫之刃"
+  },
   "Metadata/Items/Gems/SkillGemWeaverTrap": {
    "en": "Weaver's Trap",
    "grantedEffectId": "WeaverTrapThrowPlayer",
@@ -7317,6 +7570,10 @@
    "zh_hans": "贯甲弹药",
    "zh_hant": "穿甲彈藥"
   },
+  "ArohonguiBloodMoonPlayer": {
+   "en": "Arohongui's Bloodmoon",
+   "zh_hans": "亚欧红古的血月"
+  },
   "ArtilleryBallistaPlayer": {
    "en": "Artillery Ballista",
    "zh_hans": "火力弩炮",
@@ -7457,6 +7714,10 @@
    "zh_hans": "血沸",
    "zh_hant": "鮮血沸騰"
   },
+  "BloodHarvestReservationPlayer": {
+   "en": "Feasting Blade",
+   "zh_hans": "噬血之刃"
+  },
   "BloodHuntPlayer": {
    "en": "Blood Hunt",
    "zh_hans": "猎血寻腥",
@@ -7519,7 +7780,8 @@
   },
   "BrinerotConduitPlayer": {
    "en": "Conduit of the Stormy Seas",
-   "zh_hans": "怒海導引",
+   "zh_hans": "怒海导体",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "怒海導引"
   },
   "BunkerbusterPlayer": {
@@ -7527,10 +7789,18 @@
    "zh_hans": "地堡克星",
    "zh_hant": "掩體爆彈"
   },
+  "ByrnabasTornadoColdPlayer": {
+   "en": "Storm Caster",
+   "zh_hans": "风暴歌者"
+  },
   "ByrnabasTornadoLightningPlayer": {
    "en": "Storm Caster",
    "zh_hans": "风暴歌者",
    "zh_hant": "風暴施法"
+  },
+  "CadigansMasterworkPlayer": {
+   "en": "Cadigan's Masterwork",
+   "zh_hans": "卡迪甘的杰作"
   },
   "CandlemakersIncineratePlayer": {
    "en": "Candlemaker's Incinerate",
@@ -7566,6 +7836,10 @@
    "en": "Charged Staff",
    "zh_hans": "充能杖",
    "zh_hant": "充能長杖"
+  },
+  "ChargedflameReservationPlayer": {
+   "en": "Chargedflame",
+   "zh_hans": "充能烈焰"
   },
   "ChayulaCloneBodySwapPlayer": {
    "en": "Dreamer's Path",
@@ -7616,6 +7890,18 @@
    "zh_hans": "彗星落",
    "zh_hant": "彗星"
   },
+  "CommandSquireLeapSlamPlayer": {
+   "en": "Rapid Reposition",
+   "zh_hans": "快速换位"
+  },
+  "CommandSquireShieldWallPlayer": {
+   "en": "Bolstered Bulwark",
+   "zh_hans": "强化壁垒"
+  },
+  "CommandSquireWarcryPlayer": {
+   "en": "Fervent Cry",
+   "zh_hans": "狂热战吼"
+  },
   "CompressedDurationSupportPlayer": {
    "en": "Compressed Duration I",
    "zh_hans": "持续时间压缩 I",
@@ -7665,6 +7951,18 @@
    "en": "Decompose",
    "zh_hans": "降解"
   },
+  "CovenantOfBeidatPlayer": {
+   "en": "Covenant of Beidat",
+   "zh_hans": "贝达特契约"
+  },
+  "CovenantOfGhorrPlayer": {
+   "en": "Covenant of Ghorr",
+   "zh_hans": "咕尔契约"
+  },
+  "CovenantOfKtashPlayer": {
+   "en": "Covenant of K'Tash",
+   "zh_hans": "科塔席契约"
+  },
   "CracklingPalmPlayer": {
    "en": "Crackling Palm",
    "zh_hans": "霹雳掌",
@@ -7689,6 +7987,26 @@
    "en": "Cull The Weak",
    "zh_hans": "终结弱者",
    "zh_hant": "撲殺弱者"
+  },
+  "CulturalBannerEzomytePlayer": {
+   "en": "Ezomyte Standard",
+   "zh_hans": "艾兹麦战旗"
+  },
+  "CulturalBannerKalguurPlayer": {
+   "en": "Kalguuran Standard",
+   "zh_hans": "卡古兰战旗"
+  },
+  "CulturalBannerKaruiPlayer": {
+   "en": "Karui Standard",
+   "zh_hans": "卡鲁战旗"
+  },
+  "CulturalBannerMarakethPlayer": {
+   "en": "Maraketh Standard",
+   "zh_hans": "马拉克斯战旗"
+  },
+  "CulturalBannerVaalPlayer": {
+   "en": "Vaal Standard",
+   "zh_hans": "瓦尔战旗"
   },
   "CurseOfRepulsionPlayer": {
    "en": "Repulsion",
@@ -7715,6 +8033,10 @@
    "zh_hans": "黑暗塑像",
    "zh_hant": "黑暗雕像"
   },
+  "DeadRingerPlayer": {
+   "en": "Dead Ringer",
+   "zh_hans": "亡者替身"
+  },
   "DefianceBannerReservationPlayer": {
    "en": "Defiance Banner",
    "zh_hans": "抗争战旗",
@@ -7737,7 +8059,7 @@
   },
   "DestructiveLinkSkeletonBombadierMinion": {
    "en": "Detonate Minion",
-   "zh_hans": "引爆召喚物",
+   "zh_hans": "引爆召唤生物",
    "zh_hant": "引爆召喚物"
   },
   "DetonateDeadPlayer": {
@@ -7885,6 +8207,10 @@
    "zh_hans": "迅猛突刺",
    "zh_hant": "無畏突刺"
   },
+  "EngulfedInDarknessFromHitWithChaosSkillsPlayer": {
+   "en": "Engulf in Darkness",
+   "zh_hans": "黑暗吞噬"
+  },
   "EntanglePlayer": {
    "en": "Entangle",
    "zh_hans": "纠缠",
@@ -7899,6 +8225,10 @@
    "en": "Essence Drain",
    "zh_hans": "精华吸取",
    "zh_hant": "靈魂吸取"
+  },
+  "EternalManaTempestPlayer": {
+   "en": "Mana Battery",
+   "zh_hans": "魔力蓄能"
   },
   "EternalMarchPlayer": {
    "en": "Eternal March",
@@ -8182,7 +8512,8 @@
   },
   "GelidPalmPlayer": {
    "en": "Gelid Palm",
-   "zh_hans": "冰冽掌",
+   "zh_hans": "寒冰掌",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "冰冽掌"
   },
   "GeminiSurgePlayer": {
@@ -8219,6 +8550,10 @@
    "en": "Gladiator's Prowess",
    "zh_hans": "角斗士的勇武",
    "zh_hant": "角鬥士之威"
+  },
+  "GravenStakesAmmoPlayer": {
+   "en": "Graven Stakes",
+   "zh_hans": "刻纹尖桩"
   },
   "GrimBargainPlayer": {
    "en": "Grim Bargain",
@@ -8350,7 +8685,7 @@
   },
   "IceFragmentsPlayer": {
    "en": "Ice Fragments",
-   "zh_hans": "寒冰碎片",
+   "zh_hans": "冰霜碎片",
    "zh_hant": "寒冰碎片"
   },
   "IceNovaPlayer": {
@@ -8443,6 +8778,10 @@
    "zh_hans": "钢铁看守",
    "zh_hant": "鋼鐵守護"
   },
+  "IzarosPrototypePlayer": {
+   "en": "Izaro's Prototype",
+   "zh_hans": "伊泽洛的原型"
+  },
   "JaggedEdgePlayer": {
    "en": "Jagged Edge",
    "zh_hans": "锯齿锋刃",
@@ -8452,6 +8791,10 @@
    "en": "Killing Palm",
    "zh_hans": "终结掌",
    "zh_hant": "摧命之掌"
+  },
+  "KineticOverloadPlayer": {
+   "en": "Kinetic Overload",
+   "zh_hans": "动能过载"
   },
   "LeapSlamPlayer": {
    "en": "Leap Slam",
@@ -8585,8 +8928,12 @@
   },
   "Melee2HMacePlayer": {
    "en": "Mace Strike",
-   "zh_hans": "錘之打擊",
+   "zh_hans": "锤打击",
    "zh_hant": "錘之打擊"
+  },
+  "Melee2HSwordPlayer": {
+   "en": "Sword Slash",
+   "zh_hans": "剑挥砍"
   },
   "MeleeBowPlayer": {
    "en": "Bow Shot",
@@ -8598,6 +8945,10 @@
    "zh_hans": "战弩射击",
    "zh_hant": "十字弓射擊"
   },
+  "MeleeDaggerDaggerPlayer": {
+   "en": "Dagger Stab",
+   "zh_hans": "匕首突刺"
+  },
   "MeleeDaggerPlayer": {
    "en": "Dagger Stab",
    "zh_hans": "匕首突刺",
@@ -8605,12 +8956,12 @@
   },
   "MeleeGrenadeLauncherPlayer": {
    "en": "Grenade",
-   "zh_hans": "爆彈投擲",
+   "zh_hans": "榴弹",
    "zh_hant": "爆彈投擲"
   },
   "MeleeMaceMacePlayer": {
    "en": "Mace Strike",
-   "zh_hans": "錘之打擊",
+   "zh_hans": "锤打击",
    "zh_hant": "錘之打擊"
   },
   "MeleeQuarterstaffPlayer": {
@@ -8620,13 +8971,21 @@
   },
   "MeleeSpearOffHandPlayer": {
    "en": "Spear Stab",
-   "zh_hans": "長矛刺擊",
+   "zh_hans": "战矛突刺",
    "zh_hant": "長矛刺擊"
   },
   "MeleeSpearPlayer": {
    "en": "Spear Stab",
    "zh_hans": "战矛突刺",
    "zh_hant": "長矛刺擊"
+  },
+  "MeleeSwordShieldPlayer": {
+   "en": "Sword Slash",
+   "zh_hans": "剑挥砍"
+  },
+  "MeleeSwordSwordPlayer": {
+   "en": "Sword Slash",
+   "zh_hans": "剑挥砍"
   },
   "MetaAnimusSplintersPlayer": {
    "en": "Animus Splinters",
@@ -8640,7 +8999,7 @@
   },
   "MetaCastCurseOnBlockPlayer": {
    "en": "Curse on Block",
-   "zh_hans": "格擋時詛咒",
+   "zh_hans": "格挡时施放诅咒",
    "zh_hant": "格擋時詛咒"
   },
   "MetaCastFireSpellOnHitPlayer": {
@@ -8680,12 +9039,12 @@
   },
   "MetaCastOnMeleeKillPlayer": {
    "en": "Cast on Melee Kill",
-   "zh_hans": "近戰擊殺時施放",
+   "zh_hans": "近战击败时施放",
    "zh_hant": "近戰擊殺時施放"
   },
   "MetaCastOnMeleeStunPlayer": {
    "en": "Cast on Melee Stun",
-   "zh_hans": "近戰擊暈時施放",
+   "zh_hans": "近战击晕时施放",
    "zh_hant": "近戰擊暈時施放"
   },
   "MetaCastOnMinionDeathPlayer": {
@@ -8780,7 +9139,8 @@
   },
   "MutewindTempestPlayer": {
    "en": "Tempest of the Snowy Peaks",
-   "zh_hans": "雪峰狂嵐",
+   "zh_hans": "雪峰风暴",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "雪峰狂嵐"
   },
   "NightfallSoaringMidnightPlayer": {
@@ -8844,6 +9204,10 @@
   "ParrySwordTwoHandPlayer": {
    "en": "Parry",
    "zh_hans": "招架"
+  },
+  "PerfectDrawPlayer": {
+   "en": "Perfect Draw",
+   "zh_hans": "完美引弓"
   },
   "PerfectSquallPlayer": {
    "en": "Perfect Squall",
@@ -9022,13 +9386,19 @@
   },
   "RedbladeForgePlayer": {
    "en": "Forge of the Molten One",
-   "zh_hans": "熔主鍛爐",
+   "zh_hans": "熔岩者的锻炉",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "熔主鍛爐"
   },
   "RedirectionPlayer": {
    "en": "Redirection",
-   "zh_hans": "導轉偏移",
+   "zh_hans": "借力打力",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "導轉偏移"
+  },
+  "ReflectionPlayer": {
+   "en": "Reflection",
+   "zh_hans": "镜像"
   },
   "RefutationPlayer": {
    "en": "Refutation",
@@ -9104,6 +9474,10 @@
    "en": "Sacrifice",
    "zh_hans": "替代牺牲",
    "zh_hant": "獻祭"
+  },
+  "SandDiskPlayer": {
+   "en": "Sand of the Dunes",
+   "zh_hans": "大漠之沙"
   },
   "SandblastPlayer": {
    "en": "Sandblast",
@@ -9216,7 +9590,8 @@
   },
   "ShieldThrowPlayer": {
    "en": "Shield Throw",
-   "zh_hans": "盾牌投擲",
+   "zh_hans": "盾牌投掷",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "盾牌投擲"
   },
   "ShieldWallPlayer": {
@@ -9274,6 +9649,10 @@
    "zh_hans": "沙之围城",
    "zh_hant": "群沙狂襲"
   },
+  "SiegeOfTimePlayer": {
+   "en": "Siege of Time",
+   "zh_hans": "时之围城"
+  },
   "SigilOfPowerPlayer": {
    "en": "Sigil of Power",
    "zh_hans": "威能法印",
@@ -9311,7 +9690,8 @@
   },
   "SmashToSmithereensPlayer": {
    "en": "Smash to Smithereens",
-   "zh_hans": "轟碎重擊",
+   "zh_hans": "碎甲崩灭",
+   "zh_hans_source": "poe2db-page",
    "zh_hant": "轟碎重擊"
   },
   "SnapPlayer": {
@@ -9438,6 +9818,14 @@
    "en": "Stormcaller Arrow",
    "zh_hans": "唤雷箭",
    "zh_hant": "風暴呼喚箭矢"
+  },
+  "StormhuntPlayer": {
+   "en": "Stormhunt",
+   "zh_hans": "风暴猎袭"
+  },
+  "SulphiteGrenadePlayer": {
+   "en": "Sulphite Grenade",
+   "zh_hans": "亚硫酸榴弹"
   },
   "SummonAzmerianWolfPlayer": {
    "en": "Azmerian Wolf",
@@ -12891,7 +13279,7 @@
   },
   "TriggeredAbyssalApparitionPlayer": {
    "en": "Abyssal Apparition",
-   "zh_hans": "深淵幻象",
+   "zh_hans": "深渊幻象",
    "zh_hant": "深淵幻象"
   },
   "TriggeredBloodMoonCrystalPlayer": {
@@ -12899,25 +13287,53 @@
    "zh_hans": "血月晶体",
    "zh_hant": "血月結晶"
   },
+  "TriggeredBloodNovaFromLifeFlaskPlayer": {
+   "en": "Blood Nova",
+   "zh_hans": "鲜血新星"
+  },
+  "TriggeredBuriedBladeFromFrenzyChargePlayer": {
+   "en": "Buried Blade",
+   "zh_hans": "埋藏之刃"
+  },
+  "TriggeredFleshChunksOnKillPlayer": {
+   "en": "Flesh Chunks",
+   "zh_hans": "血肉块"
+  },
+  "TriggeredImpalingBladeOnStunPlayer": {
+   "en": "Impaling Blade",
+   "zh_hans": "穿刺之刃"
+  },
   "TriggeredMoltenShowerPlayer": {
    "en": "Molten Shower",
    "zh_hans": "熔岩骤雨",
    "zh_hant": "熔火噴濺"
+  },
+  "TriggeredMoonbeamFromPowerChargePlayer": {
+   "en": "Moonbeams",
+   "zh_hans": "月华碎影"
   },
   "TriggeredMountainsWakePlayer": {
    "en": "Mountain's Wake",
    "zh_hans": "山岳之醒",
    "zh_hant": "山嶺復甦"
   },
+  "TriggeredSandDiskBloodGroundPlayer": {
+   "en": "Blood Pool",
+   "zh_hans": "鲜血地面"
+  },
   "TriggeredSkitteringStoneOnSlamPlayer": {
    "en": "Skittering Stone",
-   "zh_hans": "飛掠之石",
+   "zh_hans": "飞掠石",
    "zh_hant": "飛掠之石"
   },
   "TriggeredThunderousImpactPlayer": {
    "en": "Thunderous Impact",
    "zh_hans": "雷霆冲击",
    "zh_hant": "雷霆衝擊"
+  },
+  "TriggeredToxicPustuleOnPoisonPlayer": {
+   "en": "Toxic Pustules",
+   "zh_hans": "剧毒芽孢"
   },
   "TrinityPlayer": {
    "en": "Trinity",
@@ -13078,6 +13494,14 @@
    "en": "Chaos Bolt",
    "zh_hans": "混沌箭",
    "zh_hant": "混沌弩箭"
+  },
+  "WeaponmasterBloodLossReservationPlayer": {
+   "en": "Blood of the Arena",
+   "zh_hans": "斗场之血"
+  },
+  "WeaponmasterTriggeredBladePillarPlayer": {
+   "en": "Blades of the Blackguard",
+   "zh_hans": "乌旗守卫之刃"
   },
   "WeaverTrapThrowPlayer": {
    "en": "Weaver's Trap",

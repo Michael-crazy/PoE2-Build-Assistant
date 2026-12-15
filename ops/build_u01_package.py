@@ -378,7 +378,8 @@ def build(pob, assistant, ee2_commit, out, cache, pobg, pob_commit=None, make_zi
     (backend / "scripts").mkdir(parents=True)
     for name in backend_scripts() + BACKEND_FILES:
         shutil.copy2(ROOT / "scripts" / name, backend / "scripts" / name)
-    shutil.copytree(ROOT / "data/terms/poe2db-1.0", backend / "data/terms/poe2db-1.0")
+    shutil.copytree(ROOT / "data/terms/poe2db-1.0", backend / "data/terms/poe2db-1.0",
+                    ignore=shutil.ignore_patterns("pages"))  # pages/: build input of pob-localization only
     shutil.copytree(ROOT / "data/terms/previous-names", backend / "data/terms/previous-names")  # pre-1.0 gem names
     (backend / "data/terms/pob-localization").mkdir(parents=True, exist_ok=True)
     shutil.copy2(ROOT / "data/terms/pob-localization/passives.json", backend / "data/terms/pob-localization/passives.json")  # U07 anoints
