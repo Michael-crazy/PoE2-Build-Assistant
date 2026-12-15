@@ -7,8 +7,10 @@
   python3 -B ops/upstream_watch.py notify-test [--config F]  print (dry-run) or send a test notification
 
 `check` decides what to do:
-  - a PoB or EE2 upstream tag `v0.x.y` (PoB's PoE1 `v2.x` tags are ignored) whose commit has the current
-    base as an ancestor and is not the base itself; the highest version wins;
+  - a PoB or EE2 upstream tag `vX.Y.Z[.W]` of an allowed major version (TAG_MAJORS: PoB `v0.x` only,
+    since PathOfBuilding-PoE2 also carries PoE1's `v1.x`/`v2.x` tags; EE2 any, it went `v0.x` -> `v1.x` on
+    2026-12-13) whose commit has the current base as an ancestor and is not the base itself; the highest
+    version wins;
   - R03 season: a new Tencent trade league id (one request a day) starts a season; the PoE2DB cache is
     refetched completely then, and again every `season_every` days during `season_days` days;
   - otherwise nothing (exit 0).
@@ -52,7 +54,10 @@ CONFIG = HOME / ".config/poe2-assistant/upstream-watch.json"
 IDENTITY = {"GIT_AUTHOR_NAME": "Claude", "GIT_AUTHOR_EMAIL": "noreply@anthropic.com",
             "GIT_COMMITTER_NAME": "Claude", "GIT_COMMITTER_EMAIL": "noreply@anthropic.com"}
 TRAILER = "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
-TAG = re.compile(r"^v0\.(\d+)\.(\d+)(?:\.(\d+))?$")
+TAG = re.compile(r"^v(\d+)\.(\d+)\.(\d+)(?:\.(\d+))?$")
+# Upstream release majors followed, per pin (None: any). A pin field `tag_majors` (e.g. through
+# `overrides`) replaces the default. The ancestor check in select_tag still guards every pick.
+TAG_MAJORS = {"pob": (0,), "ee2": None}
 PINS = {"pob": "pob-branch.json", "ee2": "ee2.json"}
 INDEXES = (("skills", "pob-skills.en.json"), ("nodes", "pob-nodes.en.json"), ("classes", "pob-classes.en.json"),
            ("gems", "pob-gems.json"))
@@ -141,13 +146,17 @@ def write_json(path, value):
 
 
 # -- tags -----------------------------------------------------------------------------------------
-def version(tag):
+def version(tag, majors=(0,)):
+    """(major, minor, patch, build) of a release tag of an allowed major (None: any major), else None."""
     match = TAG.match(tag)
-    return tuple(int(x or 0) for x in match.groups()) if match else None
+    if not match:
+        return None
+    number = tuple(int(x or 0) for x in match.groups())
+    return number if majors is None or number[0] in majors else None
 
 
-def parse_ls_remote(text):
-    """`git ls-remote --tags` output -> {tag: commit} (peeled ^{} wins), v0.x.y tags only."""
+def parse_ls_remote(text, majors=(0,)):
+    """`git ls-remote --tags` output -> {tag: commit} (peeled ^{} wins), release tags of `majors` only."""
     tags = {}
     for line in text.splitlines():
         sha, _, ref = line.partition("\t")
@@ -156,20 +165,20 @@ def parse_ls_remote(text):
         name = ref[len("refs/tags/"):]
         peeled = name.endswith("^{}")
         name = name[:-3] if peeled else name
-        if version(name) is None:
+        if version(name, majors) is None:
             continue
         if peeled or name not in tags:
             tags[name] = sha
     return tags
 
 
-def select_tag(tags, base, is_descendant):
-    """Highest v0.x.y tag whose commit is newer than base (base is an ancestor, commit != base)."""
+def select_tag(tags, base, is_descendant, majors=(0,)):
+    """Highest release tag of `majors` whose commit is newer than base (base is an ancestor, commit != base)."""
     best = None
     for name, sha in tags.items():
-        if version(name) is None or sha == base or not is_descendant(sha):
+        if version(name, majors) is None or sha == base or not is_descendant(sha):
             continue
-        if best is None or version(name) > version(best[0]):
+        if best is None or version(name, majors) > version(best[0], majors):
             best = (name, sha)
     return {"tag": best[0], "sha": best[1]} if best else None
 
@@ -351,10 +360,12 @@ class Watcher:
 
     # decision ----------------------------------------------------------------
     def find_tag(self, key, pin, log=None):
-        """Newest upstream release tag for pin; fetches the v0 tags into the home repo."""
+        """Newest upstream release tag for pin; fetches the followed tags into the home repo."""
         home = expand(pin["home"])
+        majors = pin.get("tag_majors", TAG_MAJORS.get(key, (0,)))
+        majors = None if majors is None else tuple(majors)
         listing = self.git(home, "ls-remote", "--tags", pin["upstream"], log=log).stdout
-        tags = parse_ls_remote(listing)
+        tags = parse_ls_remote(listing, majors)
         if not tags:
             return None
         self.git(home, "fetch", "-q", "--no-tags", pin["upstream"],
@@ -362,7 +373,7 @@ class Watcher:
 
         def newer(sha):
             return self.git(home, "merge-base", "--is-ancestor", pin["base"], sha, check=False).returncode == 0
-        return select_tag(tags, pin["base"], newer)
+        return select_tag(tags, pin["base"], newer, majors)
 
     def trade_leagues(self, folder=None):
         if folder is None and self.config["trade_fetch"]:

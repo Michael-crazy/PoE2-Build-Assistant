@@ -39,6 +39,84 @@ class TagTests(unittest.TestCase):
         self.assertIsNone(uw.select_tag(tags, BASE, lambda sha: sha != "2" * 40))  # v0.23.1 is an ancestor of base
         self.assertIsNone(uw.select_tag({"v2.61.0": "9" * 40}, BASE, lambda sha: True))
 
+    # Shapes of the real upstream tag lists (2026-12-15): EE2 went v0.16.5 -> v1.0.101 (annotated) and has
+    # a few malformed tags; PathOfBuilding-PoE2 also carries PoE1's v1.4.170.x and v2.49.x tags.
+    EE2_LISTING = "\n".join([
+        f"{'a' * 40}\trefs/tags/v0.16.5",
+        f"{'b' * 39}1\trefs/tags/v1.0.101",
+        f"{'c' * 40}\trefs/tags/v1.0.101^{{}}",
+        f"{'d' * 40}\trefs/tags/0.11.4-testInstallerFix.0",
+        f"{'e' * 40}\trefs/tags/v0.9.0-dev",
+        f"{'f' * 40}\trefs/tags/test",
+    ])
+    POB_LISTING = "\n".join([
+        f"{'1' * 40}\trefs/tags/v2.49.3",
+        f"{'2' * 40}\trefs/tags/v1.4.170.28",
+        f"{'3' * 40}\trefs/tags/v0.25.0",
+        f"{'4' * 40}\trefs/tags/v0.26.0",
+    ])
+
+    def test_ee2_v1_tags_are_followed(self):
+        majors = uw.TAG_MAJORS["ee2"]
+        tags = uw.parse_ls_remote(self.EE2_LISTING, majors)
+        self.assertEqual(tags, {"v0.16.5": "a" * 40, "v1.0.101": "c" * 40})
+        self.assertEqual(uw.select_tag(tags, BASE, lambda sha: True, majors), {"tag": "v1.0.101", "sha": "c" * 40})
+        # v1.0.101 is the base itself: nothing new
+        self.assertIsNone(uw.select_tag({"v1.0.101": BASE}, BASE, lambda sha: True, majors))
+        self.assertEqual(uw.version("v1.0.101", None), (1, 0, 101, 0))
+        self.assertGreater(uw.version("v1.0.101", None), uw.version("v0.16.5", None))
+
+    def test_pob_poe1_tags_never_win(self):
+        majors = uw.TAG_MAJORS["pob"]
+        tags = uw.parse_ls_remote(self.POB_LISTING, majors)
+        self.assertEqual(set(tags), {"v0.25.0", "v0.26.0"})
+        # even if the PoE1 tags were on top of our base, they are not candidates
+        everything = dict(uw.parse_ls_remote(self.POB_LISTING, None))
+        self.assertEqual(set(everything), {"v2.49.3", "v1.4.170.28", "v0.25.0", "v0.26.0"})
+        self.assertEqual(uw.select_tag(everything, BASE, lambda sha: True, majors)["tag"], "v0.26.0")
+        self.assertIsNone(uw.version("v2.49.3", majors))
+
+
+class FindTagTests(unittest.TestCase):
+    """find_tag per pin: which tags are listed, fetched and picked."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.w = uw.Watcher({**uw.load_config("/nonexistent.json"), "state": self.tmp.name}, log=lambda m: None)
+        self.fetched = []
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def fake_git(self, listing):
+        def git(repo, *args, log=None, check=True):
+            if args[0] == "ls-remote":
+                return mock.Mock(returncode=0, stdout=listing)
+            if args[0] == "fetch":
+                self.fetched += [a.split(":")[0][len("+refs/tags/"):] for a in args if a.startswith("+refs/tags/")]
+                return mock.Mock(returncode=0, stdout="")
+            if args[0] == "merge-base":  # every listed commit is on top of the base
+                return mock.Mock(returncode=0, stdout="")
+            raise AssertionError(args)
+        return git
+
+    def pin(self, **extra):
+        return {"home": self.tmp.name, "upstream": "https://example.invalid/up.git", "base": BASE, **extra}
+
+    def test_ee2_finds_v1(self):
+        self.w.git = self.fake_git(TagTests.EE2_LISTING)
+        self.assertEqual(self.w.find_tag("ee2", self.pin()), {"tag": "v1.0.101", "sha": "c" * 40})
+        self.assertEqual(sorted(self.fetched), ["v0.16.5", "v1.0.101"])
+
+    def test_pob_ignores_poe1_tags(self):
+        self.w.git = self.fake_git(TagTests.POB_LISTING)
+        self.assertEqual(self.w.find_tag("pob", self.pin()), {"tag": "v0.26.0", "sha": "4" * 40})
+        self.assertEqual(sorted(self.fetched), ["v0.25.0", "v0.26.0"])  # PoE1 tags are not even fetched
+
+    def test_pin_field_overrides_majors(self):
+        self.w.git = self.fake_git(TagTests.EE2_LISTING)
+        self.assertEqual(self.w.find_tag("ee2", self.pin(tag_majors=[0]))["tag"], "v0.16.5")
+
 
 class NotifyTests(unittest.TestCase):
     def test_dry_run_prints_command_and_sends_nothing(self):
