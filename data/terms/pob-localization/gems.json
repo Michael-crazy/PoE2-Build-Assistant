@@ -1171,6 +1171,13 @@
    "zh_hans": "吞灵 II",
    "zh_hant": "食人 II"
   },
+  "Metadata/Items/Gems/SkillGemCastCurseOnBlock": {
+   "en": "Curse on Block",
+   "grantedEffectId": "MetaCastCurseOnBlockPlayer",
+   "source": "i18n-zh_TW",
+   "zh_hans": "格擋時詛咒",
+   "zh_hant": "格擋時詛咒"
+  },
   "Metadata/Items/Gems/SkillGemCastFireSpellOnHit": {
    "en": "Fire Spell on Hit",
    "grantedEffectId": "MetaCastFireSpellOnHitPlayer",
@@ -1212,6 +1219,20 @@
    "grantedEffectId": "MetaCastOnElementalAilmentPlayer",
    "zh_hans": "元素异常状态时施放",
    "zh_hant": "元素異常狀態時施放"
+  },
+  "Metadata/Items/Gems/SkillGemCastOnMeleeKill": {
+   "en": "Cast on Melee Kill",
+   "grantedEffectId": "MetaCastOnMeleeKillPlayer",
+   "source": "i18n-zh_TW",
+   "zh_hans": "近戰擊殺時施放",
+   "zh_hant": "近戰擊殺時施放"
+  },
+  "Metadata/Items/Gems/SkillGemCastOnMeleeStun": {
+   "en": "Cast on Melee Stun",
+   "grantedEffectId": "MetaCastOnMeleeStunPlayer",
+   "source": "i18n-zh_TW",
+   "zh_hans": "近戰擊暈時施放",
+   "zh_hant": "近戰擊暈時施放"
   },
   "Metadata/Items/Gems/SkillGemCastOnMinionDeath": {
    "en": "Cast on Minion Death",
@@ -1626,6 +1647,12 @@
    "zh_hans": "灵柩留存",
    "zh_hant": "屍體保存"
   },
+  "Metadata/Items/Gems/SkillGemCorpsewadeCorpseCloud": {
+   "en": "Decompose",
+   "grantedEffectId": "CorpsewadeCorpseCloudPlayer",
+   "source": "tencent-trade",
+   "zh_hans": "降解"
+  },
   "Metadata/Items/Gems/SkillGemCorrosion": {
    "en": "Corrosion",
    "grantedEffectId": "SupportCorrosionPlayer",
@@ -1997,6 +2024,13 @@
    "grantedEffectId": "DetonateLivingPlayer",
    "zh_hans": "活体引爆",
    "zh_hant": "活體引爆"
+  },
+  "Metadata/Items/Gems/SkillGemDetonateMinion": {
+   "en": "Detonate Minion",
+   "grantedEffectId": "DestructiveLinkSkeletonBombadierMinion",
+   "source": "i18n-zh_TW",
+   "zh_hans": "引爆召喚物",
+   "zh_hant": "引爆召喚物"
   },
   "Metadata/Items/Gems/SkillGemDetonatingArrow": {
    "en": "Detonating Arrow",
@@ -3312,6 +3346,18 @@
    "zh_hans": "高速弹药",
    "zh_hant": "高速彈藥"
   },
+  "Metadata/Items/Gems/SkillGemHisFoulEmergence": {
+   "en": "His Foul Emergence",
+   "grantedEffectId": "HisFoulEmergencePlayer",
+   "source": "tencent-trade",
+   "zh_hans": "邪恶涌现"
+  },
+  "Metadata/Items/Gems/SkillGemHisWinnowingFlame": {
+   "en": "His Winnowing Flame",
+   "grantedEffectId": "HisWinnowingFlamePlayer",
+   "source": "tencent-trade",
+   "zh_hans": "涤荡烈焰"
+  },
   "Metadata/Items/Gems/SkillGemHitAndRunSupport": {
    "en": "Hit and Run",
    "grantedEffectId": "SupportHitAndRunPlayer",
@@ -3395,6 +3441,13 @@
    "grantedEffectId": "SupportIceBitePlayerTwo",
    "zh_hans": "霜咬 II",
    "zh_hant": "霜咬 II"
+  },
+  "Metadata/Items/Gems/SkillGemIceFragments": {
+   "en": "Ice Fragments",
+   "grantedEffectId": "IceFragmentsPlayer",
+   "source": "i18n-zh_TW",
+   "zh_hans": "寒冰碎片",
+   "zh_hant": "寒冰碎片"
   },
   "Metadata/Items/Gems/SkillGemIceNova": {
    "en": "Ice Nova",
@@ -4464,6 +4517,24 @@
    "zh_hans": "碎裂招架",
    "zh_hant": "碎裂招架"
   },
+  "Metadata/Items/Gems/SkillGemParryDagger": {
+   "en": "Parry",
+   "grantedEffectId": "ParryDaggerPlayer",
+   "source": "tencent-trade",
+   "zh_hans": "招架"
+  },
+  "Metadata/Items/Gems/SkillGemParrySword": {
+   "en": "Parry",
+   "grantedEffectId": "ParrySwordPlayer",
+   "source": "tencent-trade",
+   "zh_hans": "招架"
+  },
+  "Metadata/Items/Gems/SkillGemParrySwordTwoHand": {
+   "en": "Parry",
+   "grantedEffectId": "ParrySwordTwoHandPlayer",
+   "source": "tencent-trade",
+   "zh_hans": "招架"
+  },
   "Metadata/Items/Gems/SkillGemPayloadSupport": {
    "en": "Payload",
    "grantedEffectId": "SupportPayloadPlayer",
@@ -4638,6 +4709,13 @@
    "zh_hans": "剑挥砍",
    "zh_hant": "劍刃斬"
   },
+  "Metadata/Items/Gems/SkillGemPlayerDefault2HMace": {
+   "en": "Mace Strike",
+   "grantedEffectId": "Melee2HMacePlayer",
+   "source": "i18n-zh_TW",
+   "zh_hans": "錘之打擊",
+   "zh_hant": "錘之打擊"
+  },
   "Metadata/Items/Gems/SkillGemPlayerDefaultBow": {
    "en": "Bow Shot",
    "grantedEffectId": "MeleeBowPlayer",
@@ -4656,6 +4734,20 @@
    "zh_hans": "匕首突刺",
    "zh_hant": "匕首刺擊"
   },
+  "Metadata/Items/Gems/SkillGemPlayerDefaultGrenadeLauncher": {
+   "en": "Grenade",
+   "grantedEffectId": "MeleeGrenadeLauncherPlayer",
+   "source": "i18n-zh_TW",
+   "zh_hans": "爆彈投擲",
+   "zh_hant": "爆彈投擲"
+  },
+  "Metadata/Items/Gems/SkillGemPlayerDefaultMaceMace": {
+   "en": "Mace Strike",
+   "grantedEffectId": "MeleeMaceMacePlayer",
+   "source": "i18n-zh_TW",
+   "zh_hans": "錘之打擊",
+   "zh_hant": "錘之打擊"
+  },
   "Metadata/Items/Gems/SkillGemPlayerDefaultQuarterstaff": {
    "en": "Quarterstaff Strike",
    "grantedEffectId": "MeleeQuarterstaffPlayer",
@@ -4666,6 +4758,13 @@
    "en": "Spear Stab",
    "grantedEffectId": "MeleeSpearPlayer",
    "zh_hans": "战矛突刺",
+   "zh_hant": "長矛刺擊"
+  },
+  "Metadata/Items/Gems/SkillGemPlayerDefaultSpearOffHand": {
+   "en": "Spear Stab",
+   "grantedEffectId": "MeleeSpearOffHandPlayer",
+   "source": "i18n-zh_TW",
+   "zh_hans": "長矛刺擊",
    "zh_hant": "長矛刺擊"
   },
   "Metadata/Items/Gems/SkillGemPlayerDefaultSpearThrow": {
@@ -5417,6 +5516,12 @@
    "grantedEffectId": "SavageFuryPlayer",
    "zh_hans": "凶蛮怒火",
    "zh_hant": "殘猛狂怒"
+  },
+  "Metadata/Items/Gems/SkillGemScatteringCalamity": {
+   "en": "His Scattering Calamity",
+   "grantedEffectId": "ScatteringCalamityPlayer",
+   "source": "tencent-trade",
+   "zh_hans": "撒播血祸"
   },
   "Metadata/Items/Gems/SkillGemScavengedPlating": {
    "en": "Scavenged Plating",
@@ -6426,11 +6531,25 @@
    "zh_hans": "欺诈者碎片",
    "zh_hant": "欺詐者的碎片"
   },
+  "Metadata/Items/Gems/SkillGemTriggeredAbyssalApparition": {
+   "en": "Abyssal Apparition",
+   "grantedEffectId": "TriggeredAbyssalApparitionPlayer",
+   "source": "i18n-zh_TW",
+   "zh_hans": "深淵幻象",
+   "zh_hant": "深淵幻象"
+  },
   "Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal": {
    "en": "Bloodmoon Crystals",
    "grantedEffectId": "TriggeredBloodMoonCrystalPlayer",
    "zh_hans": "血月晶体",
    "zh_hant": "血月結晶"
+  },
+  "Metadata/Items/Gems/SkillGemTriggeredSkitteringStoneOnSlam": {
+   "en": "Skittering Stone",
+   "grantedEffectId": "TriggeredSkitteringStoneOnSlamPlayer",
+   "source": "i18n-zh_TW",
+   "zh_hans": "飛掠之石",
+   "zh_hant": "飛掠之石"
   },
   "Metadata/Items/Gems/SkillGemTrinity": {
    "en": "Trinity",
@@ -6515,6 +6634,30 @@
    "grantedEffectId": "UniqueAtziriHeraldPlayer",
    "zh_hans": "皇后之捷",
    "zh_hant": "女皇之捷"
+  },
+  "Metadata/Items/Gems/SkillGemUniqueBreachLightningBolt": {
+   "en": "Lightning Bolt",
+   "grantedEffectId": "UniqueBreachLightningBoltPlayer",
+   "source": "tencent-trade",
+   "zh_hans": "雷光霹雳"
+  },
+  "Metadata/Items/Gems/SkillGemUniqueDuskVigilTriggeredBlazingCluster": {
+   "en": "Ember Fusillade",
+   "grantedEffectId": "UniqueDuskVigilTriggeredBlazingClusterPlayer",
+   "source": "tencent-trade",
+   "zh_hans": "灰烬连射"
+  },
+  "Metadata/Items/Gems/SkillGemUniqueEarthboundTriggeredSpark": {
+   "en": "Spark",
+   "grantedEffectId": "UniqueEarthboundTriggeredSparkPlayer",
+   "source": "tencent-trade",
+   "zh_hans": "电球"
+  },
+  "Metadata/Items/Gems/SkillGemUnleash": {
+   "en": "Unleash",
+   "grantedEffectId": "UnleashPlayer",
+   "source": "tencent-trade",
+   "zh_hans": "释出"
   },
   "Metadata/Items/Gems/SkillGemUnleashSupport": {
    "en": "Unleash",
@@ -6629,6 +6772,12 @@
    "grantedEffectId": "VerisiumManifestationPlayer",
    "zh_hans": "维金化形",
    "zh_hant": "維里西姆顯化"
+  },
+  "Metadata/Items/Gems/SkillGemVileDisruption": {
+   "en": "His Vile Intrusion",
+   "grantedEffectId": "VileDisruptionPlayer",
+   "source": "tencent-trade",
+   "zh_hans": "恶念侵染"
   },
   "Metadata/Items/Gems/SkillGemVilentasPropulsionSupport": {
    "en": "Vilenta's Propulsion",
@@ -7512,6 +7661,10 @@
    "zh_hans": "降解",
    "zh_hant": "分解"
   },
+  "CorpsewadeCorpseCloudPlayer": {
+   "en": "Decompose",
+   "zh_hans": "降解"
+  },
   "CracklingPalmPlayer": {
    "en": "Crackling Palm",
    "zh_hans": "霹雳掌",
@@ -7581,6 +7734,11 @@
    "en": "Despair",
    "zh_hans": "绝望",
    "zh_hant": "絕望"
+  },
+  "DestructiveLinkSkeletonBombadierMinion": {
+   "en": "Detonate Minion",
+   "zh_hans": "引爆召喚物",
+   "zh_hant": "引爆召喚物"
   },
   "DetonateDeadPlayer": {
    "en": "Detonate Dead",
@@ -8152,6 +8310,14 @@
    "zh_hans": "高速弹药",
    "zh_hant": "高速彈藥"
   },
+  "HisFoulEmergencePlayer": {
+   "en": "His Foul Emergence",
+   "zh_hans": "邪恶涌现"
+  },
+  "HisWinnowingFlamePlayer": {
+   "en": "His Winnowing Flame",
+   "zh_hans": "涤荡烈焰"
+  },
   "HollowFocusPlayer": {
    "en": "Hollow Focus",
    "zh_hans": "虚空钟灵",
@@ -8181,6 +8347,11 @@
    "en": "Cackling Companions",
    "zh_hans": "鬣狗同伴",
    "zh_hant": "奸笑鬣狗群"
+  },
+  "IceFragmentsPlayer": {
+   "en": "Ice Fragments",
+   "zh_hans": "寒冰碎片",
+   "zh_hant": "寒冰碎片"
   },
   "IceNovaPlayer": {
    "en": "Ice Nova",
@@ -8412,6 +8583,11 @@
    "zh_hans": "剑挥砍",
    "zh_hant": "劍刃斬"
   },
+  "Melee2HMacePlayer": {
+   "en": "Mace Strike",
+   "zh_hans": "錘之打擊",
+   "zh_hant": "錘之打擊"
+  },
   "MeleeBowPlayer": {
    "en": "Bow Shot",
    "zh_hans": "弓射击",
@@ -8427,10 +8603,25 @@
    "zh_hans": "匕首突刺",
    "zh_hant": "匕首刺擊"
   },
+  "MeleeGrenadeLauncherPlayer": {
+   "en": "Grenade",
+   "zh_hans": "爆彈投擲",
+   "zh_hant": "爆彈投擲"
+  },
+  "MeleeMaceMacePlayer": {
+   "en": "Mace Strike",
+   "zh_hans": "錘之打擊",
+   "zh_hant": "錘之打擊"
+  },
   "MeleeQuarterstaffPlayer": {
    "en": "Quarterstaff Strike",
    "zh_hans": "节杖打击",
    "zh_hant": "細杖打擊"
+  },
+  "MeleeSpearOffHandPlayer": {
+   "en": "Spear Stab",
+   "zh_hans": "長矛刺擊",
+   "zh_hant": "長矛刺擊"
   },
   "MeleeSpearPlayer": {
    "en": "Spear Stab",
@@ -8446,6 +8637,11 @@
    "en": "Barrier Invocation",
    "zh_hans": "屏障咒言",
    "zh_hant": "屏障祈願"
+  },
+  "MetaCastCurseOnBlockPlayer": {
+   "en": "Curse on Block",
+   "zh_hans": "格擋時詛咒",
+   "zh_hant": "格擋時詛咒"
   },
   "MetaCastFireSpellOnHitPlayer": {
    "en": "Fire Spell on Hit",
@@ -8481,6 +8677,16 @@
    "en": "Cast on Elemental Ailment",
    "zh_hans": "元素异常状态时施放",
    "zh_hant": "元素異常狀態時施放"
+  },
+  "MetaCastOnMeleeKillPlayer": {
+   "en": "Cast on Melee Kill",
+   "zh_hans": "近戰擊殺時施放",
+   "zh_hant": "近戰擊殺時施放"
+  },
+  "MetaCastOnMeleeStunPlayer": {
+   "en": "Cast on Melee Stun",
+   "zh_hans": "近戰擊暈時施放",
+   "zh_hant": "近戰擊暈時施放"
   },
   "MetaCastOnMinionDeathPlayer": {
    "en": "Cast on Minion Death",
@@ -8622,10 +8828,22 @@
    "zh_hans": "苦痛奉献",
    "zh_hant": "劇痛獻祭"
   },
+  "ParryDaggerPlayer": {
+   "en": "Parry",
+   "zh_hans": "招架"
+  },
   "ParryPlayer": {
    "en": "Parry",
    "zh_hans": "招架",
    "zh_hant": "招架"
+  },
+  "ParrySwordPlayer": {
+   "en": "Parry",
+   "zh_hans": "招架"
+  },
+  "ParrySwordTwoHandPlayer": {
+   "en": "Parry",
+   "zh_hans": "招架"
   },
   "PerfectSquallPlayer": {
    "en": "Perfect Squall",
@@ -8906,6 +9124,10 @@
    "en": "Scapegoat",
    "zh_hans": "替罪羔羊",
    "zh_hant": "替死鬼"
+  },
+  "ScatteringCalamityPlayer": {
+   "en": "His Scattering Calamity",
+   "zh_hans": "撒播血祸"
   },
   "ScavengedPlatingPlayer": {
    "en": "Scavenged Plating",
@@ -12667,6 +12889,11 @@
    "zh_hans": "能量连接",
    "zh_hant": "導雷"
   },
+  "TriggeredAbyssalApparitionPlayer": {
+   "en": "Abyssal Apparition",
+   "zh_hans": "深淵幻象",
+   "zh_hant": "深淵幻象"
+  },
   "TriggeredBloodMoonCrystalPlayer": {
    "en": "Bloodmoon Crystals",
    "zh_hans": "血月晶体",
@@ -12681,6 +12908,11 @@
    "en": "Mountain's Wake",
    "zh_hans": "山岳之醒",
    "zh_hant": "山嶺復甦"
+  },
+  "TriggeredSkitteringStoneOnSlamPlayer": {
+   "en": "Skittering Stone",
+   "zh_hans": "飛掠之石",
+   "zh_hant": "飛掠之石"
   },
   "TriggeredThunderousImpactPlayer": {
    "en": "Thunderous Impact",
@@ -12717,6 +12949,22 @@
    "zh_hans": "皇后之捷",
    "zh_hant": "女皇之捷"
   },
+  "UniqueBreachLightningBoltPlayer": {
+   "en": "Lightning Bolt",
+   "zh_hans": "雷光霹雳"
+  },
+  "UniqueDuskVigilTriggeredBlazingClusterPlayer": {
+   "en": "Ember Fusillade",
+   "zh_hans": "灰烬连射"
+  },
+  "UniqueEarthboundTriggeredSparkPlayer": {
+   "en": "Spark",
+   "zh_hans": "电球"
+  },
+  "UnleashPlayer": {
+   "en": "Unleash",
+   "zh_hans": "释出"
+  },
   "ValakosChargePlayer": {
    "en": "Valako's Charge",
    "zh_hans": "瓦拉克怒冲",
@@ -12736,6 +12984,10 @@
    "en": "Impending Doom",
    "zh_hans": "末日将至",
    "zh_hant": "末日厄運"
+  },
+  "VileDisruptionPlayer": {
+   "en": "His Vile Intrusion",
+   "zh_hans": "恶念侵染"
   },
   "VineArrowPlayer": {
    "en": "Vine Arrow",

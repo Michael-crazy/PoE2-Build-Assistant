@@ -13,6 +13,9 @@
     }
    ]
   },
+  "fallback": {
+   "i18n-zh_TW": 16
+  },
   "matched": 1824,
   "missing": 17,
   "missing_names": [
@@ -36,12 +39,20 @@
   ],
   "pob_total": 1842,
   "poe2db_only": 376,
-  "zh_hans_from_zh_hant": 0
+  "zh_hans_from_zh_hant": 16
+ },
+ "fallback": {
+  "node_names": 2131,
+  "zh_hans_from_zh_hant": 2131
  },
  "format": "poe2-pob-localization/1",
  "gems": {
   "ambiguous": 0,
   "ambiguous_ids": {},
+  "fallback": {
+   "i18n-zh_TW": 11,
+   "tencent-trade": 12
+  },
   "matched": 1176,
   "missing": 67,
   "missing_ascendancy_or_default": 11,
@@ -223,7 +234,7 @@
   ],
   "skills_ambiguous": 0,
   "skills_by_granted_effect": 1176,
-  "zh_hans_from_zh_hant": 14
+  "zh_hans_from_zh_hant": 36
  },
  "languages": [
   "zh_hans",
@@ -870,13 +881,22 @@
   },
   "line_index": {
    "ambiguous": 4,
-   "keys": 495
+   "keys": 495,
+   "tencent_trade": {
+    "from_tencent_trade": 882,
+    "pob_keys_without_poe2db": 3036,
+    "skill_levels_from_gem_names": 939,
+    "trade_ambiguous": 7,
+    "trade_only_keys": 2295,
+    "trade_templates": 3648
+   },
+   "zh_tw_fallback": 2126
   },
   "matched": 2370,
   "missing": 7729,
   "pob_total": 10172,
   "poe2db_only": 36,
-  "zh_hans_from_zh_hant": 0
+  "zh_hans_from_zh_hant": 2126
  },
  "passives": {
   "ambiguous": 0,
@@ -1555,6 +1575,9 @@
     }
    ]
   },
+  "fallback": {
+   "i18n-zh_TW": 2
+  },
   "matched": 419,
   "missing": 13,
   "missing_names": [
@@ -1574,6 +1597,6 @@
   ],
   "pob_total": 433,
   "poe2db_only": 73,
-  "zh_hans_from_zh_hant": 0
+  "zh_hans_from_zh_hant": 2
  }
 }

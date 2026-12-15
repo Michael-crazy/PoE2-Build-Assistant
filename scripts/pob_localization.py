@@ -248,6 +248,167 @@ def build_line_index(mods):
     return _resolve(found)
 
 
+# --- Tencent trade site (Simplified fallback) ---------------------------------
+
+TRADE_SOURCE = "tencent-trade"
+_TRADE_NUMBER = re.compile(r"(?<![\d.])\d+(?:\.\d+)?(?![\d.])")
+_TRADE_RANGE_EN = re.compile(r"#\s+to\s+#")
+_TRADE_RANGE_ZH = re.compile(r"#\s*(?:至|到|-|~)\s*#")
+_UNIQUE_TAG = re.compile(r"^(?:\{[^}]*\})+")
+_UNIQUE_HEADER = re.compile(r"^(?:Variant|Implicits|League|Source|Requires|LevelReq|Limited to|Radius|Has Alt Variant"
+                            r"|Selected Variant|Item Level|Quality|Sockets|Rune|Upgrade|Corrupted|Mirrored)\b")
+
+
+def load_pob_unique_lines(pob_root):
+    """English mod lines of PoB's unique database (src/Data/Uniques/*.lua): name, base and header
+    lines dropped, {variant:..}{tags:..} prefixes removed."""
+    lines = set()
+    for path in sorted((Path(pob_root) / "src" / "Data" / "Uniques").glob("*.lua")):
+        for block in re.findall(r"\[\[\n(.*?)\]\]", path.read_text(encoding="utf-8"), re.S):
+            for line in block.strip().splitlines()[2:]:
+                line = _UNIQUE_TAG.sub("", line.strip())
+                if line and not _UNIQUE_HEADER.match(line):
+                    lines.add(line)
+    return lines
+
+
+def trade_template(en, zh):
+    """One Tencent trade stat (English and Simplified text with '#') -> (number_key, entry) or None.
+
+    Numbers the trade text writes out ('in the past 8 seconds', '2m') are values in PoB's lines, so
+    they become '#' in the Simplified text too, in the order of the English values ('order' when the
+    Chinese puts them elsewhere). A '+' the English writes before a value is kept. Texts with more
+    than one '#' are used only as 'X to Y' ranges, where the order is known."""
+    zh = re.sub(r"\s*\n\s*", "", zh).strip()
+    if not zh or not _CJK.search(zh):
+        return None
+    holes = en.count("#")
+    if zh.count("#") != holes or (holes > 1 and not (holes == 2 and _TRADE_RANGE_EN.search(en)
+                                                     and _TRADE_RANGE_ZH.search(zh))):
+        return None
+    # English value slots in order: ('hole', i) for '#', ('lit', text) for a written number.
+    slots, hole = [], 0
+    for m in re.finditer(r"#|" + _TRADE_NUMBER.pattern, en):
+        if m.group() == "#":
+            slots.append(("hole", hole))
+            hole += 1
+        else:
+            slots.append(("lit", m.group()))
+    literals = [s[1] for s in slots if s[0] == "lit"]
+    zh_numbers = _TRADE_NUMBER.findall(zh)
+    if sorted(zh_numbers) != sorted(literals):
+        return None
+    if len(set(literals)) != len(literals):  # the same number twice: no way to tell them apart
+        return None
+    # Chinese '#' slots in order, each pointing at its English value index.
+    order, hole = [], 0
+    for m in re.finditer(r"#|" + _TRADE_NUMBER.pattern, zh):
+        if m.group() == "#":
+            order.append(slots.index(("hole", hole)))
+            hole += 1
+        else:
+            order.append(slots.index(("lit", m.group())))
+    template = _TRADE_NUMBER.sub("#", zh)
+    # '+#' in the English: keep the plus in front of that value in the Chinese.
+    plus = {i for i, m in enumerate(re.finditer(r"[+]?(?:#|" + _TRADE_NUMBER.pattern + ")", en))
+            if m.group().startswith("+")}
+    parts = template.split("#")
+    text = parts[0]
+    for j, rest in enumerate(parts[1:]):
+        if order[j] in plus and text[-1:] not in ("+", "-"):
+            text += "+"
+        text += "#" + rest
+    entry = {"zh_hans": text}
+    if order != sorted(order):
+        entry["order"] = {"zh_hans": order}  # same shape as the passive tables
+    return number_key(en), entry
+
+
+def load_trade_templates(path):
+    """{number_key: entry} from data/trade/stats.json; keys with different Simplified texts are dropped.
+    A '(Local)' stat also answers for the line without the suffix when nothing else does."""
+    stats = json.loads(Path(path).read_text(encoding="utf-8"))
+    found, local = defaultdict(list), defaultdict(list)
+    for stat in stats.values():
+        en, zh = stat.get("en") or "", stat.get("zh") or ""
+        made = trade_template(en, zh)
+        if made:
+            _collect(found, *made)
+        if en.endswith(" (Local)") and zh.endswith(" (区域)"):
+            made = trade_template(en[: -len(" (Local)")], zh[: -len(" (区域)")])
+            if made:
+                _collect(local, *made)
+    matched, ambiguous = _resolve(found)
+    for key, entry in _resolve(local)[0].items():
+        if key not in matched and key not in ambiguous:
+            matched[key] = entry
+    return matched, ambiguous
+
+
+def build_trade_lines(trade, pob_lines, known):
+    """Trade templates for every line key PoE2DB gave nothing for: PoB builds some lines at load time
+    (Uniques/Special) and shows pasted items, so the table is not limited to the lines in its data
+    files. pob_lines (mod files, unique database) only count the coverage; known: keys the PoE2DB
+    tables already translate."""
+    keys = {number_key(line) for line in pob_lines} - set(known)
+    table = {key: {**entry, "source": TRADE_SOURCE} for key, entry in sorted(trade.items()) if key not in known}
+    return table, {"pob_keys_without_poe2db": len(keys), "from_tencent_trade": len(keys & set(table)),
+                   "trade_only_keys": len(set(table) - keys)}
+
+
+
+SKILL_LEVEL_SOURCE = "tencent-trade+gem-names"
+
+
+def build_skill_level_lines(gems, known):
+    """'+(1-3) to Level of all Ice Nova Skills' for skills the trade site has no stat for: its one
+    wording ('所有{skill}技能等级 +#', 235 of 235 stats) with the skill's PoE2DB Simplified name.
+    Made for every named gem, since PoB builds these lines at load time (Uniques/Special/Generated.lua)."""
+    names = defaultdict(list)
+    for gem in gems.values():
+        if gem.get("en") and _CJK.search(gem.get("zh_hans") or ""):
+            _collect(names, gem["en"].lower(), gem["zh_hans"])
+    names = _resolve(names)[0]
+    table = {}
+    for name, zh in names.items():
+        key = number_key(f"+1 to Level of all {name} Skills")
+        if key not in known:
+            table[key] = {"zh_hans": f"所有{zh}技能等级 +#", "source": SKILL_LEVEL_SOURCE}
+    return table
+
+ZH_TW_SOURCE = "i18n-zh_TW"
+_GRANTS_EN = re.compile(r"^Grants Skill: Level # (.+)$")
+_GRANTS_ZH = re.compile(r"^获得技能: 等级 # (.+)$")
+
+
+def load_trade_skill_names(path):
+    """Simplified skill names from the trade site's 'Grants Skill: Level # X' stats: {English: Chinese}."""
+    found = defaultdict(list)
+    for stat in json.loads(Path(path).read_text(encoding="utf-8")).values():
+        en, zh = _GRANTS_EN.match(stat.get("en") or ""), _GRANTS_ZH.match((stat.get("zh") or "").strip())
+        if en and zh and _CJK.search(zh.group(1)):
+            _collect(found, en.group(1), zh.group(1).strip())
+    return _resolve(found)[0]
+
+
+def add_name_fallbacks(table, names, simplified=None):
+    """Names PoE2DB has none for: Simplified first (the trade site's skill names), else Traditional
+    (i18n zh_TW). names: {English: zh_hant}. table: {key: entry with 'en'} or {English: entry}.
+    Returns {source: count}."""
+    counts = {}
+    for key, entry in table.items():
+        en = entry.get("en", key)
+        if _CJK.search(entry.get("zh_hans") or "") or _CJK.search(entry.get("zh_hant") or ""):
+            continue
+        if simplified and en in simplified:
+            entry.update(zh_hans=simplified[en], source=TRADE_SOURCE)
+        elif en in names:
+            entry.update(zh_hant=names[en], source=ZH_TW_SOURCE)
+        else:
+            continue
+        counts[entry["source"]] = counts.get(entry["source"], 0) + 1
+    return counts
+
 # --- passive tree -------------------------------------------------------------
 
 _CJK = re.compile(r"[\u3400-\u9fff]")
@@ -692,19 +853,67 @@ def build_passives(pob_nodes, pob_ascendancies, db, pob_classes=None):
     return {"nodes": table, "ascendancies": ascendancies, "classes": classes, "node_options": node_options}, report
 
 
-def build(terms_dir, pob_root, pob_commit, tree_dir=None):
+def build(terms_dir, pob_root, pob_commit, tree_dir=None, trade=None, zh_tw=None):
     tables = load_terms(terms_dir)
     mods_table = tables.pop("mods")["mods"]
     gems, gem_report = build_gems(tables, load_pob_gem_keys(pob_root))
     mods, mod_report = build_mods(mods_table, load_pob_mod_lines(pob_root))
     lines, line_conflicts = build_line_index(mods)
     mod_report["line_index"] = {"keys": len(lines), "ambiguous": len(line_conflicts)}
+    # Keys the display layer already translates; a key PoE2DB translates two ways (line_conflicts)
+    # shows English there, so the sources below may fill it.
+    known_keys = set(lines)
+    if trade and Path(trade).is_file():
+        # Lines PoE2DB has no template for (mods it lacks, unique lines): the official Simplified
+        # text of the Tencent trade site, marked source "tencent-trade".
+        templates, trade_conflicts = load_trade_templates(trade)
+        pob_lines = [line for entries in load_pob_mod_lines(pob_root).values() for ls in entries.values()
+                     for line in ls] + sorted(load_pob_unique_lines(pob_root))
+        trade_lines, trade_report = build_trade_lines(templates, pob_lines, known_keys)
+        lines.update(trade_lines)
+        skill_levels = build_skill_level_lines(gems["gems"], known_keys | set(trade_lines))
+        lines.update(skill_levels)
+        trade_report["skill_levels_from_gem_names"] = len(skill_levels)
+        mod_report["line_index"]["tencent_trade"] = {**trade_report, "trade_templates": len(templates),
+                                                     "trade_ambiguous": len(trade_conflicts)}
     bases, base_report = _by_name(tables, "base_types", load_pob_base_names(pob_root))
     uniques, unique_report = build_uniques(tables, load_pob_unique_names(pob_root))
+    fallback = None
+    if zh_tw and Path(zh_tw).is_file():
+        # Last source, for what PoE2DB and the trade site leave out: Traditional (i18n zh_TW), each
+        # entry marked "source": "i18n-zh_TW"; fill_simplified below shows it in the Simplified UI too.
+        candidates = json.loads(Path(zh_tw).read_text(encoding="utf-8"))
+        names = candidates["names"]
+        skill_names = load_trade_skill_names(trade) if trade and Path(trade).is_file() else {}
+        missing_gems = {key: {"en": fields.get("name"), "grantedEffectId": fields.get("grantedEffectId")}
+                        for key, fields in load_pob_gem_keys(pob_root).items()
+                        if key not in gems["gems"] and fields.get("name") and "{" not in fields["name"]}
+        gem_report["fallback"] = add_name_fallbacks(missing_gems, names["gems"], skill_names)
+        added = {k: v for k, v in missing_gems.items() if "source" in v}
+        gems["gems"].update(added)
+        for entry in added.values():
+            if entry["grantedEffectId"] and entry["grantedEffectId"] not in gems["skills"]:
+                gems["skills"][entry["grantedEffectId"]] = {k: entry[k] for k in ("en",) + LANGS if k in entry}
+        missing = {n: {} for n in base_report["missing_names"]}
+        base_report["fallback"] = add_name_fallbacks(missing, names["bases"])
+        bases.update({k: v for k, v in missing.items() if v})
+        missing = {n: {"lines": {}} for n in unique_report["missing_names"]}
+        unique_report["fallback"] = add_name_fallbacks(missing, names["uniques"])
+        uniques.update({k: v for k, v in missing.items() if "source" in v})
+        taken = {key: {**entry, "source": ZH_TW_SOURCE} for key, entry in candidates["lines"].items()
+                 if key not in lines and key not in known_keys}
+        lines.update(taken)
+        mod_report["line_index"]["zh_tw_fallback"] = len(taken)
+        fallback = {"source": candidates["source"],
+                    "node_names": {en: {"zh_hant": zh, "source": ZH_TW_SOURCE}
+                                   for en, zh in sorted(names["node_names"].items())}}
     meta = {"format": FORMAT, "pob_commit": pob_commit, "terms_version": "poe2db-1.0", "languages": list(LANGS)}
     out = {"gems": {**meta, **gems}, "mods": {**meta, "mods": mods, "lines": lines},
            "bases": {**meta, "bases": bases}, "uniques": {**meta, "uniques": uniques}}
     coverage = {**meta, "gems": gem_report, "mods": mod_report, "bases": base_report, "uniques": unique_report}
+    if fallback:
+        out["fallback"] = {**meta, **fallback}
+        coverage["fallback"] = {"node_names": len(fallback["node_names"])}
     if tree_dir:
         version = pob_tree_version(pob_root)
         db = load_poe2db_tree(tree_dir)
@@ -779,6 +988,10 @@ def summary_lines(coverage):
                     f"{r['poe2db_only']:>11}")
     for name, r in coverage["mods"]["by_file"].items():
         rows.append(f"  {name:<17} {r['pob_total']:>6}  {r['matched']:>7}  {r['missing']:>7}  {r['ambiguous']:>9}")
+    trade = coverage["mods"].get("line_index", {}).get("tencent_trade")
+    if trade:
+        rows.append(f"mod lines from the Tencent trade site (Simplified): {trade['from_tencent_trade']} of "
+                    f"{trade['pob_keys_without_poe2db']} PoB line keys PoE2DB has no template for")
     if "passives" in coverage:
         p = coverage["passives"]
         rows.append(f"passives: PoB tree {p['pob_tree_version']} vs {p['poe2db_tree']} "
@@ -809,10 +1022,15 @@ def main(argv=None):
     parser.add_argument("--pob-commit", default=None, help="defaults to sources/pob.json commit")
     parser.add_argument("--out", required=True)
     parser.add_argument("--tree", help="dir with PoE2DB data_us/cn/tw.json passive tree files")
+    parser.add_argument("--trade", default=str(Path(__file__).resolve().parent.parent / "data" / "trade" / "stats.json"),
+                        help="Tencent trade stats (en/zh with '#') for lines PoE2DB has no template for")
+    parser.add_argument("--zh-tw", default=str(Path(__file__).resolve().parent.parent / "data" / "terms" / "zh-tw-fallback"
+                                                / "candidates.json"),
+                        help="Traditional fallback (ops/zh_tw_fallback_prep.py) for names and lines still missing")
     args = parser.parse_args(argv)
     commit = args.pob_commit or json.loads(
         (Path(__file__).resolve().parent.parent / "sources" / "pob.json").read_text(encoding="utf-8"))["commit"]
-    out, coverage = build(args.terms, args.pob, commit, args.tree)
+    out, coverage = build(args.terms, args.pob, commit, args.tree, args.trade, args.zh_tw)
     dest = Path(args.out)
     dest.mkdir(parents=True, exist_ok=True)
     for name, data in {**out, "coverage": coverage}.items():

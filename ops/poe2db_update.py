@@ -12,6 +12,8 @@ Steps (each one a script that can also be run alone):
   terms        scripts/poe2db_terms.py -> data/terms/poe2db-1.0/<class>.json + mods.json
   names        ops/poe2db_item_classes.py, ops/poe2db_keywords.py -> data/terms/poe2db-1.0/names/
   localization scripts/pob_localization.py -> data/terms/pob-localization/ (PoB's display tables)
+               lines PoE2DB lacks come from the Tencent trade site (data/trade/stats.json, Simplified),
+               then Traditional from data/terms/zh-tw-fallback (ops/zh_tw_fallback_prep.py, by hand)
   gem_tooltips scripts/pob_gem_tooltips.py -> data/terms/pob-localization/gem_tooltips.json (needs --luajit)
   pob          with --pob-tree: copy the PoB display tables to <tree>/poe2-assistant/terms (source.json
                hashes rewritten) and regenerate src/Modules/AssistantUiFallback.lua (ops/pob_ui_fallback.py)
@@ -46,7 +48,7 @@ CLASSES = [
 ]
 EXTRA_PAGES = ["Keywords"]
 STEPS = ["fetch", "terms", "names", "localization", "gem_tooltips", "pob", "consistency"]
-POB_TERMS = ("bases.json", "gems.json", "gem_tooltips.json", "mods.json", "passives.json", "uniques.json")
+POB_TERMS = ("bases.json", "fallback.json", "gems.json", "gem_tooltips.json", "mods.json", "passives.json", "uniques.json")
 
 
 def run(*args, env=None):

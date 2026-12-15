@@ -60,6 +60,12 @@ class LuaParityTests(unittest.TestCase):
                        "r[i] = T.fill(c[1], c[2], order) or c[1] end print(json.encode(r))")
         self.assertEqual(got, [loc.localize_line(line, template, order) for line, template, order in CASES])
 
+    def test_fill_takes_the_order_of_its_language(self):
+        # The tables keep one order per language ({"zh_hans": [1, 0]}), as pob_localization writes it.
+        got = self.lua('print(json.encode({ T.fill("2% increased Spell Damage per 10 Strength", '
+                       '"每 # 点力量会使法术伤害提高 #%", { zh_hans = { 1, 0 }, zh_hant = { 1, 0 } }) }))')
+        self.assertEqual(got, ["每 10 点力量会使法术伤害提高 2%"])
+
 
 class SignTests(unittest.TestCase):
     def test_english_sign_wins_over_template_sign(self):
