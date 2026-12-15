@@ -30,6 +30,9 @@
 ## 天赋树（`passives.json`）
 
 - 来源：编年史天赋树页 `https://poe2db.tw/cn/passive-skill-tree/` 由 `passive-skill-tree.<hash>.js` 加载 `/data/passive-skill-tree/4.5/data_{us,cn,tw}.json?8`（整棵树一个文件，含 `nodes`（键为节点 skill ID，含 name、stats、isNotable/isKeystone/isJewelSocket/isMastery/ascendancyName）和 `classes[].ascendancies[]`）。三语共 3 个请求，缓存在 Linux `~/.local/state/poe2-assistant/poe2db-cache/tree/`，URL 记在 `manifest.json`。
+- 1.0 赛季：编年史 `/data/passive-skill-tree/1.0/data_cn.json` 与 `data_us.json` 逐字节相同（没有中文），`data_tw.json` 是繁体。简体改从编年史自己的简中页面取，由 `ops/poe2db_passive_pages.py` 生成 `data/terms/poe2db-1.0/pages/passive_pages.json`（格式 `poe2db-passive-pages/1`，`metadata.sources` 记页面和抓取时间）：`/us|cn/Amulets` 的涂油列表（约 950 个天赋，名称和属性行，按位置和页名配对，`notables[英文名]`）；`/us|cn/Ascendancy_class`（升华天赋，`ascendancies["升华名/英文名"]`）；还缺简体的天赋名逐个抓 `/cn/<英文名>`（页名去撇号、空格换下划线，同名有宝石或物品时带结尾下划线），页面每个节点带 `PassiveSkillsHash`（即节点 skill ID），`nodes[skill ID]`；多行节点再抓 `/us/<页名>` 取英文行，用来按 `number_key` 对回树里的行序。`pob_localization.py --tree-pages` 只把它盖在编年史 cn 树文件仍是英文的节点上，页面英文名必须等于树上英文名；树上一条属性折成多行的、或英文行对不上的，那一行保持英文（再由繁体回填）。上一赛季的简体树（`tree/previous/`，4.5）照旧作为后备。
+- 宝石、底子、传奇：编年史物品类别页没有条目（`coverage.json` 的 `missing_names`）或只有繁体（`zh_hans_english_names`）的，由同一脚本抓该物品自己的 `/cn|us/<英文名>` 页，取页面首个弹窗的名字，英文名和种类（宝石/底子/传奇）都对上才记入 `passive_pages.json` 的 `items`；生成时排在国服市集技能名之后、繁体之前，来源记 `poe2db-page`。
+- 天赋简体覆盖后，传奇和天赋共有、词缀表没有模板的物品行（`mods.lines`，来源 `poe2db-tree` / `poe2db-uniques`）和回退表 `fallback.node_names`（来源 `poe2db-tree`）也优先用这些简体，只在没有简体时才用繁体（`i18n-zh_TW`）。
 - 生成：`pob_localization.py --tree <缓存目录>`；PoB 端读 `GameVersions.lua` 的 latestTreeVersion（0_5）对应的 `TreeData/0_5/tree.lua`（PassiveTree.lua 实际加载的文件），用 `index_pob_classes.table_at` 解析。
 - 键：`nodes[skill ID]`，即存档里的节点号。`kind` 为 ascendancy / keystone / notable / jewel_socket / small / mastery / class_start。
 - 名称：编年史英文名与 PoB 相同才给 `zh_hans`/`zh_hant`；改名的保持英文。

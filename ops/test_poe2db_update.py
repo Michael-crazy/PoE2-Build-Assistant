@@ -38,8 +38,10 @@ class UpdateTests(unittest.TestCase):
             up.main(["--engine", "/e", "--offline", "--out-root", tmp, "--pobg", "/g"])
         scripts = [Path(str(c.args[0])).name for c in run.call_args_list]
         self.assertEqual(scripts, ["poe2db_terms.py", "poe2db_item_classes.py", "poe2db_keywords.py",
-                                   "pob_localization.py", "poe2db_consistency.py"])
+                                   "poe2db_passive_pages.py", "pob_localization.py", "poe2db_consistency.py"])
         self.assertEqual(run.call_args_list[0].kwargs["env"]["POE2DB_OFFLINE"], "1")
+        self.assertNotIn("--fetch", run.call_args_list[3].args)
+        self.assertIn("--tree-pages", run.call_args_list[4].args)
 
     def test_fetch_step_uses_the_shared_fetcher(self):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(up, "run") as run:

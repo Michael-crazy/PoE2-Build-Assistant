@@ -6,7 +6,7 @@
 
 以下文件由 [流放编年史 PoE2DB](https://poe2db.tw/cn/)（poe2db.tw，简中 `/cn/`、繁中 `/tw/`、英文 `/us/` 页面）整理生成：
 
-- `data/terms/poe2db-1.0/`：装备类别、基底、传奇、词缀、宝石、通货、天赋等的简中/繁中/英文对照表（每个文件的 `metadata.sources` 记有来源页面和抓取时间）；
+- `data/terms/poe2db-1.0/`：装备类别、基底、传奇、词缀、宝石、通货、天赋等的简中/繁中/英文对照表（每个文件的 `metadata.sources` 记有来源页面和抓取时间），其中 `pages/passive_pages.json` 是天赋名和天赋词缀的简中页面摘录；
 - `data/terms/pob-localization/`：由上述表与 Path of Building 数据对应生成的 PoB 显示表；
 - `data/terms/pob-ui/` 中取自 PoE2DB 的游戏术语。
 

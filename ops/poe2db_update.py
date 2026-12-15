@@ -11,6 +11,9 @@ Steps (each one a script that can also be run alone):
                --refresh-before ISO refetches the whole cache first (new season, resumable).
   terms        scripts/poe2db_terms.py -> data/terms/poe2db-1.0/<class>.json + mods.json
   names        ops/poe2db_item_classes.py, ops/poe2db_keywords.py -> data/terms/poe2db-1.0/names/
+  passive_pages ops/poe2db_passive_pages.py -> data/terms/poe2db-1.0/pages/passive_pages.json: Simplified passive
+               names and lines from PoE2DB's cn pages (anoint list, ascendancies, one page per passive name
+               still lacking Simplified), because its 1.0 cn tree file is English
   localization scripts/pob_localization.py -> data/terms/pob-localization/ (PoB's display tables)
                lines PoE2DB lacks come from the Tencent trade site (data/trade/stats.json, Simplified),
                then Traditional from data/terms/zh-tw-fallback (ops/zh_tw_fallback_prep.py, by hand)
@@ -47,7 +50,7 @@ CLASSES = [
     "Talismans", "Traps", "Two_Hand_Axes", "Two_Hand_Maces", "Two_Hand_Swords", "Wands",
 ]
 EXTRA_PAGES = ["Keywords"]
-STEPS = ["fetch", "terms", "names", "localization", "gem_tooltips", "pob", "consistency"]
+STEPS = ["fetch", "terms", "names", "passive_pages", "localization", "gem_tooltips", "pob", "consistency"]
 POB_TERMS = ("bases.json", "fallback.json", "gems.json", "gem_tooltips.json", "mods.json", "passives.json", "uniques.json")
 
 
@@ -145,9 +148,17 @@ def main(argv=None):
         run(ROOT / "ops/poe2db_keywords.py", "--cache", cache, "--terms", terms, "--out", names / "keywords.json",
             *keywords, env=env)
         done.append("names")
+    if "passive_pages" in steps:
+        # The 1.0 cn tree file is English: Simplified passive text from PoE2DB's cn pages instead. The names
+        # still lacking it come from the current tables; their node pages are fetched unless --offline.
+        need = ["--need", localization] if (localization / "passives.json").is_file() else []
+        fetch_pages = [] if args.offline else ["--fetch"]
+        run(ROOT / "ops/poe2db_passive_pages.py", "--cache", cache, *need, *fetch_pages,
+            "--out", terms / "pages/passive_pages.json", "--report", evidence / "passive_pages.json", env=env)
+        done.append("passive_pages")
     if "localization" in steps:
         run(ROOT / "scripts/pob_localization.py", "--terms", terms, "--pob", args.engine, "--out", localization,
-            "--tree", args.cache / "tree", env=env)
+            "--tree", args.cache / "tree", "--tree-pages", terms / "pages/passive_pages.json", env=env)
         done.append("localization")
     if "gem_tooltips" in steps and args.luajit:
         run(ROOT / "scripts/pob_gem_tooltips.py", "--cache", cache, "--engine", args.engine, "--luajit", args.luajit,

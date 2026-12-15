@@ -419,5 +419,88 @@ class Tree10Test(unittest.TestCase):
         self.assertEqual(table["lines"][1]["zh_hans"], "#")
 
 
+class TreePagesTest(unittest.TestCase):
+    """PoE2DB's cn pages over the 1.0 cn tree file, which is the us file."""
+
+    def _db(self):
+        us = {"classes": [{"name": "Warrior", "ascendancies": [{"id": "Warrior1", "name": "Titan"}]}],
+              "nodes": {"1": {"name": "Heavy Buffer", "isNotable": True, "stats": ["10% increased Armour", "+5 to Strength"]},
+                        "2": {"name": "Earthbreaker", "ascendancyName": "Warrior1", "isNotable": True,
+                              "stats": ["35% chance to Aftershock"]},
+                        "3": {"name": "Ambush Damage", "stats": ["30% increased Ambush Damage"]},
+                        "4": {"name": "Wrapped", "isNotable": True, "stats": ["Bolts have 30% chance to not\nexpend Ammunition", "+5 to Strength"]},
+                        "5": {"name": "Already", "stats": []}}}
+        cn = json.loads(json.dumps(us))
+        cn["nodes"]["5"]["name"] = "已有"
+        return {"en": us, "zh_hans": cn}
+
+    def test_overlay_by_hash_ascendancy_and_notable(self):
+        db = self._db()
+        pages = {"notables": {"Heavy Buffer": {"en": "Heavy Buffer", "zh_hans": "厚重缓冲", "source": "Amulets",
+                                               "en_lines": ["+5 to Strength", "10% increased Armour"], "lines": ["+5 力量", "护甲提高 10%"]},
+                              "Wrapped": {"en": "Wrapped", "zh_hans": "折行", "source": "Amulets",
+                                          "en_lines": ["Bolts have 30% chance to not expend Ammunition", "+5 to Strength"],
+                                          "lines": ["弩箭 30% 不消耗", "+5 力量"]}},
+                 "ascendancies": {"Titan/Earthbreaker": {"en": "Earthbreaker", "zh_hans": "裂地之灵", "source": "Ascendancy_class",
+                                                          "en_lines": ["35% chance to Aftershock"], "lines": ["35% 几率余震"]}},
+                 "nodes": {"3": {"en": "Ambush Damage", "zh_hans": "伏击伤害", "source": "node-page", "lines": ["伏击伤害提高 30%"]},
+                           "5": {"en": "Already", "zh_hans": "别的", "source": "node-page", "lines": []}}}
+        counts = loc.overlay_tree_pages(db, pages)
+        cn = db["zh_hans"]["nodes"]
+        self.assertEqual(cn["1"], {"name": "厚重缓冲", "isNotable": True, "stats": ["护甲提高 10%", "+5 力量"]})  # tree order
+        self.assertEqual((cn["2"]["name"], cn["2"]["stats"]), ("裂地之灵", ["35% 几率余震"]))
+        self.assertEqual(cn["3"]["stats"], ["伏击伤害提高 30%"])  # one line without English lines
+        self.assertEqual(cn["4"]["stats"], ["Bolts have 30% chance to not\nexpend Ammunition", "+5 力量"])  # wrapped stays English
+        self.assertEqual(cn["5"]["name"], "已有")  # cn file already translated
+        self.assertEqual(counts, {"Amulets+lines": 2, "Ascendancy_class+lines": 1, "node-page+lines": 1})
+
+    def test_page_with_another_english_name_is_skipped(self):
+        db = self._db()
+        loc.overlay_tree_pages(db, {"nodes": {"3": {"en": "Other", "zh_hans": "别的", "lines": []}}})
+        self.assertEqual(db["zh_hans"]["nodes"]["3"]["name"], "Ambush Damage")
+
+    def test_page_stats(self):
+        entry = {"en_lines": ["+5 to Strength", "+5 to Strength"], "lines": ["甲", "乙"]}
+        self.assertIsNone(loc._page_stats(["+5 to Strength"], entry))  # two candidates
+        self.assertIsNone(loc._page_stats(["+5 to Strength"], {"en_lines": ["a"], "lines": []}))
+        self.assertIsNone(loc._page_stats(["a", "b"], {"lines": ["甲", "乙"]}))  # no English lines, two stats
+        self.assertEqual(loc._page_stats(["+6 to Strength", "x"], {"en_lines": ["+5 to Strength"], "lines": ["力量 +5"]}),
+                         ["力量 +5", "x"])
+
+    def test_tree_name_index_needs_one_simplified_name(self):
+        passives = {"nodes": {"1": {"en": "A", "zh_hans": "甲", "zh_hant": "甲"}, "2": {"en": "A", "zh_hans": "甲", "zh_hant": "钾"},
+                              "3": {"en": "B", "zh_hans": "乙"}, "4": {"en": "B", "zh_hans": "已"},
+                              "5": {"en": "C", "zh_hans": "C", "zh_hant": "丙"}},
+                    "node_options": {"options": {"x": {"en": "D", "zh_hans": "丁"}}}}
+        self.assertEqual(loc.tree_name_index(passives), {"A": {"zh_hans": "甲"}, "D": {"zh_hans": "丁"}})
+
+    def test_table_lines_only_for_unknown_keys_with_one_text(self):
+        passives = {"nodes": {"1": {"lines": [{"key": "# to strength", "zh_hans": "力量 #"},
+                                              {"key": "#% increased armour", "zh_hans": "护甲提高 #%"},
+                                              {"key": "# to dexterity", "zh_hans": "敏捷 #"},
+                                              {"key": "# to intelligence", "zh_hans": "Intelligence #"}]},
+                              "2": {"lines": [{"key": "# to dexterity", "zh_hans": "敏 #"}]}}}
+        uniques = {"U": {"lines": {"# to strength": {"zh_hans": "力量 #"}, "#% more x": {"zh_hans": "更多 #% 叉"},
+                                   "# to # x": {"zh_hans": "叉 #"}}}}
+        table = loc.build_table_lines(passives, uniques, {"#% increased armour"})
+        self.assertEqual(table, {"# to strength": {"zh_hans": "力量 #", "source": "poe2db-tree"},
+                                 "#% more x": {"zh_hans": "更多 #% 叉", "source": "poe2db-uniques"}})
+
+
+class NameFallbackTest(unittest.TestCase):
+    def test_trade_then_poe2db_page_then_traditional(self):
+        table = {"a": {"en": "Ice Fragments"}, "b": {"en": "Spark"}, "c": {"en": "Old"}, "d": {"en": "Kept", "zh_hans": "留"}}
+        counts = loc.add_name_fallbacks(table, {"Ice Fragments": "寒冰碎片", "Old": "舊"}, {"Spark": "电球", "Ice Fragments": "冰片"},
+                                        {"Ice Fragments": "冰霜碎片", "Kept": "别"})
+        self.assertEqual(table["a"], {"en": "Ice Fragments", "zh_hans": "冰片", "source": "tencent-trade"})
+        table = {"a": {"en": "Ice Fragments"}}
+        loc.add_name_fallbacks(table, {"Ice Fragments": "寒冰碎片"}, {}, {"Ice Fragments": "冰霜碎片"})
+        self.assertEqual(table["a"], {"en": "Ice Fragments", "zh_hans": "冰霜碎片", "zh_hant": "寒冰碎片", "source": "poe2db-page"})
+        table = {"b": {"en": "Spark"}, "c": {"en": "Old"}, "d": {"en": "Kept", "zh_hans": "留"}}
+        counts = loc.add_name_fallbacks(table, {"Old": "舊"}, {"Spark": "电球"}, {"Kept": "别"})
+        self.assertEqual((table["b"]["source"], table["c"]["source"], table["d"]), ("tencent-trade", "i18n-zh_TW", {"en": "Kept", "zh_hans": "留"}))
+        self.assertEqual(counts, {"tencent-trade": 1, "i18n-zh_TW": 1})
+
+
 if __name__ == "__main__":
     unittest.main()
