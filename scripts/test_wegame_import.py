@@ -117,6 +117,14 @@ class TreeAndSkillTests(unittest.TestCase):
         self.assertEqual((len(tree['specialisations']['set1']), len(tree['specialisations']['set2'])), (16, 16))
         self.assertEqual({k: v['name'] for k, v in tree['skill_overrides'].items()},
                          {'722': 'Dexterity', '4059': 'Intelligence', '2582': 'Strength'})
+        self.assertEqual(tree['quest_choice_hashes'], [])
+
+    def test_empty_overrides_are_quest_choices(self):
+        data = bundle()['talent_tree']['talent_tree']
+        data['skill_overrides'] = dict(data['skill_overrides'], **{'61963': None, '7855': None})
+        tree = w.convert_tree(data, new_report())
+        self.assertEqual(tree['quest_choice_hashes'], [7855, 61963])
+        self.assertNotIn('7855', tree['skill_overrides'])
 
     def test_whole_character(self):
         result = w.convert(bundle())
@@ -305,9 +313,8 @@ class EngineImportTests(unittest.TestCase):
 
     def test_import_runs_without_errors(self):
         self.assertTrue(self.result['ok'], self.result.get('error'))
-        # 664 (a 0.x node in this fixture) is not in PoB's 1.0 tree.
-        self.assertTrue(self.result['status'].endswith('3 处未转换（见控制台），^xFF99221 个天赋点 PoB 天赋树里没有（见控制台）'),
-                        self.result['status'])
+        # 664 (a 0.x node in this fixture) is not in PoB's 1.0 tree; with no quest_stats it counts as a quest reward.
+        self.assertTrue(self.result['status'].endswith('3 处未转换（见控制台），剧情奖励 1 个按剧情顺序计入'), self.result['status'])
         self.assertIn('导入完成：装备 4 件，珠宝 1，宝石 5', self.result['status'])
         self.assertEqual(self.leftovers, [])
 
@@ -343,20 +350,26 @@ class EngineImportTests(unittest.TestCase):
         self.assertEqual(self.result['reloaded'], self.result['imported'])
 
 
+def run_changed(change):
+    data = bundle()
+    change(data['talent_tree']['talent_tree'])
+    with tempfile.TemporaryDirectory() as folder:
+        path = Path(folder) / 'share.json'
+        path.write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
+        return run_driver(path)
+
+
 @unittest.skipUnless(ENGINE_READY, 'POB_ENGINE has no AssistantWeGameImport.lua, or luajit missing')
 class UnknownTreeNodeTests(unittest.TestCase):
-    """A share from a newer game patch than PoB's tree data: hashes PoB does not know are named, not dropped silently."""
+    """0.x-style share (quest rewards listed in quest_stats): hashes PoB does not know are named, not dropped silently."""
 
     @classmethod
     def setUpClass(cls):
-        data = bundle()
-        tree = data['talent_tree']['talent_tree']
-        tree['hashes'] = list(tree['hashes']) + [1, 2]
-        tree['specialisations'] = {'set1': [2, 3]}
-        with tempfile.TemporaryDirectory() as folder:
-            path = Path(folder) / 'share.json'
-            path.write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
-            cls.result, cls.leftovers = run_driver(path)
+        def change(tree):
+            tree['hashes'] = list(tree['hashes']) + [1, 2]
+            tree['specialisations'] = {'set1': [2, 3]}
+            tree['quest_stats'] = ['+20 生命上限']
+        cls.result, cls.leftovers = run_changed(change)
 
     def test_status_counts_unknown_nodes(self):
         self.assertTrue(self.result['ok'], self.result.get('error'))
@@ -370,6 +383,46 @@ class UnknownTreeNodeTests(unittest.TestCase):
     def test_known_nodes_still_import(self):
         plain, _ = run_driver(SYNTHETIC)
         self.assertEqual(self.result['imported']['allocated'], plain['imported']['allocated'])
+
+
+
+@unittest.skipUnless(ENGINE_READY, 'POB_ENGINE has no AssistantWeGameImport.lua, or luajit missing')
+class QuestNodeTests(unittest.TestCase):
+    """1.0 share: quest_stats holds only the boss faces and each quest reward is an unknown tree hash;
+    the ones with an empty skill override are choices."""
+
+    @classmethod
+    def setUpClass(cls):
+        def change(tree):
+            tree['hashes'] = list(tree['hashes']) + [70001, 70002, 70003, 70004, 70005]
+            tree['skill_overrides'] = dict(tree['skill_overrides'], **{'70001': None, '70002': None})
+            tree['quest_stats'] = ['47 [BrokenFace|Broken Boss Faces]']
+        cls.result, cls.leftovers = run_changed(change)
+        cls.plain, _ = run_changed(lambda tree: tree.update(quest_stats=['47 [BrokenFace|Broken Boss Faces]']))
+
+    def test_status(self):
+        self.assertTrue(self.result['ok'], self.result.get('error'))
+        # Fixed: 70003-70005 and the fixture's 0.x node 664; choices: 70001, 70002.
+        self.assertIn('剧情奖励 4 个按剧情顺序计入，^xFF99222 个剧情选择奖励请在配置页手动选', self.result['status'])
+        self.assertNotIn('天赋树里没有', self.result['status'])
+
+    def test_console(self):
+        lines = [line for line in self.result['console'] if '剧情奖励' in line]
+        self.assertEqual(lines, ['WeGame 导入剧情奖励：计入 Beira、King In The Mists、Candlemass、Sisters of Garukhan Shrine；'
+                                 '选择奖励 2 个（WeGame 没给选项，配置页「任务奖励」手动选）'])
+
+    def test_rewards_reach_the_calculation(self):
+        # Against the same share with no reward hashes (664 alone = Beira): + King In The Mists 30 Spirit
+        # (PoB shows no Spirit as 1), Candlemass +20 Life, Sisters +10% Lightning.
+        mine, plain = self.result['imported']['output'], self.plain['imported']['output']
+        self.assertEqual((plain['Spirit'], mine['Spirit']), (1, 30))
+        self.assertEqual(mine['LightningResist'] - plain['LightningResist'], 10)
+        self.assertGreater(mine['Life'], plain['Life'])
+        self.assertEqual(self.result['imported']['allocated'], self.plain['imported']['allocated'])
+
+    def test_saved_build_reloads_the_same(self):
+        self.assertTrue(self.result['reloadOk'], self.result.get('reloadError'))
+        self.assertEqual(self.result['reloaded'], self.result['imported'])
 
 
 if __name__ == '__main__':
