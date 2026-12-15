@@ -20,6 +20,13 @@ class LineTemplateTests(unittest.TestCase):
         self.assertIsNone(prep.line_template("+10 to all Attributes", "+10對所有屬性"))
         self.assertIsNone(prep.line_template("10% increased Cold Damage", "(10-20)%冰冷"))
         self.assertIsNone(prep.line_template("40% increased Critical Hit Chance", "暴擊率提高 100%"))
+        self.assertIsNone(prep.line_template("20% increased Fire Damage taken", "20%火焰承受傷害"))
+
+    def test_value_first_is_kept_for_a_plain_added_stat(self):
+        self.assertEqual(prep.line_template("+2 to Maximum Divine Charges", "+2最大神聖充能")[1],
+                         {"zh_hant": "+#最大神聖充能"})
+        self.assertEqual(prep.line_template("+5 Dexterity Requirement", "+5 敏捷需求")[1], {"zh_hant": "+# 敏捷需求"})
+        self.assertIsNone(prep.line_template("+5 Armour while stationary", "+5護甲在站立"))
 
 
 if __name__ == "__main__":

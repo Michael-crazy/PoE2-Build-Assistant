@@ -20,6 +20,12 @@ Review entries are then sorted automatically (`status`):
 Each string also lists where PoB uses it (`sites`: file, line, kind) so P10b knows which draw path
 (controls already localized at draw time, tooltips, breakdowns, warnings, config) it must hook.
 
+PoB2-i18n is read from the portable ZIP (`--i18n-zip`) or, newer, from a git checkout at a tag
+(`--i18n-source`, `--i18n-tag`, default v0.23.1-i1). `--previous` keeps the earlier review of entries
+whose English and text did not change (a larger PoE2DB term table must not undo reviewed entries).
+0.1.10 run: PoeCharm2 2e6bdc48 (Data/Translate/zh-rCN), PoB2-i18n v0.23.1-i1, PoB 3d6df1a6 tree,
+game terms from the 0.1.9 display tables.
+
 Writes <out>/fallback.json (candidates) and <out>/report.txt (coverage per source and per PoB file).
 Nothing is wired into PoB here; P10b does that.
 """
@@ -146,6 +152,15 @@ def i18n_tables(zip_path):
                 for source, member in I18N_FILES.items()}
 
 
+def i18n_tables_git(source, tag):
+    """The same Lang files from a PoB2-i18n checkout at a tag (newer than the portable ZIP)."""
+    import subprocess
+    return {name: {normalize(en): zh for en, zh in lua_pairs(subprocess.run(
+                ["git", "-C", str(source), "show", f"{tag}:{member}"], capture_output=True, text=True,
+                check=True).stdout).items()}
+            for name, member in I18N_FILES.items()}
+
+
 def game_terms(*terms_dirs):
     """English -> Simplified PoE2DB names (multi-word phrases and single words of 4+ letters).
 
@@ -242,10 +257,10 @@ def classify(entry, terms, learned, game_names=frozenset()):
         entry["status"] = "manual"
 
 
-def build(src, poecharm, i18n_zip, terms_dirs):
+def build(src, poecharm, i18n_zip, terms_dirs, i18n=None):
     strings = pob_strings(src)
     covered = own_keys(src)
-    tables = {"poecharm": poecharm_table(poecharm), **i18n_tables(i18n_zip)}
+    tables = {"poecharm": poecharm_table(poecharm), **(i18n or i18n_tables(i18n_zip))}
     terms = game_terms(*terms_dirs)
     entries, missing = [], []
     for key, info in sorted(strings.items()):
@@ -283,6 +298,24 @@ def build(src, poecharm, i18n_zip, terms_dirs):
     return {"stats": stats, "entries": entries, "missing": missing}
 
 
+def carry_over(result, previous):
+    """Keep the earlier review of an entry whose English and text did not change (a larger term
+    table later flags words such as "maximum" that the earlier review already passed)."""
+    old = {(e["key"], e["zh"]): e for e in previous.get("entries", [])}
+    kept = 0
+    for entry in result["entries"]:
+        before = old.get((entry["key"], entry["zh"]))
+        if before and (before["status"], before["review"]) != (entry["status"], entry["review"]):
+            entry["review"], entry["status"] = before["review"], before["status"]
+            kept += 1
+    stats = result["stats"]
+    stats["carried_over"] = kept
+    stats["needs_review"] = sum(1 for e in result["entries"] if e["review"])
+    stats["review_status"] = {s: sum(1 for e in result["entries"] if e["status"] == s)
+                              for s in ("likely_ui", "fixed_exact", "fixed_sub", "manual")}
+    return result
+
+
 def report(result):
     stats = result["stats"]
     lines = ["P10b preprocessing (ops/ui_fallback_prep.py)", json.dumps(stats, ensure_ascii=False, indent=1), "",
@@ -308,13 +341,21 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--pob", type=Path, required=True, help="PoB tree (poe2-assistant branch), contains src/")
     parser.add_argument("--poecharm", type=Path, required=True, help="PoeCharm zh-rCN folder of CSV files")
-    parser.add_argument("--i18n-zip", type=Path, required=True, help="PoB2-i18n v0.1.0 portable ZIP")
+    parser.add_argument("--i18n-zip", type=Path, help="PoB2-i18n v0.1.0 portable ZIP")
+    parser.add_argument("--i18n-source", type=Path, help="PoB2-i18n git checkout, read at --i18n-tag (instead of the ZIP)")
+    parser.add_argument("--i18n-tag", default="v0.23.1-i1")
     parser.add_argument("--terms", type=Path, default=Path(__file__).resolve().parents[1] / "data/terms/poe2db-1.0")
     parser.add_argument("--pob-terms", type=Path, help="P03 tables (default <pob>/poe2-assistant/terms)")
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--previous", type=Path, help="earlier fallback.json: keep its review of unchanged entries")
     args = parser.parse_args()
+    if not args.i18n_zip and not args.i18n_source:
+        parser.error("--i18n-zip or --i18n-source is needed")
+    i18n = i18n_tables_git(args.i18n_source, args.i18n_tag) if args.i18n_source else None
     result = build(args.pob / "src", args.poecharm, args.i18n_zip,
-                   [args.terms, args.pob_terms or args.pob / "poe2-assistant/terms"])
+                   [args.terms, args.pob_terms or args.pob / "poe2-assistant/terms"], i18n)
+    if args.previous:
+        result = carry_over(result, json.loads(args.previous.read_text(encoding="utf-8")))
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "fallback.json").write_text(json.dumps(result, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (args.out / "report.txt").write_text(report(result), encoding="utf-8")

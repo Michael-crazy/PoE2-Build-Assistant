@@ -376,6 +376,45 @@ def build_skill_level_lines(gems, known):
             table[key] = {"zh_hans": f"所有{zh}技能等级 +#", "source": SKILL_LEVEL_SOURCE}
     return table
 
+DERIVED_SUFFIX = "-opposite"
+# increased <-> reduced, more <-> less: the game writes the opposite line with the opposite verb
+# ("冷却回复速度提高 #%" / "冷却回复速度降低 #%"). Only one such word on each side.
+_OPPOSITE_EN = {"increased": "reduced", "reduced": "increased", "more": "less", "less": "more"}
+_OPPOSITE_ZH = {"zh_hans": {"提高": "降低", "降低": "提高", "增加": "减少", "减少": "增加", "加快": "减慢", "减慢": "加快",
+                            "总增": "总降", "总降": "总增"},
+                "zh_hant": {"提高": "降低", "降低": "提高", "增加": "減少", "減少": "增加", "加快": "減慢", "減慢": "加快",
+                            "總增": "總降", "總降": "總增"}}
+
+
+def build_opposite_lines(lines, known):
+    """'#% reduced X' from a translated '#% increased X' (and the other way round, more/less) for keys
+    no source has. Marked with the source it came from plus '-opposite'."""
+    table = {}
+    for key, entry in sorted(lines.items()):
+        words = [w for w in key.split() if w in _OPPOSITE_EN]
+        if len(words) != 1 or "#" not in key or (entry.get("source") or "").startswith(ZH_TW_SOURCE):
+            continue
+        target = " ".join(_OPPOSITE_EN[w] if w == words[0] else w for w in key.split())
+        if target in lines or target in known or target in table:
+            continue
+        out = {}
+        for lang, swap in _OPPOSITE_ZH.items():
+            text = entry.get(lang)
+            if not isinstance(text, str):
+                continue
+            hits = [w for w in swap if w in text]
+            if len(hits) != 1 or text.count(hits[0]) != 1:
+                out = {}
+                break
+            out[lang] = text.replace(hits[0], swap[hits[0]])
+        if out.get("zh_hans"):
+            if "order" in entry:
+                out["order"] = entry["order"]
+            out["source"] = (entry.get("source") or "poe2db") + DERIVED_SUFFIX
+            table[target] = out
+    return table
+
+
 ZH_TW_SOURCE = "i18n-zh_TW"
 _GRANTS_EN = re.compile(r"^Grants Skill: Level # (.+)$")
 _GRANTS_ZH = re.compile(r"^获得技能: 等级 # (.+)$")
@@ -876,6 +915,9 @@ def build(terms_dir, pob_root, pob_commit, tree_dir=None, trade=None, zh_tw=None
         trade_report["skill_levels_from_gem_names"] = len(skill_levels)
         mod_report["line_index"]["tencent_trade"] = {**trade_report, "trade_templates": len(templates),
                                                      "trade_ambiguous": len(trade_conflicts)}
+    opposite = build_opposite_lines(lines, known_keys)
+    lines.update(opposite)
+    mod_report["line_index"]["opposite_verb"] = len(opposite)
     bases, base_report = _by_name(tables, "base_types", load_pob_base_names(pob_root))
     uniques, unique_report = build_uniques(tables, load_pob_unique_names(pob_root))
     fallback = None
@@ -992,6 +1034,9 @@ def summary_lines(coverage):
     if trade:
         rows.append(f"mod lines from the Tencent trade site (Simplified): {trade['from_tencent_trade']} of "
                     f"{trade['pob_keys_without_poe2db']} PoB line keys PoE2DB has no template for")
+    opposite = coverage["mods"].get("line_index", {}).get("opposite_verb")
+    if opposite:
+        rows.append(f"mod lines with the opposite verb (reduced/less from increased/more and back): {opposite}")
     if "passives" in coverage:
         p = coverage["passives"]
         rows.append(f"passives: PoB tree {p['pob_tree_version']} vs {p['poe2db_tree']} "

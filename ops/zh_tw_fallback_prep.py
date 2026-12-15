@@ -31,6 +31,12 @@ _PLACE = re.compile(r"\{\d+\}")
 # Value first, then the verb or the stat: word order of a machine translation.
 _MACHINE = re.compile(r"^[+\-]?(?:#|\(?[\d.]+(?:-[\d.]+)?\)?)%?\s*(?:增加|減少|提高|降低|更多|更少|對|的)")
 _LATIN = re.compile(r"[A-Za-z]{3,}")
+# Text that starts with the value keeps the English word order when the English line has a verb or a
+# condition ("#%火焰承受傷害" for "#% increased Fire Damage taken", the verb lost); the game never
+# writes that. A plain "+# <stat>" line ("+# 敏捷需求") is fine.
+_VALUE_FIRST = re.compile(r"^[+\-]?#")
+_ORDERED = re.compile(r"\b(?:increased|reduced|more|less|chance|while|during|per|with|at|on|taken|when|if|for|of|by|as|"
+                      r"from|in|to be|slower|faster)\b")
 # A range where PoB has one value: the text of a mod's roll ("(#-#)%冰冷"), often cut short.
 _RANGE = re.compile(r"\(\s*[#\d.]+\s*-\s*[#\d.]+\s*\)")
 
@@ -62,6 +68,8 @@ def line_template(en, zh):
     if not made:
         return None
     key, entry = made
+    if _VALUE_FIRST.match(entry["zh_hans"]) and _ORDERED.search(key):
+        return None
     out = {"zh_hant": entry["zh_hans"]}
     if "order" in entry:
         out["order"] = {"zh_hant": entry["order"]["zh_hans"]}

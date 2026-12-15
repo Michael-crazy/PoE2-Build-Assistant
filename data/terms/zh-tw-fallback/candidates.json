@@ -12,9 +12,6 @@
   "# armour per summoned totem": {
    "zh_hant": "每個已召喚圖騰，護甲 +#"
   },
-  "# armour while stationary": {
-   "zh_hant": "+#護甲在站立"
-  },
   "# body armour sockets": {
    "zh_hant": "#身體護甲插槽"
   },
@@ -63,9 +60,6 @@
    },
    "zh_hant": "每提高 #% 掉落物品稀有度，獲得 +# 生命"
   },
-  "# life regeneration per second": {
-   "zh_hant": "#每秒生命回復"
-  },
   "# life regeneration per second per socket filled": {
    "zh_hant": "每個鑲嵌的插槽每秒具有#生命回復"
   },
@@ -99,6 +93,9 @@
   "# maximum mana per level": {
    "zh_hant": "每等級 +# 最大魔力"
   },
+  "# maximum stacks of puppet master": {
+   "zh_hant": "最大傀儡大師層數 +#"
+  },
   "# metre to dodge roll distance": {
    "zh_hant": "閃避翻滾距離 +# 公尺"
   },
@@ -119,9 +116,6 @@
   },
   "# passive skill points become weapon set skill points": {
    "zh_hant": "# 點天賦點轉變為武器組天賦點"
-  },
-  "# physical damage taken from attack hits": {
-   "zh_hant": "-#承受來自攻擊擊中的物理傷害"
   },
   "# physical damage taken from hits": {
    "zh_hant": "承受來自擊中的-#物理傷害"
@@ -234,41 +228,11 @@
   "# to level of all chaos skills": {
    "zh_hant": "全部混沌技能等級+#"
   },
-  "# to level of all chaos spell skills": {
-   "zh_hant": "+#全部混沌法術技能等級"
-  },
   "# to level of all cold skills": {
-   "zh_hant": "+#全部冰冷技能等級"
-  },
-  "# to level of all cold spell skills": {
-   "zh_hant": "+#全部冰冷法術技能等級"
+   "zh_hant": "全部冰冷技能寶石等級 +#"
   },
   "# to level of all corrupted skill gems": {
    "zh_hant": "所有腐化技能寶石等級 +#"
-  },
-  "# to level of all fire skills": {
-   "zh_hant": "+#全部火焰技能等級"
-  },
-  "# to level of all fire spell skills": {
-   "zh_hant": "+#全部火焰法術技能等級"
-  },
-  "# to level of all lightning skills": {
-   "zh_hant": "+#全部閃電技能等級"
-  },
-  "# to level of all lightning spell skills": {
-   "zh_hant": "+#全部閃電法術技能等級"
-  },
-  "# to level of all melee skills": {
-   "zh_hant": "+#全部近戰技能等級"
-  },
-  "# to level of all minion skills": {
-   "zh_hant": "+#全部召喚物技能等級"
-  },
-  "# to level of all physical spell skills": {
-   "zh_hant": "+#全部物理法術技能等級"
-  },
-  "# to level of all projectile skills": {
-   "zh_hant": "+#全部投射物技能等級"
   },
   "# to level of all raise spectre gems": {
    "zh_hant": "所有召喚靈體寶石等級 +#"
@@ -284,9 +248,6 @@
   },
   "# to level of all skills with an intelligence requirement": {
    "zh_hant": "全部具有智慧要求的技能等級+#"
-  },
-  "# to level of all spell skills": {
-   "zh_hant": "+#全部法術技能等級"
   },
   "# to level of despair skills": {
    "zh_hant": "絕望技能等級 +#"
@@ -381,23 +342,20 @@
   "# to maximum life": {
    "zh_hant": "最大生命+#"
   },
-  "# to maximum life per # dexterity": {
-   "zh_hant": "+#最大生命 每 # 敏捷"
-  },
   "# to maximum mana": {
    "zh_hant": "+#最大魔力"
   },
   "# to maximum number of elemental infusions": {
    "zh_hant": "元素灌注最大數量 +#"
   },
-  "# to maximum number of skeletons": {
-   "zh_hant": "+# 最大骷髏數量"
+  "# to maximum number of placed banners": {
+   "zh_hant": "可放置戰旗最大數量 +#"
   },
   "# to maximum number of spectral spirits": {
    "zh_hant": "靈體精靈最大數量 +#"
   },
   "# to maximum number of summoned golems": {
-   "zh_hant": "+# 魔像最大上限"
+   "zh_hant": "召喚魔像最大數量 +#"
   },
   "# to maximum number of summoned golems if you have # primordial items socketed or equipped": {
    "order": {
@@ -407,9 +365,6 @@
     ]
    },
    "zh_hant": "若你有 # 件已鑲嵌或已裝備的原初物品，召喚魔像最大數量 +#"
-  },
-  "# to maximum number of summoned totems": {
-   "zh_hant": "+# 召喚圖騰的最大數量"
   },
   "# to maximum power charges": {
    "zh_hant": "+# 最大暴擊球數量"
@@ -492,6 +447,9 @@
   "#% chance for attacks to maim on hit against bleeding enemies": {
    "zh_hant": "攻擊擊中流血的敵人時，有#%的機率造成癱瘓"
   },
+  "#% chance for attacks to maim on hit against poisoned enemies": {
+   "zh_hant": "攻擊擊中中毒的敵人時，有#%的機率造成癱瘓"
+  },
   "#% chance for crossbow attacks to not consume a bolt": {
    "zh_hant": "十字弓攻擊有 #% 機率不消耗弩箭"
   },
@@ -513,14 +471,14 @@
   "#% chance for mace strike skills you use yourself to cause aftershocks, dealing": {
    "zh_hant": "你自身使用的錘打擊技能有 #% 機率造成餘震，並造成"
   },
+  "#% chance for projectiles to pierce enemies within #m distance of you": {
+   "zh_hant": "投射物有 #% 機率穿透距離你 # 公尺內的敵人"
+  },
   "#% chance for remnants you pick up to count as picking up an additional remnant": {
    "zh_hant": "你拾起痕跡時，有#%機率視為拾起額外一個痕跡"
   },
   "#% chance for shapeshift slam skills you use yourself to cause an additional aftershock": {
    "zh_hant": "你自身使用的變形重擊技能有#%機率造成額外一次餘震"
-  },
-  "#% chance for skills to retain #% of glory on use": {
-   "zh_hant": "#% 機率使技能在使用時保留 #% 榮耀"
   },
   "#% chance for slam skills to cause an additional aftershock": {
    "zh_hant": "重擊技能有#%機率造成額外一次餘震"
@@ -534,8 +492,8 @@
   "#% chance for spell damage with critical hits to be lucky": {
    "zh_hant": "法術傷害造成暴擊擊中時有#%機率很幸運"
   },
-  "#% chance for spell skills to fire # additional projectiles in a circle": {
-   "zh_hant": "#% 機率使法術技能以環狀發射 # 枚額外投射物"
+  "#% chance for spell skills to fire # additional projectiles": {
+   "zh_hant": "法術技能有 #% 機率額外發射 # 個投射物"
   },
   "#% chance for trigger skills to refund half of energy spent": {
    "zh_hant": "有#%機率使觸發技能返還消耗的一半能量"
@@ -565,7 +523,10 @@
    "zh_hant": "擊中時有#%機率加劇流血"
   },
   "#% chance to avoid being chilled": {
-   "zh_hant": "#%機率避免被冰緩"
+   "zh_hant": "避免被冰緩的機率有#%"
+  },
+  "#% chance to avoid being chilled during onslaught": {
+   "zh_hant": "猛攻期間有#%機率避免被冰緩"
   },
   "#% chance to avoid being frozen": {
    "zh_hant": "避免被冰凍的機率有#%"
@@ -573,11 +534,11 @@
   "#% chance to avoid being ignited": {
    "zh_hant": "避免被點燃的機率有#%"
   },
+  "#% chance to avoid being ignited while on low life": {
+   "zh_hant": "貧血狀態時，避免被點燃的機率有#%"
+  },
   "#% chance to avoid being shocked": {
    "zh_hant": "避免被感電的機率有#%"
-  },
-  "#% chance to avoid being stunned": {
-   "zh_hant": "#% 機率避免被暈眩"
   },
   "#% chance to avoid being stunned for each herald buff affecting you": {
    "zh_hant": "每個影響你的傳令技能增益，規避晕眩機率提高 #%"
@@ -588,41 +549,17 @@
   "#% chance to avoid chaos damage from hits": {
    "zh_hant": "有#%機率避免擊中造成的混沌傷害"
   },
-  "#% chance to avoid cold damage from hits": {
-   "zh_hant": "#%機率避免來自擊中的冰冷傷害"
-  },
   "#% chance to avoid death from hits": {
    "zh_hant": "有#%機率避免因擊中死亡"
-  },
-  "#% chance to avoid elemental ailments": {
-   "zh_hant": "#%機率避免元素異常狀態"
-  },
-  "#% chance to avoid fire damage from hits": {
-   "zh_hant": "#%機率避免來自擊中的火焰傷害"
-  },
-  "#% chance to avoid lightning damage from hits": {
-   "zh_hant": "#%機率避免來自擊中的閃電傷害"
   },
   "#% chance to avoid physical damage from hits": {
    "zh_hant": "有#%機率避免擊中造成的物理傷害"
   },
-  "#% chance to avoid projectiles": {
-   "zh_hant": "#%機率避免投射物"
-  },
-  "#% chance to be ignited": {
-   "zh_hant": "+#%機率為點燃"
-  },
   "#% chance to be inflicted with bleeding when hit": {
    "zh_hant": "被擊中時有 #% 機率陷入流血"
   },
-  "#% chance to be poisoned": {
-   "zh_hant": "+#%機率為中毒"
-  },
-  "#% chance to be shocked": {
-   "zh_hant": "+#%機率為感電"
-  },
-  "#% chance to block": {
-   "zh_hant": "+#%格擋機率"
+  "#% chance to blind enemies on critical hit": {
+   "zh_hant": "暴擊時有#%機率對敵人造成致盲"
   },
   "#% chance to block attack damage per endurance charge": {
    "zh_hant": "每顆耐力球，攻擊傷害格擋機率 +#%"
@@ -648,17 +585,14 @@
   "#% chance to block attack damage while wielding a staff": {
    "zh_hant": "持用長杖時，攻擊傷害格擋機率 +#%"
   },
-  "#% chance to block projectile attack damage": {
-   "zh_hant": "+#%投射物攻擊傷害格擋機率"
-  },
   "#% chance to build an additional combo on hit": {
    "zh_hant": "擊中時有#%機率額外累積一個連擊"
   },
   "#% chance to cause enemies to flee on use": {
    "zh_hant": "使用時有#%機率導致敵人逃跑"
   },
-  "#% chance to chill attackers for # seconds on block": {
-   "zh_hant": "#% 機率使攻擊者在格擋時冰緩 # 秒"
+  "#% chance to cause poison on critical hit": {
+   "zh_hant": "暴擊時有#%機率造成中毒"
   },
   "#% chance to create an additional remnant": {
    "zh_hant": "有#%機率額外創造一道痕跡"
@@ -672,26 +606,17 @@
   "#% chance to daze enemies whose hits you block while actively blocking": {
    "zh_hant": "主動格擋時，有 #% 機率使你格擋其擊中的敵人目眩"
   },
-  "#% chance to deal double damage per # strength": {
-   "zh_hant": "#% 機率每 # 點力量造成雙倍傷害"
-  },
   "#% chance to deal your thorns damage to enemies you hit with melee attacks": {
    "zh_hant": "使用近戰攻擊擊中敵人時，有#%機率對其造成你的荊棘傷害"
   },
-  "#% chance to double stun duration": {
-   "zh_hant": "#%機率雙倍暈眩持續時間"
-  },
-  "#% chance to freeze": {
-   "zh_hant": "#%機率冰凍"
+  "#% chance to defend with #% of armour": {
+   "zh_hant": "有#%機率以#%護甲值防禦"
   },
   "#% chance to gain #% of damage with hits as extra chaos damage": {
-   "zh_hant": "#%機率獲得#%的傷害命中時作為額外混沌傷害"
+   "zh_hant": "擊中時有 #% 機率獲得等同傷害 #% 的額外混沌傷害"
   },
   "#% chance to gain a charge when you kill an enemy": {
    "zh_hant": "殺死敵人時有#%機率獲得一顆能量球"
-  },
-  "#% chance to gain a frenzy charge on kill": {
-   "zh_hant": "#%機率獲得一個狂怒球擊殺獲得充能"
   },
   "#% chance to gain a frenzy charge on killing an enemy affected by at least # poisons": {
    "order": {
@@ -702,14 +627,14 @@
    },
    "zh_hant": "擊殺一個至少帶有 # 層毒性的敵人時，有 #% 機率獲得一顆狂怒球"
   },
+  "#% chance to gain a frenzy charge when you stun an enemy": {
+   "zh_hant": "暈眩敵人時有#%機率獲得一顆狂怒球"
+  },
   "#% chance to gain a power charge on critical hit": {
-   "zh_hant": "#%機率暴擊時獲得暴擊球"
+   "zh_hant": "暴擊時有#%機率獲得一顆暴擊球"
   },
   "#% chance to gain a power charge on hit": {
    "zh_hant": "擊中時有#%機率獲得一顆暴擊球"
-  },
-  "#% chance to gain a power charge on kill": {
-   "zh_hant": "#%機率獲得一個暴擊球擊殺獲得充能"
   },
   "#% chance to gain a power charge on killing an enemy affected by fewer than # poisons": {
    "order": {
@@ -723,17 +648,14 @@
   "#% chance to gain a power charge when you block": {
    "zh_hant": "格擋時有#%機率獲得暴擊球"
   },
+  "#% chance to gain a power charge when you stun": {
+   "zh_hant": "擊暈時有#%機率獲得暴擊球"
+  },
   "#% chance to gain a power charge when you stun with melee damage": {
    "zh_hant": "當你使用近戰傷害暈眩敵人時，有#%機率獲得一個暴擊球"
   },
-  "#% chance to gain a power, frenzy, or endurance charge on kill": {
-   "zh_hant": "#%機率擊殺時獲得暴擊球、狂怒球或耐力球"
-  },
   "#% chance to gain an additional random charge when you gain a charge": {
    "zh_hant": "當你獲得充能時，有#%機率獲得額外一顆隨機能量球"
-  },
-  "#% chance to gain an endurance charge on kill": {
-   "zh_hant": "#%機率獲得一個耐力球擊殺獲得充能"
   },
   "#% chance to gain an endurance charge when you block": {
    "zh_hant": "格擋時#%機率獲得耐力球"
@@ -744,11 +666,17 @@
   "#% chance to gain onslaught for # seconds on hit": {
    "zh_hant": "擊中時有#%機率獲得猛攻#秒"
   },
+  "#% chance to gain onslaught for # seconds on kill": {
+   "zh_hant": "有 #% 機率在擊殺時獲得猛攻，持續 # 秒"
+  },
   "#% chance to gain onslaught on killing hits with this weapon": {
    "zh_hant": "以此武器擊中且為最後一擊時，有#%機率獲得猛攻"
   },
   "#% chance to gain volatility on kill": {
    "zh_hant": "擊殺時有#%機率獲得易爆"
+  },
+  "#% chance to gain volatility when you are stunned": {
+   "zh_hant": "當你受暈眩時，有#%機率獲得易爆"
   },
   "#% chance to grant a endurance charge to allies in your presence on hit": {
    "zh_hant": "擊中時有#%機率賦予你存在範圍中的友方一顆耐力球"
@@ -766,10 +694,16 @@
    "zh_hant": "暴擊時有#%機率獲得易爆"
   },
   "#% chance to hinder enemies on hit with spells": {
-   "zh_hant": "#%機率阻礙敵人以法術擊中"
+   "zh_hant": "法術擊中時有#%機率阻礙敵人"
   },
   "#% chance to impale on spell hit": {
-   "zh_hant": "#%機率法術擊中會造成穿刺擊中"
+   "zh_hant": "法術擊中時有#%機率造成穿刺"
+  },
+  "#% chance to inflict bleeding on critical hit": {
+   "zh_hant": "暴擊時有#%機率造成流血"
+  },
+  "#% chance to inflict bleeding on critical hit with attacks": {
+   "zh_hant": "攻擊暴擊時有#%機率造成流血"
   },
   "#% chance to inflict bleeding on hit": {
    "zh_hant": "擊中時有#%機率施加流血"
@@ -783,11 +717,11 @@
   "#% chance to inflict withered with hits against targets affected by abyssal wasting": {
    "zh_hant": "對受深淵耗損影響的目標擊中時，有 #% 機率施加凋零"
   },
-  "#% chance to intimidate enemies for # seconds on hit": {
-   "zh_hant": "#%機率擊中時威嚇敵人#秒"
-  },
   "#% chance to knock enemies back on hit": {
    "zh_hant": "擊中時有#%機率擊退敵人"
+  },
+  "#% chance to knock enemies back with hits at close range": {
+   "zh_hant": "在近距離擊中時有#%機率擊退敵人"
   },
   "#% chance to load a bolt into all crossbow skills on kill": {
    "zh_hant": "擊殺時有#%機率裝填一發弩箭到所有的十字弓技能"
@@ -799,34 +733,34 @@
    "zh_hant": "消耗屍體時，有 #% 機率不摧毀屍體"
   },
   "#% chance to pierce an enemy": {
-   "zh_hant": "#%機率穿透一名敵人"
+   "zh_hant": "有#%機率穿透一個敵人"
   },
   "#% chance to poison on hit": {
    "zh_hant": "擊中時有#%機率造成中毒"
   },
-  "#% chance to poison on hit with this weapon": {
-   "zh_hant": "#%機率擊中時中毒使用此武器"
+  "#% chance to poison on hit with attacks": {
+   "zh_hant": "攻擊有#%機率在擊中時造成中毒"
   },
-  "#% chance to recover #% of maximum mana when you use a skill": {
-   "zh_hant": "#%機率恢復#%最大魔力當你使用技能"
+  "#% chance to poison on hit with this weapon": {
+   "zh_hant": "用此武器擊中時有#%機率造成中毒"
   },
   "#% chance to recover all life when you kill an enemy": {
    "zh_hant": "當你擊殺敵人時，有#%機率恢復全部生命"
   },
+  "#% chance to refresh ignite duration on critical hit": {
+   "zh_hant": "暴擊時有#%的機率刷新點燃持續時間"
+  },
   "#% chance to revive one of your persistent minions when you kill an": {
    "zh_hant": "有 #% 機率復活你的一個持續召喚物，當你擊殺一名"
   },
-  "#% chance to shock attackers for # seconds on block": {
-   "zh_hant": "#% 機率在格擋時使攻擊者感電 # 秒"
+  "#% chance to spread tar when hit": {
+   "zh_hant": "被擊中時有#%機率散佈焦油"
   },
-  "#% chance to trigger level # create lesser shrine when you kill an enemy": {
-   "zh_hant": "#% 機率在你擊殺敵人時觸發等級 # 創造較小神殿"
+  "#% chance to trigger level # molten burst on melee hit": {
+   "zh_hant": "近戰擊中時有 #% 機率觸發等級 # 熔岩爆發"
   },
   "#% chance to trigger level # raise spiders on kill": {
    "zh_hant": "擊殺時有 #% 機率觸發等級 # 異蛛復甦"
-  },
-  "#% chance to trigger level # summon raging spirit on kill": {
-   "zh_hant": "#%機率觸發等級#召喚憤怒狂靈在擊殺時"
   },
   "#% chance to trigger level # summon spectral wolf on critical hit with this weapon": {
    "zh_hant": "使用此武器暴擊時，有 #% 機率觸發等級 # 召喚幽魂狼"
@@ -846,17 +780,11 @@
   "#% chance when you reload a crossbow to be immediate": {
    "zh_hant": "你的十字弓有#%機率立即裝填"
   },
-  "#% critical hit chance per power charge": {
-   "zh_hant": "+#%暴擊率每顆暴擊球"
-  },
   "#% faster curse activation": {
    "zh_hant": "詛咒啟動速度加快#%"
   },
-  "#% faster dodge roll": {
-   "zh_hant": "#%更快閃避翻滾"
-  },
   "#% faster start of energy shield recharge": {
-   "zh_hant": "#%更快開始能量護盾回復"
+   "zh_hant": "提前 #% 開始充能能量護盾"
   },
   "#% faster start of energy shield recharge if you've been stunned recently": {
    "zh_hant": "若你近期被暈眩，能量護盾開始充能速度加快#%"
@@ -880,10 +808,13 @@
    "zh_hant": "對稀有或傳奇敵人的命中值提高 #%"
   },
   "#% increased accuracy rating at close range": {
-   "zh_hant": "#%命中值近距離"
+   "zh_hant": "在近距離下，增加#%命中值"
   },
   "#% increased accuracy rating per frenzy charge": {
    "zh_hant": "每有一顆狂怒球增加#%命中值"
+  },
+  "#% increased accuracy rating when on low life": {
+   "zh_hant": "貧血狀態時，增加#%命中值"
   },
   "#% increased accuracy rating while moving": {
    "zh_hant": "移動時增加#%命中值"
@@ -894,8 +825,11 @@
   "#% increased accuracy rating with one handed melee weapons": {
    "zh_hant": "單手近戰武器增加#%命中值"
   },
+  "#% increased accuracy rating with quarterstaves": {
+   "zh_hant": "增加#%細杖命中值"
+  },
   "#% increased accuracy rating with spears": {
-   "zh_hant": "#%命中值使用長矛"
+   "zh_hant": "長矛增加#%命中值"
   },
   "#% increased accuracy rating with two handed melee weapons": {
    "zh_hant": "雙手近戰武器增加#%命中值"
@@ -1006,10 +940,10 @@
    "zh_hant": "被包圍時，增加#%護甲值"
   },
   "#% increased armour, evasion and energy shield": {
-   "zh_hant": "#%護甲,閃避與能量盾牌"
+   "zh_hant": "增加#%護甲、閃避與能量護盾"
   },
   "#% increased armour, evasion and energy shield from equipped shield": {
-   "zh_hant": "#%護甲,閃避與能量盾牌來自已裝備的盾牌"
+   "zh_hant": "增加#%來自裝備盾牌的護甲、閃避與能量護盾"
   },
   "#% increased armour, evasion and energy shield while channelling": {
    "zh_hant": "引導時增加#%護甲、閃避與能量護盾"
@@ -1426,7 +1360,7 @@
    "zh_hant": "受瘟疫之捷影響時，增加#%混沌傷害"
   },
   "#% increased character size": {
-   "zh_hant": "#%角色角色體型"
+   "zh_hant": "增加#%角色體型"
   },
   "#% increased charges gained": {
    "zh_hant": "增加#%獲得的能量球"
@@ -1721,7 +1655,7 @@
    "zh_hant": "增加#%詛咒持續時間"
   },
   "#% increased curse magnitudes": {
-   "zh_hant": "#%詛咒數值"
+   "zh_hant": "增加#%詛咒幅度"
   },
   "#% increased damage": {
    "zh_hant": "增加#%傷害"
@@ -1819,11 +1753,23 @@
   "#% increased damage per minion": {
    "zh_hant": "每一召喚物增加#%傷害"
   },
+  "#% increased damage taken from ghosts": {
+   "zh_hant": "增加#%遭受鬼魂的傷害"
+  },
+  "#% increased damage taken from melee attacks": {
+   "zh_hant": "增加#%承受近戰攻擊傷害"
+  },
+  "#% increased damage taken from skeletons": {
+   "zh_hant": "增加#%遭受骷髏的傷害"
+  },
   "#% increased damage taken per frenzy charge": {
    "zh_hant": "增加#%承受每個狂怒球的傷害"
   },
   "#% increased damage taken while on full energy shield": {
-   "zh_hant": "#%受到的傷害增加期間 於滿能量護盾"
+   "zh_hant": "處於滿能量護盾時，增加#%受到的傷害"
+  },
+  "#% increased damage taken while on low life": {
+   "zh_hant": "貧血狀態時增加#%承受傷害"
   },
   "#% increased damage while affected by a herald": {
    "zh_hant": "被捷光環影響時，增加#%傷害"
@@ -2111,7 +2057,10 @@
    "zh_hant": "增加#%你的印記技能效果"
   },
   "#% increased electrocute buildup": {
-   "zh_hant": "#%電刑累積"
+   "zh_hant": "增加#%觸電累積"
+  },
+  "#% increased electrocute buildup against shocked enemies": {
+   "zh_hant": "增加#%對受感電的敵人的觸電累積"
   },
   "#% increased elemental ailment application if you have shapeshifted to an animal form recently": {
    "zh_hant": "若你近期曾變形為獸形，元素異常狀態施加提高 #%"
@@ -2309,7 +2258,7 @@
    "zh_hant": "目標的護甲每被破壞 #%，火焰傷害提高 #%"
   },
   "#% increased fire damage taken": {
-   "zh_hant": "#%火焰承受傷害"
+   "zh_hant": "增加#%承受的火焰傷害"
   },
   "#% increased fire damage while affected by herald of ash": {
    "zh_hant": "受灰燼之捷影響時，增加#%火焰傷害"
@@ -2357,7 +2306,7 @@
    "zh_hant": "增加#%你被冰凍的持續時間"
   },
   "#% increased freeze threshold": {
-   "zh_hant": "#%冰凍門檻"
+   "zh_hant": "增加#%冰凍門檻"
   },
   "#% increased global armour, evasion and energy shield": {
    "zh_hant": "增加#%全域護甲、閃避、和能量護盾"
@@ -2398,6 +2347,9 @@
   "#% increased grenade damage": {
    "zh_hant": "增加#%擲彈傷害"
   },
+  "#% increased grenade detonation time": {
+   "zh_hant": "增加#%擲彈引爆時間"
+  },
   "#% increased grenade fuse duration": {
    "zh_hant": "擲彈引信持續時間增加 #%"
   },
@@ -2426,7 +2378,7 @@
    "zh_hant": "增加#%敵人點燃持續時間"
   },
   "#% increased ignite magnitude": {
-   "zh_hant": "#%點燃幅度"
+   "zh_hant": "增加#%點燃幅度"
   },
   "#% increased immobilisation buildup": {
    "zh_hant": "增加#%禁錮累積"
@@ -2462,7 +2414,7 @@
    "zh_hant": "增加#%技能生命消耗"
   },
   "#% increased life flask charges gained": {
-   "zh_hant": "#%生命獲得藥劑充能"
+   "zh_hant": "增加#%生命藥劑充能獲取"
   },
   "#% increased life recovered": {
    "zh_hant": "增加#%生命恢復"
@@ -2538,16 +2490,28 @@
    "zh_hant": "你造成深淵耗損時，增加#%其幅度"
   },
   "#% increased magnitude of ailments you inflict": {
-   "zh_hant": "#%增幅你施加的異常狀態"
+   "zh_hant": "增加#%你所施加之異常狀態的幅度"
+  },
+  "#% increased magnitude of ailments you inflict against marked enemies": {
+   "zh_hant": "增加#%你對帶有印記敵人施加的異常狀態的幅度"
   },
   "#% increased magnitude of bleeding you inflict": {
-   "zh_hant": "#%增幅你施加的流血"
+   "zh_hant": "增加#%你所施加之流血的幅度"
+  },
+  "#% increased magnitude of bleeding you inflict with critical hits": {
+   "zh_hant": "增加#%你以暴擊施加之流血的幅度"
   },
   "#% increased magnitude of chill you inflict": {
-   "zh_hant": "#%增幅你施加的冰緩"
+   "zh_hant": "增加#%你所施加之冰緩的幅度"
   },
   "#% increased magnitude of damaging ailments you inflict": {
-   "zh_hant": "#%增幅你造成的傷害性異常狀態施加"
+   "zh_hant": "增加#%你所施加之傷害型異常狀態的幅度"
+  },
+  "#% increased magnitude of damaging ailments you inflict with critical hits": {
+   "zh_hant": "增加#%你以暴擊施加之傷害型異常狀態的幅度"
+  },
+  "#% increased magnitude of daze": {
+   "zh_hant": "增加#%目眩幅度"
   },
   "#% increased magnitude of elemental ailments you inflict with spells": {
    "zh_hant": "增加#%你以法術施加的元素異常狀態幅度"
@@ -2558,17 +2522,20 @@
   "#% increased magnitude of ignite if you've consumed an endurance charge recently": {
    "zh_hant": "若你近期消耗過一顆耐力球，增加#%點燃幅度"
   },
-  "#% increased magnitude of ignite you inflict": {
-   "zh_hant": "#%增幅你施加的點燃"
+  "#% increased magnitude of ignite you inflict with critical hits": {
+   "zh_hant": "增加#%你以暴擊施加之點燃的幅度"
+  },
+  "#% increased magnitude of jagged ground you create": {
+   "zh_hant": "增加#%你創造之碎裂地面的幅度"
   },
   "#% increased magnitude of non-damaging ailments you inflict": {
-   "zh_hant": "#%增幅非-你造成的傷害性異常狀態施加"
+   "zh_hant": "增加#%你所施加之非傷害型異常狀態的幅度"
   },
   "#% increased magnitude of non-damaging ailments you inflict with critical hits": {
-   "zh_hant": "#%增幅非-你造成的傷害性異常狀態施加暴擊時"
+   "zh_hant": "增加#%你以暴擊施加之非傷害型異常狀態的幅度"
   },
   "#% increased magnitude of poison you inflict": {
-   "zh_hant": "#%增幅你施加的中毒"
+   "zh_hant": "增加#%你所施加之中毒的幅度"
   },
   "#% increased magnitude of poison you inflict on targets that are not poisoned": {
    "zh_hant": "對未中毒目標增加#%你施加中毒的幅度"
@@ -2583,7 +2550,10 @@
    "zh_hant": "若你近期消耗過一顆狂怒球，增加#%感電幅度"
   },
   "#% increased magnitude of shock you inflict": {
-   "zh_hant": "#%增幅你施加的感電"
+   "zh_hant": "增加#%你所施加之感電的幅度"
+  },
+  "#% increased magnitude of shock you inflict with critical hits": {
+   "zh_hant": "增加#%你以暴擊施加之感電的幅度"
   },
   "#% increased magnitude of unholy might buffs you grant": {
    "zh_hant": "增加#%你所賦予的不潔之力增益效果幅度"
@@ -2856,7 +2826,7 @@
    "zh_hant": "增加#%招架傷害"
   },
   "#% increased parry hit area of effect": {
-   "zh_hant": "#%招架擊中範圍效果"
+   "zh_hant": "增加#%招架擊中的範圍效果"
   },
   "#% increased parry range": {
    "zh_hant": "增加#%招架距離"
@@ -2892,10 +2862,10 @@
    "zh_hant": "增加#%遠程武器物理傷害"
   },
   "#% increased pin buildup": {
-   "zh_hant": "#%釘身累積"
+   "zh_hant": "增加#%釘身累積"
   },
   "#% increased pin duration": {
-   "zh_hant": "#%釘身持續時間"
+   "zh_hant": "增加#%釘身持續時間"
   },
   "#% increased poison duration": {
    "zh_hant": "增加#%中毒持續時間"
@@ -2904,7 +2874,7 @@
    "zh_hant": "每顆暴擊球增加#%中毒期間"
   },
   "#% increased power charge duration": {
-   "zh_hant": "#%能量球充能持續時間"
+   "zh_hant": "增加 #% 暴擊球持續時間"
   },
   "#% increased presence area of effect": {
    "zh_hant": "增加#%存在範圍的範圍效果"
@@ -2917,18 +2887,6 @@
   },
   "#% increased projectile damage per power charge": {
    "zh_hant": "每有一顆暴擊球，增加#%投射物傷害"
-  },
-  "#% increased projectile damage with spears while there are no enemies within #m": {
-   "order": {
-    "zh_hant": [
-     1,
-     0
-    ]
-   },
-   "zh_hant": "# 公尺內沒有敵人時，長矛的投射物傷害提高 #%"
-  },
-  "#% increased projectile parry range": {
-   "zh_hant": "#%投射物招架距離範圍"
   },
   "#% increased projectile speed": {
    "zh_hant": "增加#%投射物速度"
@@ -3174,6 +3132,9 @@
   "#% increased spirit": {
    "zh_hant": "增加#%精魂"
   },
+  "#% increased spirit reservation efficiency": {
+   "zh_hant": "技能增加#%精魂保留效率。"
+  },
   "#% increased spirit reservation efficiency of skills": {
    "zh_hant": "技能減少#%精魂保留效率。"
   },
@@ -3328,7 +3289,7 @@
    "zh_hant": "武器切換速度增加 #%"
   },
   "#% increased withered magnitude": {
-   "zh_hant": "#%枯萎幅度"
+   "zh_hant": "增加#%凋零幅度"
   },
   "#% less attributes": {
    "zh_hant": "減少#%能力值"
@@ -3337,7 +3298,7 @@
    "zh_hant": "若你近期未被擊中，受到的傷害降低 #%"
   },
   "#% less damage taken while on low life": {
-   "zh_hant": "#%受到的傷害減少貧生命"
+   "zh_hant": "貧血時造成#%更少攻擊傷害"
   },
   "#% less elemental damage taken": {
    "zh_hant": "承受#%更少元素傷害"
@@ -3348,6 +3309,12 @@
   "#% less knockback distance for blocked hits": {
    "zh_hant": "被格擋的擊中具有#%更少擊退距離"
   },
+  "#% less life recovered": {
+   "zh_hant": "恢復#%更少生命"
+  },
+  "#% less life recovery from flasks": {
+   "zh_hant": "藥劑具有#%更少生命恢復"
+  },
   "#% less magnitude of chill you inflict": {
    "zh_hant": "你所施加之冰緩具有#%更少幅度"
   },
@@ -3356,9 +3323,6 @@
   },
   "#% less magnitude of shock you inflict": {
    "zh_hant": "你所造成之感電具有#%更少幅度"
-  },
-  "#% less mana recovery rate": {
-   "zh_hant": "#%較少魔力恢復率"
   },
   "#% less movement speed penalty from using skills while moving": {
    "zh_hant": "在移動時使用技能有#%更少移動速度懲罰"
@@ -3435,6 +3399,9 @@
   "#% more stun buildup with lightning damage": {
    "zh_hant": "閃電傷害造成#%更多暈眩累積"
   },
+  "#% of armour also applies to chaos damage": {
+   "zh_hant": "護甲的+#%同時套用至混沌傷害"
+  },
   "#% of armour also applies to cold damage": {
    "zh_hant": "護甲的+#%同時套用至冰冷傷害"
   },
@@ -3470,9 +3437,6 @@
   },
   "#% of cold damage taken recouped as life": {
    "zh_hant": "承受的#%冰冷傷害補償為生命"
-  },
-  "#% of damage converted to fire damage": {
-   "zh_hant": "#% 傷害轉為火焰傷害"
   },
   "#% of damage from deflected hits is taken from damageable companion's life before you": {
    "zh_hant": "你承受的#%偏斜擊中傷害，會先由可受傷害的盟友生命扣除"
@@ -3534,9 +3498,6 @@
   "#% of fire damage from hits taken as physical damage": {
    "zh_hant": "承受來自擊中的火焰傷害有#%視為物理傷害"
   },
-  "#% of fire damage taken as cold damage": {
-   "zh_hant": "#%承受的火焰傷害改為冰冷傷害"
-  },
   "#% of fire damage taken recouped as life": {
    "zh_hant": "承受的#%火焰傷害補償為生命"
   },
@@ -3564,9 +3525,6 @@
   "#% of lightning damage is taken from mana before life": {
    "zh_hant": "生命值所受的#%閃電傷害由魔力扣除"
   },
-  "#% of lightning damage taken as cold damage": {
-   "zh_hant": "#%承受的閃電傷害改為冰冷傷害"
-  },
   "#% of lightning damage taken as fire damage": {
    "zh_hant": "承受的閃電傷害有#%視為火焰傷害"
   },
@@ -3589,16 +3547,16 @@
    "zh_hant": "每有一個藍色插槽，#% 物理攻擊傷害偷取為魔力"
   },
   "#% of physical damage converted to chaos damage": {
-   "zh_hant": "#% 物理傷害的轉換為混沌傷害"
+   "zh_hant": "將#%的物理傷害轉換為混沌傷害"
   },
   "#% of physical damage converted to cold damage": {
-   "zh_hant": "#% 物理傷害的轉換為冰冷傷害"
+   "zh_hant": "將#%的物理傷害轉換為冰冷傷害"
   },
   "#% of physical damage converted to fire damage": {
-   "zh_hant": "#% 物理傷害的轉換為火焰傷害"
+   "zh_hant": "將#%的物理傷害轉換為火焰傷害"
   },
   "#% of physical damage converted to lightning damage": {
-   "zh_hant": "#% 物理傷害的轉換為閃電傷害"
+   "zh_hant": "將#%的物理傷害轉換為閃電傷害"
   },
   "#% of physical damage from hits taken as cold damage": {
    "zh_hant": "承受來自擊中的物理傷害有#%視為冰冷傷害"
@@ -3621,20 +3579,14 @@
   "#% of physical damage taken recouped as life": {
    "zh_hant": "物理傷害的#%補償為生命"
   },
-  "#% of recovery applied instantly": {
-   "zh_hant": "#%恢復量立即恢復"
-  },
   "#% of skill mana costs converted to life costs": {
-   "zh_hant": "#%技能魔力消耗轉換為生命消耗"
+   "zh_hant": "技能魔力消耗的 #% 轉換為生命消耗"
   },
   "#% of skill mana costs converted to life costs during any life flask effect": {
    "zh_hant": "在任何生命藥劑效果持續時間內，#%技能魔力消耗轉換為生命消耗"
   },
   "#% of spell damage leeched as life": {
    "zh_hant": "法術傷害的 #% 偷取為生命"
-  },
-  "#% of spell mana cost converted to life cost": {
-   "zh_hant": "#%法術魔力消耗轉換為生命消耗"
   },
   "#% of strength requirements from boots, gloves and helmets also added to armour": {
    "zh_hant": "長靴、手套和頭盔的力量需求的 #% 也會增加至護甲值"
@@ -3670,7 +3622,7 @@
    "zh_hant": "減少#%護甲值"
   },
   "#% reduced armour break taken": {
-   "zh_hant": "#%護甲破壞承受"
+   "zh_hant": "減少#%承受的護甲破壞"
   },
   "#% reduced armour, evasion and energy shield": {
    "zh_hant": "減少#%護甲、閃避與能量護盾"
@@ -3710,6 +3662,9 @@
   },
   "#% reduced chaos damage": {
    "zh_hant": "減少#%混沌傷害"
+  },
+  "#% reduced chaos damage taken over time": {
+   "zh_hant": "減少#%受到的持續性混沌傷害"
   },
   "#% reduced charges per use": {
    "zh_hant": "每次使用減少#%充能"
@@ -3843,6 +3798,9 @@
   "#% reduced freeze duration on enemies": {
    "zh_hant": "減少#%敵人身上的冰凍持續時間"
   },
+  "#% reduced freeze duration on you": {
+   "zh_hant": "減少#%你被冰凍的持續時間"
+  },
   "#% reduced frenzy charge duration": {
    "zh_hant": "減少#%狂怒球持續時間"
   },
@@ -3864,8 +3822,14 @@
   "#% reduced hazard damage": {
    "zh_hant": "減少#%危險的傷害"
   },
+  "#% reduced ice crystal life": {
+   "zh_hant": "減少#%冰晶的生命"
+  },
   "#% reduced ignite duration on enemies": {
    "zh_hant": "減少#%敵人點燃持續時間"
+  },
+  "#% reduced ignite duration on you": {
+   "zh_hant": "減少#%你被點燃的持續時間"
   },
   "#% reduced intelligence": {
    "zh_hant": "減少#%智慧"
@@ -3885,8 +3849,14 @@
   "#% reduced lightning resistance": {
    "zh_hant": "減少#%閃電抗性"
   },
+  "#% reduced magnitude of bleeding on you": {
+   "zh_hant": "減少#%你身上的流血幅度"
+  },
   "#% reduced magnitude of ignite on you": {
-   "zh_hant": "#%減幅對你施加點燃"
+   "zh_hant": "減少#%你身上的點燃效果"
+  },
+  "#% reduced magnitude of poison you inflict": {
+   "zh_hant": "減少#%你所施加之中毒的幅度"
   },
   "#% reduced mana cost efficiency": {
    "zh_hant": "減少#%魔力消耗效率"
@@ -3952,13 +3922,13 @@
    "zh_hant": "減少#%中毒持續時間"
   },
   "#% reduced poison duration on you": {
-   "zh_hant": "#%中毒對你"
+   "zh_hant": "減少#%你身上的中毒持續時間"
   },
   "#% reduced power charge duration": {
    "zh_hant": "減少#%暴擊球持續時間"
   },
   "#% reduced presence area of effect": {
-   "zh_hant": "#%存在範圍的的效果"
+   "zh_hant": "減少#%存在範圍的範圍效果"
   },
   "#% reduced projectile damage": {
    "zh_hant": "減少#%投射物傷害"
@@ -3998,6 +3968,9 @@
   },
   "#% reduced reservation of herald skills": {
    "zh_hant": "減少 #% 捷技能的保留"
+  },
+  "#% reduced shock duration on you": {
+   "zh_hant": "減少#%你身上的感電持續時間"
   },
   "#% reduced skeleton duration": {
    "zh_hant": "減少#%骷髏持續時間"
@@ -4051,16 +4024,13 @@
    "zh_hant": "減少#%易爆的爆炸延遲"
   },
   "#% slower start of energy shield recharge": {
-   "zh_hant": "#%較慢開始的能量護盾回復"
+   "zh_hant": "能量護盾開始充能速度減慢#%"
+  },
+  "#% slower start of energy shield recharge during any flask effect": {
+   "zh_hant": "在任何藥劑效果期間，能量護盾開始充能速度減慢#%"
   },
   "#% surpassing chance per enemy power to gain mountain's teachings on immobilising an enemy, up to a maximum of #": {
    "zh_hant": "禁錮敵人時，依敵人每點強度有 #% 滿溢機率獲得山巒之訓，最多 # 層"
-  },
-  "#% surpassing chance to fire an additional arrow": {
-   "zh_hant": "+#% 滿溢機率額外發射一支箭矢"
-  },
-  "#% surpassing chance to fire an additional projectile": {
-   "zh_hant": "+#% 滿溢機率額外發射一個投射物"
   },
   "#% surpassing chance to gain a puppet master stack whenever you use a command skill": {
    "zh_hant": "每當你使用號令技能時，有#%滿溢機率獲得一層傀儡大師"
@@ -4086,9 +4056,6 @@
   "#% to all elemental resistances per socketed grand spectrum": {
    "zh_hant": "每顆已插入的巨光譜，全部元素抗性 +#%"
   },
-  "#% to all elemental resistances while on low life": {
-   "zh_hant": "+#%全部元素抗性貧生命"
-  },
   "#% to all maximum elemental resistances": {
    "zh_hant": "+#% 全部最大元素抗性"
   },
@@ -4110,14 +4077,8 @@
   "#% to amount of damage prevented by deflection": {
    "zh_hant": "偏斜所防止的傷害量 -#%"
   },
-  "#% to block chance": {
-   "zh_hant": "+#%格擋機率"
-  },
   "#% to chaos resistance": {
    "zh_hant": "+#% 混沌抗性"
-  },
-  "#% to chaos resistance during any flask effect": {
-   "zh_hant": "+#%混沌抗性於任何藥劑期間效果"
   },
   "#% to chaos resistance per endurance charge": {
    "zh_hant": "每顆耐力球 +#% 混沌抗性"
@@ -4127,9 +4088,6 @@
   },
   "#% to critical damage bonus against stunned enemies": {
    "zh_hant": "對暈眩敵人，暴擊傷害加成 +#%"
-  },
-  "#% to critical hit chance": {
-   "zh_hant": "+#%暴擊率"
   },
   "#% to critical hit chance of herald skills": {
    "zh_hant": "捷技能的暴擊率 +#%"
@@ -4143,23 +4101,14 @@
    },
    "zh_hant": "已裝備護甲物品上每 # 點物品能量護盾，暴擊率 +#%"
   },
-  "#% to elemental resistances during effect": {
-   "zh_hant": "+#%元素抗性 效果期間"
-  },
   "#% to fire damage over time multiplier": {
    "zh_hant": "+#% 火焰持續傷害加成"
   },
   "#% to fire resistance": {
    "zh_hant": "+#% 火焰抗性"
   },
-  "#% to fire resistance while on low life": {
-   "zh_hant": "+#%火焰抗性 低生命時"
-  },
   "#% to lightning resistance": {
    "zh_hant": "閃電抗性+#%"
-  },
-  "#% to maximum block chance": {
-   "zh_hant": "+#%至最大格擋機率"
   },
   "#% to maximum chaos resistance": {
    "zh_hant": "最大混沌抗性+#%"
@@ -4256,15 +4205,6 @@
   },
   "#% to maximum resistances of each elemental damage type you have been hit with recently": {
    "zh_hant": "近期內曾被擊中的每種元素傷害類型，其最大抗性 +#%"
-  },
-  "#% to quality of all skills": {
-   "zh_hant": "+#%至全部技能的品質"
-  },
-  "#% to thorns critical hit chance": {
-   "zh_hant": "+#%轉為荊棘暴擊率"
-  },
-  "#% to unarmed melee attack critical hit chance": {
-   "zh_hant": "+#%徒手近戰攻擊暴擊率"
   },
   "a maximum of one modifer can be granted this way": {
    "zh_hant": "以此方式賦予的詞綴最多為一個"
@@ -7838,9 +7778,6 @@
   },
   "left ring slot: you cannot recharge or regenerate energy shield": {
    "zh_hant": "左手戒指欄位：你無法充能或回復能量護盾"
-  },
-  "legacy of #": {
-   "zh_hant": "#之遺"
   },
   "life and mana flasks can be equipped in either slot": {
    "zh_hant": "生命和魔力藥劑可裝備於任一欄位"

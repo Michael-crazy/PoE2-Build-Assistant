@@ -246,6 +246,22 @@ class LooseLineTests(unittest.TestCase):
         self.assertEqual(report, {"pob_total": 2, "matched": 1, "unjoined": ["Witch"]})
 
 
+class OppositeLineTests(unittest.TestCase):
+    def test_reduced_from_increased_and_less_from_more(self):
+        lines = {"#% increased cooldown recovery rate": {"zh_hans": "冷却回复速度提高 #%", "source": "tencent-trade"},
+                 "#% more cast speed": {"zh_hans": "施法速度总增 #%", "zh_hant": "施放速度總增 #%"},
+                 "#% increased fire damage taken": {"zh_hans": "#%火焰承受傷害", "source": "i18n-zh_TW"},
+                 "#% increased spell damage": {"zh_hans": "法术伤害提高 #%"},
+                 "#% reduced spell damage": {"zh_hans": "法术伤害降低 #%"}}
+        out = loc.build_opposite_lines(lines, set())
+        self.assertEqual(out["#% reduced cooldown recovery rate"],
+                         {"zh_hans": "冷却回复速度降低 #%", "source": "tencent-trade-opposite"})
+        self.assertEqual(out["#% less cast speed"],
+                         {"zh_hans": "施法速度总降 #%", "zh_hant": "施放速度總降 #%", "source": "poe2db-opposite"})
+        self.assertNotIn("#% reduced fire damage taken", out)
+        self.assertEqual(len(out), 2)
+
+
 class TradeTemplateTests(unittest.TestCase):
     def test_plain_line(self):
         self.assertEqual(loc.trade_template("#% reduced Mana Cost of Skills", "技能魔力消耗降低 #%"),
