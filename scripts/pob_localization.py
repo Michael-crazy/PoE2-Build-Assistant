@@ -848,16 +848,23 @@ def build_node_options(pob_nodes, db):
     # Per language: a language PoE2DB still serves in English on some nodes (its cn tree at a season
     # start, partly filled from its cn pages) does not make the other nodes' text ambiguous.
     names = defaultdict(lambda: defaultdict(set))
+    # The same English name with the same stat lines: PoE2DB names small nodes by what they do, so one English
+    # name ("Life Regeneration") can carry two zh names, one for "Regenerate #% of maximum Life per second" and
+    # one for "#% increased Life Regeneration rate". An option whose name is ambiguous takes the name of the
+    # PoE2DB nodes with its own lines when those agree.
+    names_by_lines = defaultdict(lambda: defaultdict(set))
     line_index = defaultdict(lambda: defaultdict(set))
     for ident, node in db_nodes["en"].items():
         found = {lang: nodes.get(ident) for lang, nodes in db_nodes.items()}
         if "name" not in node or None in found.values():
             continue
+        lines = {lang: _stat_lines(found[lang]) for lang in found}
+        line_keys = tuple(number_key(line) for line in lines["en"])
         for lang in LANGS:
             zh_name = _plain(found[lang]["name"])
             if _CJK.search(zh_name):
                 names[_plain(node["name"])][lang].add(zh_name)
-        lines = {lang: _stat_lines(found[lang]) for lang in found}
+                names_by_lines[(_plain(node["name"]), line_keys)][lang].add(zh_name)
         for i, line in enumerate(lines["en"]):
             for lang in LANGS:
                 if len(lines[lang]) != len(lines["en"]):
@@ -886,6 +893,10 @@ def build_node_options(pob_nodes, db):
         problems = []
         zh_names = names.get(option["name"], {})
         unique = {lang: next(iter(v)) for lang, v in zh_names.items() if len(v) == 1}
+        if zh_names and len(unique) != len(zh_names):
+            same_lines = names_by_lines.get((option["name"], tuple(number_key(line) for line in pob_lines)), {})
+            if same_lines and all(len(v) == 1 for v in same_lines.values()) and set(same_lines) == set(zh_names):
+                zh_names, unique = same_lines, {lang: next(iter(v)) for lang, v in same_lines.items()}
         if unique and len(unique) == len(zh_names):
             entry.update(unique)
             names_matched += 1

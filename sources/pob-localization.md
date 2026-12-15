@@ -39,7 +39,7 @@
 - 属性行：`lines` 与 PoB 节点 `stats` 逐行对齐，`null` 表示该行显示英文。在同一节点内按 `number_key` 找编年史英文行，中文行里的数字换成 `#`；中文数字必须正好是英文行的数字。中文调换了数字顺序时带 `order`（每个 `#` 取英文第几个数值），由 `localize_line(line, template, order)` 填值。编年史标记 `[Ref|文字]` 只取显示文字。
 - 一条属性被 PoB 折成多行（后续行小写开头）时，整组都配上才用，否则整组显示英文，避免半句中文半句英文。
 - 升华名：`ascendancies[英文名]`，按 `internalId` 与编年史 `classes[].ascendancies[].id` 对齐，英文名相同才入表。
-- 可切换节点：PoB 节点的 `options`（属性点三选一键为 1..3；职业/升华变体键为职业或升华名，如 Druid、Abyssal Lich）。备选的 ID 不是编年史节点 ID，编年史也没有 options 字段，所以按英文对：名称取编年史所有同英文名节点的中文，全部一致才用；属性行按 `number_key` 在整棵编年史树里找同模板行，中文模板唯一才用。输出 `node_options.hosts[宿主节点号][选项键] = 备选 ID` 和 `node_options.options[备选 ID]`（`en`、`zh_hans`/`zh_hant`、`lines`，格式同 `nodes`）。只有边框的选项（Abyssal Lich 的部分节点）不入表，显示宿主自身文字。
+- 可切换节点：PoB 节点的 `options`（属性点三选一键为 1..3；职业/升华变体键为职业或升华名，如 Druid、Abyssal Lich）。备选的 ID 不是编年史节点 ID，编年史也没有 options 字段，所以按英文对：名称取编年史所有同英文名节点的中文，全部一致才用；不一致时再只看英文名和属性行都相同的节点，这些节点译名一致就用（编年史 1.0 的“Life Regeneration”按属性分两种译名：每秒再生的叫“生命恢复”，再生率提高的叫“生命回复”）；属性行按 `number_key` 在整棵编年史树里找同模板行，中文模板唯一才用。输出 `node_options.hosts[宿主节点号][选项键] = 备选 ID` 和 `node_options.options[备选 ID]`（`en`、`zh_hans`/`zh_hant`、`lines`，格式同 `nodes`）。只有边框的选项（Abyssal Lich 的部分节点）不入表，显示宿主自身文字。
 
 ### 显示层
 天赋悬浮提示和搜索按节点当前状态查：`passives.nodes[id]` 的英文名等于节点当前 `dn` 时用它；否则在 `node_options.hosts[id]` 的备选里找英文名相同的（职业/升华变体、属性三选一替换后 `dn` 变了，id 仍是宿主号）；升华起点用 `ascendancies`。属性行按 `number_key` 在该条目的 `lines` 里找模板（珠宝合并后的行、数值被放大后的行也能对上），找不到时用全树同键且译法唯一的模板，但 PoB 折行的行（本行或下一行小写开头）只用节点自己的表。节点计算、分配、存档不变。
