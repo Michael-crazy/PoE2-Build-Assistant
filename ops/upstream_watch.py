@@ -15,8 +15,9 @@
     refetched completely then, and again every `season_every` days during `season_days` days;
   - otherwise nothing (exit 0).
 A run lives in <state>/runs/<id>/ (run.json lists finished steps; an interrupted run continues at the next
-`check`). Steps: prepare (clone the private repo) -> rebase (ops/rebase_check.py, full checks) -> engine
--> data (ops/poe2db_update.py, sources/pob-*.json indexes, trade data) -> commit (data into the private repo and the rebased PoB
+`check`). Steps: prepare (clone the private repo) -> rebase (ops/rebase_check.py, default merge mode: the
+upstream tag is merged into our branches, full checks) -> engine
+-> data (ops/poe2db_update.py, sources/pob-*.json indexes, trade data) -> commit (data into the private repo and the merged PoB
 branch, new pins) -> recheck (PoB checks again on the data commit) -> export (export_public.py +
 check_public.py) -> [hold] -> publish (forks, Linux bare repos, private main, public main, version tag)
 -> release_check (the GitHub release build of that tag, read once through the public API).
@@ -26,7 +27,8 @@ public repository, whose workflow builds and publishes it. An existing tag is ne
 Nothing is pushed before every check has passed. A conflict or failed step stops the run, writes
 report.md and notifies through OpenClaw (`notify`: "dry-run" prints the command, "send" runs it);
 the same failed tag is not retried (or notified) again until a newer tag appears or --retry is given.
-Publishing is idempotent: a branch already at its target is skipped, so a failed push resumes.
+Publishing is idempotent: a branch already at its target is skipped, so a failed push resumes. Every push
+is a normal (fast-forward) push; a branch that would need a force push stops the run.
 
 Config (JSON, every key optional): see DEFAULTS. Drills point `project_home`, `public_remote`, `forks`
 and `overrides` (pin fields such as home/upstream) at local scratch repositories.
@@ -788,15 +790,18 @@ class Watcher:
         return f"public {run['new']['public'][:10]}"
 
     def push(self, repo, remote, ref, new, old, log):
-        """Move remote `ref` from old to new; skip when already there; lease on old otherwise."""
+        """Move remote `ref` from old to new with a normal push (a fast-forward: upstream is merged into
+        our branches, never rebased); skip when already there; stop when it would rewrite history."""
         current = self.git(repo, "ls-remote", remote, f"refs/heads/{ref}", log=log).stdout.split()
         current = current[0] if current else None
         if current == new:
             return "已是目标"
         if current != old:
             raise StepFailed(f"{remote} {ref} 在 {current} 而不是预期的 {old}，停止（不覆盖他人改动）", log=log)
-        self.git(repo, "push", "-q", f"--force-with-lease=refs/heads/{ref}:{old}", remote,
-                 f"{new}:refs/heads/{ref}", log=log)
+        if old and self.git(repo, "merge-base", "--is-ancestor", old, new, log=log, check=False).returncode:
+            raise StepFailed(f"{remote} {ref}：{new[:10]} 不是 {old[:10]} 的后继，普通推送会被拒绝；"
+                             "停止（不强推，不改写历史）", log=log)
+        self.git(repo, "push", "-q", remote, f"{new}:refs/heads/{ref}", log=log)
         return "已推送"
 
     def step_push_forks(self, run):
