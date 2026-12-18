@@ -20,6 +20,10 @@ jobs:
           python-version: "3.12"  # same minor version as the embedded Python in the package
       - name: Privacy check
         run: python3 -B ops/check_public.py
+      - name: MCP data for a release
+        # Fails only on a PR that adds a new changelog version (merging it would release) when
+        # data/pobg/ does not belong to the pins and assistant data; otherwise it only reports.
+        run: python3 -B ops/pobg_release_check.py --if-new-version
       - name: scripts tests
         env:
           POB_ENGINE: /nonexistent
