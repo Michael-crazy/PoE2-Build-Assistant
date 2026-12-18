@@ -57,6 +57,11 @@ jobs:
           git -C "$RUNNER_TEMP/pobg" checkout --quiet "$commit"
           python3 -m pip install --no-deps -r "$RUNNER_TEMP/pobg-requirements.txt"
           echo "POBG_HOME=$RUNNER_TEMP/pobg" >> "$GITHUB_ENV"
+      - name: POBG's own tests at the pinned commit
+        # The fork's tests (upstream's plus ours); ops/pobg_follow.py runs them on every upstream merge too.
+        run: |
+          python3 -m pip install pytest
+          cd "$POBG_HOME" && python3 -m pytest -q -p no:cacheprovider
       - name: MCP server tests
         run: |
           python3 -m unittest discover -s scripts -p 'test_assistant_mcp.py' -v
