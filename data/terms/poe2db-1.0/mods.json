@@ -1,7 +1,7 @@
 {
  "metadata": {
   "version": "poe2db-1.0",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
   "classes": [
    "Amulets",
@@ -290,6 +290,378 @@
    ],
    "essences": []
   },
+  "AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+   "en": [
+    "#% increased Attack Damage while Surrounded"
+   ],
+   "zh_hans": [
+    "被包围时攻击伤害提高 #%"
+   ],
+   "zh_hant": [
+    "被包圍時，增加#%攻擊傷害"
+   ],
+   "ranges": [
+    [
+     60.0,
+     79.0
+    ]
+   ],
+   "family": [
+    "AttackDamageWhileSurrounded"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+   "en": [
+    "Skills used while Readied have #% increased Area of Effect"
+   ],
+   "zh_hans": [
+    "蓄势状态下使用的技能效果区域提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%你在準備時所使用技能的範圍效果"
+   ],
+   "ranges": [
+    [
+     7.0,
+     15.0
+    ]
+   ],
+   "family": [
+    "AreaOfEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+   "en": [
+    "Sword Skills used from Ready Stance have #% chance to be Echoed"
+   ],
+   "zh_hans": [
+    "在就绪姿态下使用的剑类技能有 #% 的几率被回响"
+   ],
+   "zh_hant": [
+    "從準備姿態下使用的劍技能有#%機率會被迴響"
+   ],
+   "ranges": [
+    [
+     12.0,
+     15.0
+    ]
+   ],
+   "family": [
+    "ReadiedSkillEchoChance"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+   "en": [
+    "#% increased Surrounded Area of Effect"
+   ],
+   "zh_hans": [
+    "被包围效果范围提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%被包圍的範圍效果"
+   ],
+   "ranges": [
+    [
+     10.0,
+     20.0
+    ]
+   ],
+   "family": [
+    "SurroundedAreaOfEffect"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordKurgalPrefixChannelingSkillDamage": {
+   "en": [
+    "Channelling Skills deal #% increased Damage"
+   ],
+   "zh_hans": [
+    "吟唱技能伤害提高 #%"
+   ],
+   "zh_hant": [
+    "引導技能增加#%傷害"
+   ],
+   "ranges": [
+    [
+     60.0,
+     79.0
+    ]
+   ],
+   "family": [
+    "ChannelledSkillDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+   "en": [
+    "#% increased Damage while at least 5 Buried Blades are in your Presence"
+   ],
+   "zh_hans": [
+    "在场至少有 5 把埋藏之刃时，伤害提高 #%"
+   ],
+   "zh_hant": [
+    "若你的存在範圍內至少有5把埋藏之刃，增加#%傷害"
+   ],
+   "ranges": [
+    [
+     60.0,
+     79.0
+    ]
+   ],
+   "family": [
+    "DamageWhileActiveBuriedBlades"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordKurgalSuffixBuriedBladeLimit": {
+   "en": [
+    "+# to Buried Blade Limit"
+   ],
+   "zh_hans": [
+    "+# 把埋藏之刃上限"
+   ],
+   "zh_hant": [
+    "+#埋藏之刃的上限"
+   ],
+   "ranges": [
+    [
+     1.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "BuriedBladeLimit"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+   "en": [
+    "#% increased Mana Cost Efficiency of Channelling Skills"
+   ],
+   "zh_hans": [
+    "吟唱技能的魔力消耗效能提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%引導技能的魔力消耗效用"
+   ],
+   "ranges": [
+    [
+     7.0,
+     15.0
+    ]
+   ],
+   "family": [
+    "ManaCostEfficiency"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordUlamanPrefixDamagingAilmentMagnitude": {
+   "en": [
+    "#% increased Magnitude of Damaging Ailments you inflict"
+   ],
+   "zh_hans": [
+    "你造成的伤害性异常状态强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%你所施加之傷害型異常狀態的幅度"
+   ],
+   "ranges": [
+    [
+     30.0,
+     42.0
+    ]
+   ],
+   "family": [
+    "AilmentEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Ulaman's",
+    "zh_hans": "乌拉曼的",
+    "zh_hant": "烏拉曼的"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+   "en": [
+    "#% increased Damage if you have used a skill from Ready Stance Recently"
+   ],
+   "zh_hans": [
+    "若你近期在准备姿态下使用过技能，伤害提高 #%"
+   ],
+   "zh_hant": [
+    "若你近期從準備姿態下使用過技能，增加#%傷害"
+   ],
+   "ranges": [
+    [
+     60.0,
+     79.0
+    ]
+   ],
+   "family": [
+    "ReadyStanceDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Ulaman's",
+    "zh_hans": "乌拉曼的",
+    "zh_hant": "烏拉曼的"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordUlamanSuffixDamagingAilmentDuration": {
+   "en": [
+    "#% increased Duration of Damaging Ailments on Enemies"
+   ],
+   "zh_hans": [
+    "敌人受到伤害性异常状态的持续时间延长 #%"
+   ],
+   "zh_hant": [
+    "增加#%敵人身上的傷害型異常狀態持續時間"
+   ],
+   "ranges": [
+    [
+     12.0,
+     22.0
+    ]
+   ],
+   "family": [
+    "DamagingAilmentDuration"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod1HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+   "en": [
+    "#% reduced Movement Speed Penalty while Readied"
+   ],
+   "zh_hans": [
+    "移动时使用预备姿态的移动速度惩罚降低 #%"
+   ],
+   "zh_hant": [
+    "減少#%在準備姿態下移動的移動速度懲罰"
+   ],
+   "ranges": [
+    [
+     22.0,
+     14.0
+    ]
+   ],
+   "family": [
+    "ReadyStanceMovementPenalty"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "classes": [
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
   "AbyssMod2HMaceAmanamuPrefixDamageAgainstFullyArmourBrokenEnemies": {
    "en": [
     "#% increased Damage against Enemies with Fully Broken Armour"
@@ -540,6 +912,378 @@
    "classes": [
     "Talismans",
     "Two_Hand_Maces"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
+   "en": [
+    "#% increased Attack Damage while Surrounded"
+   ],
+   "zh_hans": [
+    "被包围时攻击伤害提高 #%"
+   ],
+   "zh_hant": [
+    "被包圍時，增加#%攻擊傷害"
+   ],
+   "ranges": [
+    [
+     86.0,
+     99.0
+    ]
+   ],
+   "family": [
+    "AttackDamageWhileSurrounded"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordAmanamuPrefixSkillFromReadyStanceAreaOfEffect": {
+   "en": [
+    "Skills used while Readied have #% increased Area of Effect"
+   ],
+   "zh_hans": [
+    "蓄势状态下使用的技能效果区域提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%你在準備時所使用技能的範圍效果"
+   ],
+   "ranges": [
+    [
+     10.0,
+     20.0
+    ]
+   ],
+   "family": [
+    "AreaOfEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordAmanamuSuffixSkillFromReadyStanceEchoChance": {
+   "en": [
+    "Sword Skills used from Ready Stance have #% chance to be Echoed"
+   ],
+   "zh_hans": [
+    "在就绪姿态下使用的剑类技能有 #% 的几率被回响"
+   ],
+   "zh_hant": [
+    "從準備姿態下使用的劍技能有#%機率會被迴響"
+   ],
+   "ranges": [
+    [
+     12.0,
+     20.0
+    ]
+   ],
+   "family": [
+    "ReadiedSkillEchoChance"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordAmanamuSuffixSurroundedAreaOfEffect": {
+   "en": [
+    "#% increased Surrounded Area of Effect"
+   ],
+   "zh_hans": [
+    "被包围效果范围提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%被包圍的範圍效果"
+   ],
+   "ranges": [
+    [
+     15.0,
+     25.0
+    ]
+   ],
+   "family": [
+    "SurroundedAreaOfEffect"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordKurgalPrefixChannelingSkillDamage": {
+   "en": [
+    "Channelling Skills deal #% increased Damage"
+   ],
+   "zh_hans": [
+    "吟唱技能伤害提高 #%"
+   ],
+   "zh_hant": [
+    "引導技能增加#%傷害"
+   ],
+   "ranges": [
+    [
+     86.0,
+     99.0
+    ]
+   ],
+   "family": [
+    "ChannelledSkillDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordKurgalPrefixDamageWhile5BuriedBladesInPresence": {
+   "en": [
+    "#% increased Damage while at least 5 Buried Blades are in your Presence"
+   ],
+   "zh_hans": [
+    "在场至少有 5 把埋藏之刃时，伤害提高 #%"
+   ],
+   "zh_hant": [
+    "若你的存在範圍內至少有5把埋藏之刃，增加#%傷害"
+   ],
+   "ranges": [
+    [
+     86.0,
+     99.0
+    ]
+   ],
+   "family": [
+    "DamageWhileActiveBuriedBlades"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordKurgalSuffixBuriedBladeLimit": {
+   "en": [
+    "+# to Buried Blade Limit"
+   ],
+   "zh_hans": [
+    "+# 把埋藏之刃上限"
+   ],
+   "zh_hant": [
+    "+#埋藏之刃的上限"
+   ],
+   "ranges": [
+    [
+     2.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "BuriedBladeLimit"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordKurgalSuffixChannelingSkillManaCostEfficiency": {
+   "en": [
+    "#% increased Mana Cost Efficiency of Channelling Skills"
+   ],
+   "zh_hans": [
+    "吟唱技能的魔力消耗效能提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%引導技能的魔力消耗效用"
+   ],
+   "ranges": [
+    [
+     10.0,
+     20.0
+    ]
+   ],
+   "family": [
+    "ManaCostEfficiency"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordUlamanPrefixDamagingAilmentMagnitude": {
+   "en": [
+    "#% increased Magnitude of Damaging Ailments you inflict"
+   ],
+   "zh_hans": [
+    "你造成的伤害性异常状态强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%你所施加之傷害型異常狀態的幅度"
+   ],
+   "ranges": [
+    [
+     40.0,
+     64.0
+    ]
+   ],
+   "family": [
+    "AilmentEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Ulaman's",
+    "zh_hans": "乌拉曼的",
+    "zh_hant": "烏拉曼的"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordUlamanPrefixSkillFromReadyStanceDamage": {
+   "en": [
+    "#% increased Damage if you have used a skill from Ready Stance Recently"
+   ],
+   "zh_hans": [
+    "若你近期在准备姿态下使用过技能，伤害提高 #%"
+   ],
+   "zh_hant": [
+    "若你近期從準備姿態下使用過技能，增加#%傷害"
+   ],
+   "ranges": [
+    [
+     86.0,
+     99.0
+    ]
+   ],
+   "family": [
+    "ReadyStanceDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Ulaman's",
+    "zh_hans": "乌拉曼的",
+    "zh_hant": "烏拉曼的"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordUlamanSuffixDamagingAilmentDuration": {
+   "en": [
+    "#% increased Duration of Damaging Ailments on Enemies"
+   ],
+   "zh_hans": [
+    "敌人受到伤害性异常状态的持续时间延长 #%"
+   ],
+   "zh_hant": [
+    "增加#%敵人身上的傷害型異常狀態持續時間"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "family": [
+    "DamagingAilmentDuration"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "classes": [
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "AbyssMod2HSwordUlamanSuffixReadyStanceMovementPenaltyReduction": {
+   "en": [
+    "#% reduced Movement Speed Penalty while Readied"
+   ],
+   "zh_hans": [
+    "移动时使用预备姿态的移动速度惩罚降低 #%"
+   ],
+   "zh_hant": [
+    "減少#%在準備姿態下移動的移動速度懲罰"
+   ],
+   "ranges": [
+    [
+     30.0,
+     20.0
+    ]
+   ],
+   "family": [
+    "ReadyStanceMovementPenalty"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "classes": [
+    "Two_Hand_Swords"
    ],
    "essences": []
   },
@@ -2960,6 +3704,376 @@
    ],
    "essences": []
   },
+  "AbyssModDaggerAmanamuPrefixImpaleEffect": {
+   "en": [
+    "#% increased Impale Magnitude"
+   ],
+   "zh_hans": [
+    "穿刺强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%穿刺幅度"
+   ],
+   "ranges": [
+    [
+     15.0,
+     25.0
+    ]
+   ],
+   "family": [
+    "ImpaleEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerAmanamuPrefixRemnantEffect": {
+   "en": [
+    "Remnants you create have #% increased effect"
+   ],
+   "zh_hans": [
+    "你生成的残片效果提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%你產生的痕跡效果"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "family": [
+    "RemnantEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerAmanamuSuffixAdditionalRemnantChance": {
+   "en": [
+    "#% chance to create an additional Remnant"
+   ],
+   "zh_hans": [
+    "有 #% 的几率产生一个额外残片"
+   ],
+   "zh_hant": [
+    "有#%機率額外創造一道痕跡"
+   ],
+   "ranges": [
+    [
+     10.0,
+     20.0
+    ]
+   ],
+   "family": [
+    "ChanceForAdditionalRemnant"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerAmanamuSuffixMaximumImpales": {
+   "en": [
+    "You can apply +# Maximum Impales on targets"
+   ],
+   "zh_hans": [
+    "你可以对目标施加的穿刺上限 +#"
+   ],
+   "zh_hant": [
+    "+#你可以在目標身上施加的最大穿刺數量"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "family": [],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerKurgalPrefixDamageWithShades": {
+   "en": [
+    "#% increased damage with Shades"
+   ],
+   "zh_hans": [
+    "使用幽影造成的伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%幽影所造成的傷害"
+   ],
+   "ranges": [
+    [
+     60.0,
+     79.0
+    ]
+   ],
+   "family": [
+    "DamageWithShades"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerKurgalPrefixShadeLife": {
+   "en": [
+    "Shades have #% increased maximum Life"
+   ],
+   "zh_hans": [
+    "幽影生命上限提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%幽影最大生命"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "family": [
+    "ShadeLife"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerKurgalSuffixShadeDuration": {
+   "en": [
+    "#% increased Shade duration"
+   ],
+   "zh_hans": [
+    "幽影持续时间提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%幽影持續時間"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "family": [
+    "ShadeDuration"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerKurgalSuffixShadeLimit": {
+   "en": [
+    "+# to Shade Limit"
+   ],
+   "zh_hans": [
+    "+# 幽影上限"
+   ],
+   "zh_hant": [
+    "+#幽影上限"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "AdditionalShadeLimit"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerUlamanPrefixAmbushingSkillDamage": {
+   "en": [
+    "#% increased Damage with Ambushing Skills"
+   ],
+   "zh_hans": [
+    "伏击技能的伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%伏擊技能的傷害"
+   ],
+   "ranges": [
+    [
+     60.0,
+     79.0
+    ]
+   ],
+   "family": [
+    "AmbushDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Ulaman's",
+    "zh_hans": "乌拉曼的",
+    "zh_hant": "烏拉曼的"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerUlamanPrefixDaggerChanceToDoubleProjectiles": {
+   "en": [
+    "Dagger Skills have #% chance to double number of Projectiles fired"
+   ],
+   "zh_hans": [
+    "匕首技能有 #% 的几率使发射的投射物数量翻倍"
+   ],
+   "zh_hant": [
+    "匕首技能有#%機率使發射的投射物數量加倍"
+   ],
+   "ranges": [
+    [
+     15.0,
+     25.0
+    ]
+   ],
+   "family": [
+    "DaggerChanceToDoubleProjectiles"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Ulaman's",
+    "zh_hans": "乌拉曼的",
+    "zh_hant": "烏拉曼的"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerUlamanSuffixDaggerMeleeStrikeRange": {
+   "en": [
+    "+# metres to Melee Strike Range with Daggers"
+   ],
+   "zh_hans": [
+    "+# 米持匕首时的近战打击范围"
+   ],
+   "zh_hant": [
+    "持有匕首時，近戰打擊範圍+#公尺"
+   ],
+   "ranges": [
+    [
+     0.1,
+     0.3
+    ]
+   ],
+   "family": [
+    "MeleeStrikeRange"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "AbyssModDaggerUlamanSuffixMaximumDarkness": {
+   "en": [
+    "+# to Maximum Darkness"
+   ],
+   "zh_hans": [
+    "黑暗上限 +#"
+   ],
+   "zh_hant": [
+    "+#最大黑暗"
+   ],
+   "ranges": [
+    [
+     4.0,
+     8.0
+    ]
+   ],
+   "family": [
+    "MaximumDarkness"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
   "AbyssModFocusAmanamuPrefixCurseMagnitude": {
    "en": [
     "#% increased Curse Magnitudes"
@@ -2978,6 +4092,37 @@
    ],
    "family": [
     "CurseEffectiveness"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "Foci"
+   ],
+   "essences": []
+  },
+  "AbyssModFocusAmanamuPrefixGlobalMinionSkillLevels": {
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部召喚物技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
    ],
    "generation_type": "1",
    "level": 65,
@@ -3084,6 +4229,37 @@
    ],
    "essences": []
   },
+  "AbyssModFocusKurgalPrefixInvocationMoreSpellDamage": {
+   "en": [
+    "Invocated Spells deal #% more Damage"
+   ],
+   "zh_hans": [
+    "被唤起的法术造成的伤害总增 #%"
+   ],
+   "zh_hant": [
+    "已祈求的法術會造成#%更多傷害"
+   ],
+   "ranges": [
+    [
+     17.0,
+     25.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
+   },
+   "classes": [
+    "Foci"
+   ],
+   "essences": []
+  },
   "AbyssModFocusKurgalPrefixInvocationSpellDamage": {
    "en": [
     "Invocated Spells deal #% increased Damage"
@@ -3164,6 +4340,37 @@
    ],
    "family": [
     "AdditionalSpellTotem"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Ulaman's",
+    "zh_hans": "乌拉曼的",
+    "zh_hant": "烏拉曼的"
+   },
+   "classes": [
+    "Foci"
+   ],
+   "essences": []
+  },
+  "AbyssModFocusUlamanPrefixMoreSpellDamageWhileWieldingMeleeWeapon": {
+   "en": [
+    "#% more Spell Damage while wielding a Melee Weapon"
+   ],
+   "zh_hans": [
+    "持近战武器时，法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "裝備近戰武器時有#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     20.0,
+     25.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
    ],
    "generation_type": "1",
    "level": 65,
@@ -3342,6 +4549,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -3386,6 +4594,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -3430,6 +4639,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -3474,6 +4684,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -3518,6 +4729,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -3562,6 +4774,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -6581,6 +7794,37 @@
    ],
    "essences": []
   },
+  "AbyssModStaffAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+   "en": [
+    "#% more Spell Damage with Spells that cost Life"
+   ],
+   "zh_hans": [
+    "消耗生命的法术造成的法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "消耗生命的法術有#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     71.0,
+     81.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
   "AbyssModStaffAmanamuPrefixSpellDamageWithSpellsThatCostLife": {
    "en": [
     "#% increased Spell Damage with Spells that cost Life"
@@ -7108,6 +8352,417 @@
    ],
    "essences": []
   },
+  "AbyssModTrapAmanamuPrefixAdditionalImpaleExtractionSurpassingChance": {
+   "en": [
+    "#% Surpassing chance to extract an additional Impale"
+   ],
+   "zh_hans": [
+    "有 #% 溢出几率额外提取一层穿刺"
+   ],
+   "zh_hant": [
+    "#%滿溢機率穿刺可以被額外抽取一次"
+   ],
+   "ranges": [
+    [
+     30.0,
+     50.0
+    ]
+   ],
+   "family": [
+    "ImpaleSurpassingChanceExtraction"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapAmanamuPrefixImpaleEffect": {
+   "en": [
+    "#% increased Impale Magnitude"
+   ],
+   "zh_hans": [
+    "穿刺强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%穿刺幅度"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "family": [
+    "ImpaleEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapAmanamuSuffixAmbushingSkillImmobilisationBuildup": {
+   "en": [
+    "#% increased Immobilisation Buildup with Ambushing Skills"
+   ],
+   "zh_hans": [
+    "伏击技能的不可移动积蓄值提高 #%"
+   ],
+   "zh_hant": [
+    "伏擊技能增加#%禁錮累積"
+   ],
+   "ranges": [
+    [
+     25.0,
+     35.0
+    ]
+   ],
+   "family": [
+    "AmbushImmobilisationBuildup"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapAmanamuSuffixMaximumImpales": {
+   "en": [
+    "You can apply +# Maximum Impales on targets"
+   ],
+   "zh_hans": [
+    "你可以对目标施加的穿刺上限 +#"
+   ],
+   "zh_hant": [
+    "+#你可以在目標身上施加的最大穿刺數量"
+   ],
+   "ranges": [
+    [
+     3.0,
+     5.0
+    ]
+   ],
+   "family": [
+    "AdditionalMaximumImpale"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+   "en": [
+    "Skills which Throw Traps have +# Cooldown Uses"
+   ],
+   "zh_hans": [
+    "陷阱投掷技能 +# 冷却时间次数"
+   ],
+   "zh_hant": [
+    "投擲陷阱的技能+#冷卻使用次數"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "TrapAdditionalCooldown"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapKurgalPrefixHazardAreaOfEffect": {
+   "en": [
+    "#% increased Hazard Area of Effect"
+   ],
+   "zh_hans": [
+    "危害效果范围提高 #%"
+   ],
+   "zh_hant": [
+    "危險增加#%範圍效果"
+   ],
+   "ranges": [
+    [
+     10.0,
+     20.0
+    ]
+   ],
+   "family": [
+    "HazardAreaOfEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapKurgalSuffixHazardImmobilisationBuildup": {
+   "en": [
+    "#% increased Hazard Immobilisation buildup"
+   ],
+   "zh_hans": [
+    "危害的不可移动积蓄提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%危險的禁錮累積"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "family": [
+    "HazardImmobilisationBuildup"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapKurgalSuffixTrapCooldownRecoveryRate": {
+   "en": [
+    "#% increased Cooldown Recovery Rate for throwing Traps"
+   ],
+   "zh_hans": [
+    "投掷陷阱冷却回复速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投擲陷阱的 冷卻時間恢復率"
+   ],
+   "ranges": [
+    [
+     15.0,
+     25.0
+    ]
+   ],
+   "family": [
+    "TrapCooldownRecovery"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapUlamanPrefixDamagingAilmentMagnitude": {
+   "en": [
+    "#% increased Magnitude of Damaging Ailments you inflict"
+   ],
+   "zh_hans": [
+    "你造成的伤害性异常状态强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%你所施加之傷害型異常狀態的幅度"
+   ],
+   "ranges": [
+    [
+     40.0,
+     64.0
+    ]
+   ],
+   "family": [
+    "AilmentEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Ulaman's",
+    "zh_hans": "乌拉曼的",
+    "zh_hant": "烏拉曼的"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapUlamanPrefixTrapSurpassingRearmChance": {
+   "en": [
+    "Traps have #% Surpassing Chance to Rearm"
+   ],
+   "zh_hans": [
+    "陷阱有 #% 溢出几率重新武装"
+   ],
+   "zh_hant": [
+    "陷阱有#%滿溢機率會於觸發後再次武裝"
+   ],
+   "ranges": [
+    [
+     15.0,
+     25.0
+    ]
+   ],
+   "family": [
+    "TrapRearmChance"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Ulaman's",
+    "zh_hans": "乌拉曼的",
+    "zh_hant": "烏拉曼的"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapUlamanSuffixAmbushingSkillCriticalHitChance": {
+   "en": [
+    "#% increased Critical Hit chance with Ambushing Skills"
+   ],
+   "zh_hans": [
+    "伏击技能的暴击率提高 #%"
+   ],
+   "zh_hant": [
+    "伏擊技能增加#%暴擊率"
+   ],
+   "ranges": [
+    [
+     30.0,
+     40.0
+    ]
+   ],
+   "family": [
+    "IncreasedCriticalStrikeChanceForAmbushingHits"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModTrapUlamanSuffixTrapLimit": {
+   "en": [
+    "+# to Trap Limit"
+   ],
+   "zh_hans": [
+    "+# 陷阱上限"
+   ],
+   "zh_hant": [
+    "+#陷阱上限"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "TrapGlobalLimit"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "AbyssModWandAmanamuPrefixHybridMoreSpellAndIncreasedMinionDamage": {
+   "en": [
+    "#% more Spell Damage",
+    "Minions deal #% increased Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "召唤生物的伤害提高 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "增加#%召喚物造成的傷害"
+   ],
+   "ranges": [
+    [
+     33.0,
+     37.0
+    ],
+    [
+     55.0,
+     64.0
+    ]
+   ],
+   "family": [
+    "MinionDamage",
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
   "AbyssModWandAmanamuPrefixHybridSpellAndMinionDamage": {
    "en": [
     "#% increased Spell Damage",
@@ -7165,6 +8820,37 @@
    ],
    "family": [
     "WeaponDamageTypePrefix"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "AbyssModWandAmanamuPrefixMoreSpellDamageWithSpellsThatCostLife": {
+   "en": [
+    "#% more Spell Damage with Spells that cost Life"
+   ],
+   "zh_hans": [
+    "消耗生命的法术造成的法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "消耗生命的法術有#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     43.0,
+     49.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
    ],
    "generation_type": "1",
    "level": 65,
@@ -7304,6 +8990,37 @@
     "en": "of Amanamu",
     "zh_hans": "阿曼娜姆之",
     "zh_hant": "阿姆那姆之"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "AbyssModWandKurgalPrefixInvocatedMoreSpellDamage": {
+   "en": [
+    "Invocated Spells deal #% more Damage"
+   ],
+   "zh_hans": [
+    "被唤起的法术造成的伤害总增 #%"
+   ],
+   "zh_hant": [
+    "已祈求的法術會造成#%更多傷害"
+   ],
+   "ranges": [
+    [
+     45.0,
+     55.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
    },
    "classes": [
     "Wands"
@@ -7886,7 +9603,6 @@
    },
    "classes": [
     "Gloves",
-    "Quivers",
     "Rings"
    ],
    "essences": []
@@ -8219,7 +9935,6 @@
    },
    "classes": [
     "Gloves",
-    "Quivers",
     "Rings"
    ],
    "essences": []
@@ -8552,7 +10267,6 @@
    },
    "classes": [
     "Gloves",
-    "Quivers",
     "Rings"
    ],
    "essences": []
@@ -9133,6 +10847,38 @@
    ],
    "essences": []
   },
+  "AdditionalFissure1": {
+   "en": [
+    "Skills which create Fissures have a #% chance to create an additional Fissure"
+   ],
+   "zh_hans": [
+    "生成裂缝的技能有 #% 几率生成一道额外裂缝"
+   ],
+   "zh_hant": [
+    "創造裂縫的技能有#%機率創造額外一道裂縫"
+   ],
+   "ranges": [
+    [
+     40.0,
+     60.0
+    ]
+   ],
+   "family": [
+    "FissureChance"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "affix": {
+    "en": "of Earthshattering",
+    "zh_hans": "裂地之",
+    "zh_hant": "碎地之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "Two_Hand_Maces"
+   ],
+   "essences": []
+  },
   "AdditionalPhysicalDamageReduction1": {
    "en": [
     "#% additional Physical Damage Reduction"
@@ -9285,6 +11031,70 @@
    },
    "classes": [
     "Shields"
+   ],
+   "essences": []
+  },
+  "AftershockChance1": {
+   "en": [
+    "#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
+   ],
+   "zh_hans": [
+    "你亲自使用的猛击技能有 #% 的溢出几率造成一次余震"
+   ],
+   "zh_hant": [
+    "由你自身使用的重擊技能有#%滿溢機率造成餘震"
+   ],
+   "ranges": [
+    [
+     11.0,
+     20.0
+    ]
+   ],
+   "family": [
+    "AftershockChance"
+   ],
+   "generation_type": "2",
+   "level": 50,
+   "affix": {
+    "en": "of Tremors",
+    "zh_hans": "震动之",
+    "zh_hant": "震顫之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "Two_Hand_Maces"
+   ],
+   "essences": []
+  },
+  "AftershockChance2": {
+   "en": [
+    "#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
+   ],
+   "zh_hans": [
+    "你亲自使用的猛击技能有 #% 的溢出几率造成一次余震"
+   ],
+   "zh_hant": [
+    "由你自身使用的重擊技能有#%滿溢機率造成餘震"
+   ],
+   "ranges": [
+    [
+     21.0,
+     30.0
+    ]
+   ],
+   "family": [
+    "AftershockChance"
+   ],
+   "generation_type": "2",
+   "level": 70,
+   "affix": {
+    "en": "of the Earthquake",
+    "zh_hans": "地震之",
+    "zh_hant": "震地之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "Two_Hand_Maces"
    ],
    "essences": []
   },
@@ -9819,6 +11629,58 @@
     }
    ]
   },
+  "AlloyAccuracyCritChanceHybrid1": {
+   "en": [
+    "+# to Accuracy Rating",
+    "#% increased Critical Hit Chance"
+   ],
+   "zh_hans": [
+    "+# 命中值",
+    "暴击率提高 #%"
+   ],
+   "zh_hant": [
+    "+#命中值",
+    "增加#%暴擊率"
+   ],
+   "ranges": [
+    [
+     327.0,
+     427.0
+    ],
+    [
+     5.0,
+     8.0
+    ]
+   ],
+   "family": [
+    "IncreasedAccuracy"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "classes": [
+    "Bows",
+    "Crossbows",
+    "Daggers",
+    "Flails",
+    "One_Hand_Axes",
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Quarterstaves",
+    "Spears",
+    "Talismans",
+    "Traps",
+    "Two_Hand_Axes",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": [
+    {
+     "en": "Celestial Alloy",
+     "zh_hans": "天界合金",
+     "zh_hant": "星界合金"
+    }
+   ]
+  },
   "AlloyAilmentMagnitude1": {
    "en": [
     "#% increased Magnitude of Ailments you inflict"
@@ -9851,6 +11713,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -10033,6 +11896,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -10417,6 +12281,7 @@
     "Spears",
     "Staves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords",
@@ -10821,6 +12686,7 @@
     "Spears",
     "Staves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords",
@@ -11753,6 +13619,74 @@
    ],
    "essences": []
   },
+  "ArmourBreak1": {
+   "en": [
+    "Break #% increased Armour"
+   ],
+   "zh_hans": [
+    "粉碎的护甲提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%護甲值破壞"
+   ],
+   "ranges": [
+    [
+     50.0,
+     75.0
+    ]
+   ],
+   "family": [
+    "ArmourBreak"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "affix": {
+    "en": "of Cracking",
+    "zh_hans": "爆裂之",
+    "zh_hant": "龜裂之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "ArmourBreak2": {
+   "en": [
+    "Break #% increased Armour"
+   ],
+   "zh_hans": [
+    "粉碎的护甲提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%護甲值破壞"
+   ],
+   "ranges": [
+    [
+     76.0,
+     100.0
+    ]
+   ],
+   "family": [
+    "ArmourBreak"
+   ],
+   "generation_type": "2",
+   "level": 70,
+   "affix": {
+    "en": "of Shattering",
+    "zh_hans": "碎离之",
+    "zh_hant": "粉碎之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
   "ArrowPierceChance1": {
    "en": [
     "#% chance to Pierce an Enemy"
@@ -12549,6 +14483,161 @@
     "Body_Armours",
     "Bucklers",
     "Shields"
+   ],
+   "essences": []
+  },
+  "BeltFlaskChargeGeneration1": {
+   "en": [
+    "Flasks gain # charges per Second"
+   ],
+   "zh_hans": [
+    "药剂每秒获得 # 次充能"
+   ],
+   "zh_hant": [
+    "藥劑每秒獲得#充能"
+   ],
+   "ranges": [
+    [
+     0.3,
+     0.35
+    ]
+   ],
+   "family": [
+    "FlaskChargeGeneration"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Lush",
+    "zh_hans": "豪华的",
+    "zh_hant": "蒼鬱的"
+   },
+   "classes": [
+    "Belts"
+   ],
+   "essences": []
+  },
+  "BeltFlaskChargeGeneration2": {
+   "en": [
+    "Flasks gain # charges per Second"
+   ],
+   "zh_hans": [
+    "药剂每秒获得 # 次充能"
+   ],
+   "zh_hant": [
+    "藥劑每秒獲得#充能"
+   ],
+   "ranges": [
+    [
+     0.37,
+     0.42
+    ]
+   ],
+   "family": [
+    "FlaskChargeGeneration"
+   ],
+   "generation_type": "1",
+   "level": 16,
+   "affix": {
+    "en": "Flourishing",
+    "zh_hans": "昌盛的",
+    "zh_hant": "繁茂的"
+   },
+   "classes": [
+    "Belts"
+   ],
+   "essences": []
+  },
+  "BeltFlaskChargeGeneration3": {
+   "en": [
+    "Flasks gain # charges per Second"
+   ],
+   "zh_hans": [
+    "药剂每秒获得 # 次充能"
+   ],
+   "zh_hant": [
+    "藥劑每秒獲得#充能"
+   ],
+   "ranges": [
+    [
+     0.43,
+     0.48
+    ]
+   ],
+   "family": [
+    "FlaskChargeGeneration"
+   ],
+   "generation_type": "1",
+   "level": 32,
+   "affix": {
+    "en": "Fecund",
+    "zh_hans": "丰饶的",
+    "zh_hant": "豐饒的"
+   },
+   "classes": [
+    "Belts"
+   ],
+   "essences": []
+  },
+  "BeltFlaskChargeGeneration4": {
+   "en": [
+    "Flasks gain # charges per Second"
+   ],
+   "zh_hans": [
+    "药剂每秒获得 # 次充能"
+   ],
+   "zh_hant": [
+    "藥劑每秒獲得#充能"
+   ],
+   "ranges": [
+    [
+     0.5,
+     0.55
+    ]
+   ],
+   "family": [
+    "FlaskChargeGeneration"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "affix": {
+    "en": "Verdant",
+    "zh_hans": "翠绿的",
+    "zh_hant": "翠綠的"
+   },
+   "classes": [
+    "Belts"
+   ],
+   "essences": []
+  },
+  "BeltFlaskChargeGeneration5": {
+   "en": [
+    "Flasks gain # charges per Second"
+   ],
+   "zh_hans": [
+    "药剂每秒获得 # 次充能"
+   ],
+   "zh_hant": [
+    "藥劑每秒獲得#充能"
+   ],
+   "ranges": [
+    [
+     0.57,
+     0.62
+    ]
+   ],
+   "family": [
+    "FlaskChargeGeneration"
+   ],
+   "generation_type": "1",
+   "level": 75,
+   "affix": {
+    "en": "Sylvan",
+    "zh_hans": "林荫的",
+    "zh_hant": "林木的"
+   },
+   "classes": [
+    "Belts"
    ],
    "essences": []
   },
@@ -15060,6 +17149,107 @@
    },
    "classes": [
     "Amulets"
+   ],
+   "essences": []
+  },
+  "ChanceForAdditionalEndurance1": {
+   "en": [
+    "#% chance when you gain an Endurance Charge to gain an additional Endurance Charge"
+   ],
+   "zh_hans": [
+    "获得耐力球时有 #% 的几率额外获得一个耐力球"
+   ],
+   "zh_hant": [
+    "當你獲得一顆耐力球時，有#%機率獲得一顆額外的耐力球"
+   ],
+   "ranges": [
+    [
+     30.0,
+     50.0
+    ]
+   ],
+   "family": [
+    "AdditionalChargeChance"
+   ],
+   "generation_type": "2",
+   "level": 50,
+   "affix": {
+    "en": "of Endurance",
+    "zh_hans": "耐久之",
+    "zh_hant": "耐力之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "Talismans",
+    "Two_Hand_Maces"
+   ],
+   "essences": []
+  },
+  "ChanceForAdditionalFrenzy1": {
+   "en": [
+    "#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
+   ],
+   "zh_hans": [
+    "获得狂怒球时有 #% 的几率额外获得一个狂怒球"
+   ],
+   "zh_hant": [
+    "當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球"
+   ],
+   "ranges": [
+    [
+     30.0,
+     50.0
+    ]
+   ],
+   "family": [
+    "AdditionalChargeChance"
+   ],
+   "generation_type": "2",
+   "level": 50,
+   "affix": {
+    "en": "of Frenzy",
+    "zh_hans": "狂怒之",
+    "zh_hant": "狂怒之"
+   },
+   "classes": [
+    "Bows",
+    "One_Hand_Swords",
+    "Spears",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "ChanceForAdditionalPower1": {
+   "en": [
+    "#% chance when you gain a Power Charge to gain an additional Power Charge"
+   ],
+   "zh_hans": [
+    "获得暴击球时有 #% 的几率额外获得一个暴击球"
+   ],
+   "zh_hant": [
+    "當你獲得一顆暴擊球時，有#%機率獲得一顆額外的暴擊球"
+   ],
+   "ranges": [
+    [
+     30.0,
+     50.0
+    ]
+   ],
+   "family": [
+    "AdditionalChargeChance"
+   ],
+   "generation_type": "2",
+   "level": 50,
+   "affix": {
+    "en": "of Power",
+    "zh_hans": "暴击之",
+    "zh_hant": "暴擊之"
+   },
+   "classes": [
+    "Quarterstaves",
+    "Staves",
+    "Talismans",
+    "Wands"
    ],
    "essences": []
   },
@@ -19751,6 +21941,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -19823,6 +22014,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -19895,6 +22087,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -19967,6 +22160,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -20149,6 +22343,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -20248,6 +22443,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -20376,6 +22572,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -20928,6 +23125,7 @@
     "Spears",
     "Staves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords",
@@ -22420,36 +24618,7 @@
    "generation_type": "3",
    "level": 1,
    "classes": [
-    "Amulets",
-    "Belts",
-    "Body_Armours",
-    "Boots",
-    "Bows",
-    "Bucklers",
-    "Claws",
-    "Crossbows",
-    "Daggers",
-    "Flails",
-    "Foci",
-    "Gloves",
-    "Helmets",
-    "Jewels",
-    "One_Hand_Axes",
-    "One_Hand_Maces",
-    "One_Hand_Swords",
-    "Quarterstaves",
-    "Quivers",
-    "Rings",
-    "Sceptres",
-    "Shields",
-    "Spears",
-    "Staves",
-    "Talismans",
-    "Traps",
-    "Two_Hand_Axes",
-    "Two_Hand_Maces",
-    "Two_Hand_Swords",
-    "Wands"
+    "Jewels"
    ],
    "essences": []
   },
@@ -22475,36 +24644,7 @@
    "generation_type": "3",
    "level": 1,
    "classes": [
-    "Amulets",
-    "Belts",
-    "Body_Armours",
-    "Boots",
-    "Bows",
-    "Bucklers",
-    "Claws",
-    "Crossbows",
-    "Daggers",
-    "Flails",
-    "Foci",
-    "Gloves",
-    "Helmets",
-    "Jewels",
-    "One_Hand_Axes",
-    "One_Hand_Maces",
-    "One_Hand_Swords",
-    "Quarterstaves",
-    "Quivers",
-    "Rings",
-    "Sceptres",
-    "Shields",
-    "Spears",
-    "Staves",
-    "Talismans",
-    "Traps",
-    "Two_Hand_Axes",
-    "Two_Hand_Maces",
-    "Two_Hand_Swords",
-    "Wands"
+    "Jewels"
    ],
    "essences": []
   },
@@ -22530,36 +24670,7 @@
    "generation_type": "3",
    "level": 1,
    "classes": [
-    "Amulets",
-    "Belts",
-    "Body_Armours",
-    "Boots",
-    "Bows",
-    "Bucklers",
-    "Claws",
-    "Crossbows",
-    "Daggers",
-    "Flails",
-    "Foci",
-    "Gloves",
-    "Helmets",
-    "Jewels",
-    "One_Hand_Axes",
-    "One_Hand_Maces",
-    "One_Hand_Swords",
-    "Quarterstaves",
-    "Quivers",
-    "Rings",
-    "Sceptres",
-    "Shields",
-    "Spears",
-    "Staves",
-    "Talismans",
-    "Traps",
-    "Two_Hand_Axes",
-    "Two_Hand_Maces",
-    "Two_Hand_Swords",
-    "Wands"
+    "Jewels"
    ],
    "essences": []
   },
@@ -22585,36 +24696,7 @@
    "generation_type": "3",
    "level": 1,
    "classes": [
-    "Amulets",
-    "Belts",
-    "Body_Armours",
-    "Boots",
-    "Bows",
-    "Bucklers",
-    "Claws",
-    "Crossbows",
-    "Daggers",
-    "Flails",
-    "Foci",
-    "Gloves",
-    "Helmets",
-    "Jewels",
-    "One_Hand_Axes",
-    "One_Hand_Maces",
-    "One_Hand_Swords",
-    "Quarterstaves",
-    "Quivers",
-    "Rings",
-    "Sceptres",
-    "Shields",
-    "Spears",
-    "Staves",
-    "Talismans",
-    "Traps",
-    "Two_Hand_Axes",
-    "Two_Hand_Maces",
-    "Two_Hand_Swords",
-    "Wands"
+    "Jewels"
    ],
    "essences": []
   },
@@ -22640,36 +24722,7 @@
    "generation_type": "3",
    "level": 1,
    "classes": [
-    "Amulets",
-    "Belts",
-    "Body_Armours",
-    "Boots",
-    "Bows",
-    "Bucklers",
-    "Claws",
-    "Crossbows",
-    "Daggers",
-    "Flails",
-    "Foci",
-    "Gloves",
-    "Helmets",
-    "Jewels",
-    "One_Hand_Axes",
-    "One_Hand_Maces",
-    "One_Hand_Swords",
-    "Quarterstaves",
-    "Quivers",
-    "Rings",
-    "Sceptres",
-    "Shields",
-    "Spears",
-    "Staves",
-    "Talismans",
-    "Traps",
-    "Two_Hand_Axes",
-    "Two_Hand_Maces",
-    "Two_Hand_Swords",
-    "Wands"
+    "Jewels"
    ],
    "essences": []
   },
@@ -22695,36 +24748,7 @@
    "generation_type": "3",
    "level": 1,
    "classes": [
-    "Amulets",
-    "Belts",
-    "Body_Armours",
-    "Boots",
-    "Bows",
-    "Bucklers",
-    "Claws",
-    "Crossbows",
-    "Daggers",
-    "Flails",
-    "Foci",
-    "Gloves",
-    "Helmets",
-    "Jewels",
-    "One_Hand_Axes",
-    "One_Hand_Maces",
-    "One_Hand_Swords",
-    "Quarterstaves",
-    "Quivers",
-    "Rings",
-    "Sceptres",
-    "Shields",
-    "Spears",
-    "Staves",
-    "Talismans",
-    "Traps",
-    "Two_Hand_Axes",
-    "Two_Hand_Maces",
-    "Two_Hand_Swords",
-    "Wands"
+    "Jewels"
    ],
    "essences": []
   },
@@ -22750,36 +24774,7 @@
    "generation_type": "3",
    "level": 1,
    "classes": [
-    "Amulets",
-    "Belts",
-    "Body_Armours",
-    "Boots",
-    "Bows",
-    "Bucklers",
-    "Claws",
-    "Crossbows",
-    "Daggers",
-    "Flails",
-    "Foci",
-    "Gloves",
-    "Helmets",
-    "Jewels",
-    "One_Hand_Axes",
-    "One_Hand_Maces",
-    "One_Hand_Swords",
-    "Quarterstaves",
-    "Quivers",
-    "Rings",
-    "Sceptres",
-    "Shields",
-    "Spears",
-    "Staves",
-    "Talismans",
-    "Traps",
-    "Two_Hand_Axes",
-    "Two_Hand_Maces",
-    "Two_Hand_Swords",
-    "Wands"
+    "Jewels"
    ],
    "essences": []
   },
@@ -23009,6 +25004,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -23081,6 +25077,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -23153,6 +25150,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -23225,6 +25223,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -23407,6 +25406,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -23506,6 +25506,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -23634,6 +25635,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -24186,6 +26188,7 @@
     "Spears",
     "Staves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords",
@@ -24440,6 +26443,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -24504,6 +26508,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -24771,8 +26776,7 @@
     "zh_hant": "怒火之"
    },
    "classes": [
-    "Amulets",
-    "Gloves"
+    "Amulets"
    ],
    "essences": []
   },
@@ -24803,8 +26807,7 @@
     "zh_hant": "憤怒之"
    },
    "classes": [
-    "Amulets",
-    "Gloves"
+    "Amulets"
    ],
    "essences": []
   },
@@ -24835,8 +26838,7 @@
     "zh_hant": "狂怒之"
    },
    "classes": [
-    "Amulets",
-    "Gloves"
+    "Amulets"
    ],
    "essences": []
   },
@@ -24905,8 +26907,7 @@
     "zh_hant": "狂暴之"
    },
    "classes": [
-    "Amulets",
-    "Gloves"
+    "Amulets"
    ],
    "essences": []
   },
@@ -24969,6 +26970,7 @@
    },
    "classes": [
     "Amulets",
+    "Gloves",
     "Helmets"
    ],
    "essences": []
@@ -25001,6 +27003,7 @@
    },
    "classes": [
     "Amulets",
+    "Gloves",
     "Helmets"
    ],
    "essences": []
@@ -25033,6 +27036,7 @@
    },
    "classes": [
     "Amulets",
+    "Gloves",
     "Helmets"
    ],
    "essences": []
@@ -25065,6 +27069,7 @@
    },
    "classes": [
     "Amulets",
+    "Gloves",
     "Helmets"
    ],
    "essences": []
@@ -25097,6 +27102,7 @@
    },
    "classes": [
     "Amulets",
+    "Gloves",
     "Helmets"
    ],
    "essences": []
@@ -25253,6 +27259,70 @@
    },
    "classes": [
     "Rings"
+   ],
+   "essences": []
+  },
+  "CurseMagnitude1": {
+   "en": [
+    "#% increased Curse Magnitudes"
+   ],
+   "zh_hans": [
+    "诅咒强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%詛咒幅度"
+   ],
+   "ranges": [
+    [
+     13.0,
+     18.0
+    ]
+   ],
+   "family": [
+    "CurseEffectiveness"
+   ],
+   "generation_type": "2",
+   "level": 45,
+   "affix": {
+    "en": "of Affliction",
+    "zh_hans": "苦难之",
+    "zh_hant": "苦難之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
+   ],
+   "essences": []
+  },
+  "CurseMagnitude2": {
+   "en": [
+    "#% increased Curse Magnitudes"
+   ],
+   "zh_hans": [
+    "诅咒强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%詛咒幅度"
+   ],
+   "ranges": [
+    [
+     19.0,
+     25.0
+    ]
+   ],
+   "family": [
+    "CurseEffectiveness"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "affix": {
+    "en": "of Torment",
+    "zh_hans": "折磨之",
+    "zh_hant": "折磨之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
    ],
    "essences": []
   },
@@ -25885,6 +27955,142 @@
    },
    "classes": [
     "Quivers"
+   ],
+   "essences": []
+  },
+  "DamagingAilmentMagnitude1": {
+   "en": [
+    "#% increased Magnitude of Damaging Ailments you inflict"
+   ],
+   "zh_hans": [
+    "你造成的伤害性异常状态强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%你所施加之傷害型異常狀態的幅度"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "family": [
+    "AilmentEffect"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "affix": {
+    "en": "of Slow Demise",
+    "zh_hans": "慢死之",
+    "zh_hant": "緩慢消亡之"
+   },
+   "classes": [
+    "Bows",
+    "Crossbows",
+    "Daggers",
+    "One_Hand_Swords",
+    "Spears",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "DamagingAilmentMagnitude2": {
+   "en": [
+    "#% increased Magnitude of Damaging Ailments you inflict"
+   ],
+   "zh_hans": [
+    "你造成的伤害性异常状态强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%你所施加之傷害型異常狀態的幅度"
+   ],
+   "ranges": [
+    [
+     31.0,
+     45.0
+    ]
+   ],
+   "family": [
+    "AilmentEffect"
+   ],
+   "generation_type": "2",
+   "level": 70,
+   "affix": {
+    "en": "of Degeneration",
+    "zh_hans": "恶化之",
+    "zh_hant": "衰變之"
+   },
+   "classes": [
+    "Bows",
+    "Crossbows",
+    "Daggers",
+    "One_Hand_Swords",
+    "Spears",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "DecayGain1": {
+   "en": [
+    "#% increased Decay inflicted"
+   ],
+   "zh_hans": [
+    "施加的腐蚀提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%施加的腐蝕"
+   ],
+   "ranges": [
+    [
+     31.0,
+     37.0
+    ]
+   ],
+   "family": [
+    "IncreasedDecay"
+   ],
+   "generation_type": "2",
+   "level": 45,
+   "affix": {
+    "en": "of Rot",
+    "zh_hans": "腐朽之",
+    "zh_hant": "腐爛之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
+   ],
+   "essences": []
+  },
+  "DecayGain2": {
+   "en": [
+    "#% increased Decay inflicted"
+   ],
+   "zh_hans": [
+    "施加的腐蚀提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%施加的腐蝕"
+   ],
+   "ranges": [
+    [
+     41.0,
+     57.0
+    ]
+   ],
+   "family": [
+    "IncreasedDecay"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "affix": {
+    "en": "of Putrefaction",
+    "zh_hans": "腐烂之",
+    "zh_hant": "腐敗之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
    ],
    "essences": []
   },
@@ -27564,6 +29770,68 @@
    ],
    "essences": []
   },
+  "DruidShapeshiftEffect1": {
+   "en": [
+    "#% increased bonuses gained from Shapeshifting forms"
+   ],
+   "zh_hans": [
+    "从变形形态获得的加成提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%在型態之間變形所獲得的加成"
+   ],
+   "ranges": [
+    [
+     10.0,
+     19.0
+    ]
+   ],
+   "family": [
+    "DruidShapeshiftEffect"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "affix": {
+    "en": "of the Pelt",
+    "zh_hans": "剥皮之",
+    "zh_hant": "堅皮之"
+   },
+   "classes": [
+    "Talismans"
+   ],
+   "essences": []
+  },
+  "DruidShapeshiftEffect2": {
+   "en": [
+    "#% increased bonuses gained from Shapeshifting forms"
+   ],
+   "zh_hans": [
+    "从变形形态获得的加成提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%在型態之間變形所獲得的加成"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "family": [
+    "DruidShapeshiftEffect"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "affix": {
+    "en": "of Ezomyr",
+    "zh_hans": "艾兹麦之",
+    "zh_hant": "艾茲麥之"
+   },
+   "classes": [
+    "Talismans"
+   ],
+   "essences": []
+  },
   "EnergyShieldRechargeRate4": {
    "en": [
     "#% increased Energy Shield Recharge Rate"
@@ -27845,6 +30113,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -28044,6 +30313,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -28119,6 +30389,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -28194,6 +30465,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -28269,6 +30541,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -28630,6 +30903,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -28840,6 +31114,38 @@
     }
    ]
   },
+  "EssenceSpellSkillLevel1HPrefix1": {
+   "en": [
+    "+# to Level of all Spell Skills"
+   ],
+   "zh_hans": [
+    "所有法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 72,
+   "classes": [
+    "Wands"
+   ],
+   "essences": [
+    {
+     "en": "Perfect Essence of Sorcery",
+     "zh_hans": "完美魔法精华",
+     "zh_hant": "完美巫術精髓"
+    }
+   ]
+  },
   "EssenceSpellSkillLevel2H1": {
    "en": [
     "+# to Level of all Spell Skills"
@@ -28860,6 +31166,38 @@
     "IncreaseSocketedGemLevel"
    ],
    "generation_type": "2",
+   "level": 72,
+   "classes": [
+    "Staves"
+   ],
+   "essences": [
+    {
+     "en": "Perfect Essence of Sorcery",
+     "zh_hans": "完美魔法精华",
+     "zh_hant": "完美巫術精髓"
+    }
+   ]
+  },
+  "EssenceSpellSkillLevel2HPrefix1": {
+   "en": [
+    "+# to Level of all Spell Skills"
+   ],
+   "zh_hans": [
+    "所有法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
    "level": 72,
    "classes": [
     "Staves"
@@ -29082,6 +31420,70 @@
     "Body_Armours",
     "Bucklers",
     "Shields"
+   ],
+   "essences": []
+  },
+  "ExposureEffect1": {
+   "en": [
+    "#% increased Exposure Effect"
+   ],
+   "zh_hans": [
+    "曝露效果提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%曝曬效果"
+   ],
+   "ranges": [
+    [
+     25.0,
+     40.0
+    ]
+   ],
+   "family": [
+    "ExposureEffect"
+   ],
+   "generation_type": "2",
+   "level": 40,
+   "affix": {
+    "en": "of Decline",
+    "zh_hans": "颓败之",
+    "zh_hant": "衰退之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
+   ],
+   "essences": []
+  },
+  "ExposureEffect2": {
+   "en": [
+    "#% increased Exposure Effect"
+   ],
+   "zh_hans": [
+    "曝露效果提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%曝曬效果"
+   ],
+   "ranges": [
+    [
+     41.0,
+     55.0
+    ]
+   ],
+   "family": [
+    "ExposureEffect"
+   ],
+   "generation_type": "2",
+   "level": 70,
+   "affix": {
+    "en": "of the Storms",
+    "zh_hans": "风暴之",
+    "zh_hant": "風暴之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
    ],
    "essences": []
   },
@@ -32419,7 +34821,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -32452,7 +34853,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -32485,7 +34885,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -32518,7 +34917,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -32551,7 +34949,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -33820,6 +36217,161 @@
    ],
    "essences": []
   },
+  "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Chaos Spell Skills"
+   ],
+   "zh_hans": [
+    "所有混沌法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部混沌法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Chaotic",
+    "zh_hans": "混沌的",
+    "zh_hant": "混沌的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Chaos Spell Skills"
+   ],
+   "zh_hans": [
+    "所有混沌法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部混沌法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 18,
+   "affix": {
+    "en": "Ruinous",
+    "zh_hans": "毁败的",
+    "zh_hant": "毀滅的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Chaos Spell Skills"
+   ],
+   "zh_hans": [
+    "所有混沌法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部混沌法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 36,
+   "affix": {
+    "en": "Cataclysmic",
+    "zh_hans": "灾变的",
+    "zh_hant": "災變的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Chaos Spell Skills"
+   ],
+   "zh_hans": [
+    "所有混沌法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部混沌法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "affix": {
+    "en": "Annihilating",
+    "zh_hans": "摧残的",
+    "zh_hant": "殲滅的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalChaosSpellGemsLevelTwoHandWeaponPrefix5": {
+   "en": [
+    "+# to Level of all Chaos Spell Skills"
+   ],
+   "zh_hans": [
+    "所有混沌法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部混沌法術技能等級"
+   ],
+   "ranges": [
+    [
+     5.0,
+     5.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 78,
+   "affix": {
+    "en": "Apocalyptic",
+    "zh_hans": "天启的",
+    "zh_hant": "末日的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
   "GlobalChaosSpellGemsLevelWeapon1": {
    "en": [
     "+# to Level of all Chaos Spell Skills"
@@ -33969,6 +36521,130 @@
     "en": "of Armageddon",
     "zh_hans": "末劫之",
     "zh_hant": "末日之"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalChaosSpellGemsLevelWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Chaos Spell Skills"
+   ],
+   "zh_hans": [
+    "所有混沌法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部混沌法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Chaotic",
+    "zh_hans": "混沌的",
+    "zh_hant": "混沌的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalChaosSpellGemsLevelWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Chaos Spell Skills"
+   ],
+   "zh_hans": [
+    "所有混沌法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部混沌法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 24,
+   "affix": {
+    "en": "Ruinous",
+    "zh_hans": "毁败的",
+    "zh_hant": "毀滅的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalChaosSpellGemsLevelWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Chaos Spell Skills"
+   ],
+   "zh_hans": [
+    "所有混沌法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部混沌法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 48,
+   "affix": {
+    "en": "Cataclysmic",
+    "zh_hans": "灾变的",
+    "zh_hant": "災變的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalChaosSpellGemsLevelWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Chaos Spell Skills"
+   ],
+   "zh_hans": [
+    "所有混沌法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部混沌法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 75,
+   "affix": {
+    "en": "Annihilating",
+    "zh_hans": "摧残的",
+    "zh_hant": "殲滅的"
    },
    "classes": [
     "Wands"
@@ -34130,6 +36806,161 @@
    ],
    "essences": []
   },
+  "GlobalColdSpellGemsLevelTwoHandWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Cold Spell Skills"
+   ],
+   "zh_hans": [
+    "所有冰霜法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部冰冷法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Icy",
+    "zh_hans": "结冰的",
+    "zh_hant": "結冰的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalColdSpellGemsLevelTwoHandWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Cold Spell Skills"
+   ],
+   "zh_hans": [
+    "所有冰霜法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部冰冷法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 18,
+   "affix": {
+    "en": "Snowing",
+    "zh_hans": "飘雪的",
+    "zh_hant": "飄雪的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalColdSpellGemsLevelTwoHandWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Cold Spell Skills"
+   ],
+   "zh_hans": [
+    "所有冰霜法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部冰冷法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 36,
+   "affix": {
+    "en": "Frostbitten",
+    "zh_hans": "霜噬的",
+    "zh_hant": "凍傷的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalColdSpellGemsLevelTwoHandWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Cold Spell Skills"
+   ],
+   "zh_hans": [
+    "所有冰霜法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部冰冷法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "affix": {
+    "en": "Glacial",
+    "zh_hans": "冰川的",
+    "zh_hant": "冰川的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalColdSpellGemsLevelTwoHandWeaponPrefix5": {
+   "en": [
+    "+# to Level of all Cold Spell Skills"
+   ],
+   "zh_hans": [
+    "所有冰霜法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部冰冷法術技能等級"
+   ],
+   "ranges": [
+    [
+     5.0,
+     5.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 78,
+   "affix": {
+    "en": "Winter's",
+    "zh_hans": "寒冬的",
+    "zh_hant": "寒冬的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
   "GlobalColdSpellGemsLevelWeapon1": {
    "en": [
     "+# to Level of all Cold Spell Skills"
@@ -34279,6 +37110,130 @@
     "en": "of Frostbite",
     "zh_hans": "霜噬之",
     "zh_hant": "凍傷之"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalColdSpellGemsLevelWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Cold Spell Skills"
+   ],
+   "zh_hans": [
+    "所有冰霜法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部冰冷法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Icy",
+    "zh_hans": "结冰的",
+    "zh_hant": "結冰的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalColdSpellGemsLevelWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Cold Spell Skills"
+   ],
+   "zh_hans": [
+    "所有冰霜法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部冰冷法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 24,
+   "affix": {
+    "en": "Snowing",
+    "zh_hans": "飘雪的",
+    "zh_hant": "飄雪的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalColdSpellGemsLevelWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Cold Spell Skills"
+   ],
+   "zh_hans": [
+    "所有冰霜法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部冰冷法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 48,
+   "affix": {
+    "en": "Frostbitten",
+    "zh_hans": "霜噬的",
+    "zh_hant": "凍傷的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalColdSpellGemsLevelWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Cold Spell Skills"
+   ],
+   "zh_hans": [
+    "所有冰霜法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部冰冷法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 75,
+   "affix": {
+    "en": "Glacial",
+    "zh_hans": "冰川的",
+    "zh_hant": "冰川的"
    },
    "classes": [
     "Wands"
@@ -34440,6 +37395,161 @@
    ],
    "essences": []
   },
+  "GlobalFireSpellGemsLevelTwoHandWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Fire Spell Skills"
+   ],
+   "zh_hans": [
+    "所有火焰法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部火焰法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Scorching",
+    "zh_hans": "酷热的",
+    "zh_hant": "酷熱的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalFireSpellGemsLevelTwoHandWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Fire Spell Skills"
+   ],
+   "zh_hans": [
+    "所有火焰法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部火焰法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 18,
+   "affix": {
+    "en": "Searing",
+    "zh_hans": "焚灭的",
+    "zh_hant": "燒灼的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalFireSpellGemsLevelTwoHandWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Fire Spell Skills"
+   ],
+   "zh_hans": [
+    "所有火焰法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部火焰法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 36,
+   "affix": {
+    "en": "Blazing",
+    "zh_hans": "炽烈的",
+    "zh_hant": "熾烈的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalFireSpellGemsLevelTwoHandWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Fire Spell Skills"
+   ],
+   "zh_hans": [
+    "所有火焰法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部火焰法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "affix": {
+    "en": "Immolating",
+    "zh_hans": "焚祭的",
+    "zh_hant": "獻祭的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalFireSpellGemsLevelTwoHandWeaponPrefix5": {
+   "en": [
+    "+# to Level of all Fire Spell Skills"
+   ],
+   "zh_hans": [
+    "所有火焰法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部火焰法術技能等級"
+   ],
+   "ranges": [
+    [
+     5.0,
+     5.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 78,
+   "affix": {
+    "en": "Infernal",
+    "zh_hans": "狱炎的",
+    "zh_hant": "獄炎的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
   "GlobalFireSpellGemsLevelWeapon1": {
    "en": [
     "+# to Level of all Fire Spell Skills"
@@ -34589,6 +37699,130 @@
     "en": "of Inferno",
     "zh_hans": "狱火之",
     "zh_hant": "獄火之"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalFireSpellGemsLevelWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Fire Spell Skills"
+   ],
+   "zh_hans": [
+    "所有火焰法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部火焰法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Scorching",
+    "zh_hans": "酷热的",
+    "zh_hant": "酷熱的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalFireSpellGemsLevelWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Fire Spell Skills"
+   ],
+   "zh_hans": [
+    "所有火焰法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部火焰法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 24,
+   "affix": {
+    "en": "Searing",
+    "zh_hans": "焚灭的",
+    "zh_hant": "燒灼的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalFireSpellGemsLevelWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Fire Spell Skills"
+   ],
+   "zh_hans": [
+    "所有火焰法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部火焰法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 48,
+   "affix": {
+    "en": "Blazing",
+    "zh_hans": "炽烈的",
+    "zh_hant": "熾烈的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalFireSpellGemsLevelWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Fire Spell Skills"
+   ],
+   "zh_hans": [
+    "所有火焰法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部火焰法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 75,
+   "affix": {
+    "en": "Immolating",
+    "zh_hans": "焚祭的",
+    "zh_hant": "獻祭的"
    },
    "classes": [
     "Wands"
@@ -34781,6 +38015,161 @@
    ],
    "essences": []
   },
+  "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Lightning Spell Skills"
+   ],
+   "zh_hans": [
+    "所有闪电法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部閃電法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Sparking",
+    "zh_hans": "火花的",
+    "zh_hant": "火花的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Lightning Spell Skills"
+   ],
+   "zh_hans": [
+    "所有闪电法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部閃電法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 18,
+   "affix": {
+    "en": "Static",
+    "zh_hans": "静电的",
+    "zh_hant": "靜電的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Lightning Spell Skills"
+   ],
+   "zh_hans": [
+    "所有闪电法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部閃電法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 36,
+   "affix": {
+    "en": "Electric",
+    "zh_hans": "电涌的",
+    "zh_hant": "電能的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Lightning Spell Skills"
+   ],
+   "zh_hans": [
+    "所有闪电法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部閃電法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "affix": {
+    "en": "Storming",
+    "zh_hans": "风暴的",
+    "zh_hant": "風暴的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalLightningSpellGemsLevelTwoHandWeaponPrefix5": {
+   "en": [
+    "+# to Level of all Lightning Spell Skills"
+   ],
+   "zh_hans": [
+    "所有闪电法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部閃電法術技能等級"
+   ],
+   "ranges": [
+    [
+     5.0,
+     5.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 78,
+   "affix": {
+    "en": "Thunderous",
+    "zh_hans": "雷鸣的",
+    "zh_hant": "雷霆的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
   "GlobalLightningSpellGemsLevelWeapon1": {
    "en": [
     "+# to Level of all Lightning Spell Skills"
@@ -34936,6 +38325,130 @@
    ],
    "essences": []
   },
+  "GlobalLightningSpellGemsLevelWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Lightning Spell Skills"
+   ],
+   "zh_hans": [
+    "所有闪电法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部閃電法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Sparking",
+    "zh_hans": "火花的",
+    "zh_hant": "火花的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalLightningSpellGemsLevelWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Lightning Spell Skills"
+   ],
+   "zh_hans": [
+    "所有闪电法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部閃電法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 24,
+   "affix": {
+    "en": "Static",
+    "zh_hans": "静电的",
+    "zh_hant": "靜電的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalLightningSpellGemsLevelWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Lightning Spell Skills"
+   ],
+   "zh_hans": [
+    "所有闪电法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部閃電法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 48,
+   "affix": {
+    "en": "Electric",
+    "zh_hans": "电涌的",
+    "zh_hant": "電能的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalLightningSpellGemsLevelWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Lightning Spell Skills"
+   ],
+   "zh_hans": [
+    "所有闪电法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部閃電法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 75,
+   "affix": {
+    "en": "Storming",
+    "zh_hans": "风暴的",
+    "zh_hant": "風暴的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
   "GlobalMeleeSkillGemLevel1": {
    "en": [
     "+# to Level of all Melee Skills"
@@ -35060,7 +38573,9 @@
    "classes": [
     "Quarterstaves",
     "Talismans",
-    "Two_Hand_Maces"
+    "Two_Hand_Axes",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
    ],
    "essences": []
   },
@@ -35093,7 +38608,9 @@
    "classes": [
     "Quarterstaves",
     "Talismans",
-    "Two_Hand_Maces"
+    "Two_Hand_Axes",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
    ],
    "essences": []
   },
@@ -35126,7 +38643,9 @@
    "classes": [
     "Quarterstaves",
     "Talismans",
-    "Two_Hand_Maces"
+    "Two_Hand_Axes",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
    ],
    "essences": []
   },
@@ -35538,6 +39057,130 @@
    ],
    "essences": []
   },
+  "GlobalMinionSpellSkillGemLevelWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部召喚物技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Taskmaster's",
+    "zh_hans": "监工的",
+    "zh_hant": "監督者的"
+   },
+   "classes": [
+    "Sceptres"
+   ],
+   "essences": []
+  },
+  "GlobalMinionSpellSkillGemLevelWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部召喚物技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 25,
+   "affix": {
+    "en": "Despot's",
+    "zh_hans": "暴君的",
+    "zh_hant": "暴君的"
+   },
+   "classes": [
+    "Sceptres"
+   ],
+   "essences": []
+  },
+  "GlobalMinionSpellSkillGemLevelWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部召喚物技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "affix": {
+    "en": "Overseer's",
+    "zh_hans": "霸主的",
+    "zh_hant": "監管者的"
+   },
+   "classes": [
+    "Sceptres"
+   ],
+   "essences": []
+  },
+  "GlobalMinionSpellSkillGemLevelWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部召喚物技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 78,
+   "affix": {
+    "en": "Slavedriver's",
+    "zh_hans": "奴役者的",
+    "zh_hant": "奴隸監工的"
+   },
+   "classes": [
+    "Sceptres"
+   ],
+   "essences": []
+  },
   "GlobalPhysicalSpellGemsLevelTwoHandWeapon1": {
    "en": [
     "+# to Level of all Physical Spell Skills"
@@ -35693,6 +39336,161 @@
    ],
    "essences": []
   },
+  "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Physical Spell Skills"
+   ],
+   "zh_hans": [
+    "所有物理法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部物理法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Agonising",
+    "zh_hans": "折磨的",
+    "zh_hant": "慘痛"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Physical Spell Skills"
+   ],
+   "zh_hans": [
+    "所有物理法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部物理法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 18,
+   "affix": {
+    "en": "Torturous",
+    "zh_hans": "酷刑的",
+    "zh_hant": "酷刑的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Physical Spell Skills"
+   ],
+   "zh_hans": [
+    "所有物理法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部物理法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 36,
+   "affix": {
+    "en": "Tormenting",
+    "zh_hans": "煎熬的",
+    "zh_hant": "折磨的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Physical Spell Skills"
+   ],
+   "zh_hans": [
+    "所有物理法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部物理法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "affix": {
+    "en": "Desolating",
+    "zh_hans": "荒寂的",
+    "zh_hant": "荒蕪的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalPhysicalSpellGemsLevelTwoHandWeaponPrefix5": {
+   "en": [
+    "+# to Level of all Physical Spell Skills"
+   ],
+   "zh_hans": [
+    "所有物理法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部物理法術技能等級"
+   ],
+   "ranges": [
+    [
+     5.0,
+     5.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 78,
+   "affix": {
+    "en": "Ravaging",
+    "zh_hans": "强夺的",
+    "zh_hant": "蹂躪的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
   "GlobalPhysicalSpellGemsLevelWeapon1": {
    "en": [
     "+# to Level of all Physical Spell Skills"
@@ -35842,6 +39640,130 @@
     "en": "of Grief",
     "zh_hans": "凄哀之",
     "zh_hant": "悲痛之"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalPhysicalSpellGemsLevelWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Physical Spell Skills"
+   ],
+   "zh_hans": [
+    "所有物理法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部物理法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Agonising",
+    "zh_hans": "折磨的",
+    "zh_hant": "慘痛"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalPhysicalSpellGemsLevelWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Physical Spell Skills"
+   ],
+   "zh_hans": [
+    "所有物理法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部物理法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 24,
+   "affix": {
+    "en": "Torturous",
+    "zh_hans": "酷刑的",
+    "zh_hant": "酷刑的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalPhysicalSpellGemsLevelWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Physical Spell Skills"
+   ],
+   "zh_hans": [
+    "所有物理法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部物理法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 48,
+   "affix": {
+    "en": "Tormenting",
+    "zh_hans": "煎熬的",
+    "zh_hant": "折磨的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalPhysicalSpellGemsLevelWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Physical Spell Skills"
+   ],
+   "zh_hans": [
+    "所有物理法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部物理法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 75,
+   "affix": {
+    "en": "Desolating",
+    "zh_hans": "荒寂的",
+    "zh_hant": "荒蕪的"
    },
    "classes": [
     "Wands"
@@ -36221,8 +40143,7 @@
     "zh_hant": "法師之"
    },
    "classes": [
-    "Amulets",
-    "Foci"
+    "Amulets"
    ],
    "essences": []
   },
@@ -36253,8 +40174,7 @@
     "zh_hant": "附魔者之"
    },
    "classes": [
-    "Amulets",
-    "Foci"
+    "Amulets"
    ],
    "essences": []
   },
@@ -36286,6 +40206,37 @@
    },
    "classes": [
     "Amulets"
+   ],
+   "essences": []
+  },
+  "GlobalSpellGemsLevelFociPrefix1": {
+   "en": [
+    "+# to Level of all Spell Skills"
+   ],
+   "zh_hans": [
+    "所有法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "affix": {
+    "en": "Mage's",
+    "zh_hans": "魔导师的",
+    "zh_hant": "魔導師的"
+   },
+   "classes": [
+    "Foci"
    ],
    "essences": []
   },
@@ -36413,6 +40364,130 @@
    ],
    "essences": []
   },
+  "GlobalSpellGemsLevelTwoHandWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Spell Skills"
+   ],
+   "zh_hans": [
+    "所有法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 5,
+   "affix": {
+    "en": "Mage's",
+    "zh_hans": "魔导师的",
+    "zh_hant": "魔導師的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalSpellGemsLevelTwoHandWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Spell Skills"
+   ],
+   "zh_hans": [
+    "所有法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "affix": {
+    "en": "Enchanter's",
+    "zh_hans": "附魔师的",
+    "zh_hant": "附魔者的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalSpellGemsLevelTwoHandWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Spell Skills"
+   ],
+   "zh_hans": [
+    "所有法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "affix": {
+    "en": "Evoker's",
+    "zh_hans": "唤术者的",
+    "zh_hant": "喚能者的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "GlobalSpellGemsLevelTwoHandWeaponPrefix4": {
+   "en": [
+    "+# to Level of all Spell Skills"
+   ],
+   "zh_hans": [
+    "所有法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部法術技能等級"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 78,
+   "affix": {
+    "en": "Sorceror's",
+    "zh_hans": "魔巫的",
+    "zh_hant": "巫師的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
   "GlobalSpellGemsLevelWeapon1": {
    "en": [
     "+# to Level of all Spell Skills"
@@ -36534,6 +40609,192 @@
    },
    "classes": [
     "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalSpellGemsLevelWeaponPrefix1": {
+   "en": [
+    "+# to Level of all Spell Skills"
+   ],
+   "zh_hans": [
+    "所有法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部法術技能等級"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 5,
+   "affix": {
+    "en": "Mage's",
+    "zh_hans": "魔导师的",
+    "zh_hant": "魔導師的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalSpellGemsLevelWeaponPrefix2": {
+   "en": [
+    "+# to Level of all Spell Skills"
+   ],
+   "zh_hans": [
+    "所有法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部法術技能等級"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 35,
+   "affix": {
+    "en": "Enchanter's",
+    "zh_hans": "附魔师的",
+    "zh_hant": "附魔者的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalSpellGemsLevelWeaponPrefix3": {
+   "en": [
+    "+# to Level of all Spell Skills"
+   ],
+   "zh_hans": [
+    "所有法术技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部法術技能等級"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "affix": {
+    "en": "Sorceror's",
+    "zh_hans": "魔巫的",
+    "zh_hant": "巫師的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "GlobalTrapSkillGemLevel1": {
+   "en": [
+    "+# to Level of all Trap Skills"
+   ],
+   "zh_hans": [
+    "+# 所有陷阱技能等级"
+   ],
+   "zh_hant": [
+    "全部陷阱技能寶石的等級+#"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "2",
+   "level": 5,
+   "affix": {
+    "en": "of Explosives",
+    "zh_hans": "炸药之",
+    "zh_hant": "爆裂之"
+   },
+   "classes": [
+    "Amulets"
+   ],
+   "essences": []
+  },
+  "GlobalTrapSkillGemLevel2": {
+   "en": [
+    "+# to Level of all Trap Skills"
+   ],
+   "zh_hans": [
+    "+# 所有陷阱技能等级"
+   ],
+   "zh_hant": [
+    "全部陷阱技能寶石的等級+#"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "2",
+   "level": 41,
+   "affix": {
+    "en": "of Shrapnel",
+    "zh_hans": "破片之",
+    "zh_hant": "彈片之"
+   },
+   "classes": [
+    "Amulets"
+   ],
+   "essences": []
+  },
+  "GlobalTrapSkillGemLevel3": {
+   "en": [
+    "+# to Level of all Trap Skills"
+   ],
+   "zh_hans": [
+    "+# 所有陷阱技能等级"
+   ],
+   "zh_hant": [
+    "全部陷阱技能寶石的等級+#"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "affix": {
+    "en": "of Sabotage",
+    "zh_hans": "残害之",
+    "zh_hant": "破壞之"
+   },
+   "classes": [
+    "Amulets"
    ],
    "essences": []
   },
@@ -36692,6 +40953,76 @@
    ],
    "essences": []
   },
+  "GloryOnKill1": {
+   "en": [
+    "Generate # Glory when you kill an enemy"
+   ],
+   "zh_hans": [
+    "击败敌人时产生 # 点荣耀"
+   ],
+   "zh_hant": [
+    "當你擊殺一名敵人時生成#榮耀"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "GloryGeneration"
+   ],
+   "generation_type": "2",
+   "level": 45,
+   "affix": {
+    "en": "of the Arena",
+    "zh_hans": "竞技场之",
+    "zh_hant": "競技場之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Talismans",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "GloryOnKill2": {
+   "en": [
+    "Generate # Glory when you kill an enemy"
+   ],
+   "zh_hans": [
+    "击败敌人时产生 # 点荣耀"
+   ],
+   "zh_hant": [
+    "當你擊殺一名敵人時生成#榮耀"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "GloryGeneration"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "affix": {
+    "en": "of the Champion",
+    "zh_hans": "冠军之",
+    "zh_hant": "冠軍之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Talismans",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
   "GrenadeSkillAdditionalCooldownUse1": {
    "en": [
     "Grenade Skills have +# Cooldown Uses"
@@ -36748,6 +41079,37 @@
     "en": "of Ordnance",
     "zh_hans": "军火之",
     "zh_hant": "軍火之"
+   },
+   "classes": [
+    "Crossbows"
+   ],
+   "essences": []
+  },
+  "GrenadeSkillAdditionalCooldownUse3": {
+   "en": [
+    "Grenade Skills have +# Cooldown Uses"
+   ],
+   "zh_hans": [
+    "榴弹技能拥有 +# 次冷却使用次数"
+   ],
+   "zh_hant": [
+    "擲彈技能有+#次冷卻使用次數"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "family": [
+    "GrenadeCooldownUse"
+   ],
+   "generation_type": "2",
+   "level": 81,
+   "affix": {
+    "en": "of Amassing",
+    "zh_hans": "集聚之",
+    "zh_hant": "聚斂之"
    },
    "classes": [
     "Crossbows"
@@ -37030,7 +41392,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -37063,7 +41424,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -37096,7 +41456,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -37129,7 +41488,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -37162,7 +41520,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -37419,6 +41776,7 @@
     "Rings",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -39913,7 +44271,6 @@
     "Helmets",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -39950,7 +44307,6 @@
     "Helmets",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -39986,7 +44342,6 @@
     "Foci",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -40089,7 +44444,6 @@
     "Helmets",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -40129,7 +44483,6 @@
     "Helmets",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": [
@@ -40192,7 +44545,6 @@
     "Helmets",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -40232,7 +44584,6 @@
     "Helmets",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -40272,7 +44623,6 @@
     "Helmets",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": [
@@ -40335,7 +44685,6 @@
     "Helmets",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": [
@@ -40420,7 +44769,6 @@
     "Helmets",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": [
@@ -40483,7 +44831,6 @@
     "Helmets",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -42417,6 +46764,37 @@
    ],
    "essences": []
   },
+  "JewelAdditionalMaximumImpale": {
+   "en": [
+    "You can apply +# Maximum Impales on targets"
+   ],
+   "zh_hans": [
+    "你可以对目标施加的穿刺上限 +#"
+   ],
+   "zh_hant": [
+    "+#你可以在目標身上施加的最大穿刺數量"
+   ],
+   "ranges": [
+    [
+     1.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "AdditionalMaximumImpale"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "affix": {
+    "en": "of Suffering",
+    "zh_hans": "受难之",
+    "zh_hant": "受苦難之"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
   "JewelAilmentChance": {
    "en": [
     "#% increased chance to inflict Ailments"
@@ -42535,6 +46913,37 @@
     "en": "of Inuring",
     "zh_hans": "侵略之",
     "zh_hant": "習慣之"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
+  "JewelAmbushDamage": {
+   "en": [
+    "#% increased Damage with Ambushing Skills"
+   ],
+   "zh_hans": [
+    "伏击技能的伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%伏擊技能的傷害"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "family": [
+    "AmbushDamage"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Surprising",
+    "zh_hans": "奇袭的",
+    "zh_hant": "突襲的"
    },
    "classes": [
     "Jewels"
@@ -43874,6 +48283,37 @@
    ],
    "essences": []
   },
+  "JewelDaggerDamage": {
+   "en": [
+    "#% increased Damage with Daggers"
+   ],
+   "zh_hans": [
+    "匕首伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%匕首傷害"
+   ],
+   "ranges": [
+    [
+     9.0,
+     12.0
+    ]
+   ],
+   "family": [
+    "SpecificWeaponDamage"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Lethal",
+    "zh_hans": "高危的",
+    "zh_hant": "致命鋒芒"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
   "JewelDamageVsRareOrUnique": {
    "en": [
     "#% increased Damage with Hits against Rare and Unique Enemies"
@@ -44494,6 +48934,37 @@
    ],
    "essences": []
   },
+  "JewelFragmentDamage": {
+   "en": [
+    "Fragment Skills deal #% increased Damage"
+   ],
+   "zh_hans": [
+    "碎片技能的伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%碎片技能的傷害"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "family": [
+    "HazardRearmChance"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Clustered",
+    "zh_hans": "成簇的",
+    "zh_hant": "團簇的"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
   "JewelFreezeAmount": {
    "en": [
     "#% increased Freeze Buildup"
@@ -44587,6 +49058,37 @@
    ],
    "essences": []
   },
+  "JewelHazardRearmChance": {
+   "en": [
+    "Hazards have #% Surpassing Chance to Rearm"
+   ],
+   "zh_hans": [
+    "危害有 #% 溢出几率重新武装"
+   ],
+   "zh_hant": [
+    "危險有#%滿溢機率再次武裝"
+   ],
+   "ranges": [
+    [
+     4.0,
+     6.0
+    ]
+   ],
+   "family": [
+    "HazardRearmChance"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "affix": {
+    "en": "of Rearming",
+    "zh_hans": "重新布置之",
+    "zh_hant": "再次武裝之"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
   "JewelHeraldDamage": {
    "en": [
     "Herald Skills deal #% increased Damage"
@@ -44674,6 +49176,68 @@
     "en": "Burning",
     "zh_hans": "燃烧的",
     "zh_hant": "爆燃"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
+  "JewelImpaleMagnitude": {
+   "en": [
+    "#% increased Impale Magnitude"
+   ],
+   "zh_hans": [
+    "穿刺强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%穿刺幅度"
+   ],
+   "ranges": [
+    [
+     8.0,
+     12.0
+    ]
+   ],
+   "family": [
+    "ImpaleEffect"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Shanking",
+    "zh_hans": "刺击的",
+    "zh_hant": "刺擊的"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
+  "JewelImpaleSurpassingExtract": {
+   "en": [
+    "#% Surpassing chance to extract an additional Impale"
+   ],
+   "zh_hans": [
+    "有 #% 溢出几率额外提取一层穿刺"
+   ],
+   "zh_hant": [
+    "#%滿溢機率穿刺可以被額外抽取一次"
+   ],
+   "ranges": [
+    [
+     6.0,
+     10.0
+    ]
+   ],
+   "family": [
+    "ImpaleSurpassingChanceExtraction"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Sadistic",
+    "zh_hans": "狂虐的",
+    "zh_hant": "施暴"
    },
    "classes": [
     "Jewels"
@@ -46509,6 +51073,130 @@
    ],
    "essences": []
   },
+  "JewelSanddiskArea": {
+   "en": [
+    "Sand Disks have #% increased Area of Effect"
+   ],
+   "zh_hans": [
+    "沙盘的效果区域提高 #%"
+   ],
+   "zh_hant": [
+    "沙盤增加#%範圍效果"
+   ],
+   "ranges": [
+    [
+     4.0,
+     6.0
+    ]
+   ],
+   "family": [
+    "SanddiskArea"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "affix": {
+    "en": "of Kinesis",
+    "zh_hans": "动势之",
+    "zh_hant": "動能之"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
+  "JewelSanddiskTravelDistance": {
+   "en": [
+    "#% increased Sand Disk Travel Distance"
+   ],
+   "zh_hans": [
+    "沙盘移动距离提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%沙盤的移動距離"
+   ],
+   "ranges": [
+    [
+     4.0,
+     6.0
+    ]
+   ],
+   "family": [
+    "SanddiskTravelDistance"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "affix": {
+    "en": "of Hurling",
+    "zh_hans": "猛投之",
+    "zh_hant": "投擲之"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
+  "JewelShadeDuration": {
+   "en": [
+    "#% increased Shade duration"
+   ],
+   "zh_hans": [
+    "幽影持续时间提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%幽影持續時間"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "family": [
+    "ShadeDuration"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "affix": {
+    "en": "of Night",
+    "zh_hans": "黑夜之",
+    "zh_hant": "黑夜之"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
+  "JewelShadeLife": {
+   "en": [
+    "Shades have #% increased maximum Life"
+   ],
+   "zh_hans": [
+    "幽影生命上限提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%幽影最大生命"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "family": [
+    "ShadeLife"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "affix": {
+    "en": "Deepening",
+    "zh_hans": "幽深的",
+    "zh_hant": "幽深之"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
   "JewelShapeshiftDamage": {
    "en": [
     "#% increased Damage while Shapeshifted"
@@ -47067,6 +51755,68 @@
    ],
    "essences": []
   },
+  "JewelSurpassingFissure": {
+   "en": [
+    "#% Surpassing Chance to create an additional Fissure"
+   ],
+   "zh_hans": [
+    "有 #% 溢出几率额外产生一条裂缝"
+   ],
+   "zh_hant": [
+    "#%滿溢機率創造一個額外裂縫"
+   ],
+   "ranges": [
+    [
+     6.0,
+     10.0
+    ]
+   ],
+   "family": [
+    "SurpassingChanceFissure"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "affix": {
+    "en": "of Apocalypse",
+    "zh_hans": "天启之",
+    "zh_hant": "末日之"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
+  "JewelSwordDamage": {
+   "en": [
+    "#% increased Damage with Swords"
+   ],
+   "zh_hans": [
+    "剑类伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%劍的傷害"
+   ],
+   "ranges": [
+    [
+     9.0,
+     12.0
+    ]
+   ],
+   "family": [
+    "SpecificWeaponDamage"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Vicious",
+    "zh_hans": "狠毒的",
+    "zh_hant": "狠毒的"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
   "JewelThorns": {
    "en": [
     "#% increased Thorns damage"
@@ -47185,6 +51935,68 @@
     "en": "of Ancestry",
     "zh_hans": "先祖之",
     "zh_hant": "先祖之"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
+  "JewelTrapCooldownRecovery": {
+   "en": [
+    "#% increased Cooldown Recovery Rate for throwing Traps"
+   ],
+   "zh_hans": [
+    "投掷陷阱冷却回复速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投擲陷阱的 冷卻時間恢復率"
+   ],
+   "ranges": [
+    [
+     6.0,
+     10.0
+    ]
+   ],
+   "family": [
+    "TrapCooldownRecovery"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "affix": {
+    "en": "of Scavenging",
+    "zh_hans": "拾荒之",
+    "zh_hant": "搜刮之"
+   },
+   "classes": [
+    "Jewels"
+   ],
+   "essences": []
+  },
+  "JewelTrapDamage": {
+   "en": [
+    "#% increased Trap Damage"
+   ],
+   "zh_hans": [
+    "陷阱伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%陷阱傷害"
+   ],
+   "ranges": [
+    [
+     9.0,
+     12.0
+    ]
+   ],
+   "family": [
+    "TrapDamage"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Trapping",
+    "zh_hans": "陷阱的",
+    "zh_hant": "陷阱的"
    },
    "classes": [
     "Jewels"
@@ -47508,6 +52320,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -47552,6 +52365,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -47596,6 +52410,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -47640,6 +52455,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -48206,6 +53022,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -48250,6 +53067,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -48294,6 +53112,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -48338,6 +53157,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -50584,6 +55404,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -50624,6 +55445,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -50664,6 +55486,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -50691,6 +55514,32 @@
        [
         9.0,
         14.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Lesser Essence of Ice",
+     "zh_hans": "次级冰霜精华",
+     "zh_hant": "低階寒冰精髓",
+     "line": {
+      "en": [
+       "Adds # to # Cold Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 冰霜伤害"
+      ],
+      "zh_hant": [
+       "附加#至#冰冷傷害"
+      ],
+      "ranges": [
+       [
+        5.0,
+        8.0
+       ],
+       [
+        8.0,
+        13.0
        ]
       ]
      }
@@ -50731,6 +55580,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -50771,6 +55621,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -50811,6 +55662,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -50838,6 +55690,32 @@
        [
         38.0,
         46.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Essence of Ice",
+     "zh_hans": "冰霜精华",
+     "zh_hant": "寒冰精髓",
+     "line": {
+      "en": [
+       "Adds # to # Cold Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 冰霜伤害"
+      ],
+      "zh_hant": [
+       "附加#至#冰冷傷害"
+      ],
+      "ranges": [
+       [
+        23.0,
+        28.0
+       ],
+       [
+        35.0,
+        43.0
        ]
       ]
      }
@@ -50878,6 +55756,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -50918,6 +55797,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -50945,6 +55825,32 @@
        [
         70.0,
         88.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Greater Essence of Ice",
+     "zh_hans": "强效冰霜精华",
+     "zh_hant": "高階寒冰精髓",
+     "line": {
+      "en": [
+       "Adds # to # Cold Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 冰霜伤害"
+      ],
+      "zh_hant": [
+       "附加#至#冰冷傷害"
+      ],
+      "ranges": [
+       [
+        42.0,
+        53.0
+       ],
+       [
+        64.0,
+        81.0
        ]
       ]
      }
@@ -50985,6 +55891,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -51025,6 +55932,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -51566,6 +56474,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -51606,6 +56515,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -51646,6 +56556,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -51673,6 +56584,32 @@
        [
         10.0,
         16.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Lesser Essence of Flames",
+     "zh_hans": "次级烈焰精华",
+     "zh_hant": "低階烈焰精髓",
+     "line": {
+      "en": [
+       "Adds # to # Fire Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 火焰伤害"
+      ],
+      "zh_hant": [
+       "附加#至#火焰傷害"
+      ],
+      "ranges": [
+       [
+        5.0,
+        9.0
+       ],
+       [
+        9.0,
+        15.0
        ]
       ]
      }
@@ -51713,6 +56650,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -51753,6 +56691,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -51793,6 +56732,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -51820,6 +56760,32 @@
        [
         45.0,
         56.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Essence of Flames",
+     "zh_hans": "烈焰精华",
+     "zh_hant": "烈焰精髓",
+     "line": {
+      "en": [
+       "Adds # to # Fire Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 火焰伤害"
+      ],
+      "zh_hant": [
+       "附加#至#火焰傷害"
+      ],
+      "ranges": [
+       [
+        27.0,
+        34.0
+       ],
+       [
+        41.0,
+        52.0
        ]
       ]
      }
@@ -51860,6 +56826,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -51900,6 +56867,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -51927,6 +56895,32 @@
        [
         84.0,
         107.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Greater Essence of Flames",
+     "zh_hans": "强效烈焰精华",
+     "zh_hant": "高階烈焰精髓",
+     "line": {
+      "en": [
+       "Adds # to # Fire Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 火焰伤害"
+      ],
+      "zh_hant": [
+       "附加#至#火焰傷害"
+      ],
+      "ranges": [
+       [
+        51.0,
+        64.0
+       ],
+       [
+        77.0,
+        98.0
        ]
       ]
      }
@@ -51967,6 +56961,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52007,6 +57002,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52548,6 +57544,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52588,6 +57585,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52628,6 +57626,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52655,6 +57654,32 @@
        [
         19.0,
         27.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Lesser Essence of Electricity",
+     "zh_hans": "次级电光精华",
+     "zh_hant": "低階電能精髓",
+     "line": {
+      "en": [
+       "Adds # to # Lightning Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 闪电伤害"
+      ],
+      "zh_hant": [
+       "附加#至#閃電傷害"
+      ],
+      "ranges": [
+       [
+        1.0,
+        2.0
+       ],
+       [
+        17.0,
+        25.0
        ]
       ]
      }
@@ -52695,6 +57720,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52735,6 +57761,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52775,6 +57802,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52802,6 +57830,32 @@
        [
         80.0,
         88.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Essence of Electricity",
+     "zh_hans": "电光精华",
+     "zh_hant": "電能精髓",
+     "line": {
+      "en": [
+       "Adds # to # Lightning Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 闪电伤害"
+      ],
+      "zh_hant": [
+       "附加#至#閃電傷害"
+      ],
+      "ranges": [
+       [
+        1.0,
+        4.0
+       ],
+       [
+        73.0,
+        81.0
        ]
       ]
      }
@@ -52842,6 +57896,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52882,6 +57937,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52909,6 +57965,32 @@
        [
         128.0,
         162.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Greater Essence of Electricity",
+     "zh_hans": "强效电光精华",
+     "zh_hant": "高階電能精髓",
+     "line": {
+      "en": [
+       "Adds # to # Lightning Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 闪电伤害"
+      ],
+      "zh_hant": [
+       "附加#至#閃電傷害"
+      ],
+      "ranges": [
+       [
+        1.0,
+        8.0
+       ],
+       [
+        117.0,
+        149.0
        ]
       ]
      }
@@ -52949,6 +58031,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -52989,6 +58072,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -53488,6 +58572,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -53528,6 +58613,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -53555,6 +58641,32 @@
        [
         10.0,
         15.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Lesser Essence of Abrasion",
+     "zh_hans": "次级磨蚀精华",
+     "zh_hant": "低階磨礪精髓",
+     "line": {
+      "en": [
+       "Adds # to # Physical Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 物理伤害"
+      ],
+      "zh_hant": [
+       "附加#至#物理傷害"
+      ],
+      "ranges": [
+       [
+        5.0,
+        8.0
+       ],
+       [
+        9.0,
+        14.0
        ]
       ]
      }
@@ -53595,6 +58707,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -53635,6 +58748,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -53675,6 +58789,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -53702,6 +58817,32 @@
        [
         25.0,
         37.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Essence of Abrasion",
+     "zh_hans": "磨蚀精华",
+     "zh_hant": "磨礪精髓",
+     "line": {
+      "en": [
+       "Adds # to # Physical Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 物理伤害"
+      ],
+      "zh_hant": [
+       "附加#至#物理傷害"
+      ],
+      "ranges": [
+       [
+        13.0,
+        20.0
+       ],
+       [
+        23.0,
+        34.0
        ]
       ]
      }
@@ -53742,6 +58883,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -53782,6 +58924,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -53809,6 +58952,32 @@
        [
         39.0,
         59.0
+       ]
+      ]
+     }
+    },
+    {
+     "en": "Greater Essence of Abrasion",
+     "zh_hans": "强效磨蚀精华",
+     "zh_hant": "高階磨礪精髓",
+     "line": {
+      "en": [
+       "Adds # to # Physical Damage"
+      ],
+      "zh_hans": [
+       "附加 # - # 物理伤害"
+      ],
+      "zh_hant": [
+       "附加#至#物理傷害"
+      ],
+      "ranges": [
+       [
+        21.0,
+        32.0
+       ],
+       [
+        36.0,
+        54.0
        ]
       ]
      }
@@ -53849,6 +59018,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -53889,6 +59059,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -55702,6 +60873,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -55746,6 +60918,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -55790,6 +60963,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -55834,6 +61008,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -55878,6 +61053,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -55922,6 +61098,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -56989,6 +62166,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -57023,7 +62201,8 @@
    },
    "classes": [
     "Bows",
-    "Crossbows"
+    "Crossbows",
+    "Traps"
    ],
    "essences": []
   },
@@ -57065,6 +62244,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -57109,6 +62289,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -57176,6 +62357,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -57220,6 +62402,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -57287,6 +62470,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -57333,6 +62517,7 @@
     "Quivers",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -57400,6 +62585,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -57444,6 +62630,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -60612,6 +65799,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -60656,6 +65844,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -60723,6 +65912,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -60812,6 +66002,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -60879,6 +66070,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -61051,6 +66243,345 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Two_Hand_Axes",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "LocalIncreasedCriticalStrikeChance1": {
+   "en": [
+    "#% increased Critical Hit Chance"
+   ],
+   "zh_hans": [
+    "暴击率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%暴擊率"
+   ],
+   "ranges": [
+    [
+     10.0,
+     16.0
+    ]
+   ],
+   "family": [
+    "CriticalStrikeChanceIncrease"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "affix": {
+    "en": "of Menace",
+    "zh_hans": "威胁之",
+    "zh_hant": "威脅之"
+   },
+   "classes": [
+    "Bows",
+    "Claws",
+    "Crossbows",
+    "Daggers",
+    "Flails",
+    "One_Hand_Axes",
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Quarterstaves",
+    "Spears",
+    "Talismans",
+    "Traps",
+    "Two_Hand_Axes",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "LocalIncreasedCriticalStrikeChance2": {
+   "en": [
+    "#% increased Critical Hit Chance"
+   ],
+   "zh_hans": [
+    "暴击率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%暴擊率"
+   ],
+   "ranges": [
+    [
+     17.0,
+     26.0
+    ]
+   ],
+   "family": [
+    "CriticalStrikeChanceIncrease"
+   ],
+   "generation_type": "2",
+   "level": 20,
+   "affix": {
+    "en": "of Havoc",
+    "zh_hans": "浩劫之",
+    "zh_hant": "浩劫之"
+   },
+   "classes": [
+    "Bows",
+    "Claws",
+    "Crossbows",
+    "Daggers",
+    "Flails",
+    "One_Hand_Axes",
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Quarterstaves",
+    "Spears",
+    "Talismans",
+    "Traps",
+    "Two_Hand_Axes",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": [
+    {
+     "en": "Lesser Essence of Seeking",
+     "zh_hans": "次级寻觅精华",
+     "zh_hant": "低階探尋精髓",
+     "line": {
+      "en": [
+       "#% increased Critical Hit Chance"
+      ],
+      "zh_hans": [
+       "暴击率提高 #%"
+      ],
+      "zh_hant": [
+       "增加#%暴擊率"
+      ],
+      "ranges": [
+       [
+        17.0,
+        26.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "LocalIncreasedCriticalStrikeChance3": {
+   "en": [
+    "#% increased Critical Hit Chance"
+   ],
+   "zh_hans": [
+    "暴击率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%暴擊率"
+   ],
+   "ranges": [
+    [
+     27.0,
+     36.0
+    ]
+   ],
+   "family": [
+    "CriticalStrikeChanceIncrease"
+   ],
+   "generation_type": "2",
+   "level": 30,
+   "affix": {
+    "en": "of Disaster",
+    "zh_hans": "灾害之",
+    "zh_hant": "災害之"
+   },
+   "classes": [
+    "Bows",
+    "Claws",
+    "Crossbows",
+    "Daggers",
+    "Flails",
+    "One_Hand_Axes",
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Quarterstaves",
+    "Spears",
+    "Talismans",
+    "Traps",
+    "Two_Hand_Axes",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": [
+    {
+     "en": "Essence of Seeking",
+     "zh_hans": "寻觅精华",
+     "zh_hant": "探尋精髓",
+     "line": {
+      "en": [
+       "#% increased Critical Hit Chance"
+      ],
+      "zh_hans": [
+       "暴击率提高 #%"
+      ],
+      "zh_hant": [
+       "增加#%暴擊率"
+      ],
+      "ranges": [
+       [
+        27.0,
+        36.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "LocalIncreasedCriticalStrikeChance4": {
+   "en": [
+    "#% increased Critical Hit Chance"
+   ],
+   "zh_hans": [
+    "暴击率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%暴擊率"
+   ],
+   "ranges": [
+    [
+     37.0,
+     46.0
+    ]
+   ],
+   "family": [
+    "CriticalStrikeChanceIncrease"
+   ],
+   "generation_type": "2",
+   "level": 44,
+   "affix": {
+    "en": "of Calamity",
+    "zh_hans": "灾难之",
+    "zh_hant": "血禍之"
+   },
+   "classes": [
+    "Bows",
+    "Claws",
+    "Crossbows",
+    "Daggers",
+    "Flails",
+    "One_Hand_Axes",
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Quarterstaves",
+    "Spears",
+    "Talismans",
+    "Traps",
+    "Two_Hand_Axes",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": [
+    {
+     "en": "Greater Essence of Seeking",
+     "zh_hans": "强效寻觅精华",
+     "zh_hant": "高階探尋精髓",
+     "line": {
+      "en": [
+       "#% increased Critical Hit Chance"
+      ],
+      "zh_hans": [
+       "暴击率提高 #%"
+      ],
+      "zh_hant": [
+       "增加#%暴擊率"
+      ],
+      "ranges": [
+       [
+        37.0,
+        46.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "LocalIncreasedCriticalStrikeChance5": {
+   "en": [
+    "#% increased Critical Hit Chance"
+   ],
+   "zh_hans": [
+    "暴击率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%暴擊率"
+   ],
+   "ranges": [
+    [
+     47.0,
+     56.0
+    ]
+   ],
+   "family": [
+    "CriticalStrikeChanceIncrease"
+   ],
+   "generation_type": "2",
+   "level": 59,
+   "affix": {
+    "en": "of Ruin",
+    "zh_hans": "灭绝之",
+    "zh_hant": "滅絕之"
+   },
+   "classes": [
+    "Bows",
+    "Claws",
+    "Crossbows",
+    "Daggers",
+    "Flails",
+    "One_Hand_Axes",
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Quarterstaves",
+    "Spears",
+    "Talismans",
+    "Traps",
+    "Two_Hand_Axes",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "LocalIncreasedCriticalStrikeChance6": {
+   "en": [
+    "#% increased Critical Hit Chance"
+   ],
+   "zh_hans": [
+    "暴击率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%暴擊率"
+   ],
+   "ranges": [
+    [
+     57.0,
+     66.0
+    ]
+   ],
+   "family": [
+    "CriticalStrikeChanceIncrease"
+   ],
+   "generation_type": "2",
+   "level": 73,
+   "affix": {
+    "en": "of Unmaking",
+    "zh_hans": "解构之",
+    "zh_hant": "奪位之"
+   },
+   "classes": [
+    "Bows",
+    "Claws",
+    "Crossbows",
+    "Daggers",
+    "Flails",
+    "One_Hand_Axes",
+    "One_Hand_Maces",
+    "One_Hand_Swords",
+    "Quarterstaves",
+    "Spears",
+    "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65027,6 +70558,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65071,6 +70603,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65115,6 +70648,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65159,6 +70693,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65203,6 +70738,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65247,6 +70783,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65291,6 +70828,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65335,6 +70873,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65386,6 +70925,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65437,6 +70977,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65488,6 +71029,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65539,6 +71081,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65590,6 +71133,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65641,6 +71185,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65692,6 +71237,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -65743,6 +71289,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -67033,6 +72580,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -67084,6 +72632,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -67135,6 +72684,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -67841,6 +73391,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -67885,6 +73436,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -67929,6 +73481,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -67973,6 +73526,7 @@
     "Quarterstaves",
     "Spears",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -68011,7 +73565,6 @@
     "Foci",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -68048,7 +73601,6 @@
     "Foci",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -68085,7 +73637,6 @@
     "Foci",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -68122,7 +73673,6 @@
     "Foci",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -68159,7 +73709,6 @@
     "Foci",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": [
@@ -68202,7 +73751,6 @@
     "Foci",
     "Rings",
     "Sceptres",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -69453,6 +75001,68 @@
    ],
    "essences": []
   },
+  "MaximumDarkness1": {
+   "en": [
+    "+# to Maximum Darkness"
+   ],
+   "zh_hans": [
+    "黑暗上限 +#"
+   ],
+   "zh_hant": [
+    "+#最大黑暗"
+   ],
+   "ranges": [
+    [
+     3.0,
+     6.0
+    ]
+   ],
+   "family": [
+    "MaximumDarkness"
+   ],
+   "generation_type": "2",
+   "level": 50,
+   "affix": {
+    "en": "of Dusk",
+    "zh_hans": "薄暮之",
+    "zh_hant": "黃昏之"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
+  "MaximumDarkness2": {
+   "en": [
+    "+# to Maximum Darkness"
+   ],
+   "zh_hans": [
+    "黑暗上限 +#"
+   ],
+   "zh_hant": [
+    "+#最大黑暗"
+   ],
+   "ranges": [
+    [
+     7.0,
+     10.0
+    ]
+   ],
+   "family": [
+    "MaximumDarkness"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "affix": {
+    "en": "of the Eclipse",
+    "zh_hans": "日蚀之",
+    "zh_hant": "日蝕之"
+   },
+   "classes": [
+    "Daggers"
+   ],
+   "essences": []
+  },
   "MaximumElementalResistance1": {
    "en": [
     "+#% to all Maximum Elemental Resistances"
@@ -69610,6 +75220,70 @@
    "classes": [
     "Bucklers",
     "Shields"
+   ],
+   "essences": []
+  },
+  "MaximumInfusions1": {
+   "en": [
+    "+# to maximum number of Elemental Infusions"
+   ],
+   "zh_hans": [
+    "元素灌注数量上限 +#"
+   ],
+   "zh_hant": [
+    "+#最大元素灌注數量"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "ElementalInfusion"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "affix": {
+    "en": "of Collection",
+    "zh_hans": "珍藏之",
+    "zh_hant": "收集之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MaximumInfusions2": {
+   "en": [
+    "+# to maximum number of Elemental Infusions"
+   ],
+   "zh_hans": [
+    "元素灌注数量上限 +#"
+   ],
+   "zh_hant": [
+    "+#最大元素灌注數量"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "ElementalInfusion"
+   ],
+   "generation_type": "2",
+   "level": 79,
+   "affix": {
+    "en": "of Hording",
+    "zh_hans": "囤藏之",
+    "zh_hant": "囤積之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
    ],
    "essences": []
   },
@@ -69892,6 +75566,167 @@
    },
    "classes": [
     "Amulets"
+   ],
+   "essences": []
+  },
+  "MaximumRage1": {
+   "en": [
+    "+# to Maximum Rage"
+   ],
+   "zh_hans": [
+    "+# 怒火上限"
+   ],
+   "zh_hant": [
+    "+#層最大盛怒"
+   ],
+   "ranges": [
+    [
+     5.0,
+     8.0
+    ]
+   ],
+   "family": [
+    "MaximumRage"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "affix": {
+    "en": "of Raging",
+    "zh_hans": "激怒之",
+    "zh_hant": "憤怒之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "MaximumRage2": {
+   "en": [
+    "+# to Maximum Rage"
+   ],
+   "zh_hans": [
+    "+# 怒火上限"
+   ],
+   "zh_hant": [
+    "+#層最大盛怒"
+   ],
+   "ranges": [
+    [
+     9.0,
+     12.0
+    ]
+   ],
+   "family": [
+    "MaximumRage"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "affix": {
+    "en": "of Berserking",
+    "zh_hans": "狂战之",
+    "zh_hant": "狂戰士之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "One_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "MaximumRageTwoHand1": {
+   "en": [
+    "+# to Maximum Rage"
+   ],
+   "zh_hans": [
+    "+# 怒火上限"
+   ],
+   "zh_hant": [
+    "+#層最大盛怒"
+   ],
+   "ranges": [
+    [
+     8.0,
+     12.0
+    ]
+   ],
+   "family": [
+    "MaximumRage"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "affix": {
+    "en": "of Raging",
+    "zh_hans": "激怒之",
+    "zh_hant": "憤怒之"
+   },
+   "classes": [
+    "Talismans",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "MaximumRageTwoHand2": {
+   "en": [
+    "+# to Maximum Rage"
+   ],
+   "zh_hans": [
+    "+# 怒火上限"
+   ],
+   "zh_hant": [
+    "+#層最大盛怒"
+   ],
+   "ranges": [
+    [
+     13.0,
+     18.0
+    ]
+   ],
+   "family": [
+    "MaximumRage"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "affix": {
+    "en": "of Berserking",
+    "zh_hans": "狂战之",
+    "zh_hant": "狂戰士之"
+   },
+   "classes": [
+    "Talismans",
+    "Two_Hand_Maces",
+    "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "MaximumShades1": {
+   "en": [
+    "+# to Shade Limit"
+   ],
+   "zh_hans": [
+    "+# 幽影上限"
+   ],
+   "zh_hant": [
+    "+#幽影上限"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "AdditionalShadeLimit"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "affix": {
+    "en": "of Nightfall",
+    "zh_hans": "黄昏之",
+    "zh_hant": "夜幕之"
+   },
+   "classes": [
+    "Daggers"
    ],
    "essences": []
   },
@@ -72037,6 +77872,1396 @@
    },
    "classes": [
     "Belts"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnTwoHandWeapon1": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     11.0,
+     14.0
+    ],
+    [
+     34.0,
+     40.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Caster's",
+    "zh_hans": "施放者的",
+    "zh_hant": "施放者的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnTwoHandWeapon2": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     15.0,
+     18.0
+    ],
+    [
+     41.0,
+     48.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 11,
+   "affix": {
+    "en": "Conjuror's",
+    "zh_hans": "咒术师的",
+    "zh_hant": "咒術師的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnTwoHandWeapon3": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     19.0,
+     21.0
+    ],
+    [
+     49.0,
+     56.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 23,
+   "affix": {
+    "en": "Wizard's",
+    "zh_hans": "巫师的",
+    "zh_hant": "巫師的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnTwoHandWeapon4": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     22.0,
+     25.0
+    ],
+    [
+     57.0,
+     66.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 38,
+   "affix": {
+    "en": "Warlock's",
+    "zh_hans": "术士的",
+    "zh_hant": "術士的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnTwoHandWeapon5": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     26.0,
+     30.0
+    ],
+    [
+     67.0,
+     74.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 48,
+   "affix": {
+    "en": "Mage's",
+    "zh_hans": "魔导师的",
+    "zh_hant": "魔導師的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnTwoHandWeapon6": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     31.0,
+     34.0
+    ],
+    [
+     75.0,
+     82.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 63,
+   "affix": {
+    "en": "Archmage's",
+    "zh_hans": "大法师的",
+    "zh_hant": "大法師的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnTwoHandWeapon7": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     35.0,
+     40.0
+    ],
+    [
+     83.0,
+     90.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 79,
+   "affix": {
+    "en": "Lich's",
+    "zh_hans": "巫妖的",
+    "zh_hant": "巫妖的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnWeapon1": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     9.0,
+     10.0
+    ],
+    [
+     17.0,
+     20.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "affix": {
+    "en": "Caster's",
+    "zh_hans": "施放者的",
+    "zh_hant": "施放者的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnWeapon2": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     11.0,
+     12.0
+    ],
+    [
+     21.0,
+     24.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 11,
+   "affix": {
+    "en": "Conjuror's",
+    "zh_hans": "咒术师的",
+    "zh_hant": "咒術師的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnWeapon3": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     13.0,
+     15.0
+    ],
+    [
+     25.0,
+     28.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 23,
+   "affix": {
+    "en": "Wizard's",
+    "zh_hans": "巫师的",
+    "zh_hant": "巫師的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnWeapon4": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     16.0,
+     18.0
+    ],
+    [
+     29.0,
+     33.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 38,
+   "affix": {
+    "en": "Warlock's",
+    "zh_hans": "术士的",
+    "zh_hant": "術士的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnWeapon5": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     19.0,
+     21.0
+    ],
+    [
+     34.0,
+     37.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 46,
+   "affix": {
+    "en": "Mage's",
+    "zh_hans": "魔导师的",
+    "zh_hant": "魔導師的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnWeapon6": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     22.0,
+     24.0
+    ],
+    [
+     38.0,
+     41.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "affix": {
+    "en": "Archmage's",
+    "zh_hans": "大法师的",
+    "zh_hant": "大法師的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageAndManaOnWeapon7": {
+   "en": [
+    "#% more Spell Damage",
+    "+# to maximum Mana"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害",
+    "+#最大魔力"
+   ],
+   "ranges": [
+    [
+     25.0,
+     28.0
+    ],
+    [
+     42.0,
+     45.0
+    ]
+   ],
+   "family": [
+    "SpellDamageAndMana"
+   ],
+   "generation_type": "1",
+   "level": 80,
+   "affix": {
+    "en": "Lich's",
+    "zh_hans": "巫妖的",
+    "zh_hant": "巫妖的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnFocus1": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     10.0,
+     12.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Apprentice's",
+    "zh_hans": "学徒的",
+    "zh_hant": "學徒的"
+   },
+   "classes": [
+    "Foci"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnFocus2": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     13.0,
+     15.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 12,
+   "affix": {
+    "en": "Adept's",
+    "zh_hans": "娴熟的",
+    "zh_hant": "嫻熟的"
+   },
+   "classes": [
+    "Foci"
+   ],
+   "essences": [
+    {
+     "en": "Lesser Essence of Sorcery",
+     "zh_hans": "次级魔法精华",
+     "zh_hant": "低階巫術精髓",
+     "line": {
+      "en": [
+       "#% more Spell Damage"
+      ],
+      "zh_hans": [
+       "法术伤害总增 #%"
+      ],
+      "zh_hant": [
+       "#%更多法術傷害"
+      ],
+      "ranges": [
+       [
+        13.0,
+        15.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "MoreSpellDamageOnFocus3": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     16.0,
+     17.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 25,
+   "affix": {
+    "en": "Scholar's",
+    "zh_hans": "学者的",
+    "zh_hant": "學者的"
+   },
+   "classes": [
+    "Foci"
+   ],
+   "essences": [
+    {
+     "en": "Essence of Sorcery",
+     "zh_hans": "魔法精华",
+     "zh_hant": "巫術精髓",
+     "line": {
+      "en": [
+       "#% more Spell Damage"
+      ],
+      "zh_hans": [
+       "法术伤害总增 #%"
+      ],
+      "zh_hant": [
+       "#%更多法術傷害"
+      ],
+      "ranges": [
+       [
+        16.0,
+        17.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "MoreSpellDamageOnFocus4": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     18.0,
+     19.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 40,
+   "affix": {
+    "en": "Professor's",
+    "zh_hans": "教授的",
+    "zh_hant": "教授的"
+   },
+   "classes": [
+    "Foci"
+   ],
+   "essences": [
+    {
+     "en": "Greater Essence of Sorcery",
+     "zh_hans": "强效魔法精华",
+     "zh_hant": "高階巫術精髓",
+     "line": {
+      "en": [
+       "#% more Spell Damage"
+      ],
+      "zh_hans": [
+       "法术伤害总增 #%"
+      ],
+      "zh_hant": [
+       "#%更多法術傷害"
+      ],
+      "ranges": [
+       [
+        18.0,
+        19.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "MoreSpellDamageOnFocus5": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     20.0,
+     21.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "affix": {
+    "en": "Occultist's",
+    "zh_hans": "神秘学者的",
+    "zh_hant": "神秘學者的"
+   },
+   "classes": [
+    "Foci"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnTwoHandWeapon1": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     32.0,
+     37.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Apprentice's",
+    "zh_hans": "学徒的",
+    "zh_hant": "學徒的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnTwoHandWeapon2": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     38.0,
+     43.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 8,
+   "affix": {
+    "en": "Adept's",
+    "zh_hans": "娴熟的",
+    "zh_hant": "嫻熟的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": [
+    {
+     "en": "Lesser Essence of Sorcery",
+     "zh_hans": "次级魔法精华",
+     "zh_hant": "低階巫術精髓",
+     "line": {
+      "en": [
+       "#% more Spell Damage"
+      ],
+      "zh_hans": [
+       "法术伤害总增 #%"
+      ],
+      "zh_hant": [
+       "#%更多法術傷害"
+      ],
+      "ranges": [
+       [
+        38.0,
+        43.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "MoreSpellDamageOnTwoHandWeapon3": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     44.0,
+     50.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 16,
+   "affix": {
+    "en": "Scholar's",
+    "zh_hans": "学者的",
+    "zh_hant": "學者的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnTwoHandWeapon4": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     51.0,
+     57.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "affix": {
+    "en": "Professor's",
+    "zh_hans": "教授的",
+    "zh_hant": "教授的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": [
+    {
+     "en": "Essence of Sorcery",
+     "zh_hans": "魔法精华",
+     "zh_hant": "巫術精髓",
+     "line": {
+      "en": [
+       "#% more Spell Damage"
+      ],
+      "zh_hans": [
+       "法术伤害总增 #%"
+      ],
+      "zh_hant": [
+       "#%更多法術傷害"
+      ],
+      "ranges": [
+       [
+        51.0,
+        57.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "MoreSpellDamageOnTwoHandWeapon5": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     58.0,
+     66.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 46,
+   "affix": {
+    "en": "Occultist's",
+    "zh_hans": "神秘学者的",
+    "zh_hant": "神秘學者的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnTwoHandWeapon6": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     67.0,
+     76.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "affix": {
+    "en": "Incanter's",
+    "zh_hans": "魔咒师的",
+    "zh_hant": "魔咒師的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": [
+    {
+     "en": "Greater Essence of Sorcery",
+     "zh_hans": "强效魔法精华",
+     "zh_hant": "高階巫術精髓",
+     "line": {
+      "en": [
+       "#% more Spell Damage"
+      ],
+      "zh_hans": [
+       "法术伤害总增 #%"
+      ],
+      "zh_hant": [
+       "#%更多法術傷害"
+      ],
+      "ranges": [
+       [
+        67.0,
+        76.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "MoreSpellDamageOnTwoHandWeapon7": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     77.0,
+     87.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 70,
+   "affix": {
+    "en": "Glyphic",
+    "zh_hans": "雕纹的",
+    "zh_hant": "雕紋的"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnTwoHandWeapon8": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     88.0,
+     99.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 80,
+   "affix": {
+    "en": "Runic",
+    "zh_hans": "锋芒的",
+    "zh_hant": "符文"
+   },
+   "classes": [
+    "Staves"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnWeapon1": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     20.0,
+     23.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "affix": {
+    "en": "Apprentice's",
+    "zh_hans": "学徒的",
+    "zh_hant": "學徒的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnWeapon2": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     24.0,
+     26.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 8,
+   "affix": {
+    "en": "Adept's",
+    "zh_hans": "娴熟的",
+    "zh_hant": "嫻熟的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": [
+    {
+     "en": "Lesser Essence of Sorcery",
+     "zh_hans": "次级魔法精华",
+     "zh_hant": "低階巫術精髓",
+     "line": {
+      "en": [
+       "#% more Spell Damage"
+      ],
+      "zh_hans": [
+       "法术伤害总增 #%"
+      ],
+      "zh_hant": [
+       "#%更多法術傷害"
+      ],
+      "ranges": [
+       [
+        24.0,
+        26.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "MoreSpellDamageOnWeapon3": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     27.0,
+     31.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 16,
+   "affix": {
+    "en": "Scholar's",
+    "zh_hans": "学者的",
+    "zh_hant": "學者的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnWeapon4": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     32.0,
+     36.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "affix": {
+    "en": "Professor's",
+    "zh_hans": "教授的",
+    "zh_hant": "教授的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": [
+    {
+     "en": "Essence of Sorcery",
+     "zh_hans": "魔法精华",
+     "zh_hant": "巫術精髓",
+     "line": {
+      "en": [
+       "#% more Spell Damage"
+      ],
+      "zh_hans": [
+       "法术伤害总增 #%"
+      ],
+      "zh_hant": [
+       "#%更多法術傷害"
+      ],
+      "ranges": [
+       [
+        32.0,
+        36.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "MoreSpellDamageOnWeapon5": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     37.0,
+     41.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 46,
+   "affix": {
+    "en": "Occultist's",
+    "zh_hans": "神秘学者的",
+    "zh_hant": "神秘學者的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnWeapon6": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     42.0,
+     46.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "affix": {
+    "en": "Incanter's",
+    "zh_hans": "魔咒师的",
+    "zh_hant": "魔咒師的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": [
+    {
+     "en": "Greater Essence of Sorcery",
+     "zh_hans": "强效魔法精华",
+     "zh_hant": "高階巫術精髓",
+     "line": {
+      "en": [
+       "#% more Spell Damage"
+      ],
+      "zh_hans": [
+       "法术伤害总增 #%"
+      ],
+      "zh_hant": [
+       "#%更多法術傷害"
+      ],
+      "ranges": [
+       [
+        42.0,
+        46.0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "MoreSpellDamageOnWeapon7": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     47.0,
+     51.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 70,
+   "affix": {
+    "en": "Glyphic",
+    "zh_hans": "雕纹的",
+    "zh_hant": "雕紋的"
+   },
+   "classes": [
+    "Wands"
+   ],
+   "essences": []
+  },
+  "MoreSpellDamageOnWeapon8": {
+   "en": [
+    "#% more Spell Damage"
+   ],
+   "zh_hans": [
+    "法术伤害总增 #%"
+   ],
+   "zh_hant": [
+    "#%更多法術傷害"
+   ],
+   "ranges": [
+    [
+     52.0,
+     57.0
+    ]
+   ],
+   "family": [
+    "WeaponCasterDamagePrefix"
+   ],
+   "generation_type": "1",
+   "level": 80,
+   "affix": {
+    "en": "Runic",
+    "zh_hans": "锋芒的",
+    "zh_hant": "符文"
+   },
+   "classes": [
+    "Wands"
    ],
    "essences": []
   },
@@ -76691,6 +83916,7 @@
     "Spears",
     "Staves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords",
@@ -76745,6 +83971,7 @@
     "Spears",
     "Staves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords",
@@ -76799,6 +84026,7 @@
     "Spears",
     "Staves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords",
@@ -76853,6 +84081,7 @@
     "Spears",
     "Staves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords",
@@ -76907,10 +84136,44 @@
     "Spears",
     "Staves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords",
     "Wands"
+   ],
+   "essences": []
+  },
+  "ReducedMovementSpeedPenalty1": {
+   "en": [
+    "#% reduced Movement Speed Penalty from using Skills while moving"
+   ],
+   "zh_hans": [
+    "移动时使用技能的移动速度惩罚降低 #%"
+   ],
+   "zh_hant": [
+    "減少#%在移動時使用技能的移動速度懲罰"
+   ],
+   "ranges": [
+    [
+     20.0,
+     10.0
+    ]
+   ],
+   "family": [
+    "MovementVelocityPenalty"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "affix": {
+    "en": "of Unencumbrance",
+    "zh_hans": "无束之",
+    "zh_hant": "無負擔之"
+   },
+   "classes": [
+    "Bows",
+    "Crossbows",
+    "Spears"
    ],
    "essences": []
   },
@@ -77562,7 +84825,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -77595,7 +84857,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -77628,7 +84889,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -77661,7 +84921,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -77694,7 +84953,6 @@
    },
    "classes": [
     "Staves",
-    "Traps",
     "Wands"
    ],
    "essences": []
@@ -78531,6 +85789,70 @@
    },
    "classes": [
     "Rings"
+   ],
+   "essences": []
+  },
+  "SpellChanceForTwoAdditionalProjectiles1": {
+   "en": [
+    "#% chance for Spell Skills to fire 2 additional Projectiles"
+   ],
+   "zh_hans": [
+    "法术技能有 #% 的几率发射 2 个额外投射物"
+   ],
+   "zh_hant": [
+    "法術技能有#%機率發射額外2個投射物"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "family": [
+    "SpellsFire2AdditionalProjectileChance"
+   ],
+   "generation_type": "2",
+   "level": 45,
+   "affix": {
+    "en": "of Splintering",
+    "zh_hans": "碎片之",
+    "zh_hant": "分裂之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
+   ],
+   "essences": []
+  },
+  "SpellChanceForTwoAdditionalProjectiles2": {
+   "en": [
+    "#% chance for Spell Skills to fire 2 additional Projectiles"
+   ],
+   "zh_hans": [
+    "法术技能有 #% 的几率发射 2 个额外投射物"
+   ],
+   "zh_hant": [
+    "法術技能有#%機率發射額外2個投射物"
+   ],
+   "ranges": [
+    [
+     16.0,
+     20.0
+    ]
+   ],
+   "family": [
+    "SpellsFire2AdditionalProjectileChance"
+   ],
+   "generation_type": "2",
+   "level": 78,
+   "affix": {
+    "en": "of Abundance",
+    "zh_hans": "丰收之",
+    "zh_hant": "豐收之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
    ],
    "essences": []
   },
@@ -85002,6 +92324,99 @@
    ],
    "essences": []
   },
+  "TrapCooldownRecoveryWeapon1": {
+   "en": [
+    "#% increased Cooldown Recovery Rate for throwing Traps"
+   ],
+   "zh_hans": [
+    "投掷陷阱冷却回复速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投擲陷阱的 冷卻時間恢復率"
+   ],
+   "ranges": [
+    [
+     15.0,
+     23.0
+    ]
+   ],
+   "family": [
+    "TrapCooldownRecoveryWeapon"
+   ],
+   "generation_type": "2",
+   "level": 42,
+   "affix": {
+    "en": "of Tinkering",
+    "zh_hans": "修缮之",
+    "zh_hant": "修補之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "TrapCooldownRecoveryWeapon2": {
+   "en": [
+    "#% increased Cooldown Recovery Rate for throwing Traps"
+   ],
+   "zh_hans": [
+    "投掷陷阱冷却回复速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投擲陷阱的 冷卻時間恢復率"
+   ],
+   "ranges": [
+    [
+     24.0,
+     31.0
+    ]
+   ],
+   "family": [
+    "TrapCooldownRecoveryWeapon"
+   ],
+   "generation_type": "2",
+   "level": 66,
+   "affix": {
+    "en": "of Recycling",
+    "zh_hans": "回收之",
+    "zh_hant": "回收之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "TrapCooldownRecoveryWeapon3": {
+   "en": [
+    "#% increased Cooldown Recovery Rate for throwing Traps"
+   ],
+   "zh_hans": [
+    "投掷陷阱冷却回复速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投擲陷阱的 冷卻時間恢復率"
+   ],
+   "ranges": [
+    [
+     32.0,
+     38.0
+    ]
+   ],
+   "family": [
+    "TrapCooldownRecoveryWeapon"
+   ],
+   "generation_type": "2",
+   "level": 80,
+   "affix": {
+    "en": "of Improvisation",
+    "zh_hans": "即兴之",
+    "zh_hant": "隨機應變之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
   "TrapCriticalStrikeChance1": {
    "en": [
     "#% increased Critical Hit Chance with Traps"
@@ -85888,6 +93303,101 @@
    ],
    "essences": []
   },
+  "TrapGlobalLimit1": {
+   "en": [
+    "+# to Trap Limit"
+   ],
+   "zh_hans": [
+    "+# 陷阱上限"
+   ],
+   "zh_hant": [
+    "+#陷阱上限"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "TrapGlobalLimit"
+   ],
+   "generation_type": "2",
+   "level": 50,
+   "affix": {
+    "en": "of Preparation",
+    "zh_hans": "准备之",
+    "zh_hant": "準備之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "TrapGlobalLimit2": {
+   "en": [
+    "+# to Trap Limit"
+   ],
+   "zh_hans": [
+    "+# 陷阱上限"
+   ],
+   "zh_hant": [
+    "+#陷阱上限"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "family": [
+    "TrapGlobalLimit"
+   ],
+   "generation_type": "2",
+   "level": 70,
+   "affix": {
+    "en": "of Scheming",
+    "zh_hans": "阴谋之",
+    "zh_hant": "謀略之"
+   },
+   "classes": [
+    "Traps"
+   ],
+   "essences": []
+  },
+  "WarcryEmpowerments1": {
+   "en": [
+    "Warcries Empower # additional Attacks"
+   ],
+   "zh_hans": [
+    "战吼额外被强化 # 次攻击"
+   ],
+   "zh_hant": [
+    "戰吼賦能額外#次攻擊"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "family": [
+    "WarcriesExertAnAdditionalAttack"
+   ],
+   "generation_type": "2",
+   "level": 45,
+   "affix": {
+    "en": "of Roaring",
+    "zh_hans": "怒吼之",
+    "zh_hant": "咆哮之"
+   },
+   "classes": [
+    "One_Hand_Maces",
+    "Talismans",
+    "Two_Hand_Maces"
+   ],
+   "essences": []
+  },
   "WeaponElementalDamage1": {
    "en": [
     "#% increased Elemental Damage with Attacks"
@@ -86146,6 +93656,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -86182,6 +93693,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -86218,6 +93730,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -86254,6 +93767,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -86290,6 +93804,7 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
@@ -86326,9 +93841,74 @@
     "Crossbows",
     "Quarterstaves",
     "Talismans",
+    "Traps",
     "Two_Hand_Axes",
     "Two_Hand_Maces",
     "Two_Hand_Swords"
+   ],
+   "essences": []
+  },
+  "WitherEffect1": {
+   "en": [
+    "#% increased Withered Magnitude"
+   ],
+   "zh_hans": [
+    "死亡凋零强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%凋零幅度"
+   ],
+   "ranges": [
+    [
+     19.0,
+     29.0
+    ]
+   ],
+   "family": [
+    "WitheredEffect"
+   ],
+   "generation_type": "2",
+   "level": 50,
+   "affix": {
+    "en": "of Turmoil",
+    "zh_hans": "动荡之",
+    "zh_hant": "動亂之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
+   ],
+   "essences": []
+  },
+  "WitherEffect2": {
+   "en": [
+    "#% increased Withered Magnitude"
+   ],
+   "zh_hans": [
+    "死亡凋零强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%凋零幅度"
+   ],
+   "ranges": [
+    [
+     31.0,
+     37.0
+    ]
+   ],
+   "family": [
+    "WitheredEffect"
+   ],
+   "generation_type": "2",
+   "level": 78,
+   "affix": {
+    "en": "of Entropy",
+    "zh_hans": "乱世之",
+    "zh_hant": "亂世之"
+   },
+   "classes": [
+    "Staves",
+    "Wands"
    ],
    "essences": []
   }

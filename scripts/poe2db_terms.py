@@ -873,6 +873,62 @@ def build_class(cache, item_class, manifest, resolve_id=None, socket_id=None):
     return table, mismatches + base_mm + unique_mm, us_data
 
 
+KEEP_KEYS = ("mods", "socketables", "base_types", "uniques", "gems", "currencies")
+
+
+def class_slug(item_class):
+    return item_class.lower().replace(" ", "_")
+
+
+def _read_table(path):
+    try:
+        table = json.loads(Path(path).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    return table if isinstance(table, dict) else None
+
+
+def carry_forward(tables, previous, keep_text=False):
+    """Keep entries of the tables being replaced that no page lists any more.
+
+    A new season takes mods, runes, bases and gems out of PoE2DB's lists, but items that carry them
+    still exist and still need translating. An entry is kept only when no new table of the same kind has
+    its key (one that moved to another class is not copied back). Changes the tables in place; returns
+    {class: {kind: [kept keys]}}.
+
+    keep_text: entries both tables have keep the previous record too, so only new keys come from the
+    pages. For a refresh where the pages' wording is not the game's: PoE2DB's 1.0 cn pages of 12-18
+    word runes unlike the Tencent client (获得等同于#%伤害的额外火焰伤害 for 获得相当于伤害 #% 的额外火焰伤害)."""
+    present = {k: set() for k in KEEP_KEYS}
+    for table in tables.values():
+        for k in KEEP_KEYS:
+            present[k].update(table.get(k) or {})
+    old_mods = {}
+    for old in previous.values():
+        for key, mod in ((old or {}).get("mods") or {}).items():
+            old_mods.setdefault(key, mod)
+    kept = {}
+    for item_class, table in tables.items():
+        old = previous.get(item_class) or {}
+        for k in KEEP_KEYS:
+            if k not in table or not isinstance(old.get(k), dict):
+                continue
+            missing = sorted(key for key in old[k] if key not in present[k])
+            for key in missing:
+                table[k][key] = old[k][key]
+            if keep_text:
+                for key in table[k]:
+                    if key in old[k]:
+                        table[k][key] = old[k][key]
+                    elif k == "mods" and key in old_mods:  # new on this class, known on another
+                        table[k][key] = dict(table[k][key], **{t: old_mods[key][t] for t in TEXT_KEYS + ("affix",)
+                                                               if t in old_mods[key]})
+            if missing:
+                table[k] = dict(sorted(table[k].items()))
+                kept.setdefault(item_class, {})[k] = missing
+    return kept
+
+
 def merge_mods(tables):
     """One reverse-matching index: mod ID -> texts plus the classes it appears on."""
     merged, conflicts = {}, []
@@ -906,6 +962,8 @@ def main(argv=None):
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--evidence", type=Path)
     parser.add_argument("--fetch", action="store_true", help="fetch pages missing from the cache (4 s apart)")
+    parser.add_argument("--add-only", action="store_true",
+                        help="keep every entry the tables in --out already have; add only new keys from the pages")
     parser.add_argument("classes", nargs="+", help="page names, e.g. Rings Amulets Skill_Gems")
     args = parser.parse_args(argv)
     global FETCH
@@ -924,7 +982,7 @@ def main(argv=None):
     socket_id = socket_resolver(lambda name: _fetcher(args.cache).page("us", name), known_socketables(args.out))
     for item_class in args.classes:
         table, mismatches, us_data = build_class(args.cache, item_class, manifest, resolve_id, socket_id)
-        slug = item_class.lower().replace(" ", "_")
+        slug = class_slug(item_class)
         summary = {"mismatches": len(mismatches)}
         if "currencies" in table:
             summary.update(currencies=len(table["currencies"]),
@@ -963,12 +1021,22 @@ def main(argv=None):
             if args.evidence:
                 _write(args.evidence / f"{slug}-poecharm-check.json", check)
         table["metadata"]["summary"] = summary
-        _write(args.out / f"{slug}.json", table)
         if args.evidence:
             _write(args.evidence / f"{slug}-mismatches.json", mismatches)
         tables[item_class] = table
         summaries[item_class] = summary
         print(item_class, json.dumps(summary, ensure_ascii=False))
+    kept = carry_forward(tables, {c: _read_table(args.out / f"{class_slug(c)}.json") for c in tables},
+                         keep_text=args.add_only)
+    for item_class, table in tables.items():
+        if kept.get(item_class):
+            summaries[item_class]["kept_from_previous"] = {k: len(v) for k, v in kept[item_class].items()}
+            print(item_class, "kept from the previous table", summaries[item_class]["kept_from_previous"])
+        if args.add_only:
+            table["metadata"]["add_only"] = "entries the previous table had keep its text; only new keys are from these pages"
+        _write(args.out / f"{class_slug(item_class)}.json", table)
+    if args.evidence:
+        _write(args.evidence / "kept-from-previous.json", kept)
     if len(args.classes) > 1:
         merged, conflicts = merge_mods(tables)
         _write(args.out / "mods.json", {

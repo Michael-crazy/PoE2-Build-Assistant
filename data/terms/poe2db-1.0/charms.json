@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Charms",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Charms",
     "file": "us/Charms.html",
-    "fetched": "2026-11-17T22:12+08:00"
+    "fetched": "2026-12-18T17:09:43+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Charms",
     "file": "cn/Charms.html",
-    "fetched": "2026-11-17T22:12+08:00"
+    "fetched": "2026-12-18T17:09:47+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Charms",
     "file": "tw/Charms.html",
-    "fetched": "2026-11-17T22:12+08:00"
+    "fetched": "2026-12-18T17:09:52+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -37,31 +37,22 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 2,
+   "mismatches": 1,
    "mods": 51,
    "socketables": 0,
-   "base_types": 38,
-   "uniques": 37,
+   "base_types": 41,
+   "uniques": 38,
    "page_entries": 51,
    "pob_joined": 51,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 265,
-   "poecharm": {
-    "mod_lines": {
-     "agree": 7,
-     "differ": 2,
-     "absent": 0
-    },
-    "names": {
-     "agree": 45,
-     "differ": 0,
-     "absent": 23
-    }
+   "pob_only": 687,
+   "kept_from_previous": {
+    "base_types": 1,
+    "uniques": 6
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
-  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "mods": {
   "CharmGainLifeOnUse1": {
@@ -2486,6 +2477,55 @@
      "en": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life",
      "zh_hans": "使用时造成持续 4 秒的燃烧地面，地面点燃敌人时造成等同你生命上限 #% 的火焰伤害",
      "zh_hant": "使用時生成持續4秒的點燃地面來點燃敵人，造成等同於你最大生命#%的火焰傷害"
+    }
+   ]
+  },
+  "Belmunds_Bandolier": {
+   "en": "Belmund's Bandolier",
+   "zh_hans": "贝尔蒙德的弹药带",
+   "zh_hant": "貝爾蒙德的彈袋",
+   "base": {
+    "en": "Loaded Belt",
+    "zh_hans": "满载腰带",
+    "zh_hant": "負載重腰"
+   },
+   "implicits": [
+    {
+     "en": "Has # Charm Slots",
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    {
+     "en": "Grenade Skills have +# Cooldown Uses",
+     "zh_hans": "榴弹技能拥有 +# 次冷却使用次数",
+     "zh_hant": "擲彈技能有+#次冷卻使用次數"
+    },
+    {
+     "en": "Ammunition Skills load #% increased number of Bolts",
+     "zh_hans": "弹药技能装填的弩箭数量提高 #%",
+     "zh_hant": "增加#%彈藥技能裝填的弩箭數量"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to Strength and Dexterity",
+     "zh_hans": "+# 力量和敏捷",
+     "zh_hant": "+#點力量與敏捷"
+    },
+    {
+     "en": "+# to Armour and Evasion Rating",
+     "zh_hans": "护甲与闪避值 +#",
+     "zh_hant": "+#護甲和閃避值"
+    },
+    {
+     "en": "#% chance when you Reload an empty clip for that Crossbow skill to not expend Ammunition for 4 seconds",
+     "zh_hans": "为该战弩技能装填空弹匣时，有 #% 的几率不消耗弹药，持续 4 秒",
+     "zh_hant": "當你裝填空彈匣時，有#%機率使該十字弓技能在 4 秒內不消耗彈藥"
+    },
+    {
+     "en": "#% increased Crossbow Reload speed",
+     "zh_hans": "战弩装填速度提高 #%",
+     "zh_hant": "增加#%十字弓裝填速度"
     }
    ]
   },

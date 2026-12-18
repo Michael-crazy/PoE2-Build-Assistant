@@ -266,6 +266,27 @@ class Release10Tests(unittest.TestCase):
         self.assertEqual(socketables["Metadata/B"]["lines"][0]["zh_hans"], ["+# 精魂"])
 
 
+class CarryForwardTests(unittest.TestCase):
+    def test_entries_no_page_lists_are_kept(self):
+        tables = {"Staves": {"mods": {"New1": {"en": ["new"]}}, "socketables": {}},
+                  "Wands": {"mods": {"Moved1": {"en": ["moved"]}}, "socketables": {}}}
+        previous = {"Staves": {"mods": {"Gone1": {"en": ["gone"]}, "Moved1": {"en": ["old"]},
+                                        "New1": {"en": ["old new"]}},
+                               "socketables": {"Metadata/Gone": {"name": {"en": "Gone"}}}},
+                    "Wands": None}
+        kept = terms.carry_forward(tables, previous)
+        self.assertEqual(kept, {"Staves": {"mods": ["Gone1"], "socketables": ["Metadata/Gone"]}})
+        self.assertEqual(list(tables["Staves"]["mods"]), ["Gone1", "New1"])
+        self.assertEqual(tables["Staves"]["mods"]["New1"], {"en": ["new"]})
+        self.assertNotIn("Moved1", tables["Staves"]["mods"])
+
+    def test_add_only_keeps_previous_text(self):
+        tables = {"Staves": {"mods": {"Same": {"zh_hans": ["新"]}, "New": {"zh_hans": ["加"]}}}}
+        previous = {"Staves": {"mods": {"Same": {"zh_hans": ["旧"]}}}}
+        terms.carry_forward(tables, previous, keep_text=True)
+        self.assertEqual(tables["Staves"]["mods"], {"New": {"zh_hans": ["加"]}, "Same": {"zh_hans": ["旧"]}})
+
+
 class BuildTests(unittest.TestCase):
     def test_main_writes_table_and_reports(self):
         with tempfile.TemporaryDirectory() as tmp:

@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Sceptres",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Sceptres",
     "file": "us/Sceptres.html",
-    "fetched": "2026-11-17T22:09+08:00"
+    "fetched": "2026-12-18T17:14:08+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Sceptres",
     "file": "cn/Sceptres.html",
-    "fetched": "2026-11-17T22:09+08:00"
+    "fetched": "2026-12-18T17:14:12+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Sceptres",
     "file": "tw/Sceptres.html",
-    "fetched": "2026-11-17T22:09+08:00"
+    "fetched": "2026-12-18T17:14:17+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -38,94 +38,867 @@
   },
   "summary": {
    "mismatches": 0,
-   "mods": 190,
+   "mods": 183,
    "socketables": 76,
    "base_types": 16,
-   "uniques": 8,
-   "page_entries": 321,
-   "pob_joined": 189,
+   "uniques": 11,
+   "page_entries": 314,
+   "pob_joined": 182,
    "pob_text_differs": 0,
    "missing_in_pob": 1,
-   "pob_only": 24,
-   "poecharm": {
-    "mod_lines": {
-     "agree": 29,
-     "differ": 8,
-     "absent": 5
-    },
-    "names": {
-     "agree": 7,
-     "differ": 13,
-     "absent": 1
-    }
+   "pob_only": 348,
+   "kept_from_previous": {
+    "mods": 4,
+    "base_types": 1
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
-  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "mods": {
-  "Strength1": {
-   "id": "Strength1",
+  "AlloyEffectOfSocketedAugments1": {
+   "id": "AlloyEffectOfSocketedAugments1",
    "family": [
-    "Strength"
+    "SoulCore"
    ],
    "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% increased effect of Socketed Augment Items"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "镶嵌的增幅器物品效果提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%鑲嵌的物品效果"
+   ],
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Sovereign Alloy",
+     "zh_hans": "君王合金",
+     "zh_hant": "君主合金"
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "AlloyMaximumElementalInfusions1": {
+   "id": "AlloyMaximumElementalInfusions1",
+   "family": [
+    "ElementalInfusion"
+   ],
+   "generation_type": "2",
+   "level": 45,
+   "en": [
+    "+# to maximum number of Elemental Infusions"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "zh_hans": [
+    "元素灌注数量上限 +#"
+   ],
+   "zh_hant": [
+    "+#最大元素灌注數量"
+   ],
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Mystic Alloy",
+     "zh_hans": "神秘合金",
+     "zh_hant": "秘能合金"
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "AlloyMaximumRunicWardWeapon1": {
+   "id": "AlloyMaximumRunicWardWeapon1",
+   "family": [
+    "BaseRunicWard"
+   ],
+   "generation_type": "2",
+   "level": 25,
+   "en": [
+    "+# to maximum Runic Ward"
+   ],
+   "ranges": [
+    [
+     51.0,
+     74.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 符文结界上限"
+   ],
+   "zh_hant": [
+    "+#最大符文保護"
+   ],
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Protective Alloy",
+     "zh_hans": "防护合金",
+     "zh_hant": "防護合金"
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "AlloyMinionDamagingAilmentMagnitude1": {
+   "id": "AlloyMinionDamagingAilmentMagnitude1",
+   "family": [
+    "MinionDamagingAilments"
+   ],
+   "generation_type": "2",
+   "level": 45,
+   "en": [
+    "Minions have #% increased Magnitude of Damaging Ailments"
+   ],
+   "ranges": [
+    [
+     40.0,
+     49.0
+    ]
+   ],
+   "zh_hans": [
+    "召唤生物的伤害性异常状态强度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%召喚物所施加之傷害型異常狀態的幅度"
+   ],
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Prismatic Alloy",
+     "zh_hans": "棱镜合金",
+     "zh_hant": "煥彩合金"
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "AlloyPuppetMasterChance1": {
+   "id": "AlloyPuppetMasterChance1",
+   "family": [
+    "MinionGainPuppetMasterOnCommand"
+   ],
+   "generation_type": "1",
+   "level": 25,
+   "en": [
+    "#% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill"
+   ],
+   "ranges": [
+    [
+     30.0,
+     50.0
+    ]
+   ],
+   "zh_hans": [
+    "使用号令技能时，有 #% 的溢出几率获得一层奇术大师"
+   ],
+   "zh_hant": [
+    "每當你使用號令技能時，有#%滿溢機率獲得一層傀儡大師"
+   ],
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Adaptive Alloy",
+     "zh_hans": "适性合金",
+     "zh_hant": "適應合金"
+    }
+   ]
+  },
+  "AlloyPuppeteerStacks1": {
+   "id": "AlloyPuppeteerStacks1",
+   "family": [
+    "MaximumPuppeteerStacks"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "+# maximum stacks of Puppet Master"
+   ],
+   "ranges": [
+    [
+     4.0,
+     5.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 奇术大师层数上限"
+   ],
+   "zh_hant": [
+    "+#最大魁儡大師層數"
+   ],
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "The Runebinder's Alloy",
+     "zh_hans": "符文缚者的合金",
+     "zh_hant": "符文縛者的合金"
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "CorruptionAlliesInPresenceAllDamage1": {
+   "id": "CorruptionAlliesInPresenceAllDamage1",
+   "family": [
+    "AllDamage"
+   ],
+   "generation_type": "5",
    "level": 1,
    "en": [
-    "+# to Strength"
+    "Allies in your Presence deal #% increased Damage"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军造成的伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%處於你存在範圍中的友方所造成的傷害"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionAlliesInPresenceCriticalStrikeMultiplier1": {
+   "id": "CorruptionAlliesInPresenceCriticalStrikeMultiplier1",
+   "family": [
+    "CriticalStrikeMultiplier"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "Allies in your Presence have #% increased Critical Damage Bonus"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的暴击伤害加成提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%暴擊傷害加成"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionAlliesInPresenceIncreasedAttackSpeed1": {
+   "id": "CorruptionAlliesInPresenceIncreasedAttackSpeed1",
+   "family": [
+    "IncreasedAttackSpeed"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "Allies in your Presence have #% increased Attack Speed"
    ],
    "ranges": [
     [
      5.0,
-     8.0
+     10.0
     ]
    ],
    "zh_hans": [
-    "+# 力量"
+    "在场的友军的攻击速度提高 #%"
    ],
    "zh_hant": [
-    "+#點力量"
+    "處於你存在範圍中的友方增加#%攻擊速度"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionAlliesInPresenceIncreasedCastSpeed1": {
+   "id": "CorruptionAlliesInPresenceIncreasedCastSpeed1",
+   "family": [
+    "IncreasedCastSpeed"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "Allies in your Presence have #% increased Cast Speed"
+   ],
+   "ranges": [
+    [
+     5.0,
+     10.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的施法速度提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%施法速度"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionLocalIncreasedSpiritPercent1": {
+   "id": "CorruptionLocalIncreasedSpiritPercent1",
+   "family": [
+    "LocalIncreasedSpiritPercent"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "#% increased Spirit"
+   ],
+   "ranges": [
+    [
+     15.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%精魂"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionReducedLocalAttributeRequirements1": {
+   "id": "CorruptionReducedLocalAttributeRequirements1",
+   "family": [
+    "LocalAttributeRequirements"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "#% reduced Attribute Requirements"
+   ],
+   "ranges": [
+    [
+     10.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "属性需求降低 #%"
+   ],
+   "zh_hant": [
+    "減少#%能力值需求"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionUpgradeAlliesInPresenceAllDamage1": {
+   "id": "CorruptionUpgradeAlliesInPresenceAllDamage1",
+   "family": [
+    "AllDamage"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "Allies in your Presence deal #% increased Damage"
+   ],
+   "ranges": [
+    [
+     50.0,
+     75.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军造成的伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%處於你存在範圍中的友方所造成的傷害"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeAlliesInPresenceCriticalStrikeMultiplier1": {
+   "id": "CorruptionUpgradeAlliesInPresenceCriticalStrikeMultiplier1",
+   "family": [
+    "CriticalStrikeMultiplier"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "Allies in your Presence have #% increased Critical Damage Bonus"
+   ],
+   "ranges": [
+    [
+     30.0,
+     45.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的暴击伤害加成提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%暴擊傷害加成"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeAlliesInPresenceIncreasedAttackSpeed1": {
+   "id": "CorruptionUpgradeAlliesInPresenceIncreasedAttackSpeed1",
+   "family": [
+    "IncreasedAttackSpeed"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "Allies in your Presence have #% increased Attack Speed"
+   ],
+   "ranges": [
+    [
+     15.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的攻击速度提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%攻擊速度"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeAlliesInPresenceIncreasedCastSpeed1": {
+   "id": "CorruptionUpgradeAlliesInPresenceIncreasedCastSpeed1",
+   "family": [
+    "IncreasedCastSpeed"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "Allies in your Presence have #% increased Cast Speed"
+   ],
+   "ranges": [
+    [
+     15.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的施法速度提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%施法速度"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeLocalIncreasedSpiritPercent1": {
+   "id": "CorruptionUpgradeLocalIncreasedSpiritPercent1",
+   "family": [
+    "LocalIncreasedSpiritPercent"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "#% increased Spirit"
+   ],
+   "ranges": [
+    [
+     35.0,
+     45.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%精魂"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeReducedLocalAttributeRequirements1": {
+   "id": "CorruptionUpgradeReducedLocalAttributeRequirements1",
+   "family": [
+    "LocalAttributeRequirements"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "#% reduced Attribute Requirements"
+   ],
+   "ranges": [
+    [
+     30.0,
+     50.0
+    ]
+   ],
+   "zh_hans": [
+    "属性需求降低 #%"
+   ],
+   "zh_hant": [
+    "減少#%能力值需求"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "DestructionInfluenceChaosModifierEffect": {
+   "id": "DestructionInfluenceChaosModifierEffect",
+   "family": [
+    "ChaosModifierEffect"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% increased Explicit Chaos Modifier magnitudes"
+   ],
+   "ranges": [
+    [
+     15.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "外延混沌词缀增幅提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%變動混沌詞綴的大小"
    ],
    "affix": {
-    "en": "of the Brute",
-    "zh_hans": "野蛮之",
-    "zh_hant": "野蠻之"
+    "en": "of Destruction",
+    "zh_hans": "of Destruction",
+    "zh_hant": "of Destruction"
    },
    "sections": [
-    "normal"
+    "destruction"
    ],
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "Strength2": {
-   "id": "Strength2",
+  "DestructionInfluenceColdModifierEffect": {
+   "id": "DestructionInfluenceColdModifierEffect",
    "family": [
-    "Strength"
+    "ElementalModifierEffect"
    ],
    "generation_type": "2",
-   "level": 11,
+   "level": 65,
    "en": [
-    "+# to Strength"
+    "#% increased Explicit Cold Modifier magnitudes"
    ],
    "ranges": [
     [
-     9.0,
-     12.0
+     15.0,
+     20.0
     ]
    ],
    "zh_hans": [
-    "+# 力量"
+    "外延冰霜词缀增幅提高 #%"
    ],
    "zh_hant": [
-    "+#點力量"
+    "增加#%變動冰冷詞綴的大小"
    ],
    "affix": {
-    "en": "of the Wrestler",
-    "zh_hans": "摔角手之",
-    "zh_hant": "摔角手之"
+    "en": "of Destruction",
+    "zh_hans": "of Destruction",
+    "zh_hant": "of Destruction"
    },
    "sections": [
-    "normal",
+    "destruction"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DestructionInfluenceCriticalModifierEffect": {
+   "id": "DestructionInfluenceCriticalModifierEffect",
+   "family": [
+    "CriticalModifierEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "#% increased Explicit Critical Modifier magnitudes"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "外延暴击词缀增幅提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%變動暴擊詞綴的大小"
+   ],
+   "affix": {
+    "en": "Thrud's",
+    "zh_hans": "Thrud's",
+    "zh_hant": "Thrud's"
+   },
+   "sections": [
+    "destruction"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DestructionInfluenceElementalModifierEffect": {
+   "id": "DestructionInfluenceElementalModifierEffect",
+   "family": [
+    "ElementalModifierEffect"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% increased Explicit Elemental Damage Modifier magnitudes"
+   ],
+   "ranges": [
+    [
+     15.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "外延元素伤害词缀增幅提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%變動元素傷害詞綴的大小"
+   ],
+   "affix": {
+    "en": "of Destruction",
+    "zh_hans": "of Destruction",
+    "zh_hant": "of Destruction"
+   },
+   "sections": [
+    "destruction"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DestructionInfluenceFireModifierEffect": {
+   "id": "DestructionInfluenceFireModifierEffect",
+   "family": [
+    "ElementalModifierEffect"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% increased Explicit Fire Modifier magnitudes"
+   ],
+   "ranges": [
+    [
+     15.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "外延火焰词缀增幅提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%變動火焰詞綴的大小"
+   ],
+   "affix": {
+    "en": "of Destruction",
+    "zh_hans": "of Destruction",
+    "zh_hant": "of Destruction"
+   },
+   "sections": [
+    "destruction"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DestructionInfluenceLightningModifierEffect": {
+   "id": "DestructionInfluenceLightningModifierEffect",
+   "family": [
+    "ElementalModifierEffect"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% increased Explicit Lightning Modifier magnitudes"
+   ],
+   "ranges": [
+    [
+     15.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "外延闪电词缀增幅提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%變動閃電詞綴的大小"
+   ],
+   "affix": {
+    "en": "of Destruction",
+    "zh_hans": "of Destruction",
+    "zh_hant": "of Destruction"
+   },
+   "sections": [
+    "destruction"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DestructionInfluenceManaModifierEffect": {
+   "id": "DestructionInfluenceManaModifierEffect",
+   "family": [
+    "ManaModifierEffect"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% increased Explicit Mana Modifier magnitudes"
+   ],
+   "ranges": [
+    [
+     25.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "外延魔力词缀增幅提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%變動魔力詞綴的大小"
+   ],
+   "affix": {
+    "en": "of Destruction",
+    "zh_hans": "of Destruction",
+    "zh_hant": "of Destruction"
+   },
+   "sections": [
+    "destruction"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DestructionInfluencePhysicalModifierEffect": {
+   "id": "DestructionInfluencePhysicalModifierEffect",
+   "family": [
+    "PhysicalModifierEffect"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% increased Explicit Physical Modifier magnitudes"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "外延物理词缀增幅提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%變動物理詞綴的大小"
+   ],
+   "affix": {
+    "en": "of Destruction",
+    "zh_hans": "of Destruction",
+    "zh_hant": "of Destruction"
+   },
+   "sections": [
+    "destruction"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DestructionInfluenceSpeedModifierEffect": {
+   "id": "DestructionInfluenceSpeedModifierEffect",
+   "family": [
+    "SpeedModifierEffect"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "#% increased Explicit Speed Modifier magnitudes"
+   ],
+   "ranges": [
+    [
+     25.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "外延速度词缀增幅提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%變動速度詞綴的大小"
+   ],
+   "affix": {
+    "en": "Thrud's",
+    "zh_hans": "Thrud's",
+    "zh_hant": "Thrud's"
+   },
+   "sections": [
+    "destruction"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity2": {
+   "id": "Dexterity2",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 11,
+   "sections": [
     "essence"
    ],
    "essences": [
@@ -154,68 +927,14 @@
    ],
    "pob_file": "ModItem.lua"
   },
-  "Strength3": {
-   "id": "Strength3",
+  "Dexterity4": {
+   "id": "Dexterity4",
    "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 22,
-   "en": [
-    "+# to Strength"
-   ],
-   "ranges": [
-    [
-     13.0,
-     16.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 力量"
-   ],
-   "zh_hant": [
-    "+#點力量"
-   ],
-   "affix": {
-    "en": "of the Bear",
-    "zh_hans": "熊之",
-    "zh_hant": "熊之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength4": {
-   "id": "Strength4",
-   "family": [
-    "Strength"
+    "Dexterity"
    ],
    "generation_type": "2",
    "level": 33,
-   "en": [
-    "+# to Strength"
-   ],
-   "ranges": [
-    [
-     17.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 力量"
-   ],
-   "zh_hant": [
-    "+#點力量"
-   ],
-   "affix": {
-    "en": "of the Lion",
-    "zh_hans": "狮子之",
-    "zh_hant": "獅子之"
-   },
    "sections": [
-    "normal",
     "essence"
    ],
    "essences": [
@@ -244,68 +963,14 @@
    ],
    "pob_file": "ModItem.lua"
   },
-  "Strength5": {
-   "id": "Strength5",
+  "Dexterity6": {
+   "id": "Dexterity6",
    "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 44,
-   "en": [
-    "+# to Strength"
-   ],
-   "ranges": [
-    [
-     21.0,
-     24.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 力量"
-   ],
-   "zh_hant": [
-    "+#點力量"
-   ],
-   "affix": {
-    "en": "of the Gorilla",
-    "zh_hans": "大猩猩之",
-    "zh_hant": "大猩猩之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength6": {
-   "id": "Strength6",
-   "family": [
-    "Strength"
+    "Dexterity"
    ],
    "generation_type": "2",
    "level": 55,
-   "en": [
-    "+# to Strength"
-   ],
-   "ranges": [
-    [
-     25.0,
-     27.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 力量"
-   ],
-   "zh_hant": [
-    "+#點力量"
-   ],
-   "affix": {
-    "en": "of the Goliath",
-    "zh_hans": "巨人之",
-    "zh_hant": "巨人之"
-   },
    "sections": [
-    "normal",
     "essence"
    ],
    "essences": [
@@ -334,32 +999,128 @@
    ],
    "pob_file": "ModItem.lua"
   },
-  "Strength7": {
-   "id": "Strength7",
+  "EssenceAbyssPrefix": {
+   "id": "EssenceAbyssPrefix",
    "family": [
-    "Strength"
+    "EssenceAbyss"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Essence of the Abyss",
+     "zh_hans": "深渊精华",
+     "zh_hant": "深淵精髓",
+     "line": {
+      "en": [
+       "Mark of the Abyssal Lord"
+      ],
+      "zh_hans": [
+       "深渊领主的印记"
+      ],
+      "zh_hant": [
+       "深淵領主印記"
+      ],
+      "ranges": []
+     }
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "EssenceAbyssSuffix": {
+   "id": "EssenceAbyssSuffix",
+   "family": [
+    "EssenceAbyss"
    ],
    "generation_type": "2",
-   "level": 66,
+   "level": 1,
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Essence of the Abyss",
+     "zh_hans": "深渊精华",
+     "zh_hant": "深淵精髓",
+     "line": {
+      "en": [
+       "Mark of the Abyssal Lord"
+      ],
+      "zh_hans": [
+       "深渊领主的印记"
+      ],
+      "zh_hant": [
+       "深淵領主印記"
+      ],
+      "ranges": []
+     }
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "EssenceAuraEffect1": {
+   "id": "EssenceAuraEffect1",
+   "family": [
+    "AuraEffect"
+   ],
+   "generation_type": "2",
+   "level": 72,
    "en": [
-    "+# to Strength"
+    "Aura Skills have #% increased Magnitudes"
    ],
    "ranges": [
     [
-     28.0,
-     30.0
+     15.0,
+     20.0
     ]
    ],
    "zh_hans": [
-    "+# 力量"
+    "光环技能的强度提高 #%"
    ],
    "zh_hant": [
-    "+#點力量"
+    "光環技能增加#%幅度"
+   ],
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Perfect Essence of Command",
+     "zh_hans": "完美命令精华",
+     "zh_hant": "完美命令精髓"
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "GlobalMinionSpellSkillGemLevelWeapon1": {
+   "id": "GlobalMinionSpellSkillGemLevelWeapon1",
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "2",
+   "level": 2,
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "全部召喚物技能等級+#"
    ],
    "affix": {
-    "en": "of the Leviathan",
-    "zh_hans": "海兽之",
-    "zh_hant": "海獸之"
+    "en": "of the Taskmaster",
+    "zh_hans": "监工之",
+    "zh_hant": "監督者之"
    },
    "sections": [
     "normal"
@@ -367,32 +1128,593 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "Strength8": {
-   "id": "Strength8",
+  "GlobalMinionSpellSkillGemLevelWeapon2": {
+   "id": "GlobalMinionSpellSkillGemLevelWeapon2",
    "family": [
-    "Strength"
+    "IncreaseSocketedGemLevel"
    ],
    "generation_type": "2",
-   "level": 74,
+   "level": 25,
    "en": [
-    "+# to Strength"
+    "+# to Level of all Minion Skills"
    ],
    "ranges": [
     [
-     31.0,
-     33.0
+     2.0,
+     2.0
     ]
    ],
    "zh_hans": [
-    "+# 力量"
+    "所有召唤生物技能等级 +#"
    ],
    "zh_hant": [
-    "+#點力量"
+    "全部召喚物技能等級+#"
    ],
    "affix": {
-    "en": "of the Titan",
-    "zh_hans": "泰坦之",
-    "zh_hant": "泰坦之"
+    "en": "of the Despot",
+    "zh_hans": "统御之",
+    "zh_hant": "暴君之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "GlobalMinionSpellSkillGemLevelWeapon3": {
+   "id": "GlobalMinionSpellSkillGemLevelWeapon3",
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "全部召喚物技能等級+#"
+   ],
+   "affix": {
+    "en": "of the Overseer",
+    "zh_hans": "监督之",
+    "zh_hant": "堅管者之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "GlobalMinionSpellSkillGemLevelWeapon4": {
+   "id": "GlobalMinionSpellSkillGemLevelWeapon4",
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "2",
+   "level": 78,
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "全部召喚物技能等級+#"
+   ],
+   "affix": {
+    "en": "of the Slavedriver",
+    "zh_hans": "奴监之",
+    "zh_hant": "奴隸監工之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "GlobalMinionSpellSkillGemLevelWeaponPrefix1": {
+   "id": "GlobalMinionSpellSkillGemLevelWeaponPrefix1",
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 2,
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部召喚物技能等級"
+   ],
+   "affix": {
+    "en": "Taskmaster's",
+    "zh_hans": "监工的",
+    "zh_hant": "監督者的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "GlobalMinionSpellSkillGemLevelWeaponPrefix2": {
+   "id": "GlobalMinionSpellSkillGemLevelWeaponPrefix2",
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 25,
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部召喚物技能等級"
+   ],
+   "affix": {
+    "en": "Despot's",
+    "zh_hans": "暴君的",
+    "zh_hant": "暴君的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "GlobalMinionSpellSkillGemLevelWeaponPrefix3": {
+   "id": "GlobalMinionSpellSkillGemLevelWeaponPrefix3",
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部召喚物技能等級"
+   ],
+   "affix": {
+    "en": "Overseer's",
+    "zh_hans": "霸主的",
+    "zh_hant": "監管者的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "GlobalMinionSpellSkillGemLevelWeaponPrefix4": {
+   "id": "GlobalMinionSpellSkillGemLevelWeaponPrefix4",
+   "family": [
+    "IncreaseSocketedGemLevel"
+   ],
+   "generation_type": "1",
+   "level": 78,
+   "en": [
+    "+# to Level of all Minion Skills"
+   ],
+   "ranges": [
+    [
+     4.0,
+     4.0
+    ]
+   ],
+   "zh_hans": [
+    "所有召唤生物技能等级 +#"
+   ],
+   "zh_hant": [
+    "+#全部召喚物技能等級"
+   ],
+   "affix": {
+    "en": "Slavedriver's",
+    "zh_hans": "奴役者的",
+    "zh_hant": "奴隸監工的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana1": {
+   "id": "IncreasedMana1",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     10.0,
+     14.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Beryl",
+    "zh_hans": "绿宝石的",
+    "zh_hant": "綠寶石的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana10": {
+   "id": "IncreasedMana10",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     125.0,
+     149.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Mazarine",
+    "zh_hans": "深蓝的",
+    "zh_hant": "深藍的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana11": {
+   "id": "IncreasedMana11",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 70,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     150.0,
+     164.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Blue",
+    "zh_hans": "纯蓝的",
+    "zh_hant": "純藍的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana2": {
+   "id": "IncreasedMana2",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 6,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     15.0,
+     24.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Cobalt",
+    "zh_hans": "钴蓝的",
+    "zh_hant": "鈷藍的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana3": {
+   "id": "IncreasedMana3",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 16,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     25.0,
+     34.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Azure",
+    "zh_hans": "湛蓝的",
+    "zh_hant": "湛藍的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana4": {
+   "id": "IncreasedMana4",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 25,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     35.0,
+     54.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Teal",
+    "zh_hans": "青蓝的",
+    "zh_hant": "清綠"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana5": {
+   "id": "IncreasedMana5",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     55.0,
+     64.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Cerulean",
+    "zh_hans": "天蓝的",
+    "zh_hant": "天藍的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana6": {
+   "id": "IncreasedMana6",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 38,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     65.0,
+     79.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Aqua",
+    "zh_hans": "水星的",
+    "zh_hant": "水星的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana7": {
+   "id": "IncreasedMana7",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 46,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     80.0,
+     89.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Opalescent",
+    "zh_hans": "乳白色的",
+    "zh_hant": "乳白色的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana8": {
+   "id": "IncreasedMana8",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 54,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     90.0,
+     104.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Gentian",
+    "zh_hans": "龙胆的",
+    "zh_hant": "龍膽的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedMana9": {
+   "id": "IncreasedMana9",
+   "family": [
+    "IncreasedMana"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "en": [
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     105.0,
+     124.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Chalybeous",
+    "zh_hans": "靛蓝的",
+    "zh_hant": "靛藍的"
    },
    "sections": [
     "normal"
@@ -736,32 +2058,39 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "NearbyAlliesAllResistances1": {
-   "id": "NearbyAlliesAllResistances1",
+  "LightRadiusAndManaRegeneration1": {
+   "id": "LightRadiusAndManaRegeneration1",
    "family": [
-    "AllResistances"
+    "LightRadiusAndManaRegeneration"
    ],
    "generation_type": "2",
-   "level": 12,
+   "level": 8,
    "en": [
-    "Allies in your Presence have +#% to all Elemental Resistances"
+    "#% increased Mana Regeneration Rate",
+    "#% increased Light Radius"
    ],
    "ranges": [
     [
-     3.0,
+     8.0,
+     12.0
+    ],
+    [
+     5.0,
      5.0
     ]
    ],
    "zh_hans": [
-    "在场的友军的所有元素抗性 +#%"
+    "魔力再生率提高 #%",
+    "照亮范围提高 #%"
    ],
    "zh_hant": [
-    "+#%處於你存在範圍中的友方全元素抗性"
+    "增加#%魔力回復率",
+    "增加#%照亮範圍"
    ],
    "affix": {
-    "en": "of Adjustment",
-    "zh_hans": "适应",
-    "zh_hant": "調整之"
+    "en": "of Warmth",
+    "zh_hans": "温暖之",
+    "zh_hant": "溫暖之"
    },
    "sections": [
     "normal"
@@ -769,32 +2098,39 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "NearbyAlliesAllResistances2": {
-   "id": "NearbyAlliesAllResistances2",
+  "LightRadiusAndManaRegeneration2": {
+   "id": "LightRadiusAndManaRegeneration2",
    "family": [
-    "AllResistances"
+    "LightRadiusAndManaRegeneration"
    ],
    "generation_type": "2",
-   "level": 26,
+   "level": 15,
    "en": [
-    "Allies in your Presence have +#% to all Elemental Resistances"
+    "#% increased Mana Regeneration Rate",
+    "#% increased Light Radius"
    ],
    "ranges": [
     [
-     6.0,
-     8.0
+     13.0,
+     17.0
+    ],
+    [
+     10.0,
+     10.0
     ]
    ],
    "zh_hans": [
-    "在场的友军的所有元素抗性 +#%"
+    "魔力再生率提高 #%",
+    "照亮范围提高 #%"
    ],
    "zh_hant": [
-    "+#%處於你存在範圍中的友方全元素抗性"
+    "增加#%魔力回復率",
+    "增加#%照亮範圍"
    ],
    "affix": {
-    "en": "of Acclimatisation",
-    "zh_hans": "驯化之",
-    "zh_hant": "馴化之"
+    "en": "of Kindling",
+    "zh_hans": "点火之",
+    "zh_hant": "點燃之"
    },
    "sections": [
     "normal"
@@ -802,98 +2138,39 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "NearbyAlliesAllResistances3": {
-   "id": "NearbyAlliesAllResistances3",
+  "LightRadiusAndManaRegeneration3": {
+   "id": "LightRadiusAndManaRegeneration3",
    "family": [
-    "AllResistances"
+    "LightRadiusAndManaRegeneration"
    ],
    "generation_type": "2",
-   "level": 40,
+   "level": 30,
    "en": [
-    "Allies in your Presence have +#% to all Elemental Resistances"
+    "#% increased Mana Regeneration Rate",
+    "#% increased Light Radius"
    ],
    "ranges": [
     [
-     9.0,
-     11.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的所有元素抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%處於你存在範圍中的友方全元素抗性"
-   ],
-   "affix": {
-    "en": "of Adaptation",
-    "zh_hans": "调试之",
-    "zh_hant": "適性之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAllResistances4": {
-   "id": "NearbyAlliesAllResistances4",
-   "family": [
-    "AllResistances"
-   ],
-   "generation_type": "2",
-   "level": 54,
-   "en": [
-    "Allies in your Presence have +#% to all Elemental Resistances"
-   ],
-   "ranges": [
-    [
-     12.0,
-     14.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的所有元素抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%處於你存在範圍中的友方全元素抗性"
-   ],
-   "affix": {
-    "en": "of Evolution",
-    "zh_hans": "演化之",
-    "zh_hant": "進化之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAllResistances5": {
-   "id": "NearbyAlliesAllResistances5",
-   "family": [
-    "AllResistances"
-   ],
-   "generation_type": "2",
-   "level": 68,
-   "en": [
-    "Allies in your Presence have +#% to all Elemental Resistances"
-   ],
-   "ranges": [
+     18.0,
+     22.0
+    ],
     [
      15.0,
-     16.0
+     15.0
     ]
    ],
    "zh_hans": [
-    "在场的友军的所有元素抗性 +#%"
+    "魔力再生率提高 #%",
+    "照亮范围提高 #%"
    ],
    "zh_hant": [
-    "+#%處於你存在範圍中的友方全元素抗性"
+    "增加#%魔力回復率",
+    "增加#%照亮範圍"
    ],
    "affix": {
-    "en": "of Progression",
-    "zh_hans": "渐进之",
-    "zh_hant": "進展之"
+    "en": "of the Hearth",
+    "zh_hans": "炉火之",
+    "zh_hant": "真誠之"
    },
    "sections": [
     "normal"
@@ -901,65 +2178,39 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "NearbyAlliesAllResistances6": {
-   "id": "NearbyAlliesAllResistances6",
+  "LocalIncreasedSpiritAndMana1": {
+   "id": "LocalIncreasedSpiritAndMana1",
    "family": [
-    "AllResistances"
-   ],
-   "generation_type": "2",
-   "level": 80,
-   "en": [
-    "Allies in your Presence have +#% to all Elemental Resistances"
-   ],
-   "ranges": [
-    [
-     17.0,
-     18.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的所有元素抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%處於你存在範圍中的友方全元素抗性"
-   ],
-   "affix": {
-    "en": "of Metamorphosis",
-    "zh_hans": "蜕变之",
-    "zh_hant": "鍊魔之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedMana1": {
-   "id": "IncreasedMana1",
-   "family": [
-    "IncreasedMana"
+    "LocalIncreasedSpiritAndMana"
    ],
    "generation_type": "1",
-   "level": 1,
+   "level": 2,
    "en": [
+    "#% increased Spirit",
     "+# to maximum Mana"
    ],
    "ranges": [
     [
      10.0,
      14.0
+    ],
+    [
+     17.0,
+     20.0
     ]
    ],
    "zh_hans": [
+    "该装备精魂提高 #%",
     "+# 魔力上限"
    ],
    "zh_hant": [
+    "增加#%精魂",
     "+#最大魔力"
    ],
    "affix": {
-    "en": "Beryl",
-    "zh_hans": "绿宝石的",
-    "zh_hant": "綠寶石的"
+    "en": "Advisor's",
+    "zh_hans": "顾问的",
+    "zh_hant": "顧問的"
    },
    "sections": [
     "normal"
@@ -967,32 +2218,39 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "IncreasedMana2": {
-   "id": "IncreasedMana2",
+  "LocalIncreasedSpiritAndMana2": {
+   "id": "LocalIncreasedSpiritAndMana2",
    "family": [
-    "IncreasedMana"
+    "LocalIncreasedSpiritAndMana"
    ],
    "generation_type": "1",
-   "level": 6,
+   "level": 11,
    "en": [
+    "#% increased Spirit",
     "+# to maximum Mana"
    ],
    "ranges": [
     [
      15.0,
+     18.0
+    ],
+    [
+     21.0,
      24.0
     ]
    ],
    "zh_hans": [
+    "该装备精魂提高 #%",
     "+# 魔力上限"
    ],
    "zh_hant": [
+    "增加#%精魂",
     "+#最大魔力"
    ],
    "affix": {
-    "en": "Cobalt",
-    "zh_hans": "钴蓝的",
-    "zh_hant": "鈷藍的"
+    "en": "Counselor's",
+    "zh_hans": "参事的",
+    "zh_hant": "參事的"
    },
    "sections": [
     "normal"
@@ -1000,65 +2258,159 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "IncreasedMana3": {
-   "id": "IncreasedMana3",
+  "LocalIncreasedSpiritAndMana3": {
+   "id": "LocalIncreasedSpiritAndMana3",
    "family": [
-    "IncreasedMana"
+    "LocalIncreasedSpiritAndMana"
    ],
    "generation_type": "1",
-   "level": 16,
+   "level": 26,
    "en": [
+    "#% increased Spirit",
     "+# to maximum Mana"
    ],
    "ranges": [
+    [
+     19.0,
+     22.0
+    ],
     [
      25.0,
+     28.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "增加#%精魂",
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Emissary's",
+    "zh_hans": "使节的",
+    "zh_hant": "特使的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritAndMana4": {
+   "id": "LocalIncreasedSpiritAndMana4",
+   "family": [
+    "LocalIncreasedSpiritAndMana"
+   ],
+   "generation_type": "1",
+   "level": 36,
+   "en": [
+    "#% increased Spirit",
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     23.0,
+     26.0
+    ],
+    [
+     29.0,
+     33.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "增加#%精魂",
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Minister's",
+    "zh_hans": "大臣的",
+    "zh_hant": "大臣的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritAndMana5": {
+   "id": "LocalIncreasedSpiritAndMana5",
+   "family": [
+    "LocalIncreasedSpiritAndMana"
+   ],
+   "generation_type": "1",
+   "level": 48,
+   "en": [
+    "#% increased Spirit",
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     27.0,
+     30.0
+    ],
+    [
+     34.0,
+     37.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%",
+    "+# 魔力上限"
+   ],
+   "zh_hant": [
+    "增加#%精魂",
+    "+#最大魔力"
+   ],
+   "affix": {
+    "en": "Envoy's",
+    "zh_hans": "特使的",
+    "zh_hant": "使節的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritAndMana6": {
+   "id": "LocalIncreasedSpiritAndMana6",
+   "family": [
+    "LocalIncreasedSpiritAndMana"
+   ],
+   "generation_type": "1",
+   "level": 58,
+   "en": [
+    "#% increased Spirit",
+    "+# to maximum Mana"
+   ],
+   "ranges": [
+    [
+     31.0,
      34.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Azure",
-    "zh_hans": "湛蓝的",
-    "zh_hant": "湛藍的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedMana4": {
-   "id": "IncreasedMana4",
-   "family": [
-    "IncreasedMana"
-   ],
-   "generation_type": "1",
-   "level": 25,
-   "en": [
-    "+# to maximum Mana"
-   ],
-   "ranges": [
+    ],
     [
-     35.0,
-     54.0
+     38.0,
+     41.0
     ]
    ],
    "zh_hans": [
+    "该装备精魂提高 #%",
     "+# 魔力上限"
    ],
    "zh_hant": [
+    "增加#%精魂",
     "+#最大魔力"
    ],
    "affix": {
-    "en": "Teal",
-    "zh_hans": "青蓝的",
-    "zh_hant": "清綠"
+    "en": "Diplomat's",
+    "zh_hans": "外交官的",
+    "zh_hant": "外交官的"
    },
    "sections": [
     "normal"
@@ -1066,1061 +2418,699 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "IncreasedMana5": {
-   "id": "IncreasedMana5",
+  "LocalIncreasedSpiritAndMana7": {
+   "id": "LocalIncreasedSpiritAndMana7",
    "family": [
-    "IncreasedMana"
-   ],
-   "generation_type": "1",
-   "level": 33,
-   "en": [
-    "+# to maximum Mana"
-   ],
-   "ranges": [
-    [
-     55.0,
-     64.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Cerulean",
-    "zh_hans": "天蓝的",
-    "zh_hant": "天藍的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedMana6": {
-   "id": "IncreasedMana6",
-   "family": [
-    "IncreasedMana"
-   ],
-   "generation_type": "1",
-   "level": 38,
-   "en": [
-    "+# to maximum Mana"
-   ],
-   "ranges": [
-    [
-     65.0,
-     79.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Aqua",
-    "zh_hans": "水星的",
-    "zh_hant": "水星的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedMana7": {
-   "id": "IncreasedMana7",
-   "family": [
-    "IncreasedMana"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "en": [
-    "+# to maximum Mana"
-   ],
-   "ranges": [
-    [
-     80.0,
-     89.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Opalescent",
-    "zh_hans": "乳白色的",
-    "zh_hant": "乳白色的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedMana8": {
-   "id": "IncreasedMana8",
-   "family": [
-    "IncreasedMana"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "en": [
-    "+# to maximum Mana"
-   ],
-   "ranges": [
-    [
-     90.0,
-     104.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Gentian",
-    "zh_hans": "龙胆的",
-    "zh_hant": "龍膽的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedMana9": {
-   "id": "IncreasedMana9",
-   "family": [
-    "IncreasedMana"
-   ],
-   "generation_type": "1",
-   "level": 60,
-   "en": [
-    "+# to maximum Mana"
-   ],
-   "ranges": [
-    [
-     105.0,
-     124.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Chalybeous",
-    "zh_hans": "靛蓝的",
-    "zh_hant": "靛藍的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedMana10": {
-   "id": "IncreasedMana10",
-   "family": [
-    "IncreasedMana"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "+# to maximum Mana"
-   ],
-   "ranges": [
-    [
-     125.0,
-     149.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Mazarine",
-    "zh_hans": "深蓝的",
-    "zh_hant": "深藍的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedMana11": {
-   "id": "IncreasedMana11",
-   "family": [
-    "IncreasedMana"
+    "LocalIncreasedSpiritAndMana"
    ],
    "generation_type": "1",
    "level": 70,
    "en": [
+    "#% increased Spirit",
     "+# to maximum Mana"
    ],
    "ranges": [
     [
-     150.0,
-     164.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Blue",
-    "zh_hans": "纯蓝的",
-    "zh_hant": "純藍的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ReducedLocalAttributeRequirements1": {
-   "id": "ReducedLocalAttributeRequirements1",
-   "family": [
-    "LocalAttributeRequirements"
-   ],
-   "generation_type": "2",
-   "level": 24,
-   "en": [
-    "#% reduced Attribute Requirements"
-   ],
-   "ranges": [
-    [
-     15.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "属性需求降低 #%"
-   ],
-   "zh_hant": [
-    "減少#%能力值需求"
-   ],
-   "affix": {
-    "en": "of the Worthy",
-    "zh_hans": "价值之",
-    "zh_hant": "值得之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ReducedLocalAttributeRequirements2": {
-   "id": "ReducedLocalAttributeRequirements2",
-   "family": [
-    "LocalAttributeRequirements"
-   ],
-   "generation_type": "2",
-   "level": 32,
-   "en": [
-    "#% reduced Attribute Requirements"
-   ],
-   "ranges": [
-    [
-     20.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "属性需求降低 #%"
-   ],
-   "zh_hant": [
-    "減少#%能力值需求"
-   ],
-   "affix": {
-    "en": "of the Apt",
-    "zh_hans": "容易之",
-    "zh_hant": "容易之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ReducedLocalAttributeRequirements3": {
-   "id": "ReducedLocalAttributeRequirements3",
-   "family": [
-    "LocalAttributeRequirements"
-   ],
-   "generation_type": "2",
-   "level": 40,
-   "en": [
-    "#% reduced Attribute Requirements"
-   ],
-   "ranges": [
-    [
-     25.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "属性需求降低 #%"
-   ],
-   "zh_hant": [
-    "減少#%能力值需求"
-   ],
-   "affix": {
-    "en": "of the Talented",
-    "zh_hans": "才华之",
-    "zh_hant": "長才之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ReducedLocalAttributeRequirements4": {
-   "id": "ReducedLocalAttributeRequirements4",
-   "family": [
-    "LocalAttributeRequirements"
-   ],
-   "generation_type": "2",
-   "level": 52,
-   "en": [
-    "#% reduced Attribute Requirements"
-   ],
-   "ranges": [
-    [
-     30.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "属性需求降低 #%"
-   ],
-   "zh_hant": [
-    "減少#%能力值需求"
-   ],
-   "affix": {
-    "en": "of the Skilled",
-    "zh_hans": "娴熟之",
-    "zh_hant": "高超之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ReducedLocalAttributeRequirements5": {
-   "id": "ReducedLocalAttributeRequirements5",
-   "family": [
-    "LocalAttributeRequirements"
-   ],
-   "generation_type": "2",
-   "level": 60,
-   "en": [
-    "#% reduced Attribute Requirements"
-   ],
-   "ranges": [
-    [
      35.0,
-     35.0
-    ]
-   ],
-   "zh_hans": [
-    "属性需求降低 #%"
-   ],
-   "zh_hant": [
-    "減少#%能力值需求"
-   ],
-   "affix": {
-    "en": "of the Proficient",
-    "zh_hans": "精通之",
-    "zh_hant": "熟習之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedPhysicalDamage1": {
-   "id": "NearbyAlliesAddedPhysicalDamage1",
-   "family": [
-    "PhysicalDamage"
-   ],
-   "generation_type": "1",
-   "level": 1,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Physical Damage"
-   ],
-   "ranges": [
-    [
-     1.0,
-     2.0
-    ],
-    [
-     3.0,
-     4.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击物理伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
-   ],
-   "affix": {
-    "en": "Glinting",
-    "zh_hans": "闪烁的",
-    "zh_hant": "反光的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedPhysicalDamage2": {
-   "id": "NearbyAlliesAddedPhysicalDamage2",
-   "family": [
-    "PhysicalDamage"
-   ],
-   "generation_type": "1",
-   "level": 8,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Physical Damage"
-   ],
-   "ranges": [
-    [
-     2.0,
-     3.0
-    ],
-    [
-     4.0,
-     6.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击物理伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
-   ],
-   "affix": {
-    "en": "Burnished",
-    "zh_hans": "磨光的",
-    "zh_hant": "磨光的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedPhysicalDamage3": {
-   "id": "NearbyAlliesAddedPhysicalDamage3",
-   "family": [
-    "PhysicalDamage"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Physical Damage"
-   ],
-   "ranges": [
-    [
-     2.0,
-     4.0
-    ],
-    [
-     5.0,
-     8.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击物理伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
-   ],
-   "affix": {
-    "en": "Polished",
-    "zh_hans": "抛光的",
-    "zh_hant": "拋光的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedPhysicalDamage4": {
-   "id": "NearbyAlliesAddedPhysicalDamage4",
-   "family": [
-    "PhysicalDamage"
-   ],
-   "generation_type": "1",
-   "level": 33,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Physical Damage"
-   ],
-   "ranges": [
-    [
-     4.0,
-     6.0
-    ],
-    [
-     8.0,
-     11.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击物理伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
-   ],
-   "affix": {
-    "en": "Honed",
-    "zh_hans": "砥砺的",
-    "zh_hant": "砥礪的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedPhysicalDamage5": {
-   "id": "NearbyAlliesAddedPhysicalDamage5",
-   "family": [
-    "PhysicalDamage"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Physical Damage"
-   ],
-   "ranges": [
-    [
-     5.0,
-     7.0
-    ],
-    [
-     9.0,
-     13.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击物理伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
-   ],
-   "affix": {
-    "en": "Gleaming",
-    "zh_hans": "熠熠的",
-    "zh_hant": "熠熠的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedPhysicalDamage6": {
-   "id": "NearbyAlliesAddedPhysicalDamage6",
-   "family": [
-    "PhysicalDamage"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Physical Damage"
-   ],
-   "ranges": [
-    [
-     6.0,
-     10.0
-    ],
-    [
-     12.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击物理伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
-   ],
-   "affix": {
-    "en": "Annealed",
-    "zh_hans": "韧炼的",
-    "zh_hant": "韌煉的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedPhysicalDamage7": {
-   "id": "NearbyAlliesAddedPhysicalDamage7",
-   "family": [
-    "PhysicalDamage"
-   ],
-   "generation_type": "1",
-   "level": 60,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Physical Damage"
-   ],
-   "ranges": [
-    [
-     7.0,
-     11.0
-    ],
-    [
-     14.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击物理伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
-   ],
-   "affix": {
-    "en": "Razor-sharp",
-    "zh_hans": "锋利的",
-    "zh_hant": "鋒利的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedPhysicalDamage8": {
-   "id": "NearbyAlliesAddedPhysicalDamage8",
-   "family": [
-    "PhysicalDamage"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Physical Damage"
-   ],
-   "ranges": [
-    [
-     10.0,
-     15.0
-    ],
-    [
-     18.0,
-     26.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击物理伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
-   ],
-   "affix": {
-    "en": "Tempered",
-    "zh_hans": "锻炼的",
-    "zh_hant": "鍛煉的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedPhysicalDamage9": {
-   "id": "NearbyAlliesAddedPhysicalDamage9",
-   "family": [
-    "PhysicalDamage"
-   ],
-   "generation_type": "1",
-   "level": 75,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Physical Damage"
-   ],
-   "ranges": [
-    [
-     12.0,
-     19.0
-    ],
-    [
-     22.0,
-     32.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击物理伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
-   ],
-   "affix": {
-    "en": "Flaring",
-    "zh_hans": "迸出的",
-    "zh_hant": "迸出的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedFireDamage1": {
-   "id": "NearbyAlliesAddedFireDamage1",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 1,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Fire Damage"
-   ],
-   "ranges": [
-    [
-     1.0,
-     2.0
-    ],
-    [
-     3.0,
-     4.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击火焰伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
-   ],
-   "affix": {
-    "en": "Heated",
-    "zh_hans": "加热的",
-    "zh_hant": "加熱的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedFireDamage2": {
-   "id": "NearbyAlliesAddedFireDamage2",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 8,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Fire Damage"
-   ],
-   "ranges": [
-    [
-     3.0,
-     5.0
-    ],
-    [
-     6.0,
-     9.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击火焰伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
-   ],
-   "affix": {
-    "en": "Smouldering",
-    "zh_hans": "闷烧的",
-    "zh_hant": "悶燒的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedFireDamage3": {
-   "id": "NearbyAlliesAddedFireDamage3",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Fire Damage"
-   ],
-   "ranges": [
-    [
-     6.0,
-     8.0
-    ],
-    [
-     10.0,
-     13.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击火焰伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
-   ],
-   "affix": {
-    "en": "Smoking",
-    "zh_hans": "冒烟的",
-    "zh_hant": "冒煙的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedFireDamage4": {
-   "id": "NearbyAlliesAddedFireDamage4",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 33,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Fire Damage"
-   ],
-   "ranges": [
-    [
-     9.0,
-     11.0
-    ],
-    [
-     14.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击火焰伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
-   ],
-   "affix": {
-    "en": "Burning",
-    "zh_hans": "燃烧的",
-    "zh_hant": "燃燒的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedFireDamage5": {
-   "id": "NearbyAlliesAddedFireDamage5",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Fire Damage"
-   ],
-   "ranges": [
-    [
-     12.0,
-     13.0
-    ],
-    [
-     18.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击火焰伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
-   ],
-   "affix": {
-    "en": "Flaming",
-    "zh_hans": "烈火的",
-    "zh_hant": "火焰的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedFireDamage6": {
-   "id": "NearbyAlliesAddedFireDamage6",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Fire Damage"
-   ],
-   "ranges": [
-    [
-     14.0,
-     16.0
-    ],
-    [
-     21.0,
-     26.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击火焰伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
-   ],
-   "affix": {
-    "en": "Scorching",
-    "zh_hans": "酷热的",
-    "zh_hant": "酷熱的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedFireDamage7": {
-   "id": "NearbyAlliesAddedFireDamage7",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 60,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Fire Damage"
-   ],
-   "ranges": [
-    [
-     17.0,
-     19.0
-    ],
-    [
-     27.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击火焰伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
-   ],
-   "affix": {
-    "en": "Incinerating",
-    "zh_hans": "焚烧的",
-    "zh_hant": "焚燒的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedFireDamage8": {
-   "id": "NearbyAlliesAddedFireDamage8",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Fire Damage"
-   ],
-   "ranges": [
-    [
-     20.0,
-     24.0
-    ],
-    [
-     31.0,
      38.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军附加 # - # 攻击火焰伤害"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
-   ],
-   "affix": {
-    "en": "Blasting",
-    "zh_hans": "爆破的",
-    "zh_hant": "爆破的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesAddedFireDamage9": {
-   "id": "NearbyAlliesAddedFireDamage9",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 75,
-   "en": [
-    "Allies in your Presence deal # to # added Attack Fire Damage"
-   ],
-   "ranges": [
-    [
-     25.0,
-     29.0
     ],
     [
-     39.0,
+     42.0,
      45.0
     ]
    ],
    "zh_hans": [
-    "在场的友军附加 # - # 攻击火焰伤害"
+    "该装备精魂提高 #%",
+    "+# 魔力上限"
    ],
    "zh_hant": [
-    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
+    "增加#%精魂",
+    "+#最大魔力"
    ],
    "affix": {
-    "en": "Cremating",
-    "zh_hans": "火化的",
-    "zh_hant": "火化的"
+    "en": "Chancellor's",
+    "zh_hans": "总务的",
+    "zh_hant": "總理的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritPercent1": {
+   "id": "LocalIncreasedSpiritPercent1",
+   "family": [
+    "LocalIncreasedSpiritPercent"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "en": [
+    "#% increased Spirit"
+   ],
+   "ranges": [
+    [
+     20.0,
+     26.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%精魂"
+   ],
+   "affix": {
+    "en": "Lord's",
+    "zh_hans": "领主的",
+    "zh_hant": "領主的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritPercent2": {
+   "id": "LocalIncreasedSpiritPercent2",
+   "family": [
+    "LocalIncreasedSpiritPercent"
+   ],
+   "generation_type": "1",
+   "level": 8,
+   "en": [
+    "#% increased Spirit"
+   ],
+   "ranges": [
+    [
+     27.0,
+     32.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%精魂"
+   ],
+   "affix": {
+    "en": "Baron's",
+    "zh_hans": "男爵的",
+    "zh_hant": "男爵的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritPercent3": {
+   "id": "LocalIncreasedSpiritPercent3",
+   "family": [
+    "LocalIncreasedSpiritPercent"
+   ],
+   "generation_type": "1",
+   "level": 16,
+   "en": [
+    "#% increased Spirit"
+   ],
+   "ranges": [
+    [
+     33.0,
+     38.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%精魂"
+   ],
+   "affix": {
+    "en": "Viscount's",
+    "zh_hans": "子爵的",
+    "zh_hant": "子爵的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritPercent4": {
+   "id": "LocalIncreasedSpiritPercent4",
+   "family": [
+    "LocalIncreasedSpiritPercent"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "en": [
+    "#% increased Spirit"
+   ],
+   "ranges": [
+    [
+     39.0,
+     44.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%精魂"
+   ],
+   "affix": {
+    "en": "Marquess'",
+    "zh_hans": "侯爵的",
+    "zh_hant": "侯爵的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritPercent5": {
+   "id": "LocalIncreasedSpiritPercent5",
+   "family": [
+    "LocalIncreasedSpiritPercent"
+   ],
+   "generation_type": "1",
+   "level": 46,
+   "en": [
+    "#% increased Spirit"
+   ],
+   "ranges": [
+    [
+     45.0,
+     50.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%精魂"
+   ],
+   "affix": {
+    "en": "Count's",
+    "zh_hans": "伯爵的",
+    "zh_hant": "伯爵的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritPercent6": {
+   "id": "LocalIncreasedSpiritPercent6",
+   "family": [
+    "LocalIncreasedSpiritPercent"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "en": [
+    "#% increased Spirit"
+   ],
+   "ranges": [
+    [
+     51.0,
+     55.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%精魂"
+   ],
+   "affix": {
+    "en": "Duke's",
+    "zh_hans": "公爵的",
+    "zh_hant": "公爵的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritPercent7": {
+   "id": "LocalIncreasedSpiritPercent7",
+   "family": [
+    "LocalIncreasedSpiritPercent"
+   ],
+   "generation_type": "1",
+   "level": 75,
+   "en": [
+    "#% increased Spirit"
+   ],
+   "ranges": [
+    [
+     56.0,
+     60.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%精魂"
+   ],
+   "affix": {
+    "en": "Prince's",
+    "zh_hans": "亲王的",
+    "zh_hant": "王子的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedSpiritPercent8": {
+   "id": "LocalIncreasedSpiritPercent8",
+   "family": [
+    "LocalIncreasedSpiritPercent"
+   ],
+   "generation_type": "1",
+   "level": 82,
+   "en": [
+    "#% increased Spirit"
+   ],
+   "ranges": [
+    [
+     61.0,
+     65.0
+    ]
+   ],
+   "zh_hans": [
+    "该装备精魂提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%精魂"
+   ],
+   "affix": {
+    "en": "King's",
+    "zh_hans": "国王的",
+    "zh_hant": "皇上的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaRegeneration1": {
+   "id": "ManaRegeneration1",
+   "family": [
+    "ManaRegeneration"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "en": [
+    "#% increased Mana Regeneration Rate"
+   ],
+   "ranges": [
+    [
+     10.0,
+     19.0
+    ]
+   ],
+   "zh_hans": [
+    "魔力再生率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%魔力回復率"
+   ],
+   "affix": {
+    "en": "of Excitement",
+    "zh_hans": "兴奋之",
+    "zh_hant": "興奮之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaRegeneration2": {
+   "id": "ManaRegeneration2",
+   "family": [
+    "ManaRegeneration"
+   ],
+   "generation_type": "2",
+   "level": 18,
+   "en": [
+    "#% increased Mana Regeneration Rate"
+   ],
+   "ranges": [
+    [
+     20.0,
+     29.0
+    ]
+   ],
+   "zh_hans": [
+    "魔力再生率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%魔力回復率"
+   ],
+   "affix": {
+    "en": "of Joy",
+    "zh_hans": "喜悦之",
+    "zh_hant": "喜悅之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaRegeneration3": {
+   "id": "ManaRegeneration3",
+   "family": [
+    "ManaRegeneration"
+   ],
+   "generation_type": "2",
+   "level": 29,
+   "en": [
+    "#% increased Mana Regeneration Rate"
+   ],
+   "ranges": [
+    [
+     30.0,
+     39.0
+    ]
+   ],
+   "zh_hans": [
+    "魔力再生率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%魔力回復率"
+   ],
+   "affix": {
+    "en": "of Elation",
+    "zh_hans": "兴高采烈之",
+    "zh_hant": "興高采烈之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaRegeneration4": {
+   "id": "ManaRegeneration4",
+   "family": [
+    "ManaRegeneration"
+   ],
+   "generation_type": "2",
+   "level": 42,
+   "en": [
+    "#% increased Mana Regeneration Rate"
+   ],
+   "ranges": [
+    [
+     40.0,
+     49.0
+    ]
+   ],
+   "zh_hans": [
+    "魔力再生率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%魔力回復率"
+   ],
+   "affix": {
+    "en": "of Bliss",
+    "zh_hans": "极乐之",
+    "zh_hant": "極樂之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaRegeneration5": {
+   "id": "ManaRegeneration5",
+   "family": [
+    "ManaRegeneration"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "en": [
+    "#% increased Mana Regeneration Rate"
+   ],
+   "ranges": [
+    [
+     50.0,
+     59.0
+    ]
+   ],
+   "zh_hans": [
+    "魔力再生率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%魔力回復率"
+   ],
+   "affix": {
+    "en": "of Euphoria",
+    "zh_hans": "幸福之",
+    "zh_hant": "幸福之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaRegeneration6": {
+   "id": "ManaRegeneration6",
+   "family": [
+    "ManaRegeneration"
+   ],
+   "generation_type": "2",
+   "level": 79,
+   "en": [
+    "#% increased Mana Regeneration Rate"
+   ],
+   "ranges": [
+    [
+     60.0,
+     69.0
+    ]
+   ],
+   "zh_hans": [
+    "魔力再生率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%魔力回復率"
+   ],
+   "affix": {
+    "en": "of Nirvana",
+    "zh_hans": "涅盘之",
+    "zh_hant": "涅槃之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MinionLife1": {
+   "id": "MinionLife1",
+   "family": [
+    "MinionLife"
+   ],
+   "generation_type": "2",
+   "level": 2,
+   "en": [
+    "Minions have #% increased maximum Life"
+   ],
+   "ranges": [
+    [
+     21.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "召唤生物的生命上限提高 #%"
+   ],
+   "zh_hant": [
+    "召喚物增加#%最大生命"
+   ],
+   "affix": {
+    "en": "of the Mentor",
+    "zh_hans": "讲师之",
+    "zh_hant": "導師之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MinionLife2": {
+   "id": "MinionLife2",
+   "family": [
+    "MinionLife"
+   ],
+   "generation_type": "2",
+   "level": 16,
+   "en": [
+    "Minions have #% increased maximum Life"
+   ],
+   "ranges": [
+    [
+     26.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "召唤生物的生命上限提高 #%"
+   ],
+   "zh_hant": [
+    "召喚物增加#%最大生命"
+   ],
+   "affix": {
+    "en": "of the Tutor",
+    "zh_hans": "导师之",
+    "zh_hant": "導師之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MinionLife3": {
+   "id": "MinionLife3",
+   "family": [
+    "MinionLife"
+   ],
+   "generation_type": "2",
+   "level": 32,
+   "en": [
+    "Minions have #% increased maximum Life"
+   ],
+   "ranges": [
+    [
+     31.0,
+     35.0
+    ]
+   ],
+   "zh_hans": [
+    "召唤生物的生命上限提高 #%"
+   ],
+   "zh_hant": [
+    "召喚物增加#%最大生命"
+   ],
+   "affix": {
+    "en": "of the Director",
+    "zh_hans": "指导之",
+    "zh_hant": "經理之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MinionLife4": {
+   "id": "MinionLife4",
+   "family": [
+    "MinionLife"
+   ],
+   "generation_type": "2",
+   "level": 48,
+   "en": [
+    "Minions have #% increased maximum Life"
+   ],
+   "ranges": [
+    [
+     36.0,
+     40.0
+    ]
+   ],
+   "zh_hans": [
+    "召唤生物的生命上限提高 #%"
+   ],
+   "zh_hant": [
+    "召喚物增加#%最大生命"
+   ],
+   "affix": {
+    "en": "of the Headmaster",
+    "zh_hans": "校长之",
+    "zh_hant": "校長之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MinionLife5": {
+   "id": "MinionLife5",
+   "family": [
+    "MinionLife"
+   ],
+   "generation_type": "2",
+   "level": 64,
+   "en": [
+    "Minions have #% increased maximum Life"
+   ],
+   "ranges": [
+    [
+     41.0,
+     45.0
+    ]
+   ],
+   "zh_hans": [
+    "召唤生物的生命上限提高 #%"
+   ],
+   "zh_hant": [
+    "召喚物增加#%最大生命"
+   ],
+   "affix": {
+    "en": "of the Administrator",
+    "zh_hans": "理事之",
+    "zh_hant": "管理者之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MinionLife6": {
+   "id": "MinionLife6",
+   "family": [
+    "MinionLife"
+   ],
+   "generation_type": "2",
+   "level": 80,
+   "en": [
+    "Minions have #% increased maximum Life"
+   ],
+   "ranges": [
+    [
+     46.0,
+     50.0
+    ]
+   ],
+   "zh_hans": [
+    "召唤生物的生命上限提高 #%"
+   ],
+   "zh_hant": [
+    "召喚物增加#%最大生命"
+   ],
+   "affix": {
+    "en": "of the Rector",
+    "zh_hans": "执事之",
+    "zh_hant": "教區牧師之"
    },
    "sections": [
     "normal"
@@ -2461,6 +3451,339 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
+  "NearbyAlliesAddedFireDamage1": {
+   "id": "NearbyAlliesAddedFireDamage1",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Fire Damage"
+   ],
+   "ranges": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击火焰伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
+   ],
+   "affix": {
+    "en": "Heated",
+    "zh_hans": "加热的",
+    "zh_hant": "加熱的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedFireDamage2": {
+   "id": "NearbyAlliesAddedFireDamage2",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 8,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Fire Damage"
+   ],
+   "ranges": [
+    [
+     3.0,
+     5.0
+    ],
+    [
+     6.0,
+     9.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击火焰伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
+   ],
+   "affix": {
+    "en": "Smouldering",
+    "zh_hans": "闷烧的",
+    "zh_hant": "悶燒的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedFireDamage3": {
+   "id": "NearbyAlliesAddedFireDamage3",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 16,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Fire Damage"
+   ],
+   "ranges": [
+    [
+     6.0,
+     8.0
+    ],
+    [
+     10.0,
+     13.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击火焰伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
+   ],
+   "affix": {
+    "en": "Smoking",
+    "zh_hans": "冒烟的",
+    "zh_hant": "冒煙的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedFireDamage4": {
+   "id": "NearbyAlliesAddedFireDamage4",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Fire Damage"
+   ],
+   "ranges": [
+    [
+     9.0,
+     11.0
+    ],
+    [
+     14.0,
+     17.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击火焰伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
+   ],
+   "affix": {
+    "en": "Burning",
+    "zh_hans": "燃烧的",
+    "zh_hant": "燃燒的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedFireDamage5": {
+   "id": "NearbyAlliesAddedFireDamage5",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 46,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Fire Damage"
+   ],
+   "ranges": [
+    [
+     12.0,
+     13.0
+    ],
+    [
+     18.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击火焰伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
+   ],
+   "affix": {
+    "en": "Flaming",
+    "zh_hans": "烈火的",
+    "zh_hant": "火焰的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedFireDamage6": {
+   "id": "NearbyAlliesAddedFireDamage6",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 54,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Fire Damage"
+   ],
+   "ranges": [
+    [
+     14.0,
+     16.0
+    ],
+    [
+     21.0,
+     26.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击火焰伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
+   ],
+   "affix": {
+    "en": "Scorching",
+    "zh_hans": "酷热的",
+    "zh_hant": "酷熱的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedFireDamage7": {
+   "id": "NearbyAlliesAddedFireDamage7",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Fire Damage"
+   ],
+   "ranges": [
+    [
+     17.0,
+     19.0
+    ],
+    [
+     27.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击火焰伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
+   ],
+   "affix": {
+    "en": "Incinerating",
+    "zh_hans": "焚烧的",
+    "zh_hant": "焚燒的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedFireDamage8": {
+   "id": "NearbyAlliesAddedFireDamage8",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Fire Damage"
+   ],
+   "ranges": [
+    [
+     20.0,
+     24.0
+    ],
+    [
+     31.0,
+     38.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击火焰伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
+   ],
+   "affix": {
+    "en": "Blasting",
+    "zh_hans": "爆破的",
+    "zh_hant": "爆破的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedFireDamage9": {
+   "id": "NearbyAlliesAddedFireDamage9",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 75,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Fire Damage"
+   ],
+   "ranges": [
+    [
+     25.0,
+     29.0
+    ],
+    [
+     39.0,
+     45.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击火焰伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊火焰傷害"
+   ],
+   "affix": {
+    "en": "Cremating",
+    "zh_hans": "火化的",
+    "zh_hant": "火化的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
   "NearbyAlliesAddedLightningDamage1": {
    "id": "NearbyAlliesAddedLightningDamage1",
    "family": [
@@ -2787,6 +4110,339 @@
     "en": "Electrocuting",
     "zh_hans": "电殛的",
     "zh_hant": "電極的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedPhysicalDamage1": {
+   "id": "NearbyAlliesAddedPhysicalDamage1",
+   "family": [
+    "PhysicalDamage"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Physical Damage"
+   ],
+   "ranges": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击物理伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+   ],
+   "affix": {
+    "en": "Glinting",
+    "zh_hans": "闪烁的",
+    "zh_hant": "反光的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedPhysicalDamage2": {
+   "id": "NearbyAlliesAddedPhysicalDamage2",
+   "family": [
+    "PhysicalDamage"
+   ],
+   "generation_type": "1",
+   "level": 8,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Physical Damage"
+   ],
+   "ranges": [
+    [
+     2.0,
+     3.0
+    ],
+    [
+     4.0,
+     6.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击物理伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+   ],
+   "affix": {
+    "en": "Burnished",
+    "zh_hans": "磨光的",
+    "zh_hant": "磨光的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedPhysicalDamage3": {
+   "id": "NearbyAlliesAddedPhysicalDamage3",
+   "family": [
+    "PhysicalDamage"
+   ],
+   "generation_type": "1",
+   "level": 16,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Physical Damage"
+   ],
+   "ranges": [
+    [
+     2.0,
+     4.0
+    ],
+    [
+     5.0,
+     8.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击物理伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+   ],
+   "affix": {
+    "en": "Polished",
+    "zh_hans": "抛光的",
+    "zh_hant": "拋光的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedPhysicalDamage4": {
+   "id": "NearbyAlliesAddedPhysicalDamage4",
+   "family": [
+    "PhysicalDamage"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Physical Damage"
+   ],
+   "ranges": [
+    [
+     4.0,
+     6.0
+    ],
+    [
+     8.0,
+     11.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击物理伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+   ],
+   "affix": {
+    "en": "Honed",
+    "zh_hans": "砥砺的",
+    "zh_hant": "砥礪的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedPhysicalDamage5": {
+   "id": "NearbyAlliesAddedPhysicalDamage5",
+   "family": [
+    "PhysicalDamage"
+   ],
+   "generation_type": "1",
+   "level": 46,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Physical Damage"
+   ],
+   "ranges": [
+    [
+     5.0,
+     7.0
+    ],
+    [
+     9.0,
+     13.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击物理伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+   ],
+   "affix": {
+    "en": "Gleaming",
+    "zh_hans": "熠熠的",
+    "zh_hant": "熠熠的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedPhysicalDamage6": {
+   "id": "NearbyAlliesAddedPhysicalDamage6",
+   "family": [
+    "PhysicalDamage"
+   ],
+   "generation_type": "1",
+   "level": 54,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Physical Damage"
+   ],
+   "ranges": [
+    [
+     6.0,
+     10.0
+    ],
+    [
+     12.0,
+     17.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击物理伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+   ],
+   "affix": {
+    "en": "Annealed",
+    "zh_hans": "韧炼的",
+    "zh_hant": "韌煉的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedPhysicalDamage7": {
+   "id": "NearbyAlliesAddedPhysicalDamage7",
+   "family": [
+    "PhysicalDamage"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Physical Damage"
+   ],
+   "ranges": [
+    [
+     7.0,
+     11.0
+    ],
+    [
+     14.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击物理伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+   ],
+   "affix": {
+    "en": "Razor-sharp",
+    "zh_hans": "锋利的",
+    "zh_hant": "鋒利的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedPhysicalDamage8": {
+   "id": "NearbyAlliesAddedPhysicalDamage8",
+   "family": [
+    "PhysicalDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Physical Damage"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ],
+    [
+     18.0,
+     26.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击物理伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+   ],
+   "affix": {
+    "en": "Tempered",
+    "zh_hans": "锻炼的",
+    "zh_hant": "鍛煉的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesAddedPhysicalDamage9": {
+   "id": "NearbyAlliesAddedPhysicalDamage9",
+   "family": [
+    "PhysicalDamage"
+   ],
+   "generation_type": "1",
+   "level": 75,
+   "en": [
+    "Allies in your Presence deal # to # added Attack Physical Damage"
+   ],
+   "ranges": [
+    [
+     12.0,
+     19.0
+    ],
+    [
+     22.0,
+     32.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军附加 # - # 攻击物理伤害"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+   ],
+   "affix": {
+    "en": "Flaring",
+    "zh_hans": "迸出的",
+    "zh_hant": "迸出的"
    },
    "sections": [
     "normal"
@@ -3130,98 +4786,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "GlobalMinionSpellSkillGemLevelWeapon1": {
-   "id": "GlobalMinionSpellSkillGemLevelWeapon1",
+  "NearbyAlliesAllResistances1": {
+   "id": "NearbyAlliesAllResistances1",
    "family": [
-    "IncreaseSocketedGemLevel"
+    "AllResistances"
    ],
    "generation_type": "2",
-   "level": 2,
+   "level": 12,
    "en": [
-    "+# to Level of all Minion Skills"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ]
-   ],
-   "zh_hans": [
-    "所有召唤生物技能等级 +#"
-   ],
-   "zh_hant": [
-    "全部召喚物技能等級+#"
-   ],
-   "affix": {
-    "en": "of the Taskmaster",
-    "zh_hans": "监工之",
-    "zh_hant": "監督者之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "GlobalMinionSpellSkillGemLevelWeapon2": {
-   "id": "GlobalMinionSpellSkillGemLevelWeapon2",
-   "family": [
-    "IncreaseSocketedGemLevel"
-   ],
-   "generation_type": "2",
-   "level": 25,
-   "en": [
-    "+# to Level of all Minion Skills"
-   ],
-   "ranges": [
-    [
-     2.0,
-     2.0
-    ]
-   ],
-   "zh_hans": [
-    "所有召唤生物技能等级 +#"
-   ],
-   "zh_hant": [
-    "全部召喚物技能等級+#"
-   ],
-   "affix": {
-    "en": "of the Despot",
-    "zh_hans": "统御之",
-    "zh_hant": "暴君之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "GlobalMinionSpellSkillGemLevelWeapon3": {
-   "id": "GlobalMinionSpellSkillGemLevelWeapon3",
-   "family": [
-    "IncreaseSocketedGemLevel"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "en": [
-    "+# to Level of all Minion Skills"
+    "Allies in your Presence have +#% to all Elemental Resistances"
    ],
    "ranges": [
     [
      3.0,
-     3.0
+     5.0
     ]
    ],
    "zh_hans": [
-    "所有召唤生物技能等级 +#"
+    "在场的友军的所有元素抗性 +#%"
    ],
    "zh_hant": [
-    "全部召喚物技能等級+#"
+    "+#%處於你存在範圍中的友方全元素抗性"
    ],
    "affix": {
-    "en": "of the Overseer",
-    "zh_hans": "监督之",
-    "zh_hant": "堅管者之"
+    "en": "of Adjustment",
+    "zh_hans": "适应",
+    "zh_hant": "調整之"
    },
    "sections": [
     "normal"
@@ -3229,197 +4819,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "GlobalMinionSpellSkillGemLevelWeapon4": {
-   "id": "GlobalMinionSpellSkillGemLevelWeapon4",
+  "NearbyAlliesAllResistances2": {
+   "id": "NearbyAlliesAllResistances2",
    "family": [
-    "IncreaseSocketedGemLevel"
-   ],
-   "generation_type": "2",
-   "level": 78,
-   "en": [
-    "+# to Level of all Minion Skills"
-   ],
-   "ranges": [
-    [
-     4.0,
-     4.0
-    ]
-   ],
-   "zh_hans": [
-    "所有召唤生物技能等级 +#"
-   ],
-   "zh_hant": [
-    "全部召喚物技能等級+#"
-   ],
-   "affix": {
-    "en": "of the Slavedriver",
-    "zh_hans": "奴监之",
-    "zh_hant": "奴隸監工之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesLifeRegeneration1": {
-   "id": "NearbyAlliesLifeRegeneration1",
-   "family": [
-    "LifeRegeneration"
-   ],
-   "generation_type": "2",
-   "level": 1,
-   "en": [
-    "Allies in your Presence Regenerate # Life per second"
-   ],
-   "ranges": [
-    [
-     1.0,
-     2.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军每秒再生 # 点生命"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方每秒回復#生命"
-   ],
-   "affix": {
-    "en": "of the Newt",
-    "zh_hans": "蝾螈之",
-    "zh_hant": "蠑螈之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesLifeRegeneration2": {
-   "id": "NearbyAlliesLifeRegeneration2",
-   "family": [
-    "LifeRegeneration"
-   ],
-   "generation_type": "2",
-   "level": 5,
-   "en": [
-    "Allies in your Presence Regenerate # Life per second"
-   ],
-   "ranges": [
-    [
-     2.1,
-     3.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军每秒再生 # 点生命"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方每秒回復#生命"
-   ],
-   "affix": {
-    "en": "of the Lizard",
-    "zh_hans": "蜥蜴之",
-    "zh_hant": "蜥蜴之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesLifeRegeneration3": {
-   "id": "NearbyAlliesLifeRegeneration3",
-   "family": [
-    "LifeRegeneration"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "en": [
-    "Allies in your Presence Regenerate # Life per second"
-   ],
-   "ranges": [
-    [
-     3.1,
-     4.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军每秒再生 # 点生命"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方每秒回復#生命"
-   ],
-   "affix": {
-    "en": "of the Flatworm",
-    "zh_hans": "海星之",
-    "zh_hant": "阿扁蟲之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesLifeRegeneration4": {
-   "id": "NearbyAlliesLifeRegeneration4",
-   "family": [
-    "LifeRegeneration"
-   ],
-   "generation_type": "2",
-   "level": 17,
-   "en": [
-    "Allies in your Presence Regenerate # Life per second"
-   ],
-   "ranges": [
-    [
-     4.1,
-     6.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军每秒再生 # 点生命"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方每秒回復#生命"
-   ],
-   "affix": {
-    "en": "of the Starfish",
-    "zh_hans": "九头蛇之",
-    "zh_hant": "海星之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesLifeRegeneration5": {
-   "id": "NearbyAlliesLifeRegeneration5",
-   "family": [
-    "LifeRegeneration"
+    "AllResistances"
    ],
    "generation_type": "2",
    "level": 26,
    "en": [
-    "Allies in your Presence Regenerate # Life per second"
+    "Allies in your Presence have +#% to all Elemental Resistances"
    ],
    "ranges": [
     [
-     6.1,
-     9.0
+     6.0,
+     8.0
     ]
    ],
    "zh_hans": [
-    "在场的友军每秒再生 # 点生命"
+    "在场的友军的所有元素抗性 +#%"
    ],
    "zh_hant": [
-    "處於你存在範圍中的友方每秒回復#生命"
+    "+#%處於你存在範圍中的友方全元素抗性"
    ],
    "affix": {
-    "en": "of the Hydra",
-    "zh_hans": "食人妖之",
-    "zh_hant": "九頭蛇之"
+    "en": "of Acclimatisation",
+    "zh_hans": "驯化之",
+    "zh_hant": "馴化之"
    },
    "sections": [
     "normal"
@@ -3427,32 +4852,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "NearbyAlliesLifeRegeneration6": {
-   "id": "NearbyAlliesLifeRegeneration6",
+  "NearbyAlliesAllResistances3": {
+   "id": "NearbyAlliesAllResistances3",
    "family": [
-    "LifeRegeneration"
+    "AllResistances"
    ],
    "generation_type": "2",
-   "level": 35,
+   "level": 40,
    "en": [
-    "Allies in your Presence Regenerate # Life per second"
+    "Allies in your Presence have +#% to all Elemental Resistances"
    ],
    "ranges": [
     [
-     9.1,
-     13.0
+     9.0,
+     11.0
     ]
    ],
    "zh_hans": [
-    "在场的友军每秒再生 # 点生命"
+    "在场的友军的所有元素抗性 +#%"
    ],
    "zh_hant": [
-    "處於你存在範圍中的友方每秒回復#生命"
+    "+#%處於你存在範圍中的友方全元素抗性"
    ],
    "affix": {
-    "en": "of the Troll",
-    "zh_hans": "食人之",
-    "zh_hant": "食人之"
+    "en": "of Adaptation",
+    "zh_hans": "调试之",
+    "zh_hant": "適性之"
    },
    "sections": [
     "normal"
@@ -3460,32 +4885,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "NearbyAlliesLifeRegeneration7": {
-   "id": "NearbyAlliesLifeRegeneration7",
+  "NearbyAlliesAllResistances4": {
+   "id": "NearbyAlliesAllResistances4",
    "family": [
-    "LifeRegeneration"
+    "AllResistances"
    ],
    "generation_type": "2",
-   "level": 47,
+   "level": 54,
    "en": [
-    "Allies in your Presence Regenerate # Life per second"
+    "Allies in your Presence have +#% to all Elemental Resistances"
    ],
    "ranges": [
     [
-     13.1,
-     18.0
+     12.0,
+     14.0
     ]
    ],
    "zh_hans": [
-    "在场的友军每秒再生 # 点生命"
+    "在场的友军的所有元素抗性 +#%"
    ],
    "zh_hant": [
-    "處於你存在範圍中的友方每秒回復#生命"
+    "+#%處於你存在範圍中的友方全元素抗性"
    ],
    "affix": {
-    "en": "of Convalescence",
-    "zh_hans": "康复之",
-    "zh_hant": "康復之"
+    "en": "of Evolution",
+    "zh_hans": "演化之",
+    "zh_hant": "進化之"
    },
    "sections": [
     "normal"
@@ -3493,65 +4918,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "NearbyAlliesLifeRegeneration8": {
-   "id": "NearbyAlliesLifeRegeneration8",
+  "NearbyAlliesAllResistances5": {
+   "id": "NearbyAlliesAllResistances5",
    "family": [
-    "LifeRegeneration"
-   ],
-   "generation_type": "2",
-   "level": 58,
-   "en": [
-    "Allies in your Presence Regenerate # Life per second"
-   ],
-   "ranges": [
-    [
-     18.1,
-     23.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军每秒再生 # 点生命"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方每秒回復#生命"
-   ],
-   "affix": {
-    "en": "of Recuperation",
-    "zh_hans": "复原之",
-    "zh_hant": "療養之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesLifeRegeneration9": {
-   "id": "NearbyAlliesLifeRegeneration9",
-   "family": [
-    "LifeRegeneration"
+    "AllResistances"
    ],
    "generation_type": "2",
    "level": 68,
    "en": [
-    "Allies in your Presence Regenerate # Life per second"
+    "Allies in your Presence have +#% to all Elemental Resistances"
    ],
    "ranges": [
     [
-     23.1,
-     29.0
+     15.0,
+     16.0
     ]
    ],
    "zh_hans": [
-    "在场的友军每秒再生 # 点生命"
+    "在场的友军的所有元素抗性 +#%"
    ],
    "zh_hant": [
-    "處於你存在範圍中的友方每秒回復#生命"
+    "+#%處於你存在範圍中的友方全元素抗性"
    ],
    "affix": {
-    "en": "of Resurgence",
-    "zh_hans": "回潮之",
-    "zh_hant": "復興之"
+    "en": "of Progression",
+    "zh_hans": "渐进之",
+    "zh_hant": "進展之"
    },
    "sections": [
     "normal"
@@ -3559,32 +4951,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "NearbyAlliesLifeRegeneration10": {
-   "id": "NearbyAlliesLifeRegeneration10",
+  "NearbyAlliesAllResistances6": {
+   "id": "NearbyAlliesAllResistances6",
    "family": [
-    "LifeRegeneration"
+    "AllResistances"
    ],
    "generation_type": "2",
-   "level": 75,
+   "level": 80,
    "en": [
-    "Allies in your Presence Regenerate # Life per second"
+    "Allies in your Presence have +#% to all Elemental Resistances"
    ],
    "ranges": [
     [
-     29.1,
-     33.0
+     17.0,
+     18.0
     ]
    ],
    "zh_hans": [
-    "在场的友军每秒再生 # 点生命"
+    "在场的友军的所有元素抗性 +#%"
    ],
    "zh_hant": [
-    "處於你存在範圍中的友方每秒回復#生命"
+    "+#%處於你存在範圍中的友方全元素抗性"
    ],
    "affix": {
-    "en": "of Immortality",
-    "zh_hans": "不死之",
-    "zh_hant": "不朽之"
+    "en": "of Metamorphosis",
+    "zh_hans": "蜕变之",
+    "zh_hant": "鍊魔之"
    },
    "sections": [
     "normal"
@@ -3592,32 +4984,65 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "ManaRegeneration1": {
-   "id": "ManaRegeneration1",
+  "NearbyAlliesCriticalMultiplier1": {
+   "id": "NearbyAlliesCriticalMultiplier1",
    "family": [
-    "ManaRegeneration"
+    "CriticalStrikeMultiplier"
    ],
    "generation_type": "2",
-   "level": 1,
+   "level": 8,
    "en": [
-    "#% increased Mana Regeneration Rate"
+    "Allies in your Presence have #% increased Critical Damage Bonus"
    ],
    "ranges": [
     [
      10.0,
+     14.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的暴击伤害加成提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%暴擊傷害加成"
+   ],
+   "affix": {
+    "en": "of Ire",
+    "zh_hans": "怒火之",
+    "zh_hant": "怒火之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesCriticalMultiplier2": {
+   "id": "NearbyAlliesCriticalMultiplier2",
+   "family": [
+    "CriticalStrikeMultiplier"
+   ],
+   "generation_type": "2",
+   "level": 21,
+   "en": [
+    "Allies in your Presence have #% increased Critical Damage Bonus"
+   ],
+   "ranges": [
+    [
+     15.0,
      19.0
     ]
    ],
    "zh_hans": [
-    "魔力再生率提高 #%"
+    "在场的友军的暴击伤害加成提高 #%"
    ],
    "zh_hant": [
-    "增加#%魔力回復率"
+    "處於你存在範圍中的友方增加#%暴擊傷害加成"
    ],
    "affix": {
-    "en": "of Excitement",
-    "zh_hans": "兴奋之",
-    "zh_hant": "興奮之"
+    "en": "of Anger",
+    "zh_hans": "愤怒之",
+    "zh_hant": "憤怒之"
    },
    "sections": [
     "normal"
@@ -3625,32 +5050,65 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "ManaRegeneration2": {
-   "id": "ManaRegeneration2",
+  "NearbyAlliesCriticalMultiplier3": {
+   "id": "NearbyAlliesCriticalMultiplier3",
    "family": [
-    "ManaRegeneration"
+    "CriticalStrikeMultiplier"
    ],
    "generation_type": "2",
-   "level": 18,
+   "level": 30,
    "en": [
-    "#% increased Mana Regeneration Rate"
+    "Allies in your Presence have #% increased Critical Damage Bonus"
    ],
    "ranges": [
     [
      20.0,
+     24.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的暴击伤害加成提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%暴擊傷害加成"
+   ],
+   "affix": {
+    "en": "of Rage",
+    "zh_hans": "震怒之",
+    "zh_hant": "狂怒之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesCriticalMultiplier4": {
+   "id": "NearbyAlliesCriticalMultiplier4",
+   "family": [
+    "CriticalStrikeMultiplier"
+   ],
+   "generation_type": "2",
+   "level": 44,
+   "en": [
+    "Allies in your Presence have #% increased Critical Damage Bonus"
+   ],
+   "ranges": [
+    [
+     25.0,
      29.0
     ]
    ],
    "zh_hans": [
-    "魔力再生率提高 #%"
+    "在场的友军的暴击伤害加成提高 #%"
    ],
    "zh_hant": [
-    "增加#%魔力回復率"
+    "處於你存在範圍中的友方增加#%暴擊傷害加成"
    ],
    "affix": {
-    "en": "of Joy",
-    "zh_hans": "喜悦之",
-    "zh_hant": "喜悅之"
+    "en": "of Fury",
+    "zh_hans": "狂暴之",
+    "zh_hant": "憤恨之"
    },
    "sections": [
     "normal"
@@ -3658,32 +5116,65 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "ManaRegeneration3": {
-   "id": "ManaRegeneration3",
+  "NearbyAlliesCriticalMultiplier5": {
+   "id": "NearbyAlliesCriticalMultiplier5",
    "family": [
-    "ManaRegeneration"
+    "CriticalStrikeMultiplier"
    ],
    "generation_type": "2",
-   "level": 29,
+   "level": 59,
    "en": [
-    "#% increased Mana Regeneration Rate"
+    "Allies in your Presence have #% increased Critical Damage Bonus"
    ],
    "ranges": [
     [
      30.0,
+     34.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的暴击伤害加成提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%暴擊傷害加成"
+   ],
+   "affix": {
+    "en": "of Ferocity",
+    "zh_hans": "凶暴之",
+    "zh_hant": "狂暴之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesCriticalMultiplier6": {
+   "id": "NearbyAlliesCriticalMultiplier6",
+   "family": [
+    "CriticalStrikeMultiplier"
+   ],
+   "generation_type": "2",
+   "level": 73,
+   "en": [
+    "Allies in your Presence have #% increased Critical Damage Bonus"
+   ],
+   "ranges": [
+    [
+     35.0,
      39.0
     ]
    ],
    "zh_hans": [
-    "魔力再生率提高 #%"
+    "在场的友军的暴击伤害加成提高 #%"
    ],
    "zh_hant": [
-    "增加#%魔力回復率"
+    "處於你存在範圍中的友方增加#%暴擊傷害加成"
    ],
    "affix": {
-    "en": "of Elation",
-    "zh_hans": "兴高采烈之",
-    "zh_hant": "興高采烈之"
+    "en": "of Destruction",
+    "zh_hans": "毁灭之",
+    "zh_hant": "毀滅之"
    },
    "sections": [
     "normal"
@@ -3691,32 +5182,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "ManaRegeneration4": {
-   "id": "ManaRegeneration4",
+  "NearbyAlliesCriticalStrikeChance1": {
+   "id": "NearbyAlliesCriticalStrikeChance1",
    "family": [
-    "ManaRegeneration"
+    "CriticalStrikeChanceIncrease"
    ],
    "generation_type": "2",
-   "level": 42,
+   "level": 11,
    "en": [
-    "#% increased Mana Regeneration Rate"
+    "Allies in your Presence have #% increased Critical Hit Chance"
    ],
    "ranges": [
     [
-     40.0,
-     49.0
+     10.0,
+     14.0
     ]
    ],
    "zh_hans": [
-    "魔力再生率提高 #%"
+    "在场的友军的暴击几率提高 #%"
    ],
    "zh_hant": [
-    "增加#%魔力回復率"
+    "處於你存在範圍中的友方增加#%暴擊率"
    ],
    "affix": {
-    "en": "of Bliss",
-    "zh_hans": "极乐之",
-    "zh_hant": "極樂之"
+    "en": "of Menace",
+    "zh_hans": "威胁之",
+    "zh_hant": "威脅之"
    },
    "sections": [
     "normal"
@@ -3724,32 +5215,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "ManaRegeneration5": {
-   "id": "ManaRegeneration5",
+  "NearbyAlliesCriticalStrikeChance2": {
+   "id": "NearbyAlliesCriticalStrikeChance2",
    "family": [
-    "ManaRegeneration"
+    "CriticalStrikeChanceIncrease"
    ],
    "generation_type": "2",
-   "level": 55,
+   "level": 21,
    "en": [
-    "#% increased Mana Regeneration Rate"
+    "Allies in your Presence have #% increased Critical Hit Chance"
    ],
    "ranges": [
     [
-     50.0,
-     59.0
+     15.0,
+     19.0
     ]
    ],
    "zh_hans": [
-    "魔力再生率提高 #%"
+    "在场的友军的暴击几率提高 #%"
    ],
    "zh_hant": [
-    "增加#%魔力回復率"
+    "處於你存在範圍中的友方增加#%暴擊率"
    ],
    "affix": {
-    "en": "of Euphoria",
-    "zh_hans": "幸福之",
-    "zh_hant": "幸福之"
+    "en": "of Havoc",
+    "zh_hans": "浩劫之",
+    "zh_hant": "浩劫之"
    },
    "sections": [
     "normal"
@@ -3757,32 +5248,131 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "ManaRegeneration6": {
-   "id": "ManaRegeneration6",
+  "NearbyAlliesCriticalStrikeChance3": {
+   "id": "NearbyAlliesCriticalStrikeChance3",
    "family": [
-    "ManaRegeneration"
+    "CriticalStrikeChanceIncrease"
    ],
    "generation_type": "2",
-   "level": 79,
+   "level": 28,
    "en": [
-    "#% increased Mana Regeneration Rate"
+    "Allies in your Presence have #% increased Critical Hit Chance"
    ],
    "ranges": [
     [
-     60.0,
-     69.0
+     20.0,
+     24.0
     ]
    ],
    "zh_hans": [
-    "魔力再生率提高 #%"
+    "在场的友军的暴击几率提高 #%"
    ],
    "zh_hant": [
-    "增加#%魔力回復率"
+    "處於你存在範圍中的友方增加#%暴擊率"
    ],
    "affix": {
-    "en": "of Nirvana",
-    "zh_hans": "涅盘之",
-    "zh_hant": "涅槃之"
+    "en": "of Disaster",
+    "zh_hans": "灾害之",
+    "zh_hant": "災害之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesCriticalStrikeChance4": {
+   "id": "NearbyAlliesCriticalStrikeChance4",
+   "family": [
+    "CriticalStrikeChanceIncrease"
+   ],
+   "generation_type": "2",
+   "level": 41,
+   "en": [
+    "Allies in your Presence have #% increased Critical Hit Chance"
+   ],
+   "ranges": [
+    [
+     25.0,
+     29.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的暴击几率提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%暴擊率"
+   ],
+   "affix": {
+    "en": "of Calamity",
+    "zh_hans": "灾难之",
+    "zh_hant": "血禍之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesCriticalStrikeChance5": {
+   "id": "NearbyAlliesCriticalStrikeChance5",
+   "family": [
+    "CriticalStrikeChanceIncrease"
+   ],
+   "generation_type": "2",
+   "level": 59,
+   "en": [
+    "Allies in your Presence have #% increased Critical Hit Chance"
+   ],
+   "ranges": [
+    [
+     30.0,
+     34.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的暴击几率提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%暴擊率"
+   ],
+   "affix": {
+    "en": "of Ruin",
+    "zh_hans": "灭绝之",
+    "zh_hant": "滅絕之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesCriticalStrikeChance6": {
+   "id": "NearbyAlliesCriticalStrikeChance6",
+   "family": [
+    "CriticalStrikeChanceIncrease"
+   ],
+   "generation_type": "2",
+   "level": 76,
+   "en": [
+    "Allies in your Presence have #% increased Critical Hit Chance"
+   ],
+   "ranges": [
+    [
+     35.0,
+     38.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军的暴击几率提高 #%"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方增加#%暴擊率"
+   ],
+   "affix": {
+    "en": "of Unmaking",
+    "zh_hans": "解构之",
+    "zh_hant": "奪位之"
    },
    "sections": [
     "normal"
@@ -4054,548 +5644,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "NearbyAlliesCriticalStrikeChance1": {
-   "id": "NearbyAlliesCriticalStrikeChance1",
+  "NearbyAlliesLifeRegeneration1": {
+   "id": "NearbyAlliesLifeRegeneration1",
    "family": [
-    "CriticalStrikeChanceIncrease"
+    "LifeRegeneration"
    ],
    "generation_type": "2",
-   "level": 11,
-   "en": [
-    "Allies in your Presence have #% increased Critical Hit Chance"
-   ],
-   "ranges": [
-    [
-     10.0,
-     14.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击几率提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊率"
-   ],
-   "affix": {
-    "en": "of Menace",
-    "zh_hans": "威胁之",
-    "zh_hant": "威脅之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalStrikeChance2": {
-   "id": "NearbyAlliesCriticalStrikeChance2",
-   "family": [
-    "CriticalStrikeChanceIncrease"
-   ],
-   "generation_type": "2",
-   "level": 21,
-   "en": [
-    "Allies in your Presence have #% increased Critical Hit Chance"
-   ],
-   "ranges": [
-    [
-     15.0,
-     19.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击几率提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊率"
-   ],
-   "affix": {
-    "en": "of Havoc",
-    "zh_hans": "浩劫之",
-    "zh_hant": "浩劫之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalStrikeChance3": {
-   "id": "NearbyAlliesCriticalStrikeChance3",
-   "family": [
-    "CriticalStrikeChanceIncrease"
-   ],
-   "generation_type": "2",
-   "level": 28,
-   "en": [
-    "Allies in your Presence have #% increased Critical Hit Chance"
-   ],
-   "ranges": [
-    [
-     20.0,
-     24.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击几率提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊率"
-   ],
-   "affix": {
-    "en": "of Disaster",
-    "zh_hans": "灾害之",
-    "zh_hant": "災害之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalStrikeChance4": {
-   "id": "NearbyAlliesCriticalStrikeChance4",
-   "family": [
-    "CriticalStrikeChanceIncrease"
-   ],
-   "generation_type": "2",
-   "level": 41,
-   "en": [
-    "Allies in your Presence have #% increased Critical Hit Chance"
-   ],
-   "ranges": [
-    [
-     25.0,
-     29.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击几率提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊率"
-   ],
-   "affix": {
-    "en": "of Calamity",
-    "zh_hans": "灾难之",
-    "zh_hant": "血禍之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalStrikeChance5": {
-   "id": "NearbyAlliesCriticalStrikeChance5",
-   "family": [
-    "CriticalStrikeChanceIncrease"
-   ],
-   "generation_type": "2",
-   "level": 59,
-   "en": [
-    "Allies in your Presence have #% increased Critical Hit Chance"
-   ],
-   "ranges": [
-    [
-     30.0,
-     34.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击几率提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊率"
-   ],
-   "affix": {
-    "en": "of Ruin",
-    "zh_hans": "灭绝之",
-    "zh_hant": "滅絕之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalStrikeChance6": {
-   "id": "NearbyAlliesCriticalStrikeChance6",
-   "family": [
-    "CriticalStrikeChanceIncrease"
-   ],
-   "generation_type": "2",
-   "level": 76,
-   "en": [
-    "Allies in your Presence have #% increased Critical Hit Chance"
-   ],
-   "ranges": [
-    [
-     35.0,
-     38.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击几率提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊率"
-   ],
-   "affix": {
-    "en": "of Unmaking",
-    "zh_hans": "解构之",
-    "zh_hant": "奪位之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalMultiplier1": {
-   "id": "NearbyAlliesCriticalMultiplier1",
-   "family": [
-    "CriticalStrikeMultiplier"
-   ],
-   "generation_type": "2",
-   "level": 8,
-   "en": [
-    "Allies in your Presence have #% increased Critical Damage Bonus"
-   ],
-   "ranges": [
-    [
-     10.0,
-     14.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击伤害加成提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊傷害加成"
-   ],
-   "affix": {
-    "en": "of Ire",
-    "zh_hans": "怒火之",
-    "zh_hant": "怒火之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalMultiplier2": {
-   "id": "NearbyAlliesCriticalMultiplier2",
-   "family": [
-    "CriticalStrikeMultiplier"
-   ],
-   "generation_type": "2",
-   "level": 21,
-   "en": [
-    "Allies in your Presence have #% increased Critical Damage Bonus"
-   ],
-   "ranges": [
-    [
-     15.0,
-     19.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击伤害加成提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊傷害加成"
-   ],
-   "affix": {
-    "en": "of Anger",
-    "zh_hans": "愤怒之",
-    "zh_hant": "憤怒之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalMultiplier3": {
-   "id": "NearbyAlliesCriticalMultiplier3",
-   "family": [
-    "CriticalStrikeMultiplier"
-   ],
-   "generation_type": "2",
-   "level": 30,
-   "en": [
-    "Allies in your Presence have #% increased Critical Damage Bonus"
-   ],
-   "ranges": [
-    [
-     20.0,
-     24.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击伤害加成提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊傷害加成"
-   ],
-   "affix": {
-    "en": "of Rage",
-    "zh_hans": "震怒之",
-    "zh_hant": "狂怒之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalMultiplier4": {
-   "id": "NearbyAlliesCriticalMultiplier4",
-   "family": [
-    "CriticalStrikeMultiplier"
-   ],
-   "generation_type": "2",
-   "level": 44,
-   "en": [
-    "Allies in your Presence have #% increased Critical Damage Bonus"
-   ],
-   "ranges": [
-    [
-     25.0,
-     29.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击伤害加成提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊傷害加成"
-   ],
-   "affix": {
-    "en": "of Fury",
-    "zh_hans": "狂暴之",
-    "zh_hant": "憤恨之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalMultiplier5": {
-   "id": "NearbyAlliesCriticalMultiplier5",
-   "family": [
-    "CriticalStrikeMultiplier"
-   ],
-   "generation_type": "2",
-   "level": 59,
-   "en": [
-    "Allies in your Presence have #% increased Critical Damage Bonus"
-   ],
-   "ranges": [
-    [
-     30.0,
-     34.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击伤害加成提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊傷害加成"
-   ],
-   "affix": {
-    "en": "of Ferocity",
-    "zh_hans": "凶暴之",
-    "zh_hant": "狂暴之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "NearbyAlliesCriticalMultiplier6": {
-   "id": "NearbyAlliesCriticalMultiplier6",
-   "family": [
-    "CriticalStrikeMultiplier"
-   ],
-   "generation_type": "2",
-   "level": 73,
-   "en": [
-    "Allies in your Presence have #% increased Critical Damage Bonus"
-   ],
-   "ranges": [
-    [
-     35.0,
-     39.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击伤害加成提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊傷害加成"
-   ],
-   "affix": {
-    "en": "of Destruction",
-    "zh_hans": "毁灭之",
-    "zh_hant": "毀滅之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LightRadiusAndManaRegeneration1": {
-   "id": "LightRadiusAndManaRegeneration1",
-   "family": [
-    "LightRadiusAndManaRegeneration"
-   ],
-   "generation_type": "2",
-   "level": 8,
-   "en": [
-    "#% increased Mana Regeneration Rate",
-    "#% increased Light Radius"
-   ],
-   "ranges": [
-    [
-     8.0,
-     12.0
-    ],
-    [
-     5.0,
-     5.0
-    ]
-   ],
-   "zh_hans": [
-    "魔力再生率提高 #%",
-    "照亮范围提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%魔力回復率",
-    "增加#%照亮範圍"
-   ],
-   "affix": {
-    "en": "of Warmth",
-    "zh_hans": "温暖之",
-    "zh_hant": "溫暖之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LightRadiusAndManaRegeneration2": {
-   "id": "LightRadiusAndManaRegeneration2",
-   "family": [
-    "LightRadiusAndManaRegeneration"
-   ],
-   "generation_type": "2",
-   "level": 15,
-   "en": [
-    "#% increased Mana Regeneration Rate",
-    "#% increased Light Radius"
-   ],
-   "ranges": [
-    [
-     13.0,
-     17.0
-    ],
-    [
-     10.0,
-     10.0
-    ]
-   ],
-   "zh_hans": [
-    "魔力再生率提高 #%",
-    "照亮范围提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%魔力回復率",
-    "增加#%照亮範圍"
-   ],
-   "affix": {
-    "en": "of Kindling",
-    "zh_hans": "点火之",
-    "zh_hant": "點燃之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LightRadiusAndManaRegeneration3": {
-   "id": "LightRadiusAndManaRegeneration3",
-   "family": [
-    "LightRadiusAndManaRegeneration"
-   ],
-   "generation_type": "2",
-   "level": 30,
-   "en": [
-    "#% increased Mana Regeneration Rate",
-    "#% increased Light Radius"
-   ],
-   "ranges": [
-    [
-     18.0,
-     22.0
-    ],
-    [
-     15.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "魔力再生率提高 #%",
-    "照亮范围提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%魔力回復率",
-    "增加#%照亮範圍"
-   ],
-   "affix": {
-    "en": "of the Hearth",
-    "zh_hans": "炉火之",
-    "zh_hant": "真誠之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritPercent1": {
-   "id": "LocalIncreasedSpiritPercent1",
-   "family": [
-    "LocalIncreasedSpiritPercent"
-   ],
-   "generation_type": "1",
    "level": 1,
    "en": [
-    "#% increased Spirit"
+    "Allies in your Presence Regenerate # Life per second"
    ],
    "ranges": [
     [
-     20.0,
-     26.0
+     1.0,
+     2.0
     ]
    ],
    "zh_hans": [
-    "该装备精魂提高 #%"
+    "在场的友军每秒再生 # 点生命"
    ],
    "zh_hant": [
-    "增加#%精魂"
+    "處於你存在範圍中的友方每秒回復#生命"
    ],
    "affix": {
-    "en": "Lord's",
-    "zh_hans": "领主的",
-    "zh_hant": "領主的"
+    "en": "of the Newt",
+    "zh_hans": "蝾螈之",
+    "zh_hant": "蠑螈之"
    },
    "sections": [
     "normal"
@@ -4603,390 +5677,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalIncreasedSpiritPercent2": {
-   "id": "LocalIncreasedSpiritPercent2",
+  "NearbyAlliesLifeRegeneration10": {
+   "id": "NearbyAlliesLifeRegeneration10",
    "family": [
-    "LocalIncreasedSpiritPercent"
+    "LifeRegeneration"
    ],
-   "generation_type": "1",
-   "level": 8,
-   "en": [
-    "#% increased Spirit"
-   ],
-   "ranges": [
-    [
-     27.0,
-     32.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%精魂"
-   ],
-   "affix": {
-    "en": "Baron's",
-    "zh_hans": "男爵的",
-    "zh_hant": "男爵的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritPercent3": {
-   "id": "LocalIncreasedSpiritPercent3",
-   "family": [
-    "LocalIncreasedSpiritPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "en": [
-    "#% increased Spirit"
-   ],
-   "ranges": [
-    [
-     33.0,
-     38.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%精魂"
-   ],
-   "affix": {
-    "en": "Viscount's",
-    "zh_hans": "子爵的",
-    "zh_hant": "子爵的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritPercent4": {
-   "id": "LocalIncreasedSpiritPercent4",
-   "family": [
-    "LocalIncreasedSpiritPercent"
-   ],
-   "generation_type": "1",
-   "level": 33,
-   "en": [
-    "#% increased Spirit"
-   ],
-   "ranges": [
-    [
-     39.0,
-     44.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%精魂"
-   ],
-   "affix": {
-    "en": "Marquess'",
-    "zh_hans": "侯爵的",
-    "zh_hant": "侯爵的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritPercent5": {
-   "id": "LocalIncreasedSpiritPercent5",
-   "family": [
-    "LocalIncreasedSpiritPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "en": [
-    "#% increased Spirit"
-   ],
-   "ranges": [
-    [
-     45.0,
-     50.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%精魂"
-   ],
-   "affix": {
-    "en": "Count's",
-    "zh_hans": "伯爵的",
-    "zh_hant": "伯爵的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritPercent6": {
-   "id": "LocalIncreasedSpiritPercent6",
-   "family": [
-    "LocalIncreasedSpiritPercent"
-   ],
-   "generation_type": "1",
-   "level": 60,
-   "en": [
-    "#% increased Spirit"
-   ],
-   "ranges": [
-    [
-     51.0,
-     55.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%精魂"
-   ],
-   "affix": {
-    "en": "Duke's",
-    "zh_hans": "公爵的",
-    "zh_hant": "公爵的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritPercent7": {
-   "id": "LocalIncreasedSpiritPercent7",
-   "family": [
-    "LocalIncreasedSpiritPercent"
-   ],
-   "generation_type": "1",
+   "generation_type": "2",
    "level": 75,
    "en": [
-    "#% increased Spirit"
+    "Allies in your Presence Regenerate # Life per second"
    ],
    "ranges": [
     [
-     56.0,
-     60.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%精魂"
-   ],
-   "affix": {
-    "en": "Prince's",
-    "zh_hans": "亲王的",
-    "zh_hant": "王子的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritPercent8": {
-   "id": "LocalIncreasedSpiritPercent8",
-   "family": [
-    "LocalIncreasedSpiritPercent"
-   ],
-   "generation_type": "1",
-   "level": 82,
-   "en": [
-    "#% increased Spirit"
-   ],
-   "ranges": [
-    [
-     61.0,
-     65.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%精魂"
-   ],
-   "affix": {
-    "en": "King's",
-    "zh_hans": "国王的",
-    "zh_hant": "皇上的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritAndMana1": {
-   "id": "LocalIncreasedSpiritAndMana1",
-   "family": [
-    "LocalIncreasedSpiritAndMana"
-   ],
-   "generation_type": "1",
-   "level": 2,
-   "en": [
-    "#% increased Spirit",
-    "+# to maximum Mana"
-   ],
-   "ranges": [
-    [
-     10.0,
-     14.0
-    ],
-    [
-     17.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%",
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "增加#%精魂",
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Advisor's",
-    "zh_hans": "顾问的",
-    "zh_hant": "顧問的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritAndMana2": {
-   "id": "LocalIncreasedSpiritAndMana2",
-   "family": [
-    "LocalIncreasedSpiritAndMana"
-   ],
-   "generation_type": "1",
-   "level": 11,
-   "en": [
-    "#% increased Spirit",
-    "+# to maximum Mana"
-   ],
-   "ranges": [
-    [
-     15.0,
-     18.0
-    ],
-    [
-     21.0,
-     24.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%",
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "增加#%精魂",
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Counselor's",
-    "zh_hans": "参事的",
-    "zh_hant": "參事的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritAndMana3": {
-   "id": "LocalIncreasedSpiritAndMana3",
-   "family": [
-    "LocalIncreasedSpiritAndMana"
-   ],
-   "generation_type": "1",
-   "level": 26,
-   "en": [
-    "#% increased Spirit",
-    "+# to maximum Mana"
-   ],
-   "ranges": [
-    [
-     19.0,
-     22.0
-    ],
-    [
-     25.0,
-     28.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%",
-    "+# 魔力上限"
-   ],
-   "zh_hant": [
-    "增加#%精魂",
-    "+#最大魔力"
-   ],
-   "affix": {
-    "en": "Emissary's",
-    "zh_hans": "使节的",
-    "zh_hant": "特使的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedSpiritAndMana4": {
-   "id": "LocalIncreasedSpiritAndMana4",
-   "family": [
-    "LocalIncreasedSpiritAndMana"
-   ],
-   "generation_type": "1",
-   "level": 36,
-   "en": [
-    "#% increased Spirit",
-    "+# to maximum Mana"
-   ],
-   "ranges": [
-    [
-     23.0,
-     26.0
-    ],
-    [
-     29.0,
+     29.1,
      33.0
     ]
    ],
    "zh_hans": [
-    "该装备精魂提高 #%",
-    "+# 魔力上限"
+    "在场的友军每秒再生 # 点生命"
    ],
    "zh_hant": [
-    "增加#%精魂",
-    "+#最大魔力"
+    "處於你存在範圍中的友方每秒回復#生命"
    ],
    "affix": {
-    "en": "Minister's",
-    "zh_hans": "大臣的",
-    "zh_hant": "大臣的"
+    "en": "of Immortality",
+    "zh_hans": "不死之",
+    "zh_hant": "不朽之"
    },
    "sections": [
     "normal"
@@ -4994,39 +5710,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalIncreasedSpiritAndMana5": {
-   "id": "LocalIncreasedSpiritAndMana5",
+  "NearbyAlliesLifeRegeneration2": {
+   "id": "NearbyAlliesLifeRegeneration2",
    "family": [
-    "LocalIncreasedSpiritAndMana"
+    "LifeRegeneration"
    ],
-   "generation_type": "1",
-   "level": 48,
+   "generation_type": "2",
+   "level": 5,
    "en": [
-    "#% increased Spirit",
-    "+# to maximum Mana"
+    "Allies in your Presence Regenerate # Life per second"
    ],
    "ranges": [
     [
-     27.0,
-     30.0
-    ],
-    [
-     34.0,
-     37.0
+     2.1,
+     3.0
     ]
    ],
    "zh_hans": [
-    "该装备精魂提高 #%",
-    "+# 魔力上限"
+    "在场的友军每秒再生 # 点生命"
    ],
    "zh_hant": [
-    "增加#%精魂",
-    "+#最大魔力"
+    "處於你存在範圍中的友方每秒回復#生命"
    ],
    "affix": {
-    "en": "Envoy's",
-    "zh_hans": "特使的",
-    "zh_hant": "使節的"
+    "en": "of the Lizard",
+    "zh_hans": "蜥蜴之",
+    "zh_hant": "蜥蜴之"
    },
    "sections": [
     "normal"
@@ -5034,39 +5743,197 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalIncreasedSpiritAndMana6": {
-   "id": "LocalIncreasedSpiritAndMana6",
+  "NearbyAlliesLifeRegeneration3": {
+   "id": "NearbyAlliesLifeRegeneration3",
    "family": [
-    "LocalIncreasedSpiritAndMana"
+    "LifeRegeneration"
    ],
-   "generation_type": "1",
+   "generation_type": "2",
+   "level": 11,
+   "en": [
+    "Allies in your Presence Regenerate # Life per second"
+   ],
+   "ranges": [
+    [
+     3.1,
+     4.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军每秒再生 # 点生命"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方每秒回復#生命"
+   ],
+   "affix": {
+    "en": "of the Flatworm",
+    "zh_hans": "海星之",
+    "zh_hant": "阿扁蟲之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesLifeRegeneration4": {
+   "id": "NearbyAlliesLifeRegeneration4",
+   "family": [
+    "LifeRegeneration"
+   ],
+   "generation_type": "2",
+   "level": 17,
+   "en": [
+    "Allies in your Presence Regenerate # Life per second"
+   ],
+   "ranges": [
+    [
+     4.1,
+     6.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军每秒再生 # 点生命"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方每秒回復#生命"
+   ],
+   "affix": {
+    "en": "of the Starfish",
+    "zh_hans": "九头蛇之",
+    "zh_hant": "海星之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesLifeRegeneration5": {
+   "id": "NearbyAlliesLifeRegeneration5",
+   "family": [
+    "LifeRegeneration"
+   ],
+   "generation_type": "2",
+   "level": 26,
+   "en": [
+    "Allies in your Presence Regenerate # Life per second"
+   ],
+   "ranges": [
+    [
+     6.1,
+     9.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军每秒再生 # 点生命"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方每秒回復#生命"
+   ],
+   "affix": {
+    "en": "of the Hydra",
+    "zh_hans": "食人妖之",
+    "zh_hant": "九頭蛇之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesLifeRegeneration6": {
+   "id": "NearbyAlliesLifeRegeneration6",
+   "family": [
+    "LifeRegeneration"
+   ],
+   "generation_type": "2",
+   "level": 35,
+   "en": [
+    "Allies in your Presence Regenerate # Life per second"
+   ],
+   "ranges": [
+    [
+     9.1,
+     13.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军每秒再生 # 点生命"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方每秒回復#生命"
+   ],
+   "affix": {
+    "en": "of the Troll",
+    "zh_hans": "食人之",
+    "zh_hant": "食人之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesLifeRegeneration7": {
+   "id": "NearbyAlliesLifeRegeneration7",
+   "family": [
+    "LifeRegeneration"
+   ],
+   "generation_type": "2",
+   "level": 47,
+   "en": [
+    "Allies in your Presence Regenerate # Life per second"
+   ],
+   "ranges": [
+    [
+     13.1,
+     18.0
+    ]
+   ],
+   "zh_hans": [
+    "在场的友军每秒再生 # 点生命"
+   ],
+   "zh_hant": [
+    "處於你存在範圍中的友方每秒回復#生命"
+   ],
+   "affix": {
+    "en": "of Convalescence",
+    "zh_hans": "康复之",
+    "zh_hant": "康復之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "NearbyAlliesLifeRegeneration8": {
+   "id": "NearbyAlliesLifeRegeneration8",
+   "family": [
+    "LifeRegeneration"
+   ],
+   "generation_type": "2",
    "level": 58,
    "en": [
-    "#% increased Spirit",
-    "+# to maximum Mana"
+    "Allies in your Presence Regenerate # Life per second"
    ],
    "ranges": [
     [
-     31.0,
-     34.0
-    ],
-    [
-     38.0,
-     41.0
+     18.1,
+     23.0
     ]
    ],
    "zh_hans": [
-    "该装备精魂提高 #%",
-    "+# 魔力上限"
+    "在场的友军每秒再生 # 点生命"
    ],
    "zh_hant": [
-    "增加#%精魂",
-    "+#最大魔力"
+    "處於你存在範圍中的友方每秒回復#生命"
    ],
    "affix": {
-    "en": "Diplomat's",
-    "zh_hans": "外交官的",
-    "zh_hant": "外交官的"
+    "en": "of Recuperation",
+    "zh_hans": "复原之",
+    "zh_hant": "療養之"
    },
    "sections": [
     "normal"
@@ -5074,39 +5941,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalIncreasedSpiritAndMana7": {
-   "id": "LocalIncreasedSpiritAndMana7",
+  "NearbyAlliesLifeRegeneration9": {
+   "id": "NearbyAlliesLifeRegeneration9",
    "family": [
-    "LocalIncreasedSpiritAndMana"
+    "LifeRegeneration"
    ],
-   "generation_type": "1",
-   "level": 70,
+   "generation_type": "2",
+   "level": 68,
    "en": [
-    "#% increased Spirit",
-    "+# to maximum Mana"
+    "Allies in your Presence Regenerate # Life per second"
    ],
    "ranges": [
     [
-     35.0,
-     38.0
-    ],
-    [
-     42.0,
-     45.0
+     23.1,
+     29.0
     ]
    ],
    "zh_hans": [
-    "该装备精魂提高 #%",
-    "+# 魔力上限"
+    "在场的友军每秒再生 # 点生命"
    ],
    "zh_hant": [
-    "增加#%精魂",
-    "+#最大魔力"
+    "處於你存在範圍中的友方每秒回復#生命"
    ],
    "affix": {
-    "en": "Chancellor's",
-    "zh_hans": "总务的",
-    "zh_hant": "總理的"
+    "en": "of Resurgence",
+    "zh_hans": "回潮之",
+    "zh_hant": "復興之"
    },
    "sections": [
     "normal"
@@ -5246,217 +6106,52 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "MinionLife1": {
-   "id": "MinionLife1",
-   "family": [
-    "MinionLife"
-   ],
-   "generation_type": "2",
-   "level": 2,
-   "en": [
-    "Minions have #% increased maximum Life"
-   ],
-   "ranges": [
-    [
-     21.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "召唤生物的生命上限提高 #%"
-   ],
-   "zh_hant": [
-    "召喚物增加#%最大生命"
-   ],
-   "affix": {
-    "en": "of the Mentor",
-    "zh_hans": "讲师之",
-    "zh_hant": "導師之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MinionLife2": {
-   "id": "MinionLife2",
-   "family": [
-    "MinionLife"
-   ],
-   "generation_type": "2",
-   "level": 16,
-   "en": [
-    "Minions have #% increased maximum Life"
-   ],
-   "ranges": [
-    [
-     26.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "召唤生物的生命上限提高 #%"
-   ],
-   "zh_hant": [
-    "召喚物增加#%最大生命"
-   ],
-   "affix": {
-    "en": "of the Tutor",
-    "zh_hans": "导师之",
-    "zh_hant": "導師之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MinionLife3": {
-   "id": "MinionLife3",
-   "family": [
-    "MinionLife"
-   ],
-   "generation_type": "2",
-   "level": 32,
-   "en": [
-    "Minions have #% increased maximum Life"
-   ],
-   "ranges": [
-    [
-     31.0,
-     35.0
-    ]
-   ],
-   "zh_hans": [
-    "召唤生物的生命上限提高 #%"
-   ],
-   "zh_hant": [
-    "召喚物增加#%最大生命"
-   ],
-   "affix": {
-    "en": "of the Director",
-    "zh_hans": "指导之",
-    "zh_hant": "經理之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MinionLife4": {
-   "id": "MinionLife4",
-   "family": [
-    "MinionLife"
-   ],
-   "generation_type": "2",
-   "level": 48,
-   "en": [
-    "Minions have #% increased maximum Life"
-   ],
-   "ranges": [
-    [
-     36.0,
-     40.0
-    ]
-   ],
-   "zh_hans": [
-    "召唤生物的生命上限提高 #%"
-   ],
-   "zh_hant": [
-    "召喚物增加#%最大生命"
-   ],
-   "affix": {
-    "en": "of the Headmaster",
-    "zh_hans": "校长之",
-    "zh_hant": "校長之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MinionLife5": {
-   "id": "MinionLife5",
-   "family": [
-    "MinionLife"
-   ],
-   "generation_type": "2",
-   "level": 64,
-   "en": [
-    "Minions have #% increased maximum Life"
-   ],
-   "ranges": [
-    [
-     41.0,
-     45.0
-    ]
-   ],
-   "zh_hans": [
-    "召唤生物的生命上限提高 #%"
-   ],
-   "zh_hant": [
-    "召喚物增加#%最大生命"
-   ],
-   "affix": {
-    "en": "of the Administrator",
-    "zh_hans": "理事之",
-    "zh_hant": "管理者之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MinionLife6": {
-   "id": "MinionLife6",
-   "family": [
-    "MinionLife"
-   ],
-   "generation_type": "2",
-   "level": 80,
-   "en": [
-    "Minions have #% increased maximum Life"
-   ],
-   "ranges": [
-    [
-     46.0,
-     50.0
-    ]
-   ],
-   "zh_hans": [
-    "召唤生物的生命上限提高 #%"
-   ],
-   "zh_hant": [
-    "召喚物增加#%最大生命"
-   ],
-   "affix": {
-    "en": "of the Rector",
-    "zh_hans": "执事之",
-    "zh_hant": "教區牧師之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "CorruptionReducedLocalAttributeRequirements1": {
-   "id": "CorruptionReducedLocalAttributeRequirements1",
+  "ReducedLocalAttributeRequirements1": {
+   "id": "ReducedLocalAttributeRequirements1",
    "family": [
     "LocalAttributeRequirements"
    ],
-   "generation_type": "5",
-   "level": 1,
+   "generation_type": "2",
+   "level": 24,
    "en": [
     "#% reduced Attribute Requirements"
    ],
    "ranges": [
     [
-     10.0,
+     15.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "属性需求降低 #%"
+   ],
+   "zh_hant": [
+    "減少#%能力值需求"
+   ],
+   "affix": {
+    "en": "of the Worthy",
+    "zh_hans": "价值之",
+    "zh_hant": "值得之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ReducedLocalAttributeRequirements2": {
+   "id": "ReducedLocalAttributeRequirements2",
+   "family": [
+    "LocalAttributeRequirements"
+   ],
+   "generation_type": "2",
+   "level": 32,
+   "en": [
+    "#% reduced Attribute Requirements"
+   ],
+   "ranges": [
+    [
+     20.0,
      20.0
     ]
    ],
@@ -5466,446 +6161,130 @@
    "zh_hant": [
     "減少#%能力值需求"
    ],
+   "affix": {
+    "en": "of the Apt",
+    "zh_hans": "容易之",
+    "zh_hant": "容易之"
+   },
    "sections": [
-    "corrupted"
+    "normal"
    ],
    "essences": [],
-   "pob_file": "ModCorrupted.lua"
+   "pob_file": "ModItem.lua"
   },
-  "CorruptionLocalIncreasedSpiritPercent1": {
-   "id": "CorruptionLocalIncreasedSpiritPercent1",
+  "ReducedLocalAttributeRequirements3": {
+   "id": "ReducedLocalAttributeRequirements3",
    "family": [
-    "LocalIncreasedSpiritPercent"
+    "LocalAttributeRequirements"
    ],
-   "generation_type": "5",
-   "level": 1,
+   "generation_type": "2",
+   "level": 40,
    "en": [
-    "#% increased Spirit"
+    "#% reduced Attribute Requirements"
    ],
    "ranges": [
     [
-     15.0,
+     25.0,
      25.0
     ]
    ],
    "zh_hans": [
-    "该装备精魂提高 #%"
+    "属性需求降低 #%"
    ],
    "zh_hant": [
-    "增加#%精魂"
+    "減少#%能力值需求"
    ],
+   "affix": {
+    "en": "of the Talented",
+    "zh_hans": "才华之",
+    "zh_hant": "長才之"
+   },
    "sections": [
-    "corrupted"
+    "normal"
    ],
    "essences": [],
-   "pob_file": "ModCorrupted.lua"
+   "pob_file": "ModItem.lua"
   },
-  "CorruptionAlliesInPresenceAllDamage1": {
-   "id": "CorruptionAlliesInPresenceAllDamage1",
+  "ReducedLocalAttributeRequirements4": {
+   "id": "ReducedLocalAttributeRequirements4",
    "family": [
-    "AllDamage"
+    "LocalAttributeRequirements"
    ],
-   "generation_type": "5",
-   "level": 1,
+   "generation_type": "2",
+   "level": 52,
    "en": [
-    "Allies in your Presence deal #% increased Damage"
-   ],
-   "ranges": [
-    [
-     20.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军造成的伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%處於你存在範圍中的友方所造成的傷害"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionAlliesInPresenceIncreasedAttackSpeed1": {
-   "id": "CorruptionAlliesInPresenceIncreasedAttackSpeed1",
-   "family": [
-    "IncreasedAttackSpeed"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "Allies in your Presence have #% increased Attack Speed"
-   ],
-   "ranges": [
-    [
-     5.0,
-     10.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的攻击速度提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%攻擊速度"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionAlliesInPresenceIncreasedCastSpeed1": {
-   "id": "CorruptionAlliesInPresenceIncreasedCastSpeed1",
-   "family": [
-    "IncreasedCastSpeed"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "Allies in your Presence have #% increased Cast Speed"
-   ],
-   "ranges": [
-    [
-     5.0,
-     10.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的施法速度提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%施法速度"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionAlliesInPresenceCriticalStrikeMultiplier1": {
-   "id": "CorruptionAlliesInPresenceCriticalStrikeMultiplier1",
-   "family": [
-    "CriticalStrikeMultiplier"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "Allies in your Presence have #% increased Critical Damage Bonus"
-   ],
-   "ranges": [
-    [
-     10.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的暴击伤害加成提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊傷害加成"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionUpgradeAlliesInPresenceAllDamage1": {
-   "id": "CorruptionUpgradeAlliesInPresenceAllDamage1",
-   "family": [
-    "AllDamage"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "Allies in your Presence deal #% increased Damage"
-   ],
-   "ranges": [
-    [
-     50.0,
-     75.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军造成的伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%處於你存在範圍中的友方所造成的傷害"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeAlliesInPresenceCriticalStrikeMultiplier1": {
-   "id": "CorruptionUpgradeAlliesInPresenceCriticalStrikeMultiplier1",
-   "family": [
-    "CriticalStrikeMultiplier"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "Allies in your Presence have #% increased Critical Damage Bonus"
+    "#% reduced Attribute Requirements"
    ],
    "ranges": [
     [
      30.0,
-     45.0
+     30.0
     ]
    ],
    "zh_hans": [
-    "在场的友军的暴击伤害加成提高 #%"
+    "属性需求降低 #%"
    ],
    "zh_hant": [
-    "處於你存在範圍中的友方增加#%暴擊傷害加成"
+    "減少#%能力值需求"
    ],
+   "affix": {
+    "en": "of the Skilled",
+    "zh_hans": "娴熟之",
+    "zh_hant": "高超之"
+   },
    "sections": [
-    "corruption_upgrade"
+    "normal"
    ],
    "essences": [],
-   "pob_file": "ModItemExclusive.lua"
+   "pob_file": "ModItem.lua"
   },
-  "CorruptionUpgradeAlliesInPresenceIncreasedAttackSpeed1": {
-   "id": "CorruptionUpgradeAlliesInPresenceIncreasedAttackSpeed1",
+  "ReducedLocalAttributeRequirements5": {
+   "id": "ReducedLocalAttributeRequirements5",
    "family": [
-    "IncreasedAttackSpeed"
+    "LocalAttributeRequirements"
    ],
-   "generation_type": "3",
-   "level": 1,
+   "generation_type": "2",
+   "level": 60,
    "en": [
-    "Allies in your Presence have #% increased Attack Speed"
+    "#% reduced Attribute Requirements"
    ],
    "ranges": [
     [
-     15.0,
-     25.0
+     35.0,
+     35.0
     ]
    ],
    "zh_hans": [
-    "在场的友军的攻击速度提高 #%"
+    "属性需求降低 #%"
    ],
    "zh_hant": [
-    "處於你存在範圍中的友方增加#%攻擊速度"
+    "減少#%能力值需求"
    ],
+   "affix": {
+    "en": "of the Proficient",
+    "zh_hans": "精通之",
+    "zh_hant": "熟習之"
+   },
    "sections": [
-    "corruption_upgrade"
+    "normal"
    ],
    "essences": [],
-   "pob_file": "ModItemExclusive.lua"
+   "pob_file": "ModItem.lua"
   },
-  "CorruptionUpgradeAlliesInPresenceIncreasedCastSpeed1": {
-   "id": "CorruptionUpgradeAlliesInPresenceIncreasedCastSpeed1",
-   "family": [
-    "IncreasedCastSpeed"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "Allies in your Presence have #% increased Cast Speed"
-   ],
-   "ranges": [
-    [
-     15.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "在场的友军的施法速度提高 #%"
-   ],
-   "zh_hant": [
-    "處於你存在範圍中的友方增加#%施法速度"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelChaosResist1": {
-   "id": "CorruptionUpgradeJewelChaosResist1",
-   "family": [
-    "ChaosResistance"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+#% to Chaos Resistance"
-   ],
-   "ranges": [
-    [
-     10.0,
-     13.0
-    ]
-   ],
-   "zh_hans": [
-    "混沌抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%混沌抗性"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelColdResist1": {
-   "id": "CorruptionUpgradeJewelColdResist1",
-   "family": [
-    "ColdResistance"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+#% to Cold Resistance"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "冰霜抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%冰冷抗性"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelDexterity1": {
-   "id": "CorruptionUpgradeJewelDexterity1",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+# to Dexterity"
-   ],
-   "ranges": [
-    [
-     14.0,
-     16.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 敏捷"
-   ],
-   "zh_hant": [
-    "+#點敏捷"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelFireResist1": {
-   "id": "CorruptionUpgradeJewelFireResist1",
-   "family": [
-    "FireResistance"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+#% to Fire Resistance"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "火焰抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%火焰抗性"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelIntelligence1": {
-   "id": "CorruptionUpgradeJewelIntelligence1",
-   "family": [
-    "Intelligence"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+# to Intelligence"
-   ],
-   "ranges": [
-    [
-     14.0,
-     16.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 智慧"
-   ],
-   "zh_hant": [
-    "+#點智慧"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelLightningResist1": {
-   "id": "CorruptionUpgradeJewelLightningResist1",
-   "family": [
-    "LightningResistance"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+#% to Lightning Resistance"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "闪电抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%閃電抗性"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelStrength1": {
-   "id": "CorruptionUpgradeJewelStrength1",
+  "Strength1": {
+   "id": "Strength1",
    "family": [
     "Strength"
    ],
-   "generation_type": "3",
+   "generation_type": "2",
    "level": 1,
    "en": [
     "+# to Strength"
    ],
    "ranges": [
     [
-     14.0,
-     16.0
+     5.0,
+     8.0
     ]
    ],
    "zh_hans": [
@@ -5914,76 +6293,46 @@
    "zh_hant": [
     "+#點力量"
    ],
+   "affix": {
+    "en": "of the Brute",
+    "zh_hans": "野蛮之",
+    "zh_hant": "野蠻之"
+   },
    "sections": [
-    "corruption_upgrade"
+    "normal"
    ],
    "essences": [],
-   "pob_file": "ModItemExclusive.lua"
+   "pob_file": "ModItem.lua"
   },
-  "CorruptionUpgradeLocalIncreasedSpiritPercent1": {
-   "id": "CorruptionUpgradeLocalIncreasedSpiritPercent1",
+  "Strength2": {
+   "id": "Strength2",
    "family": [
-    "LocalIncreasedSpiritPercent"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "#% increased Spirit"
-   ],
-   "ranges": [
-    [
-     35.0,
-     45.0
-    ]
-   ],
-   "zh_hans": [
-    "该装备精魂提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%精魂"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeReducedLocalAttributeRequirements1": {
-   "id": "CorruptionUpgradeReducedLocalAttributeRequirements1",
-   "family": [
-    "LocalAttributeRequirements"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "#% reduced Attribute Requirements"
-   ],
-   "ranges": [
-    [
-     30.0,
-     50.0
-    ]
-   ],
-   "zh_hans": [
-    "属性需求降低 #%"
-   ],
-   "zh_hant": [
-    "減少#%能力值需求"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "Dexterity2": {
-   "id": "Dexterity2",
-   "family": [
-    "Dexterity"
+    "Strength"
    ],
    "generation_type": "2",
    "level": 11,
+   "en": [
+    "+# to Strength"
+   ],
+   "ranges": [
+    [
+     9.0,
+     12.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 力量"
+   ],
+   "zh_hant": [
+    "+#點力量"
+   ],
+   "affix": {
+    "en": "of the Wrestler",
+    "zh_hans": "摔角手之",
+    "zh_hant": "摔角手之"
+   },
    "sections": [
+    "normal",
     "essence"
    ],
    "essences": [
@@ -6012,14 +6361,68 @@
    ],
    "pob_file": "ModItem.lua"
   },
-  "Dexterity4": {
-   "id": "Dexterity4",
+  "Strength3": {
+   "id": "Strength3",
    "family": [
-    "Dexterity"
+    "Strength"
+   ],
+   "generation_type": "2",
+   "level": 22,
+   "en": [
+    "+# to Strength"
+   ],
+   "ranges": [
+    [
+     13.0,
+     16.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 力量"
+   ],
+   "zh_hant": [
+    "+#點力量"
+   ],
+   "affix": {
+    "en": "of the Bear",
+    "zh_hans": "熊之",
+    "zh_hant": "熊之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Strength4": {
+   "id": "Strength4",
+   "family": [
+    "Strength"
    ],
    "generation_type": "2",
    "level": 33,
+   "en": [
+    "+# to Strength"
+   ],
+   "ranges": [
+    [
+     17.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 力量"
+   ],
+   "zh_hant": [
+    "+#點力量"
+   ],
+   "affix": {
+    "en": "of the Lion",
+    "zh_hans": "狮子之",
+    "zh_hant": "獅子之"
+   },
    "sections": [
+    "normal",
     "essence"
    ],
    "essences": [
@@ -6048,14 +6451,68 @@
    ],
    "pob_file": "ModItem.lua"
   },
-  "Dexterity6": {
-   "id": "Dexterity6",
+  "Strength5": {
+   "id": "Strength5",
    "family": [
-    "Dexterity"
+    "Strength"
+   ],
+   "generation_type": "2",
+   "level": 44,
+   "en": [
+    "+# to Strength"
+   ],
+   "ranges": [
+    [
+     21.0,
+     24.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 力量"
+   ],
+   "zh_hant": [
+    "+#點力量"
+   ],
+   "affix": {
+    "en": "of the Gorilla",
+    "zh_hans": "大猩猩之",
+    "zh_hant": "大猩猩之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Strength6": {
+   "id": "Strength6",
+   "family": [
+    "Strength"
    ],
    "generation_type": "2",
    "level": 55,
+   "en": [
+    "+# to Strength"
+   ],
+   "ranges": [
+    [
+     25.0,
+     27.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 力量"
+   ],
+   "zh_hant": [
+    "+#點力量"
+   ],
+   "affix": {
+    "en": "of the Goliath",
+    "zh_hans": "巨人之",
+    "zh_hant": "巨人之"
+   },
    "sections": [
+    "normal",
     "essence"
    ],
    "essences": [
@@ -6084,598 +6541,68 @@
    ],
    "pob_file": "ModItem.lua"
   },
-  "EssenceAbyssPrefix": {
-   "id": "EssenceAbyssPrefix",
+  "Strength7": {
+   "id": "Strength7",
    "family": [
-    "EssenceAbyss"
-   ],
-   "generation_type": "1",
-   "level": 1,
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Abyss",
-     "zh_hans": "深渊精华",
-     "zh_hant": "深淵精髓",
-     "line": {
-      "en": [
-       "Mark of the Abyssal Lord"
-      ],
-      "zh_hans": [
-       "深渊领主的印记"
-      ],
-      "zh_hant": [
-       "深淵領主印記"
-      ],
-      "ranges": []
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "EssenceAbyssSuffix": {
-   "id": "EssenceAbyssSuffix",
-   "family": [
-    "EssenceAbyss"
+    "Strength"
    ],
    "generation_type": "2",
-   "level": 1,
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Abyss",
-     "zh_hans": "深渊精华",
-     "zh_hant": "深淵精髓",
-     "line": {
-      "en": [
-       "Mark of the Abyssal Lord"
-      ],
-      "zh_hans": [
-       "深渊领主的印记"
-      ],
-      "zh_hant": [
-       "深淵領主印記"
-      ],
-      "ranges": []
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "EssenceAuraEffect1": {
-   "id": "EssenceAuraEffect1",
-   "family": [
-    "AuraEffect"
-   ],
-   "generation_type": "2",
-   "level": 72,
+   "level": 66,
    "en": [
-    "Aura Skills have #% increased Magnitudes"
+    "+# to Strength"
    ],
    "ranges": [
     [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "光环技能的强度提高 #%"
-   ],
-   "zh_hant": [
-    "光環技能增加#%幅度"
-   ],
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Perfect Essence of Command",
-     "zh_hans": "完美命令精华",
-     "zh_hant": "完美命令精髓"
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "AlloyPuppetMasterChance1": {
-   "id": "AlloyPuppetMasterChance1",
-   "family": [
-    "MinionGainPuppetMasterOnCommand"
-   ],
-   "generation_type": "1",
-   "level": 25,
-   "en": [
-    "#% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill"
-   ],
-   "ranges": [
-    [
-     30.0,
-     50.0
-    ]
-   ],
-   "zh_hans": [
-    "使用号令技能时，有 #% 的溢出几率获得一层奇术大师"
-   ],
-   "zh_hant": [
-    "每當你使用號令技能時，有#%滿溢機率獲得一層傀儡大師"
-   ],
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Adaptive Alloy",
-     "zh_hans": "适性合金",
-     "zh_hant": "適應合金"
-    }
-   ]
-  },
-  "AlloyMaximumRunicWardWeapon1": {
-   "id": "AlloyMaximumRunicWardWeapon1",
-   "family": [
-    "BaseRunicWard"
-   ],
-   "generation_type": "2",
-   "level": 25,
-   "en": [
-    "+# to maximum Runic Ward"
-   ],
-   "ranges": [
-    [
-     51.0,
-     74.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 符文结界上限"
-   ],
-   "zh_hant": [
-    "+#最大符文保護"
-   ],
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Protective Alloy",
-     "zh_hans": "防护合金",
-     "zh_hant": "防護合金"
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "AlloyMinionDamagingAilmentMagnitude1": {
-   "id": "AlloyMinionDamagingAilmentMagnitude1",
-   "family": [
-    "MinionDamagingAilments"
-   ],
-   "generation_type": "2",
-   "level": 45,
-   "en": [
-    "Minions have #% increased Magnitude of Damaging Ailments"
-   ],
-   "ranges": [
-    [
-     40.0,
-     49.0
-    ]
-   ],
-   "zh_hans": [
-    "召唤生物的伤害性异常状态强度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%召喚物所施加之傷害型異常狀態的幅度"
-   ],
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Prismatic Alloy",
-     "zh_hans": "棱镜合金",
-     "zh_hant": "煥彩合金"
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "AlloyMaximumElementalInfusions1": {
-   "id": "AlloyMaximumElementalInfusions1",
-   "family": [
-    "ElementalInfusion"
-   ],
-   "generation_type": "2",
-   "level": 45,
-   "en": [
-    "+# to maximum number of Elemental Infusions"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ]
-   ],
-   "zh_hans": [
-    "元素灌注数量上限 +#"
-   ],
-   "zh_hant": [
-    "+#最大元素灌注數量"
-   ],
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Mystic Alloy",
-     "zh_hans": "神秘合金",
-     "zh_hant": "秘能合金"
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "AlloyEffectOfSocketedAugments1": {
-   "id": "AlloyEffectOfSocketedAugments1",
-   "family": [
-    "SoulCore"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% increased effect of Socketed Augment Items"
-   ],
-   "ranges": [
-    [
-     20.0,
+     28.0,
      30.0
     ]
    ],
    "zh_hans": [
-    "镶嵌的增幅器物品效果提高 #%"
+    "+# 力量"
    ],
    "zh_hant": [
-    "增加#%鑲嵌的物品效果"
-   ],
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Sovereign Alloy",
-     "zh_hans": "君王合金",
-     "zh_hant": "君主合金"
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "AlloyPuppeteerStacks1": {
-   "id": "AlloyPuppeteerStacks1",
-   "family": [
-    "MaximumPuppeteerStacks"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "+# maximum stacks of Puppet Master"
-   ],
-   "ranges": [
-    [
-     4.0,
-     5.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 奇术大师层数上限"
-   ],
-   "zh_hant": [
-    "+#最大魁儡大師層數"
-   ],
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "The Runebinder's Alloy",
-     "zh_hans": "符文缚者的合金",
-     "zh_hant": "符文縛者的合金"
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "DestructionInfluencePhysicalModifierEffect": {
-   "id": "DestructionInfluencePhysicalModifierEffect",
-   "family": [
-    "PhysicalModifierEffect"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% increased Explicit Physical Modifier magnitudes"
-   ],
-   "ranges": [
-    [
-     10.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "外延物理词缀增幅提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%變動物理詞綴的大小"
+    "+#點力量"
    ],
    "affix": {
-    "en": "of Destruction",
-    "zh_hans": "of Destruction",
-    "zh_hant": "of Destruction"
+    "en": "of the Leviathan",
+    "zh_hans": "海兽之",
+    "zh_hant": "海獸之"
    },
    "sections": [
-    "destruction"
+    "normal"
    ],
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "DestructionInfluenceFireModifierEffect": {
-   "id": "DestructionInfluenceFireModifierEffect",
+  "Strength8": {
+   "id": "Strength8",
    "family": [
-    "ElementalModifierEffect"
+    "Strength"
    ],
    "generation_type": "2",
-   "level": 65,
+   "level": 74,
    "en": [
-    "#% increased Explicit Fire Modifier magnitudes"
+    "+# to Strength"
    ],
    "ranges": [
     [
-     15.0,
-     20.0
+     31.0,
+     33.0
     ]
    ],
    "zh_hans": [
-    "外延火焰词缀增幅提高 #%"
+    "+# 力量"
    ],
    "zh_hant": [
-    "增加#%變動火焰詞綴的大小"
+    "+#點力量"
    ],
    "affix": {
-    "en": "of Destruction",
-    "zh_hans": "of Destruction",
-    "zh_hant": "of Destruction"
+    "en": "of the Titan",
+    "zh_hans": "泰坦之",
+    "zh_hant": "泰坦之"
    },
    "sections": [
-    "destruction"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DestructionInfluenceLightningModifierEffect": {
-   "id": "DestructionInfluenceLightningModifierEffect",
-   "family": [
-    "ElementalModifierEffect"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% increased Explicit Lightning Modifier magnitudes"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "外延闪电词缀增幅提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%變動閃電詞綴的大小"
-   ],
-   "affix": {
-    "en": "of Destruction",
-    "zh_hans": "of Destruction",
-    "zh_hant": "of Destruction"
-   },
-   "sections": [
-    "destruction"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DestructionInfluenceColdModifierEffect": {
-   "id": "DestructionInfluenceColdModifierEffect",
-   "family": [
-    "ElementalModifierEffect"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% increased Explicit Cold Modifier magnitudes"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "外延冰霜词缀增幅提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%變動冰冷詞綴的大小"
-   ],
-   "affix": {
-    "en": "of Destruction",
-    "zh_hans": "of Destruction",
-    "zh_hant": "of Destruction"
-   },
-   "sections": [
-    "destruction"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DestructionInfluenceElementalModifierEffect": {
-   "id": "DestructionInfluenceElementalModifierEffect",
-   "family": [
-    "ElementalModifierEffect"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% increased Explicit Elemental Damage Modifier magnitudes"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "外延元素伤害词缀增幅提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%變動元素傷害詞綴的大小"
-   ],
-   "affix": {
-    "en": "of Destruction",
-    "zh_hans": "of Destruction",
-    "zh_hant": "of Destruction"
-   },
-   "sections": [
-    "destruction"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DestructionInfluenceChaosModifierEffect": {
-   "id": "DestructionInfluenceChaosModifierEffect",
-   "family": [
-    "ChaosModifierEffect"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% increased Explicit Chaos Modifier magnitudes"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "外延混沌词缀增幅提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%變動混沌詞綴的大小"
-   ],
-   "affix": {
-    "en": "of Destruction",
-    "zh_hans": "of Destruction",
-    "zh_hant": "of Destruction"
-   },
-   "sections": [
-    "destruction"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DestructionInfluenceManaModifierEffect": {
-   "id": "DestructionInfluenceManaModifierEffect",
-   "family": [
-    "ManaModifierEffect"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% increased Explicit Mana Modifier magnitudes"
-   ],
-   "ranges": [
-    [
-     25.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "外延魔力词缀增幅提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%變動魔力詞綴的大小"
-   ],
-   "affix": {
-    "en": "of Destruction",
-    "zh_hans": "of Destruction",
-    "zh_hant": "of Destruction"
-   },
-   "sections": [
-    "destruction"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DestructionInfluenceSpeedModifierEffect": {
-   "id": "DestructionInfluenceSpeedModifierEffect",
-   "family": [
-    "SpeedModifierEffect"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "#% increased Explicit Speed Modifier magnitudes"
-   ],
-   "ranges": [
-    [
-     25.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "外延速度词缀增幅提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%變動速度詞綴的大小"
-   ],
-   "affix": {
-    "en": "Thrud's",
-    "zh_hans": "Thrud's",
-    "zh_hant": "Thrud's"
-   },
-   "sections": [
-    "destruction"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DestructionInfluenceCriticalModifierEffect": {
-   "id": "DestructionInfluenceCriticalModifierEffect",
-   "family": [
-    "CriticalModifierEffect"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "#% increased Explicit Critical Modifier magnitudes"
-   ],
-   "ranges": [
-    [
-     20.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "外延暴击词缀增幅提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%變動暴擊詞綴的大小"
-   ],
-   "affix": {
-    "en": "Thrud's",
-    "zh_hans": "Thrud's",
-    "zh_hant": "Thrud's"
-   },
-   "sections": [
-    "destruction"
+    "normal"
    ],
    "essences": [],
    "pob_file": "ModItem.lua"

@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Mana_Flasks",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Mana_Flasks",
     "file": "us/Mana_Flasks.html",
-    "fetched": "2026-11-17T22:12+08:00"
+    "fetched": "2026-12-18T17:12:19+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Mana_Flasks",
     "file": "cn/Mana_Flasks.html",
-    "fetched": "2026-11-17T22:12+08:00"
+    "fetched": "2026-12-18T17:12:24+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Mana_Flasks",
     "file": "tw/Mana_Flasks.html",
-    "fetched": "2026-11-17T22:12+08:00"
+    "fetched": "2026-12-18T17:12:29+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -37,31 +37,18 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 1,
+   "mismatches": 0,
    "mods": 57,
    "socketables": 0,
-   "base_types": 9,
-   "uniques": 2,
+   "base_types": 10,
+   "uniques": 4,
    "page_entries": 57,
    "pob_joined": 57,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 7,
-   "poecharm": {
-    "mod_lines": {
-     "agree": 12,
-     "differ": 2,
-     "absent": 0
-    },
-    "names": {
-     "agree": 6,
-     "differ": 0,
-     "absent": 5
-    }
-   }
+   "pob_only": 324
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
-  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "mods": {
   "FlaskChanceRechargeOnKill1": {
