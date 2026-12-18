@@ -20,10 +20,6 @@ jobs:
           python-version: "3.12"  # same minor version as the embedded Python in the package
       - name: Privacy check
         run: python3 -B ops/check_public.py
-      - name: MCP data for a release
-        # Fails only on a PR that adds a new changelog version (merging it would release) when
-        # data/pobg/ does not belong to the pins and assistant data; otherwise it only reports.
-        run: python3 -B ops/pobg_release_check.py --if-new-version
       - name: scripts tests
         env:
           POB_ENGINE: /nonexistent
@@ -57,6 +53,10 @@ jobs:
           git -C "$RUNNER_TEMP/pobg" checkout --quiet "$commit"
           python3 -m pip install --no-deps -r "$RUNNER_TEMP/pobg-requirements.txt"
           echo "POBG_HOME=$RUNNER_TEMP/pobg" >> "$GITHUB_ENV"
+      - name: MCP data for a release
+        # Fails only on a PR that adds a new changelog version (merging it would release) when POBG's
+        # data/zh_cn does not belong to the PoB pin and the assistant's terms; otherwise it only reports.
+        run: python3 -B ops/pobg_release_check.py --if-new-version
       - name: POBG's own tests at the pinned commit
         # The fork's tests (upstream's plus ours); ops/pobg_follow.py runs them on every upstream merge too.
         run: |

@@ -2,12 +2,12 @@
 
     python -B ops/release_build.py --work <dir> [--tag v0.1.0] [--publish [--target <commit>]]
 
-1. Version: `--tag` must be `v` + the newest entry of release/changelog.txt. Then
-   ops/pobg_release_check.py: the MCP data (data/pobg/) must be generated from these pins and the
-   assistant data as they are; with --publish a problem stops the release, without it is printed.
+1. Version: `--tag` must be `v` + the newest entry of release/changelog.txt.
 2. Sources: PoB, EE2 and POBG at the commits pinned in sources/pob-branch.json (head), ee2.json
    (head) and pobg.json (commit), fetched from each pin's `repository` (override with --pob-repo,
-   --ee2-repo, --pobg-repo, e.g. a local mirror).
+   --ee2-repo, --pobg-repo, e.g. a local mirror). Then ops/pobg_release_check.py on those checkouts:
+   the MCP data (POBG's data/zh_cn) must be generated from this PoB and the assistant's terms; with
+   --publish a problem stops the release, without it is printed.
 3. Assistant: the asset `assistant-<EE2 commit>.zip` of an earlier release is reused when one exists
    (players then download nothing for the assistant); otherwise EE2 is built (Node 24 on PATH).
 4. Package: ops/build_u01_package.py -> <work>/out (ZIP, assistant zip, release-branch/, SHA256SUMS).
@@ -232,12 +232,6 @@ def main():
         tag_flags = tag_target(tag, args.target)
     release_base = args.release_base or f"https://github.com/{args.release_repo}/releases/download"
     log(f"版本 {tag}（{date}）")
-    problems, _ = pobg_release_check.check()  # the MCP data must belong to this release's pins
-    for problem in problems:
-        log(f"MCP 数据：{problem}")
-    if problems and args.publish:
-        raise SystemExit("MCP 数据（data/pobg）和这次发版对不上，不发布（ops/pobg_release_check.py）")
-
     sources = pins()
     if args.pob_commit:
         if args.publish:
@@ -248,6 +242,12 @@ def main():
     for key in ("pob", "pobg"):
         repository, commit = sources[key]
         checkouts[key] = fetch(overrides[key] or repository, commit, work / "src" / key)
+    # The MCP data (data/zh_cn in the POBG checkout) must belong to this release's PoB and terms.
+    problems, _ = pobg_release_check.check(ROOT, checkouts["pobg"], checkouts["pob"])
+    for problem in problems:
+        log(f"MCP 数据：{problem}")
+    if problems and args.publish:
+        raise SystemExit("MCP 数据（POBG 的 data/zh_cn）和这次发版对不上，不发布（ops/pobg_release_check.py）")
     pob_export = export(checkouts["pob"], sources["pob"][1], work / "pob-export")
 
     ee2_commit = sources["ee2"][1]
