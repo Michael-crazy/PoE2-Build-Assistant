@@ -57,9 +57,10 @@ ZIP_NAME = "PoE2-Assistant"
 PYTHON_VERSION = "3.12.10"  # last 3.12 release with an embeddable package
 PYTHON_URL = f"https://www.python.org/ftp/python/{PYTHON_VERSION}/python-{PYTHON_VERSION}-embed-amd64.zip"
 PYTHON_SHA256 = "4acbed6dd1c744b0376e3b1cf57ce906f9dc9e95e68824584c8099a63025a3c3"
-# Entry points the package runs: the assistant backend, and the WeGame converter PoB starts (U07).
+# Entry points the package runs: the assistant backend, the WeGame converter PoB starts (U07) and the MCP
+# server pobg/run_pobg.py starts (POBG hosted by the assistant, sources/pobg-service.md).
 # Every project module they import is copied too (backend_scripts), so a new module can't be missed.
-BACKEND_ENTRIES = ("assistant_backend", "wegame_import")
+BACKEND_ENTRIES = ("assistant_backend", "wegame_import", "assistant_mcp")
 BACKEND_FILES = ("pob_server.lua",)  # loaded by path, not imported
 # PoB user state in the source copy; a fresh package starts without it.
 POB_USER_STATE = {"Settings.xml", "Builds", "imgui.ini", "SimpleGraphic.cfg", "z.dll.original",
@@ -105,13 +106,13 @@ from pathlib import Path
 here = Path(__file__).resolve().parent
 pob = here.parent
 lib = here / "lib"
-sys.path[:0] = [str(here), str(lib), str(lib / "win32"), str(lib / "win32" / "lib")]
+sys.path[:0] = [str(here), str(lib), str(lib / "win32"), str(lib / "win32" / "lib"), str(pob / "backend" / "scripts")]
 os.environ.setdefault("POBG_ZH", "cn")
 os.environ.setdefault("POE2_ASSISTANT_BACKEND", str(pob / "backend" / "scripts"))
 os.environ.setdefault("POE2_ASSISTANT_ENGINE", str(pob))
 os.environ.setdefault("POE2_ASSISTANT_POB_USER_DIR", str(pob))
 os.chdir(here)
-runpy.run_module("src.tools.mcp_server", run_name="__main__", alter_sys=True)
+runpy.run_module("assistant_mcp", run_name="__main__", alter_sys=True)
 '''
 # ASCII only: cmd reads a batch file in the console code page. The text (Chinese, JSON with escaped
 # paths) comes from mcp_config.py on the package's Python, which also saves it to MCP配置.txt.

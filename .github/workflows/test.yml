@@ -28,3 +28,37 @@ jobs:
         env:
           POB_ENGINE: /nonexistent
         run: python3 -B -m unittest discover -s ops -p 'test_*.py'
+
+  mcp:
+    # The MCP server the package hosts (scripts/assistant_mcp.py) on POBG at sources/pobg.json's commit:
+    # its tool list (fails when POBG adds a tool nobody sorted into TOOLS or REMOVED_TOOLS), the
+    # Chinese fixes, and pobg/run_pobg.py started over stdio as the package lays it out.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+      POB_ENGINE: /nonexistent
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: POBG at the pinned commit
+        run: |
+          python3 - <<'PY'
+          import json, os
+          pin = json.load(open("sources/pobg.json", encoding="utf-8"))
+          with open(os.environ["GITHUB_ENV"], "a", encoding="utf-8") as env:
+              env.write(f"POBG_REPO={pin['repository']}\nPOBG_COMMIT={pin['commit']}\n")
+          # pywin32 is Windows only; the rest is POBG's lock, installed as the package installs it.
+          open("/tmp/pobg-requirements.txt", "w").write(
+              "\n".join(r for r in pin["requirements"] if not r.startswith("pywin32")) + "\n")
+          PY
+          git clone --filter=blob:none --no-checkout "$POBG_REPO" "$RUNNER_TEMP/pobg"
+          git -C "$RUNNER_TEMP/pobg" checkout --quiet "$POBG_COMMIT"
+          python3 -m pip install --no-deps -r /tmp/pobg-requirements.txt
+          echo "POBG_HOME=$RUNNER_TEMP/pobg" >> "$GITHUB_ENV"
+      - name: MCP server tests
+        run: |
+          python3 -m unittest discover -s scripts -p 'test_assistant_mcp.py' -v
+          python3 -m unittest discover -s ops -p 'test_pobg_service.py' -v
