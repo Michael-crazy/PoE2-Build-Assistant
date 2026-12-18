@@ -50,9 +50,8 @@ class PackagedServer(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             pob = mini_package(Path(tmp), HOME)
             env = {k: v for k, v in os.environ.items() if not k.startswith(("POBG_", "POE2_ASSISTANT_"))}
-            result = pobg_smoke.check(pob, PYTHON, env=env)
+            result = pobg_smoke.check(pob, PYTHON, env=env, expect_version="9.9.9")
         self.assertEqual(result["problems"], [], json.dumps(result, ensure_ascii=False, indent=1))
-        self.assertIn('"9.9.9"', result["calls"]["version"])
         self.assertIn("pob_current_build", result["tools"])   # the launcher points the engine tools at the package
 
 
