@@ -1,6 +1,6 @@
 {
  "format": "poe2-gem-tooltips/1",
- "pob_commit": "868135ae474ee4014a32e3bd6a4a1d7a6e1ad4e9",
+ "pob_commit": "18719539359dcfdc7a8121d88dbc6c2ca60ad816",
  "terms_version": "poe2db-1.0",
  "languages": [
   "zh_hans"
@@ -26508,6 +26508,18 @@
    "lines": {
     "cannot inflict bleeding": {
      "zh_hans": "无法造成流血"
+    },
+    "deals unscalable physical damage equal to #% of the highest expected remaining damage of bleeding on target": {
+     "zh_hans": "造成不可增幅的物理伤害，等同于目标身上流血最高预期剩余伤害的 #%"
+    },
+    "detonation time is # seconds": {
+     "zh_hans": "引爆时间为 # 秒"
+    },
+    "explosion radius is # metres": {
+     "zh_hans": "爆炸范围为 # 米"
+    },
+    "fires # projectiles": {
+     "zh_hans": "发射 # 个投射物"
     }
    },
    "quality": {}
