@@ -46,7 +46,7 @@ python3 -B ops/poe2db_update.py --engine <PoB 检出> --pobg <POBG fork 检出> 
 - `<PoB 检出>` 要在 `sources/pob-branch.json` 的 `head`；`<POBG fork 检出>` 是 fork 的 `poe2-assistant`；
   `<赛季开始时间>` 用 ISO 格式，比如 `2026-12-12T00:00:00+08:00`。
 - `--refresh-before` 把这个时间之前抓的缓存页面标成过期，重新抓。中断了再跑同一条命令会接着抓。
-- 然后依次跑 terms、names、passive_pages、localization、gem_tooltips、pob、pobg、consistency 几步：先更新助手的
+- 然后依次跑 fetch、terms、names、passive_pages、localization、gem_tooltips、pob、pobg、consistency 几步：先更新助手的
   `data/terms`，再在 POBG 检出里重写 `data/zh_cn`（`data/zh_cn/manifest.json` 记下生成用的 PoB 提交、天赋树版本、
   术语版本和每张表的记录数）。
 - 抓页面每页至少等 4 秒，全量要几个小时（宝石约 2500 页，通货约 620 页，职业约 230 页）。
