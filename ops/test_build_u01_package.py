@@ -92,6 +92,10 @@ class PobgTests(unittest.TestCase):
             (lib / "__pycache__/helper.cpython-312.pyc").write_bytes(b"")
             (lib / "PyWin32.chm").write_bytes(b"")
             pkg.mkdir(parents=True)
+            # The launcher starts the assistant's MCP entry from backend/scripts; this one runs the fake POBG server.
+            (pkg / "backend/scripts").mkdir(parents=True)
+            (pkg / "backend/scripts/assistant_mcp.py").write_text(
+                "import runpy\nrunpy.run_module('src.tools.mcp_server', run_name='__main__')\n", encoding="utf-8")
             package.install_pobg(pkg, checkout, lib, commit)
             pobg = pkg / "pobg"
             self.assertEqual(sorted(p.name for p in pobg.iterdir()),
