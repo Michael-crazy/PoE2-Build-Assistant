@@ -16,6 +16,7 @@ Usage:
 """
 
 import argparse
+import ast
 import csv
 import html
 import json
@@ -145,9 +146,69 @@ LANGS = (("zh_hans", "cn"), ("zh_hant", "tw"))
 
 SOCKET_SECTIONS = ("socketable", "bonded")
 _SOCKET_BASE = re.compile(r"BaseItemTypes%2F([^&\"]+)")
+_HREF = re.compile(r'href="([^"]+)"')
+_ITEM_TYPE = re.compile(r'<div class="name">Type</div>\s*<div class="value">(Metadata/Items/[^<\s]+)</div>')
+_ITEM_ID = re.compile(r"Metadata/Items/[A-Za-z0-9_/]+")
+
+
+def known_socketables(folder):
+    """{English name: base item ID} of the runes and soul cores in earlier class tables in `folder`."""
+    known = {}
+    for path in sorted(Path(folder).glob("*.json")):
+        try:
+            table = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for ident, rune in (table.get("socketables") or {}).items() if isinstance(table, dict) else ():
+            known.setdefault(rune.get("name", {}).get("en"), ident)
+    known.pop(None, None)
+    return known
+
+
+def socket_resolver(read_page, known=None):
+    """Base item ID (Metadata/Items/SoulCores/...) of a rune or soul core entry.
+
+    Before 1.0 the entry's Name linked BaseItemTypes/<ID>; on 1.0 pages it links only the item page
+    (href="Lesser_Desert_Rune"). Then the ID comes from `known` (English name -> ID, from earlier
+    tables: IDs do not change) or from the item page's Type field (read_page(name) -> HTML or None)."""
+    known = dict(known or {})
+
+    def resolve(entry):
+        name = entry.get("Name", "")
+        m = _SOCKET_BASE.search(name)
+        if m:
+            return urllib.parse.unquote(m.group(1))
+        en = link_text(name)
+        if en in known:
+            return known[en]
+        href = _HREF.search(name)
+        page = read_page(html.unescape(href.group(1))) if href else None
+        if page:
+            found = _ITEM_TYPE.search(page)
+            ids = {found.group(1)} if found else set(_ITEM_ID.findall(page))
+            if len(ids) == 1:
+                known[en] = ids.pop()
+                return known[en]
+        return None
+    return resolve
 
 
 ESSENCE_SECTIONS = ("essence", "perfect_essence")
+
+
+_HOVER = re.compile(r'data-hover="([^"]+)"')
+
+
+def _hover_keys(entries):
+    """(item link, nth time it appears) for each entry, or None when an entry has no link."""
+    keys, seen = [], {}
+    for entry in entries:
+        m = _HOVER.search(entry.get("Name", ""))
+        if not m:
+            return None
+        n = seen[m.group(1)] = seen.get(m.group(1), 0) + 1
+        keys.append((m.group(1), n))
+    return keys
 
 
 def pick_one_lines(us_data):
@@ -161,23 +222,46 @@ def pick_one_lines(us_data):
     return {text for text, idents in ids.items() if len(idents) > 1}
 
 
-def pair_mods(us_data, cn_data, tw_data=None, socketables=None, mods=None, resolve_id=None):
+def pair_mods(us_data, cn_data, tw_data=None, socketables=None, mods=None, resolve_id=None, socket_id=None):
     """Pair cn/tw mod lists with us by section and index. Returns (mods by id, mismatches).
 
     Rune and soul core lines (socketable/bonded) carry no mod ID; when a socketables dict
     is given they are collected there, keyed by the socketable's base item ID. Pass mods
     to merge several pages (attribute sub-pages) into one class table. Entries whose hover
-    is a hashed link carry no ID; resolve_id(entry, en_lines) may supply it."""
+    is a hashed link carry no ID; resolve_id(entry, en_lines) may supply it. socket_id(entry) gives a
+    rune's base item ID where its Name no longer links it (socket_resolver)."""
     mods = {} if mods is None else mods
     mismatches = []
     pick_one = pick_one_lines(us_data)
     pages = [(lang, side, dict(mod_sections(data)))
              for (lang, side), data in zip(LANGS, (cn_data, tw_data)) if data is not None]
     for section, us_list in mod_sections(us_data):
+        # Rune lists can differ between languages on one page (1.0's Targes lists 16 runes
+        # in English and 95 in Chinese), so socketables pair by their item link, which is
+        # the same hash in every language; other sections pair by index.
+        by_hover = section in SOCKET_SECTIONS and all(
+            _hover_keys(us_list) is not None and _hover_keys(sections.get(section, [])) is not None
+            for _, _, sections in pages)
         for _, side, sections in pages:
-            if len(sections.get(section, [])) != len(us_list):
+            if by_hover:
+                local_list = sections.get(section, [])
+                local_keys = _hover_keys(local_list)
+                us_set = set(_hover_keys(us_list))
+                missing = sum(k not in set(local_keys) and not (
+                    len(local_list) == len(us_list) and local_keys[i] not in us_set)
+                    for i, k in enumerate(_hover_keys(us_list)))
+                if missing:
+                    mismatches.append({"section": section, "problem": "missing on side", "side": side,
+                                       "us": len(us_list), side: len(sections.get(section, [])),
+                                       "missing": missing})
+            elif len(sections.get(section, [])) != len(us_list):
                 mismatches.append({"section": section, "problem": "list length", "side": side,
                                    "us": len(us_list), side: len(sections.get(section, []))})
+        local_lookup = {side: (dict(zip(_hover_keys(sections.get(section, [])), sections.get(section, [])))
+                               if by_hover else None)
+                        for _, side, sections in pages}
+        us_keys = _hover_keys(us_list) if by_hover else None
+        us_key_set = set(us_keys or ())
         for index, us in enumerate(us_list):
             ident = mod_id(us)
             en_lines, en_ranges = parse_mod_text(us["str"])
@@ -191,12 +275,21 @@ def pair_mods(us_data, cn_data, tw_data=None, socketables=None, mods=None, resol
             socket = None
             if ident is None and section in SOCKET_SECTIONS and socketables is not None:
                 m = _SOCKET_BASE.search(us.get("Name", ""))
-                socket = urllib.parse.unquote(m.group(1)) if m else None
-            problems = [] if ident is not None or socket else ["no mod id on us entry"]
+                socket = urllib.parse.unquote(m.group(1)) if m else (socket_id(us) if socket_id else None)
+            problems = ([] if ident is not None or socket else
+                        ["no base item id on socketable"] if section in SOCKET_SECTIONS else ["no mod id on us entry"])
             names = {}
             for lang, side, sections in pages:
                 local_list = sections.get(section, [])
-                local = local_list[index] if index < len(local_list) else None
+                if by_hover:
+                    local = local_lookup[side].get(us_keys[index])
+                    # One rune's link can differ by language (1.0 Gloves: Legacy of Candlemaker); with
+                    # lists of equal length, the entry at the same place is it if no English entry links it.
+                    if (local is None and len(local_list) == len(us_list)
+                            and _hover_keys([local_list[index]])[0] not in us_key_set):
+                        local = local_list[index]
+                else:
+                    local = local_list[index] if index < len(local_list) else None
                 if local is None:
                     problems.append(f"missing on {side} page")
                     continue
@@ -440,28 +533,76 @@ def load_pob_mods(pob_root):
     for path in sorted((Path(pob_root) / "src" / "Data").glob("Mod*.lua")):
         for m in _POB_MOD.finditer(path.read_text(encoding="utf-8")):
             lines = [s.replace('\\"', '"') for s in _LUA_STR.findall(m.group(4))]
-            level = re.search(r"\blevel = (\d+)", m.string[m.end():m.string.find("\n", m.end())])
+            rest = m.string[m.end():m.string.find("\n", m.end())]
+            level = re.search(r"\blevel = (\d+)", rest)
+            group = re.search(r'\bgroup = "([^"]*)"', rest)
+            weights = re.search(r"weightKey = \{ (.*?)\}", rest)
             mods.setdefault(m.group(1), {"file": path.name, "type": m.group(2), "affix": m.group(3),
-                                         "level": int(level.group(1)) if level else None, "lines": lines})
+                                         "level": int(level.group(1)) if level else None, "lines": lines,
+                                         "group": group.group(1) if group else None,
+                                         "weight_keys": _LUA_STR.findall(weights.group(1)) if weights else []})
     return mods
 
 
 def pob_id_resolver(pob_mods):
-    """Mod ID from PoB by affix name, level and template, when exactly one PoB mod fits."""
-    index = {}
+    """Mod ID from PoB for a page entry whose hover link no longer names it (PoE2DB 1.0 hashes it).
+
+    - Corrupted and corruption-upgrade entries name the mod by its ID: used when PoB has that ID with the
+      same template.
+    - Otherwise by affix name, level and template. When several PoB mods fit (a global and a local mod
+      share an affix, e.g. IncreasedEvasionRating1 and LocalIncreasedEvasionRating1), the entry's spawn
+      tags (spawn_no, PoB's weightKey) and then its mod families (PoB's group) decide; no ID unless
+      exactly one is left. Where the wording differs from PoB's, affix, level, spawn tags, family and
+      line count together must name exactly one mod."""
+    index, loose = {}, {}
     for ident, mod in pob_mods.items():
         key = (mod["affix"], mod["level"], tuple(number_key(x) for x in mod["lines"]))
         index.setdefault(key, []).append(ident)
+        loose.setdefault((mod["affix"], mod["level"]), []).append(ident)
 
     def resolve(entry, en_lines):
-        found = index.get((entry.get("Name"), int(entry["Level"]), tuple(number_key(x) for x in en_lines)), [])
+        template = tuple(number_key(x) for x in en_lines)
+        named = pob_mods.get(entry.get("Name") or "")
+        if named is not None and tuple(number_key(x) for x in named["lines"]) == template:
+            return entry["Name"]
+        found = index.get((entry.get("Name"), int(entry["Level"]), template), [])
+        spawn = _tags(entry.get("spawn_no"))
+        if len(found) > 1 and spawn:
+            found = [i for i in found if _tags(pob_mods[i].get("weight_keys")) == spawn] or found
+        families = _page_list(entry.get("ModFamilyList"))
+        if len(found) > 1 and families:
+            found = [i for i in found if pob_mods[i].get("group") in families] or found
+        if not found and spawn and families and entry.get("Name"):
+            # Wording differs from PoB's ("... of Skills"): same affix, level, spawn tags,
+            # family and line count still name one mod.
+            found = [i for i in loose.get((entry["Name"], int(entry["Level"])), [])
+                     if _tags(pob_mods[i].get("weight_keys")) == spawn and pob_mods[i].get("group") in families
+                     and len(pob_mods[i]["lines"]) == len(template)]
         return found[0] if len(found) == 1 else None
     return resolve
 
 
+def _page_list(value):
+    """A page field holding a list; PoE2DB writes some as Python list text ("['a', 'b']")."""
+    if isinstance(value, str):
+        try:
+            value = ast.literal_eval(value)
+        except (ValueError, SyntaxError):
+            return []
+    return [str(v) for v in value] if isinstance(value, (list, tuple)) else []
+
+
+# The page's spawn tags end in "default" where PoB's jewel weight keys end in "jewel".
+_GENERIC_TAGS = {"default", "jewel"}
+
+
+def _tags(value):
+    return set(_page_list(value)) - _GENERIC_TAGS
+
+
 def number_key(text):
     """Template comparison key: every number or range becomes '#', signs and spacing dropped."""
-    text = re.sub(r"\{\d+\}", "#", text)
+    text = re.sub(r"\{\d+(?::[^}]*)?\}", "#", text)  # {0} and format placeholders such as {0:+%}
     text = re.sub(r"\(-?\d+(?:\.\d+)?[-—]-?\d+(?:\.\d+)?\)|-?\d+(?:\.\d+)?", "#", text)
     text = re.sub(r"[+-]#", "#", text)
     return re.sub(r"\s+", " ", text).strip().lower()
@@ -690,7 +831,7 @@ def _items(cache, item_class, pages):
     return items
 
 
-def build_class(cache, item_class, manifest, resolve_id=None):
+def build_class(cache, item_class, manifest, resolve_id=None, socket_id=None):
     """Returns (table, mismatches, us ModsView data list). Missing tw pages are skipped.
 
     Mods of SUBPAGES are merged into their parent class table."""
@@ -716,7 +857,8 @@ def build_class(cache, item_class, manifest, resolve_id=None):
         data = _modsviews(pages if page == item_class else _read_pages(cache, page))
         if "us" not in data:
             continue
-        _, page_mm = pair_mods(data["us"], data.get("cn"), data.get("tw"), socketables, mods, resolve_id)
+        _, page_mm = pair_mods(data["us"], data.get("cn"), data.get("tw"), socketables, mods, resolve_id,
+                               socket_id or socket_resolver(lambda name: _fetcher(cache).page("us", name)))
         mismatches += [dict(m, page=page) for m in page_mm]
         us_data.append(data["us"])
     items = _items(cache, item_class, pages)
@@ -778,8 +920,10 @@ def main(argv=None):
     if args.evidence:
         args.evidence.mkdir(parents=True, exist_ok=True)
     tables, summaries = {}, {}
+    # Runes and soul cores keep their IDs across seasons: the tables being replaced name them.
+    socket_id = socket_resolver(lambda name: _fetcher(args.cache).page("us", name), known_socketables(args.out))
     for item_class in args.classes:
-        table, mismatches, us_data = build_class(args.cache, item_class, manifest, resolve_id)
+        table, mismatches, us_data = build_class(args.cache, item_class, manifest, resolve_id, socket_id)
         slug = item_class.lower().replace(" ", "_")
         summary = {"mismatches": len(mismatches)}
         if "currencies" in table:

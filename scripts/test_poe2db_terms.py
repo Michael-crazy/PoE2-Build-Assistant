@@ -180,6 +180,92 @@ class SocketableTests(unittest.TestCase):
         self.assertEqual(rune["lines"][0]["zh_hans"], ["附加 # - # 火焰伤害"])
 
 
+class Release10Tests(unittest.TestCase):
+    """PoE2DB 1.0 pages hash the hover links that used to name mod and rune IDs."""
+
+    POB = {
+        "IncreasedEvasionRating1": {"affix": "Agile", "level": 1, "lines": ["+(10-15) to Evasion Rating"],
+                                    "group": "EvasionRating", "weight_keys": ["ring", "default"]},
+        "LocalIncreasedEvasionRating1": {"affix": "Agile", "level": 1, "lines": ["+(8-12) to Evasion Rating"],
+                                         "group": "LocalEvasionRating", "weight_keys": ["dex_armour", "default"]},
+        "JewelAccuracy": {"affix": "Accurate", "level": 1, "lines": ["(5-10)% increased Accuracy Rating"],
+                          "group": "IncreasedAccuracyPercent", "weight_keys": ["dexjewel", "jewel"]},
+        "JewelRadiusAccuracy": {"affix": "Accurate", "level": 1, "lines": ["(1-2)% increased Accuracy Rating"],
+                                "group": "IncreasedAccuracyPercent", "weight_keys": ["dex_radius_jewel", "jewel"]},
+        "CorruptionChaosResistance1": {"affix": "", "level": 1, "lines": ["+(13-19)% to Chaos Resistance"],
+                                       "group": "ChaosResistance", "weight_keys": ["default"]},
+        "AbyssSpiritEfficiency": {"affix": "of Amanamu", "level": 65,
+                                  "lines": ["(6-12)% increased Spirit Reservation Efficiency"],
+                                  "group": "SpiritReservationEfficiency",
+                                  "weight_keys": ["body_armour", "default", "amanamu_mod"]},
+        "PercentFormat": {"affix": "Tempered", "level": 10, "lines": ["You take {0:+%}% of damage from Blocked Hits"],
+                          "group": "BlockedDamage", "weight_keys": ["default"]},
+    }
+
+    def resolve(self, name, level, lines, spawn="['default']", families="['X']"):
+        entry = {"Name": name, "Level": str(level), "spawn_no": spawn, "ModFamilyList": families}
+        return terms.pob_id_resolver(self.POB)(entry, lines)
+
+    def test_spawn_tags_split_a_global_and_a_local_mod(self):
+        self.assertEqual(self.resolve("Agile", 1, ["+# to Evasion Rating"], "['dex_armour', 'default']"),
+                         "LocalIncreasedEvasionRating1")
+        self.assertEqual(self.resolve("Agile", 1, ["+# to Evasion Rating"], "['ring', 'default']"),
+                         "IncreasedEvasionRating1")
+
+    def test_jewel_default_tag_matches_pob_jewel_key(self):
+        self.assertEqual(self.resolve("Accurate", 1, ["#% increased Accuracy Rating"], "['dexjewel', 'default']"),
+                         "JewelAccuracy")
+
+    def test_still_ambiguous_gives_no_id(self):
+        self.assertIsNone(self.resolve("Agile", 1, ["+# to Evasion Rating"], "['amulet', 'default']", "['Y']"))
+
+    def test_corrupted_entry_names_its_id(self):
+        self.assertEqual(self.resolve("CorruptionChaosResistance1", 1, ["+#% to Chaos Resistance"]),
+                         "CorruptionChaosResistance1")
+        self.assertIsNone(self.resolve("CorruptionChaosResistance1", 1, ["+#% to Fire Resistance"]))
+
+    def test_other_wording_needs_affix_level_tags_family_and_line_count(self):
+        lines = ["#% increased Spirit Reservation Efficiency of Skills"]
+        spawn = "['body_armour', 'default', 'amanamu_mod']"
+        self.assertEqual(self.resolve("of Amanamu", 65, lines, spawn, "['SpiritReservationEfficiency']"),
+                         "AbyssSpiritEfficiency")
+        self.assertIsNone(self.resolve("of Amanamu", 65, lines, spawn, "['Other']"))
+        self.assertIsNone(self.resolve("of Amanamu", 65, lines + ["+# to Spirit"], spawn,
+                                       "['SpiritReservationEfficiency']"))
+
+    def test_format_placeholder_matches(self):
+        self.assertEqual(self.resolve("Tempered", 10, ["You take #% of damage from Blocked Hits"]), "PercentFormat")
+
+    def test_rune_id_from_known_names_then_item_page(self):
+        pages = {"Lesser_Desert_Rune": '<div class="name">Type</div>\n<div class="value">'
+                                       'Metadata/Items/SoulCores/RuneFireLesser</div>'}
+        read = []
+        resolve = terms.socket_resolver(lambda name: read.append(name) or pages.get(name),
+                                        {"Known Rune": "Metadata/Items/SoulCores/Known"})
+        link = '<a class="whiteitem SoulCore" data-hover="?s=hash" href="{}">{}</a>'
+        self.assertEqual(resolve({"Name": link.format("Known_Rune", "Known Rune")}), "Metadata/Items/SoulCores/Known")
+        self.assertEqual(read, [])
+        self.assertEqual(resolve({"Name": link.format("Lesser_Desert_Rune", "Lesser Desert Rune")}),
+                         "Metadata/Items/SoulCores/RuneFireLesser")
+        self.assertIsNone(resolve({"Name": link.format("Missing", "Missing")}))
+        old = ('<a data-hover="?s=Data%5CBaseItemTypes%2FMetadata%2FItems%2FSoulCores%2FOld" href="Old">Old</a>')
+        self.assertEqual(resolve({"Name": old}), "Metadata/Items/SoulCores/Old")
+
+    def test_runes_pair_by_link_when_languages_list_different_runes(self):
+        def rune(hover, name, text):
+            return {"type": "socketable", "Level": "1", "ModGenerationTypeID": "0", "ModFamilyList": "['R']",
+                    "Name": f'<a class="whiteitem SoulCore" data-hover="?s={hover}" href="{hover}">{name}</a>',
+                    "str": text}
+        us = {"socketable": [rune("b", "Rune B", "+<span class='mod-value'>5</span> to Spirit")]}
+        cn = {"socketable": [rune("a", "符文 A", "火焰抗性 +<span class='mod-value'>10</span>%"),
+                             rune("b", "符文 B", "+<span class='mod-value'>5</span> 精魂")]}
+        socketables = {}
+        _, mismatches = terms.pair_mods(us, cn, socketables=socketables, socket_id=lambda e: "Metadata/B")
+        self.assertEqual(mismatches, [])
+        self.assertEqual(socketables["Metadata/B"]["name"]["zh_hans"], "符文 B")
+        self.assertEqual(socketables["Metadata/B"]["lines"][0]["zh_hans"], ["+# 精魂"])
+
+
 class BuildTests(unittest.TestCase):
     def test_main_writes_table_and_reports(self):
         with tempfile.TemporaryDirectory() as tmp:

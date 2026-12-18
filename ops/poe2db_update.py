@@ -142,8 +142,11 @@ def main(argv=None):
         run(*fetch, "gems", *gem_index, env=env)
         done.append("fetch")
     if "terms" in steps:
+        # A new rune's base item ID is on its own item page (1.0 pages no longer link it); fetched
+        # unless --offline.
+        fetch_pages = [] if args.offline else ["--fetch"]
         run(ROOT / "scripts/poe2db_terms.py", "--cache", cache, "--pob", args.engine, "--out", terms,
-            "--evidence", evidence / "terms", *CLASSES, env=env)
+            "--evidence", evidence / "terms", *fetch_pages, *CLASSES, env=env)
         done.append("terms")
     if "names" in steps:
         run(ROOT / "ops/poe2db_item_classes.py", "--cache", cache, "--out", names / "item_classes.json", env=env)
