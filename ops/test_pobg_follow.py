@@ -46,16 +46,55 @@ class Pure(unittest.TestCase):
         out = "....F\nFAILED tests/test_a.py::test_x - AssertionError\nERROR tests/test_b.py - ImportError\n1 failed"
         self.assertEqual(follow.failures(out), ["tests/test_a.py::test_x", "tests/test_b.py"])
 
-    def test_compare_data_ignores_the_manifest(self):
+    def test_data_is_regenerated_and_committed_when_tables_change(self):
         with tempfile.TemporaryDirectory() as tmp:
-            a, b = Path(tmp, "a"), Path(tmp, "b")
-            for root, gems in ((a, "1"), (b, "2")):
-                (root / "tree").mkdir(parents=True)
-                (root / "manifest.json").write_text(gems, encoding="utf-8")
-                (root / "tree/tree.json").write_text("same", encoding="utf-8")
-                (root / "gems.json").write_text(gems, encoding="utf-8")
-            (b / "new.json").write_text("{}", encoding="utf-8")
-            self.assertEqual(follow.compare_data(a, b), ["gems.json", "new.json"])
+            merged = Path(tmp, "pobg")
+            (merged / "data/zh_cn/items").mkdir(parents=True)
+            (merged / "data/zh_cn/manifest.json").write_text('{"built_at": "1"}', encoding="utf-8")
+            (merged / "data/zh_cn/items/uniques.jsonl").write_text('{"a": 1}\n', encoding="utf-8")
+            sh(tmp, "init", "-q", str(merged))
+            for key, value in (("user.name", "t"), ("user.email", "t@t")):
+                sh(merged, "config", key, value)
+            sh(merged, "add", "-A")
+            sh(merged, "commit", "-q", "-m", "data")
+            # The generator stand-in rewrites the manifest's date and, when asked, one table.
+            generator = Path(tmp, "gen.py")
+            generator.write_text(
+                "import sys, pathlib\n"
+                "data = pathlib.Path(sys.argv[1], 'data/zh_cn')\n"
+                "(data / 'manifest.json').write_text('{\"built_at\": \"2\"}')\n"
+                "if sys.argv[2] == 'new':\n"
+                "    (data / 'items/uniques.jsonl').write_text('{\"a\": 2}\\n')\n"
+                "    (data / 'items/bases.jsonl').write_text('{\"b\": 1}\\n')\n", encoding="utf-8")
+            calls = []
+            original = follow.DATA_COMMAND, follow.release_check.check
+            try:
+                follow.DATA_COMMAND = (str(generator), "{pobg}", "{engine}")
+                follow.release_check.check = lambda root, pobg, engine, commit: (calls.append(commit) or [], {})
+                head = sh(merged, "rev-parse", "HEAD")
+                ok, detail, changed = follow.regenerate_data(merged, "same", None, "a" * 40, Path(tmp, "data.log"))
+                self.assertEqual((ok, changed), (True, []))
+                self.assertEqual(sh(merged, "rev-parse", "HEAD"), head)
+                self.assertEqual(sh(merged, "status", "--porcelain"), "")
+                ok, detail, changed = follow.regenerate_data(merged, "new", None, "a" * 40, Path(tmp, "data.log"))
+                self.assertEqual((ok, changed), (True, ["items/bases.jsonl", "items/uniques.jsonl"]))
+                self.assertIn("2 个表变了", detail)
+                self.assertNotEqual(sh(merged, "rev-parse", "HEAD"), head)
+                self.assertIn("regenerate after merging POBG upstream aaaaaaa", sh(merged, "log", "-1", "--format=%s"))
+                self.assertEqual(calls, [head, sh(merged, "rev-parse", "HEAD")])
+                follow.release_check.check = lambda root, pobg, engine, commit: (["天赋树不对"], {})
+                ok, detail, _ = follow.regenerate_data(merged, "new", None, "a" * 40, Path(tmp, "data.log"))
+                self.assertFalse(ok)
+                self.assertIn("天赋树不对", detail)
+            finally:
+                follow.DATA_COMMAND, follow.release_check.check = original
+
+    def test_data_check_needs_a_pob_checkout(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            results = follow.checks(Path(tmp), Path(tmp), Path(tmp), {"requirements": []}, "python3",
+                                    skip={"pytest", "tools", "package", "requirements"})
+            self.assertEqual([(r["name"], r["ok"]) for r in results], [("data", False)])
+            self.assertIn("--engine", results[0]["detail"])
 
     def test_status_says_when_upstream_moved(self):
         pin = {"upstream": "u", "upstream_branch": "main", "upstream_base": "a" * 40, "commit": "f" * 40}

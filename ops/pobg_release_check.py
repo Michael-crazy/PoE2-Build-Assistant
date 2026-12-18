@@ -1,139 +1,153 @@
-"""Before a release: is the MCP data (data/pobg/) generated from this release's PoB and assistant data?
+"""Before a release: is the MCP data (the POBG fork's data/zh_cn/) generated from this release's PoB and terms?
 
-    python -B ops/pobg_release_check.py                  # fails (exit 1) on any problem
-    python -B ops/pobg_release_check.py --report         # prints the same, always exit 0
-    python -B ops/pobg_release_check.py --if-new-version # fails only when release/changelog.txt's newest
-                                                         # version has no tag yet (a PR that releases)
+    python -B ops/pobg_release_check.py                       # fails (exit 1) on any problem
+    python -B ops/pobg_release_check.py --pobg DIR --engine DIR
+    python -B ops/pobg_release_check.py --report              # prints the same, always exit 0
+    python -B ops/pobg_release_check.py --if-new-version      # fails only when release/changelog.txt's newest
+                                                              # version has no tag yet (a PR that releases)
 
-data/pobg/manifest.json is written by the `pobg` step of ops/poe2db_update.py. A release is stopped when
+The MCP data lives in the POBG fork, at sources/pobg.json's commit: data/zh_cn/manifest.json and the .jsonl
+tables beside it, written by ops/pobg_data.py (the `pobg` step of ops/poe2db_update.py). --pobg is a checkout
+of that commit (default $POBG_HOME; without either the check clones the pin into a temporary directory).
+--engine is a PoB checkout (default: none; then the tree version is checked against the assistant's terms
+only). A release is stopped when
 
-  - the manifest is missing or unreadable, or its schema is not one this check knows;
+  - the checkout is not at sources/pobg.json's commit, or has no readable manifest of a known format;
   - pob_commit is not sources/pob-branch.json's head (PoB was followed, the MCP data was not regenerated);
-  - pobg_commit is not sources/pobg.json's commit (POBG's collectors, and so the table formats, changed);
-  - an input (assistant data the generator read) changed since: its sha1 is no longer the recorded one;
-  - a generated file is missing, extra, or its sha1 is not the recorded one (edited by hand, half copied);
-  - a coverage category is below its minimum (COVERAGE_MIN, found / expected; see the manifest's
-    `coverage`, written by the coverage test of the generator).
+  - terms_version or pob_tree_version is not data/terms/pob-localization/passives.json's (the assistant's
+    terms changed since, or the data was built from other terms);
+  - tree_version is not the terms' pob_tree_version, or not PoB's latestTreeVersion (with --engine);
+  - a required set is missing from `sets`;
+  - a required table is missing or empty, a counted table's records do not match `counts`, or a table under
+    data/zh_cn is not counted (edited by hand, half copied, or left from an older run).
 
-sha1 is of the file's bytes; a Windows checkout that turned LF into CRLF still matches (the check tries the
-bytes with CRLF back to LF). The release workflow runs it in its plan job when it is about to publish,
-ops/release_build.py runs it before building, and the test workflow runs it with --if-new-version.
+The release workflow runs it in its plan job when it is about to publish, ops/release_build.py runs it with
+the checkouts it builds from, and the test workflow runs it with --if-new-version.
 """
 
 import argparse
-import hashlib
 import json
+import os
 from pathlib import Path
-import re
 import subprocess
 import sys
+import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = Path("data/pobg")
+DATA = Path("data/zh_cn")
 MANIFEST = DATA / "manifest.json"
-SCHEMAS = (1,)
-# found / expected per coverage category; a category the manifest has and this table does not uses DEFAULT.
-DEFAULT_COVERAGE = 0.99
-COVERAGE_MIN = {
-    "classes": 1.0,          # every base class and ascendancy, 深渊巫妖 included
-    "ascendancies": 1.0,
-}
-REQUIRED_COVERAGE = ("gems", "uniques", "bases", "notables", "keystones", "currency", "classes", "ascendancies")
-SHA1 = re.compile(r"[0-9a-f]{40}")
-
-
-def sha1_matches(path, expected):
-    """True when the file's sha1 is `expected`, as written or with CRLF turned back into LF."""
-    data = path.read_bytes()
-    if hashlib.sha1(data).hexdigest() == expected:
-        return True
-    return b"\r\n" in data and hashlib.sha1(data.replace(b"\r\n", b"\n")).hexdigest() == expected
+FORMATS = (1,)
+TERMS = Path("data/terms/pob-localization/passives.json")
+REQUIRED_SETS = ("passive_tree", "items", "currency", "kg", "catalog",
+                 "skill_gems", "spirit_gems", "support_skill_gems")
 
 
 def load_json(path):
-    return json.loads(path.read_text(encoding="utf-8"))
+    return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-def coverage_min(category):
-    return COVERAGE_MIN.get(category, DEFAULT_COVERAGE)
+def records(path):
+    """Records in a .jsonl table: its non-blank lines (CRLF from a Windows checkout counts the same)."""
+    with open(path, encoding="utf-8") as handle:
+        return sum(1 for line in handle if line.strip())
 
 
-def check(root=ROOT):
-    """(problems, summary): problems is a list of Chinese sentences, empty when the release may go."""
-    root = Path(root)
+def short(value):
+    return str(value)[:10] if value else "?"
+
+
+def git_head(checkout):
+    try:
+        return subprocess.run(["git", "-C", str(checkout), "rev-parse", "HEAD"], check=True,
+                              capture_output=True, text=True).stdout.strip()
+    except (subprocess.CalledProcessError, OSError):
+        return None
+
+
+def fetch_pin(repository, commit, dest):
+    """A checkout of the pinned POBG commit in `dest` (blobs fetched as the checkout needs them)."""
+    subprocess.run(["git", "clone", "--quiet", "--filter=blob:none", "--no-checkout", repository, str(dest)],
+                   check=True)
+    subprocess.run(["git", "-C", str(dest), "checkout", "--quiet", commit], check=True)
+    return Path(dest)
+
+
+def latest_tree(engine):
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import pob_localization  # noqa: E402
+    return pob_localization.pob_tree_version(engine)
+
+
+def check(root=ROOT, pobg=None, engine=None, commit=None):
+    """(problems, summary) for the POBG checkout `pobg`: problems is a list of Chinese sentences, empty when
+    the release may go. `commit`: the POBG commit the checkout must be at (default sources/pobg.json's;
+    ops/pobg_follow.py passes its merge, which is not pinned yet)."""
+    root, pobg = Path(root), Path(pobg)
     problems, summary = [], {}
-    path = root / MANIFEST
+    pin = commit or load_json(root / "sources/pobg.json")["commit"]
+    head = git_head(pobg)
+    if head is not None and head != pin:
+        problems.append(f"核对的 POBG 检出在 {short(head)}，不是要发的 {short(pin)}（sources/pobg.json）")
+    path = pobg / MANIFEST
     if not path.is_file():
-        return [f"没有 {MANIFEST.as_posix()}：先运行 ops/poe2db_update.py 的 pobg 步骤生成 MCP 数据"], summary
+        return problems + [f"POBG {short(pin)} 里没有 {MANIFEST.as_posix()}：先用 ops/pobg_data.py 生成 MCP 数据，"
+                           "提交到 fork，再改 sources/pobg.json 的 commit"], summary
     try:
         manifest = load_json(path)
     except (OSError, ValueError) as error:
-        return [f"{MANIFEST.as_posix()} 读不了：{error}"], summary
-    if not isinstance(manifest, dict) or manifest.get("schema") not in SCHEMAS:
-        return [f"{MANIFEST.as_posix()} 的 schema {manifest.get('schema') if isinstance(manifest, dict) else '?'} "
-                f"不认识（认识 {list(SCHEMAS)}）"], summary
-    summary.update({key: manifest.get(key) for key in ("generated_at", "pob_commit", "pobg_commit", "command")})
+        return problems + [f"{MANIFEST.as_posix()} 读不了：{error}"], summary
+    if not isinstance(manifest, dict) or manifest.get("format") not in FORMATS:
+        found = manifest.get("format") if isinstance(manifest, dict) else "?"
+        return problems + [f"{MANIFEST.as_posix()} 的 format {found} 不认识（认识 {list(FORMATS)}）"], summary
+    summary.update({key: manifest.get(key) for key in
+                    ("built_at", "pob_commit", "tree_version", "terms_version", "pob_tree_version")})
 
     pob = load_json(root / "sources/pob-branch.json")["head"]
     if manifest.get("pob_commit") != pob:
-        problems.append(f"MCP 数据用 PoB {str(manifest.get('pob_commit'))[:10]} 生成，发版用的 PoB 是 {pob[:10]}"
-                        "（sources/pob-branch.json）：重新生成 data/pobg")
-    pobg = load_json(root / "sources/pobg.json")["commit"]
-    if manifest.get("pobg_commit") != pobg:
-        problems.append(f"MCP 数据用 POBG {str(manifest.get('pobg_commit'))[:10]} 生成，发版用的 POBG 是 {pobg[:10]}"
-                        "（sources/pobg.json）：重新生成 data/pobg")
+        problems.append(f"MCP 数据用 PoB {short(manifest.get('pob_commit'))} 生成，发版用的 PoB 是 {short(pob)}"
+                        "（sources/pob-branch.json）：重新生成 data/zh_cn")
+    terms = load_json(root / TERMS)
+    for key in ("terms_version", "pob_tree_version"):
+        if manifest.get(key) != terms.get(key):
+            problems.append(f"MCP 数据的 {key} 是 {manifest.get(key)}，助手术语（{TERMS.as_posix()}）是 "
+                            f"{terms.get(key)}：重新生成 data/zh_cn")
+    tree = manifest.get("tree_version")
+    if tree != terms.get("pob_tree_version"):
+        problems.append(f"MCP 数据的天赋树是 {tree}，助手术语的天赋树是 {terms.get('pob_tree_version')}")
+    if engine is not None:
+        latest = latest_tree(engine)
+        summary["latest_tree"] = latest
+        if tree != latest:
+            problems.append(f"MCP 数据的天赋树是 {tree}，PoB 最新天赋树是 {latest}（GameVersions.lua）")
 
-    inputs = manifest.get("inputs")
-    if not isinstance(inputs, dict) or not inputs:
-        problems.append("manifest 没有 inputs（生成时读的助手数据）")
-        inputs = {}
-    changed = []
-    for name, sha in sorted(inputs.items()):
-        source = root / name
-        if not SHA1.fullmatch(str(sha)) or not source.is_file() or not sha1_matches(source, sha):
-            changed.append(name)
-    if changed:
-        problems.append(f"助手数据在生成 MCP 数据之后改过（{len(changed)} 个）：" + "、".join(changed[:8])
-                        + ("…" if len(changed) > 8 else "") + "：重新生成 data/pobg")
-    summary["inputs"] = len(inputs)
+    sets = manifest.get("sets")
+    sets = set(sets) if isinstance(sets, (list, dict)) else set()
+    missing_sets = [name for name in REQUIRED_SETS if name not in sets]
+    if missing_sets:
+        problems.append("manifest 的 sets 缺少 " + "、".join(missing_sets))
 
-    files = manifest.get("files")
-    if not isinstance(files, dict) or not files:
-        problems.append("manifest 没有 files（生成的文件清单）")
-        files = {}
-    data = root / DATA
-    present = {p.relative_to(data).as_posix() for p in data.rglob("*") if p.is_file()} - {MANIFEST.name}
-    missing = sorted(set(files) - present)
-    extra = sorted(present - set(files))
-    wrong = sorted(name for name in set(files) & present
-                   if not SHA1.fullmatch(str((files[name] or {}).get("sha1", "")))
-                   or not sha1_matches(data / name, files[name]["sha1"]))
-    for label, names in (("缺少", missing), ("多出", extra), ("内容和清单不符", wrong)):
+    counts = manifest.get("counts")
+    if not isinstance(counts, dict) or not counts:
+        problems.append("manifest 没有 counts（各表的记录数）")
+        counts = {}
+    data = pobg / DATA
+    present = {p.relative_to(data).as_posix() for p in data.rglob("*.jsonl") if p.is_file()}
+    missing = sorted(name for name in counts if name not in present)
+    extra = sorted(present - set(counts))
+    wrong, empty = [], []
+    for name in sorted(set(counts) & present):
+        found = records(data / name)
+        if found != counts[name]:
+            wrong.append(f"{name}（清单 {counts[name]}，实际 {found}）")
+        elif not found:
+            empty.append(name)
+    for label, names in (("缺少", missing), ("多出（没记在 counts）", extra), ("记录数和清单不符", wrong),
+                         ("是空的", empty)):
         if names:
-            problems.append(f"data/pobg 里{label}的文件 {len(names)} 个：" + "、".join(names[:8])
+            problems.append(f"data/zh_cn 里{label}的表 {len(names)} 个：" + "、".join(names[:8])
                             + ("…" if len(names) > 8 else ""))
-    summary["files"] = len(files)
-
-    coverage = manifest.get("coverage")
-    if not isinstance(coverage, dict):
-        problems.append("manifest 没有 coverage（覆盖率）")
-        coverage = {}
-    summary["coverage"] = {}
-    for category in REQUIRED_COVERAGE:
-        if category not in coverage:
-            problems.append(f"覆盖率缺少 {category}")
-    for category, numbers in sorted(coverage.items()):
-        try:
-            expected, found = int(numbers["expected"]), int(numbers["found"])
-        except (KeyError, TypeError, ValueError):
-            problems.append(f"覆盖率 {category} 的格式不对：{numbers}")
-            continue
-        ratio = found / expected if expected else 0.0
-        summary["coverage"][category] = f"{found}/{expected} ({ratio:.1%})"
-        if expected <= 0:
-            problems.append(f"覆盖率 {category} 的总数是 {expected}")
-        elif ratio < coverage_min(category):
-            problems.append(f"覆盖率 {category} {found}/{expected}（{ratio:.1%}）低于 {coverage_min(category):.0%}")
+    summary["tables"] = len(counts)
+    summary["records"] = sum(n for n in counts.values() if isinstance(n, int))
     return problems, summary
 
 
@@ -150,15 +164,30 @@ def release_pending(root=ROOT):
     return f"v{version}" not in tags
 
 
+def run(root, pobg, engine):
+    if pobg is not None:
+        return check(root, pobg, engine)
+    pin = load_json(Path(root) / "sources/pobg.json")
+    with tempfile.TemporaryDirectory(prefix="pobg-check-") as tmp:
+        try:
+            checkout = fetch_pin(pin["repository"], pin["commit"], Path(tmp) / "pobg")
+        except (subprocess.CalledProcessError, OSError) as error:
+            return [f"取不到 POBG {short(pin['commit'])}（{pin['repository']}）：{error}"], {}
+        return check(root, checkout, engine)
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--report", action="store_true", help="只报告，不因问题失败")
     mode.add_argument("--if-new-version", action="store_true",
                       help="只有 changelog 最新版本还没有 tag（合并就会发版）时才因问题失败")
-    parser.add_argument("--root", type=Path, default=ROOT, help="仓库根目录（测试用）")
+    parser.add_argument("--pobg", type=Path, default=os.environ.get("POBG_HOME") or None,
+                        help="sources/pobg.json 固定提交的 POBG 检出（默认 $POBG_HOME，都没有就临时克隆）")
+    parser.add_argument("--engine", type=Path, help="PoB 检出，用来核对最新天赋树版本")
+    parser.add_argument("--root", type=Path, default=ROOT, help="助手仓库根目录（测试用）")
     args = parser.parse_args(argv)
-    problems, summary = check(args.root)
+    problems, summary = run(args.root, args.pobg, args.engine)
     print(json.dumps({"ok": not problems, "problems": problems, **summary}, ensure_ascii=False, indent=2))
     if not problems:
         return 0

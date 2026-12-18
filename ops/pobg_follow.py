@@ -2,7 +2,8 @@
 """Follow upstream POBG (GGaryyy/POBG) into the fork the package uses, the same steps every time.
 
     python3 -B ops/pobg_follow.py status
-    python3 -B ops/pobg_follow.py merge --work /tmp/pobg-follow [--python python3] [--push] [--pin]
+    python3 -B ops/pobg_follow.py merge --work /tmp/pobg-follow --engine <PoB checkout> [--cache DIR]
+                                        [--python python3] [--push] [--pin]
 
 sources/pobg.json names the fork (`repository`, `branch`, `commit`: what releases build) and its upstream
 (`upstream`, `upstream_branch`, `upstream_base`: the upstream commit last merged into the fork).
@@ -18,10 +19,11 @@ ops/upstream_watch.py's daily `check` runs it and notifies once per new upstream
      - pytest: POBG's own tests, compared with the same tests at `commit` (only new failures count);
      - tools: scripts/test_assistant_mcp.py against the merge. Its tool list test fails when upstream added
        or removed a tool: sort it into assistant_mcp.TOOLS or REMOVED_TOOLS (a decision for Michael);
-     - package: ops/test_pobg_service.py, the packaged server started over stdio on data/pobg;
-     - data: ops/pobg_release_check.py's table formats, by regenerating data/pobg with the merge
-       (DATA_COMMAND) into <work>/data and comparing with the committed files: a different table means
-       the collectors changed, so the PR has to commit the regenerated data/pobg;
+     - data: the fork's data/zh_cn (the MCP data) regenerated on the merge with ops/pobg_data.py
+       (DATA_COMMAND, offline from the PoE2DB cache, --engine a PoB checkout at sources/pob-branch.json's
+       head). Upstream's collectors may have changed the tables; changed tables are committed on top of the
+       merge, so the branch carries data that fits its code. Then ops/pobg_release_check.py on the result;
+     - package: ops/test_pobg_service.py, the packaged server started over stdio on that data;
      - requirements: uv.lock's versions against sources/pobg.json `requirements`; changes are listed,
        new packages are reported (they need adding by hand, with the Windows wheels checked);
   4. with --push, only when every check passed: pushes the merge to the fork as a new branch
@@ -30,13 +32,12 @@ ops/upstream_watch.py's daily `check` runs it and notifies once per new upstream
   5. with --pin: writes the new commit, upstream_base and changed requirement versions into
      sources/pobg.json of this checkout, for the PR.
 
-The data under POBG's own data/ is not used by the package (data/pobg is generated from the
-assistant's data), so upstream data commits only matter through the data check.
+Upstream's English data under POBG's data/ (atlas, campaign, ...) merges as it is; data/zh_cn is the fork's
+own, so upstream changes reach it only through the collectors, which the data check regenerates with.
 """
 
 import argparse
 from datetime import datetime, timezone
-import hashlib
 import json
 import os
 from pathlib import Path
@@ -46,11 +47,15 @@ import subprocess
 import sys
 import tomllib
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pobg_release_check as release_check  # noqa: E402
+
 ROOT = Path(__file__).resolve().parents[1]
 PIN_FILE = ROOT / "sources/pobg.json"
-# Regenerates data/pobg from a POBG checkout into an out-root (ops/poe2db_update.py's pobg step).
-# {pobg} and {out} are filled in; the pages come from the local PoE2DB cache (no network).
-DATA_COMMAND = ("ops/poe2db_update.py", "--offline", "--only", "pobg", "--pobg", "{pobg}", "--out-root", "{out}")
+# Regenerates the fork's data/zh_cn in a POBG checkout (ops/poe2db_update.py's pobg step). {pobg} and
+# {engine} are filled in; the pages come from the local PoE2DB cache (no network).
+DATA_COMMAND = ("ops/pobg_data.py", "--pobg", "{pobg}", "--engine", "{engine}", "--offline")
+DATA = "data/zh_cn"
 FAILED = re.compile(r"^(?:FAILED|ERROR) (\S+)")
 
 
@@ -146,20 +151,40 @@ def run_unittest(python, folder, pattern, env, log_file):
     return result.returncode == 0, tail, skipped
 
 
-def sha1(path):
-    return hashlib.sha1(path.read_bytes()).hexdigest()
+def data_changes(checkout):
+    """Files under data/zh_cn that differ from the checkout's HEAD (manifest.json aside: it has a date)."""
+    output = git(checkout, "status", "--porcelain", "--untracked-files=all", "--", DATA)
+    names = sorted({line[2:].strip().strip('"').split(" -> ")[-1] for line in output.splitlines() if line.strip()})
+    prefix = DATA + "/"
+    return [name[len(prefix):] for name in names if name.startswith(prefix) and name != prefix + "manifest.json"]
 
 
-def compare_data(committed, generated):
-    """Names of files that differ between two data/pobg folders (manifest.json aside: it has a date)."""
-    def files(root):
-        return {p.relative_to(root).as_posix(): p for p in root.rglob("*") if p.is_file()} if root.is_dir() else {}
-    a, b = files(committed), files(generated)
-    names = (set(a) | set(b)) - {"manifest.json"}
-    return sorted(n for n in names if n not in a or n not in b or sha1(a[n]) != sha1(b[n]))
+def regenerate_data(merged, engine, cache, upstream_head, log_file):
+    """(ok, detail, changed tables) after ops/pobg_data.py on the merge; changed tables are committed."""
+    command = [sys.executable, "-B", *(part.format(pobg=merged, engine=engine) for part in DATA_COMMAND)]
+    if cache:
+        command += ["--cache", str(cache)]
+    result = subprocess.run(command, cwd=ROOT, text=True, capture_output=True)
+    Path(log_file).write_text(result.stdout + result.stderr, encoding="utf-8")
+    if result.returncode:
+        return False, f"用合并后的 POBG 重新生成 {DATA} 失败（exit {result.returncode}），见 logs/data.log", []
+    changed = data_changes(merged)
+    if changed:
+        git(merged, "add", "-A", "--", DATA)
+        git(merged, "commit", "-q", "-m", f"{DATA}: regenerate after merging POBG upstream {upstream_head[:7]}\n\n"
+            "ops/pobg_follow.py merge: ops/pobg_data.py --offline on the merge.\n")
+    else:
+        git(merged, "checkout", "-q", "--", DATA)  # only the manifest's date moved
+        git(merged, "clean", "-q", "-f", "--", DATA)
+    problems, _ = release_check.check(ROOT, merged, engine, commit=git(merged, "rev-parse", "HEAD"))
+    detail = ("生成的表和 fork 里的一样" if not changed else
+              f"{len(changed)} 个表变了（{', '.join(changed[:8])}），已作为单独提交加在合并后面")
+    if problems:
+        detail += "；发版核对没过：" + "；".join(problems)
+    return not problems, detail, changed
 
 
-def checks(work, merged, base, pin, python, skip=()):
+def checks(work, merged, base, pin, python, skip=(), engine=None, cache=None, upstream_head=""):
     """[{name, ok, detail}] for the merge in `merged` (base: a checkout of the pin commit)."""
     results = []
     logs = work / "logs"
@@ -180,6 +205,13 @@ def checks(work, merged, base, pin, python, skip=()):
             fresh = sorted(set(new_failures) - set(old_failures))
             add("pytest", not fresh, f"{tail}；合并前就失败的 {len(set(new_failures) & set(old_failures))} 个不算"
                 + (f"，新失败：{', '.join(fresh[:10])}" if fresh else ""))
+    if "data" not in skip:  # before tools and package: they run on this data
+        if engine is None:
+            add("data", False, f"要 --engine（PoB 在 sources/pob-branch.json head 的检出）才能重新生成 {DATA}")
+        else:
+            ok, detail, changed = regenerate_data(merged, engine, cache, upstream_head, logs / "data.log")
+            add("data", ok, detail)
+            results[-1]["changed"] = changed
     env = {**{k: v for k, v in os.environ.items() if not k.startswith("POBG_")}, "POBG_HOME": str(merged),
            "POBG_PYTHON": python, "POB_ENGINE": "/nonexistent"}
     for name, folder, pattern in (("tools", "scripts", "test_assistant_mcp.py"),
@@ -188,22 +220,6 @@ def checks(work, merged, base, pin, python, skip=()):
             continue
         ok, tail, skipped = run_unittest(python, folder, pattern, env, logs / f"{name}.log")
         add(name, ok and not skipped, tail + ("（被跳过：这个 Python 缺 POBG 的依赖）" if skipped else ""))
-    if "data" not in skip:
-        if not (ROOT / "data/pobg").is_dir():
-            add("data", False, "仓库里还没有 data/pobg")
-        else:
-            out = work / "data"
-            shutil.rmtree(out, ignore_errors=True)
-            command = [sys.executable, "-B", *(part.format(pobg=merged, out=out) for part in DATA_COMMAND)]
-            result = subprocess.run(command, cwd=ROOT, text=True, capture_output=True)
-            (logs / "data.log").write_text(result.stdout + result.stderr, encoding="utf-8")
-            if result.returncode:
-                add("data", False, f"用合并后的 POBG 重新生成 data/pobg 失败（exit {result.returncode}），见 logs/data.log")
-            else:
-                changed = compare_data(ROOT / "data/pobg", out / "data/pobg")
-                add("data", True, "生成的表和仓库里的一样" if not changed else
-                    f"{len(changed)} 个表变了（{', '.join(changed[:8])}）：PR 里要提交 {out / 'data/pobg'} 的新表")
-                results[-1]["changed"] = changed
     if "requirements" not in skip:
         old_lock = git(base, "show", "HEAD:uv.lock", check=False)
         new_lock = (merged / "uv.lock").read_text(encoding="utf-8") if (merged / "uv.lock").is_file() else ""
@@ -302,7 +318,9 @@ def cmd_merge(args):
             log(f"冲突：{', '.join(detail)}；报告 {work / 'report.md'}")
             return 2
     report["merge_commit"] = git(merged, "rev-parse", "HEAD")
-    report["checks"] = checks(work, merged, base, pin, args.python, skip=set(args.skip or ()))
+    report["checks"] = checks(work, merged, base, pin, args.python, skip=set(args.skip or ()), engine=args.engine,
+                              cache=args.cache, upstream_head=report["upstream_head"])
+    report["merge_commit"] = git(merged, "rev-parse", "HEAD")  # the data commit, when the data check made one
     ok = all(item["ok"] for item in report["checks"])
     report["result"] = "合并成功，检查都过了" if ok else "合并成功，但有检查没过"
     if ok and args.push:
@@ -324,6 +342,8 @@ def main(argv=None):
     parser.add_argument("--pin-file", type=Path, default=PIN_FILE)
     parser.add_argument("--work", type=Path, help="merge 的工作目录")
     parser.add_argument("--python", default=sys.executable, help="装好 POBG 依赖和 pytest 的 Python")
+    parser.add_argument("--engine", type=Path, help="PoB 检出（sources/pob-branch.json 的 head），重新生成数据用")
+    parser.add_argument("--cache", type=Path, help="PoE2DB 缓存目录（默认 ops/pobg_data.py 的默认值）")
     parser.add_argument("--resume", action="store_true", help="手工解决冲突并提交后，接着检查")
     parser.add_argument("--push", action="store_true", help="检查都过了就推到 fork 的新分支")
     parser.add_argument("--pin", action="store_true", help="检查都过了就改本仓库的 sources/pobg.json")
