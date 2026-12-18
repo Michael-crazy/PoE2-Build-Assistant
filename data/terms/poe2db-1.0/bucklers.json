@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Bucklers",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Bucklers",
     "file": "us/Bucklers.html",
-    "fetched": "2026-11-17T22:07+08:00"
+    "fetched": "2026-12-18T17:09:28+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Bucklers",
     "file": "cn/Bucklers.html",
-    "fetched": "2026-11-17T22:07+08:00"
+    "fetched": "2026-12-18T17:09:33+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Bucklers",
     "file": "tw/Bucklers.html",
-    "fetched": "2026-11-17T22:07+08:00"
+    "fetched": "2026-12-18T17:09:38+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -37,30 +37,18 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 1,
-   "mods": 179,
-   "socketables": 88,
-   "base_types": 52,
-   "uniques": 7,
-   "page_entries": 364,
-   "pob_joined": 179,
+   "mismatches": 0,
+   "mods": 172,
+   "socketables": 97,
+   "base_types": 51,
+   "uniques": 9,
+   "page_entries": 377,
+   "pob_joined": 172,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 65,
-   "poecharm": {
-    "mod_lines": {
-     "agree": 31,
-     "differ": 6,
-     "absent": 2
-    },
-    "names": {
-     "agree": 8,
-     "differ": 0,
-     "absent": 49
-    }
-   }
+   "pob_only": 348
   },
-  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "mods": {
   "Dexterity1": {
@@ -4734,73 +4722,6 @@
    "essences": [],
    "pob_file": "ModCorrupted.lua"
   },
-  "AbyssModBodyShieldAmanamuSuffixReducedCursedEffectSelf": {
-   "id": "AbyssModBodyShieldAmanamuSuffixReducedCursedEffectSelf",
-   "family": [
-    "ReducedCurseEffect"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% reduced effect of Curses on you"
-   ],
-   "ranges": [
-    [
-     25.0,
-     35.0
-    ]
-   ],
-   "zh_hans": [
-    "你受到的诅咒效果降低 #%"
-   ],
-   "zh_hant": [
-    "減少#%你身上的詛咒效果"
-   ],
-   "affix": {
-    "en": "of Amanamu",
-    "zh_hans": "阿曼娜姆之",
-    "zh_hant": "阿姆那姆之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModArmourJewelleryAmanamuSuffixStrengthAndIntelligence": {
-   "id": "AbyssModArmourJewelleryAmanamuSuffixStrengthAndIntelligence",
-   "family": [
-    "Strength",
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "+# to Strength and Intelligence"
-   ],
-   "ranges": [
-    [
-     9.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 力量和智慧"
-   ],
-   "zh_hant": [
-    "+#點力量與智慧"
-   ],
-   "affix": {
-    "en": "of Amanamu",
-    "zh_hans": "阿曼娜姆之",
-    "zh_hant": "阿姆那姆之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
   "AbyssModShieldAmanamuSuffixAllMaximumResistances": {
    "id": "AbyssModShieldAmanamuSuffixAllMaximumResistances",
    "family": [
@@ -4867,32 +4788,32 @@
    "essences": [],
    "pob_file": "ModVeiled.lua"
   },
-  "AbyssModShieldKurgalSuffixFlatManaGainedOnBlock": {
-   "id": "AbyssModShieldKurgalSuffixFlatManaGainedOnBlock",
+  "AbyssModBodyShieldAmanamuSuffixReducedCursedEffectSelf": {
+   "id": "AbyssModBodyShieldAmanamuSuffixReducedCursedEffectSelf",
    "family": [
-    "GainManaOnBlock"
+    "ReducedCurseEffect"
    ],
    "generation_type": "2",
    "level": 65,
    "en": [
-    "# Mana gained when you Block"
+    "#% reduced effect of Curses on you"
    ],
    "ranges": [
     [
-     6.0,
-     12.0
+     25.0,
+     35.0
     ]
    ],
    "zh_hans": [
-    "在你格挡时获得 # 魔力"
+    "你受到的诅咒效果降低 #%"
    ],
    "zh_hant": [
-    "你格擋時獲得#魔力"
+    "減少#%你身上的詛咒效果"
    ],
    "affix": {
-    "en": "of Kurgal",
-    "zh_hans": "古加尔之",
-    "zh_hant": "柯戈之"
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
    },
    "sections": [
     "desecrated"
@@ -4900,32 +4821,33 @@
    "essences": [],
    "pob_file": "ModVeiled.lua"
   },
-  "AbyssModBodyShieldKurgalSuffixManaRecoup": {
-   "id": "AbyssModBodyShieldKurgalSuffixManaRecoup",
+  "AbyssModArmourJewelleryAmanamuSuffixStrengthAndIntelligence": {
+   "id": "AbyssModArmourJewelleryAmanamuSuffixStrengthAndIntelligence",
    "family": [
-    "PercentDamageGoesToMana"
+    "Strength",
+    "Intelligence"
    ],
    "generation_type": "2",
    "level": 65,
    "en": [
-    "#% of Damage taken Recouped as Mana"
+    "+# to Strength and Intelligence"
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     9.0,
+     15.0
     ]
    ],
    "zh_hans": [
-    "将所受伤害的#%吸纳为魔力"
+    "+# 力量和智慧"
    ],
    "zh_hant": [
-    "承受的#%傷害補償為魔力"
+    "+#點力量與智慧"
    ],
    "affix": {
-    "en": "of Kurgal",
-    "zh_hans": "古加尔之",
-    "zh_hant": "柯戈之"
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
    },
    "sections": [
     "desecrated"
@@ -5000,28 +4922,93 @@
    "essences": [],
    "pob_file": "ModVeiled.lua"
   },
-  "AbyssModArmourJewelleryUlamanSuffixStrengthAndDexterity": {
-   "id": "AbyssModArmourJewelleryUlamanSuffixStrengthAndDexterity",
+  "AbyssModShieldKurgalSuffixFlatManaGainedOnBlock": {
+   "id": "AbyssModShieldKurgalSuffixFlatManaGainedOnBlock",
    "family": [
-    "Strength",
-    "Dexterity"
+    "GainManaOnBlock"
    ],
    "generation_type": "2",
    "level": 65,
    "en": [
-    "+# to Strength and Dexterity"
+    "# Mana gained when you Block"
    ],
    "ranges": [
     [
-     9.0,
-     15.0
+     6.0,
+     12.0
     ]
    ],
    "zh_hans": [
-    "+# 力量和敏捷"
+    "在你格挡时获得 # 魔力"
    ],
    "zh_hant": [
-    "+#點力量與敏捷"
+    "你格擋時獲得#魔力"
+   ],
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModBodyShieldKurgalSuffixManaRecoup": {
+   "id": "AbyssModBodyShieldKurgalSuffixManaRecoup",
+   "family": [
+    "PercentDamageGoesToMana"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% of Damage taken Recouped as Mana"
+   ],
+   "ranges": [
+    [
+     10.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "将所受伤害的#%吸纳为魔力"
+   ],
+   "zh_hant": [
+    "承受的#%傷害補償為魔力"
+   ],
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance": {
+   "id": "AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
+   "family": [
+    "LightningAndChaosDamageResistance"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "+#% to Lightning and Chaos Resistances"
+   ],
+   "ranges": [
+    [
+     13.0,
+     17.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 闪电与混沌抗性"
+   ],
+   "zh_hant": [
+    "+#%閃電和混沌抗性"
    ],
    "affix": {
     "en": "of Ulaman",
@@ -5166,27 +5153,28 @@
    "essences": [],
    "pob_file": "ModVeiled.lua"
   },
-  "AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance": {
-   "id": "AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
+  "AbyssModArmourJewelleryUlamanSuffixStrengthAndDexterity": {
+   "id": "AbyssModArmourJewelleryUlamanSuffixStrengthAndDexterity",
    "family": [
-    "LightningAndChaosDamageResistance"
+    "Strength",
+    "Dexterity"
    ],
    "generation_type": "2",
    "level": 65,
    "en": [
-    "+#% to Lightning and Chaos Resistances"
+    "+# to Strength and Dexterity"
    ],
    "ranges": [
     [
-     13.0,
-     17.0
+     9.0,
+     15.0
     ]
    ],
    "zh_hans": [
-    "+#% 闪电与混沌抗性"
+    "+# 力量和敏捷"
    ],
    "zh_hant": [
-    "+#%閃電和混沌抗性"
+    "+#點力量與敏捷"
    ],
    "affix": {
     "en": "of Ulaman",
@@ -5248,202 +5236,6 @@
    ],
    "zh_hant": [
     "你格擋時獲得#魔力"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelChaosResist1": {
-   "id": "CorruptionUpgradeJewelChaosResist1",
-   "family": [
-    "ChaosResistance"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+#% to Chaos Resistance"
-   ],
-   "ranges": [
-    [
-     10.0,
-     13.0
-    ]
-   ],
-   "zh_hans": [
-    "混沌抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%混沌抗性"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelColdResist1": {
-   "id": "CorruptionUpgradeJewelColdResist1",
-   "family": [
-    "ColdResistance"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+#% to Cold Resistance"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "冰霜抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%冰冷抗性"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelDexterity1": {
-   "id": "CorruptionUpgradeJewelDexterity1",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+# to Dexterity"
-   ],
-   "ranges": [
-    [
-     14.0,
-     16.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 敏捷"
-   ],
-   "zh_hant": [
-    "+#點敏捷"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelFireResist1": {
-   "id": "CorruptionUpgradeJewelFireResist1",
-   "family": [
-    "FireResistance"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+#% to Fire Resistance"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "火焰抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%火焰抗性"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelIntelligence1": {
-   "id": "CorruptionUpgradeJewelIntelligence1",
-   "family": [
-    "Intelligence"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+# to Intelligence"
-   ],
-   "ranges": [
-    [
-     14.0,
-     16.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 智慧"
-   ],
-   "zh_hant": [
-    "+#點智慧"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelLightningResist1": {
-   "id": "CorruptionUpgradeJewelLightningResist1",
-   "family": [
-    "LightningResistance"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+#% to Lightning Resistance"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "闪电抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%閃電抗性"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeJewelStrength1": {
-   "id": "CorruptionUpgradeJewelStrength1",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+# to Strength"
-   ],
-   "ranges": [
-    [
-     14.0,
-     16.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 力量"
-   ],
-   "zh_hant": [
-    "+#點力量"
    ],
    "sections": [
     "corruption_upgrade"
@@ -10393,6 +10185,51 @@
     }
    ]
   },
+  "Metadata/Items/SoulCores/RuneOfTheAncients13": {
+   "name": {
+    "en": "Ancient Rune of Retaliation",
+    "zh_hans": "报复之远古符文",
+    "zh_hant": "遠古復仇符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Attack Speed if you have Blocked Recently"
+     ],
+     "zh_hans": [
+      "若你近期内有过格挡，则攻击速度提高 #%"
+     ],
+     "zh_hant": [
+      "若你近期格擋過，增加#%攻擊速度"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+#% to maximum Block chance"
+     ],
+     "zh_hans": [
+      "+#% 格挡几率上限"
+     ],
+     "zh_hant": [
+      "+#%至最大格擋機率"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
   "Metadata/Items/SoulCores/RuneOfTheAncients14": {
    "name": {
     "en": "Rune of Vitality",
@@ -10517,6 +10354,226 @@
     }
    ]
   },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyDionadair": {
+   "name": {
+    "en": "Legacy of Dionadair",
+    "zh_hans": "御身守卫之遗产",
+    "zh_hant": "傳承．捍衛者"
+   },
+   "lines": [
+    {
+     "en": [
+      "Stun Threshold is Doubled while Blocking"
+     ],
+     "zh_hans": [
+      "格挡时，晕眩阈值翻倍"
+     ],
+     "zh_hant": [
+      "格擋時擁有兩倍的暈眩門檻"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Stun Threshold"
+     ],
+     "zh_hans": [
+      "晕眩阈值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%暈眩門檻"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyWulfsbane": {
+   "name": {
+    "en": "Legacy of Wulfsbane",
+    "zh_hans": "伍夫之难之遗产",
+    "zh_hant": "傳承．狼之禍"
+   },
+   "lines": [
+    {
+     "en": [
+      "Intimidate Enemies on Block for # seconds"
+     ],
+     "zh_hans": [
+      "格挡时威吓敌人 # 秒"
+     ],
+     "zh_hant": [
+      "格擋時威嚇敵人，持續#秒"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to Strength"
+     ],
+     "zh_hans": [
+      "+# 力量"
+     ],
+     "zh_hant": [
+      "+#點力量"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyChernobogsPillar": {
+   "name": {
+    "en": "Legacy of Chernobog's Pillar",
+    "zh_hans": "五芒屏障之遗产",
+    "zh_hant": "傳承．五芒屏障"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain #% of damage as Fire damage per 2% Chance to Block"
+     ],
+     "zh_hans": [
+      "每 2% 格挡几率获得相当于伤害 #% 的火焰伤害"
+     ],
+     "zh_hant": [
+      "每擁有2%格擋率，獲得等同於#%傷害的火焰傷害"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+#% to Chaos Resistance"
+     ],
+     "zh_hans": [
+      "混沌抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%混沌抗性"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyAlkemEira": {
+   "name": {
+    "en": "Legacy of Alkem Eira",
+    "zh_hans": "神谕之遗产",
+    "zh_hant": "傳承．神諭"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% of damage Blocked is Recouped as Mana"
+     ],
+     "zh_hans": [
+      "被格挡伤害的 #% 吸纳为魔力"
+     ],
+     "zh_hant": [
+      "#%的已格擋傷害補償為魔力"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% of damage Blocked is Recouped as Mana"
+     ],
+     "zh_hans": [
+      "被格挡伤害的 #% 吸纳为魔力"
+     ],
+     "zh_hant": [
+      "#%的已格擋傷害補償為魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyOaksworn": {
+   "name": {
+    "en": "Legacy of Oaksworn",
+    "zh_hans": "橡木盟誓之遗产",
+    "zh_hant": "傳承．橡誓者"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Life Regeneration rate"
+     ],
+     "zh_hans": [
+      "生命再生率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%生命回復率"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "# Life Regeneration per second"
+     ],
+     "zh_hans": [
+      "生命每秒再生 #"
+     ],
+     "zh_hant": [
+      "#每秒生命回復"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
   "Metadata/Items/SoulCores/RuneOlrothsLegacyDunkelhalt": {
    "name": {
     "en": "Legacy of Dunkelhalt",
@@ -10596,6 +10653,139 @@
       [
        100.0,
        100.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacySvalinn": {
+   "name": {
+    "en": "Legacy of Svalinn",
+    "zh_hans": "斯瓦林之遗产",
+    "zh_hant": "傳承．史瓦林"
+   },
+   "lines": [
+    {
+     "en": [
+      "Chance to Block Damage is Lucky",
+      "You take #% of damage from Blocked Hits"
+     ],
+     "zh_hans": [
+      "格挡伤害的几率特别幸运",
+      "击中被格挡时，你承受伤害的 #%"
+     ],
+     "zh_hant": [
+      "傷害格擋率會帶來幸運",
+      "你受到來自格擋擊中的#%傷害"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Runic Ward"
+     ],
+     "zh_hans": [
+      "+# 符文结界上限"
+     ],
+     "zh_hant": [
+      "+#最大符文保護"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyEyesOfTheRunefather": {
+   "name": {
+    "en": "Legacy of Eyes of the Runefather",
+    "zh_hans": "符父之眼之遗产",
+    "zh_hant": "傳承．符文之父的視界"
+   },
+   "lines": [
+    {
+     "en": [
+      "Off-hand Hits inflict Runefather's Challenge"
+     ],
+     "zh_hans": [
+      "副手武器击中会施加符文先祖的挑战"
+     ],
+     "zh_hant": [
+      "副手擊中施加符文之父的挑戰"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+#% to Cold Resistance"
+     ],
+     "zh_hans": [
+      "冰霜抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%冰冷抗性"
+     ],
+     "ranges": [
+      [
+       45.0,
+       45.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyAegisAurora": {
+   "name": {
+    "en": "Legacy of Aegis Aurora",
+    "zh_hans": "幻芒圣盾之遗产",
+    "zh_hant": "傳承．幻芒聖盾"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% Chance to Block"
+     ],
+     "zh_hans": [
+      "该装备 +#% 攻击格挡率"
+     ],
+     "zh_hant": [
+      "+#%格擋率"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Energy Shield Recharge Rate"
+     ],
+     "zh_hans": [
+      "能量护盾充能率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%能量護盾充能率"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
       ]
      ],
      "section": "bonded"
@@ -11165,18 +11355,6 @@
      "en": "Grants Skill: Parry",
      "zh_hans": "获得技能: 招架",
      "zh_hant": "賦予技能: 招架"
-    }
-   ]
-  },
-  "Runemastered_Venerable_Defender": {
-   "en": "Runemastered Venerable Defender",
-   "zh_hans": "符文师匠庄严护卫",
-   "zh_hant": "符煉古老護衛盾",
-   "implicits": [
-    {
-     "en": "Grants Skill: Raise Shield",
-     "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
     }
    ]
   },

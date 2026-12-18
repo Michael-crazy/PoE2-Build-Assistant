@@ -2,7 +2,7 @@
 """Update every PoE2DB (编年史) derived table in order, through the shared fetcher (R03 / U05 entry point).
 
   python3 -B ops/poe2db_update.py --engine /tmp/poe2-pob-source [--offline] [--pob-tree <PoB checkout>]
-      [--pobg <POBG checkout with data/zh_cn>] [--out-root <dir>] [--only terms,names,...]
+      [--pobg <POBG fork checkout>] [--out-root <dir>] [--only terms,names,...]
 
 Steps (each one a script that can also be run alone):
   fetch        scripts/poe2db_fetch.py: class pages + sub pages + Keywords (us/cn/tw), gem pages (us/cn);
@@ -20,6 +20,9 @@ Steps (each one a script that can also be run alone):
   gem_tooltips scripts/pob_gem_tooltips.py -> data/terms/pob-localization/gem_tooltips.json (needs --luajit)
   pob          with --pob-tree: copy the PoB display tables to <tree>/poe2-assistant/terms (source.json
                hashes rewritten) and regenerate src/Modules/AssistantUiFallback.lua (ops/pob_ui_fallback.py)
+  pobg         with --pobg: ops/pobg_data.py, the MCP's data (POBG data/zh_cn: passive tree, items, currency,
+               glossary, gems, entity index, manifest.json) from the same cache and these tables; commit it on
+               the fork and bump sources/pobg.json (see sources/pobg-service.md)
   consistency  with --pobg: ops/poe2db_consistency.py, our tables against POBG's by English name (report only)
 
 --out-root writes the data/ tree and the evidence somewhere else (to compare with the committed tables);
@@ -50,7 +53,7 @@ CLASSES = [
     "Talismans", "Traps", "Two_Hand_Axes", "Two_Hand_Maces", "Two_Hand_Swords", "Wands",
 ]
 EXTRA_PAGES = ["Keywords"]
-STEPS = ["fetch", "terms", "names", "passive_pages", "localization", "gem_tooltips", "pob", "consistency"]
+STEPS = ["fetch", "terms", "names", "passive_pages", "localization", "gem_tooltips", "pob", "pobg", "consistency"]
 POB_TERMS = ("bases.json", "fallback.json", "gems.json", "gem_tooltips.json", "mods.json", "passives.json", "uniques.json")
 
 
@@ -100,7 +103,7 @@ def main(argv=None):
     parser.add_argument("--luajit", type=Path, help="LuaJIT for the gem tooltip step (skipped without it)")
     parser.add_argument("--lua-cpath", default="")
     parser.add_argument("--pob-tree", type=Path, help="PoB checkout to write the generated PoB files into")
-    parser.add_argument("--pobg", type=Path, help="POBG checkout (data/zh_cn) for the consistency check")
+    parser.add_argument("--pobg", type=Path, help="POBG fork checkout: regenerate its data/zh_cn (pobg step), then the consistency check")
     parser.add_argument("--out-root", type=Path, default=ROOT)
     parser.add_argument("--offline", action="store_true", help="never use the network")
     parser.add_argument("--only", help="comma-separated steps: " + ",".join(STEPS))
@@ -139,8 +142,11 @@ def main(argv=None):
         run(*fetch, "gems", *gem_index, env=env)
         done.append("fetch")
     if "terms" in steps:
+        # A new rune's base item ID is on its own item page (1.0 pages no longer link it); fetched
+        # unless --offline.
+        fetch_pages = [] if args.offline else ["--fetch"]
         run(ROOT / "scripts/poe2db_terms.py", "--cache", cache, "--pob", args.engine, "--out", terms,
-            "--evidence", evidence / "terms", *CLASSES, env=env)
+            "--evidence", evidence / "terms", *fetch_pages, *CLASSES, env=env)
         done.append("terms")
     if "names" in steps:
         run(ROOT / "ops/poe2db_item_classes.py", "--cache", cache, "--out", names / "item_classes.json", env=env)
@@ -170,6 +176,10 @@ def main(argv=None):
         run(ROOT / "ops/pob_ui_fallback.py", "--pob", args.pob_tree, "--classes", names / "item_classes.json",
             "--keywords", names / "keywords.json", "--stats", evidence / "pob-ui-fallback-stats.json", env=env)
         done.append("pob")
+    if "pobg" in steps and args.pobg:
+        run(ROOT / "ops/pobg_data.py", "--pobg", args.pobg, "--engine", args.engine, "--cache", cache,
+            *(["--offline"] if args.offline else []), env=env)
+        done.append("pobg")
     if "consistency" in steps and args.pobg:
         run(ROOT / "ops/poe2db_consistency.py", "--terms", terms, "--pobg", args.pobg,
             "--out", evidence / "consistency", env=env)

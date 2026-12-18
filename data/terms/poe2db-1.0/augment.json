@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Augment",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Augment",
     "file": "us/Augment.html",
-    "fetched": "2026-11-17T22:12+08:00"
+    "fetched": "2026-12-18T17:08:16+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Augment",
     "file": "cn/Augment.html",
-    "fetched": "2026-11-17T22:12+08:00"
+    "fetched": "2026-12-18T17:08:21+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Augment",
     "file": "tw/Augment.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T17:08:26+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -40,24 +40,15 @@
    "mismatches": 10,
    "mods": 0,
    "socketables": 0,
-   "base_types": 620,
-   "uniques": 5,
+   "base_types": 630,
+   "uniques": 6,
    "page_entries": 0,
-   "poecharm": {
-    "mod_lines": {
-     "agree": 0,
-     "differ": 0,
-     "absent": 0
-    },
-    "names": {
-     "agree": 3,
-     "differ": 2,
-     "absent": 306
-    }
+   "kept_from_previous": {
+    "base_types": 22,
+    "uniques": 4
    }
   },
-  "added_2026_12_12": "1.0 entries from PoE2DB pages fetched 2026-12-12; Simplified where translated, else Traditional",
-  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "mods": {},
  "socketables": {},
@@ -9630,6 +9621,60 @@
   }
  },
  "uniques": {
+  "Atziris_Splendour": {
+   "en": "Atziri's Splendour",
+   "zh_hans": "阿兹里的威权",
+   "zh_hant": "阿茲里的威權",
+   "base": {
+    "en": "Sacrificial Regalia",
+    "zh_hans": "献祭盛装",
+    "zh_hant": "獻祭法衣"
+   },
+   "implicits": [
+    {
+     "en": "+# to Level of all Corrupted Skill Gems",
+     "zh_hans": "所有被腐化技能宝石等级提高 +#",
+     "zh_hant": "+#全部腐化技能寶石"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Only Soul Cores can be Socketed in this item",
+     "zh_hans": "该物品仅能镶嵌灵核",
+     "zh_hant": "此物品僅可鑲嵌靈魂核心"
+    },
+    {
+     "en": "Has no Attribute Requirements",
+     "zh_hans": "穿戴对人物属性无需求",
+     "zh_hant": "無能力值需求"
+    },
+    {
+     "en": "#% increased Armour, Evasion and Energy Shield",
+     "zh_hans": "护甲、闪避和能量护盾提高 #%",
+     "zh_hant": "增加#%護甲值、閃避和能量護盾"
+    },
+    {
+     "en": "+#% to all Elemental Resistances",
+     "zh_hans": "所有元素抗性 +#%",
+     "zh_hant": "+#%全元素抗性"
+    },
+    {
+     "en": "Skills from Corrupted Gems have #% of Mana Costs Converted to Life Costs",
+     "zh_hans": "被腐化宝石的技能将魔力消耗的 #% 转化为生命消耗",
+     "zh_hant": "來自腐化寶石的技能的#%魔力消耗轉換為生命消耗"
+    },
+    {
+     "en": "This item gains bonuses from Socketed Soul Cores as though it was also a [Random socketable equipment type]",
+     "zh_hans": "This item gains bonuses from Socketed Soul Cores as though it was also a [Random socketable equipment type]",
+     "zh_hant": "This item gains bonuses from Socketed Soul Cores as though it was also a [Random socketable equipment type]"
+    },
+    {
+     "en": "Has 6 Augment Sockets (Hidden)",
+     "zh_hans": "Has 6 Augment Sockets (Hidden)",
+     "zh_hant": "Has 6 Augment Sockets (Hidden)"
+    }
+   ]
+  },
   "Darkness_Enthroned": {
    "en": "Darkness Enthroned",
    "zh_hans": "夜临",
@@ -9822,6 +9867,159 @@
      "en": "Has 2 Augment Sockets (Hidden)",
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
+    }
+   ]
+  },
+  "Greymake": {
+   "en": "Greymake",
+   "zh_hans": "苍髯皓首",
+   "zh_hant": "灰製",
+   "base": {
+    "en": "Brimmed Helm",
+    "zh_hans": "宽沿之盔",
+    "zh_hant": "邊緣之盔"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "+# to Strength",
+     "zh_hans": "+# 力量",
+     "zh_hant": "+#點力量"
+    },
+    {
+     "en": "+# to Dexterity",
+     "zh_hans": "+# 敏捷",
+     "zh_hant": "+#點敏捷"
+    },
+    {
+     "en": "+# to Intelligence",
+     "zh_hans": "+# 智慧",
+     "zh_hant": "+#點智慧"
+    },
+    {
+     "en": "# to all Attributes per Level",
+     "zh_hans": "每级使全属性 #",
+     "zh_hant": "每級使所有能力值#"
+    },
+    {
+     "en": "Has 4 Augment Sockets (Hidden)",
+     "zh_hans": "Has 4 Augment Sockets (Hidden)",
+     "zh_hant": "Has 4 Augment Sockets (Hidden)"
+    }
+   ]
+  },
+  "Morior_Invictus": {
+   "en": "Morior Invictus",
+   "zh_hans": "无生之辱",
+   "zh_hant": "不敗亡者",
+   "base": {
+    "en": "Grand Regalia",
+    "zh_hans": "恢弘盛装",
+    "zh_hant": "宏偉華服"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Armour, Evasion and Energy Shield",
+     "zh_hans": "护甲、闪避和能量护盾提高 #%",
+     "zh_hant": "增加#%護甲值、閃避和能量護盾"
+    },
+    {
+     "en": "[3 Random Socket Modifiers]",
+     "zh_hans": "[3 Random Socket Modifiers]",
+     "zh_hant": "[3 Random Socket Modifiers]"
+    },
+    {
+     "en": "Has 4 Augment Sockets (Hidden)",
+     "zh_hans": "Has 4 Augment Sockets (Hidden)",
+     "zh_hant": "Has 4 Augment Sockets (Hidden)"
+    }
+   ]
+  },
+  "Runeseekers_Call": {
+   "en": "Runeseeker's Call",
+   "zh_hans": "符文猎手的呼唤",
+   "zh_hant": "符文探求者之喚",
+   "base": {
+    "en": "Runic Fork",
+    "zh_hans": "符文之叉",
+    "zh_hant": "符文尖叉"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Level 15 The Stars Answer",
+     "zh_hans": "获得技能: 等级 15 群星召唤",
+     "zh_hant": "賦予技能: 等級 15 群星回應"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "Only Runes can be Socketed in this item",
+     "zh_hans": "该物品仅能镶嵌符文",
+     "zh_hant": "此物品僅能鑲嵌符文"
+    },
+    {
+     "en": "#% increased effect of Socketed Runes",
+     "zh_hans": "镶嵌的符文效果提高 #%",
+     "zh_hant": "增加#%鑲嵌的符文效果"
+    },
+    {
+     "en": "Has 5 Augment Sockets (Hidden)",
+     "zh_hans": "Has 5 Augment Sockets (Hidden)",
+     "zh_hant": "Has 5 Augment Sockets (Hidden)"
+    }
+   ]
+  },
+  "The_Bringer_of_Rain": {
+   "en": "The Bringer of Rain",
+   "zh_hans": "祭礼之雨",
+   "zh_hant": "祭禮之雨",
+   "base": {
+    "en": "Decorated Helm",
+    "zh_hans": "华饰之盔",
+    "zh_hant": "裝飾之盔"
+   },
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "#% increased Armour and Evasion",
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    {
+     "en": "+# to Accuracy Rating",
+     "zh_hans": "+# 命中值",
+     "zh_hant": "+#命中值"
+    },
+    {
+     "en": "#% increased Critical Hit Chance",
+     "zh_hans": "暴击率提高 #%",
+     "zh_hant": "增加#%暴擊率"
+    },
+    {
+     "en": "# Life Regeneration per second",
+     "zh_hans": "生命每秒再生 #",
+     "zh_hant": "#每秒生命回復"
+    },
+    {
+     "en": "Can't use Body Armour",
+     "zh_hans": "不能使用胸甲",
+     "zh_hant": "不能使用胸甲"
+    },
+    {
+     "en": "You can wield Two-Handed Axes, Maces and Swords in one hand",
+     "zh_hans": "你可以单手装备一把双手斧类、锤类或剑类武器",
+     "zh_hant": "你可單手握持雙手斧、錘以及劍"
+    },
+    {
+     "en": "This item gains bonuses from Socketed Items as though it was a Body Armour",
+     "zh_hans": "此物品可作为胸甲获得镶嵌物的加成",
+     "zh_hant": "此物品會被視為身體護甲，自插槽中的物品獲得加成"
+    },
+    {
+     "en": "Has 4 Augment Sockets (Hidden)",
+     "zh_hans": "Has 4 Augment Sockets (Hidden)",
+     "zh_hant": "Has 4 Augment Sockets (Hidden)"
     }
    ]
   }

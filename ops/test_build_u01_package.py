@@ -57,7 +57,7 @@ def fake_pobg(root):
     server.write_text(
         "import json, os, sys\n"
         "import helper\n"
-        "keys = ('POBG_ZH', 'POE2_ASSISTANT_BACKEND', 'POE2_ASSISTANT_ENGINE', 'POE2_ASSISTANT_POB_USER_DIR')\n"
+        "keys = ('POBG_ZH', 'POBG_DATA_DIR', 'POE2_ASSISTANT_BACKEND', 'POE2_ASSISTANT_ENGINE', 'POE2_ASSISTANT_POB_USER_DIR')\n"
         "print(json.dumps({'name': __name__, 'cwd': os.getcwd(), 'helper': helper.VALUE,\n"
         "                  'env': {k: os.environ.get(k) for k in keys}}))\n", encoding="utf-8")
     for name in ("LICENSE", "README.md", "README.zh-CN.md", "README.zh-TW.md", "pyproject.toml"):
@@ -125,7 +125,7 @@ class PobgTests(unittest.TestCase):
             started = json.loads(result.stdout)
             self.assertEqual((started["name"], started["helper"]), ("__main__", "from lib"))
             self.assertEqual(Path(started["cwd"]), pobg.resolve())
-            self.assertEqual(started["env"], {"POBG_ZH": "cn",
+            self.assertEqual(started["env"], {"POBG_ZH": "cn", "POBG_DATA_DIR": str((pobg / "data/zh_cn").resolve()),
                                               "POE2_ASSISTANT_BACKEND": str((pkg / "backend/scripts").resolve()),
                                               "POE2_ASSISTANT_ENGINE": str(pkg.resolve()),
                                               "POE2_ASSISTANT_POB_USER_DIR": str(pkg.resolve())})

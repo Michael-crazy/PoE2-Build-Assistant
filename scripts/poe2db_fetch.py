@@ -48,11 +48,18 @@ SITE = "https://poe2db.tw"
 HOST = "poe2db.tw"
 LANGS = ("us", "cn", "tw")
 AGENT = "Mozilla/5.0 (poe2-assistant; low-rate cache)"
-DEFAULT_CACHE = Path.home() / ".local/state/poe2-assistant/poe2db-cache"
+# The page cache every PoE2DB step reads: $POE2DB_CACHE, else the project's shared folder when it is there
+# (sessions and the POBG generator share one copy, so a page is fetched once), else the user's state folder.
+SHARED_CACHE = Path("/mnt/project-files/cache/poe2db-cache")
+DEFAULT_CACHE = (Path(os.environ["POE2DB_CACHE"]) if os.environ.get("POE2DB_CACHE")
+                 else SHARED_CACHE if SHARED_CACHE.is_dir()
+                 else Path.home() / ".local/state/poe2-assistant/poe2db-cache")
 DELAY = 4.0
 RETRY_WAIT = 15.0
 GONE = (404, 410)
-SAFE = "/_-.,()!~*'+:"
+# "," stays encoded: PoE2DB 1.0 answers 404 for /us/Ruzhan,_the_Blazing_Sword but
+# serves /us/Ruzhan%2C_the_Blazing_Sword.
+SAFE = "/_-.()!~*'+:"
 KEEP_SUFFIX = (".json", ".js", ".lua", ".txt", ".xml")
 GEM_INDEXES = ("Skill_Gems", "Support_Gems", "Spirit_Gems", "Meta_Skill_Gem")
 GEM_LINK = re.compile(r'<a class="gem[a-z_]*"[^>]*href="/us/([^"#?]+)"')
@@ -175,9 +182,11 @@ class Fetcher:
                 continue
         for entry in manifest["missing"]:
             try:
-                missing[normalize(entry["url"])] = entry
+                url = normalize(entry["url"])
             except (KeyError, ValueError):
                 continue
+            if url == entry["url"]:  # a 404 for an older spelling (an unencoded ",") is tried again
+                missing[url] = entry
         self._index = (pages, missing)
         return self._index
 

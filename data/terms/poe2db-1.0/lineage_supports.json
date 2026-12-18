@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Lineage_Supports",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Lineage_Supports",
     "file": "us/Lineage_Supports.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T17:12:05+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Lineage_Supports",
     "file": "cn/Lineage_Supports.html",
-    "fetched": "2026-11-17T22:14+08:00"
+    "fetched": "2026-12-18T17:12:10+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Lineage_Supports",
     "file": "tw/Lineage_Supports.html",
-    "fetched": "2026-11-17T22:14+08:00"
+    "fetched": "2026-12-18T17:12:14+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -29,24 +29,12 @@
   ],
   "gem_join": "gems pair by href slug; 'pob' holds PoB Data/Gems.lua ids joined by English name",
   "summary": {
-   "mismatches": 11,
-   "gems": 77,
-   "pob_joined": 77,
-   "missing_in_pob": 0,
-   "poecharm": {
-    "mod_lines": {
-     "agree": 0,
-     "differ": 0,
-     "absent": 0
-    },
-    "names": {
-     "agree": 39,
-     "differ": 0,
-     "absent": 38
-    }
-   }
+   "mismatches": 0,
+   "gems": 101,
+   "pob_joined": 90,
+   "missing_in_pob": 11
   },
-  "added_2026_12_12": "gems from PoE2DB pages fetched 2026-12-12 (1.0 names); older entries kept only where the gem is gone from the page"
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "gems": {
   "Ahns_Citadel": {
@@ -536,6 +524,24 @@
     ],
     "en": [
      "[DNT-UNUSED] Tangmazu Lineage"
+    ]
+   }
+  },
+  "DNT_Viridis_Fang": {
+   "en": "[DNT] Viridi's Fang",
+   "zh_hans": "[DNT] Viridi's Fang",
+   "zh_hant": "[DNT] Viridi's Fang",
+   "colour": "blue",
+   "tags": [],
+   "description": {
+    "zh_hans": [
+     "[DNT] Supports Plant Skills, causing them to Trigger an explosion when they Overgrow. The explosions deal more damage per Poison on the target."
+    ],
+    "zh_hant": [
+     "[DNT] Supports Plant Skills, causing them to Trigger an explosion when they Overgrow. The explosions deal more damage per Poison on the target."
+    ],
+    "en": [
+     "[DNT] Supports Plant Skills, causing them to Trigger an explosion when they Overgrow. The explosions deal more damage per Poison on the target."
     ]
    }
   },

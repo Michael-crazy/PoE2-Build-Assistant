@@ -48,6 +48,11 @@ class PathTests(unittest.TestCase):
         self.assertRegex(pf.cache_path("https://poe2db.tw/us/hover?t=x&c=1"), r"^us/hover@[0-9a-f]{16}\.html$")
         self.assertEqual(pf.normalize("http://poe2db.tw/us/Alchemist's_Genius#x"),
                          pf.normalize("https://poe2db.tw/us/Alchemist%27s_Genius"))
+        # PoE2DB 1.0 serves comma names only percent-encoded; the cache file keeps the comma.
+        self.assertEqual(pf.normalize("https://poe2db.tw/us/Ruzhan,_the_Blazing_Sword"),
+                         "https://poe2db.tw/us/Ruzhan%2C_the_Blazing_Sword")
+        self.assertEqual(pf.cache_path("https://poe2db.tw/us/Ruzhan%2C_the_Blazing_Sword"),
+                         "us/Ruzhan,_the_Blazing_Sword.html")
         for bad in ("https://example.com/us/Rings", "https://poe2db.tw/us/../x"):
             with self.assertRaises(ValueError):
                 pf.cache_path(bad)
@@ -93,6 +98,16 @@ class FetcherTests(unittest.TestCase):
         self.assertIsNone(fetcher(self.cache, self.site, self.clock).page("us", "Nope"))
         self.assertEqual(len(self.site.calls), 1)
         self.assertEqual(self.manifest()["missing"][0]["status"], 404)
+
+    def test_404_for_unencoded_comma_tried_again(self):
+        # Before PoE2DB 1.0 commas were requested unencoded, which now answers 404.
+        (self.cache / "manifest.json").write_text(json.dumps({"pages": [], "missing": [
+            {"url": "https://poe2db.tw/us/Ruzhan,_the_Blazing_Sword", "status": 404, "checked": "2099-01-01T00:00:00+08:00"}]}),
+            encoding="utf-8")
+        self.site.pages["https://poe2db.tw/us/Ruzhan%2C_the_Blazing_Sword"] = "<title>Ruzhan - x</title>"
+        f = fetcher(self.cache, self.site, self.clock)
+        self.assertIn("Ruzhan", f.page("us", "Ruzhan%2C_the_Blazing_Sword"))
+        self.assertEqual([u for u, _ in self.site.calls], ["https://poe2db.tw/us/Ruzhan%2C_the_Blazing_Sword"])
 
     def test_offline_never_fetches(self):
         f = fetcher(self.cache, self.site, self.clock, offline=True)

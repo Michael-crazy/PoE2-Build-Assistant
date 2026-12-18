@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Stackable_Currency",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Stackable_Currency",
     "file": "us/Stackable_Currency.html",
-    "fetched": "2026-11-19T23:28+08:00"
+    "fetched": "2026-12-18T17:15:09+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Stackable_Currency",
     "file": "cn/Stackable_Currency.html",
-    "fetched": "2026-11-19T23:28+08:00"
+    "fetched": "2026-12-18T17:15:14+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Stackable_Currency",
     "file": "tw/Stackable_Currency.html",
-    "fetched": "2026-11-19T23:28+08:00"
+    "fetched": "2026-12-18T17:15:19+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -30,10 +30,10 @@
   "currency_join": "currencies pair by href slug; 'trade_id' is the short id used in '~b/o' / '~price' notes, written by hand for common currencies",
   "summary": {
    "mismatches": 0,
-   "currencies": 257,
-   "trade_ids": 37,
-   "poecharm": {}
-  }
+   "currencies": 276,
+   "trade_ids": 37
+  },
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "currencies": {
   "Adaptive_Alloy": {
@@ -170,6 +170,11 @@
    "zh_hant": "工匠碎片",
    "trade_id": "artificers-shard"
   },
+  "Auric_Gold": {
+   "en": "Auric Gold",
+   "zh_hans": "纯黄之金",
+   "zh_hant": "燦燿金錠"
+  },
   "Black_Scythe_Artifact": {
    "en": "Black Scythe Artifact",
    "zh_hans": "黑镰神器",
@@ -185,6 +190,31 @@
    "en": "Blazing Flux",
    "zh_hans": "炽焰溶剂",
    "zh_hant": "烈火熔劑"
+  },
+  "Bloodstone_of_Sevira": {
+   "en": "Bloodstone of Sevira",
+   "zh_hans": "塞维拉血石",
+   "zh_hant": "瑟薇拉的血石"
+  },
+  "Bloodvial_of_Eldra": {
+   "en": "Bloodvial of Eldra",
+   "zh_hans": "艾德拉血瓶",
+   "zh_hant": "艾爾德拉的血瓶"
+  },
+  "Bloodvial_of_Komaki": {
+   "en": "Bloodvial of Komaki",
+   "zh_hans": "科马基血瓶",
+   "zh_hant": "科馬凱的血瓶"
+  },
+  "Bloodvial_of_Rithva": {
+   "en": "Bloodvial of Rithva",
+   "zh_hans": "里斯瓦血瓶",
+   "zh_hant": "瑞瑟瓦的血瓶"
+  },
+  "Bloodvial_of_Sevira": {
+   "en": "Bloodvial of Sevira",
+   "zh_hans": "塞维拉血瓶",
+   "zh_hant": "瑟薇拉的血瓶"
   },
   "Breach_Splinter": {
    "en": "Breach Splinter",
@@ -252,6 +282,11 @@
    "en": "Crackling Flux",
    "zh_hans": "雷霆溶剂",
    "zh_hant": "碎雷熔劑"
+  },
+  "Crimson_Iron": {
+   "en": "Crimson Iron",
+   "zh_hans": "赤红之铁",
+   "zh_hant": "腥紅鐵錠"
   },
   "Cryptic_Key": {
    "en": "Cryptic Key",
@@ -418,6 +453,11 @@
    "en": "Essence of the Mind",
    "zh_hans": "心灵精华",
    "zh_hant": "心智精髓"
+  },
+  "Eternal_Gold": {
+   "en": "Eternal Gold",
+   "zh_hans": "永恒之金",
+   "zh_hant": "永恆金錠"
   },
   "Exalted_Orb": {
    "en": "Exalted Orb",
@@ -620,6 +660,11 @@
    "zh_hant": "悉妮蔻拉的髮絲",
    "trade_id": "hinekoras-lock"
   },
+  "Incurable_Hide": {
+   "en": "Incurable Hide",
+   "zh_hans": "无愈之皮",
+   "zh_hant": "無救皮革"
+  },
   "Kamasas_Orb_of_Sacrifice": {
    "en": "Kamasa's Orb of Sacrifice",
    "zh_hans": "卡马萨之献祭宝珠",
@@ -755,6 +800,11 @@
    "en": "Liquid Verisium",
    "zh_hans": "液态维金",
    "zh_hant": "液態維里西姆"
+  },
+  "Mark_of_Silas": {
+   "en": "Mark of Silas",
+   "zh_hans": "希拉斯的印记",
+   "zh_hant": "賽拉斯之印"
   },
   "Medveds_Crest_of_the_Circle": {
    "en": "Medved's Crest of the Circle",
@@ -1018,6 +1068,11 @@
    "zh_hans": "防护合金",
    "zh_hant": "防護合金"
   },
+  "Raw_Bloodstone": {
+   "en": "Raw Bloodstone",
+   "zh_hans": "原生血石",
+   "zh_hant": "粗劣血石"
+  },
   "Reaver_Catalyst": {
    "en": "Reaver Catalyst",
    "zh_hans": "袭击催化剂",
@@ -1120,6 +1175,31 @@
    "zh_hans": "符文碎片",
    "zh_hant": "符文斷片"
   },
+  "Sanguar_Oil": {
+   "en": "Sanguar Oil",
+   "zh_hans": "血兽油脂",
+   "zh_hant": "腥紅銀錠"
+  },
+  "Sanguar_Resin": {
+   "en": "Sanguar Resin",
+   "zh_hans": "血兽树脂",
+   "zh_hant": "腥紅銅錠"
+  },
+  "Sanguar_Thread": {
+   "en": "Sanguar Thread",
+   "zh_hans": "血兽丝线",
+   "zh_hant": "腥紅皮革"
+  },
+  "Sanguine_Iron": {
+   "en": "Sanguine Iron",
+   "zh_hans": "血色之铁",
+   "zh_hant": "緋紅鐵錠"
+  },
+  "Scarlet_Hide": {
+   "en": "Scarlet Hide",
+   "zh_hans": "猩红之皮",
+   "zh_hant": "鮮紅皮革"
+  },
   "Scroll_of_Wisdom": {
    "en": "Scroll of Wisdom",
    "zh_hans": "知识卷轴",
@@ -1150,6 +1230,11 @@
    "en": "Sovereign Alloy",
    "zh_hans": "君王合金",
    "zh_hant": "君主合金"
+  },
+  "Sovereign_Iron": {
+   "en": "Sovereign Iron",
+   "zh_hans": "君王之铁",
+   "zh_hant": "君王鐵錠"
   },
   "Starlit_Ore": {
    "en": "Starlit Ore",
@@ -1277,6 +1362,11 @@
    "zh_hans": "乌崔德的圣杯徽记",
    "zh_hant": "烏特雷的聖杯之徽"
   },
+  "Undying_Hide": {
+   "en": "Undying Hide",
+   "zh_hans": "不朽之皮",
+   "zh_hant": "不死皮革"
+  },
   "Uul-Netols_Catalyst": {
    "en": "Uul-Netol's Catalyst",
    "zh_hans": "乌尔尼多催化剂",
@@ -1327,6 +1417,11 @@
    "en": "Verisium",
    "zh_hans": "维金",
    "zh_hant": "維里西姆"
+  },
+  "Vermilion_Gold": {
+   "en": "Vermilion Gold",
+   "zh_hans": "赤红之金",
+   "zh_hant": "朱紅金錠"
   },
   "Void_Flux": {
    "en": "Void Flux",

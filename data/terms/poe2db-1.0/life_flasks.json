@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Life_Flasks",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Life_Flasks",
     "file": "us/Life_Flasks.html",
-    "fetched": "2026-11-17T22:11+08:00"
+    "fetched": "2026-12-18T17:11:50+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Life_Flasks",
     "file": "cn/Life_Flasks.html",
-    "fetched": "2026-11-17T22:12+08:00"
+    "fetched": "2026-12-18T17:11:55+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Life_Flasks",
     "file": "tw/Life_Flasks.html",
-    "fetched": "2026-11-17T22:12+08:00"
+    "fetched": "2026-12-18T17:12:00+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -46,20 +46,9 @@
    "pob_joined": 57,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 7,
-   "poecharm": {
-    "mod_lines": {
-     "agree": 12,
-     "differ": 2,
-     "absent": 0
-    },
-    "names": {
-     "agree": 7,
-     "differ": 0,
-     "absent": 5
-    }
-   }
-  }
+   "pob_only": 324
+  },
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "mods": {
   "FlaskChanceRechargeOnKill1": {

@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Skill_Gems",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Skill_Gems",
     "file": "us/Skill_Gems.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T16:36:20+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Skill_Gems",
     "file": "cn/Skill_Gems.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T17:14:36+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Skill_Gems",
     "file": "tw/Skill_Gems.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T17:14:41+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -29,25 +29,15 @@
   ],
   "gem_join": "gems pair by href slug; 'pob' holds PoB Data/Gems.lua ids joined by English name",
   "summary": {
-   "mismatches": 7,
-   "gems": 400,
-   "pob_joined": 380,
+   "mismatches": 0,
+   "gems": 539,
+   "pob_joined": 519,
    "missing_in_pob": 20,
-   "poecharm": {
-    "mod_lines": {
-     "agree": 0,
-     "differ": 0,
-     "absent": 0
-    },
-    "names": {
-     "agree": 300,
-     "differ": 8,
-     "absent": 92
-    }
+   "kept_from_previous": {
+    "gems": 11
    }
   },
-  "added_2026_12_12": "gems from PoE2DB pages fetched 2026-12-12 (1.0 names); older entries kept only where the gem is gone from the page",
-  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "gems": {
   "Abyssal_Pact": {
@@ -2111,6 +2101,18 @@
     "grantedEffectId": "FeastOfFleshPlayer"
    }
   },
+  "Feasting_Blade": {
+   "en": "Feasting Blade",
+   "zh_hans": "噬血之刃",
+   "zh_hant": "狂宴之刃",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemBloodHarvestReservation",
+    "variantId": "BloodHarvestReservation",
+    "grantedEffectId": "BloodHarvestReservationPlayer"
+   }
+  },
   "Feral_Invocation": {
    "en": "Feral Invocation",
    "zh_hans": "野性召唤",
@@ -3859,6 +3861,18 @@
     "grantedEffectId": "ParryPlayer"
    }
   },
+  "Perfect_Draw": {
+   "en": "Perfect Draw",
+   "zh_hans": "完美引弓",
+   "zh_hant": "完美拔刀",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemPerfectDraw",
+    "variantId": "PerfectDraw",
+    "grantedEffectId": "PerfectDrawPlayer"
+   }
+  },
   "Perfect_Squall": {
    "en": "Perfect Squall",
    "pob": {
@@ -4336,6 +4350,18 @@
    },
    "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
    "zh_hant": "導轉偏移"
+  },
+  "Reflection": {
+   "en": "Reflection",
+   "zh_hans": "镜像",
+   "zh_hant": "倒影",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemReflection",
+    "variantId": "Reflection",
+    "grantedEffectId": "ReflectionPlayer"
+   }
   },
   "Refutation": {
    "en": "Refutation",

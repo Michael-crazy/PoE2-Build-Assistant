@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Support_Gems",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Support_Gems",
     "file": "us/Support_Gems.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T16:36:26+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Support_Gems",
     "file": "cn/Support_Gems.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T17:15:39+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Support_Gems",
     "file": "tw/Support_Gems.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T17:15:44+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -29,25 +29,15 @@
   ],
   "gem_join": "gems pair by href slug; 'pob' holds PoB Data/Gems.lua ids joined by English name",
   "summary": {
-   "mismatches": 19,
-   "gems": 614,
-   "pob_joined": 568,
-   "missing_in_pob": 46,
-   "poecharm": {
-    "mod_lines": {
-     "agree": 0,
-     "differ": 0,
-     "absent": 0
-    },
-    "names": {
-     "agree": 512,
-     "differ": 8,
-     "absent": 94
-    }
+   "mismatches": 0,
+   "gems": 727,
+   "pob_joined": 657,
+   "missing_in_pob": 70,
+   "kept_from_previous": {
+    "gems": 3
    }
   },
-  "added_2026_12_12": "gems from PoE2DB pages fetched 2026-12-12 (1.0 names); older entries kept only where the gem is gone from the page",
-  "updated_2026_12_14": "names PoE2DB changed after 2026-12-12 (pages fetched 2026-12-14); Simplified where translated, else Traditional"
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "gems": {
   "Abiding_Hex": {
@@ -2464,6 +2454,24 @@
     ]
    }
   },
+  "DNT_Additional_Maximum_Stage_Support": {
+   "en": "[DNT] Additional Maximum Stage Support",
+   "zh_hans": "[DNT] Additional Maximum Stage Support",
+   "zh_hant": "[DNT] Additional Maximum Stage Support",
+   "colour": "blue",
+   "tags": [],
+   "description": {
+    "zh_hans": [
+     "[DNT] Supports Skills which Gain Stages, causing them to have an additional maximum Stage."
+    ],
+    "zh_hant": [
+     "[DNT] Supports Skills which Gain Stages, causing them to have an additional maximum Stage."
+    ],
+    "en": [
+     "[DNT] Supports Skills which Gain Stages, causing them to have an additional maximum Stage."
+    ]
+   }
+  },
   "DNT_Arbiters_Calling": {
    "en": "[DNT] Arbiters Calling",
    "colour": "",
@@ -2477,6 +2485,24 @@
     ],
     "en": [
      "[DNT-UNUSED] Description"
+    ]
+   }
+  },
+  "DNT_Empower_For_Blades_Support": {
+   "en": "[DNT] Empower For Blades Support",
+   "zh_hans": "[DNT] Empower For Blades Support",
+   "zh_hant": "[DNT] Empower For Blades Support",
+   "colour": "green",
+   "tags": [],
+   "description": {
+    "zh_hans": [
+     "[DNT] Supports Skills which can generate Charges. Generating a Frenzy Charge with Supported Skills will Empower your next Attack to Trigger Buried Blades."
+    ],
+    "zh_hant": [
+     "[DNT] Supports Skills which can generate Charges. Generating a Frenzy Charge with Supported Skills will Empower your next Attack to Trigger Buried Blades."
+    ],
+    "en": [
+     "[DNT] Supports Skills which can generate Charges. Generating a Frenzy Charge with Supported Skills will Empower your next Attack to Trigger Buried Blades."
     ]
    }
   },
@@ -2512,6 +2538,24 @@
     ]
    }
   },
+  "DNT_Surprise_Attack": {
+   "en": "[DNT] Surprise Attack",
+   "zh_hans": "[DNT] Surprise Attack",
+   "zh_hant": "[DNT] Surprise Attack",
+   "colour": "",
+   "tags": [],
+   "description": {
+    "zh_hans": [
+     "[DNT] Supports skills that Hit, granting more critical strike chance and critical damage bonus to those skills when used from stealth."
+    ],
+    "zh_hant": [
+     "[DNT] Supports skills that Hit, granting more critical strike chance and critical damage bonus to those skills when used from stealth."
+    ],
+    "en": [
+     "[DNT] Supports skills that Hit, granting more critical strike chance and critical damage bonus to those skills when used from stealth."
+    ]
+   }
+  },
   "DNT_Tangmazu_Lineage": {
    "en": "[DNT] Tangmazu Lineage",
    "colour": "green",
@@ -2541,6 +2585,24 @@
     ],
     "en": [
      "[DNT] Supports Mark Skills. Trigger Savage Snare when you Mark targets with Supported Skills."
+    ]
+   }
+  },
+  "DNT_Viridis_Fang": {
+   "en": "[DNT] Viridi's Fang",
+   "zh_hans": "[DNT] Viridi's Fang",
+   "zh_hant": "[DNT] Viridi's Fang",
+   "colour": "blue",
+   "tags": [],
+   "description": {
+    "zh_hans": [
+     "[DNT] Supports Plant Skills, causing them to Trigger an explosion when they Overgrow. The explosions deal more damage per Poison on the target."
+    ],
+    "zh_hant": [
+     "[DNT] Supports Plant Skills, causing them to Trigger an explosion when they Overgrow. The explosions deal more damage per Poison on the target."
+    ],
+    "en": [
+     "[DNT] Supports Plant Skills, causing them to Trigger an explosion when they Overgrow. The explosions deal more damage per Poison on the target."
     ]
    }
   },

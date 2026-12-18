@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Spirit_Gems",
-  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
+  "site_version": null,
   "sources": [
    {
     "url": "https://poe2db.tw/us/Spirit_Gems",
     "file": "us/Spirit_Gems.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T16:36:30+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Spirit_Gems",
     "file": "cn/Spirit_Gems.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T17:15:00+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Spirit_Gems",
     "file": "tw/Spirit_Gems.html",
-    "fetched": "2026-11-17T22:13+08:00"
+    "fetched": "2026-12-18T17:15:05+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
+  "manifest_license_note": null,
   "languages": [
    "en",
    "zh_hans",
@@ -30,23 +30,11 @@
   "gem_join": "gems pair by href slug; 'pob' holds PoB Data/Gems.lua ids joined by English name",
   "summary": {
    "mismatches": 0,
-   "gems": 53,
-   "pob_joined": 53,
-   "missing_in_pob": 0,
-   "poecharm": {
-    "mod_lines": {
-     "agree": 0,
-     "differ": 0,
-     "absent": 0
-    },
-    "names": {
-     "agree": 44,
-     "differ": 4,
-     "absent": 5
-    }
-   }
+   "gems": 60,
+   "pob_joined": 60,
+   "missing_in_pob": 0
   },
-  "added_2026_12_12": "gems from PoE2DB pages fetched 2026-12-12 (1.0 names); older entries kept only where the gem is gone from the page"
+  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
  },
  "gems": {
   "Alchemists_Boon": {

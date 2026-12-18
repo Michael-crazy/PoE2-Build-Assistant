@@ -1,8 +1,8 @@
 {
   "_note": "POBG for the trial package (A01): the user's fork of GGaryyy/POBG (MIT) with Simplified Chinese, native Windows, the PoB gem index and the assistant's PoB engine. requirements: POBG's uv.lock resolved for Windows x64, CPython 3.12 (ops/build_u01_package.py installs them with --no-deps).",
   "repository": "https://github.com/Michael-crazy/POBG.git",
-  "branch": "poe2-assistant",
-  "commit": "291296eec09f17211085292eacf0705807b2d5e0",
+  "branch": "claude/pobg-data-1.0",
+  "commit": "12faf682339805a3d1177cfaafcf89e971bb7a77",
   "requirements": [
     "annotated-types==0.8.0",
     "anyio==4.16.0",
