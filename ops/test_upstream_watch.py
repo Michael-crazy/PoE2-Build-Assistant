@@ -493,5 +493,50 @@ class ReleaseFlowTests(unittest.TestCase):
         self.assertIsNone(request.get_header("Authorization"))
 
 
+class PobgNoticeTests(unittest.TestCase):
+    """Stage 5: a new upstream POBG commit is notified once (ops/pobg_follow.py merges it by hand)."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.logs = []
+        self.w = uw.Watcher({**uw.load_config("/nonexistent.json"), "state": self.tmp.name, "notify": "dry-run"},
+                            log=self.logs.append)
+        self.pin = {"upstream": "https://example.invalid/POBG.git", "upstream_branch": "main", "upstream_base": "a" * 40}
+        self.w.home_file = lambda path: json.dumps(self.pin)
+        self.head = "a" * 40
+        self.w.pobg_status = lambda pin: {"new": self.head != pin["upstream_base"], "upstream_head": self.head,
+                                          "upstream_base": pin["upstream_base"]}
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def notices(self):
+        return [m for m in self.logs if m.startswith("[通知文案]") and "POBG" in m]
+
+    def test_once_per_new_upstream_commit(self):
+        state = {}
+        self.w.pobg_notice(state)
+        self.assertEqual(self.notices(), [])
+        self.head = "b" * 40
+        self.w.pobg_notice(state)
+        self.w.pobg_notice(state)
+        self.assertEqual(len(self.notices()), 1)
+        self.assertIn("bbbbbbb", self.notices()[0])
+        self.assertIn("pobg_follow.py merge", self.notices()[0])
+        self.head = "c" * 40
+        self.w.pobg_notice(state)
+        self.assertEqual(len(self.notices()), 2)
+
+    def test_errors_and_switch_do_not_stop_the_check(self):
+        def broken(path):
+            raise uw.StepFailed("no home")
+        self.w.home_file = broken
+        self.w.pobg_notice({})
+        self.assertTrue(any("POBG 上游检查失败" in m for m in self.logs))
+        self.w.config["pobg_watch"] = False
+        self.w.home_file = lambda path: 1 / 0
+        self.w.pobg_notice({})
+
+
 if __name__ == "__main__":
     unittest.main()

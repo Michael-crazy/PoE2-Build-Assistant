@@ -47,6 +47,9 @@ import sys
 import time
 import urllib.request
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pobg_follow  # noqa: E402
+
 CST = timezone(timedelta(hours=8))
 HOME = Path.home()
 STATE = HOME / ".local/state/poe2-assistant"
@@ -99,6 +102,7 @@ DEFAULTS = {
     "release_repo": "Michael-crazy/PoE2-Build-Assistant",
     "release_api": "https://api.github.com",  # "off": do not read the build result (drills)
     "release_check_delay": 3600,          # seconds after the tag push before the build result is read
+    "pobg_watch": True,                   # notify once per new upstream POBG commit (ops/pobg_follow.py merges)
 }
 
 
@@ -431,6 +435,7 @@ class Watcher:
                     self.log(f"{key}: {found['tag']} 上次失败，未重试（--retry 可重试）")
                     found = None
                 targets[key] = found
+            self.pobg_notice(state)
             try:
                 leagues = self.trade_leagues()
             except Exception as error:  # the daily season check must not block tag runs
@@ -453,6 +458,32 @@ class Watcher:
             self.save_state(state)
             self.log(f"开始运行 {run_id}：{describe(targets)}（{reason}）")
             return self.execute(run, state)
+
+    def pobg_status(self, pin):
+        return pobg_follow.status(pin)
+
+    def pobg_notice(self, state):
+        """Upstream POBG has no release tags: notify once per new upstream commit the fork has not merged.
+        Merging is by hand with ops/pobg_follow.py (its checks need a decision on new tools)."""
+        if not self.config.get("pobg_watch", True):
+            return
+        try:
+            pin = json.loads(self.home_file("sources/pobg.json"))
+            if not pin.get("upstream"):
+                return
+            info = self.pobg_status(pin)
+        except Exception as error:  # the daily check must not stop on this
+            self.log(f"POBG 上游检查失败：{error}")
+            return
+        seen = state.setdefault("pobg", {})
+        if info["new"] and seen.get("notified") != info["upstream_head"]:
+            notify(self.config, f"PoE2 助手：POBG 上游有新提交 {info['upstream_head'][:7]}"
+                                f"（fork 已合并到 {info['upstream_base'][:7]}）。在助手仓库运行 "
+                                "python3 -B ops/pobg_follow.py merge --work <目录> 合并并检查，见 docs/mcp.md。",
+                   log=self.log)
+            seen["notified"] = info["upstream_head"]
+        elif not info["new"]:
+            seen.pop("notified", None)
 
     def release(self):
         with self.locked():

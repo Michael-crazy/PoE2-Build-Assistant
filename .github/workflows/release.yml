@@ -49,6 +49,12 @@ jobs:
         run: |
           python3 -B ops/release_plan.py >> "$GITHUB_OUTPUT"
           grep '^reason=' "$GITHUB_OUTPUT" | tail -1 | cut -d= -f2- >> "$GITHUB_STEP_SUMMARY"
+      - name: MCP data belongs to this release
+        # data/zh_cn/manifest.json at sources/pobg.json's commit (cloned by the check) against the PoB pin
+        # and the assistant's terms. Failing here stops the release before anything is built or tagged;
+        # ops/release_build.py checks again with the PoB checkout (latest tree version).
+        if: steps.plan.outputs.publish == 'true'
+        run: python3 -B ops/pobg_release_check.py
 
   release:
     needs: plan

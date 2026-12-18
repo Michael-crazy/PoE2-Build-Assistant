@@ -13,7 +13,7 @@
 - **查价与 PoB 市集交易**：PoB 自带的市集交易（Trader）支持国服；按当前 BD 和槽位生成市集筛选，搜出候选后逐件试穿，按“每 1 神圣石带来的提升”排序。浮层显示挂单价和性价比，跨通货用同服同赛季的汇率换算（国际服取自 poe.ninja；国服取自 poecurrency.top，助手每小时最多更新一次，取不到时用 PoB 选项里填写的后备汇率）。
 - **自带市集窗口**：助手里直接打开官方市集网页，每条结果旁显示这件装备对当前 BD 的试算和性价比。
 - **导入国服角色**：在 PoB 导入页贴 WeGame 分享链接，导入装备、天赋、珠宝和技能。
-- **MCP（在 Claude、ChatGPT、Cursor、Gemini 等 AI 客户端里问 BD）**：安装包带 [POBG](https://github.com/Michael-crazy/POBG)，通过本地 MCP 用中文查询技能、天赋、词缀，生成 BD（带 PoB 导入码），或读取“我 PoB 里当前 BD 的 DPS 和抗性”。数字由包里的 PoB 引擎计算。双击包里的 `显示MCP配置.cmd` 得到各客户端（Claude Code/桌面版、Cursor、VS Code、Gemini CLI、Codex、ChatGPT 桌面版、Cherry Studio）的配置写法。
+- **MCP（在 Claude、ChatGPT、Cursor、Gemini 等 AI 客户端里问 BD）**：安装包带 [POBG](https://github.com/Michael-crazy/POBG)，通过本地 MCP 用中文查询技能、天赋、词缀，生成 BD（带 PoB 导入码），或读取“我 PoB 里当前 BD 的 DPS 和抗性”。数字由包里的 PoB 引擎计算。双击包里的 `显示MCP配置.cmd` 得到各客户端（Claude Code/桌面版、Cursor、VS Code、Gemini CLI、Codex、ChatGPT 桌面版、Cherry Studio）的配置写法。数据跟着助手更新，配置和维护见 [docs/mcp.md](docs/mcp.md)。
 - **导出 .build**：复用 PoB 上游功能导出游戏内 Build Planner 可读取的文件。
 
 ## 效果截图
@@ -52,7 +52,7 @@ PoB 与 EE2 的改动都是叠在固定上游提交上的补丁提交，跟随�
 - [助手外壳与后端接口](sources/assistant-shell.md)、[PoB 试算契约](sources/pob-trial-contract.md)、[提升指标](sources/upgrade-value.md)
 - [PoB 汉化数据](sources/pob-localization.md)、[术语规则](sources/terminology.md)、[装备文本解析](sources/equipment-clipboard.md)
 - [市集预览接口](sources/web-preview.md)、[国服市集调研](sources/tencent-trade-research.md)、[整套估价](sources/build-estimate.md)
-- [MCP 输入校验](sources/guide-mcp.md)、[攻略输入契约](sources/guide-input-contract.md)
+- [MCP 使用、数据更新与上游跟进](docs/mcp.md)、[MCP 服务](sources/pobg-service.md)、[MCP 输入校验](sources/guide-mcp.md)、[攻略输入契约](sources/guide-input-contract.md)
 
 ## 数据来源与许可
 

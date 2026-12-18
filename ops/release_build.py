@@ -5,10 +5,14 @@
 1. Version: `--tag` must be `v` + the newest entry of release/changelog.txt.
 2. Sources: PoB, EE2 and POBG at the commits pinned in sources/pob-branch.json (head), ee2.json
    (head) and pobg.json (commit), fetched from each pin's `repository` (override with --pob-repo,
-   --ee2-repo, --pobg-repo, e.g. a local mirror).
+   --ee2-repo, --pobg-repo, e.g. a local mirror). Then ops/pobg_release_check.py on those checkouts:
+   the MCP data (POBG's data/zh_cn) must be generated from this PoB and the assistant's terms; with
+   --publish a problem stops the release, without it is printed.
 3. Assistant: the asset `assistant-<EE2 commit>.zip` of an earlier release is reused when one exists
    (players then download nothing for the assistant); otherwise EE2 is built (Node 24 on PATH).
 4. Package: ops/build_u01_package.py -> <work>/out (ZIP, assistant zip, release-branch/, SHA256SUMS).
+   Then ops/pobg_smoke.py starts the package's MCP server with the package's own Python and calls a few
+   tools with Simplified Chinese names; a failure stops here (--no-smoke skips it, rehearsals only).
 5. Release branch: <work>/release-branch-git holds the new commit for the PoB fork's branch
    `assistant-release` (the files PoB's updater fetches one by one).
 6. Notes: <work>/out/notes.md from release/notes.md.
@@ -31,6 +35,8 @@ import tarfile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_u01_package as package  # noqa: E402
+import pobg_release_check  # noqa: E402
+import pobg_smoke  # noqa: E402
 
 RELEASE_REPO = "Michael-crazy/PoE2-Build-Assistant"
 BRANCH_REMOTE = "git@github.com:Michael-crazy/PathOfBuilding-PoE2.git"
@@ -177,6 +183,21 @@ def tag_target(tag, target, remote="origin"):
     return ["--verify-tag"]
 
 
+def smoke(pob, version):
+    """The packaged MCP server answers (ops/pobg_smoke.py with the package's Python); stop otherwise."""
+    python = pob / "python" / ("python.exe" if sys.platform == "win32" else "python")
+    if not python.is_file():
+        raise SystemExit(f"包里没有 {python}：这个系统上跑不了打包版冒烟测试，演练时加 --no-smoke")
+    result = pobg_smoke.check(pob, str(python), expect_version=version)
+    for name, text in result.get("calls", {}).items():
+        log(f"MCP {name}: {text[:120]!r}")
+    if not result["ok"]:
+        for problem in result["problems"]:
+            log(f"MCP 冒烟测试：{problem}")
+        raise SystemExit("打包版 MCP 服务冒烟测试没过，不发布（ops/pobg_smoke.py）")
+    log(f"MCP 冒烟测试通过：{len(result['tools'])} 个工具")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--work", type=Path, required=True, help="工作目录（源码、缓存、输出）")
@@ -194,6 +215,7 @@ def main():
     parser.add_argument("--assistant", type=Path, help="直接用这个 EE2 win-unpacked 目录（本机演练），不构建也不复用")
     parser.add_argument("--publish", action="store_true", help="建 Release、上传、推发布分支")
     parser.add_argument("--target", help="与 --publish 一起用：tag 还不存在时由 Release 在这个提交上创建")
+    parser.add_argument("--no-smoke", action="store_true", help="本机演练用：不启动包里的 MCP 服务做冒烟测试；发布时不能用")
     args = parser.parse_args()
 
     work = args.work.resolve()
@@ -203,12 +225,13 @@ def main():
         raise SystemExit(f"tag {args.tag} 与 release/changelog.txt 最新版本 {tag} 不一致")
     if args.target and not args.publish:
         raise SystemExit("--target 只和 --publish 一起用")
+    if args.no_smoke and args.publish:
+        raise SystemExit("--no-smoke 只用于本机演练，不能和 --publish 一起用")
     tag_flags = ["--verify-tag"]
     if args.target:  # checked before building: an existing tag is never moved
         tag_flags = tag_target(tag, args.target)
     release_base = args.release_base or f"https://github.com/{args.release_repo}/releases/download"
     log(f"版本 {tag}（{date}）")
-
     sources = pins()
     if args.pob_commit:
         if args.publish:
@@ -219,6 +242,12 @@ def main():
     for key in ("pob", "pobg"):
         repository, commit = sources[key]
         checkouts[key] = fetch(overrides[key] or repository, commit, work / "src" / key)
+    # The MCP data (data/zh_cn in the POBG checkout) must belong to this release's PoB and terms.
+    problems, _ = pobg_release_check.check(ROOT, checkouts["pobg"], checkouts["pob"])
+    for problem in problems:
+        log(f"MCP 数据：{problem}")
+    if problems and args.publish:
+        raise SystemExit("MCP 数据（POBG 的 data/zh_cn）和这次发版对不上，不发布（ops/pobg_release_check.py）")
     pob_export = export(checkouts["pob"], sources["pob"][1], work / "pob-export")
 
     ee2_commit = sources["ee2"][1]
@@ -243,6 +272,8 @@ def main():
                   pob_commit=sources["pob"][1], assistant_zip=assistant_zip,
                   assistant_url=assistant_url, branch=args.branch, raw_base=args.raw_base,
                   release_base=release_base)
+    if not args.no_smoke:
+        smoke(out / package.NAME / "PoB", version)
     repo = release_branch(out, work, args.branch_remote, args.branch, tag)
     notes_file = notes(out, version, date, reused=bool(found))
     assets = [out / f"{package.ZIP_NAME}-{tag}.zip", out / "SHA256SUMS.txt"]
