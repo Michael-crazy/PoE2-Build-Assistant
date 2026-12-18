@@ -242,5 +242,18 @@ class P05bTableTests(unittest.TestCase):
     def test_cannon_base_page_feeds_crossbow_mods(self):
         self.assertIn("Trarthan_Cannon", terms.SUBPAGES["Crossbows"])
 
+    def test_shield_items_come_from_the_type_pages(self):
+        # PoE2DB 1.0: Shields is a hub page; the shields are on Tower_Shields, Crest_Shields and Targes.
+        self.assertEqual(terms.SUBPAGES["Shields"], ["Tower_Shields", "Crest_Shields", "Targes"])
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = Path(tmp)
+            (cache / "manifest.json").write_text(json.dumps({"pages": [], "missing": []}))
+            for side in ("us", "cn"):
+                (cache / f"Shields.{side}.html").write_text("<html></html>", encoding="utf-8")
+                shutil.copyfile(FIXTURE / side / "Rings.html", cache / f"Tower_Shields.{side}.html")
+            items = terms._items(cache, "Shields", terms._read_pages(cache, "Shields"))
+        self.assertEqual(items["us"], terms.parse_items(load("us")))
+        self.assertEqual(sorted(items), ["cn", "us"])
+
 if __name__ == "__main__":
     unittest.main()

@@ -572,13 +572,16 @@ _ATTRS = ("str", "dex", "int", "str_dex", "str_int", "dex_int")
 SUBPAGES = {
     "Body_Armours": [f"Body_Armours_{a}" for a in _ATTRS + ("str_dex_int",)],
     **{c: [f"{c}_{a}" for a in _ATTRS] for c in ("Helmets", "Gloves", "Boots")},
-    # PoE2DB 1.0 (2026-12) dropped Shields_str/_str_dex/_str_int (404); shield mods are on Tower_Shields.
-    "Shields": ["Tower_Shields"],
+    # PoE2DB 1.0 (2026-12) dropped Shields_str/_str_dex/_str_int (404): Shields is a hub page now, and the
+    # shields (with their own mods) are on one page per type (ITEM_SUBPAGES).
+    "Shields": ["Tower_Shields", "Crest_Shields", "Targes"],
     "Jewels": ["Ruby", "Emerald", "Sapphire", "Diamond", "Timeless_Jewel", "Basic_Jewel"],
     # Mods that only spawn on the "cannon" base (grenade cooldown suffixes) are on its own
     # base page, not on the class page.
     "Crossbows": ["Trarthan_Cannon"],
 }
+# Class pages whose base types and uniques are on their SUBPAGES too (the class page lists none or some).
+ITEM_SUBPAGES = {"Shields"}
 SIDES = ("us",) + tuple(side for _, side in LANGS)
 CURRENCY_PAGES = {"Stackable_Currency"}
 # Short currency ids used in "~b/o 5 exalted" price notes (PoE2 trade site), by page slug.
@@ -674,6 +677,19 @@ def _modsviews(pages):
     return data
 
 
+def _items(cache, item_class, pages):
+    """{side: (bases, uniques)} from the class page, plus its sub pages for ITEM_SUBPAGES."""
+    sources = [pages] + ([_read_pages(cache, p) for p in SUBPAGES[item_class]] if item_class in ITEM_SUBPAGES else [])
+    items = {}
+    for source in sources:
+        for side, page in source.items():
+            bases, uniques = items.setdefault(side, ({}, {}))
+            more_bases, more_uniques = parse_items(page)[:2]
+            bases.update({k: v for k, v in more_bases.items() if k not in bases})
+            uniques.update({k: v for k, v in more_uniques.items() if k not in uniques})
+    return items
+
+
 def build_class(cache, item_class, manifest, resolve_id=None):
     """Returns (table, mismatches, us ModsView data list). Missing tw pages are skipped.
 
@@ -703,7 +719,7 @@ def build_class(cache, item_class, manifest, resolve_id=None):
         _, page_mm = pair_mods(data["us"], data.get("cn"), data.get("tw"), socketables, mods, resolve_id)
         mismatches += [dict(m, page=page) for m in page_mm]
         us_data.append(data["us"])
-    items = {side: parse_items(page) for side, page in pages.items()}
+    items = _items(cache, item_class, pages)
     bases, base_mm = pair_items(items["us"][0], items["cn"][0], "base", items.get("tw", (None,))[0])
     uniques, unique_mm = pair_items(items["us"][1], items["cn"][1], "unique", items.get("tw", (None, None))[1])
     meta = _metadata(item_class, pages, manifest,
