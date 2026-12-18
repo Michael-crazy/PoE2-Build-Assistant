@@ -29,7 +29,7 @@ python3 -B ops/pobg_data.py --pobg <POBG fork 检出> --engine <PoB 检出> [--c
 | 步骤 | 做什么 | 依据 |
 | --- | --- | --- |
 | `passives` | 天赋树：PoB 引擎 `src/TreeData/<最新>/tree.lua` 的节点和词条 + 编年史 1.0 树文件的位置，简体名和简体词条用助手的 `passives.json`（`ops/pobg_tree.py`） | 树版本跟引擎走 |
-| `items` | 底子、暗金、词缀（POBG `collect_items`，`/us/` 和 `/cn/` 页） | 1.0 起盾牌词缀在 `Tower_Shields` 页，`Shields_str*` 三页已经 404 |
+| `items` | 底子、暗金、词缀（POBG `collect_items`，`/us/` 和 `/cn/` 页） | 1.0 起 `Shields` 是目录页，盾牌和它们的词缀在 `Tower_Shields`、`Crest_Shields`、`Targes` 三页，`Shields_str*` 三页已经 404 |
 | `currency` | 通货（POBG `collect_currency`） | |
 | `glossary` | 关键词表（POBG `src.zh_cn.overlay glossary`，`Keywords` 页 us/cn） | |
 | `gems` | 技能、精魄、辅助宝石（POBG `collect_gems`，英文宝石页） | |

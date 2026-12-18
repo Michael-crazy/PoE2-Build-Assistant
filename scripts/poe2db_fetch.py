@@ -57,7 +57,9 @@ DEFAULT_CACHE = (Path(os.environ["POE2DB_CACHE"]) if os.environ.get("POE2DB_CACH
 DELAY = 4.0
 RETRY_WAIT = 15.0
 GONE = (404, 410)
-SAFE = "/_-.,()!~*'+:"
+# "," stays encoded: PoE2DB 1.0 answers 404 for /us/Ruzhan,_the_Blazing_Sword but
+# serves /us/Ruzhan%2C_the_Blazing_Sword.
+SAFE = "/_-.()!~*'+:"
 KEEP_SUFFIX = (".json", ".js", ".lua", ".txt", ".xml")
 GEM_INDEXES = ("Skill_Gems", "Support_Gems", "Spirit_Gems", "Meta_Skill_Gem")
 GEM_LINK = re.compile(r'<a class="gem[a-z_]*"[^>]*href="/us/([^"#?]+)"')
@@ -180,9 +182,11 @@ class Fetcher:
                 continue
         for entry in manifest["missing"]:
             try:
-                missing[normalize(entry["url"])] = entry
+                url = normalize(entry["url"])
             except (KeyError, ValueError):
                 continue
+            if url == entry["url"]:  # a 404 for an older spelling (an unencoded ",") is tried again
+                missing[url] = entry
         self._index = (pages, missing)
         return self._index
 
