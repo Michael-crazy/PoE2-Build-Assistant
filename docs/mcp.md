@@ -57,8 +57,10 @@ python3 -B ops/poe2db_update.py --engine <PoB 检出> --pobg <POBG fork 检出> 
 python3 -B ops/pobg_data.py --pobg <POBG fork 检出> --engine <PoB 检出> [--cache <目录>] [--offline]
 ```
 
-**缓存**：PoE2DB 页面缓存默认在 `/mnt/project-files/cache/poe2db-cache`，用 `--cache <目录>` 换到别处。
-`--offline` 只用缓存、不联网。
+**缓存**：PoE2DB 页面缓存的位置按顺序取：环境变量 `POE2DB_CACHE`；`/mnt/project-files/cache/poe2db-cache`（存在时）；
+否则 `~/.local/state/` 下的默认目录。也可以用 `--cache <目录>` 直接指定。`--offline` 只用缓存、不联网。
+
+生成器、各步骤和 `manifest.json` 每个字段的说明见 [sources/pobg-data.md](../sources/pobg-data.md)。
 
 跑完之后：
 
