@@ -48,7 +48,12 @@ SITE = "https://poe2db.tw"
 HOST = "poe2db.tw"
 LANGS = ("us", "cn", "tw")
 AGENT = "Mozilla/5.0 (poe2-assistant; low-rate cache)"
-DEFAULT_CACHE = Path.home() / ".local/state/poe2-assistant/poe2db-cache"
+# The page cache every PoE2DB step reads: $POE2DB_CACHE, else the project's shared folder when it is there
+# (sessions and the POBG generator share one copy, so a page is fetched once), else the user's state folder.
+SHARED_CACHE = Path("/mnt/project-files/cache/poe2db-cache")
+DEFAULT_CACHE = (Path(os.environ["POE2DB_CACHE"]) if os.environ.get("POE2DB_CACHE")
+                 else SHARED_CACHE if SHARED_CACHE.is_dir()
+                 else Path.home() / ".local/state/poe2-assistant/poe2db-cache")
 DELAY = 4.0
 RETRY_WAIT = 15.0
 GONE = (404, 410)

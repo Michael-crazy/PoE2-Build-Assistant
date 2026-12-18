@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import poe2db_fetch  # noqa: E402
 
-DEFAULT_CACHE = Path.home() / ".local/state/poe2-assistant/poe2db-cache"
+DEFAULT_CACHE = poe2db_fetch.DEFAULT_CACHE
 DEFAULT_OUT = ROOT / "data/terms/poe2db-1.0/names/item_classes.json"
 TITLE = re.compile(r"<title>([^<]*?) - ")
 

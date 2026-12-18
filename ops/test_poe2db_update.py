@@ -38,10 +38,12 @@ class UpdateTests(unittest.TestCase):
             up.main(["--engine", "/e", "--offline", "--out-root", tmp, "--pobg", "/g"])
         scripts = [Path(str(c.args[0])).name for c in run.call_args_list]
         self.assertEqual(scripts, ["poe2db_terms.py", "poe2db_item_classes.py", "poe2db_keywords.py",
-                                   "poe2db_passive_pages.py", "pob_localization.py", "poe2db_consistency.py"])
+                                   "poe2db_passive_pages.py", "pob_localization.py", "pobg_data.py",
+                                   "poe2db_consistency.py"])
         self.assertEqual(run.call_args_list[0].kwargs["env"]["POE2DB_OFFLINE"], "1")
         self.assertNotIn("--fetch", run.call_args_list[3].args)
         self.assertIn("--tree-pages", run.call_args_list[4].args)
+        self.assertIn("--offline", run.call_args_list[5].args)   # pobg: the MCP data from the same cache
 
     def test_fetch_step_uses_the_shared_fetcher(self):
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(up, "run") as run:
@@ -50,6 +52,8 @@ class UpdateTests(unittest.TestCase):
         self.assertEqual(Path(str(calls[0][0])).name, "poe2db_fetch.py")
         self.assertIn("Keywords", calls[0])
         self.assertIn("Body_Armours_str", calls[0])   # sub pages from poe2db_terms.SUBPAGES
+        self.assertIn("Tower_Shields", calls[0])      # 1.0: the shield mods page
+        self.assertNotIn("Shields_str", calls[0])
         self.assertEqual(calls[1][-1], "gems")
 
 

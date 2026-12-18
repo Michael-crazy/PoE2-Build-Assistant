@@ -572,7 +572,8 @@ _ATTRS = ("str", "dex", "int", "str_dex", "str_int", "dex_int")
 SUBPAGES = {
     "Body_Armours": [f"Body_Armours_{a}" for a in _ATTRS + ("str_dex_int",)],
     **{c: [f"{c}_{a}" for a in _ATTRS] for c in ("Helmets", "Gloves", "Boots")},
-    "Shields": ["Shields_str", "Shields_str_dex", "Shields_str_int"],
+    # PoE2DB 1.0 (2026-12) dropped Shields_str/_str_dex/_str_int (404); shield mods are on Tower_Shields.
+    "Shields": ["Tower_Shields"],
     "Jewels": ["Ruby", "Emerald", "Sapphire", "Diamond", "Timeless_Jewel", "Basic_Jewel"],
     # Mods that only spawn on the "cannon" base (grenade cooldown suffixes) are on its own
     # base page, not on the class page.

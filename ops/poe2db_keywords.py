@@ -24,7 +24,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import poe2db_fetch  # noqa: E402
 
 STATE = Path.home() / ".local/state/poe2-assistant"
-DEFAULT_CACHE = STATE / "poe2db-cache"
+DEFAULT_CACHE = poe2db_fetch.DEFAULT_CACHE
 TERMS = ROOT / "data/terms/poe2db-1.0"
 DEFAULT_OUT = TERMS / "names/keywords.json"
 LINK = re.compile(r'<a href="([^"]+)" class="strong fontinSmallCaps">([^<]+)</a>')
