@@ -4,7 +4,7 @@ gems           1243     1179       64          0          108
 mods          10173     2588     7510         75           36
 bases          1842     1824       17          1          377
 uniques         433      421       11          1           75
-passives       5443     5385       58          0          171
+passives       5443     5390       53          0          171
   ModItem             2672     1809      829         34
   ModJewel             398      179      215          4
   ModCorrupted         127      111       13          3
@@ -14,17 +14,17 @@ passives       5443     5385       58          0          171
   ModVeiled            443      293      124         26
   ModItemExclusive    6428      108     6318          2
 mod lines from the Tencent trade site (Simplified): 884 of 2994 PoB line keys PoE2DB has no template for
-mod lines with the opposite verb (reduced/less from increased/more and back): 1214
+mod lines with the opposite verb (reduced/less from increased/more and back): 1215
 passives: PoB tree 1_0 vs https://poe2db.tw/data/passive-skill-tree/1.0/data_{us,cn,tw}.json (matched = name and every stat line)
   kind          pob_total  matched  name_matched  lines_total  lines_matched
   ascendancy          509      493           502          664            646
   keystone             38       37            38           94             88
-  notable            1066     1050          1066         1962           1942
+  notable            1066     1052          1066         1962           1944
   jewel_socket         66       66            66            1              1
-  small              3324     3299          3305         3864           3836
+  small              3324     3302          3305         3864           3839
   mastery             434      434           434            0              0
   class_start           6        6             6            0              0
-  reasons: name_differs 4, not_in_poe2db 22, stat_lines_differ 7, zh_line_count_differs 7, zh_numbers_differ 19
+  reasons: name_differs 4, not_in_poe2db 22, stat_lines_differ 2, zh_line_count_differs 7, zh_numbers_differ 19
   ascendancy names: 27/27
   class names: 10/10
   node options: 501 host nodes, 1999 slots (66 overlay-only); distinct options 116/175, names 116, lines 242/256

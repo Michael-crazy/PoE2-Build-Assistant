@@ -174,7 +174,8 @@ class PassiveTreeTests(unittest.TestCase):
         self.assertNotIn("zh_hant", self.nodes["516"]["lines"][0].get("order", {}))
 
     def test_version_differences_stay_english(self):
-        self.assertNotIn("zh_hans", self.nodes["9994"])             # renamed in PoE2DB
+        # A start node PoE2DB has under another name takes the ascendancy's name, not PoE2DB's node name.
+        self.assertEqual(self.nodes["9994"]["zh_hans"], "祈求者")
         self.assertEqual(self.nodes["11335"]["lines"][0]["zh_hans"], "赋予 # 天赋点数")  # "Point" vs "Points"
         # wrapped stat whose zh puts the number elsewhere: the zh sentence is cut at the PoB line (R07)
         self.assertEqual([line.get("zh_hant") for line in self.nodes["14226"]["lines"]],
@@ -351,6 +352,25 @@ class Tree10Test(unittest.TestCase):
                          ["#%傷害轉換為火焰傷害", "不造成非火焰傷害"])
         self.assertEqual(table["ascendancies"], {"Deadeye": {"zh_hans": "銳眼", "zh_hant": "銳眼"}})
         self.assertEqual(report["matched"], 1)
+
+    def test_renamed_start_node_takes_the_ascendancy_name(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            db = self._tree(tmp, ("游侠", "火之化身", "75%伤害转换为火焰伤害\n不造成非火焰伤害"))
+        nodes = {"7": {"name": "Deadeye", "ascendancyName": "Deadeye", "isAscendancyStart": True, "stats": []}}
+        table, _ = loc.build_passives(nodes, {"Ranger1": "Deadeye"}, db)
+        self.assertEqual(table["nodes"]["7"]["zh_hans"], "锐眼")
+        nodes["7"]["isAscendancyStart"] = False
+        table, _ = loc.build_passives(nodes, {"Ranger1": "Deadeye"}, db)
+        self.assertNotIn("zh_hans", table["nodes"]["7"])
+
+    def test_line_without_of_skills_joins_the_longer_poe2db_line(self):
+        found = {lang: {"name": "Efficiency", "stats": [text]} for lang, text in (
+            ("en", "5% increased Spirit Reservation Efficiency of Skills"),
+            ("zh_hans", "技能的精魂保留效能提高 5%"), ("zh_hant", "技能增加5%精魂保留效用"))}
+        entry, problems = loc._join_node("Efficiency", ["5% increased Spirit Reservation Efficiency"], found)
+        self.assertEqual(problems, set())
+        self.assertEqual(entry["lines"][0]["key"], "#% increased spirit reservation efficiency")
+        self.assertEqual(entry["lines"][0]["zh_hans"], "技能的精魂保留效能提高 #%")
 
     def test_translated_simplified_tree_is_kept(self):
         with tempfile.TemporaryDirectory() as tmp:

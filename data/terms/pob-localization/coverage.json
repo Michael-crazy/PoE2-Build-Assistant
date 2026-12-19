@@ -45,11 +45,11 @@
  },
  "fallback": {
   "by_source": {
-   "i18n-zh_TW": 332,
-   "poe2db-tree": 1799
+   "i18n-zh_TW": 328,
+   "poe2db-tree": 1803
   },
   "node_names": 2131,
-  "zh_hans_from_zh_hant": 332
+  "zh_hans_from_zh_hant": 328
  },
  "format": "poe2-pob-localization/1",
  "gems": {
@@ -965,9 +965,9 @@
   "line_index": {
    "ambiguous": 12,
    "keys": 537,
-   "opposite_verb": 1214,
+   "opposite_verb": 1215,
    "poe2db_tables": {
-    "poe2db-tree": 1167,
+    "poe2db-tree": 1168,
     "poe2db-uniques": 192
    },
    "tencent_trade": {
@@ -978,13 +978,13 @@
     "trade_only_keys": 2295,
     "trade_templates": 3648
    },
-   "zh_tw_fallback": 1241
+   "zh_tw_fallback": 1240
   },
   "matched": 2588,
   "missing": 7510,
   "pob_total": 10173,
   "poe2db_only": 36,
-  "zh_hans_from_zh_hant": 1241
+  "zh_hans_from_zh_hant": 1240
  },
  "passives": {
   "ambiguous": 0,
@@ -1029,16 +1029,16 @@
     "pob_total": 434
    },
    "notable": {
-    "lines_matched": 1942,
+    "lines_matched": 1944,
     "lines_total": 1962,
-    "matched": 1050,
+    "matched": 1052,
     "name_matched": 1066,
     "pob_total": 1066
    },
    "small": {
-    "lines_matched": 3836,
+    "lines_matched": 3839,
     "lines_total": 3864,
-    "matched": 3299,
+    "matched": 3302,
     "name_matched": 3305,
     "pob_total": 3324
    }
@@ -1048,8 +1048,8 @@
    "pob_total": 10,
    "unjoined": []
   },
-  "matched": 5385,
-  "missing": 58,
+  "matched": 5390,
+  "missing": 53,
   "options": {
    "hosts": 501,
    "lines_matched": 242,
@@ -1546,13 +1546,8 @@
     "64768"
    ],
    "stat_lines_differ": [
-    "2745",
     "23557",
-    "37778",
-    "41753",
-    "46171",
-    "49107",
-    "54562"
+    "37778"
    ],
    "zh_line_count_differs": [
     "6695",
@@ -1588,7 +1583,7 @@
   "reasons": {
    "name_differs": 4,
    "not_in_poe2db": 22,
-   "stat_lines_differ": 7,
+   "stat_lines_differ": 2,
    "zh_line_count_differs": 7,
    "zh_numbers_differ": 19
   },
@@ -1600,7 +1595,7 @@
    "node-page": 174,
    "node-page+lines": 702
   },
-  "zh_hans_from_previous_tree": 6524,
+  "zh_hans_from_previous_tree": 6528,
   "zh_hans_from_zh_hant": 857
  },
  "pob_commit": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
