@@ -4,7 +4,7 @@ from pathlib import Path
 import tempfile
 import unittest
 
-from index_pob_gems import assemble, join_terms, parse_effects, parse_gems
+from index_pob_gems import assemble, fields, join_terms, parse_effects, parse_gems
 
 EFFECTS = '''-- Authored fixture
 return function(skills, mod, flag, skill)
@@ -85,6 +85,10 @@ class GemIndexTests(unittest.TestCase):
                          ('Bolt Echo', True, [1], [1]))
         self.assertEqual(echo['declarations'][0]['source_line'], 17)
         self.assertTrue(rows['SupportBoltPlayer']['support'])
+
+    def test_a_generated_comment_after_a_boolean_field_is_ignored(self):
+        block = "\tfromItem = true, -- granted by UniqueSkill1\n\tname = \"X\",\n"
+        self.assertEqual(fields(block, r"\t"), {"fromItem": "true", "name": "\"X\""})
 
     def test_unknown_declaration_format_fails(self):
         for text in ('skills["X"] = { name = "X", levels = {} }\n',

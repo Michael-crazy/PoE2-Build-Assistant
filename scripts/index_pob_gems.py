@@ -52,6 +52,8 @@ def fields(block, indent):
     """Only direct fields in the reviewed generated format; never nested flags."""
     result = {}
     for key, value in re.findall(r'^' + indent + r'(\w+) = ([^\n]*)$', block, re.M):
+        # "fromItem = true, -- granted by X" (upstream 2e216b11); a comment masked by spaces as well.
+        value = re.sub(r'^(true|false|-?[\d.]+),\s*--.*$', r'\1,', value).rstrip()
         if value.endswith(','):
             value = value[:-1]
         elif value != '{' and not value.startswith('function('):

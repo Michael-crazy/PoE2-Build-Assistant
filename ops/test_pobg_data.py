@@ -46,6 +46,21 @@ class TreeTests(unittest.TestCase):
         self.assertEqual(pobg_tree.plain(table), ["a", {"x": 1}])
         self.assertEqual(pobg_tree.plain({"fields": {2: "b", 3: "c"}}), {"2": "b", "3": "c"})
 
+    def test_group_ids_with_gaps_keep_their_place(self):
+        groups = pobg_tree.plain({"fields": {1: {"fields": {"x": 10}}, 3: {"fields": {"x": 30}}}})
+        self.assertEqual(pobg_tree.group_list(groups), [{"x": 10}, None, {"x": 30}])
+        self.assertEqual(pobg_tree.group_list([{"x": 10}]), [{"x": 10}])
+
+    def test_quest_reward_nodes_are_left_out_of_the_tree(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "src/TreeData/1_0/tree.lua"
+            path.parent.mkdir(parents=True)
+            path.write_text("return {\n\tgroups={ [1]={ x=1, y=2 } },\n\tnodes={\n"
+                            "\t\t[11]={ skill=11, stringId=\"life1\", stats={ [1]=\"a\" } },\n"
+                            "\t\t[22]={ skill=22, stringId=\"QuestFlagRewardPassiveSkullUsed\", stats={ [1]=\"b\" } }\n\t}\n}\n",
+                            encoding="utf-8")
+            self.assertEqual(list(pobg_tree.load_tree(tmp, "1_0")["nodes"]), ["11"])
+
     def test_node_lines_keep_english_without_a_template(self):
         node = {"stats": ["10% increased Fire Damage", "+5 to Strength"]}
         entry = {"lines": [{"key": "#% increased fire damage", "zh_hans": "火焰伤害提高 #%"}]}

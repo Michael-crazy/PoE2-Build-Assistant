@@ -352,6 +352,11 @@ def build_trade_lines(trade, pob_lines, known):
     tables already translate."""
     keys = {number_key(line) for line in pob_lines} - set(known)
     table = {key: {**entry, "source": TRADE_SOURCE} for key, entry in sorted(trade.items()) if key not in known}
+    for key, entry in table.items():
+        # The trade site writes "# to Level of all Spell Skills" without the sign items show ("+3 to ...").
+        zh = entry.get("zh_hans") or ""
+        if key.startswith("# to ") and zh.count("#") == 1 and not re.search(r"[+-]#", zh):
+            entry["zh_hans"] = zh.replace("#", "+#")
     return table, {"pob_keys_without_poe2db": len(keys), "from_tencent_trade": len(keys & set(table)),
                    "trade_only_keys": len(set(table) - keys)}
 
@@ -711,7 +716,8 @@ def _join_node(name, pob_lines, found):
             index[number_key(line)].append(i)
             loose[loose_key(line)].append(i)
         for n, line in enumerate(pob_lines):
-            hits = index.get(number_key(line), [])
+            # PoB writes "Spirit Reservation Efficiency" where PoE2DB still has "... of Skills".
+            hits = index.get(number_key(line), []) or index.get(number_key(line) + " of skills", [])
             if len(hits) == 1:
                 zh = {lang: _zh_template(lines["en"][hits[0]], lines[lang][hits[0]]) for lang in LANGS}
             else:
@@ -964,6 +970,10 @@ def build_passives(pob_nodes, pob_ascendancies, db, pob_classes=None):
     ascendancies = {name: {lang: db_asc[lang][internal] for lang in LANGS}
                     for internal, name in pob_ascendancies.items()
                     if db_asc["en"].get(internal) == name and all(internal in db_asc[lang] for lang in LANGS)}
+    for ident, entry in table.items():
+        # A start node PoB names after its ascendancy, under an older name on PoE2DB.
+        if pob_nodes[ident].get("isAscendancyStart") and "zh_hans" not in entry and entry["en"] in ascendancies:
+            entry.update(ascendancies[entry["en"]])
     node_options, option_report = build_node_options(pob_nodes, db)
     classes, class_report = build_classes(pob_classes or {}, db)
     report = {"pob_total": len(pob_nodes), "matched": sum(k["matched"] for k in kinds.values()),

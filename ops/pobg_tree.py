@@ -56,7 +56,20 @@ def load_tree(engine, version):
     for node in tree["nodes"].values():
         if isinstance(node, dict) and node.get("stats"):
             node["stats"] = [line for stat in node["stats"] for line in str(stat).split("\n")]
+    tree["groups"] = group_list(tree["groups"])
+    # Quest rewards PoB keeps as free nodes off the tree: nobody can path to them, and the MCP has them
+    # from QuestRewards.lua.
+    tree["nodes"] = {key: node for key, node in tree["nodes"].items()
+                     if not (isinstance(node, dict) and str(node.get("stringId", "")).startswith("QuestFlagRewardPassive"))}
     return tree
+
+
+def group_list(groups):
+    """Groups as the list collect_passives indexes (group id g is at g - 1). An export may leave ids
+    out; the table is then keyed, and a missing id becomes None."""
+    if isinstance(groups, dict):
+        return [groups.get(str(i)) for i in range(1, max(map(int, groups), default=0) + 1)]
+    return groups
 
 
 def node_lines(node, entry):

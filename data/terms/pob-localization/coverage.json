@@ -39,35 +39,34 @@
    "Surefooted Leg"
   ],
   "pob_total": 1842,
-  "poe2db_only": 376,
+  "poe2db_only": 377,
   "zh_hans_english_names": [],
   "zh_hans_from_zh_hant": 2
  },
  "fallback": {
   "by_source": {
-   "i18n-zh_TW": 332,
-   "poe2db-tree": 1799
+   "i18n-zh_TW": 328,
+   "poe2db-tree": 1803
   },
   "node_names": 2131,
-  "zh_hans_from_zh_hant": 332
+  "zh_hans_from_zh_hant": 328
  },
  "format": "poe2-pob-localization/1",
  "gems": {
   "ambiguous": 0,
   "ambiguous_ids": {},
   "fallback": {
-   "poe2db-page": 52,
+   "poe2db-page": 49,
    "tencent-trade": 12
   },
-  "matched": 1176,
-  "missing": 67,
+  "matched": 1179,
+  "missing": 64,
   "missing_ascendancy_or_default": 11,
   "missing_ids": [
    "Metadata/Items/Gems/SkillGemArohonguiBloodMoon",
    "Metadata/Items/Gems/SkillGemAscendancyCovenantOfBeidat",
    "Metadata/Items/Gems/SkillGemAscendancyCovenantOfGhorr",
    "Metadata/Items/Gems/SkillGemAscendancyCovenantOfKtash",
-   "Metadata/Items/Gems/SkillGemBloodHarvestReservation",
    "Metadata/Items/Gems/SkillGemBlueflameBracersChargedflame",
    "Metadata/Items/Gems/SkillGemByrnabasTornadoCold",
    "Metadata/Items/Gems/SkillGemCadigansMasterwork",
@@ -96,7 +95,6 @@
    "Metadata/Items/Gems/SkillGemParryDagger",
    "Metadata/Items/Gems/SkillGemParrySword",
    "Metadata/Items/Gems/SkillGemParrySwordTwoHand",
-   "Metadata/Items/Gems/SkillGemPerfectDraw",
    "Metadata/Items/Gems/SkillGemPlayerDefault2HMace",
    "Metadata/Items/Gems/SkillGemPlayerDefault2HSword",
    "Metadata/Items/Gems/SkillGemPlayerDefaultDaggerDagger",
@@ -105,7 +103,6 @@
    "Metadata/Items/Gems/SkillGemPlayerDefaultSpearOffHand",
    "Metadata/Items/Gems/SkillGemPlayerDefaultSwordShield",
    "Metadata/Items/Gems/SkillGemPlayerDefaultSwordSword",
-   "Metadata/Items/Gems/SkillGemReflection",
    "Metadata/Items/Gems/SkillGemScatteringCalamity",
    "Metadata/Items/Gems/SkillGemSiegeOfTime",
    "Metadata/Items/Gems/SkillGemSoulCrystal",
@@ -155,7 +152,6 @@
    "Ember Fusillade",
    "Engulf in Darkness",
    "Ezomyte Standard",
-   "Feasting Blade",
    "Fervent Cry",
    "Flesh Chunks",
    "Graven Stakes",
@@ -176,9 +172,7 @@
    "Maraketh Standard",
    "Moonbeams",
    "Parry",
-   "Perfect Draw",
    "Rapid Reposition",
-   "Reflection",
    "Sand of the Dunes",
    "Siege of Time",
    "Skittering Stone",
@@ -193,7 +187,7 @@
    "Vaal Standard"
   ],
   "pob_total": 1243,
-  "poe2db_only": 103,
+  "poe2db_only": 108,
   "poe2db_only_names": [
    "Abyssal Pact",
    "Adhesive Grenades III",
@@ -280,9 +274,11 @@
    "[DNT-UNUSED] Totemic Aegis",
    "[DNT-UNUSED] Wendigos Authority",
    "[DNT-UNUSED] Wendigos Authority",
+   "[DNT] Additional Maximum Stage Support",
    "[DNT] Arbiters Calling",
    "[DNT] Arbiters Calling",
    "[DNT] Crushing Earth",
+   "[DNT] Empower For Blades Support",
    "[DNT] Greybeard's Fuse",
    "[DNT] Greybeard's Fuse",
    "[DNT] Imbued Attacks",
@@ -291,16 +287,19 @@
    "[DNT] Mhacha's Guidance",
    "[DNT] Mhacha's Guidance",
    "[DNT] Spiritrealm Infusions",
+   "[DNT] Surprise Attack",
    "[DNT] Tangmazu Lineage",
    "[DNT] Tangmazu Lineage",
    "[DNT] Tekaru's Snare",
+   "[DNT] Viridi's Fang",
+   "[DNT] Viridi's Fang",
    "[DNT] Vorana's Touch",
    "[DNT] Vorana's Touch",
    "[DNT] Wendigo's Pareidolia",
    "[DNT] Wendigo's Pareidolia"
   ],
   "skills_ambiguous": 0,
-  "skills_by_granted_effect": 1176,
+  "skills_by_granted_effect": 1179,
   "zh_hans_english_names": [],
   "zh_hans_from_zh_hant": 0
  },
@@ -309,7 +308,7 @@
   "zh_hant"
  ],
  "mods": {
-  "ambiguous": 73,
+  "ambiguous": 75,
   "ambiguous_ids": {
    "AbyssMod1HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks": {
     "pob": [
@@ -467,6 +466,14 @@
     ],
     "poe2db": [
      "Warcries Empower # additional Attacks"
+    ]
+   },
+   "AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
+    "pob": [
+     "Skills which Throw Traps have +1 Cooldown Use"
+    ],
+    "poe2db": [
+     "Skills which Throw Traps have +# Cooldown Uses"
     ]
    },
    "AbyssModWandUlamanPrefixBleedMagnitude": {
@@ -895,6 +902,14 @@
     "poe2db": [
      "#% chance to Pierce an Enemy"
     ]
+   },
+   "WarcryEmpowerments1": {
+    "pob": [
+     "Warcries Empower an additional Attack"
+    ],
+    "poe2db": [
+     "Warcries Empower # additional Attacks"
+    ]
    }
   },
   "by_file": {
@@ -923,53 +938,53 @@
     "pob_total": 0
    },
    "ModItem": {
-    "ambiguous": 33,
-    "matched": 1660,
-    "missing": 979,
+    "ambiguous": 34,
+    "matched": 1809,
+    "missing": 829,
     "pob_total": 2672
    },
    "ModItemExclusive": {
     "ambiguous": 2,
     "matched": 108,
-    "missing": 6317,
-    "pob_total": 6427
+    "missing": 6318,
+    "pob_total": 6428
    },
    "ModJewel": {
     "ambiguous": 4,
-    "matched": 164,
-    "missing": 230,
+    "matched": 179,
+    "missing": 215,
     "pob_total": 398
    },
    "ModVeiled": {
-    "ambiguous": 25,
-    "matched": 239,
-    "missing": 179,
+    "ambiguous": 26,
+    "matched": 293,
+    "missing": 124,
     "pob_total": 443
    }
   },
   "line_index": {
-   "ambiguous": 4,
-   "keys": 495,
-   "opposite_verb": 1209,
+   "ambiguous": 12,
+   "keys": 537,
+   "opposite_verb": 1215,
    "poe2db_tables": {
-    "poe2db-tree": 1203,
-    "poe2db-uniques": 190
+    "poe2db-tree": 1168,
+    "poe2db-uniques": 192
    },
    "tencent_trade": {
-    "from_tencent_trade": 882,
-    "pob_keys_without_poe2db": 3036,
-    "skill_levels_from_gem_names": 939,
+    "from_tencent_trade": 884,
+    "pob_keys_without_poe2db": 2994,
+    "skill_levels_from_gem_names": 942,
     "trade_ambiguous": 7,
     "trade_only_keys": 2295,
     "trade_templates": 3648
    },
-   "zh_tw_fallback": 1241
+   "zh_tw_fallback": 1240
   },
-  "matched": 2370,
-  "missing": 7729,
-  "pob_total": 10172,
+  "matched": 2588,
+  "missing": 7510,
+  "pob_total": 10173,
   "poe2db_only": 36,
-  "zh_hans_from_zh_hant": 1241
+  "zh_hans_from_zh_hant": 1240
  },
  "passives": {
   "ambiguous": 0,
@@ -980,10 +995,10 @@
   "by_kind": {
    "ascendancy": {
     "lines_matched": 646,
-    "lines_total": 659,
-    "matched": 496,
-    "name_matched": 506,
-    "pob_total": 506
+    "lines_total": 664,
+    "matched": 493,
+    "name_matched": 502,
+    "pob_total": 509
    },
    "class_start": {
     "lines_matched": 0,
@@ -1009,23 +1024,23 @@
    "mastery": {
     "lines_matched": 0,
     "lines_total": 0,
-    "matched": 435,
-    "name_matched": 435,
-    "pob_total": 435
+    "matched": 434,
+    "name_matched": 434,
+    "pob_total": 434
    },
    "notable": {
-    "lines_matched": 1946,
-    "lines_total": 1963,
-    "matched": 1049,
+    "lines_matched": 1944,
+    "lines_total": 1962,
+    "matched": 1052,
     "name_matched": 1066,
     "pob_total": 1066
    },
    "small": {
     "lines_matched": 3839,
-    "lines_total": 3851,
-    "matched": 3299,
+    "lines_total": 3864,
+    "matched": 3302,
     "name_matched": 3305,
-    "pob_total": 3305
+    "pob_total": 3324
    }
   },
   "classes": {
@@ -1033,26 +1048,19 @@
    "pob_total": 10,
    "unjoined": []
   },
-  "matched": 5388,
-  "missing": 34,
+  "matched": 5390,
+  "missing": 53,
   "options": {
-   "hosts": 495,
-   "lines_matched": 329,
-   "lines_total": 344,
-   "matched": 166,
-   "missing": 71,
-   "name_matched": 166,
-   "option_slots": 1149,
-   "overlay_only": 53,
-   "pob_total": 237,
+   "hosts": 501,
+   "lines_matched": 242,
+   "lines_total": 256,
+   "matched": 116,
+   "missing": 59,
+   "name_matched": 116,
+   "option_slots": 1999,
+   "overlay_only": 66,
+   "pob_total": 175,
    "unjoined": {
-    "10097": {
-     "en": "Freeze Buildup",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
-     ]
-    },
     "10850": {
      "en": "Block and Parry Debuff Magnitude",
      "lines": [],
@@ -1080,19 +1088,11 @@
     "11705": {
      "en": "Steward of Kulemak",
      "lines": [
-      "Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition",
-      "Grants Skill: Abyssal Apparition"
+      "Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition"
      ],
      "problems": [
       "name_not_in_poe2db",
       "lines_unjoined"
-     ]
-    },
-    "12021": {
-     "en": "Mana Regeneration",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
      ]
     },
     "13829": {
@@ -1104,13 +1104,6 @@
      "problems": [
       "name_not_in_poe2db",
       "lines_unjoined"
-     ]
-    },
-    "13874": {
-     "en": "Attack Speed",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
      ]
     },
     "14623": {
@@ -1169,13 +1162,6 @@
       "name_ambiguous"
      ]
     },
-    "20509": {
-     "en": "Attack Damage",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
-     ]
-    },
     "22193": {
      "en": "Attack Damage",
      "lines": [],
@@ -1202,13 +1188,6 @@
      "lines": [],
      "problems": [
       "name_not_in_poe2db"
-     ]
-    },
-    "28896": {
-     "en": "Attack Speed",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
      ]
     },
     "29915": {
@@ -1344,22 +1323,8 @@
       "name_not_in_poe2db"
      ]
     },
-    "39694": {
-     "en": "Attack Damage",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
-     ]
-    },
     "39740": {
      "en": "Attack Damage",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
-     ]
-    },
-    "40009": {
-     "en": "Energy Shield Delay",
      "lines": [],
      "problems": [
       "name_ambiguous"
@@ -1393,13 +1358,6 @@
       "lines_unjoined"
      ]
     },
-    "45654": {
-     "en": "Energy Shield Delay",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
-     ]
-    },
     "49869": {
      "en": "Effortless Grace",
      "lines": [],
@@ -1421,13 +1379,6 @@
       "name_not_in_poe2db"
      ]
     },
-    "53055": {
-     "en": "Attack Damage",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
-     ]
-    },
     "53204": {
      "en": "Paralysed in Fear",
      "lines": [
@@ -1436,6 +1387,13 @@
      "problems": [
       "name_not_in_poe2db",
       "lines_unjoined"
+     ]
+    },
+    "5375": {
+     "en": "Cost Efficiency",
+     "lines": [],
+     "problems": [
+      "name_not_in_poe2db"
      ]
     },
     "54594": {
@@ -1473,13 +1431,6 @@
       "name_not_in_poe2db"
      ]
     },
-    "5847": {
-     "en": "Mana Regeneration",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
-     ]
-    },
     "59576": {
      "en": "Attack Speed",
      "lines": [],
@@ -1489,20 +1440,6 @@
     },
     "59974": {
      "en": "Attack Damage",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
-     ]
-    },
-    "60883": {
-     "en": "Attack Speed",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
-     ]
-    },
-    "62211": {
-     "en": "Freeze Buildup",
      "lines": [],
      "problems": [
       "name_ambiguous"
@@ -1570,30 +1507,47 @@
      "problems": [
       "name_not_in_poe2db"
      ]
-    },
-    "8656": {
-     "en": "Attack Damage",
-     "lines": [],
-     "problems": [
-      "name_ambiguous"
-     ]
     }
    }
   },
-  "pob_total": 5422,
+  "pob_total": 5443,
   "pob_tree_version": "1_0",
-  "poe2db_only": 191,
+  "poe2db_only": 171,
   "poe2db_tree": "https://poe2db.tw/data/passive-skill-tree/1.0/data_{us,cn,tw}.json",
   "reason_ids": {
+   "name_differs": [
+    "9994",
+    "23710",
+    "33812",
+    "55536"
+   ],
+   "not_in_poe2db": [
+    "7753",
+    "7855",
+    "9654",
+    "12795",
+    "13254",
+    "14354",
+    "17386",
+    "22820",
+    "30762",
+    "34570",
+    "44745",
+    "46213",
+    "48343",
+    "49123",
+    "49308",
+    "52660",
+    "55625",
+    "57253",
+    "57906",
+    "61559",
+    "61963",
+    "64768"
+   ],
    "stat_lines_differ": [
-    "4534",
-    "5252",
-    "5284",
-    "6505",
-    "31918",
-    "42781",
-    "51728",
-    "55060"
+    "23557",
+    "37778"
    ],
    "zh_line_count_differs": [
     "6695",
@@ -1627,7 +1581,9 @@
    ]
   },
   "reasons": {
-   "stat_lines_differ": 8,
+   "name_differs": 4,
+   "not_in_poe2db": 22,
+   "stat_lines_differ": 2,
    "zh_line_count_differs": 7,
    "zh_numbers_differ": 19
   },
@@ -1639,10 +1595,10 @@
    "node-page": 174,
    "node-page+lines": 702
   },
-  "zh_hans_from_previous_tree": 6566,
-  "zh_hans_from_zh_hant": 860
+  "zh_hans_from_previous_tree": 6528,
+  "zh_hans_from_zh_hant": 857
  },
- "pob_commit": "18719539359dcfdc7a8121d88dbc6c2ca60ad816",
+ "pob_commit": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
  "terms_version": "poe2db-1.0",
  "uniques": {
   "ambiguous": 1,
@@ -1659,19 +1615,17 @@
    ]
   },
   "fallback": {
-   "poe2db-page": 12
+   "poe2db-page": 10
   },
-  "matched": 419,
-  "missing": 13,
+  "matched": 421,
+  "missing": 11,
   "missing_names": [
    "Blessed Bonds",
    "Collapsing Horizon",
-   "Eyes of the Runefather",
    "Forbidden Gaze",
    "Guiding Palm",
    "Merit of Service",
    "Rampart Raptor",
-   "Redblade Banner",
    "The Adorned",
    "The Deepest Tower",
    "The Road Warrior",
@@ -1679,7 +1633,7 @@
    "Yoke of Suffering"
   ],
   "pob_total": 433,
-  "poe2db_only": 73,
+  "poe2db_only": 75,
   "zh_hans_english_names": [],
   "zh_hans_from_zh_hant": 0
  }

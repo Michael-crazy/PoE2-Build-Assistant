@@ -3,7 +3,7 @@
   "source": {
     "repository": "https://github.com/Michael-crazy/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "18719539359dcfdc7a8121d88dbc6c2ca60ad816",
+    "commit": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
     "files": [
       {
         "path": "src/GameVersions.lua",
@@ -31,7 +31,7 @@
       },
       {
         "path": "src/TreeData/1_0/tree.lua",
-        "sha256": "95be1a7d40147d3c8fab7ebed05458d4340882ba8b81c246952d1b03e603b135"
+        "sha256": "62ee342dcd7dd7da85b65e31262fe89a2c038634c2b848af6917201e27682635"
       }
     ]
   },
@@ -1410,62 +1410,11 @@
       "classes": [
         {
           "source_index": 1,
-          "integer_id": 1,
-          "name_en": "Witch",
-          "declaration": {
-            "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 275
-          },
-          "ascendancies": [
-            {
-              "ascendancy_index": 1,
-              "id": "Infernalist",
-              "internal_id": "Witch1",
-              "name_en": "Infernalist",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 277
-              }
-            },
-            {
-              "ascendancy_index": 2,
-              "id": "Blood Mage",
-              "internal_id": "Witch2",
-              "name_en": "Blood Mage",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 290
-              }
-            },
-            {
-              "ascendancy_index": 3,
-              "id": "Lich",
-              "internal_id": "Witch3",
-              "name_en": "Lich",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 303
-              }
-            },
-            {
-              "ascendancy_index": 4,
-              "id": "Abyssal Lich",
-              "internal_id": "Witch3b",
-              "name_en": "Abyssal Lich",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 317
-              }
-            }
-          ]
-        },
-        {
-          "source_index": 2,
           "integer_id": 2,
           "name_en": "Ranger",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 354
+            "source_line": 275
           },
           "ascendancies": [
             {
@@ -1475,7 +1424,7 @@
               "name_en": "Deadeye",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 356
+                "source_line": 277
               }
             },
             {
@@ -1485,162 +1434,18 @@
               "name_en": "Pathfinder",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 369
+                "source_line": 290
               }
             }
           ]
         },
         {
-          "source_index": 3,
-          "integer_id": 3,
-          "name_en": "Duelist",
-          "declaration": {
-            "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 405
-          },
-          "ascendancies": [
-            {
-              "ascendancy_index": 1,
-              "id": "Master at Arms",
-              "internal_id": "Duelist1",
-              "name_en": "Master at Arms",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 407
-              }
-            },
-            {
-              "ascendancy_index": 2,
-              "id": "Knight",
-              "internal_id": "Duelist2",
-              "name_en": "Knight",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 420
-              }
-            }
-          ]
-        },
-        {
-          "source_index": 4,
-          "integer_id": 4,
-          "name_en": "Shadow",
-          "declaration": {
-            "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 456
-          },
-          "ascendancies": [
-            {
-              "ascendancy_index": 1,
-              "id": "Assassin",
-              "internal_id": "Shadow1",
-              "name_en": "Assassin",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 458
-              }
-            },
-            {
-              "ascendancy_index": 2,
-              "id": "Infiltrator",
-              "internal_id": "Shadow2",
-              "name_en": "Infiltrator",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 471
-              }
-            }
-          ]
-        },
-        {
-          "source_index": 5,
-          "integer_id": 6,
-          "name_en": "Warrior",
-          "declaration": {
-            "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 507
-          },
-          "ascendancies": [
-            {
-              "ascendancy_index": 1,
-              "id": "Titan",
-              "internal_id": "Warrior1",
-              "name_en": "Titan",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 509
-              }
-            },
-            {
-              "ascendancy_index": 2,
-              "id": "Warbringer",
-              "internal_id": "Warrior2",
-              "name_en": "Warbringer",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 522
-              }
-            },
-            {
-              "ascendancy_index": 3,
-              "id": "Smith of Kitava",
-              "internal_id": "Warrior3",
-              "name_en": "Smith of Kitava",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 535
-              }
-            }
-          ]
-        },
-        {
-          "source_index": 6,
-          "integer_id": 7,
-          "name_en": "Sorceress",
-          "declaration": {
-            "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 571
-          },
-          "ascendancies": [
-            {
-              "ascendancy_index": 1,
-              "id": "Stormweaver",
-              "internal_id": "Sorceress1",
-              "name_en": "Stormweaver",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 573
-              }
-            },
-            {
-              "ascendancy_index": 2,
-              "id": "Chronomancer",
-              "internal_id": "Sorceress2",
-              "name_en": "Chronomancer",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 586
-              }
-            },
-            {
-              "ascendancy_index": 3,
-              "id": "Disciple of Varashta",
-              "internal_id": "Sorceress3",
-              "name_en": "Disciple of Varashta",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 599
-              }
-            }
-          ]
-        },
-        {
-          "source_index": 7,
+          "source_index": 2,
           "integer_id": 8,
           "name_en": "Huntress",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 635
+            "source_line": 326
           },
           "ascendancies": [
             {
@@ -1650,7 +1455,7 @@
               "name_en": "Amazon",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 637
+                "source_line": 328
               }
             },
             {
@@ -1660,7 +1465,7 @@
               "name_en": "Spirit Walker",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 650
+                "source_line": 341
               }
             },
             {
@@ -1670,18 +1475,90 @@
               "name_en": "Ritualist",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 663
+                "source_line": 354
               }
             }
           ]
         },
         {
-          "source_index": 8,
+          "source_index": 3,
+          "integer_id": 6,
+          "name_en": "Warrior",
+          "declaration": {
+            "source_file": "src/TreeData/1_0/tree.lua",
+            "source_line": 390
+          },
+          "ascendancies": [
+            {
+              "ascendancy_index": 1,
+              "id": "Titan",
+              "internal_id": "Warrior1",
+              "name_en": "Titan",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 392
+              }
+            },
+            {
+              "ascendancy_index": 2,
+              "id": "Warbringer",
+              "internal_id": "Warrior2",
+              "name_en": "Warbringer",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 405
+              }
+            },
+            {
+              "ascendancy_index": 3,
+              "id": "Smith of Kitava",
+              "internal_id": "Warrior3",
+              "name_en": "Smith of Kitava",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 418
+              }
+            }
+          ]
+        },
+        {
+          "source_index": 4,
+          "integer_id": 3,
+          "name_en": "Duelist",
+          "declaration": {
+            "source_file": "src/TreeData/1_0/tree.lua",
+            "source_line": 454
+          },
+          "ascendancies": [
+            {
+              "ascendancy_index": 1,
+              "id": "Master at Arms",
+              "internal_id": "Duelist1",
+              "name_en": "Master at Arms",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 456
+              }
+            },
+            {
+              "ascendancy_index": 2,
+              "id": "Knight",
+              "internal_id": "Duelist2",
+              "name_en": "Knight",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 469
+              }
+            }
+          ]
+        },
+        {
+          "source_index": 5,
           "integer_id": 9,
           "name_en": "Mercenary",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 699
+            "source_line": 505
           },
           "ascendancies": [
             {
@@ -1691,7 +1568,7 @@
               "name_en": "Tactician",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 701
+                "source_line": 507
               }
             },
             {
@@ -1701,7 +1578,7 @@
               "name_en": "Witchhunter",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 714
+                "source_line": 520
               }
             },
             {
@@ -1711,59 +1588,18 @@
               "name_en": "Gemling Legionnaire",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 727
+                "source_line": 533
               }
             }
           ]
         },
         {
-          "source_index": 9,
-          "integer_id": 10,
-          "name_en": "Monk",
-          "declaration": {
-            "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 763
-          },
-          "ascendancies": [
-            {
-              "ascendancy_index": 1,
-              "id": "Martial Artist",
-              "internal_id": "Monk1",
-              "name_en": "Martial Artist",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 765
-              }
-            },
-            {
-              "ascendancy_index": 2,
-              "id": "Invoker",
-              "internal_id": "Monk2",
-              "name_en": "Invoker",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 778
-              }
-            },
-            {
-              "ascendancy_index": 3,
-              "id": "Acolyte of Chayula",
-              "internal_id": "Monk3",
-              "name_en": "Acolyte of Chayula",
-              "declaration": {
-                "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 791
-              }
-            }
-          ]
-        },
-        {
-          "source_index": 10,
+          "source_index": 6,
           "integer_id": 11,
           "name_en": "Druid",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 827
+            "source_line": 569
           },
           "ascendancies": [
             {
@@ -1773,7 +1609,7 @@
               "name_en": "Oracle",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 829
+                "source_line": 571
               }
             },
             {
@@ -1781,6 +1617,170 @@
               "id": "Shaman",
               "internal_id": "Druid2",
               "name_en": "Shaman",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 584
+              }
+            }
+          ]
+        },
+        {
+          "source_index": 7,
+          "integer_id": 1,
+          "name_en": "Witch",
+          "declaration": {
+            "source_file": "src/TreeData/1_0/tree.lua",
+            "source_line": 620
+          },
+          "ascendancies": [
+            {
+              "ascendancy_index": 1,
+              "id": "Infernalist",
+              "internal_id": "Witch1",
+              "name_en": "Infernalist",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 622
+              }
+            },
+            {
+              "ascendancy_index": 2,
+              "id": "Blood Mage",
+              "internal_id": "Witch2",
+              "name_en": "Blood Mage",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 635
+              }
+            },
+            {
+              "ascendancy_index": 3,
+              "id": "Lich",
+              "internal_id": "Witch3",
+              "name_en": "Lich",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 648
+              }
+            },
+            {
+              "ascendancy_index": 4,
+              "id": "Abyssal Lich",
+              "internal_id": "Witch3b",
+              "name_en": "Abyssal Lich",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 662
+              }
+            }
+          ]
+        },
+        {
+          "source_index": 8,
+          "integer_id": 7,
+          "name_en": "Sorceress",
+          "declaration": {
+            "source_file": "src/TreeData/1_0/tree.lua",
+            "source_line": 699
+          },
+          "ascendancies": [
+            {
+              "ascendancy_index": 1,
+              "id": "Stormweaver",
+              "internal_id": "Sorceress1",
+              "name_en": "Stormweaver",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 701
+              }
+            },
+            {
+              "ascendancy_index": 2,
+              "id": "Chronomancer",
+              "internal_id": "Sorceress2",
+              "name_en": "Chronomancer",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 714
+              }
+            },
+            {
+              "ascendancy_index": 3,
+              "id": "Disciple of Varashta",
+              "internal_id": "Sorceress3",
+              "name_en": "Disciple of Varashta",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 727
+              }
+            }
+          ]
+        },
+        {
+          "source_index": 9,
+          "integer_id": 4,
+          "name_en": "Shadow",
+          "declaration": {
+            "source_file": "src/TreeData/1_0/tree.lua",
+            "source_line": 763
+          },
+          "ascendancies": [
+            {
+              "ascendancy_index": 1,
+              "id": "Assassin",
+              "internal_id": "Shadow1",
+              "name_en": "Assassin",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 765
+              }
+            },
+            {
+              "ascendancy_index": 2,
+              "id": "Infiltrator",
+              "internal_id": "Shadow2",
+              "name_en": "Infiltrator",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 778
+              }
+            }
+          ]
+        },
+        {
+          "source_index": 10,
+          "integer_id": 10,
+          "name_en": "Monk",
+          "declaration": {
+            "source_file": "src/TreeData/1_0/tree.lua",
+            "source_line": 814
+          },
+          "ascendancies": [
+            {
+              "ascendancy_index": 1,
+              "id": "Martial Artist",
+              "internal_id": "Monk1",
+              "name_en": "Martial Artist",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 816
+              }
+            },
+            {
+              "ascendancy_index": 2,
+              "id": "Invoker",
+              "internal_id": "Monk2",
+              "name_en": "Invoker",
+              "declaration": {
+                "source_file": "src/TreeData/1_0/tree.lua",
+                "source_line": 829
+              }
+            },
+            {
+              "ascendancy_index": 3,
+              "id": "Acolyte of Chayula",
+              "internal_id": "Monk3",
+              "name_en": "Acolyte of Chayula",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
                 "source_line": 842
