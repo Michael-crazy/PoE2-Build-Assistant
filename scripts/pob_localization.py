@@ -352,6 +352,11 @@ def build_trade_lines(trade, pob_lines, known):
     tables already translate."""
     keys = {number_key(line) for line in pob_lines} - set(known)
     table = {key: {**entry, "source": TRADE_SOURCE} for key, entry in sorted(trade.items()) if key not in known}
+    for key, entry in table.items():
+        # The trade site writes "# to Level of all Spell Skills" without the sign items show ("+3 to ...").
+        zh = entry.get("zh_hans") or ""
+        if key.startswith("# to ") and zh.count("#") == 1 and not re.search(r"[+-]#", zh):
+            entry["zh_hans"] = zh.replace("#", "+#")
     return table, {"pob_keys_without_poe2db": len(keys), "from_tencent_trade": len(keys & set(table)),
                    "trade_only_keys": len(set(table) - keys)}
 

@@ -1,6 +1,6 @@
 {
  "format": "poe2-gem-tooltips/1",
- "pob_commit": "18719539359dcfdc7a8121d88dbc6c2ca60ad816",
+ "pob_commit": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
  "terms_version": "poe2db-1.0",
  "languages": [
   "zh_hans"
@@ -4655,9 +4655,6 @@
     "killing blows dismember targets": {
      "zh_hans": "最后一击肢解目标"
     },
-    "normal monsters grant # additional strike magic monsters grant # additional strikes rare and unique monsters grant # additional strikes": {
-     "zh_hans": "普通怪物使你获得 # 次额外打击\n魔法怪物使你获得 # 次额外打击\n稀有和传奇怪物使你获得 # 次额外打击"
-    },
     "requires # frenzy charge to use this skill": {
      "zh_hans": "使用该技能需要 # 个狂怒球"
     },
@@ -7302,8 +7299,14 @@
     "#% more magnitude of chill inflicted": {
      "zh_hans": "造成的冰缓强度总增 #%"
     },
+    "chilled ground duration is # seconds": {
+     "zh_hans": "冰缓地面持续时间为 # 秒"
+    },
     "deals # to # cold damage": {
      "zh_hans": "造成 # - # 冰霜伤害"
+    },
+    "explosion and chilled ground radius are # metres": {
+     "zh_hans": "爆炸和冰缓地面范围为 # 米"
     },
     "knocks back enemies": {
      "zh_hans": "击退敌人"
@@ -10223,8 +10226,17 @@
     "# metres to melee strike range": {
      "zh_hans": "+# 米近战打击范围"
     },
+    "#% more area of effect with two-handed weapons": {
+     "zh_hans": "使用双手武器时，效果区域总增 #%"
+    },
     "#% more magnitude of bleeding inflicted": {
      "zh_hans": "造成的流血强度总增 #%"
+    },
+    "disk duration is # seconds": {
+     "zh_hans": "圆盘持续时间为 # 秒"
+    },
+    "disk radius is # metres": {
+     "zh_hans": "圆盘范围为 # 米"
     },
     "disks gain up to #% more area of effect over their base duration": {
      "zh_hans": "圆盘在基础持续时间内，效果区域最多总增 #%"
@@ -10232,11 +10244,23 @@
     "disks hit every # seconds": {
      "zh_hans": "圆盘每 # 秒击中一次"
     },
+    "drill hits every # seconds": {
+     "zh_hans": "钻头每 # 秒击中一次"
+    },
     "drill length is # metres": {
      "zh_hans": "钻头长度为 # 米"
     },
     "second and third attack hit separately with both weapons while dual wielding": {
      "zh_hans": "双持时，第二次和第三次攻击\n分别使用两把武器击中"
+    },
+    "sends out # disk per side": {
+     "zh_hans": "每侧释放 # 个圆盘"
+    },
+    "sends out # waves in a nova": {
+     "zh_hans": "以新星方式释放 # 道冲击波"
+    },
+    "wave radius is # metre": {
+     "zh_hans": "冲击波范围为 # 米"
     }
    },
    "quality": {
@@ -10299,6 +10323,9 @@
     "cannot chain": {
      "zh_hans": "无法连锁"
     },
+    "cloud duration is # seconds": {
+     "zh_hans": "云雾持续时间为 # 秒"
+    },
     "converts #% of physical damage to fire damage": {
      "zh_hans": "将物理伤害的 #% 转化为火焰伤害"
     },
@@ -10316,6 +10343,9 @@
     },
     "projectiles are distributed between your weapons while dual wielding": {
      "zh_hans": "双持时发射的投射物数量\n由两把武器分摊"
+    },
+    "spreads strongest poison on target to enemies in the cloud as necrotic poison": {
+     "zh_hans": "将目标身上最强的中毒扩散至云雾中的敌人，并转化为腐化中毒"
     }
    },
    "quality": {

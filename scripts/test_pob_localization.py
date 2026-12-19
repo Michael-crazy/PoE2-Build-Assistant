@@ -292,6 +292,15 @@ class TradeTemplateTests(unittest.TestCase):
         self.assertIsNone(loc.trade_template("#% increased Damage", "#% increased Damage"))
         self.assertIsNone(loc.trade_template("# to # in 2 or 2 seconds", "2 秒或 2 秒 # - #"))
 
+    def test_trade_lines_with_a_bare_added_value_show_the_plus_sign(self):
+        trade = {"# to level of all spell skills": {"zh_hans": "所有法术技能等级 #"},
+                 "# to # added damage": {"zh_hans": "附加 # - # 伤害"}}
+        table, _ = loc.build_trade_lines(trade, [], set())
+        template = table["# to level of all spell skills"]["zh_hans"]
+        self.assertEqual(loc.localize_line("+3 to Level of all Spell Skills", template), "所有法术技能等级 +3")
+        self.assertEqual(loc.localize_line("-1 to Level of all Spell Skills", template), "所有法术技能等级 -1")
+        self.assertEqual(table["# to # added damage"]["zh_hans"], "附加 # - # 伤害")
+
     def test_trade_lines_only_where_poe2db_has_none(self):
         trade = {"# to strength": {"zh_hans": "+# 力量"}, "#% reduced mana cost of skills": {"zh_hans": "技能魔力消耗降低 #%"}}
         table, report = loc.build_trade_lines(trade, ["+5 to Strength", "8% reduced Mana Cost of Skills", "Unknown"],
