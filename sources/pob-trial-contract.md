@@ -34,9 +34,9 @@ python scripts/assistant.py trial-server --engine <固定引擎根目录> [--bui
            "metrics":{<指标>},"delta":{<数值指标之差>}}]}
 ```
 
-`skill` 说明 DPS 的取法，与 PoB 侧栏一致：主技能是 PoB 里设置的主技能组与主动技能（不自动挑选，也不用 Full DPS）。主技能召唤召唤物（`mainSkill.minion`）时，`dps_source` 为 `minion`，`DPS` 取召唤物的 `CombinedDPS`，`minion_skill` 是召唤物当前计算的技能名；否则 `dps_source` 为 `player`，`DPS` 等于角色的 `CombinedDPS`。PoB 自己比较装备、宝石时也用这个值（`CalcsTab.lua:724`、`GemSelectControl.lua:331`）。主技能是不造成伤害的技能（如 Virtuous Barrier）时，`DPS` 为 0，与侧栏一致。
+`skill` 说明 DPS 的取法，与 PoB 侧栏一致：主技能是 PoB 里设置的主技能组与主动技能（不自动挑选）。主技能召唤召唤物（`mainSkill.minion`）时，`dps_source` 为 `minion`，`DPS` 取召唤物的 `CombinedDPS`，`minion_skill` 是召唤物当前计算的技能名；否则 `dps_source` 为 `player`，`DPS` 等于角色的 `CombinedDPS`。PoB 自己比较装备、宝石时也用这个值（`CalcsTab.lua:724`、`GemSelectControl.lua:331`）。主技能是不造成伤害的技能（如 Virtuous Barrier）时，`DPS` 为 0，与侧栏一致。
 
-指标：`DPS`（浮层显示用，见上）、`CombinedDPS`（角色自身，供对照）、`TotalEHP`、`Life`、`EnergyShield`、`Mana`、`FireResist`、`ColdResist`、`LightningResist`、`ChaosResist`（引擎输出的生效抗性，可为负），`attributes.{Str,Dex,Int}.{value,required,gap}`（`gap = max(0, required - value)`，换装后的属性与全身需求），`requirements_met`，`resists.{Fire,Cold,Lightning,Chaos}.{value,max,total,overcap}`（`value` 同上面的生效抗性；`max = Resist + Missing<元素>Resist`，即引擎算出的上限；`total` 为 `ResistTotal`；`overcap` 为 `ResistOverCap`）。`delta` 只含前十项数值。
+指标：`DPS`（浮层显示用，见上）、`CombinedDPS`（角色自身，供对照）、`TotalEHP`、`Life`、`EnergyShield`、`Mana`、`FireResist`、`ColdResist`、`LightningResist`、`ChaosResist`（引擎输出的生效抗性，可为负），`attributes.{Str,Dex,Int}.{value,required,gap}`（`gap = max(0, required - value)`，换装后的属性与全身需求），`requirements_met`，`resists.{Fire,Cold,Lightning,Chaos}.{value,max,total,overcap}`（`value` 同上面的生效抗性；`max = Resist + Missing<元素>Resist`，即引擎算出的上限；`total` 为 `ResistTotal`；`overcap` 为 `ResistOverCap`）。`delta` 只含前十项数值。有技能组计入 Full DPS 时，指标和 `delta` 另有 `FullDPS`（PoB 的技能合计），否则没有这个键。
 
 槽位规则：遍历 PoB 的全部装备槽，`IsItemValidForSlot` 通过，且武器槽属于主技能实际计算的武器组、其他槽在 PoB 中可见（Ring 3 需要额外戒指位天赋，珠宝槽需已点亮）。所以戒指返回 Ring 1/2，单手武器在可双持时返回 Weapon 1/2，珠宝返回每个已点亮的插槽。`replaced` 是该槽引擎生效的原装备；`displaced` 是因换装被引擎移出的其他槽装备（如双手武器挤掉副手），取自引擎计算环境，不自行推断。
 

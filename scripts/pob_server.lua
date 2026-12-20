@@ -58,6 +58,9 @@ local function metrics(output, env)
             and (SIGNED[key] or value >= 0), 'invalid metric ' .. key)
         result[key] = value
     end
+    -- Only there when the build has a skill group counted in Full DPS.
+    local full = output.FullDPS
+    if type(full) == 'number' and full == full and full >= 0 and full < math.huge then result.FullDPS = full end
     local attributes, met = {}, true
     for _, attr in ipairs(ATTRIBUTES) do
         local value, required = output[attr] or 0, output['Req' .. attr] or 0
@@ -98,11 +101,11 @@ calcsModule.initEnv = function(...)
     return captureEnv(originalInitEnv(...))
 end
 
--- Full DPS is skipped (second argument false): it re-runs every skill and
--- the overlay reports CombinedDPS of the main skill.
+-- The second argument asks for Full DPS. PoB works it out only when a skill group is
+-- counted in it (it re-runs those skills), so other builds cost no more than the main skill.
 local function calculate(override)
     state.env = nil
-    local output = state.calculator(override, false)
+    local output = state.calculator(override, true)
     local items = {}
     for slot, item in pairs(state.env.player.itemList) do items[slot] = item end
     return metrics(output, state.env), items
@@ -169,6 +172,7 @@ local function evaluate(request)
         local after, items = calculate({repSlotName = control.slotName, repItem = item})
         local delta = {}
         for _, key in ipairs(KEYS) do delta[key] = after[key] - state.baseline[key] end
+        if after.FullDPS and state.baseline.FullDPS then delta.FullDPS = after.FullDPS - state.baseline.FullDPS end
         local target = control.slotName:gsub(' Swap$', '')
         local displaced = {}
         for slot, old in pairs(state.items) do

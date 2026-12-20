@@ -4,7 +4,7 @@ import os
 from pathlib import Path
 import unittest
 
-from assistant_backend import Backend, PROTOCOL
+from assistant_backend import PROTOCOL, Backend, overlay
 from pob_server import LuaEngine
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -193,8 +193,29 @@ class OverlayFieldTests(unittest.TestCase):
         change = result["slots"][0]["dps"]
         self.assertEqual((change["absolute"], change["percent"]), (35.5, None))
         self.assertEqual(result["slots"][0]["summary"], "比空的武器 1 强：DPS +36，有效生命 -10")
+        self.assertIsNone(result["slots"][0]["full_dps"])
         same = self.evaluate(base, [slot("Gloves", "Old", base, metrics(dps=0.0))])["slots"][0]
         self.assertEqual((same["dps"]["percent"], same["summary"]), (None, "与当前手套相当：DPS 不变"))
+
+    def test_full_dps_is_reported_next_to_the_main_skill(self):
+        def with_full(dps, full, ehp=100.0):
+            return dict(metrics(dps=dps, ehp=ehp), FullDPS=full)
+
+        def row(name, before, after):
+            entry = slot(name, "Old", before, after)
+            entry["delta"]["FullDPS"] = after["FullDPS"] - before["FullDPS"]
+            return entry
+
+        before = with_full(100.0, 400.0)
+        result = overlay({"baseline": before, "slots": [
+            row("Ring 1", before, with_full(90.0, 420.0)), row("Ring 2", before, with_full(100.0, 420.0, ehp=90.0)),
+            row("Gloves", before, with_full(100.0, 400.0))]}, "zh_hans")
+        first, second, same = result["slots"]
+        self.assertEqual(first["full_dps"], {"before": 400.0, "after": 420.0, "absolute": 20.0, "percent": 5.0})
+        self.assertEqual(first["summary"], "比当前戒指 1 弱：主技能 DPS -10.0%，技能合计 DPS +5.0%")
+        self.assertEqual(second["summary"], "比当前戒指 2 强：主技能 DPS 不变，技能合计 DPS +5.0%，有效生命 -10")
+        self.assertEqual(same["summary"], "与当前手套相当：主技能 DPS 不变，技能合计 DPS 不变")
+        self.assertEqual(result["default_slot"], "Ring 2")
 
     def test_unrecognized_lines_are_kept_with_localized_names(self):
         text = (ROOT / "tests/fixtures/p05/real/tencent-unique-body-armour-advanced.txt").read_text(encoding="utf-8")

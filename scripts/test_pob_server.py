@@ -4,6 +4,7 @@ import io
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -225,6 +226,25 @@ class RealEngineTests(unittest.TestCase):
             self.assertGreater(result['baseline']['DPS'], 0)
             self.assertNotEqual(result['baseline']['DPS'], result['baseline']['CombinedDPS'])
             self.assertIn('DPS', result['slots'][0]['delta'])
+        finally:
+            self.assertTrue(self.ask(cmd='load', build=str(self.build))['ok'])
+
+    def test_full_dps_only_when_a_group_counts_in_it(self):
+        plain = self.ask(cmd='evaluate', item_text=RING)
+        self.assertNotIn('FullDPS', plain['baseline'])
+        self.assertNotIn('FullDPS', plain['slots'][0]['delta'])
+        text = (REAL / 'build.xml').read_text(encoding='utf-8')
+        counted = Path(self.directory.name) / 'full.xml'
+        changed = re.sub(r' includeInFullDPS="[^"]*"', '', text).replace('<Skill ', '<Skill includeInFullDPS="true" ')
+        self.assertIn('includeInFullDPS="true"', changed)
+        counted.write_text(changed, encoding='utf-8')
+        try:
+            self.assertTrue(self.ask(cmd='load', build=str(counted))['ok'])
+            result = self.ask(cmd='evaluate', item_text=RING + '\n50% increased Spell Damage')
+            row = result['slots'][0]
+            self.assertGreater(result['baseline']['FullDPS'], 0)
+            self.assertGreater(row['delta']['FullDPS'], 0)
+            self.assertEqual(result['baseline']['DPS'], plain['baseline']['DPS'])
         finally:
             self.assertTrue(self.ask(cmd='load', build=str(self.build))['ok'])
 
