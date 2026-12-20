@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Skill_Gems",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Skill_Gems",
     "file": "us/Skill_Gems.html",
-    "fetched": "2026-12-18T16:36:20+08:00"
+    "fetched": "2026-12-20T11:34:37+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Skill_Gems",
     "file": "cn/Skill_Gems.html",
-    "fetched": "2026-12-18T17:14:36+08:00"
+    "fetched": "2026-12-20T11:34:42+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Skill_Gems",
     "file": "tw/Skill_Gems.html",
-    "fetched": "2026-12-18T17:14:41+08:00"
+    "fetched": "2026-12-20T11:34:46+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -33,11 +33,22 @@
    "gems": 539,
    "pob_joined": 519,
    "missing_in_pob": 20,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 0,
+     "differ": 0,
+     "absent": 0
+    },
+    "names": {
+     "agree": 310,
+     "differ": 14,
+     "absent": 215
+    }
+   },
    "kept_from_previous": {
     "gems": 11
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "gems": {
   "Abyssal_Pact": {
@@ -50,14 +61,14 @@
   "Accelerated_Growth": {
    "en": "Accelerated Growth",
    "zh_hans": "迅猛绽放",
+   "zh_hant": "飛速生長",
    "colour": "",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SupportGemExplosiveGrowth",
     "variantId": "ExplosiveGrowthSupport",
     "grantedEffectId": "SupportExplosiveGrowthPlayer"
-   },
-   "zh_hant": "飛速生長"
+   }
   },
   "Acidic_Concoction": {
    "en": "Acidic Concoction",
@@ -159,12 +170,15 @@
   },
   "Anchor_Drop": {
    "en": "Anchor Drop",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemAnchorDrop"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "天降巨锚",
    "zh_hant": "錨落",
-   "zh_hans": "天降巨锚"
+   "colour": "red",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemAnchorDrop",
+    "variantId": "AnchorDrop",
+    "grantedEffectId": "AnchorDropPlayer"
+   }
   },
   "Animus_Exchange": {
    "en": "Animus Exchange",
@@ -264,12 +278,15 @@
   },
   "Arctic_Cyclone": {
    "en": "Arctic Cyclone",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemArcticCyclone"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "极寒旋风斩",
    "zh_hant": "極地冰旋",
-   "zh_hans": "极寒旋风斩"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemArcticCyclone",
+    "variantId": "ArcticCyclone",
+    "grantedEffectId": "ArcticCyclonePlayer"
+   }
   },
   "Arctic_Howl": {
    "en": "Arctic Howl",
@@ -285,12 +302,15 @@
   },
   "Arctic_Tomb": {
    "en": "Arctic Tomb",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemArcticTombPlayer"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "极寒墓葬",
    "zh_hant": "極寒墓守",
-   "zh_hans": "极寒墓葬"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemArcticTombPlayer",
+    "variantId": "ArcticTomb",
+    "grantedEffectId": "ArcticTombPlayer"
+   }
   },
   "Armour_Breaker": {
    "en": "Armour Breaker",
@@ -433,30 +453,39 @@
   },
   "Bastion_of_Light": {
    "en": "Bastion of Light",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemBastionOfLight"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "光明堡垒",
    "zh_hant": "光輝壁壘",
-   "zh_hans": "光明堡垒"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemBastionOfLight",
+    "variantId": "BastionOfLight",
+    "grantedEffectId": "BastionOfLightPlayer"
+   }
   },
   "Batwing_Brume": {
    "en": "Batwing Brume",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemBatwingBrume"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "蝠翼迷雾",
    "zh_hant": "蝠翼薄霧",
-   "zh_hans": "蝠翼迷雾"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemBatwingBrume",
+    "variantId": "BatwingBrume",
+    "grantedEffectId": "BatwingBrumePlayer"
+   }
   },
   "Beetle_Swarm": {
    "en": "Beetle Swarm",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemBeetleSwarm"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "硬壳虫群",
    "zh_hant": "甲蟲潮群",
-   "zh_hans": "硬壳虫群"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemBeetleSwarm",
+    "variantId": "BeetleSwarm",
+    "grantedEffectId": "BeetleSwarmPlayer"
+   }
   },
   "Berserk": {
    "en": "Berserk",
@@ -563,21 +592,27 @@
   },
   "Blazing_Glare": {
    "en": "Blazing Glare",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemBlazingGlare"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "炽燃怒视",
    "zh_hant": "怒炎之視",
-   "zh_hans": "炽燃怒视"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemBlazingGlare",
+    "variantId": "BlazingGlare",
+    "grantedEffectId": "BlazingGlarePlayer"
+   }
   },
   "Blazing_Vortex": {
    "en": "Blazing Vortex",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemBlazingVortex"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "炽焰漩涡",
    "zh_hant": "燃焰漩渦",
-   "zh_hans": "炽焰漩涡"
+   "colour": "green",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemBlazingVortex",
+    "variantId": "BlazingVortex",
+    "grantedEffectId": "BlazingVortexPlayer"
+   }
   },
   "Bleeding_Concoction": {
    "en": "Bleeding Concoction",
@@ -593,12 +628,15 @@
   },
   "Blessing_of_Lunaris": {
    "en": "Blessing of Lunaris",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemBlessingOfLunaris"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "月影祝福",
    "zh_hant": "月影祝福",
-   "zh_hans": "月影祝福"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemBlessingOfLunaris",
+    "variantId": "BlessingOfLunaris",
+    "grantedEffectId": "BlessingOfLunarisPlayer"
+   }
   },
   "Blink": {
    "en": "Blink",
@@ -662,12 +700,15 @@
   },
   "Blood_Sacrifice": {
    "en": "Blood Sacrifice",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemBloodSacrifice"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "鲜血献祭",
    "zh_hant": "鮮血獻祭",
-   "zh_hans": "鲜血献祭"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemBloodSacrifice",
+    "variantId": "BloodSacrifice",
+    "grantedEffectId": "BloodSacrificePlayer"
+   }
   },
   "Bloodhounds_Mark": {
    "en": "Bloodhound's Mark",
@@ -695,12 +736,15 @@
   },
   "Bloodmoon_Crystals": {
    "en": "Bloodmoon Crystals",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "血月晶体",
    "zh_hant": "血月結晶",
-   "zh_hans": "血月晶体"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemTriggeredBloodMoonCrystal",
+    "variantId": "TriggeredBloodMoonCrystal",
+    "grantedEffectId": "TriggeredBloodMoonCrystalPlayer"
+   }
   },
   "Bloodstalker": {
    "en": "Bloodstalker",
@@ -753,14 +797,14 @@
   "Bone_Shrapnel": {
    "en": "Bone Shrapnel",
    "zh_hans": "钙质碎片",
+   "zh_hant": "骨片爆炸",
    "colour": "",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SupportGemBoneShrapnel",
     "variantId": "BoneShrapnelSupport",
     "grantedEffectId": "SupportBoneShrapnelPlayer"
-   },
-   "zh_hant": "骨片爆炸"
+   }
   },
   "Boneshatter": {
    "en": "Boneshatter",
@@ -776,12 +820,15 @@
   },
   "Bonespear_Field": {
    "en": "Bonespear Field",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemBonespearField"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "骨矛大阵",
    "zh_hant": "骨矛陣",
-   "zh_hans": "骨矛大阵"
+   "colour": "green",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemBonespearField",
+    "variantId": "BonespearField",
+    "grantedEffectId": "BonespearFieldPlayer"
+   }
   },
   "Bonestorm": {
    "en": "Bonestorm",
@@ -821,12 +868,15 @@
   },
   "Bunkerbuster": {
    "en": "Bunkerbuster",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemBunkerbuster"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "地堡克星",
    "zh_hant": "掩體爆彈",
-   "zh_hans": "地堡克星"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemBunkerbuster",
+    "variantId": "Bunkerbuster",
+    "grantedEffectId": "BunkerbusterPlayer"
+   }
   },
   "Burning_Effigy": {
    "en": "Burning Effigy",
@@ -878,12 +928,15 @@
   },
   "Candlemakers_Incinerate": {
    "en": "Candlemaker's Incinerate",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemCandlemakersIncinerate"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "烛匠之焰",
    "zh_hant": "製燭者的焚炎",
-   "zh_hans": "烛匠之焰"
+   "colour": "blue",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemCandlemakersIncinerate",
+    "variantId": "CandlemakersIncinerate",
+    "grantedEffectId": "CandlemakersIncineratePlayer"
+   }
   },
   "Cast_on_Block": {
    "en": "Cast on Block",
@@ -1019,12 +1072,15 @@
   },
   "Chayulas_Grasp": {
    "en": "Chayula's Grasp",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemChayulasGrasp"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "夏乌拉之握",
    "zh_hant": "夏烏拉之握",
-   "zh_hans": "夏乌拉之握"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemChayulasGrasp",
+    "variantId": "ChayulasGrasp",
+    "grantedEffectId": "ChayulasGraspPlayer"
+   }
   },
   "Claw_Stab": {
    "en": "Claw Stab",
@@ -1036,6 +1092,7 @@
   "Cloak_of_Darkness": {
    "en": "Cloak of Darkness",
    "zh_hans": "黑暗斗篷",
+   "zh_hant": "Cloak of Darkness",
    "colour": "",
    "tags": [],
    "pob": {
@@ -1223,14 +1280,14 @@
   "Crater": {
    "en": "Crater",
    "zh_hans": "陨坑",
+   "zh_hant": "隕坑衝擊",
    "colour": "",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SupportGemCrater",
     "variantId": "CraterSupport",
     "grantedEffectId": "SupportCraterPlayer"
-   },
-   "zh_hant": "隕坑衝擊"
+   }
   },
   "Cross_Slash": {
    "en": "Cross Slash",
@@ -1294,12 +1351,15 @@
   },
   "Curtain_Call": {
    "en": "Curtain Call",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemCurtainCall"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "华丽谢幕",
    "zh_hant": "終章謝幕",
-   "zh_hans": "华丽谢幕"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemCurtainCall",
+    "variantId": "CurtainCall",
+    "grantedEffectId": "CurtainCallPlayer"
+   }
   },
   "Cyclone": {
    "en": "Cyclone",
@@ -1352,16 +1412,22 @@
   },
   "DNT_Imbued_Attacks": {
    "en": "[DNT] Imbued Attacks",
+   "zh_hans": "[DNT] Imbued Attacks",
+   "zh_hant": "[DNT] Imbued Attacks",
    "colour": "",
    "tags": []
   },
   "DNT_Manaforged_Invocation": {
    "en": "[DNT] Manaforged Invocation",
+   "zh_hans": "[DNT] Manaforged Invocation",
+   "zh_hant": "[DNT] Manaforged Invocation",
    "colour": "",
    "tags": []
   },
   "DNT_Spiritrealm_Infusions": {
    "en": "[DNT] Spiritrealm Infusions",
+   "zh_hans": "[DNT] Spiritrealm Infusions",
+   "zh_hant": "[DNT] Spiritrealm Infusions",
    "colour": "",
    "tags": []
   },
@@ -1379,12 +1445,15 @@
   },
   "Dancing_Mirages": {
    "en": "Dancing Mirages",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemDancingMirages"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "蜃景之舞",
    "zh_hant": "舞砂影",
-   "zh_hans": "蜃景之舞"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemDancingMirages",
+    "variantId": "DancingMirages",
+    "grantedEffectId": "DancingMiragesPlayer"
+   }
   },
   "Dark_Effigy": {
    "en": "Dark Effigy",
@@ -1708,14 +1777,14 @@
   "Elemental_Discharge": {
    "en": "Elemental Discharge",
    "zh_hans": "元素解放",
+   "zh_hant": "元素解放",
    "colour": "",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SupportGemElementalDischarge",
     "variantId": "ElementalDischarge",
     "grantedEffectId": "SupportElementalDischargePlayer"
-   },
-   "zh_hant": "元素解放"
+   }
   },
   "Elemental_Expression": {
    "en": "Elemental Expression",
@@ -1815,12 +1884,15 @@
   },
   "Empower_Medallion": {
    "en": "Empower Medallion",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemEmpoweredMedallion"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "强能徽章",
    "zh_hant": "強化聖徽",
-   "zh_hans": "强能徽章"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemEmpoweredMedallion",
+    "variantId": "EmpoweredMedallion",
+    "grantedEffectId": "EmpoweredMedallionPlayer"
+   }
   },
   "Encase_in_Jade": {
    "en": "Encase in Jade",
@@ -1836,12 +1908,15 @@
   },
   "Enduring_Legacy": {
    "en": "Enduring Legacy",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemEnduringLegacyReservation"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "不灭传承",
    "zh_hant": "傳承堅決",
-   "zh_hans": "不灭传承"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemEnduringLegacyReservation",
+    "variantId": "EnduringLegacyReservation",
+    "grantedEffectId": "EnduringLegacyReservationPlayer"
+   }
   },
   "Enervating_Nova": {
    "en": "Enervating Nova",
@@ -1941,12 +2016,15 @@
   },
   "Eternal_Screams": {
    "en": "Eternal Screams",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemEternalScreams"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "无尽尖啸",
    "zh_hant": "永恆尖嘯",
-   "zh_hans": "无尽尖啸"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemEternalScreams",
+    "variantId": "EternalScreams",
+    "grantedEffectId": "EternalScreamsPlayer"
+   }
   },
   "Ethereal_Knives": {
    "en": "Ethereal Knives",
@@ -2036,7 +2114,7 @@
    "en": "Exsanguinate",
    "zh_hans": "赤炼魔光",
    "zh_hant": "抽血",
-   "colour": "blue",
+   "colour": "",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SkillGemExsanguinate",
@@ -2070,12 +2148,15 @@
   },
   "Fangs_of_Agnar": {
    "en": "Fangs of Agnar",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemFangsOfAgnar"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "阿格纳之牙",
    "zh_hant": "艾格納之牙",
-   "zh_hans": "阿格纳之牙"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemFangsOfAgnar",
+    "variantId": "FangsOfAgnar",
+    "grantedEffectId": "FangsOfAgnarDividePlayer"
+   }
   },
   "Fangs_of_Frost": {
    "en": "Fangs of Frost",
@@ -2242,12 +2323,15 @@
   },
   "Flamewalker": {
    "en": "Flamewalker",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemFlamewalker"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "火焰行者",
    "zh_hant": "火焰行者",
-   "zh_hans": "火焰行者"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemFlamewalker",
+    "variantId": "Flamewalker",
+    "grantedEffectId": "FlamewalkerPlayer"
+   }
   },
   "Flash_Grenade": {
    "en": "Flash Grenade",
@@ -2427,12 +2511,15 @@
   },
   "Frostflame": {
    "en": "Frostflame",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemBlueflameBracersFrostflame"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "霜焰",
    "zh_hant": "冰炎",
-   "zh_hans": "霜焰"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemBlueflameBracersFrostflame",
+    "variantId": "BlueflameBracersFrostfire",
+    "grantedEffectId": "FrostflameReservationPlayer"
+   }
   },
   "Frostflame_Nova": {
    "en": "Frostflame Nova",
@@ -2484,12 +2571,15 @@
   },
   "Fungal_Terrain": {
    "en": "Fungal Terrain",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemFungalTerrain"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "真菌地带",
    "zh_hant": "真菌領域",
-   "zh_hans": "真菌地带"
+   "colour": "blue",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemFungalTerrain",
+    "variantId": "FungalTerrain",
+    "grantedEffectId": "FungalTerrainPlayer"
+   }
   },
   "Furious_Slam": {
    "en": "Furious Slam",
@@ -2609,12 +2699,15 @@
   },
   "Geyser": {
    "en": "Geyser",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemGeyser"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "间歇冰泉",
    "zh_hant": "寒澈噴泉",
-   "zh_hans": "间歇冰泉"
+   "colour": "blue",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemGeyser",
+    "variantId": "Geyser",
+    "grantedEffectId": "GeyserPlayer"
+   }
   },
   "Ghost_Dance": {
    "en": "Ghost Dance",
@@ -2714,12 +2807,15 @@
   },
   "Guillotine": {
    "en": "Guillotine",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemGuillotineDrop"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "断头台",
    "zh_hant": "斷頭台",
-   "zh_hans": "断头台"
+   "colour": "red",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemGuillotineDrop",
+    "variantId": "GuillotineDrop",
+    "grantedEffectId": "GuillotineDropPlayer"
+   }
   },
   "Haemorrhage": {
    "en": "Haemorrhage",
@@ -2951,12 +3047,15 @@
   },
   "Holyflame_Link": {
    "en": "Holyflame Link",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemHolyflameLink"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "圣焰羁绊",
    "zh_hant": "連結：聖焰",
-   "zh_hans": "圣焰羁绊"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemHolyflameLink",
+    "variantId": "HolyflameLink",
+    "grantedEffectId": "HolyflameLinkPlayer"
+   }
   },
   "Honourbound_Blade": {
    "en": "Honourbound Blade",
@@ -3044,12 +3143,15 @@
   },
   "Idle_Hands": {
    "en": "Idle Hands",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemIdleHands"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "闲置之手",
    "zh_hant": "兩手空空",
-   "zh_hans": "闲置之手"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemIdleHands",
+    "variantId": "IdleHands",
+    "grantedEffectId": "IdleHandsPlayer"
+   }
   },
   "Impurity": {
    "en": "Impurity",
@@ -3113,12 +3215,15 @@
   },
   "Infernal_Step": {
    "en": "Infernal Step",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemInfernalStep"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "地狱阔步",
    "zh_hant": "煉獄步伐",
-   "zh_hans": "地狱阔步"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemInfernalStep",
+    "variantId": "InfernalStep",
+    "grantedEffectId": "InfernalStepPlayer"
+   }
   },
   "Intimidate": {
    "en": "Intimidate",
@@ -3328,7 +3433,12 @@
    "zh_hans": "暗光潜行者",
    "zh_hant": "黯光懼靈",
    "colour": "",
-   "tags": []
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemLightlessStalker",
+    "variantId": "LightlessStalker",
+    "grantedEffectId": "LightlessStalkerPlayer"
+   }
   },
   "Lightning_Arrow": {
    "en": "Lightning Arrow",
@@ -3716,12 +3826,15 @@
   },
   "Mountains_Wake": {
    "en": "Mountain's Wake",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemMountainsWake"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "山岳之醒",
    "zh_hant": "山嶺復甦",
-   "zh_hans": "山岳之醒"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemMountainsWake",
+    "variantId": "MountainsWake",
+    "grantedEffectId": "TriggeredMountainsWakePlayer"
+   }
   },
   "Navira,_the_Last_Mirage": {
    "en": "Navira, the Last Mirage",
@@ -3782,12 +3895,15 @@
   },
   "Oaksworn_Flame": {
    "en": "Oaksworn Flame",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemOakswornFlame"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "橡誓之焰",
    "zh_hant": "橡木炎道",
-   "zh_hans": "橡誓之焰"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemOakswornFlame",
+    "variantId": "OakswornFlame",
+    "grantedEffectId": "OakswornFlamePlayer"
+   }
   },
   "Oil_Barrage": {
    "en": "Oil Barrage",
@@ -3875,12 +3991,15 @@
   },
   "Perfect_Squall": {
    "en": "Perfect Squall",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemPerfectSquall"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "完美风暴",
    "zh_hant": "完美颮風",
-   "zh_hans": "完美风暴"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemPerfectSquall",
+    "variantId": "PerfectSquall",
+    "grantedEffectId": "PerfectSquallPlayer"
+   }
   },
   "Perfect_Strike": {
    "en": "Perfect Strike",
@@ -4016,12 +4135,15 @@
   },
   "Power_Leylines": {
    "en": "Power Leylines",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemPowerLeylines"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "力量地脉",
    "zh_hant": "注能靈脈",
-   "zh_hans": "力量地脉"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemPowerLeylines",
+    "variantId": "Powertread",
+    "grantedEffectId": "PowerLeylinesPlayer"
+   }
   },
   "Power_Siphon": {
    "en": "Power Siphon",
@@ -4171,12 +4293,15 @@
   },
   "Radiance": {
    "en": "Radiance",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemRadiance"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "阳炎辐照",
    "zh_hant": "輝耀",
-   "zh_hans": "阳炎辐照"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemRadiance",
+    "variantId": "Radiance",
+    "grantedEffectId": "RadiancePlayer"
+   }
   },
   "Raging_Spirits": {
    "en": "Raging Spirits",
@@ -4228,12 +4353,15 @@
   },
   "Raise_Husk": {
    "en": "Raise Husk",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemRaiseHusk"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "躯壳复苏",
    "zh_hant": "喚醒軀殼",
-   "zh_hans": "躯壳复苏"
+   "colour": "blue",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemRaiseHusk",
+    "variantId": "RaiseHusk",
+    "grantedEffectId": "RaiseHuskPlayer"
+   }
   },
   "Raise_Shield": {
    "en": "Raise Shield",
@@ -4767,21 +4895,27 @@
   },
   "Self_Sacrifice": {
    "en": "Self Sacrifice",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemLiguriumSelfSacrificePlayer"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "自我牺牲",
    "zh_hant": "自我獻祭",
-   "zh_hans": "自我牺牲"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemLiguriumSelfSacrificePlayer",
+    "variantId": "LiguriumSelfSacrifice",
+    "grantedEffectId": "SelfSacrificePlayer"
+   }
   },
   "Serpent_Bearer": {
    "en": "Serpent Bearer",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemSerpentBearer"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "剧毒蛇主",
    "zh_hant": "懷蛇之難",
-   "zh_hans": "剧毒蛇主"
+   "colour": "green",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemSerpentBearer",
+    "variantId": "SerpentBearer",
+    "grantedEffectId": "SerpentBearerPlayer"
+   }
   },
   "Shadow_Assault": {
    "en": "Shadow Assault",
@@ -4809,21 +4943,27 @@
   },
   "Shadow_Illusion": {
    "en": "Shadow Illusion",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemShadowIllusion"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "暗影幻象",
    "zh_hant": "暗影幻象",
-   "zh_hans": "暗影幻象"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemShadowIllusion",
+    "variantId": "ShadowIllusion",
+    "grantedEffectId": "ShadowIllusionPlayer"
+   }
   },
   "Shadowstep": {
    "en": "Shadowstep",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemShadowstep"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "暗影步",
    "zh_hant": "潛影步伐",
-   "zh_hans": "暗影步"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemShadowstep",
+    "variantId": "ShadowstepReservation",
+    "grantedEffectId": "ShadowstepPlayer"
+   }
   },
   "Shard_Scavenger": {
    "en": "Shard Scavenger",
@@ -5027,12 +5167,15 @@
   },
   "Siege_of_Sands": {
    "en": "Siege of Sands",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemSiegeOfSands"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "沙之围城",
    "zh_hant": "群沙狂襲",
-   "zh_hans": "沙之围城"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemSiegeOfSands",
+    "variantId": "SiegeOfSands",
+    "grantedEffectId": "SiegeOfSandsPlayer"
+   }
   },
   "Sigil_of_Power": {
    "en": "Sigil of Power",
@@ -5072,12 +5215,15 @@
   },
   "Sirens_Scales": {
    "en": "Siren's Scales",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemSirensScales"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "海妖之鳞",
    "zh_hant": "海妖之鱗",
-   "zh_hans": "海妖之鳞"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemSirensScales",
+    "variantId": "SirensScales",
+    "grantedEffectId": "SirensScalesPlayer"
+   }
   },
   "Skeletal_Arsonist": {
    "en": "Skeletal Arsonist",
@@ -5449,12 +5595,15 @@
   },
   "Spirit_of_Ngamahu": {
    "en": "Spirit of Ngamahu",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "努葛玛呼之灵",
    "zh_hant": "拿馬乎之魂",
-   "zh_hans": "努葛玛呼之灵"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemSummonSpiritOfNgamahu",
+    "variantId": "SummonSpiritOfNgamahu",
+    "grantedEffectId": "SummonSpiritOfNgamahuPlayer"
+   }
   },
   "Spirits_of_Solerai": {
    "en": "Spirits of Solerai",
@@ -5506,21 +5655,27 @@
   },
   "Stone_Ward": {
    "en": "Stone Ward",
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SkillGemStoneWard"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "磐石守卫",
    "zh_hant": "堅石守護",
-   "zh_hans": "磐石守卫"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemStoneWard",
+    "variantId": "StoneWard",
+    "grantedEffectId": "StoneWardPlayer"
+   }
   },
   "Storm_Caster": {
    "en": "Storm Caster",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemByrnabasTornadoLightning"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "风暴歌者",
    "zh_hant": "風暴施法",
-   "zh_hans": "风暴歌者"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemByrnabasTornadoCold",
+    "variantId": "ByrnabasTornadoCold",
+    "grantedEffectId": "ByrnabasTornadoColdPlayer"
+   }
   },
   "Storm_Lance": {
    "en": "Storm Lance",
@@ -5635,7 +5790,12 @@
    "zh_hans": "时空凝滞",
    "zh_hant": "時禁凝滯",
    "colour": "",
-   "tags": []
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemUniqueSandsOfTimeSuspendInTime",
+    "variantId": "SuspendInTime",
+    "grantedEffectId": "SuspendInTimePlayer"
+   }
   },
   "Sword_Slash": {
    "en": "Sword Slash",
@@ -5663,21 +5823,27 @@
   },
   "Tasalios_Charge": {
    "en": "Tasalio's Charge",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemTasaliosCharge"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "塔萨里奥之冲刺",
    "zh_hant": "塔薩里奧的衝鋒",
-   "zh_hans": "塔萨里奥之冲刺"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemTasaliosCharge",
+    "variantId": "TasaliosCharge",
+    "grantedEffectId": "TasaliosChargePlayer"
+   }
   },
   "Tear_Through_Reality": {
    "en": "Tear Through Reality",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemTearThroughReality"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "撕裂现实",
    "zh_hant": "撕裂現實",
-   "zh_hans": "撕裂现实"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemTearThroughReality",
+    "variantId": "TearThroughReality",
+    "grantedEffectId": "TearThroughRealityPlayer"
+   }
   },
   "Temper_Weapon": {
    "en": "Temper Weapon",
@@ -5785,12 +5951,15 @@
   },
   "Thunderous_Impact": {
    "en": "Thunderous Impact",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemTriggeredThunderousImpact"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "雷霆冲击",
    "zh_hant": "雷霆衝擊",
-   "zh_hans": "雷霆冲击"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemTriggeredThunderousImpact",
+    "variantId": "ThunderousImpact",
+    "grantedEffectId": "TriggeredThunderousImpactPlayer"
+   }
   },
   "Thunderous_Leap": {
    "en": "Thunderous Leap",
@@ -6233,12 +6402,15 @@
   },
   "Warmth": {
    "en": "Warmth",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemWarmth"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "温暖",
    "zh_hant": "溫暖",
-   "zh_hans": "温暖"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemWarmth",
+    "variantId": "Warmth",
+    "grantedEffectId": "WarmthPlayer"
+   }
   },
   "Wave_of_Frost": {
    "en": "Wave of Frost",
@@ -6266,12 +6438,15 @@
   },
   "Werewolf_Pack": {
    "en": "Werewolf Pack",
-   "pob": {
-    "gameId": "Metadata/Items/Gems/SkillGemWerewolfPack"
-   },
-   "granted_by_item": "PoE2DB lists it on item pages, not on the gem lists; name from its own page",
+   "zh_hans": "狼人兽群",
    "zh_hant": "狼人群",
-   "zh_hans": "狼人兽群"
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemWerewolfPack",
+    "variantId": "WerewolfPack",
+    "grantedEffectId": "WerewolfPackPlayer"
+   }
   },
   "Whirling_Assault": {
    "en": "Whirling Assault",

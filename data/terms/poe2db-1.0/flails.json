@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Flails",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Flails",
     "file": "us/Flails.html",
-    "fetched": "2026-12-18T17:10:39+08:00"
+    "fetched": "2026-12-20T11:31:22+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Flails",
     "file": "cn/Flails.html",
-    "fetched": "2026-12-18T17:10:44+08:00"
+    "fetched": "2026-12-20T11:31:26+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Flails",
     "file": "tw/Flails.html",
-    "fetched": "2026-12-18T17:10:49+08:00"
+    "fetched": "2026-12-20T11:31:31+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -46,12 +46,23 @@
    "pob_joined": 208,
    "pob_text_differs": 1,
    "missing_in_pob": 0,
-   "pob_only": 348,
+   "pob_only": 352,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 31,
+     "differ": 13,
+     "absent": 5
+    },
+    "names": {
+     "agree": 13,
+     "differ": 0,
+     "absent": 0
+    }
+   },
    "kept_from_previous": {
     "mods": 15
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "AbyssModGenWeaponAmanamuPrefixFirePenetration": {
@@ -62,7 +73,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Fire Resistance"
+    "Hits with this Weapon Penetrate #% Fire Resistance"
    ],
    "ranges": [
     [
@@ -71,10 +82,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的火焰抗性"
+    "使用该武器击中时穿透 #% 的火焰抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的火焰抗性"
+    "以此武器造成的擊中會穿透#%火焰抗性"
    ],
    "affix": {
     "en": "Amanamu's",
@@ -85,7 +96,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Fire Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的火焰抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的火焰抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
    "id": "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
@@ -128,7 +158,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Cold Resistance"
+    "Hits with this Weapon Penetrate #% Cold Resistance"
    ],
    "ranges": [
     [
@@ -137,10 +167,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的冰霜抗性"
+    "使用该武器击中时穿透 #% 的冰霜抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的冰冷抗性"
+    "以此武器造成的擊中會穿透#%冰冷抗性"
    ],
    "affix": {
     "en": "Kurgal's",
@@ -151,7 +181,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Cold Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的冰霜抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的冰冷抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
    "id": "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
@@ -194,7 +243,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Lightning Resistance"
+    "Hits with this Weapon Penetrate #% Lightning Resistance"
    ],
    "ranges": [
     [
@@ -203,10 +252,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的闪电抗性"
+    "使用该武器击中时穿透 #% 的闪电抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的閃電抗性"
+    "以此武器造成的擊中會穿透#%閃電抗性"
    ],
    "affix": {
     "en": "Ulaman's",
@@ -217,7 +266,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Lightning Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的闪电抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的閃電抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
    "id": "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
@@ -815,8 +883,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -1167,8 +1235,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -1726,7 +1794,7 @@
     "所有攻击技能等级 +#"
    ],
    "zh_hant": [
-    "全部攻擊技能等級+#"
+    "+#全部攻擊技能等級"
    ],
    "sections": [
     "perfect_essence"
@@ -1738,7 +1806,26 @@
      "zh_hant": "完美戰鬥精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部攻擊技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraCold1": {
    "id": "EssenceDamageasExtraCold1",
@@ -1772,7 +1859,26 @@
      "zh_hant": "完美寒冰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraFire1": {
    "id": "EssenceDamageasExtraFire1",
@@ -1806,7 +1912,26 @@
      "zh_hant": "完美烈焰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraLightning1": {
    "id": "EssenceDamageasExtraLightning1",
@@ -1840,7 +1965,26 @@
      "zh_hant": "完美電能精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraPhysical1": {
    "id": "EssenceDamageasExtraPhysical1",
@@ -1874,7 +2018,26 @@
      "zh_hant": "完美磨礪精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceOnslaughtonKill1": {
    "id": "EssenceOnslaughtonKill1",
@@ -3749,7 +3912,7 @@
    "essences": [
     {
      "en": "Greater Essence of Flames",
-     "zh_hans": "强效火焰精华",
+     "zh_hans": "强效烈焰精华",
      "zh_hant": "高階烈焰精髓",
      "line": {
       "en": [
@@ -9148,8 +9311,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -9193,8 +9356,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -9238,8 +9401,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -9283,8 +9446,8 @@
      ],
      "ranges": [
       [
-       6.0,
-       6.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -9328,8 +9491,8 @@
      ],
      "ranges": [
       [
-       2.0,
-       2.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -9373,8 +9536,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -9418,8 +9581,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -9463,8 +9626,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -10650,7 +10813,7 @@
    "lines": [
     {
      "en": [
-      "Minions gain #% of their Physical Damage as Extra Lightning Damage"
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
      ],
      "zh_hans": [
       "召唤生物获得相当于物理伤害 #% 的额外闪电伤害"
@@ -10683,6 +10846,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "召唤生物获得等同于其 #% 物理伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "召喚物獲得等同於其物理傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -11677,6 +11860,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of all Elements"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外所有元素伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%傷害的全元素額外傷害"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial7": {
@@ -11722,6 +11925,44 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial13": {
@@ -11749,6 +11990,26 @@
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部攻擊技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Attack Skills"
@@ -11923,6 +12184,51 @@
     "zh_hant": "特盧達納魔偶"
    },
    "lines": [
+    {
+     "en": [
+      "Poisons you inflict deal Damage #% slower",
+      "Targets can be affected by +# of your Poisons at the same time"
+     ],
+     "zh_hans": [
+      "你施加的中毒造成的伤害速度减慢 #%",
+      "目标可以同时受到你造成的 +# 个中毒效果影响"
+     ],
+     "zh_hant": [
+      "你造成的中毒傷害減慢#%",
+      "目標可同時受到你的+#個中毒影響"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Physical Damage as extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%物理伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%物理傷害的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "#% reduced Poison Duration",
@@ -12246,6 +12552,26 @@
    "lines": [
     {
      "en": [
+      "+# Suffix Modifier allowed"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#"
+     ],
+     "zh_hant": [
+      "允許+#條後綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
       "+# Suffix Modifier allowed",
       "local maximum mods allowed + [1]"
      ],
@@ -12306,6 +12632,21 @@
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
      ],
      "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
       "当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
      ],
      "zh_hant": [
@@ -12352,7 +12693,8 @@
    "en": "Icicle Flail",
    "zh_hans": "冰刺连枷",
    "zh_hant": "冰錐鏈錘",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden % base damage is cold [100]",
      "zh_hans": "local weapon implicit hidden % base damage is cold [100]",

@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Traps",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Traps",
     "file": "us/Traps.html",
-    "fetched": "2026-12-18T17:16:03+08:00"
+    "fetched": "2026-12-20T11:33:19+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Traps",
     "file": "cn/Traps.html",
-    "fetched": "2026-12-18T17:16:08+08:00"
+    "fetched": "2026-12-20T11:33:23+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Traps",
     "file": "tw/Traps.html",
-    "fetched": "2026-12-18T17:16:13+08:00"
+    "fetched": "2026-12-20T11:33:28+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -46,13 +46,24 @@
    "pob_joined": 206,
    "pob_text_differs": 2,
    "missing_in_pob": 0,
-   "pob_only": 348,
+   "pob_only": 352,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 33,
+     "differ": 13,
+     "absent": 12
+    },
+    "names": {
+     "agree": 8,
+     "differ": 0,
+     "absent": 15
+    }
+   },
    "kept_from_previous": {
     "mods": 75,
     "base_types": 6
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "AbyssModGenWeaponAmanamuPrefixFirePenetration": {
@@ -63,7 +74,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Fire Resistance"
+    "Hits with this Weapon Penetrate #% Fire Resistance"
    ],
    "ranges": [
     [
@@ -72,10 +83,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的火焰抗性"
+    "使用该武器击中时穿透 #% 的火焰抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的火焰抗性"
+    "以此武器造成的擊中會穿透#%火焰抗性"
    ],
    "affix": {
     "en": "Amanamu's",
@@ -86,7 +97,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Fire Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的火焰抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的火焰抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
    "id": "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
@@ -129,7 +159,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Cold Resistance"
+    "Hits with this Weapon Penetrate #% Cold Resistance"
    ],
    "ranges": [
     [
@@ -138,10 +168,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的冰霜抗性"
+    "使用该武器击中时穿透 #% 的冰霜抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的冰冷抗性"
+    "以此武器造成的擊中會穿透#%冰冷抗性"
    ],
    "affix": {
     "en": "Kurgal's",
@@ -152,7 +182,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Cold Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的冰霜抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的冰冷抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
    "id": "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
@@ -195,7 +244,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Lightning Resistance"
+    "Hits with this Weapon Penetrate #% Lightning Resistance"
    ],
    "ranges": [
     [
@@ -204,10 +253,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的闪电抗性"
+    "使用该武器击中时穿透 #% 的闪电抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的閃電抗性"
+    "以此武器造成的擊中會穿透#%閃電抗性"
    ],
    "affix": {
     "en": "Ulaman's",
@@ -218,7 +267,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Lightning Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的闪电抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的閃電抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
    "id": "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
@@ -1587,8 +1655,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -1827,8 +1895,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -2480,7 +2548,7 @@
     "所有攻击技能等级 +#"
    ],
    "zh_hant": [
-    "全部攻擊技能等級+#"
+    "+#全部攻擊技能等級"
    ],
    "sections": [
     "perfect_essence"
@@ -2492,7 +2560,26 @@
      "zh_hant": "完美戰鬥精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部攻擊技能等級+#"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraCold2H": {
    "id": "EssenceDamageasExtraCold2H",
@@ -2526,7 +2613,26 @@
      "zh_hant": "完美寒冰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraFire2H": {
    "id": "EssenceDamageasExtraFire2H",
@@ -2560,7 +2666,26 @@
      "zh_hant": "完美烈焰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraLightning2H": {
    "id": "EssenceDamageasExtraLightning2H",
@@ -2594,7 +2719,26 @@
      "zh_hant": "完美電能精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraPhysical2H": {
    "id": "EssenceDamageasExtraPhysical2H",
@@ -2628,7 +2772,26 @@
      "zh_hant": "完美磨礪精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceOnslaughtonKill1": {
    "id": "EssenceOnslaughtonKill1",
@@ -2969,7 +3132,7 @@
    "generation_type": "2",
    "level": 18,
    "en": [
-    "+# to Level of all Trap Skill Gems"
+    "+# to Level of all Trap Skills"
    ],
    "ranges": [
     [
@@ -2978,7 +3141,7 @@
     ]
    ],
    "zh_hans": [
-    "所有陷阱技能宝石等级提高 +#"
+    "+# 所有陷阱技能等级"
    ],
    "zh_hant": [
     "全部陷阱技能寶石的等級+#"
@@ -2992,7 +3155,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Trap Skill Gems"
+     ],
+     "zh_hans": [
+      "所有陷阱技能宝石等级提高 +#"
+     ],
+     "zh_hant": [
+      "全部陷阱技能寶石的等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalTrapSkillGemLevelWeapon3": {
    "id": "GlobalTrapSkillGemLevelWeapon3",
@@ -3002,7 +3184,7 @@
    "generation_type": "2",
    "level": 36,
    "en": [
-    "+# to Level of all Trap Skill Gems"
+    "+# to Level of all Trap Skills"
    ],
    "ranges": [
     [
@@ -3011,7 +3193,7 @@
     ]
    ],
    "zh_hans": [
-    "所有陷阱技能宝石等级提高 +#"
+    "+# 所有陷阱技能等级"
    ],
    "zh_hant": [
     "全部陷阱技能寶石的等級+#"
@@ -3025,7 +3207,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Trap Skill Gems"
+     ],
+     "zh_hans": [
+      "所有陷阱技能宝石等级提高 +#"
+     ],
+     "zh_hant": [
+      "全部陷阱技能寶石的等級+#"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalTrapSkillGemLevelWeapon4": {
    "id": "GlobalTrapSkillGemLevelWeapon4",
@@ -3035,7 +3236,7 @@
    "generation_type": "2",
    "level": 55,
    "en": [
-    "+# to Level of all Trap Skill Gems"
+    "+# to Level of all Trap Skills"
    ],
    "ranges": [
     [
@@ -3044,7 +3245,7 @@
     ]
    ],
    "zh_hans": [
-    "所有陷阱技能宝石等级提高 +#"
+    "+# 所有陷阱技能等级"
    ],
    "zh_hant": [
     "全部陷阱技能寶石的等級+#"
@@ -3058,7 +3259,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Trap Skill Gems"
+     ],
+     "zh_hans": [
+      "所有陷阱技能宝石等级提高 +#"
+     ],
+     "zh_hant": [
+      "全部陷阱技能寶石的等級+#"
+     ],
+     "ranges": [
+      [
+       4.0,
+       4.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalTrapSkillGemLevelWeapon5": {
    "id": "GlobalTrapSkillGemLevelWeapon5",
@@ -3068,7 +3288,7 @@
    "generation_type": "2",
    "level": 81,
    "en": [
-    "+# to Level of all Trap Skill Gems"
+    "+# to Level of all Trap Skills"
    ],
    "ranges": [
     [
@@ -3077,7 +3297,7 @@
     ]
    ],
    "zh_hans": [
-    "所有陷阱技能宝石等级提高 +#"
+    "+# 所有陷阱技能等级"
    ],
    "zh_hant": [
     "全部陷阱技能寶石的等級+#"
@@ -3091,7 +3311,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Trap Skill Gems"
+     ],
+     "zh_hans": [
+      "所有陷阱技能宝石等级提高 +#"
+     ],
+     "zh_hant": [
+      "全部陷阱技能寶石的等級+#"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ]
+    }
+   ]
   },
   "IncreasedAccuracy7": {
    "id": "IncreasedAccuracy7",
@@ -3127,27 +3366,7 @@
      }
     }
    ],
-   "pob_file": "ModItem.lua",
-   "en": [
-    "+# to Accuracy Rating"
-   ],
-   "zh_hans": [
-    "+# 命中值"
-   ],
-   "zh_hant": [
-    "+#命中值"
-   ],
-   "ranges": [
-    [
-     237.0,
-     346.0
-    ]
-   ],
-   "affix": {
-    "en": "Hunter's",
-    "zh_hans": "狩猎者的",
-    "zh_hant": "狩獵者的"
-   }
+   "pob_file": "ModItem.lua"
   },
   "Intelligence1": {
    "id": "Intelligence1",
@@ -4254,12 +4473,12 @@
    ],
    "ranges": [
     [
-     112.0,
-     124.0
+     102.0,
+     114.0
     ],
     [
-     168.0,
-     189.0
+     154.0,
+     173.0
     ]
    ],
    "zh_hans": [
@@ -4295,8 +4514,8 @@
      8.0
     ],
     [
-     9.0,
-     14.0
+     8.0,
+     13.0
     ]
    ],
    "zh_hans": [
@@ -4356,12 +4575,12 @@
    ],
    "ranges": [
     [
-     10.0,
-     14.0
+     9.0,
+     13.0
     ],
     [
-     15.0,
-     23.0
+     14.0,
+     22.0
     ]
    ],
    "zh_hans": [
@@ -4393,12 +4612,12 @@
    ],
    "ranges": [
     [
-     16.0,
-     23.0
+     15.0,
+     22.0
     ],
     [
-     25.0,
-     35.0
+     23.0,
+     32.0
     ]
    ],
    "zh_hans": [
@@ -4430,12 +4649,12 @@
    ],
    "ranges": [
     [
-     25.0,
-     30.0
+     23.0,
+     28.0
     ],
     [
-     38.0,
-     46.0
+     35.0,
+     43.0
     ]
    ],
    "zh_hans": [
@@ -4495,12 +4714,12 @@
    ],
    "ranges": [
     [
-     32.0,
-     43.0
+     29.0,
+     40.0
     ],
     [
-     49.0,
-     66.0
+     45.0,
+     61.0
     ]
    ],
    "zh_hans": [
@@ -4532,12 +4751,12 @@
    ],
    "ranges": [
     [
-     46.0,
-     57.0
+     42.0,
+     53.0
     ],
     [
-     70.0,
-     88.0
+     64.0,
+     81.0
     ]
    ],
    "zh_hans": [
@@ -4597,12 +4816,12 @@
    ],
    "ranges": [
     [
-     60.0,
-     80.0
+     55.0,
+     74.0
     ],
     [
-     92.0,
-     121.0
+     84.0,
+     111.0
     ]
    ],
    "zh_hans": [
@@ -4634,12 +4853,12 @@
    ],
    "ranges": [
     [
-     84.0,
-     107.0
+     77.0,
+     98.0
     ],
     [
-     126.0,
-     161.0
+     115.0,
+     148.0
     ]
    ],
    "zh_hans": [
@@ -4708,12 +4927,12 @@
    ],
    "ranges": [
     [
-     135.0,
-     156.0
+     123.0,
+     143.0
     ],
     [
-     205.0,
-     236.0
+     187.0,
+     216.0
     ]
    ],
    "zh_hans": [
@@ -4745,12 +4964,12 @@
    ],
    "ranges": [
     [
-     6.0,
+     5.0,
      9.0
     ],
     [
-     10.0,
-     16.0
+     9.0,
+     15.0
     ]
    ],
    "zh_hans": [
@@ -4810,12 +5029,12 @@
    ],
    "ranges": [
     [
-     11.0,
-     17.0
+     10.0,
+     16.0
     ],
     [
-     19.0,
-     28.0
+     17.0,
+     26.0
     ]
    ],
    "zh_hans": [
@@ -4847,12 +5066,12 @@
    ],
    "ranges": [
     [
-     19.0,
-     27.0
+     17.0,
+     25.0
     ],
     [
-     30.0,
-     42.0
+     27.0,
+     39.0
     ]
    ],
    "zh_hans": [
@@ -4884,12 +5103,12 @@
    ],
    "ranges": [
     [
-     30.0,
-     37.0
+     27.0,
+     34.0
     ],
     [
-     45.0,
-     56.0
+     41.0,
+     52.0
     ]
    ],
    "zh_hans": [
@@ -4949,12 +5168,12 @@
    ],
    "ranges": [
     [
-     39.0,
-     53.0
+     36.0,
+     49.0
     ],
     [
-     59.0,
-     80.0
+     54.0,
+     74.0
     ]
    ],
    "zh_hans": [
@@ -4986,12 +5205,12 @@
    ],
    "ranges": [
     [
-     56.0,
-     70.0
+     51.0,
+     64.0
     ],
     [
-     84.0,
-     107.0
+     77.0,
+     98.0
     ]
    ],
    "zh_hans": [
@@ -5051,12 +5270,12 @@
    ],
    "ranges": [
     [
-     73.0,
-     97.0
+     67.0,
+     89.0
     ],
     [
-     112.0,
-     149.0
+     102.0,
+     137.0
     ]
    ],
    "zh_hans": [
@@ -5088,12 +5307,12 @@
    ],
    "ranges": [
     [
-     102.0,
-     130.0
+     93.0,
+     119.0
     ],
     [
-     155.0,
-     198.0
+     142.0,
+     182.0
     ]
    ],
    "zh_hans": [
@@ -5126,11 +5345,11 @@
    "ranges": [
     [
      1.0,
-     19.0
+     18.0
     ],
     [
-     310.0,
-     358.0
+     283.0,
+     328.0
     ]
    ],
    "zh_hans": [
@@ -5166,7 +5385,7 @@
      1.0
     ],
     [
-     7.0,
+     6.0,
      10.0
     ]
    ],
@@ -5203,8 +5422,8 @@
      2.0
     ],
     [
-     19.0,
-     27.0
+     17.0,
+     25.0
     ]
    ],
    "zh_hans": [
@@ -5268,8 +5487,8 @@
      3.0
     ],
     [
-     31.0,
-     43.0
+     28.0,
+     40.0
     ]
    ],
    "zh_hans": [
@@ -5305,8 +5524,8 @@
      4.0
     ],
     [
-     53.0,
-     76.0
+     48.0,
+     70.0
     ]
    ],
    "zh_hans": [
@@ -5342,8 +5561,8 @@
      4.0
     ],
     [
-     80.0,
-     88.0
+     73.0,
+     81.0
     ]
    ],
    "zh_hans": [
@@ -5407,8 +5626,8 @@
      6.0
     ],
     [
-     93.0,
-     122.0
+     85.0,
+     112.0
     ]
    ],
    "zh_hans": [
@@ -5444,8 +5663,8 @@
      8.0
     ],
     [
-     128.0,
-     162.0
+     117.0,
+     149.0
     ]
    ],
    "zh_hans": [
@@ -5506,11 +5725,11 @@
    "ranges": [
     [
      1.0,
-     13.0
+     12.0
     ],
     [
-     168.0,
-     231.0
+     154.0,
+     212.0
     ]
    ],
    "zh_hans": [
@@ -5543,11 +5762,11 @@
    "ranges": [
     [
      1.0,
-     16.0
+     15.0
     ],
     [
-     239.0,
-     300.0
+     219.0,
+     275.0
     ]
    ],
    "zh_hans": [
@@ -5620,8 +5839,8 @@
      8.0
     ],
     [
-     10.0,
-     15.0
+     9.0,
+     14.0
     ]
    ],
    "zh_hans": [
@@ -5681,12 +5900,12 @@
    ],
    "ranges": [
     [
-     8.0,
-     12.0
+     7.0,
+     11.0
     ],
     [
-     15.0,
-     22.0
+     14.0,
+     21.0
     ]
    ],
    "zh_hans": [
@@ -5718,12 +5937,12 @@
    ],
    "ranges": [
     [
-     11.0,
-     17.0
+     10.0,
+     16.0
     ],
     [
-     20.0,
-     30.0
+     18.0,
+     28.0
     ]
    ],
    "zh_hans": [
@@ -5755,12 +5974,12 @@
    ],
    "ranges": [
     [
-     14.0,
-     21.0
+     13.0,
+     20.0
     ],
     [
-     25.0,
-     37.0
+     23.0,
+     34.0
     ]
    ],
    "zh_hans": [
@@ -5820,12 +6039,12 @@
    ],
    "ranges": [
     [
-     19.0,
-     29.0
+     17.0,
+     27.0
     ],
     [
-     33.0,
-     49.0
+     30.0,
+     45.0
     ]
    ],
    "zh_hans": [
@@ -5857,12 +6076,12 @@
    ],
    "ranges": [
     [
-     23.0,
-     35.0
+     21.0,
+     32.0
     ],
     [
-     39.0,
-     59.0
+     36.0,
+     54.0
     ]
    ],
    "zh_hans": [
@@ -5922,12 +6141,12 @@
    ],
    "ranges": [
     [
-     29.0,
-     44.0
+     27.0,
+     41.0
     ],
     [
-     50.0,
-     75.0
+     46.0,
+     69.0
     ]
    ],
    "zh_hans": [
@@ -5959,12 +6178,12 @@
    ],
    "ranges": [
     [
-     37.0,
-     55.0
+     34.0,
+     51.0
     ],
     [
-     63.0,
-     94.0
+     58.0,
+     86.0
     ]
    ],
    "zh_hans": [
@@ -12556,6 +12775,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Fire damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础火焰伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#火焰傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12583,6 +12835,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Fire damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础火焰伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#火焰傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12610,6 +12895,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Fire damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础火焰伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#火焰傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12637,6 +12955,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Fire damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础火焰伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#火焰傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12664,6 +13015,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Lightning damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础闪电伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12691,6 +13075,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Lightning damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础闪电伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12718,6 +13135,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Lightning damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础闪电伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12745,6 +13195,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Lightning damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础闪电伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12772,6 +13255,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Cold damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础冰霜伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       5.0,
+       5.0
+      ],
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12799,6 +13315,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Cold damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础冰霜伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       5.0,
+       5.0
+      ],
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12826,6 +13375,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Cold damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础冰霜伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       5.0,
+       5.0
+      ],
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -12853,6 +13435,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Cold damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础冰霜伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       5.0,
+       5.0
+      ],
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -13606,6 +14221,26 @@
    "lines": [
     {
      "en": [
+      "+# Suffix Modifier allowed"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#"
+     ],
+     "zh_hant": [
+      "允許+#條後綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
       "+# Suffix Modifier allowed",
       "local maximum mods allowed + [1]"
      ],
@@ -13666,6 +14301,21 @@
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
      ],
      "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
       "当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
      ],
      "zh_hant": [
@@ -13685,11 +14335,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Grants Skill: Release Toxins",
-     "zh_hans": "获得技能: 释放毒素"
+     "zh_hans": "获得技能: 释放毒素",
+     "zh_hant": "賦予技能: 毒素釋放"
     }
    ]
   },
@@ -13712,18 +14364,18 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Ignites you inflict spread to other Enemies that",
-     "zh_hans": "你施加的点燃会扩散至"
+     "zh_hans": "你施加的点燃会扩散至",
+     "zh_hant": "你施加的點燃會擴散至在 1.5 公尺"
     },
     {
      "en": "stay within 1.5 metres for 0.5 seconds",
-     "zh_hans": "在 1.5 米范围内停留 0.5 秒的其他敌人身上"
-    },
-    {
-     "en": "local weapon implicit hidden % base damage is fire [35]"
+     "zh_hans": "在 1.5 米范围内停留 0.5 秒的其他敌人身上",
+     "zh_hant": "內停留 0.5 秒的其他敵人"
     }
    ]
   },
@@ -13734,7 +14386,8 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     }
    ]
   },
@@ -13742,7 +14395,13 @@
    "en": "Bladed Trap",
    "zh_hans": "利刃陷阱",
    "zh_hant": "刀刃陷阱",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    }
+   ]
   },
   "Brazier_Trap": {
    "en": "Brazier Trap",
@@ -13751,18 +14410,18 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Ignites you inflict spread to other Enemies that",
-     "zh_hans": "你施加的点燃会扩散至"
+     "zh_hans": "你施加的点燃会扩散至",
+     "zh_hant": "你施加的點燃會擴散至在 1.5 公尺"
     },
     {
      "en": "stay within 1.5 metres for 0.5 seconds",
-     "zh_hans": "在 1.5 米范围内停留 0.5 秒的其他敌人身上"
-    },
-    {
-     "en": "local weapon implicit hidden % base damage is fire [35]"
+     "zh_hans": "在 1.5 米范围内停留 0.5 秒的其他敌人身上",
+     "zh_hant": "內停留 0.5 秒的其他敵人"
     }
    ]
   },
@@ -13770,13 +14429,30 @@
    "en": "Clamping Trap",
    "zh_hans": "铁颚陷阱",
    "zh_hant": "鉗咬陷阱",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "Physical Damage is Pinning",
+     "zh_hans": "物理伤害可以造成定身",
+     "zh_hant": "物理傷害造成釘身"
+    }
+   ]
   },
   "Clay_Trap": {
    "en": "Clay Trap",
    "zh_hans": "黏土陷阱",
    "zh_hant": "陶泥陷阱",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    }
+   ]
   },
   "Clockwork_Trap": {
    "en": "Clockwork Trap",
@@ -13785,11 +14461,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Skills which Throw Traps have +# Cooldown Uses",
-     "zh_hans": "陷阱投掷技能 +# 冷却时间次数"
+     "zh_hans": "陷阱投掷技能 +# 冷却时间次数",
+     "zh_hant": "投擲陷阱的技能+#冷卻使用次數"
     }
    ]
   },
@@ -13814,7 +14492,8 @@
    "en": "Coiled Trap",
    "zh_hans": "盘曲陷阱",
    "zh_hant": "纏繞陷阱",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "Conduit_Trap": {
    "en": "Conduit Trap",
@@ -13823,14 +14502,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Grants Skill: Conduit",
-     "zh_hans": "获得技能: 能量连接"
-    },
-    {
-     "en": "local weapon implicit hidden % base damage is lightning [25]"
+     "zh_hans": "获得技能: 能量连接",
+     "zh_hant": "賦予技能: 導雷"
     }
    ]
   },
@@ -13838,7 +14516,8 @@
    "en": "Dart Trap",
    "zh_hans": "飞镖陷阱",
    "zh_hant": "飛鏢陷阱",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "Heavy_Trap": {
    "en": "Heavy Trap",
@@ -13847,15 +14526,18 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Trap Rearm time is # seconds",
-     "zh_hans": "陷阱重新武装时间为 # 秒"
+     "zh_hans": "陷阱重新武装时间为 # 秒",
+     "zh_hant": "陷阱再次武裝時間為#秒"
     },
     {
      "en": "Traps have #% Surpassing Chance to Rearm",
-     "zh_hans": "陷阱有 #% 溢出几率重新武装"
+     "zh_hans": "陷阱有 #% 溢出几率重新武装",
+     "zh_hant": "陷阱有#%滿溢機率會於觸發後再次武裝"
     }
    ]
   },
@@ -13888,11 +14570,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Snares targets Hit",
-     "zh_hans": "诱捕击中的目标"
+     "zh_hans": "诱捕击中的目标",
+     "zh_hant": "擊中時誘捕目標"
     }
    ]
   },
@@ -13906,7 +14590,8 @@
      "zh_hans": "陷阱冷却回复速度提高 #%",
      "zh_hant": "增加#%投擲陷阱的冷卻時間恢復率"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Incense_Trap#2": {
    "en": "Incense Trap",
@@ -13918,13 +14603,15 @@
      "zh_hans": "陷阱冷却回复速度提高 #%",
      "zh_hant": "增加#%投擲陷阱的冷卻時間恢復率"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Intricate_Trap": {
    "en": "Intricate Trap",
    "zh_hans": "巧妙陷阱",
    "zh_hant": "複雜陷阱",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "Jaw_Trap": {
    "en": "Jaw Trap",
@@ -13933,11 +14620,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Physical Damage is Pinning",
-     "zh_hans": "物理伤害可以造成定身"
+     "zh_hans": "物理伤害可以造成定身",
+     "zh_hant": "物理傷害造成釘身"
     }
    ]
   },
@@ -13945,7 +14634,23 @@
    "en": "Lead Trap",
    "zh_hans": "铅链陷阱",
    "zh_hant": "誘導陷阱",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "Trap Rearm time is # seconds",
+     "zh_hans": "陷阱重新武装时间为 # 秒",
+     "zh_hant": "陷阱再次武裝時間為#秒"
+    },
+    {
+     "en": "Traps have #% Surpassing Chance to Rearm",
+     "zh_hans": "陷阱有 #% 溢出几率重新武装",
+     "zh_hant": "陷阱有#%滿溢機率會於觸發後再次武裝"
+    }
+   ]
   },
   "Lead_Trap#2": {
    "en": "Lead Trap",
@@ -13976,7 +14681,8 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     }
    ]
   },
@@ -13987,11 +14693,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "+# to Trap Limit",
-     "zh_hans": "+# 陷阱上限"
+     "zh_hans": "+# 陷阱上限",
+     "zh_hant": "+#陷阱上限"
     }
    ]
   },
@@ -14019,11 +14727,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Skills which Throw Traps have +# Cooldown Uses",
-     "zh_hans": "陷阱投掷技能 +# 冷却时间次数"
+     "zh_hans": "陷阱投掷技能 +# 冷却时间次数",
+     "zh_hant": "投擲陷阱的技能+#冷卻使用次數"
     }
    ]
   },
@@ -14048,13 +14758,30 @@
    "en": "Medallion Trap",
    "zh_hans": "纹章陷阱",
    "zh_hant": "獎章陷阱",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    }
+   ]
   },
   "Refined_Trap": {
    "en": "Refined Trap",
    "zh_hans": "精工陷阱",
    "zh_hant": "精製陷阱",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "+# to Trap Limit",
+     "zh_hans": "+# 陷阱上限",
+     "zh_hant": "+#陷阱上限"
+    }
+   ]
   },
   "Refined_Trap#2": {
    "en": "Refined Trap",
@@ -14077,7 +14804,8 @@
    "en": "Shrapnel Trap",
    "zh_hans": "破片陷阱",
    "zh_hant": "彈片陷阱",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "Snare_Trap": {
    "en": "Snare Trap",
@@ -14086,11 +14814,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Snares targets Hit",
-     "zh_hans": "诱捕击中的目标"
+     "zh_hans": "诱捕击中的目标",
+     "zh_hant": "擊中時誘捕目標"
     }
    ]
   },
@@ -14098,13 +14828,35 @@
    "en": "Spike Trap",
    "zh_hans": "尖刺陷阱",
    "zh_hant": "尖刺陷阱",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "Impaling Hits with this Weapon Impale +# times",
+     "zh_hans": "使用此武器进行穿刺的击中，穿刺次数 +#",
+     "zh_hant": "以此武器造成的穿刺擊中會+#穿刺次數"
+    }
+   ]
   },
   "Urn_Trap": {
    "en": "Urn Trap",
    "zh_hans": "古瓮陷阱",
    "zh_hant": "甕陷阱",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Shrapnel Trap",
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
+    },
+    {
+     "en": "Grants Skill: Release Toxins",
+     "zh_hans": "获得技能: 释放毒素",
+     "zh_hant": "賦予技能: 毒素釋放"
+    }
+   ]
   },
   "Voltaic_Trap": {
    "en": "Voltaic Trap",
@@ -14113,14 +14865,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Shrapnel Trap",
-     "zh_hans": "获得技能: 破片陷阱"
+     "zh_hans": "获得技能: 破片陷阱",
+     "zh_hant": "賦予技能: 破片陷阱"
     },
     {
      "en": "Grants Skill: Conduit",
-     "zh_hans": "获得技能: 能量连接"
-    },
-    {
-     "en": "local weapon implicit hidden % base damage is lightning [25]"
+     "zh_hans": "获得技能: 能量连接",
+     "zh_hant": "賦予技能: 導雷"
     }
    ]
   }

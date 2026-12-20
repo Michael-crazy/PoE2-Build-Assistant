@@ -57,6 +57,9 @@ jobs:
         # Fails only on a PR that adds a new changelog version (merging it would release) when POBG's
         # data/zh_cn does not belong to the PoB pin and the assistant's terms; otherwise it only reports.
         run: python3 -B ops/pobg_release_check.py --if-new-version
+      - name: The price check knows every unique and base type
+        # ops/item_recognition_check.py: our tables and POBG's data ($POBG_HOME) as Tencent item copies.
+        run: python3 -B ops/item_recognition_check.py
       - name: POBG's own tests at the pinned commit
         # The fork's tests (upstream's plus ours); ops/pobg_follow.py runs them on every upstream merge too.
         run: |

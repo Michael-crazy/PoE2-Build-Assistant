@@ -70,7 +70,7 @@ python3 -B ops/pobg_data.py --pobg <POBG fork 检出> --engine <PoB 检出> [--c
 
 ### 发版前的核对（自动）
 
-合并一个在 `release/changelog.txt` 顶部加了新版本行的 PR 就会自动发版。发版前有两道检查，任何一道不过都不发版、不打 tag：
+合并一个在 `release/changelog.txt` 顶部加了新版本行的 PR 就会自动发版。发版前有三道检查，任何一道不过都不发版、不打 tag：
 
 1. **MCP 数据核对**（`ops/pobg_release_check.py`）。发版流程的 plan 任务里跑一次（自己克隆 `sources/pobg.json`
    的提交），`ops/release_build.py` 拿到 PoB 和 POBG 检出后再跑一次；PR 的测试里也跑，PR 加了新版本行时才会失败。
@@ -83,7 +83,11 @@ python3 -B ops/pobg_data.py --pobg <POBG fork 检出> --engine <PoB 检出> [--c
 
    本机先看一遍：`python3 -B ops/pobg_release_check.py --pobg <POBG 检出> --engine <PoB 检出> --report`
    （不给 `--pobg` 时用 `$POBG_HOME`，都没有就临时克隆固定提交）。不过时按提示重新生成数据（见上一节），提交后再发版。
-2. **打包版冒烟测试**（`ops/pobg_smoke.py`，`ops/release_build.py` 打完包就跑，用包里自带的 Python 在 Windows 上启动
+2. **查价认装备核对**（`ops/item_recognition_check.py`）。把主表 `data/terms/poe2db-1.0` 和 MCP 数据（只读）里的每件传奇、
+   每个底子写成国服复制文本，走一遍查价用的翻译（`scripts/item_text.py`）；名字、底子或有中文的词缀翻不出来就拦。PR 的测试也跑。
+   确实分不清的（编年史简体里两个底子同名）写在 `data/terms/recognition-known.json`，每条带原因。
+   本机：`python3 -B ops/item_recognition_check.py --pobg <POBG 检出> --report`。
+3. **打包版冒烟测试**（`ops/pobg_smoke.py`，`ops/release_build.py` 打完包就跑，用包里自带的 Python 在 Windows 上启动
    `PoB\pobg\run_pobg.py`）：握手、工具和提示清单要和 `assistant_mcp.TOOLS`、`PROMPTS` 完全一样，然后用简体名调用
    `version`（要报出本次版本号和 1.0 天赋树）、`lookup_entity`/`get_gem`/`supports_for`（火球）和 `path_to`（女巫、决斗者到反斥）。
    本机对一个解压的包跑：`python ops/pobg_smoke.py <包>\PoB --expect-version 0.1.13`。

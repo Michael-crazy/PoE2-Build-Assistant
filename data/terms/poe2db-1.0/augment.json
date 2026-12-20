@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Augment",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Augment",
     "file": "us/Augment.html",
-    "fetched": "2026-12-18T17:08:16+08:00"
+    "fetched": "2026-12-20T11:34:24+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Augment",
     "file": "cn/Augment.html",
-    "fetched": "2026-12-18T17:08:21+08:00"
+    "fetched": "2026-12-20T11:34:29+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Augment",
     "file": "tw/Augment.html",
-    "fetched": "2026-12-18T17:08:26+08:00"
+    "fetched": "2026-12-20T11:34:33+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -37,18 +37,29 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 10,
+   "mismatches": 0,
    "mods": 0,
    "socketables": 0,
-   "base_types": 630,
+   "base_types": 636,
    "uniques": 6,
    "page_entries": 0,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 0,
+     "differ": 0,
+     "absent": 0
+    },
+    "names": {
+     "agree": 7,
+     "differ": 2,
+     "absent": 315
+    }
+   },
    "kept_from_previous": {
     "base_types": 22,
     "uniques": 4
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {},
  "socketables": {},
@@ -84,6 +95,13 @@
    "implicits": [
     {
      "en": "All Equipment: When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power",
+     "zh_hans": "所有装备: 当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文",
+     "zh_hant": "所有裝備: 當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+    }
+   ],
+   "previous": [
+    {
+     "en": "All Equipment: When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power",
      "zh_hans": "所有装备: 当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文",
      "zh_hant": "所有裝備: 當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
     }
@@ -94,6 +112,13 @@
    "zh_hans": "奥杜尔的遗产",
    "zh_hant": "阿德爾的傳承",
    "implicits": [
+    {
+     "en": "All Equipment: When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power",
+     "zh_hans": "所有装备: 当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文",
+     "zh_hant": "所有裝備: 當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+    }
+   ],
+   "previous": [
     {
      "en": "All Equipment: When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power",
      "zh_hans": "所有装备: 当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文",
@@ -209,7 +234,7 @@
    "zh_hant": "遠古控制符文",
    "implicits": [
     {
-     "en": "Quarterstaves: #% increased Immobilisation buildup",
+     "en": "Quarterstaves: #% increased Immobilisation Buildup",
      "zh_hans": "节杖: 不可移动积蓄提高 #%",
      "zh_hant": "細杖: 增加#%禁錮累積"
     }
@@ -221,7 +246,7 @@
    "zh_hant": "遠古控制符文",
    "implicits": [
     {
-     "en": "Quarterstaves: #% increased Immobilisation buildup",
+     "en": "Quarterstaves: #% increased Immobilisation Buildup",
      "zh_hans": "节杖: 不可移动积蓄提高 #%",
      "zh_hant": "細杖: 增加#%禁錮累積"
     }
@@ -305,6 +330,13 @@
    "zh_hant": "遠古決鬥符文",
    "implicits": [
     {
+     "en": "Parrying Shields: #% increased Parried Debuff Magnitude",
+     "zh_hans": "招架盾牌: 被招架减益状态强度提高 #%",
+     "zh_hant": "招架盾牌: 增加#%受招架減益效果的幅度"
+    }
+   ],
+   "previous": [
+    {
      "en": "Bucklers: #% increased Parried Debuff Magnitude",
      "zh_hans": "轻盾: 被招架减益状态强度提高 #%",
      "zh_hant": "輕盾: 增加#%受招架減益效果的幅度"
@@ -316,6 +348,13 @@
    "zh_hans": "决斗之远古符文",
    "zh_hant": "遠古決鬥符文",
    "implicits": [
+    {
+     "en": "Parrying Shields: #% increased Parried Debuff Magnitude",
+     "zh_hans": "招架盾牌: 被招架减益状态强度提高 #%",
+     "zh_hant": "招架盾牌: 增加#%受招架減益效果的幅度"
+    }
+   ],
+   "previous": [
     {
      "en": "Bucklers: #% increased Parried Debuff Magnitude",
      "zh_hans": "轻盾: 被招架减益状态强度提高 #%",
@@ -449,6 +488,13 @@
    "zh_hant": "遠古分裂符文",
    "implicits": [
     {
+     "en": "Bows: Bow Attacks have +#% Surpassing chance to fire an additional Projectile",
+     "zh_hans": "弓类: 弓类攻击有 +#% 的溢出几率发射一个额外投射物",
+     "zh_hant": "弓: 弓攻擊擁有+#%滿溢機率發射一個額外投射物"
+    }
+   ],
+   "previous": [
+    {
      "en": "Bows: +#% Surpassing chance to fire an additional Arrow",
      "zh_hans": "弓类: +#% 的溢出几率发射一支额外箭矢",
      "zh_hant": "弓: +#%滿溢機率發射額外一枚箭矢"
@@ -460,6 +506,13 @@
    "zh_hans": "碎片之远古符文",
    "zh_hant": "遠古分裂符文",
    "implicits": [
+    {
+     "en": "Bows: Bow Attacks have +#% Surpassing chance to fire an additional Projectile",
+     "zh_hans": "弓类: 弓类攻击有 +#% 的溢出几率发射一个额外投射物",
+     "zh_hant": "弓: 弓攻擊擁有+#%滿溢機率發射一個額外投射物"
+    }
+   ],
+   "previous": [
     {
      "en": "Bows: +#% Surpassing chance to fire an additional Arrow",
      "zh_hans": "弓类: +#% 的溢出几率发射一支额外箭矢",
@@ -521,6 +574,13 @@
    "zh_hant": "遠古泰坦符文",
    "implicits": [
     {
+     "en": "Two Hand Maces: #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+     "zh_hans": "双手锤: 你亲自使用的猛击技能有 #% 的溢出几率造成一次余震",
+     "zh_hant": "雙手錘: 由你自身使用的重擊技能有#%滿溢機率造成餘震"
+    }
+   ],
+   "previous": [
+    {
      "en": "Two Hand Maces: #% chance for Slam Skills you use yourself to cause an additional Aftershock",
      "zh_hans": "双手锤: 你对自己使用的猛击技能有 #% 的几率造成一次额外余震",
      "zh_hant": "雙手錘: 你自身使用的重擊技能有#%機率造成額外一次餘震"
@@ -532,6 +592,13 @@
    "zh_hans": "泰坦之远古符文",
    "zh_hant": "遠古泰坦符文",
    "implicits": [
+    {
+     "en": "Two Hand Maces: #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+     "zh_hans": "双手锤: 你亲自使用的猛击技能有 #% 的溢出几率造成一次余震",
+     "zh_hant": "雙手錘: 由你自身使用的重擊技能有#%滿溢機率造成餘震"
+    }
+   ],
+   "previous": [
     {
      "en": "Two Hand Maces: #% chance for Slam Skills you use yourself to cause an additional Aftershock",
      "zh_hans": "双手锤: 你对自己使用的猛击技能有 #% 的几率造成一次额外余震",
@@ -884,19 +951,31 @@
    "implicits": [
     {
      "en": "Helmets: Enemies which are on Full Life cannot Evade your Hits",
-     "zh_hans": "头盔: 满血的敌人无法闪避击中"
+     "zh_hans": "头盔: 满血的敌人无法闪避击中",
+     "zh_hant": "頭部: 滿血的敵人無法閃避你的擊中"
     },
     {
      "en": "Body Armours: Prevent +#% of Damage from Deflected Hits if you've",
-     "zh_hans": "护甲: 若你近期没有偏转击中，避免 +#% 的"
+     "zh_hans": "护甲: 若你近期没有受到偏转击中，阻挡+#%受到的"
     },
     {
      "en": "Deflected no Hits Recently",
      "zh_hans": "偏转击中伤害"
     },
     {
+     "en": "Body Armours: Prevent +#% of Damage from Deflected Hits if you've\nDeflected no Hits Recently",
+     "zh_hant": "胸甲: 若你近期沒有偏斜擊中，\n避免+#%來自偏斜擊中的傷害"
+    },
+    {
      "en": "Boots: Gain Onslaught for # seconds when your Marks Activate",
-     "zh_hans": "鞋子: 印记激活时获得猛攻，持续 # 秒"
+     "zh_hans": "鞋子: 印记激活时获得猛攻，持续 # 秒",
+     "zh_hant": "鞋子: 當你的印記觸發時，獲得持續#秒的猛攻"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Body Armours: Prevent +#% of Damage from Deflected Hits if you've",
+     "zh_hans": "护甲: 若你近期没有偏转击中，避免 +#% 的"
     }
    ]
   },
@@ -907,19 +986,31 @@
    "implicits": [
     {
      "en": "Helmets: Enemies which are on Full Life cannot Evade your Hits",
-     "zh_hans": "头盔: 满血的敌人无法闪避击中"
+     "zh_hans": "头盔: 满血的敌人无法闪避击中",
+     "zh_hant": "頭部: 滿血的敵人無法閃避你的擊中"
     },
     {
      "en": "Body Armours: Prevent +#% of Damage from Deflected Hits if you've",
-     "zh_hans": "护甲: 若你近期没有偏转击中，避免 +#% 的"
+     "zh_hans": "护甲: 若你近期没有受到偏转击中，阻挡+#%受到的"
     },
     {
      "en": "Deflected no Hits Recently",
      "zh_hans": "偏转击中伤害"
     },
     {
+     "en": "Body Armours: Prevent +#% of Damage from Deflected Hits if you've\nDeflected no Hits Recently",
+     "zh_hant": "胸甲: 若你近期沒有偏斜擊中，\n避免+#%來自偏斜擊中的傷害"
+    },
+    {
      "en": "Boots: Gain Onslaught for # seconds when your Marks Activate",
-     "zh_hans": "鞋子: 印记激活时获得猛攻，持续 # 秒"
+     "zh_hans": "鞋子: 印记激活时获得猛攻，持续 # 秒",
+     "zh_hant": "鞋子: 當你的印記觸發時，獲得持續#秒的猛攻"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Body Armours: Prevent +#% of Damage from Deflected Hits if you've",
+     "zh_hans": "护甲: 若你近期没有偏转击中，避免 +#% 的"
     }
    ]
   },
@@ -978,14 +1069,21 @@
      "zh_hant": "頭部: 承受殘暴打擊獲得等同於#%最大生命的守護"
     },
     {
-     "en": "Gloves: +#% to maximum Block chance if you've Blocked with a raised Shield Recently",
-     "zh_hans": "手套: 若你近期使用盾牌进行过格挡，格挡几率上限 +#%",
-     "zh_hant": "手套: 若你近期以一枚舉起的盾牌格擋，+#%最大格擋機率"
+     "en": "Gloves: +#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+     "zh_hans": "手套: 若你近期使用格挡技能格挡过一次击中，格挡几率上限 +#%",
+     "zh_hant": "手套: 若你近期以格擋技能格擋了一次擊中，+#%最大格擋機率"
     },
     {
      "en": "Body Armours: #% increased Stun Threshold if you've been Stunned Recently",
      "zh_hans": "护甲: 若你近期被晕眩，晕眩阈值提高 #%",
      "zh_hant": "胸甲: 若你近期內曾被暈眩，增加#%暈眩門檻"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Gloves: +#% to maximum Block chance if you've Blocked with a raised Shield Recently",
+     "zh_hans": "手套: 若你近期使用盾牌进行过格挡，格挡几率上限 +#%",
+     "zh_hant": "手套: 若你近期以一枚舉起的盾牌格擋，+#%最大格擋機率"
     }
    ]
   },
@@ -1000,14 +1098,21 @@
      "zh_hant": "頭部: 承受殘暴打擊獲得等同於#%最大生命的守護"
     },
     {
-     "en": "Gloves: +#% to maximum Block chance if you've Blocked with a raised Shield Recently",
-     "zh_hans": "手套: 若你近期使用盾牌进行过格挡，格挡几率上限 +#%",
-     "zh_hant": "手套: 若你近期以一枚舉起的盾牌格擋，+#%最大格擋機率"
+     "en": "Gloves: +#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
+     "zh_hans": "手套: 若你近期使用格挡技能格挡过一次击中，格挡几率上限 +#%",
+     "zh_hant": "手套: 若你近期以格擋技能格擋了一次擊中，+#%最大格擋機率"
     },
     {
      "en": "Body Armours: #% increased Stun Threshold if you've been Stunned Recently",
      "zh_hans": "护甲: 若你近期被晕眩，晕眩阈值提高 #%",
      "zh_hant": "胸甲: 若你近期內曾被暈眩，增加#%暈眩門檻"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Gloves: +#% to maximum Block chance if you've Blocked with a raised Shield Recently",
+     "zh_hans": "手套: 若你近期使用盾牌进行过格挡，格挡几率上限 +#%",
+     "zh_hant": "手套: 若你近期以一枚舉起的盾牌格擋，+#%最大格擋機率"
     }
    ]
   },
@@ -1026,6 +1131,13 @@
      "zh_hans": "手套: 你暴击击中的敌人生命回复速度降低 #%，持续 4 秒",
      "zh_hant": "手套: 你暴擊擊中的敵人減少#%生命回復率，持續4秒"
     },
+    {
+     "en": "Boots: Your speed is unaffected by Slows while Sprinting",
+     "zh_hans": "鞋子: 奔跑时，你的速度不受减速影响",
+     "zh_hant": "鞋子: 當你衝刺時，你的速度不受緩速影響"
+    }
+   ],
+   "previous": [
     {
      "en": "Boots: Your speed is Unaffected by Slows while Sprinting",
      "zh_hans": "鞋子: 冲刺时，你的速度不受影响且不会减速",
@@ -1048,6 +1160,13 @@
      "zh_hans": "手套: 你暴击击中的敌人生命回复速度降低 #%，持续 4 秒",
      "zh_hant": "手套: 你暴擊擊中的敵人減少#%生命回復率，持續4秒"
     },
+    {
+     "en": "Boots: Your speed is unaffected by Slows while Sprinting",
+     "zh_hans": "鞋子: 奔跑时，你的速度不受减速影响",
+     "zh_hant": "鞋子: 當你衝刺時，你的速度不受緩速影響"
+    }
+   ],
+   "previous": [
     {
      "en": "Boots: Your speed is Unaffected by Slows while Sprinting",
      "zh_hans": "鞋子: 冲刺时，你的速度不受影响且不会减速",
@@ -1305,97 +1424,113 @@
    "en": "[DNT-Unused] Rune of Chance",
    "zh_hans": "机遇符文",
    "zh_hant": "[DNT-Unused] Rune of Chance",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Chance#2": {
    "en": "[DNT-Unused] Rune of Chance",
    "zh_hans": "机遇符文",
    "zh_hant": "[DNT-Unused] Rune of Chance",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Confidence": {
    "en": "[DNT-Unused] Rune of Confidence",
    "zh_hans": "自信符文",
    "zh_hant": "[DNT-Unused] Rune of Confidence",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Confidence#2": {
    "en": "[DNT-Unused] Rune of Confidence",
    "zh_hans": "自信符文",
    "zh_hant": "[DNT-Unused] Rune of Confidence",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Confrontation": {
    "en": "[DNT-Unused] Rune of Confrontation",
    "zh_hans": "对抗符文",
    "zh_hant": "[DNT-Unused] Rune of Confrontation",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Confrontation#2": {
    "en": "[DNT-Unused] Rune of Confrontation",
    "zh_hans": "对抗符文",
    "zh_hant": "[DNT-Unused] Rune of Confrontation",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Duplication": {
    "en": "[DNT-Unused] Rune of Duplication",
    "zh_hans": "复制符文",
    "zh_hant": "[DNT-Unused] Rune of Duplication",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Duplication#2": {
    "en": "[DNT-Unused] Rune of Duplication",
    "zh_hans": "复制符文",
    "zh_hant": "[DNT-Unused] Rune of Duplication",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Partnership": {
    "en": "[DNT-Unused] Rune of Partnership",
    "zh_hans": "伙伴符文",
    "zh_hant": "[DNT-Unused] Rune of Partnership",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Partnership#2": {
    "en": "[DNT-Unused] Rune of Partnership",
    "zh_hans": "伙伴符文",
    "zh_hant": "[DNT-Unused] Rune of Partnership",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Reverberation": {
    "en": "[DNT-Unused] Rune of Reverberation",
    "zh_hans": "回响符文",
    "zh_hant": "[DNT-Unused] Rune of Reverberation",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Reverberation#2": {
    "en": "[DNT-Unused] Rune of Reverberation",
    "zh_hans": "回响符文",
    "zh_hant": "[DNT-Unused] Rune of Reverberation",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Vital_Flame": {
    "en": "[DNT-Unused] Rune of Vital Flame",
    "zh_hans": "活火符文",
    "zh_hant": "[DNT-Unused] Rune of Vital Flame",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Vital_Flame#2": {
    "en": "[DNT-Unused] Rune of Vital Flame",
    "zh_hans": "活火符文",
    "zh_hant": "[DNT-Unused] Rune of Vital Flame",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Wild_Ferocity": {
    "en": "[DNT-Unused] Rune of Wild Ferocity",
    "zh_hans": "野性凶残符文",
    "zh_hant": "[DNT-Unused] Rune of Wild Ferocity",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "DNT-Unused_Rune_of_Wild_Ferocity#2": {
    "en": "[DNT-Unused] Rune of Wild Ferocity",
    "zh_hans": "野性凶残符文",
    "zh_hant": "[DNT-Unused] Rune of Wild Ferocity",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "Desert_Rune": {
    "en": "Desert Rune",
@@ -1409,13 +1544,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外火焰伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     },
     {
      "en": "Armour: +#% to Fire Resistance",
      "zh_hans": "护甲: 火焰抗性 +#%",
      "zh_hant": "護甲: +#%火焰抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     }
    ]
   },
@@ -1431,13 +1573,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外火焰伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     },
     {
      "en": "Armour: +#% to Fire Resistance",
      "zh_hans": "护甲: 火焰抗性 +#%",
      "zh_hant": "護甲: +#%火焰抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     }
    ]
   },
@@ -1453,13 +1602,20 @@
     },
     {
      "en": "Gloves: Regenerate #% of maximum Life per Second if you have used a Command Skill Recently",
-     "zh_hans": "手套: 若你近期使用过命令技能，每秒回复生命上限的 #%",
+     "zh_hans": "手套: 若你近期使用过命令技能，每秒再生生命上限的 #%",
      "zh_hant": "手套: 若你近期使用過一個號令技能，即每秒回復#%最大生命"
     },
     {
      "en": "Body Armours: Thorns Damage is Lucky against targets with Fully Broken Armour",
      "zh_hans": "护甲: 对护甲完全破损的目标造成的荆棘伤害为幸运",
      "zh_hant": "胸甲: 你的荊棘傷害對護甲完全破壞的目標很幸運"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Gloves: Regenerate #% of maximum Life per Second if you have used a Command Skill Recently",
+     "zh_hans": "手套: 若你近期使用过命令技能，每秒回复生命上限的 #%",
+     "zh_hant": "手套: 若你近期使用過一個號令技能，即每秒回復#%最大生命"
     }
    ]
   },
@@ -1475,13 +1631,64 @@
     },
     {
      "en": "Gloves: Regenerate #% of maximum Life per Second if you have used a Command Skill Recently",
-     "zh_hans": "手套: 若你近期使用过命令技能，每秒回复生命上限的 #%",
+     "zh_hans": "手套: 若你近期使用过命令技能，每秒再生生命上限的 #%",
      "zh_hant": "手套: 若你近期使用過一個號令技能，即每秒回復#%最大生命"
     },
     {
      "en": "Body Armours: Thorns Damage is Lucky against targets with Fully Broken Armour",
      "zh_hans": "护甲: 对护甲完全破损的目标造成的荆棘伤害为幸运",
      "zh_hant": "胸甲: 你的荊棘傷害對護甲完全破壞的目標很幸運"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Gloves: Regenerate #% of maximum Life per Second if you have used a Command Skill Recently",
+     "zh_hans": "手套: 若你近期使用过命令技能，每秒回复生命上限的 #%",
+     "zh_hant": "手套: 若你近期使用過一個號令技能，即每秒回復#%最大生命"
+    }
+   ]
+  },
+  "Emergent_Possibility": {
+   "en": "Emergent Possibility",
+   "zh_hans": "新生可能",
+   "zh_hant": "潛能湧現",
+   "implicits": [
+    {
+     "en": "Body Armours: #% of Chaos Damage from Hits taken as Damage of a random Element",
+     "zh_hans": "护甲: 受到混沌击中伤害的 #% 转化为一种随机元素伤害",
+     "zh_hant": "胸甲: 承受擊中#%的混沌傷害會改為承受一種隨機元素傷害"
+    },
+    {
+     "en": "Gloves: Gain #% of Damage as Extra Damage of a random Element per\nRune Socketed in Equipped Items",
+     "zh_hans": "手套: 已装备物品上每有一个镶嵌的符文，获得等同于伤害 #% 的额外随机元素伤害",
+     "zh_hant": "手套: 裝備的物品中每鑲嵌一個符文，即獲得等同於#%傷害的額外隨機元素傷害"
+    },
+    {
+     "en": "Boots: #% increased Runic Ward Regeneration Rate while Sprinting",
+     "zh_hans": "鞋子: 冲刺时符文结界回复速度提高 #%",
+     "zh_hant": "鞋子: 衝刺時增加#%符文保護回復率"
+    }
+   ]
+  },
+  "Emergent_Possibility#2": {
+   "en": "Emergent Possibility",
+   "zh_hans": "新生可能",
+   "zh_hant": "潛能湧現",
+   "implicits": [
+    {
+     "en": "Body Armours: #% of Chaos Damage from Hits taken as Damage of a random Element",
+     "zh_hans": "护甲: 受到混沌击中伤害的 #% 转化为一种随机元素伤害",
+     "zh_hant": "胸甲: 承受擊中#%的混沌傷害會改為承受一種隨機元素傷害"
+    },
+    {
+     "en": "Gloves: Gain #% of Damage as Extra Damage of a random Element per\nRune Socketed in Equipped Items",
+     "zh_hans": "手套: 已装备物品上每有一个镶嵌的符文，获得等同于伤害 #% 的额外随机元素伤害",
+     "zh_hant": "手套: 裝備的物品中每鑲嵌一個符文，即獲得等同於#%傷害的額外隨機元素傷害"
+    },
+    {
+     "en": "Boots: #% increased Runic Ward Regeneration Rate while Sprinting",
+     "zh_hans": "鞋子: 冲刺时符文结界回复速度提高 #%",
+     "zh_hant": "鞋子: 衝刺時增加#%符文保護回復率"
     }
    ]
   },
@@ -1492,7 +1699,7 @@
    "implicits": [
     {
      "en": "Helmets: Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds",
-     "zh_hans": "头盔: 低血时获得 1 个耐力能量球，每 2 秒只能获得次",
+     "zh_hans": "头盔: 低血时获得 1 个耐力球，每 2 秒只能获得一次",
      "zh_hant": "頭部: 達到貧血時獲得1顆耐力球，最多每2秒一次"
     },
     {
@@ -1505,6 +1712,13 @@
      "zh_hans": "鞋子: 停止冲刺时，每冲刺了一秒，获得等同于生命上限 #% 的防卫，最多获得 20%，持续 4 秒",
      "zh_hant": "鞋子: 當你停止衝刺時每已衝刺一秒，即獲得等同於#%最大生命的保護，最高20%，持續4秒"
     }
+   ],
+   "previous": [
+    {
+     "en": "Helmets: Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds",
+     "zh_hans": "头盔: 低血时获得 1 个耐力能量球，每 2 秒只能获得次",
+     "zh_hant": "頭部: 達到貧血時獲得1顆耐力球，最多每2秒一次"
+    }
    ]
   },
   "Emergent_Protection#2": {
@@ -1514,7 +1728,7 @@
    "implicits": [
     {
      "en": "Helmets: Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds",
-     "zh_hans": "头盔: 低血时获得 1 个耐力能量球，每 2 秒只能获得次",
+     "zh_hans": "头盔: 低血时获得 1 个耐力球，每 2 秒只能获得一次",
      "zh_hant": "頭部: 達到貧血時獲得1顆耐力球，最多每2秒一次"
     },
     {
@@ -1526,6 +1740,57 @@
      "en": "Boots: When you stop Sprinting, gain Guard equal to #% of maximum Life per second spent Sprinting, up to a maximum of 20%, for 4 seconds",
      "zh_hans": "鞋子: 停止冲刺时，每冲刺了一秒，获得等同于生命上限 #% 的防卫，最多获得 20%，持续 4 秒",
      "zh_hant": "鞋子: 當你停止衝刺時每已衝刺一秒，即獲得等同於#%最大生命的保護，最高20%，持續4秒"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Helmets: Gain 1 Endurance Charge on reaching Low Life, only once every 2 seconds",
+     "zh_hans": "头盔: 低血时获得 1 个耐力能量球，每 2 秒只能获得次",
+     "zh_hant": "頭部: 達到貧血時獲得1顆耐力球，最多每2秒一次"
+    }
+   ]
+  },
+  "Emergent_Vigour": {
+   "en": "Emergent Vigour",
+   "zh_hans": "新生活力",
+   "zh_hant": "活力湧現",
+   "implicits": [
+    {
+     "en": "Helmets: +# to maximum Life per 8 Armour on Equipped Helmet",
+     "zh_hans": "头盔: 已装备的头盔每有 8 点护甲，生命上限 +#",
+     "zh_hant": "頭部: 裝備的頭盔上每有8點護甲，+#最大生命"
+    },
+    {
+     "en": "Body Armours: Gain Maximum Energy Shield equal to #% of total\nStrength Requirements of Equipped Armour Items",
+     "zh_hans": "护甲: 获得的能量护盾上限等同于装备护甲物品的力量需求总和的 #%",
+     "zh_hant": "胸甲: 獲得等同於所裝備護甲物品總力量需求#%的最大能量護盾"
+    },
+    {
+     "en": "Boots: Hits against you have no Critical Damage Bonus while on Consecrated Ground",
+     "zh_hans": "鞋子: 处于奉献地面上时，对你造成的击中没有暴击伤害加成",
+     "zh_hant": "鞋子: 當你身處奉獻地面時，以你為目標的擊中沒有暴擊傷害加成"
+    }
+   ]
+  },
+  "Emergent_Vigour#2": {
+   "en": "Emergent Vigour",
+   "zh_hans": "新生活力",
+   "zh_hant": "活力湧現",
+   "implicits": [
+    {
+     "en": "Helmets: +# to maximum Life per 8 Armour on Equipped Helmet",
+     "zh_hans": "头盔: 已装备的头盔每有 8 点护甲，生命上限 +#",
+     "zh_hant": "頭部: 裝備的頭盔上每有8點護甲，+#最大生命"
+    },
+    {
+     "en": "Body Armours: Gain Maximum Energy Shield equal to #% of total\nStrength Requirements of Equipped Armour Items",
+     "zh_hans": "护甲: 获得的能量护盾上限等同于装备护甲物品的力量需求总和的 #%",
+     "zh_hant": "胸甲: 獲得等同於所裝備護甲物品總力量需求#%的最大能量護盾"
+    },
+    {
+     "en": "Boots: Hits against you have no Critical Damage Bonus while on Consecrated Ground",
+     "zh_hans": "鞋子: 处于奉献地面上时，对你造成的击中没有暴击伤害加成",
+     "zh_hant": "鞋子: 當你身處奉獻地面時，以你為目標的擊中沒有暴擊傷害加成"
     }
    ]
   },
@@ -1642,6 +1907,18 @@
    "implicits": [
     {
      "en": "Martial Weapon: Gain #% of Damage as Extra Chaos Damage",
+     "zh_hans": "战斗武器: 获得等同于#%伤害的额外混沌伤害",
+     "zh_hant": "軍用武器: 獲得等同於傷害#%的額外混沌傷害"
+    },
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Chaos Damage",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外混沌伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外混沌傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Martial Weapon: Gain #% of Damage as Extra Chaos Damage",
      "zh_hans": "战斗武器: 获得相当于伤害 #% 的额外混沌伤害",
      "zh_hant": "軍用武器: 獲得等同於傷害#%的額外混沌傷害"
     },
@@ -1657,6 +1934,18 @@
    "zh_hans": "费努姆斯的痛苦符文",
    "zh_hant": "菲恩絲的苦痛符文",
    "implicits": [
+    {
+     "en": "Martial Weapon: Gain #% of Damage as Extra Chaos Damage",
+     "zh_hans": "战斗武器: 获得等同于#%伤害的额外混沌伤害",
+     "zh_hant": "軍用武器: 獲得等同於傷害#%的額外混沌傷害"
+    },
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Chaos Damage",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外混沌伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外混沌傷害"
+    }
+   ],
+   "previous": [
     {
      "en": "Martial Weapon: Gain #% of Damage as Extra Chaos Damage",
      "zh_hans": "战斗武器: 获得相当于伤害 #% 的额外混沌伤害",
@@ -1723,14 +2012,21 @@
    "zh_hant": "狐狸魔偶",
    "implicits": [
     {
-     "en": "Body Armours: Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
-     "zh_hans": "护甲: 镶嵌在该物品上的雕像获得其自身的绑定词缀的强化效果, display additional socketable mods for idols [1]",
-     "zh_hant": "胸甲: 鑲嵌在此物品中的魔偶獲得其命定詞綴的加成效果, display additional socketable mods for idols [1]"
+     "en": "Body Armours: Other Idols socketed in this item gain the benefits of their Bonded modifiers,",
+     "zh_hans": "护甲: 镶嵌在该物品上的其他雕像获得其自身的绑定词缀的强化效果,",
+     "zh_hant": "胸甲: 鑲嵌在此物品中的其他魔偶會獲得其命定詞綴的加成,"
     },
     {
      "en": "Sceptres: #% increased Presence Area of Effect",
      "zh_hans": "权杖: 在场范围提高 #%",
      "zh_hant": "權杖: 增加#%存在範圍的範圍效果"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Body Armours: Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
+     "zh_hans": "护甲: 镶嵌在该物品上的雕像获得其自身的绑定词缀的强化效果, display additional socketable mods for idols [1]",
+     "zh_hant": "胸甲: 鑲嵌在此物品中的魔偶獲得其命定詞綴的加成效果, display additional socketable mods for idols [1]"
     }
    ]
   },
@@ -1740,14 +2036,21 @@
    "zh_hant": "狐狸魔偶",
    "implicits": [
     {
-     "en": "Body Armours: Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
-     "zh_hans": "护甲: 镶嵌在该物品上的雕像获得其自身的绑定词缀的强化效果, display additional socketable mods for idols [1]",
-     "zh_hant": "胸甲: 鑲嵌在此物品中的魔偶獲得其命定詞綴的加成效果, display additional socketable mods for idols [1]"
+     "en": "Body Armours: Other Idols socketed in this item gain the benefits of their Bonded modifiers,",
+     "zh_hans": "护甲: 镶嵌在该物品上的其他雕像获得其自身的绑定词缀的强化效果,",
+     "zh_hant": "胸甲: 鑲嵌在此物品中的其他魔偶會獲得其命定詞綴的加成,"
     },
     {
      "en": "Sceptres: #% increased Presence Area of Effect",
      "zh_hans": "权杖: 在场范围提高 #%",
      "zh_hant": "權杖: 增加#%存在範圍的範圍效果"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Body Armours: Idols socketed in this item gain the benefits of their Bonded modifiers, display additional socketable mods for idols [1]",
+     "zh_hans": "护甲: 镶嵌在该物品上的雕像获得其自身的绑定词缀的强化效果, display additional socketable mods for idols [1]",
+     "zh_hant": "胸甲: 鑲嵌在此物品中的魔偶獲得其命定詞綴的加成效果, display additional socketable mods for idols [1]"
     }
    ]
   },
@@ -1763,13 +2066,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外冰霜伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     },
     {
      "en": "Armour: +#% to Cold Resistance",
      "zh_hans": "护甲: 冰霜抗性 +#%",
      "zh_hant": "護甲: +#%冰冷抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     }
    ]
   },
@@ -1785,13 +2095,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外冰霜伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     },
     {
      "en": "Armour: +#% to Cold Resistance",
      "zh_hans": "护甲: 冰霜抗性 +#%",
      "zh_hant": "護甲: +#%冰冷抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     }
    ]
   },
@@ -1899,13 +2216,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外火焰伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     },
     {
      "en": "Armour: +#% to Fire Resistance",
      "zh_hans": "护甲: 火焰抗性 +#%",
      "zh_hant": "護甲: +#%火焰抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     }
    ]
   },
@@ -1921,13 +2245,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外火焰伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     },
     {
      "en": "Armour: +#% to Fire Resistance",
      "zh_hans": "护甲: 火焰抗性 +#%",
      "zh_hant": "護甲: +#%火焰抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     }
    ]
   },
@@ -1943,13 +2274,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外冰霜伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     },
     {
      "en": "Armour: +#% to Cold Resistance",
      "zh_hans": "护甲: 冰霜抗性 +#%",
      "zh_hant": "護甲: +#%冰冷抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     }
    ]
   },
@@ -1965,13 +2303,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外冰霜伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     },
     {
      "en": "Armour: +#% to Cold Resistance",
      "zh_hans": "护甲: 冰霜抗性 +#%",
      "zh_hant": "護甲: +#%冰冷抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     }
    ]
   },
@@ -2239,14 +2584,21 @@
    "zh_hant": "高階領導符文",
    "implicits": [
     {
-     "en": "Martial Weapon: Minions gain #% of their Physical Damage as Extra Lightning Damage",
-     "zh_hans": "战斗武器: 召唤生物获得相当于物理伤害 #% 的额外闪电伤害",
+     "en": "Martial Weapon: Minions Gain #% of their Physical Damage as Extra Lightning Damage",
+     "zh_hans": "战斗武器: 召唤生物获得等同于其 #% 物理伤害的额外闪电伤害",
      "zh_hant": "軍用武器: 召喚物獲得等同於其物理傷害#%的額外閃電傷害"
     },
     {
      "en": "Armour: Minions take #% of Physical Damage as Lightning Damage",
      "zh_hans": "护甲: 召唤生物受到物理伤害的 #% 转化为闪电伤害",
      "zh_hant": "護甲: 召喚物受到的#%物理傷害會承受為閃電傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Martial Weapon: Minions gain #% of their Physical Damage as Extra Lightning Damage",
+     "zh_hans": "战斗武器: 召唤生物获得相当于物理伤害 #% 的额外闪电伤害",
+     "zh_hant": "軍用武器: 召喚物獲得等同於其物理傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -2256,14 +2608,21 @@
    "zh_hant": "高階領導符文",
    "implicits": [
     {
-     "en": "Martial Weapon: Minions gain #% of their Physical Damage as Extra Lightning Damage",
-     "zh_hans": "战斗武器: 召唤生物获得相当于物理伤害 #% 的额外闪电伤害",
+     "en": "Martial Weapon: Minions Gain #% of their Physical Damage as Extra Lightning Damage",
+     "zh_hans": "战斗武器: 召唤生物获得等同于其 #% 物理伤害的额外闪电伤害",
      "zh_hant": "軍用武器: 召喚物獲得等同於其物理傷害#%的額外閃電傷害"
     },
     {
      "en": "Armour: Minions take #% of Physical Damage as Lightning Damage",
      "zh_hans": "护甲: 召唤生物受到物理伤害的 #% 转化为闪电伤害",
      "zh_hant": "護甲: 召喚物受到的#%物理傷害會承受為閃電傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Martial Weapon: Minions gain #% of their Physical Damage as Extra Lightning Damage",
+     "zh_hans": "战斗武器: 召唤生物获得相当于物理伤害 #% 的额外闪电伤害",
+     "zh_hant": "軍用武器: 召喚物獲得等同於其物理傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -2346,6 +2705,18 @@
      "zh_hant": "軍用武器: 增加#%暈眩累積"
     },
     {
+     "en": "Wand or Staff: Add #% of maximum Energy Shield to your Stun Threshold",
+     "zh_hans": "法杖或长杖: 最大能量护盾的 #% 加入你的晕眩阈值",
+     "zh_hant": "法杖或長杖: 增加等同於你#%最大能量護盾的暈眩門檻"
+    },
+    {
+     "en": "Armour: +# to Stun and Ailment Threshold",
+     "zh_hans": "护甲: +# 晕眩和异常状态阈值",
+     "zh_hant": "護甲: +#暈眩和異常狀態門檻"
+    }
+   ],
+   "previous": [
+    {
      "en": "Wand or Staff: Gain additional Stun Threshold equal to #% of maximum Energy Shield",
      "zh_hans": "法杖或长杖: 获得相当于能量护盾上限 #% 的晕眩阈值",
      "zh_hant": "法杖或長杖: 獲得等同於最大能量護盾#%的額外暈眩門檻"
@@ -2367,6 +2738,18 @@
      "zh_hans": "战斗武器: 造成的晕眩积蓄值提高 #%",
      "zh_hant": "軍用武器: 增加#%暈眩累積"
     },
+    {
+     "en": "Wand or Staff: Add #% of maximum Energy Shield to your Stun Threshold",
+     "zh_hans": "法杖或长杖: 最大能量护盾的 #% 加入你的晕眩阈值",
+     "zh_hant": "法杖或長杖: 增加等同於你#%最大能量護盾的暈眩門檻"
+    },
+    {
+     "en": "Armour: +# to Stun and Ailment Threshold",
+     "zh_hans": "护甲: +# 晕眩和异常状态阈值",
+     "zh_hant": "護甲: +#暈眩和異常狀態門檻"
+    }
+   ],
+   "previous": [
     {
      "en": "Wand or Staff: Gain additional Stun Threshold equal to #% of maximum Energy Shield",
      "zh_hans": "法杖或长杖: 获得相当于能量护盾上限 #% 的晕眩阈值",
@@ -2391,13 +2774,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外闪电伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     },
     {
      "en": "Armour: +#% to Lightning Resistance",
      "zh_hans": "护甲: 闪电抗性 +#%",
      "zh_hant": "護甲: +#%閃電抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -2413,13 +2803,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外闪电伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     },
     {
      "en": "Armour: +#% to Lightning Resistance",
      "zh_hans": "护甲: 闪电抗性 +#%",
      "zh_hant": "護甲: +#%閃電抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -2669,6 +3066,13 @@
     {
      "en": "Wand or Staff: +# to Level of all Spell Skills",
      "zh_hans": "法杖或长杖: 所有法术技能等级 +#",
+     "zh_hant": "法杖或長杖: +#全部法術技能等級"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: +# to Level of all Spell Skills",
+     "zh_hans": "法杖或长杖: 所有法术技能等级 +#",
      "zh_hant": "法杖或長杖: 全部法術技能等級+#"
     }
    ]
@@ -2678,6 +3082,13 @@
    "zh_hans": "女巫阿桑德拉的智慧符文",
    "zh_hant": "流浪女巫艾珊德菈的智慧符文",
    "implicits": [
+    {
+     "en": "Wand or Staff: +# to Level of all Spell Skills",
+     "zh_hans": "法杖或长杖: 所有法术技能等级 +#",
+     "zh_hant": "法杖或長杖: +#全部法術技能等級"
+    }
+   ],
+   "previous": [
     {
      "en": "Wand or Staff: +# to Level of all Spell Skills",
      "zh_hans": "法杖或长杖: 所有法术技能等级 +#",
@@ -2697,6 +3108,13 @@
     },
     {
      "en": "Sceptres: If you would gain a Power Charge, Allies in your Presence gain that Charge instead",
+     "zh_hans": "权杖: 若你可以获得暴击球，则在场的友军直接获得相应的暴击球",
+     "zh_hant": "權杖: 如果你會獲得一顆暴擊球，改為由你存在中的友方獲得該能量球"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Sceptres: If you would gain a Power Charge, Allies in your Presence gain that Charge instead",
      "zh_hans": "权杖: 若你可以获得暴击球，则在场的友军直接获得相应的能量球",
      "zh_hant": "權杖: 如果你會獲得一顆暴擊球，改為由你存在中的友方獲得該能量球"
     }
@@ -2712,6 +3130,13 @@
      "zh_hans": "头盔: 获得暴击球时有 #% 的几率额外获得一个暴击球",
      "zh_hant": "頭部: 當你獲得一顆暴擊球時，有#%機率獲得一顆額外的暴擊球"
     },
+    {
+     "en": "Sceptres: If you would gain a Power Charge, Allies in your Presence gain that Charge instead",
+     "zh_hans": "权杖: 若你可以获得暴击球，则在场的友军直接获得相应的暴击球",
+     "zh_hant": "權杖: 如果你會獲得一顆暴擊球，改為由你存在中的友方獲得該能量球"
+    }
+   ],
+   "previous": [
     {
      "en": "Sceptres: If you would gain a Power Charge, Allies in your Presence gain that Charge instead",
      "zh_hans": "权杖: 若你可以获得暴击球，则在场的友军直接获得相应的能量球",
@@ -2765,6 +3190,13 @@
     },
     {
      "en": "Sceptres: #% increased Curse Duration",
+     "zh_hans": "权杖: 诅咒持续时间延长 #%",
+     "zh_hant": "權杖: 增加#%詛咒持續時間"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Sceptres: #% increased Curse Duration",
      "zh_hans": "权杖: 诅咒持续时间提高 #%",
      "zh_hant": "權杖: 增加#%詛咒持續時間"
     }
@@ -2780,6 +3212,13 @@
      "zh_hans": "头盔: 受到你诅咒的敌人承受的伤害提高 #%",
      "zh_hant": "頭部: 增加#%你詛咒的敵人所承受傷害"
     },
+    {
+     "en": "Sceptres: #% increased Curse Duration",
+     "zh_hans": "权杖: 诅咒持续时间延长 #%",
+     "zh_hant": "權杖: 增加#%詛咒持續時間"
+    }
+   ],
+   "previous": [
     {
      "en": "Sceptres: #% increased Curse Duration",
      "zh_hans": "权杖: 诅咒持续时间提高 #%",
@@ -2827,6 +3266,23 @@
    "zh_hant": "古斯特魔偶",
    "implicits": [
     {
+     "en": "Parrying Shields: Gain Deflection Rating equal to #% of Evasion Rating",
+     "zh_hans": "招架盾牌: 获得相当于闪避值 #% 的偏转值",
+     "zh_hant": "招架盾牌: 獲得等同#%閃避值的偏斜值"
+    },
+    {
+     "en": "Other Shields: +#% of Armour also applies to Elemental Damage",
+     "zh_hans": "其他盾牌: +#% 的护甲同样作用于元素伤害",
+     "zh_hant": "其他盾牌: +#%的護甲值也會套用至元素傷害"
+    },
+    {
+     "en": "Sceptres: Companions deal #% more Damage for each different type of dead Companion you have",
+     "zh_hans": "权杖: 每有一种不同类型的死亡伙伴，伙伴造成的伤害总增 #%",
+     "zh_hant": "權杖: 你每有一種已死亡的盟友，盟友即造成#%更多傷害"
+    }
+   ],
+   "previous": [
+    {
      "en": "Shields: +#% of Armour also applies to Elemental Damage",
      "zh_hans": "盾牌: +#% 的护甲同样作用于元素伤害",
      "zh_hant": "盾牌: +#%的護甲值也會套用至元素傷害"
@@ -2835,11 +3291,6 @@
      "en": "Bucklers: Gain Deflection Rating equal to #% of Evasion Rating",
      "zh_hans": "轻盾: 获得相当于闪避值 #% 的偏转值",
      "zh_hant": "輕盾: 獲得等同#%閃避值的偏斜值"
-    },
-    {
-     "en": "Sceptres: Companions deal #% more Damage for each different type of dead Companion you have",
-     "zh_hans": "权杖: 每有一种不同类型的死亡伙伴，伙伴造成的伤害总增 #%",
-     "zh_hant": "權杖: 你每有一種已死亡的盟友，盟友即造成#%更多傷害"
     }
    ]
   },
@@ -2849,6 +3300,23 @@
    "zh_hant": "古斯特魔偶",
    "implicits": [
     {
+     "en": "Parrying Shields: Gain Deflection Rating equal to #% of Evasion Rating",
+     "zh_hans": "招架盾牌: 获得相当于闪避值 #% 的偏转值",
+     "zh_hant": "招架盾牌: 獲得等同#%閃避值的偏斜值"
+    },
+    {
+     "en": "Other Shields: +#% of Armour also applies to Elemental Damage",
+     "zh_hans": "其他盾牌: +#% 的护甲同样作用于元素伤害",
+     "zh_hant": "其他盾牌: +#%的護甲值也會套用至元素傷害"
+    },
+    {
+     "en": "Sceptres: Companions deal #% more Damage for each different type of dead Companion you have",
+     "zh_hans": "权杖: 每有一种不同类型的死亡伙伴，伙伴造成的伤害总增 #%",
+     "zh_hant": "權杖: 你每有一種已死亡的盟友，盟友即造成#%更多傷害"
+    }
+   ],
+   "previous": [
+    {
      "en": "Shields: +#% of Armour also applies to Elemental Damage",
      "zh_hans": "盾牌: +#% 的护甲同样作用于元素伤害",
      "zh_hant": "盾牌: +#%的護甲值也會套用至元素傷害"
@@ -2857,11 +3325,6 @@
      "en": "Bucklers: Gain Deflection Rating equal to #% of Evasion Rating",
      "zh_hans": "轻盾: 获得相当于闪避值 #% 的偏转值",
      "zh_hant": "輕盾: 獲得等同#%閃避值的偏斜值"
-    },
-    {
-     "en": "Sceptres: Companions deal #% more Damage for each different type of dead Companion you have",
-     "zh_hans": "权杖: 每有一种不同类型的死亡伙伴，伙伴造成的伤害总增 #%",
-     "zh_hant": "權杖: 你每有一種已死亡的盟友，盟友即造成#%更多傷害"
     }
    ]
   },
@@ -2911,6 +3374,13 @@
     },
     {
      "en": "Sceptres: If you would gain a Frenzy Charge, Allies in your Presence gain that Charge instead",
+     "zh_hans": "权杖: 若你可以获得狂怒球，则在场的友军直接获得相应的狂怒球",
+     "zh_hant": "權杖: 如果你會獲得一顆狂怒球，改為由你存在中的友方獲得該能量球"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Sceptres: If you would gain a Frenzy Charge, Allies in your Presence gain that Charge instead",
      "zh_hans": "权杖: 若你可以获得狂怒球，则在场的友军直接获得相应的能量球",
      "zh_hant": "權杖: 如果你會獲得一顆狂怒球，改為由你存在中的友方獲得該能量球"
     }
@@ -2926,6 +3396,13 @@
      "zh_hans": "手套: 获得狂怒球时有 #% 的几率额外获得一个狂怒球",
      "zh_hant": "手套: 當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球"
     },
+    {
+     "en": "Sceptres: If you would gain a Frenzy Charge, Allies in your Presence gain that Charge instead",
+     "zh_hans": "权杖: 若你可以获得狂怒球，则在场的友军直接获得相应的狂怒球",
+     "zh_hant": "權杖: 如果你會獲得一顆狂怒球，改為由你存在中的友方獲得該能量球"
+    }
+   ],
+   "previous": [
     {
      "en": "Sceptres: If you would gain a Frenzy Charge, Allies in your Presence gain that Charge instead",
      "zh_hans": "权杖: 若你可以获得狂怒球，则在场的友军直接获得相应的能量球",
@@ -2979,6 +3456,13 @@
     },
     {
      "en": "Sceptres: If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
+     "zh_hans": "权杖: 若你可以获得耐力球，则在场的友军直接获得相应的耐力球",
+     "zh_hant": "權杖: 如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Sceptres: If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
      "zh_hans": "权杖: 若你可以获得耐力球，则在场的友军直接获得相应的能量球",
      "zh_hant": "權杖: 如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球"
     }
@@ -2994,6 +3478,13 @@
      "zh_hans": "鞋子: 获得耐力球时有 #% 的几率额外获得一个耐力球",
      "zh_hant": "鞋子: 當你獲得一顆耐力球時，有#%機率獲得一顆額外的耐力球"
     },
+    {
+     "en": "Sceptres: If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
+     "zh_hans": "权杖: 若你可以获得耐力球，则在场的友军直接获得相应的耐力球",
+     "zh_hant": "權杖: 如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球"
+    }
+   ],
+   "previous": [
     {
      "en": "Sceptres: If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead",
      "zh_hans": "权杖: 若你可以获得耐力球，则在场的友军直接获得相应的能量球",
@@ -3042,6 +3533,23 @@
    "implicits": [
     {
      "en": "Shields: #% increased Block chance while your Companion is in your Presence",
+     "zh_hans": "盾牌: 你的伙伴处于你的在场范围内时，格挡几率提高 #%",
+     "zh_hant": "盾牌: 當你的盟友位於你的存在範圍時增加#%格擋機率"
+    },
+    {
+     "en": "Bucklers:",
+     "zh_hans": "轻盾:",
+     "zh_hant": "輕盾:"
+    },
+    {
+     "en": "Sceptres: Companions in your Presence gain # Rage on hit",
+     "zh_hans": "权杖: 你在场范围内伙伴击中时获得 # 点怒火",
+     "zh_hant": "權杖: 你存在範圍中盟友擊中時獲得#盛怒"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Shields: #% increased Block chance while your Companion is in your Presence",
      "zh_hans": "盾牌: 在场伙伴的格挡几率提高 #%",
      "zh_hant": "盾牌: 當你的盟友位於你的存在範圍時增加#%格擋機率"
     },
@@ -3062,6 +3570,23 @@
    "zh_hans": "流丝之雕像",
    "zh_hant": "斯克魔偶",
    "implicits": [
+    {
+     "en": "Shields: #% increased Block chance while your Companion is in your Presence",
+     "zh_hans": "盾牌: 你的伙伴处于你的在场范围内时，格挡几率提高 #%",
+     "zh_hant": "盾牌: 當你的盟友位於你的存在範圍時增加#%格擋機率"
+    },
+    {
+     "en": "Bucklers:",
+     "zh_hans": "轻盾:",
+     "zh_hant": "輕盾:"
+    },
+    {
+     "en": "Sceptres: Companions in your Presence gain # Rage on hit",
+     "zh_hans": "权杖: 你在场范围内伙伴击中时获得 # 点怒火",
+     "zh_hant": "權杖: 你存在範圍中盟友擊中時獲得#盛怒"
+    }
+   ],
+   "previous": [
     {
      "en": "Shields: #% increased Block chance while your Companion is in your Presence",
      "zh_hans": "盾牌: 在场伙伴的格挡几率提高 #%",
@@ -3119,14 +3644,21 @@
    "zh_hant": "特盧達納魔偶",
    "implicits": [
     {
-     "en": "Martial Weapon: #% reduced Poison Duration, Targets can be affected by +# of your Poisons at the same time",
-     "zh_hans": "战斗武器: 中毒持续时间降低 #%, 目标可以同时受到你造成的 +# 个中毒效果影响",
-     "zh_hant": "軍用武器: 減少#%中毒持續時間, 目標可同時受到你的+#個中毒影響"
+     "en": "Martial Weapon: Poisons you inflict deal Damage #% slower, Targets can be affected by +# of your Poisons at the same time",
+     "zh_hans": "战斗武器: 你施加的中毒造成的伤害速度减慢 #%, 目标可以同时受到你造成的 +# 个中毒效果影响",
+     "zh_hant": "軍用武器: 你造成的中毒傷害減慢#%, 目標可同時受到你的+#個中毒影響"
     },
     {
      "en": "Sceptres: Allies in your Presence deal # to # added Attack Chaos Damage",
      "zh_hans": "权杖: 在场的友军附加 # - # 攻击混沌伤害",
      "zh_hant": "權杖: 處於你存在範圍中的友方造成#至#附加攻擊混沌傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Martial Weapon: #% reduced Poison Duration, Targets can be affected by +# of your Poisons at the same time",
+     "zh_hans": "战斗武器: 中毒持续时间降低 #%, 目标可以同时受到你造成的 +# 个中毒效果影响",
+     "zh_hant": "軍用武器: 減少#%中毒持續時間, 目標可同時受到你的+#個中毒影響"
     }
    ]
   },
@@ -3136,14 +3668,21 @@
    "zh_hant": "特盧達納魔偶",
    "implicits": [
     {
-     "en": "Martial Weapon: #% reduced Poison Duration, Targets can be affected by +# of your Poisons at the same time",
-     "zh_hans": "战斗武器: 中毒持续时间降低 #%, 目标可以同时受到你造成的 +# 个中毒效果影响",
-     "zh_hant": "軍用武器: 減少#%中毒持續時間, 目標可同時受到你的+#個中毒影響"
+     "en": "Martial Weapon: Poisons you inflict deal Damage #% slower, Targets can be affected by +# of your Poisons at the same time",
+     "zh_hans": "战斗武器: 你施加的中毒造成的伤害速度减慢 #%, 目标可以同时受到你造成的 +# 个中毒效果影响",
+     "zh_hant": "軍用武器: 你造成的中毒傷害減慢#%, 目標可同時受到你的+#個中毒影響"
     },
     {
      "en": "Sceptres: Allies in your Presence deal # to # added Attack Chaos Damage",
      "zh_hans": "权杖: 在场的友军附加 # - # 攻击混沌伤害",
      "zh_hant": "權杖: 處於你存在範圍中的友方造成#至#附加攻擊混沌傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Martial Weapon: #% reduced Poison Duration, Targets can be affected by +# of your Poisons at the same time",
+     "zh_hans": "战斗武器: 中毒持续时间降低 #%, 目标可以同时受到你造成的 +# 个中毒效果影响",
+     "zh_hant": "軍用武器: 減少#%中毒持續時間, 目標可同時受到你的+#個中毒影響"
     }
    ]
   },
@@ -3152,6 +3691,18 @@
    "zh_hans": "伊娜之雕像",
    "zh_hant": "伊娜魔偶",
    "implicits": [
+    {
+     "en": "Boots: #% increased Skill Effect Duration for Plant Skills",
+     "zh_hans": "鞋子: 植物技能的效果持续时间延长 #%",
+     "zh_hant": "鞋子: 增加#%植物技能的持續時間"
+    },
+    {
+     "en": "Sceptres: Plants have a #% chance to immediately Overgrow when they enter your Presence for the first time",
+     "zh_hans": "权杖: 植物首次进入在场范围时，有 #% 的几率立即蔓生",
+     "zh_hant": "權杖: 植物在首次進入你的存在範圍時有#%機率立即過度生長"
+    }
+   ],
+   "previous": [
     {
      "en": "Boots: #% increased Skill Effect Duration with Plant Skills",
      "zh_hans": "鞋子: 植物技能的效果持续时间提高 #%",
@@ -3169,6 +3720,18 @@
    "zh_hans": "伊娜之雕像",
    "zh_hant": "伊娜魔偶",
    "implicits": [
+    {
+     "en": "Boots: #% increased Skill Effect Duration for Plant Skills",
+     "zh_hans": "鞋子: 植物技能的效果持续时间延长 #%",
+     "zh_hant": "鞋子: 增加#%植物技能的持續時間"
+    },
+    {
+     "en": "Sceptres: Plants have a #% chance to immediately Overgrow when they enter your Presence for the first time",
+     "zh_hans": "权杖: 植物首次进入在场范围时，有 #% 的几率立即蔓生",
+     "zh_hant": "權杖: 植物在首次進入你的存在範圍時有#%機率立即過度生長"
+    }
+   ],
+   "previous": [
     {
      "en": "Boots: #% increased Skill Effect Duration with Plant Skills",
      "zh_hans": "鞋子: 植物技能的效果持续时间提高 #%",
@@ -3221,14 +3784,21 @@
    "zh_hant": "偽善魔偶",
    "implicits": [
     {
-     "en": "Martial Weapon, Wand or Staff: #% reduced maximum Mana, Gain #% of Damage as Extra Physical Damage per ten percent missing Mana",
-     "zh_hans": "战斗武器，法杖或长杖: 魔力上限降低 #%, 每损失百分之十的魔力，获得等同于伤害 #% 的额外物理伤害",
-     "zh_hant": "軍用武器、法杖或長杖: 減少#%最大魔力, 每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害"
+     "en": "Martial Weapon, Wand or Staff: Gain #% of Damage as Extra Physical Damage per ten percent missing Mana, #% reduced maximum Mana",
+     "zh_hans": "战斗武器，法杖或长杖: 每损失百分之十的魔力，获得等同于#%伤害的额外物理伤害, 魔力上限降低 #%",
+     "zh_hant": "軍用武器、法杖或長杖: 每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害, 減少#%最大魔力"
     },
     {
      "en": "Sceptres: #% reduced Mana Cost Efficiency of Command Skills, Minions deal #% increased Damage with Command Skills",
      "zh_hans": "权杖: 命令技能的魔力消耗效能降低 #%, 召唤生物使用命令技能造成的伤害提高 #%",
      "zh_hant": "權杖: 減少#%號令技能的魔力消耗效用, 增加#%召喚物的號令技能造成的傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Martial Weapon, Wand or Staff: #% reduced maximum Mana, Gain #% of Damage as Extra Physical Damage per ten percent missing Mana",
+     "zh_hans": "战斗武器，法杖或长杖: 魔力上限降低 #%, 每损失百分之十的魔力，获得等同于伤害 #% 的额外物理伤害",
+     "zh_hant": "軍用武器、法杖或長杖: 減少#%最大魔力, 每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害"
     }
    ]
   },
@@ -3238,14 +3808,21 @@
    "zh_hant": "偽善魔偶",
    "implicits": [
     {
-     "en": "Martial Weapon, Wand or Staff: #% reduced maximum Mana, Gain #% of Damage as Extra Physical Damage per ten percent missing Mana",
-     "zh_hans": "战斗武器，法杖或长杖: 魔力上限降低 #%, 每损失百分之十的魔力，获得等同于伤害 #% 的额外物理伤害",
-     "zh_hant": "軍用武器、法杖或長杖: 減少#%最大魔力, 每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害"
+     "en": "Martial Weapon, Wand or Staff: Gain #% of Damage as Extra Physical Damage per ten percent missing Mana, #% reduced maximum Mana",
+     "zh_hans": "战斗武器，法杖或长杖: 每损失百分之十的魔力，获得等同于#%伤害的额外物理伤害, 魔力上限降低 #%",
+     "zh_hant": "軍用武器、法杖或長杖: 每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害, 減少#%最大魔力"
     },
     {
      "en": "Sceptres: #% reduced Mana Cost Efficiency of Command Skills, Minions deal #% increased Damage with Command Skills",
      "zh_hans": "权杖: 命令技能的魔力消耗效能降低 #%, 召唤生物使用命令技能造成的伤害提高 #%",
      "zh_hant": "權杖: 減少#%號令技能的魔力消耗效用, 增加#%召喚物的號令技能造成的傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Martial Weapon, Wand or Staff: #% reduced maximum Mana, Gain #% of Damage as Extra Physical Damage per ten percent missing Mana",
+     "zh_hans": "战斗武器，法杖或长杖: 魔力上限降低 #%, 每损失百分之十的魔力，获得等同于伤害 #% 的额外物理伤害",
+     "zh_hant": "軍用武器、法杖或長杖: 減少#%最大魔力, 每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害"
     }
    ]
   },
@@ -3254,6 +3831,18 @@
    "zh_hans": "谄媚者之雕像",
    "zh_hant": "奉承魔偶",
    "implicits": [
+    {
+     "en": "Martial Weapon, Wand or Staff: Gain #% of Damage as Extra Damage of a random Element, #% to all Elemental Resistances",
+     "zh_hans": "战斗武器，法杖或长杖: 获得等同于#%伤害的额外1个随机元素伤害, 所有元素抗性 #%",
+     "zh_hant": "軍用武器、法杖或長杖: 獲得#%傷害的額外隨機元素傷害, #%全元素抗性"
+    },
+    {
+     "en": "Sceptres: Companions in your Presence have #% to all Elemental Resistances, Companions in your Presence Gain #% of Damage as Extra Damage of a random Element",
+     "zh_hans": "权杖: 你在场范围内的伙伴的所有元素抗性#%, 当你在场时，伙伴获得 等同于#%伤害的额外随机元素伤害",
+     "zh_hant": "權杖: 你存在範圍中盟友#%全元素抗性, 你存在範圍中盟友獲得等同於#%傷害的額外隨機一種元素傷害"
+    }
+   ],
+   "previous": [
     {
      "en": "Martial Weapon, Wand or Staff: #% to all Elemental Resistances, Gain #% of Damage as Extra Damage of a random Element",
      "zh_hans": "战斗武器，法杖或长杖: 所有元素抗性 #%, 获得等同 #% 伤害的 1 个随机元素伤害",
@@ -3271,6 +3860,18 @@
    "zh_hans": "谄媚者之雕像",
    "zh_hant": "奉承魔偶",
    "implicits": [
+    {
+     "en": "Martial Weapon, Wand or Staff: Gain #% of Damage as Extra Damage of a random Element, #% to all Elemental Resistances",
+     "zh_hans": "战斗武器，法杖或长杖: 获得等同于#%伤害的额外1个随机元素伤害, 所有元素抗性 #%",
+     "zh_hant": "軍用武器、法杖或長杖: 獲得#%傷害的額外隨機元素傷害, #%全元素抗性"
+    },
+    {
+     "en": "Sceptres: Companions in your Presence have #% to all Elemental Resistances, Companions in your Presence Gain #% of Damage as Extra Damage of a random Element",
+     "zh_hans": "权杖: 你在场范围内的伙伴的所有元素抗性#%, 当你在场时，伙伴获得 等同于#%伤害的额外随机元素伤害",
+     "zh_hant": "權杖: 你存在範圍中盟友#%全元素抗性, 你存在範圍中盟友獲得等同於#%傷害的額外隨機一種元素傷害"
+    }
+   ],
+   "previous": [
     {
      "en": "Martial Weapon, Wand or Staff: #% to all Elemental Resistances, Gain #% of Damage as Extra Damage of a random Element",
      "zh_hans": "战斗武器，法杖或长杖: 所有元素抗性 #%, 获得等同 #% 伤害的 1 个随机元素伤害",
@@ -3426,6 +4027,13 @@
    "implicits": [
     {
      "en": "Weapon: +# to Level of all Totem Skill Gems",
+     "zh_hans": "武器: 所有图腾技能宝石等级 +#",
+     "zh_hant": "武器: +#全部圖騰技能寶石的等級"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Weapon: +# to Level of all Totem Skill Gems",
      "zh_hans": "武器: 所有图腾主动技能石等级 +#",
      "zh_hant": "武器: +#全部圖騰技能寶石的等級"
     }
@@ -3436,6 +4044,13 @@
    "zh_hans": "佳华尼的自动灵核",
    "zh_hant": "吉卡尼的自動化靈魂核心",
    "implicits": [
+    {
+     "en": "Weapon: +# to Level of all Totem Skill Gems",
+     "zh_hans": "武器: 所有图腾技能宝石等级 +#",
+     "zh_hant": "武器: +#全部圖騰技能寶石的等級"
+    }
+   ],
+   "previous": [
     {
      "en": "Weapon: +# to Level of all Totem Skill Gems",
      "zh_hans": "武器: 所有图腾主动技能石等级 +#",
@@ -3451,6 +4066,13 @@
     {
      "en": "Weapon: +# to Level of all Curse Skills",
      "zh_hans": "武器: 所有诅咒技能等级 +#",
+     "zh_hant": "武器: +#全部詛咒技能等級"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Weapon: +# to Level of all Curse Skills",
+     "zh_hans": "武器: 所有诅咒技能等级 +#",
      "zh_hant": "武器: 全部詛咒技能等級+#"
     }
    ]
@@ -3460,6 +4082,13 @@
    "zh_hans": "佳华尼的诅咒灵核",
    "zh_hant": "吉卡尼的惡語靈魂核心",
    "implicits": [
+    {
+     "en": "Weapon: +# to Level of all Curse Skills",
+     "zh_hans": "武器: 所有诅咒技能等级 +#",
+     "zh_hant": "武器: +#全部詛咒技能等級"
+    }
+   ],
+   "previous": [
     {
      "en": "Weapon: +# to Level of all Curse Skills",
      "zh_hans": "武器: 所有诅咒技能等级 +#",
@@ -3595,6 +4224,13 @@
     {
      "en": "Weapon: +# to Level of all Strike Skill Gems",
      "zh_hans": "武器: 所有打击技能宝石等级提高 +#",
+     "zh_hant": "武器: +#全部打擊技能寶石等級"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Weapon: +# to Level of all Strike Skill Gems",
+     "zh_hans": "武器: 所有打击技能宝石等级提高 +#",
      "zh_hant": "武器: +#全部風暴技能寶石等級"
     }
    ]
@@ -3604,6 +4240,13 @@
    "zh_hans": "佳华尼的切断灵核",
    "zh_hant": "吉卡尼的斷切靈魂核心",
    "implicits": [
+    {
+     "en": "Weapon: +# to Level of all Strike Skill Gems",
+     "zh_hans": "武器: 所有打击技能宝石等级提高 +#",
+     "zh_hant": "武器: +#全部打擊技能寶石等級"
+    }
+   ],
+   "previous": [
     {
      "en": "Weapon: +# to Level of all Strike Skill Gems",
      "zh_hans": "武器: 所有打击技能宝石等级提高 +#",
@@ -3667,6 +4310,13 @@
     {
      "en": "Weapon: +# to Level of all Mark Skills",
      "zh_hans": "武器: +# 所有印记技能等级",
+     "zh_hant": "武器: +#全部印記技能等級"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Weapon: +# to Level of all Mark Skills",
+     "zh_hans": "武器: +# 所有印记技能等级",
      "zh_hant": "武器: +#所有印記技能等級"
     }
    ]
@@ -3676,6 +4326,13 @@
    "zh_hans": "佳华尼的瞄准灵核",
    "zh_hant": "吉卡尼的索敵靈魂核心",
    "implicits": [
+    {
+     "en": "Weapon: +# to Level of all Mark Skills",
+     "zh_hans": "武器: +# 所有印记技能等级",
+     "zh_hant": "武器: +#全部印記技能等級"
+    }
+   ],
+   "previous": [
     {
      "en": "Weapon: +# to Level of all Mark Skills",
      "zh_hans": "武器: +# 所有印记技能等级",
@@ -3704,6 +4361,78 @@
      "en": "Weapon: +# to Level of all Storm Skill Gems",
      "zh_hans": "武器: 所有风暴技能宝石等级提高 +#",
      "zh_hant": "武器: +#全部風暴技能寶石等級"
+    }
+   ]
+  },
+  "Jiquanis_Thesis": {
+   "en": "Jiquani's Thesis",
+   "zh_hans": "佳华尼的圣典",
+   "zh_hant": "吉卡尼的假說",
+   "implicits": [
+    {
+     "en": "Helmets: +# to maximum Mana per 3 Item Armour on Equipped Helmet",
+     "zh_hans": "头盔: 已装备的头盔每有 3 点物品护甲，魔力上限 +#",
+     "zh_hant": "頭部: 裝備的頭盔每有3物品護甲即+#最大魔力"
+    },
+    {
+     "en": "Gloves: Energy Shield Recharge starts after spending a total of",
+     "zh_hant": "手套: 消耗2000魔力後開始充能能量護盾，"
+    },
+    {
+     "en": "2000 Mana, no more than once every 2 seconds",
+     "zh_hant": "效果每2秒只能觸發一次"
+    },
+    {
+     "en": "Gloves: Energy Shield Recharge starts after spending a total of\n2000 Mana, no more than once every 2 seconds",
+     "zh_hans": "手套: 总共消耗 2000 点魔力后，能量护盾充能开始，每 2 秒最多触发一次"
+    },
+    {
+     "en": "Boots: Increases and Reductions to Movement Speed also",
+     "zh_hant": "鞋子: 移動速度的增減同時套用到"
+    },
+    {
+     "en": "apply to Energy Shield Recharge Rate",
+     "zh_hant": "能量護盾充能率"
+    },
+    {
+     "en": "Boots: Increases and Reductions to Movement Speed also\napply to Energy Shield Recharge Rate",
+     "zh_hans": "鞋子: 移动速度的增强与减弱效果也作用于能量护盾充能率"
+    }
+   ]
+  },
+  "Jiquanis_Thesis#2": {
+   "en": "Jiquani's Thesis",
+   "zh_hans": "佳华尼的圣典",
+   "zh_hant": "吉卡尼的假說",
+   "implicits": [
+    {
+     "en": "Helmets: +# to maximum Mana per 3 Item Armour on Equipped Helmet",
+     "zh_hans": "头盔: 已装备的头盔每有 3 点物品护甲，魔力上限 +#",
+     "zh_hant": "頭部: 裝備的頭盔每有3物品護甲即+#最大魔力"
+    },
+    {
+     "en": "Gloves: Energy Shield Recharge starts after spending a total of",
+     "zh_hant": "手套: 消耗2000魔力後開始充能能量護盾，"
+    },
+    {
+     "en": "2000 Mana, no more than once every 2 seconds",
+     "zh_hant": "效果每2秒只能觸發一次"
+    },
+    {
+     "en": "Gloves: Energy Shield Recharge starts after spending a total of\n2000 Mana, no more than once every 2 seconds",
+     "zh_hans": "手套: 总共消耗 2000 点魔力后，能量护盾充能开始，每 2 秒最多触发一次"
+    },
+    {
+     "en": "Boots: Increases and Reductions to Movement Speed also",
+     "zh_hant": "鞋子: 移動速度的增減同時套用到"
+    },
+    {
+     "en": "apply to Energy Shield Recharge Rate",
+     "zh_hant": "能量護盾充能率"
+    },
+    {
+     "en": "Boots: Increases and Reductions to Movement Speed also\napply to Energy Shield Recharge Rate",
+     "zh_hans": "鞋子: 移动速度的增强与减弱效果也作用于能量护盾充能率"
     }
    ]
   },
@@ -3833,7 +4562,8 @@
      "zh_hans": "盾牌: 副手武器击中会施加符文先祖的挑战",
      "zh_hant": "盾牌: 副手擊中施加符文之父的挑戰"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Legacy_of_A_Worthy_Foe#2": {
    "en": "Legacy of A Worthy Foe",
@@ -3845,7 +4575,8 @@
      "zh_hans": "盾牌: 副手武器击中会施加符文先祖的挑战",
      "zh_hant": "盾牌: 副手擊中施加符文之父的挑戰"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Legacy_of_Adonias_Ego": {
    "en": "Legacy of Adonia's Ego",
@@ -3903,6 +4634,13 @@
     {
      "en": "Shields: #% of damage Blocked is Recouped as Mana",
      "zh_hans": "盾牌: 被格挡伤害的 #% 吸纳为魔力",
+     "zh_hant": "盾牌: #%的已格擋傷害補償為魔力"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Shields: #% of damage Blocked is Recouped as Mana",
+     "zh_hans": "盾牌: 被格挡伤害的 #% 吸纳为魔力",
      "zh_hant": "盾牌: 格擋傷害的#%補償為魔力"
     }
    ]
@@ -3912,6 +4650,13 @@
    "zh_hans": "神谕之遗产",
    "zh_hant": "傳承．神諭",
    "implicits": [
+    {
+     "en": "Shields: #% of damage Blocked is Recouped as Mana",
+     "zh_hans": "盾牌: 被格挡伤害的 #% 吸纳为魔力",
+     "zh_hant": "盾牌: #%的已格擋傷害補償為魔力"
+    }
+   ],
+   "previous": [
     {
      "en": "Shields: #% of damage Blocked is Recouped as Mana",
      "zh_hans": "盾牌: 被格挡伤害的 #% 吸纳为魔力",
@@ -4117,6 +4862,13 @@
    "zh_hant": "傳承．鬃豬",
    "implicits": [
     {
+     "en": "Body Armours: Every Rage also grants # Life Regeneration per second, Gain # Rage when Hit by an Enemy",
+     "zh_hans": "护甲: 每点怒火同样每秒使生命回复 # 点, 被敌人击中时获得 # 点怒火",
+     "zh_hant": "胸甲: 每一盛怒同時會賦予#每秒生命回復, 遭敵人擊中時，獲得#層盛怒"
+    }
+   ],
+   "previous": [
+    {
      "en": "Body Armours: Gain # Rage when Critically Hit by an Enemy, Gain # Rage when Hit by an Enemy",
      "zh_hans": "护甲: 被敌人暴击时获得 # 点怒火, 被敌人击中时获得 # 点怒火",
      "zh_hant": "胸甲: 遭敵人暴擊時，獲得#層盛怒, 遭敵人擊中時，獲得#層盛怒"
@@ -4128,6 +4880,13 @@
    "zh_hans": "棘体猪肤之遗产",
    "zh_hant": "傳承．鬃豬",
    "implicits": [
+    {
+     "en": "Body Armours: Every Rage also grants # Life Regeneration per second, Gain # Rage when Hit by an Enemy",
+     "zh_hans": "护甲: 每点怒火同样每秒使生命回复 # 点, 被敌人击中时获得 # 点怒火",
+     "zh_hant": "胸甲: 每一盛怒同時會賦予#每秒生命回復, 遭敵人擊中時，獲得#層盛怒"
+    }
+   ],
+   "previous": [
     {
      "en": "Body Armours: Gain # Rage when Critically Hit by an Enemy, Gain # Rage when Hit by an Enemy",
      "zh_hans": "护甲: 被敌人暴击时获得 # 点怒火, 被敌人击中时获得 # 点怒火",
@@ -4263,6 +5022,13 @@
     {
      "en": "Wands: +# to Level of all Curse Skills",
      "zh_hans": "法杖: 所有诅咒技能等级 +#",
+     "zh_hant": "法杖: +#全部詛咒技能等級"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wands: +# to Level of all Curse Skills",
+     "zh_hans": "法杖: 所有诅咒技能等级 +#",
      "zh_hant": "法杖: 全部詛咒技能等級+#"
     }
    ]
@@ -4272,6 +5038,13 @@
    "zh_hans": "刻咒之遗产",
    "zh_hant": "傳承．咒刻者",
    "implicits": [
+    {
+     "en": "Wands: +# to Level of all Curse Skills",
+     "zh_hans": "法杖: 所有诅咒技能等级 +#",
+     "zh_hant": "法杖: +#全部詛咒技能等級"
+    }
+   ],
+   "previous": [
     {
      "en": "Wands: +# to Level of all Curse Skills",
      "zh_hans": "法杖: 所有诅咒技能等级 +#",
@@ -4333,6 +5106,13 @@
    "zh_hant": "傳承．捍衛者",
    "implicits": [
     {
+     "en": "Shields: Stun Threshold is Doubled while Blocking",
+     "zh_hans": "盾牌: 格挡时，晕眩阈值翻倍",
+     "zh_hant": "盾牌: 格擋時擁有兩倍的暈眩門檻"
+    }
+   ],
+   "previous": [
+    {
      "en": "Shields: Double Stun Threshold while Shield is Raised",
      "zh_hans": "盾牌: 举起盾牌时晕眩阈值翻倍",
      "zh_hant": "盾牌: 舉起盾牌時，暈眩門檻加倍"
@@ -4344,6 +5124,13 @@
    "zh_hans": "御身守卫之遗产",
    "zh_hant": "傳承．捍衛者",
    "implicits": [
+    {
+     "en": "Shields: Stun Threshold is Doubled while Blocking",
+     "zh_hans": "盾牌: 格挡时，晕眩阈值翻倍",
+     "zh_hant": "盾牌: 格擋時擁有兩倍的暈眩門檻"
+    }
+   ],
+   "previous": [
     {
      "en": "Shields: Double Stun Threshold while Shield is Raised",
      "zh_hans": "盾牌: 举起盾牌时晕眩阈值翻倍",
@@ -4406,6 +5193,13 @@
    "implicits": [
     {
      "en": "Staves: Gain #% of Physical Damage as Extra Fire Damage",
+     "zh_hans": "长杖: 获得等同于#%物理伤害的额外火焰伤害",
+     "zh_hant": "長杖: 獲得等同於#%物理傷害的額外火焰傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Staves: Gain #% of Physical Damage as Extra Fire Damage",
      "zh_hans": "长杖: 获得额外火焰伤害， 其数值等同于物理伤害的 #%",
      "zh_hant": "長杖: 獲得等同於#%物理傷害的額外火焰傷害"
     }
@@ -4416,6 +5210,13 @@
    "zh_hans": "暮色守望之遗产",
    "zh_hant": "傳承．暗暮守夜",
    "implicits": [
+    {
+     "en": "Staves: Gain #% of Physical Damage as Extra Fire Damage",
+     "zh_hans": "长杖: 获得等同于#%物理伤害的额外火焰伤害",
+     "zh_hant": "長杖: 獲得等同於#%物理傷害的額外火焰傷害"
+    }
+   ],
+   "previous": [
     {
      "en": "Staves: Gain #% of Physical Damage as Extra Fire Damage",
      "zh_hans": "长杖: 获得额外火焰伤害， 其数值等同于物理伤害的 #%",
@@ -4429,6 +5230,13 @@
    "zh_hant": "傳承．埃狄恩的曲牙",
    "implicits": [
     {
+     "en": "Body Armours: # to # Physical Thorns damage",
+     "zh_hans": "护甲: # - # 物理荆棘伤害",
+     "zh_hant": "胸甲: #至#點物理荊棘傷害"
+    }
+   ],
+   "previous": [
+    {
      "en": "Body Armours: #% chance to inflict Bleeding on Hit, #% reduced Slowing Potency of Debuffs on You",
      "zh_hans": "护甲: 击中时有 #% 的几率造成流血, 你受到的异常状态的减速强度降低 #%",
      "zh_hant": "胸甲: 擊中時有#%機率造成流血, 減少#%你身上的減益效果緩速程度"
@@ -4440,6 +5248,13 @@
    "zh_hans": "艾丁的獠牙之遗产",
    "zh_hant": "傳承．埃狄恩的曲牙",
    "implicits": [
+    {
+     "en": "Body Armours: # to # Physical Thorns damage",
+     "zh_hans": "护甲: # - # 物理荆棘伤害",
+     "zh_hant": "胸甲: #至#點物理荊棘傷害"
+    }
+   ],
+   "previous": [
     {
      "en": "Body Armours: #% chance to inflict Bleeding on Hit, #% reduced Slowing Potency of Debuffs on You",
      "zh_hans": "护甲: 击中时有 #% 的几率造成流血, 你受到的异常状态的减速强度降低 #%",
@@ -4453,6 +5268,13 @@
    "zh_hant": "傳承．愛勒弗",
    "implicits": [
     {
+     "en": "Helmets: Use a Random Charm when you Deflect a Hit",
+     "zh_hans": "头盔: 偏转击中时随机使用一个咒符",
+     "zh_hant": "頭部: 當你偏斜一次擊中使用一個隨機護符"
+    }
+   ],
+   "previous": [
+    {
      "en": "Helmets: Charms gain # charge per Second, +# Charm Slots",
      "zh_hans": "头盔: 咒符每秒获得 # 次充能, 咒符栏 +#",
      "zh_hant": "頭部: 護符每秒獲得#充能, +#護符欄位"
@@ -4464,6 +5286,13 @@
    "zh_hans": "艾尔弗雷之遗产",
    "zh_hant": "傳承．愛勒弗",
    "implicits": [
+    {
+     "en": "Helmets: Use a Random Charm when you Deflect a Hit",
+     "zh_hans": "头盔: 偏转击中时随机使用一个咒符",
+     "zh_hant": "頭部: 當你偏斜一次擊中使用一個隨機護符"
+    }
+   ],
+   "previous": [
     {
      "en": "Helmets: Charms gain # charge per Second, +# Charm Slots",
      "zh_hans": "头盔: 咒符每秒获得 # 次充能, 咒符栏 +#",
@@ -4745,7 +5574,8 @@
      "zh_hans": "头盔: 每一点怒火还会使护甲提高 #%, 近战击中时获得 # 怒火",
      "zh_hant": "頭部: 每層盛怒增加#%護甲, 近戰擊中時，獲得#層盛怒"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Legacy_of_Horns_of_Bynden#2": {
    "en": "Legacy of Horns of Bynden",
@@ -4757,13 +5587,21 @@
      "zh_hans": "头盔: 每一点怒火还会使护甲提高 #%, 近战击中时获得 # 怒火",
      "zh_hant": "頭部: 每層盛怒增加#%護甲, 近戰擊中時，獲得#層盛怒"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Legacy_of_Hrimnors_Hymn": {
    "en": "Legacy of Hrimnor's Hymn",
    "zh_hans": "雷姆诺的夺命凶器之遗产",
    "zh_hant": "傳承．雷姆諾的奪命樂具",
    "implicits": [
+    {
+     "en": "Two Hand Maces: #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+     "zh_hans": "双手锤: 你亲自使用的猛击技能有 #% 的溢出几率造成一次余震",
+     "zh_hant": "雙手錘: 由你自身使用的重擊技能有#%滿溢機率造成餘震"
+    }
+   ],
+   "previous": [
     {
      "en": "Two Hand Maces: #% chance for Slam Skills you use yourself to cause an additional Aftershock",
      "zh_hans": "双手锤: 你对自己使用的猛击技能有 #% 的几率造成一次额外余震",
@@ -4776,6 +5614,13 @@
    "zh_hans": "雷姆诺的夺命凶器之遗产",
    "zh_hant": "傳承．雷姆諾的奪命樂具",
    "implicits": [
+    {
+     "en": "Two Hand Maces: #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
+     "zh_hans": "双手锤: 你亲自使用的猛击技能有 #% 的溢出几率造成一次余震",
+     "zh_hant": "雙手錘: 由你自身使用的重擊技能有#%滿溢機率造成餘震"
+    }
+   ],
+   "previous": [
     {
      "en": "Two Hand Maces: #% chance for Slam Skills you use yourself to cause an additional Aftershock",
      "zh_hans": "双手锤: 你对自己使用的猛击技能有 #% 的几率造成一次额外余震",
@@ -4813,6 +5658,13 @@
    "zh_hant": "傳承．弧之守護者",
    "implicits": [
     {
+     "en": "Helmets: Runic Influx",
+     "zh_hans": "头盔: 符文涌流",
+     "zh_hant": "頭部: 符文湧動"
+    }
+   ],
+   "previous": [
+    {
      "en": "Helmets: Alternating every 5 seconds:",
      "zh_hans": "头盔: 每 5 秒交替：",
      "zh_hant": "頭部: 每隔5秒替換："
@@ -4834,6 +5686,13 @@
    "zh_hans": "弧光守护者之遗产",
    "zh_hant": "傳承．弧之守護者",
    "implicits": [
+    {
+     "en": "Helmets: Runic Influx",
+     "zh_hans": "头盔: 符文涌流",
+     "zh_hant": "頭部: 符文湧動"
+    }
+   ],
+   "previous": [
     {
      "en": "Helmets: Alternating every 5 seconds:",
      "zh_hans": "头盔: 每 5 秒交替：",
@@ -4905,6 +5764,13 @@
    "zh_hant": "傳承．生機之記",
    "implicits": [
     {
+     "en": "Wands: After spending 200 mana your next Plant skill will be Overgrown",
+     "zh_hans": "法杖: 消耗 200 点魔力后，你的下一个植物技能将获得蔓生",
+     "zh_hant": "法杖: 花費200魔力後，你的下一個植物技能會過度生長"
+    }
+   ],
+   "previous": [
+    {
      "en": "Wands: +# to Level of all Spell Skills",
      "zh_hans": "法杖: 所有法术技能等级 +#",
      "zh_hant": "法杖: 全部法術技能等級+#"
@@ -4916,6 +5782,13 @@
    "zh_hans": "生机之记之遗产",
    "zh_hant": "傳承．生機之記",
    "implicits": [
+    {
+     "en": "Wands: After spending 200 mana your next Plant skill will be Overgrown",
+     "zh_hans": "法杖: 消耗 200 点魔力后，你的下一个植物技能将获得蔓生",
+     "zh_hant": "法杖: 花費200魔力後，你的下一個植物技能會過度生長"
+    }
+   ],
+   "previous": [
     {
      "en": "Wands: +# to Level of all Spell Skills",
      "zh_hans": "法杖: 所有法术技能等级 +#",
@@ -4931,6 +5804,13 @@
     {
      "en": "One Hand Maces: +# Intelligence Requirement, +# to Level of all Lightning Skills",
      "zh_hans": "单手锤: +# 智慧需求, 所有闪电技能等级 +#",
+     "zh_hant": "單手錘: +#點智慧需求, +#全部閃電技能等級"
+    }
+   ],
+   "previous": [
+    {
+     "en": "One Hand Maces: +# Intelligence Requirement, +# to Level of all Lightning Skills",
+     "zh_hans": "单手锤: +# 智慧需求, 所有闪电技能等级 +#",
      "zh_hant": "單手錘: +#點智慧需求, 全部閃電技能等級+#"
     }
    ]
@@ -4940,6 +5820,13 @@
    "zh_hans": "沉默之雷之遗产",
    "zh_hant": "傳承．沉默之雷",
    "implicits": [
+    {
+     "en": "One Hand Maces: +# Intelligence Requirement, +# to Level of all Lightning Skills",
+     "zh_hans": "单手锤: +# 智慧需求, 所有闪电技能等级 +#",
+     "zh_hant": "單手錘: +#點智慧需求, +#全部閃電技能等級"
+    }
+   ],
+   "previous": [
     {
      "en": "One Hand Maces: +# Intelligence Requirement, +# to Level of all Lightning Skills",
      "zh_hans": "单手锤: +# 智慧需求, 所有闪电技能等级 +#",
@@ -5031,6 +5918,10 @@
     {
      "en": "the enemy's Power for 20 seconds, up to a total of #",
      "zh_hans": "额外闪电伤害上限，最多 #，持续 20 秒"
+    },
+    {
+     "en": "One Hand Maces: On Hitting an enemy, gains maximum added Lightning damage equal to\nthe enemy's Power for 20 seconds, up to a total of #",
+     "zh_hant": "單手錘: 擊中敵人時，在20秒內獲得等同於敵人強度的最大附加閃電傷害，最高總計#"
     }
    ]
   },
@@ -5046,6 +5937,10 @@
     {
      "en": "the enemy's Power for 20 seconds, up to a total of #",
      "zh_hans": "额外闪电伤害上限，最多 #，持续 20 秒"
+    },
+    {
+     "en": "One Hand Maces: On Hitting an enemy, gains maximum added Lightning damage equal to\nthe enemy's Power for 20 seconds, up to a total of #",
+     "zh_hant": "單手錘: 擊中敵人時，在20秒內獲得等同於敵人強度的最大附加閃電傷害，最高總計#"
     }
    ]
   },
@@ -5248,6 +6143,13 @@
    "implicits": [
     {
      "en": "Helmets: #% increased Global Evasion Rating when on Low Life, #% of Damage from Hits is taken from your Damageable Companion's Life before you",
+     "zh_hans": "头盔: 低血时全局闪避值提高 #%, 击中伤害的 #% 在你承受之前，由你的可受伤伙伴的生命承受",
+     "zh_hant": "頭部: 貧血狀態時，增加#%全域閃避值, 擊中傷害的#%會先由你的可傷害盟友承受"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Helmets: #% increased Global Evasion Rating when on Low Life, #% of Damage from Hits is taken from your Damageable Companion's Life before you",
      "zh_hans": "头盔: 低血时闪避值上限提高 #%, 击中伤害的 #% 在你承受之前，由你的可受伤伙伴的生命承受",
      "zh_hant": "頭部: 貧血狀態時，增加#%全域閃避值, 擊中傷害的#%會先由你的可傷害盟友承受"
     }
@@ -5258,6 +6160,13 @@
    "zh_hans": "斯塔空加之首之遗产",
    "zh_hant": "傳承．斯塔空加之首",
    "implicits": [
+    {
+     "en": "Helmets: #% increased Global Evasion Rating when on Low Life, #% of Damage from Hits is taken from your Damageable Companion's Life before you",
+     "zh_hans": "头盔: 低血时全局闪避值提高 #%, 击中伤害的 #% 在你承受之前，由你的可受伤伙伴的生命承受",
+     "zh_hant": "頭部: 貧血狀態時，增加#%全域閃避值, 擊中傷害的#%會先由你的可傷害盟友承受"
+    }
+   ],
+   "previous": [
     {
      "en": "Helmets: #% increased Global Evasion Rating when on Low Life, #% of Damage from Hits is taken from your Damageable Companion's Life before you",
      "zh_hans": "头盔: 低血时闪避值上限提高 #%, 击中伤害的 #% 在你承受之前，由你的可受伤伙伴的生命承受",
@@ -5295,6 +6204,13 @@
    "zh_hant": "傳承．血棘",
    "implicits": [
     {
+     "en": "Quarterstaves: Adds # to # Physical Damage",
+     "zh_hans": "节杖: 附加 # - # 物理伤害",
+     "zh_hant": "細杖: 附加#至#物理傷害"
+    }
+   ],
+   "previous": [
+    {
      "en": "Quarterstaves: Adds # to # Physical Damage, Causes Bleeding on Hit",
      "zh_hans": "节杖: 附加 # - # 物理伤害, 击中造成流血",
      "zh_hant": "細杖: 附加#至#物理傷害, 擊中時會造成流血"
@@ -5306,6 +6222,13 @@
    "zh_hans": "血棘之遗产",
    "zh_hant": "傳承．血棘",
    "implicits": [
+    {
+     "en": "Quarterstaves: Adds # to # Physical Damage",
+     "zh_hans": "节杖: 附加 # - # 物理伤害",
+     "zh_hant": "細杖: 附加#至#物理傷害"
+    }
+   ],
+   "previous": [
     {
      "en": "Quarterstaves: Adds # to # Physical Damage, Causes Bleeding on Hit",
      "zh_hans": "节杖: 附加 # - # 物理伤害, 击中造成流血",
@@ -5391,6 +6314,13 @@
    "zh_hant": "傳承．微笑騎士",
    "implicits": [
     {
+     "en": "Helmets: #% chance to Aggravate Bleeding on targets you Critically Hit with Attacks",
+     "zh_hans": "头盔: 攻击暴击有 #% 的几率使目标身上的流血效果变为恶性",
+     "zh_hant": "頭部: 你的攻擊暴擊時，有#%機率加劇目標身上的流血"
+    }
+   ],
+   "previous": [
+    {
      "en": "Helmets: Aggravate Bleeding on targets you Critically Hit with Attacks",
      "zh_hans": "头盔: 攻击暴击使目标身上的流血效果变为恶性",
      "zh_hant": "頭部: 你的攻擊暴擊時，加劇目標身上的流血"
@@ -5402,6 +6332,13 @@
    "zh_hans": "笑面骑士之遗产",
    "zh_hant": "傳承．微笑騎士",
    "implicits": [
+    {
+     "en": "Helmets: #% chance to Aggravate Bleeding on targets you Critically Hit with Attacks",
+     "zh_hans": "头盔: 攻击暴击有 #% 的几率使目标身上的流血效果变为恶性",
+     "zh_hant": "頭部: 你的攻擊暴擊時，有#%機率加劇目標身上的流血"
+    }
+   ],
+   "previous": [
     {
      "en": "Helmets: Aggravate Bleeding on targets you Critically Hit with Attacks",
      "zh_hans": "头盔: 攻击暴击使目标身上的流血效果变为恶性",
@@ -5417,6 +6354,13 @@
     {
      "en": "Body Armours: #% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
      "zh_hans": "护甲: 能量护盾低于一半时，受到击中的伤害的 #% 会穿透能量护盾",
+     "zh_hant": "胸甲: 若能量護盾低於一半，承受的#%擊中傷害會穿透能量護盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Body Armours: #% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
+     "zh_hans": "护甲: 能量护盾低于一半时，受到击中的伤害的 #% 会穿透能量护盾",
      "zh_hant": "胸甲: 若能量護盾低於一半，承受擊中傷害的#%會穿透能量護盾"
     }
    ]
@@ -5426,6 +6370,13 @@
    "zh_hans": "破禁者之遗产",
    "zh_hant": "傳承．束縛",
    "implicits": [
+    {
+     "en": "Body Armours: #% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
+     "zh_hans": "护甲: 能量护盾低于一半时，受到击中的伤害的 #% 会穿透能量护盾",
+     "zh_hant": "胸甲: 若能量護盾低於一半，承受的#%擊中傷害會穿透能量護盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Body Armours: #% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
      "zh_hans": "护甲: 能量护盾低于一半时，受到击中的伤害的 #% 会穿透能量护盾",
@@ -5559,6 +6510,13 @@
    "zh_hant": "傳承．苦行之履",
    "implicits": [
     {
+     "en": "Boots: #% reduced Slowing Potency of Debuffs on You",
+     "zh_hans": "鞋子: 你受到的异常状态的减速强度降低 #%",
+     "zh_hant": "鞋子: 減少#%你身上的減益效果緩速程度"
+    }
+   ],
+   "previous": [
+    {
      "en": "Boots: Your speed is unaffected by Slows",
      "zh_hans": "鞋子: 你的速度不受减速效果影响",
      "zh_hant": "鞋子: 你的速度不受緩速影響"
@@ -5570,6 +6528,13 @@
    "zh_hans": "苦行之履之遗产",
    "zh_hant": "傳承．苦行之履",
    "implicits": [
+    {
+     "en": "Boots: #% reduced Slowing Potency of Debuffs on You",
+     "zh_hans": "鞋子: 你受到的异常状态的减速强度降低 #%",
+     "zh_hant": "鞋子: 減少#%你身上的減益效果緩速程度"
+    }
+   ],
+   "previous": [
     {
      "en": "Boots: Your speed is unaffected by Slows",
      "zh_hans": "鞋子: 你的速度不受减速效果影响",
@@ -5753,13 +6718,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外火焰伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     },
     {
      "en": "Armour: +#% to Fire Resistance",
      "zh_hans": "护甲: 火焰抗性 +#%",
      "zh_hant": "護甲: +#%火焰抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     }
    ]
   },
@@ -5775,13 +6747,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外火焰伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     },
     {
      "en": "Armour: +#% to Fire Resistance",
      "zh_hans": "护甲: 火焰抗性 +#%",
      "zh_hant": "護甲: +#%火焰抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     }
    ]
   },
@@ -5797,13 +6776,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外冰霜伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     },
     {
      "en": "Armour: +#% to Cold Resistance",
      "zh_hans": "护甲: 冰霜抗性 +#%",
      "zh_hant": "護甲: +#%冰冷抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     }
    ]
   },
@@ -5819,13 +6805,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外冰霜伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     },
     {
      "en": "Armour: +#% to Cold Resistance",
      "zh_hans": "护甲: 冰霜抗性 +#%",
      "zh_hant": "護甲: +#%冰冷抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     }
    ]
   },
@@ -6064,6 +7057,18 @@
      "zh_hant": "軍用武器: 增加#%暈眩累積"
     },
     {
+     "en": "Wand or Staff: Add #% of maximum Energy Shield to your Stun Threshold",
+     "zh_hans": "法杖或长杖: 最大能量护盾的 #% 加入你的晕眩阈值",
+     "zh_hant": "法杖或長杖: 增加等同於你#%最大能量護盾的暈眩門檻"
+    },
+    {
+     "en": "Armour: +# to Stun and Ailment Threshold",
+     "zh_hans": "护甲: +# 晕眩和异常状态阈值",
+     "zh_hant": "護甲: +#暈眩和異常狀態門檻"
+    }
+   ],
+   "previous": [
+    {
      "en": "Wand or Staff: Gain additional Stun Threshold equal to #% of maximum Energy Shield",
      "zh_hans": "法杖或长杖: 获得相当于能量护盾上限 #% 的晕眩阈值",
      "zh_hant": "法杖或長杖: 獲得等同於最大能量護盾#%的額外暈眩門檻"
@@ -6085,6 +7090,18 @@
      "zh_hans": "战斗武器: 造成的晕眩积蓄值提高 #%",
      "zh_hant": "軍用武器: 增加#%暈眩累積"
     },
+    {
+     "en": "Wand or Staff: Add #% of maximum Energy Shield to your Stun Threshold",
+     "zh_hans": "法杖或长杖: 最大能量护盾的 #% 加入你的晕眩阈值",
+     "zh_hant": "法杖或長杖: 增加等同於你#%最大能量護盾的暈眩門檻"
+    },
+    {
+     "en": "Armour: +# to Stun and Ailment Threshold",
+     "zh_hans": "护甲: +# 晕眩和异常状态阈值",
+     "zh_hant": "護甲: +#暈眩和異常狀態門檻"
+    }
+   ],
+   "previous": [
     {
      "en": "Wand or Staff: Gain additional Stun Threshold equal to #% of maximum Energy Shield",
      "zh_hans": "法杖或长杖: 获得相当于能量护盾上限 #% 的晕眩阈值",
@@ -6109,13 +7126,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外闪电伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     },
     {
      "en": "Armour: +#% to Lightning Resistance",
      "zh_hans": "护甲: 闪电抗性 +#%",
      "zh_hant": "護甲: +#%閃電抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -6131,13 +7155,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外闪电伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     },
     {
      "en": "Armour: +#% to Lightning Resistance",
      "zh_hans": "护甲: 闪电抗性 +#%",
      "zh_hant": "護甲: +#%閃電抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -6409,14 +7440,21 @@
    "zh_hant": "公牛魔偶",
    "implicits": [
     {
-     "en": "Shields and Bucklers: #% increased Block chance",
-     "zh_hans": "盾牌和轻盾: 格挡几率提高 #%",
-     "zh_hant": "盾牌和輕盾: 增加#%格擋率"
+     "en": "Shields: #% increased Block chance",
+     "zh_hans": "盾牌: 格挡几率提高 #%",
+     "zh_hant": "盾牌: 增加#%格擋率"
     },
     {
      "en": "Sceptres: Allies in your Presence have +#% to all Elemental Resistances",
      "zh_hans": "权杖: 在场的友军的所有元素抗性 +#%",
      "zh_hant": "權杖: +#%處於你存在範圍中的友方全元素抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Shields and Bucklers: #% increased Block chance",
+     "zh_hans": "盾牌和轻盾: 格挡几率提高 #%",
+     "zh_hant": "盾牌和輕盾: 增加#%格擋率"
     }
    ]
   },
@@ -6426,14 +7464,21 @@
    "zh_hant": "公牛魔偶",
    "implicits": [
     {
-     "en": "Shields and Bucklers: #% increased Block chance",
-     "zh_hans": "盾牌和轻盾: 格挡几率提高 #%",
-     "zh_hant": "盾牌和輕盾: 增加#%格擋率"
+     "en": "Shields: #% increased Block chance",
+     "zh_hans": "盾牌: 格挡几率提高 #%",
+     "zh_hant": "盾牌: 增加#%格擋率"
     },
     {
      "en": "Sceptres: Allies in your Presence have +#% to all Elemental Resistances",
      "zh_hans": "权杖: 在场的友军的所有元素抗性 +#%",
      "zh_hant": "權杖: +#%處於你存在範圍中的友方全元素抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Shields and Bucklers: #% increased Block chance",
+     "zh_hans": "盾牌和轻盾: 格挡几率提高 #%",
+     "zh_hant": "盾牌和輕盾: 增加#%格擋率"
     }
    ]
   },
@@ -6599,13 +7644,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外火焰伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     },
     {
      "en": "Armour: +#% to Fire Resistance",
      "zh_hans": "护甲: 火焰抗性 +#%",
      "zh_hant": "護甲: +#%火焰抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     }
    ]
   },
@@ -6621,13 +7673,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外火焰伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     },
     {
      "en": "Armour: +#% to Fire Resistance",
      "zh_hans": "护甲: 火焰抗性 +#%",
      "zh_hant": "護甲: +#%火焰抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外火焰伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外火焰傷害"
     }
    ]
   },
@@ -6643,13 +7702,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外冰霜伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     },
     {
      "en": "Armour: +#% to Cold Resistance",
      "zh_hans": "护甲: 冰霜抗性 +#%",
      "zh_hant": "護甲: +#%冰冷抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     }
    ]
   },
@@ -6665,13 +7731,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外冰霜伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     },
     {
      "en": "Armour: +#% to Cold Resistance",
      "zh_hans": "护甲: 冰霜抗性 +#%",
      "zh_hant": "護甲: +#%冰冷抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外冰霜伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外冰冷傷害"
     }
    ]
   },
@@ -6910,6 +7983,18 @@
      "zh_hant": "軍用武器: 增加#%暈眩累積"
     },
     {
+     "en": "Wand or Staff: Add #% of maximum Energy Shield to your Stun Threshold",
+     "zh_hans": "法杖或长杖: 最大能量护盾的 #% 加入你的晕眩阈值",
+     "zh_hant": "法杖或長杖: 增加等同於你#%最大能量護盾的暈眩門檻"
+    },
+    {
+     "en": "Armour: +# to Stun and Ailment Threshold",
+     "zh_hans": "护甲: +# 晕眩和异常状态阈值",
+     "zh_hant": "護甲: +#暈眩和異常狀態門檻"
+    }
+   ],
+   "previous": [
+    {
      "en": "Wand or Staff: Gain additional Stun Threshold equal to #% of maximum Energy Shield",
      "zh_hans": "法杖或长杖: 获得相当于能量护盾上限 #% 的晕眩阈值",
      "zh_hant": "法杖或長杖: 獲得等同於最大能量護盾#%的額外暈眩門檻"
@@ -6931,6 +8016,18 @@
      "zh_hans": "战斗武器: 造成的晕眩积蓄值提高 #%",
      "zh_hant": "軍用武器: 增加#%暈眩累積"
     },
+    {
+     "en": "Wand or Staff: Add #% of maximum Energy Shield to your Stun Threshold",
+     "zh_hans": "法杖或长杖: 最大能量护盾的 #% 加入你的晕眩阈值",
+     "zh_hant": "法杖或長杖: 增加等同於你#%最大能量護盾的暈眩門檻"
+    },
+    {
+     "en": "Armour: +# to Stun and Ailment Threshold",
+     "zh_hans": "护甲: +# 晕眩和异常状态阈值",
+     "zh_hant": "護甲: +#暈眩和異常狀態門檻"
+    }
+   ],
+   "previous": [
     {
      "en": "Wand or Staff: Gain additional Stun Threshold equal to #% of maximum Energy Shield",
      "zh_hans": "法杖或长杖: 获得相当于能量护盾上限 #% 的晕眩阈值",
@@ -6955,13 +8052,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外闪电伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     },
     {
      "en": "Armour: +#% to Lightning Resistance",
      "zh_hans": "护甲: 闪电抗性 +#%",
      "zh_hant": "護甲: +#%閃電抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -6977,13 +8081,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外闪电伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     },
     {
      "en": "Armour: +#% to Lightning Resistance",
      "zh_hans": "护甲: 闪电抗性 +#%",
      "zh_hant": "護甲: +#%閃電抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -7096,6 +8207,13 @@
    "implicits": [
     {
      "en": "Helmets: #% increased Skill Effect Duration, #% increased Cooldown Recovery Rate",
+     "zh_hans": "头盔: 技能效果持续时间延长 #%, 冷却回复速度提高 #%",
+     "zh_hant": "頭部: 增加#%技能效果持續時間, 增加#%冷卻時間恢復率"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Helmets: #% increased Skill Effect Duration, #% increased Cooldown Recovery Rate",
      "zh_hans": "头盔: 技能效果持续时间提高 #%, 冷却回复速度提高 #%",
      "zh_hant": "頭部: 增加#%技能效果持續時間, 增加#%冷卻時間恢復率"
     }
@@ -7106,6 +8224,13 @@
    "zh_hans": "奎波拉特尔的波流灵核",
    "zh_hant": "克特帕托的流動靈魂核心",
    "implicits": [
+    {
+     "en": "Helmets: #% increased Skill Effect Duration, #% increased Cooldown Recovery Rate",
+     "zh_hans": "头盔: 技能效果持续时间延长 #%, 冷却回复速度提高 #%",
+     "zh_hant": "頭部: 增加#%技能效果持續時間, 增加#%冷卻時間恢復率"
+    }
+   ],
+   "previous": [
     {
      "en": "Helmets: #% increased Skill Effect Duration, #% increased Cooldown Recovery Rate",
      "zh_hans": "头盔: 技能效果持续时间提高 #%, 冷却回复速度提高 #%",
@@ -7124,14 +8249,21 @@
      "zh_hant": "頭部: 當你的印記啟動時，一個隨機需要榮耀的技能會獲得#%最大榮耀"
     },
     {
-     "en": "Gloves: Your Energy Shield Recharge starts when your Minions are Reformed",
-     "zh_hans": "手套: 当你的召唤生物被重塑时，你的能量护盾开始充能",
-     "zh_hant": "手套: 你的召喚物重塑時，你便會開始能量護盾充能"
+     "en": "Gloves: Your Energy Shield Recharge starts when your Minions are Revived by the timer",
+     "zh_hans": "手套: 你的召唤生物因计时而复活时，你的能量护盾充能开始",
+     "zh_hant": "手套: 你的召喚物因為倒數結束而復甦時，你便會開始充能能量護盾"
     },
     {
      "en": "Body Armours: +#% of Armour also applies to Chaos Damage while on full Energy Shield",
      "zh_hans": "护甲: 能量护盾全满时，+#% 的护甲同样作用于混沌伤害",
      "zh_hant": "胸甲: 能量護盾全滿時，+#%的護甲同時套用到混沌傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Gloves: Your Energy Shield Recharge starts when your Minions are Reformed",
+     "zh_hans": "手套: 当你的召唤生物被重塑时，你的能量护盾开始充能",
+     "zh_hant": "手套: 你的召喚物重塑時，你便會開始能量護盾充能"
     }
    ]
   },
@@ -7146,14 +8278,21 @@
      "zh_hant": "頭部: 當你的印記啟動時，一個隨機需要榮耀的技能會獲得#%最大榮耀"
     },
     {
-     "en": "Gloves: Your Energy Shield Recharge starts when your Minions are Reformed",
-     "zh_hans": "手套: 当你的召唤生物被重塑时，你的能量护盾开始充能",
-     "zh_hant": "手套: 你的召喚物重塑時，你便會開始能量護盾充能"
+     "en": "Gloves: Your Energy Shield Recharge starts when your Minions are Revived by the timer",
+     "zh_hans": "手套: 你的召唤生物因计时而复活时，你的能量护盾充能开始",
+     "zh_hant": "手套: 你的召喚物因為倒數結束而復甦時，你便會開始充能能量護盾"
     },
     {
      "en": "Body Armours: +#% of Armour also applies to Chaos Damage while on full Energy Shield",
      "zh_hans": "护甲: 能量护盾全满时，+#% 的护甲同样作用于混沌伤害",
      "zh_hant": "胸甲: 能量護盾全滿時，+#%的護甲同時套用到混沌傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Gloves: Your Energy Shield Recharge starts when your Minions are Reformed",
+     "zh_hans": "手套: 当你的召唤生物被重塑时，你的能量护盾开始充能",
+     "zh_hant": "手套: 你的召喚物重塑時，你便會開始能量護盾充能"
     }
    ]
   },
@@ -7356,7 +8495,8 @@
      "zh_hans": "鞋子: 闪避翻滚距离 +# 米",
      "zh_hant": "鞋子: 閃避翻滾距離+#公尺"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Rune_of_Acrobatics#2": {
    "en": "Rune of Acrobatics",
@@ -7373,7 +8513,8 @@
      "zh_hans": "鞋子: 闪避翻滚距离 +# 米",
      "zh_hant": "鞋子: 閃避翻滾距離+#公尺"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Rune_of_Confrontation": {
    "en": "Rune of Confrontation",
@@ -7536,6 +8677,13 @@
      "zh_hant": "頭部: 增加#%你產生的痕跡效果"
     },
     {
+     "en": "Wand or Staff: Remnants you create have #% reduced effect, Remnants can be collected from #% further away",
+     "zh_hans": "法杖或长杖: 你生成的残片效果降低 #%, 残片收集距离延长 #%",
+     "zh_hant": "法杖或長杖: 減少#%你產生的痕跡效果, 痕跡可從#%更遠距離撿拾"
+    }
+   ],
+   "previous": [
+    {
      "en": "Wand or Staff: Remnants can be collected from #% further away, Remnants you create have #% reduced effect",
      "zh_hans": "法杖或长杖: 残片收集距离延长 #%, 你生成的残片效果降低 #%",
      "zh_hant": "法杖或長杖: 痕跡可從#%更遠距離撿拾, 減少#%你產生的痕跡效果"
@@ -7552,6 +8700,13 @@
      "zh_hans": "头盔: 你生成的残片效果提高 #%",
      "zh_hant": "頭部: 增加#%你產生的痕跡效果"
     },
+    {
+     "en": "Wand or Staff: Remnants you create have #% reduced effect, Remnants can be collected from #% further away",
+     "zh_hans": "法杖或长杖: 你生成的残片效果降低 #%, 残片收集距离延长 #%",
+     "zh_hant": "法杖或長杖: 減少#%你產生的痕跡效果, 痕跡可從#%更遠距離撿拾"
+    }
+   ],
+   "previous": [
     {
      "en": "Wand or Staff: Remnants can be collected from #% further away, Remnants you create have #% reduced effect",
      "zh_hans": "法杖或长杖: 残片收集距离延长 #%, 你生成的残片效果降低 #%",
@@ -7628,6 +8783,13 @@
      "zh_hant": "武器: +#最大生命"
     },
     {
+     "en": "Shields: Recover # Life when you Block",
+     "zh_hans": "盾牌: 生命在你格挡时恢复 # 点",
+     "zh_hant": "盾牌: 你格擋時恢復#生命"
+    }
+   ],
+   "previous": [
+    {
      "en": "Shields and Bucklers: Recover # Life when you Block",
      "zh_hans": "盾牌和轻盾: 生命在你格挡时恢复 # 点",
      "zh_hant": "盾牌和輕盾: 你格擋時恢復#生命"
@@ -7644,6 +8806,13 @@
      "zh_hans": "武器: +# 生命上限",
      "zh_hant": "武器: +#最大生命"
     },
+    {
+     "en": "Shields: Recover # Life when you Block",
+     "zh_hans": "盾牌: 生命在你格挡时恢复 # 点",
+     "zh_hant": "盾牌: 你格擋時恢復#生命"
+    }
+   ],
+   "previous": [
     {
      "en": "Shields and Bucklers: Recover # Life when you Block",
      "zh_hans": "盾牌和轻盾: 生命在你格挡时恢复 # 点",
@@ -7788,6 +8957,18 @@
    "implicits": [
     {
      "en": "Martial Weapon: Gain #% of Damage as Extra Damage of all Elements",
+     "zh_hans": "战斗武器: 获得等同于#%伤害的额外所有元素伤害",
+     "zh_hant": "軍用武器: 獲得等同於#%傷害的全元素額外傷害"
+    },
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Damage of all Elements",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外所有元素伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於#%傷害的全元素額外傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Martial Weapon: Gain #% of Damage as Extra Damage of all Elements",
      "zh_hans": "战斗武器: 获得相当于伤害 #% 的所有元素额外伤害",
      "zh_hant": "軍用武器: 獲得等同於#%傷害的全元素額外傷害"
     },
@@ -7803,6 +8984,18 @@
    "zh_hans": "萨奇沃的苍空符文",
    "zh_hant": "斯卡沃的天空符文",
    "implicits": [
+    {
+     "en": "Martial Weapon: Gain #% of Damage as Extra Damage of all Elements",
+     "zh_hans": "战斗武器: 获得等同于#%伤害的额外所有元素伤害",
+     "zh_hant": "軍用武器: 獲得等同於#%傷害的全元素額外傷害"
+    },
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Damage of all Elements",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外所有元素伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於#%傷害的全元素額外傷害"
+    }
+   ],
+   "previous": [
     {
      "en": "Martial Weapon: Gain #% of Damage as Extra Damage of all Elements",
      "zh_hans": "战斗武器: 获得相当于伤害 #% 的所有元素额外伤害",
@@ -7821,6 +9014,13 @@
    "zh_hant": "瑟雷的凱旋",
    "implicits": [
     {
+     "en": "All Equipment: +# Suffix Modifier allowed,",
+     "zh_hans": "所有装备: 允许的后缀 +#,",
+     "zh_hant": "所有裝備: 允許+#條後綴,"
+    }
+   ],
+   "previous": [
+    {
      "en": "All Equipment: +# Suffix Modifier allowed, local maximum mods allowed + [1]",
      "zh_hans": "所有装备: 允许的后缀 +#, local maximum mods allowed + [1]",
      "zh_hant": "所有裝備: 允許後綴+#, local maximum mods allowed + [1]"
@@ -7832,6 +9032,13 @@
    "zh_hans": "瑟尔的凯旋",
    "zh_hant": "瑟雷的凱旋",
    "implicits": [
+    {
+     "en": "All Equipment: +# Suffix Modifier allowed,",
+     "zh_hans": "所有装备: 允许的后缀 +#,",
+     "zh_hant": "所有裝備: 允許+#條後綴,"
+    }
+   ],
+   "previous": [
     {
      "en": "All Equipment: +# Suffix Modifier allowed, local maximum mods allowed + [1]",
      "zh_hans": "所有装备: 允许的后缀 +#, local maximum mods allowed + [1]",
@@ -8054,7 +9261,7 @@
      "zh_hant": "軍用武器: 增加#%你所施加之流血的幅度"
     },
     {
-     "en": "Helmets: #% increased Pin duration",
+     "en": "Helmets: #% increased Pin Duration",
      "zh_hans": "头盔: 定身持续时间提高 #%",
      "zh_hant": "頭部: 增加#%釘身持續時間"
     }
@@ -8071,7 +9278,7 @@
      "zh_hant": "軍用武器: 增加#%你所施加之流血的幅度"
     },
     {
-     "en": "Helmets: #% increased Pin duration",
+     "en": "Helmets: #% increased Pin Duration",
      "zh_hans": "头盔: 定身持续时间提高 #%",
      "zh_hant": "頭部: 增加#%釘身持續時間"
     }
@@ -8195,6 +9402,13 @@
      "zh_hant": "胸甲: 對你的擊中減少#%暴擊傷害加成"
     },
     {
+     "en": "Shields: Hits against you have #% reduced Critical Damage Bonus",
+     "zh_hans": "盾牌: 对你的击中的暴击伤害加成降低 #%",
+     "zh_hant": "盾牌: 對你的擊中減少#%暴擊傷害加成"
+    }
+   ],
+   "previous": [
+    {
      "en": "Shields and Bucklers: Hits against you have #% reduced Critical Damage Bonus",
      "zh_hans": "盾牌和轻盾: 对你的击中的暴击伤害加成降低 #%",
      "zh_hant": "盾牌和輕盾: 對你的擊中減少#%暴擊傷害加成"
@@ -8216,6 +9430,13 @@
      "zh_hans": "护甲: 对你的击中的暴击伤害加成降低 #%",
      "zh_hant": "胸甲: 對你的擊中減少#%暴擊傷害加成"
     },
+    {
+     "en": "Shields: Hits against you have #% reduced Critical Damage Bonus",
+     "zh_hans": "盾牌: 对你的击中的暴击伤害加成降低 #%",
+     "zh_hant": "盾牌: 對你的擊中減少#%暴擊傷害加成"
+    }
+   ],
+   "previous": [
     {
      "en": "Shields and Bucklers: Hits against you have #% reduced Critical Damage Bonus",
      "zh_hans": "盾牌和轻盾: 对你的击中的暴击伤害加成降低 #%",
@@ -8469,12 +9690,19 @@
     {
      "en": "Body Armours: #% of Damage taken bypasses Energy Shield",
      "zh_hans": "护甲: 受到伤害的 #% 穿透能量护盾",
-     "zh_hant": "胸甲: 所受傷害的#%會穿透能量護盾"
+     "zh_hant": "胸甲: #%的承受傷害會穿透能量護盾"
     },
     {
      "en": "Sceptres: Companions have #% increased maximum Life",
      "zh_hans": "权杖: 伙伴的生命上限提高 #%",
      "zh_hant": "權杖: 增加#%盟友的最大生命"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Body Armours: #% of Damage taken bypasses Energy Shield",
+     "zh_hans": "护甲: 受到伤害的 #% 穿透能量护盾",
+     "zh_hant": "胸甲: 所受傷害的#%會穿透能量護盾"
     }
    ]
   },
@@ -8486,12 +9714,19 @@
     {
      "en": "Body Armours: #% of Damage taken bypasses Energy Shield",
      "zh_hans": "护甲: 受到伤害的 #% 穿透能量护盾",
-     "zh_hant": "胸甲: 所受傷害的#%會穿透能量護盾"
+     "zh_hant": "胸甲: #%的承受傷害會穿透能量護盾"
     },
     {
      "en": "Sceptres: Companions have #% increased maximum Life",
      "zh_hans": "权杖: 伙伴的生命上限提高 #%",
      "zh_hant": "權杖: 增加#%盟友的最大生命"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Body Armours: #% of Damage taken bypasses Energy Shield",
+     "zh_hans": "护甲: 受到伤害的 #% 穿透能量护盾",
+     "zh_hant": "胸甲: 所受傷害的#%會穿透能量護盾"
     }
    ]
   },
@@ -8505,6 +9740,18 @@
      "zh_hans": "战斗武器: 造成的晕眩积蓄值提高 #%",
      "zh_hant": "軍用武器: 增加#%暈眩累積"
     },
+    {
+     "en": "Wand or Staff: Add #% of maximum Energy Shield to your Stun Threshold",
+     "zh_hans": "法杖或长杖: 最大能量护盾的 #% 加入你的晕眩阈值",
+     "zh_hant": "法杖或長杖: 增加等同於你#%最大能量護盾的暈眩門檻"
+    },
+    {
+     "en": "Armour: +# to Stun and Ailment Threshold",
+     "zh_hans": "护甲: +# 晕眩和异常状态阈值",
+     "zh_hant": "護甲: +#暈眩和異常狀態門檻"
+    }
+   ],
+   "previous": [
     {
      "en": "Wand or Staff: Gain additional Stun Threshold equal to #% of maximum Energy Shield",
      "zh_hans": "法杖或长杖: 获得相当于能量护盾上限 #% 的晕眩阈值",
@@ -8527,6 +9774,18 @@
      "zh_hans": "战斗武器: 造成的晕眩积蓄值提高 #%",
      "zh_hant": "軍用武器: 增加#%暈眩累積"
     },
+    {
+     "en": "Wand or Staff: Add #% of maximum Energy Shield to your Stun Threshold",
+     "zh_hans": "法杖或长杖: 最大能量护盾的 #% 加入你的晕眩阈值",
+     "zh_hant": "法杖或長杖: 增加等同於你#%最大能量護盾的暈眩門檻"
+    },
+    {
+     "en": "Armour: +# to Stun and Ailment Threshold",
+     "zh_hans": "护甲: +# 晕眩和异常状态阈值",
+     "zh_hant": "護甲: +#暈眩和異常狀態門檻"
+    }
+   ],
+   "previous": [
     {
      "en": "Wand or Staff: Gain additional Stun Threshold equal to #% of maximum Energy Shield",
      "zh_hans": "法杖或长杖: 获得相当于能量护盾上限 #% 的晕眩阈值",
@@ -8551,13 +9810,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外闪电伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     },
     {
      "en": "Armour: +#% to Lightning Resistance",
      "zh_hans": "护甲: 闪电抗性 +#%",
      "zh_hant": "護甲: +#%閃電抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -8573,13 +9839,20 @@
     },
     {
      "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
-     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hans": "法杖或长杖: 获得等同于#%伤害的额外闪电伤害",
      "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     },
     {
      "en": "Armour: +#% to Lightning Resistance",
      "zh_hans": "护甲: 闪电抗性 +#%",
      "zh_hant": "護甲: +#%閃電抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Wand or Staff: Gain #% of Damage as Extra Lightning Damage",
+     "zh_hans": "法杖或长杖: 获得相当于伤害 #% 的额外闪电伤害",
+     "zh_hant": "法杖或長杖: 獲得等同於傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -8942,6 +10215,13 @@
     },
     {
      "en": "Body Armours: Prevent +#% of Damage from Deflected Hits",
+     "zh_hans": "护甲: 阻挡+#%受到的偏转击中伤害",
+     "zh_hant": "胸甲: 抵禦偏斜擊中的+#%傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Body Armours: Prevent +#% of Damage from Deflected Hits",
      "zh_hans": "护甲: 阻止 +#% 的偏转击中伤害",
      "zh_hant": "胸甲: 抵禦偏斜擊中的+#%傷害"
     }
@@ -8964,6 +10244,13 @@
     },
     {
      "en": "Body Armours: Prevent +#% of Damage from Deflected Hits",
+     "zh_hans": "护甲: 阻挡+#%受到的偏转击中伤害",
+     "zh_hant": "胸甲: 抵禦偏斜擊中的+#%傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Body Armours: Prevent +#% of Damage from Deflected Hits",
      "zh_hans": "护甲: 阻止 +#% 的偏转击中伤害",
      "zh_hant": "胸甲: 抵禦偏斜擊中的+#%傷害"
     }
@@ -8976,6 +10263,13 @@
    "implicits": [
     {
      "en": "Boots: #% increased Curse Duration, #% increased Poison Duration",
+     "zh_hans": "鞋子: 诅咒持续时间延长 #%, 中毒持续时间延长 #%",
+     "zh_hant": "鞋子: 增加#%詛咒持續時間, 增加#%中毒持續時間"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Boots: #% increased Curse Duration, #% increased Poison Duration",
      "zh_hans": "鞋子: 诅咒持续时间提高 #%, 中毒持续时间提高 #%",
      "zh_hant": "鞋子: 增加#%詛咒持續時間, 增加#%中毒持續時間"
     }
@@ -8986,6 +10280,13 @@
    "zh_hans": "武罗摩提的弱化灵核",
    "zh_hant": "烏爾摩堤的消減靈魂核心",
    "implicits": [
+    {
+     "en": "Boots: #% increased Curse Duration, #% increased Poison Duration",
+     "zh_hans": "鞋子: 诅咒持续时间延长 #%, 中毒持续时间延长 #%",
+     "zh_hant": "鞋子: 增加#%詛咒持續時間, 增加#%中毒持續時間"
+    }
+   ],
+   "previous": [
     {
      "en": "Boots: #% increased Curse Duration, #% increased Poison Duration",
      "zh_hans": "鞋子: 诅咒持续时间提高 #%, 中毒持续时间提高 #%",
@@ -9236,6 +10537,13 @@
    "implicits": [
     {
      "en": "Caster Weapon: #% less Mana Regeneration Rate, Mana Recovery from Regeneration is also applied to Runic Ward",
+     "zh_hans": "施法武器: 魔力再生速度总降 #%, 魔力回复同样作用于符文结界",
+     "zh_hant": "法術武器: #%更少魔力回復率, 來自回復的魔力恢復也會套用於符文保護"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Caster Weapon: #% less Mana Regeneration Rate, Mana Recovery from Regeneration is also applied to Runic Ward",
      "zh_hans": "施法武器: 魔力回复速度总降 #%, 魔力回复同样作用于符文结界",
      "zh_hant": "法術武器: #%更少魔力回復率, 來自回復的魔力恢復也會套用於符文保護"
     }
@@ -9246,6 +10554,13 @@
    "zh_hans": "分点之结界符文",
    "zh_hant": "均衡保護符文",
    "implicits": [
+    {
+     "en": "Caster Weapon: #% less Mana Regeneration Rate, Mana Recovery from Regeneration is also applied to Runic Ward",
+     "zh_hans": "施法武器: 魔力再生速度总降 #%, 魔力回复同样作用于符文结界",
+     "zh_hant": "法術武器: #%更少魔力回復率, 來自回復的魔力恢復也會套用於符文保護"
+    }
+   ],
+   "previous": [
     {
      "en": "Caster Weapon: #% less Mana Regeneration Rate, Mana Recovery from Regeneration is also applied to Runic Ward",
      "zh_hans": "施法武器: 魔力回复速度总降 #%, 魔力回复同样作用于符文结界",
@@ -9451,6 +10766,13 @@
    "zh_hant": "穩定保護符文",
    "implicits": [
     {
+     "en": "Shields: +# to Stun Threshold per 10 maximum Runic Ward",
+     "zh_hans": "盾牌: 每 10 点符文结界上限，+# 晕眩阈值",
+     "zh_hant": "盾牌: 每10最大符文保護+#暈眩門檻"
+    }
+   ],
+   "previous": [
+    {
      "en": "Shields and Bucklers: +# to Stun Threshold per 10 maximum Runic Ward",
      "zh_hans": "盾牌和轻盾: 每 10 点符文结界上限，+# 晕眩阈值",
      "zh_hant": "盾牌和輕盾: 每10最大符文保護+#暈眩門檻"
@@ -9462,6 +10784,13 @@
    "zh_hans": "稳定之结界符文",
    "zh_hant": "穩定保護符文",
    "implicits": [
+    {
+     "en": "Shields: +# to Stun Threshold per 10 maximum Runic Ward",
+     "zh_hans": "盾牌: 每 10 点符文结界上限，+# 晕眩阈值",
+     "zh_hant": "盾牌: 每10最大符文保護+#暈眩門檻"
+    }
+   ],
+   "previous": [
     {
      "en": "Shields and Bucklers: +# to Stun Threshold per 10 maximum Runic Ward",
      "zh_hans": "盾牌和轻盾: 每 10 点符文结界上限，+# 晕眩阈值",
@@ -9751,7 +11080,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Darkness_Enthroned#3": {
    "en": "Darkness Enthroned",
@@ -9790,7 +11120,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Darkness_Enthroned#4": {
    "en": "Darkness Enthroned",
@@ -9829,7 +11160,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Darkness_Enthroned#5": {
    "en": "Darkness Enthroned",
@@ -9868,7 +11200,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Greymake": {
    "en": "Greymake",

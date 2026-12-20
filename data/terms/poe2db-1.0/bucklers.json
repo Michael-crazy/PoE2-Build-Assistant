@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Bucklers",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Bucklers",
     "file": "us/Bucklers.html",
-    "fetched": "2026-12-18T17:09:28+08:00"
+    "fetched": "2026-12-20T11:29:00+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Bucklers",
     "file": "cn/Bucklers.html",
-    "fetched": "2026-12-18T17:09:33+08:00"
+    "fetched": "2026-12-20T11:29:04+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Bucklers",
     "file": "tw/Bucklers.html",
-    "fetched": "2026-12-18T17:09:38+08:00"
+    "fetched": "2026-12-20T11:29:08+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -46,9 +46,20 @@
    "pob_joined": 172,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 348
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+   "pob_only": 352,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 30,
+     "differ": 5,
+     "absent": 2
+    },
+    "names": {
+     "agree": 9,
+     "differ": 0,
+     "absent": 49
+    }
+   }
+  }
  },
  "mods": {
   "Dexterity1": {
@@ -1834,7 +1845,7 @@
    "ranges": [
     [
      60.0,
-     69.0
+     79.0
     ]
    ],
    "zh_hans": [
@@ -1866,8 +1877,8 @@
    ],
    "ranges": [
     [
-     70.0,
-     84.0
+     80.0,
+     99.0
     ]
    ],
    "zh_hans": [
@@ -1899,8 +1910,8 @@
    ],
    "ranges": [
     [
-     85.0,
-     99.0
+     100.0,
+     119.0
     ]
    ],
    "zh_hans": [
@@ -1935,8 +1946,8 @@
       ],
       "ranges": [
        [
-        85.0,
-        99.0
+        100.0,
+        119.0
        ]
       ]
      }
@@ -1956,8 +1967,8 @@
    ],
    "ranges": [
     [
-     100.0,
-     119.0
+     120.0,
+     139.0
     ]
    ],
    "zh_hans": [
@@ -1992,8 +2003,8 @@
       ],
       "ranges": [
        [
-        100.0,
-        119.0
+        120.0,
+        139.0
        ]
       ]
      }
@@ -2013,8 +2024,8 @@
    ],
    "ranges": [
     [
-     120.0,
-     149.0
+     140.0,
+     159.0
     ]
    ],
    "zh_hans": [
@@ -2046,8 +2057,8 @@
    ],
    "ranges": [
     [
-     150.0,
-     174.0
+     160.0,
+     179.0
     ]
    ],
    "zh_hans": [
@@ -2079,8 +2090,8 @@
    ],
    "ranges": [
     [
-     175.0,
-     189.0
+     180.0,
+     199.0
     ]
    ],
    "zh_hans": [
@@ -2644,7 +2655,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -4566,8 +4577,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -4800,8 +4811,8 @@
    ],
    "ranges": [
     [
-     25.0,
-     35.0
+     35.0,
+     25.0
     ]
    ],
    "zh_hans": [
@@ -5052,7 +5063,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Parried Debuff Duration"
+     ],
+     "zh_hans": [
+      "被招架减益状态的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%受招架減益效果持續時間"
+     ],
+     "ranges": [
+      [
+       25.0,
+       35.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModShieldUlamanSuffixParryDebuffMagnitude": {
    "id": "AbyssModShieldUlamanSuffixParryDebuffMagnitude",
@@ -5132,8 +5162,8 @@
    ],
    "ranges": [
     [
-     17.0,
-     25.0
+     25.0,
+     17.0
     ]
    ],
    "zh_hans": [
@@ -5339,8 +5369,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -5900,7 +5930,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -5936,7 +5966,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -5972,7 +6002,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -6008,7 +6038,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -6044,7 +6074,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -7208,8 +7238,8 @@
      ],
      "ranges": [
       [
-       45.0,
-       45.0
+       60.0,
+       60.0
       ]
      ],
      "section": "socketable"
@@ -7260,8 +7290,8 @@
      ],
      "ranges": [
       [
-       60.0,
-       60.0
+       75.0,
+       75.0
       ]
      ],
      "section": "socketable"
@@ -7312,8 +7342,8 @@
      ],
      "ranges": [
       [
-       75.0,
-       75.0
+       90.0,
+       90.0
       ]
      ],
      "section": "socketable"
@@ -7978,13 +8008,13 @@
    "lines": [
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
@@ -8019,6 +8049,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Stun Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩阈值"
+     ],
+     "zh_hant": [
+      "暈眩門檻+#"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneStun": {
@@ -8028,6 +8078,51 @@
     "zh_hant": "岩石符文"
    },
    "lines": [
+    {
+     "en": [
+      "+# to Stun and Ailment Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩和异常状态阈值"
+     ],
+     "zh_hant": [
+      "+#暈眩和異常狀態門檻"
+     ],
+     "ranges": [
+      [
+       80.0,
+       80.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Stun Threshold"
@@ -8045,6 +8140,33 @@
       ]
      ],
      "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStunGreater": {
+   "name": {
+    "en": "Greater Stone Rune",
+    "zh_hans": "高级磐石符文",
+    "zh_hant": "高階岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Stun and Ailment Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩和异常状态阈值"
+     ],
+     "zh_hant": [
+      "+#暈眩和異常狀態門檻"
+     ],
+     "ranges": [
+      [
+       110.0,
+       110.0
+      ]
+     ],
+     "section": "socketable"
     },
     {
      "en": [
@@ -8071,15 +8193,8 @@
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStunGreater": {
-   "name": {
-    "en": "Greater Stone Rune",
-    "zh_hans": "高级磐石符文",
-    "zh_hant": "高階岩石符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
       "+# to Stun Threshold"
@@ -8097,31 +8212,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -8134,18 +8224,18 @@
    "lines": [
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
-       125.0,
-       125.0
+       140.0,
+       140.0
       ]
      ],
      "section": "socketable"
@@ -8174,6 +8264,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Stun Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩阈值"
+     ],
+     "zh_hant": [
+      "暈眩門檻+#"
+     ],
+     "ranges": [
+      [
+       125.0,
+       125.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -8717,6 +8827,26 @@
      ],
      "zh_hans": [
       "你被感电的持续时间降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的感電持續時間"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% reduced Shock duration on you"
+     ],
+     "zh_hans": [
+      "你被感电的持续时间缩短 #%"
      ],
      "zh_hant": [
       "減少#%你身上的感電持續時間"
@@ -9547,16 +9677,46 @@
    "lines": [
     {
      "en": [
-      "companions gain onslaught when you parry [1]"
+      "#% increased Block chance while your Companion is in your Presence"
      ],
      "zh_hans": [
-      "companions gain onslaught when you parry [1]"
+      "你的伙伴处于你的在场范围内时，格挡几率提高 #%"
      ],
      "zh_hant": [
-      "companions gain onslaught when you parry [1]"
+      "當你的盟友位於你的存在範圍時增加#%格擋機率"
      ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [],
+     "zh_hans": [],
+     "zh_hant": [],
      "ranges": [],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "+#% to maximum Block chance"
+     ],
+     "zh_hans": [
+      "+#% 格挡几率上限"
+     ],
+     "zh_hant": [
+      "+#%至最大格擋機率"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ],
+     "section": "bonded"
     },
     {
      "en": [
@@ -9575,6 +9735,21 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "companions gain onslaught when you parry [1]"
+     ],
+     "zh_hans": [
+      "companions gain onslaught when you parry [1]"
+     ],
+     "zh_hant": [
+      "companions gain onslaught when you parry [1]"
+     ],
+     "ranges": [],
+     "section": "socketable"
     }
    ]
   },
@@ -10284,6 +10459,26 @@
    "lines": [
     {
      "en": [
+      "+# Suffix Modifier allowed"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#"
+     ],
+     "zh_hant": [
+      "允許+#條後綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
       "+# Suffix Modifier allowed",
       "local maximum mods allowed + [1]"
      ],
@@ -10339,6 +10534,21 @@
     "zh_hant": "阿德爾的傳承"
    },
    "lines": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
@@ -11493,11 +11703,18 @@
      "en": "#% increased Parried Debuff Duration",
      "zh_hans": "被招架减益状态的持续时间提高 #%",
      "zh_hant": "增加#%受招架減益效果持續時間"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "parry skill art variation from item [1]",
      "zh_hans": "parry skill art variation from item [1]",
      "zh_hant": "parry skill art variation from item [1]"
+    },
+    {
+     "en": "#% increased Parried Debuff Duration",
+     "zh_hans": "被招架减益状态的持续时间延长 #%",
+     "zh_hant": "增加#%受招架減益效果持續時間"
     }
    ]
   },
@@ -11630,11 +11847,18 @@
      "en": "#% increased Parried Debuff Duration",
      "zh_hans": "被招架减益状态的持续时间提高 #%",
      "zh_hant": "增加#%受招架減益效果持續時間"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "parry skill art variation from item [2]",
      "zh_hans": "parry skill art variation from item [2]",
      "zh_hant": "parry skill art variation from item [2]"
+    },
+    {
+     "en": "#% increased Parried Debuff Duration",
+     "zh_hans": "被招架减益状态的持续时间延长 #%",
+     "zh_hant": "增加#%受招架減益效果持續時間"
     }
    ]
   },
@@ -11795,12 +12019,12 @@
     {
      "en": "+# to Level of all Cold Skills",
      "zh_hans": "所有冰霜技能等级 +#",
-     "zh_hant": "全部冰冷技能等級+#"
+     "zh_hant": "+#全部冰冷技能等級"
     },
     {
      "en": "+# to Level of all Lightning Skills",
      "zh_hans": "所有闪电技能等级 +#",
-     "zh_hant": "全部閃電技能等級+#"
+     "zh_hant": "+#全部閃電技能等級"
     },
     {
      "en": "+#% to Maximum Fire Resistance",
@@ -11816,6 +12040,18 @@
      "en": "+#% to Maximum Lightning Resistance",
      "zh_hans": "+#%闪电抗性上限",
      "zh_hant": "+#%最大閃電抗性"
+    }
+   ],
+   "previous": [
+    {
+     "en": "+# to Level of all Cold Skills",
+     "zh_hans": "所有冰霜技能等级 +#",
+     "zh_hant": "全部冰冷技能等級+#"
+    },
+    {
+     "en": "+# to Level of all Lightning Skills",
+     "zh_hans": "所有闪电技能等级 +#",
+     "zh_hant": "全部閃電技能等級+#"
     }
    ]
   }

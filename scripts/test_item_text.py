@@ -177,7 +177,7 @@ class InternationalTraditionalTests(unittest.TestCase):
         self.assertIn("Physical Damage: 336-777 (augmented)", lines)
         self.assertIn("Cannot load or fire Ammunition — Unscalable Value", lines)
         self.assertIn("Hits with this Weapon have no Critical Damage Bonus — Unscalable Value", lines)
-        self.assertIn("Gain 1 Explosive Rhythm every 3(2-3) times you use a Grenade Skill", lines)
+        self.assertIn("Gain 1 Explosive Rhythm every 3(2-3) time you use a Grenade Skill", lines)
         self.assertNotIn("敬請期待", result["text"])
         self.assertEqual(result["lines"][-1]["kind"], "flavour")
         self.assertEqual(lines[-1], "Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour"
@@ -381,6 +381,33 @@ class CoinTests(unittest.TestCase):
     def test_coin_only_modifier(self):
         result = parse_item("稀有度: 魔法\n普洛斯彼罗的硬币\n--------\n火焰技能的上限 +1")
         self.assertIn("+1 to Limit for Fire Skills", result["text"])
+
+
+class RadiusJewelTests(unittest.TestCase):
+    def jewel(self, *lines, spec=None, base="失落的蓝玉"):
+        head = ["物品类别: 珠宝", "稀有度: 稀有", "苦痛 之眼", base, "--------"]
+        return parse_item("\n".join([*head, *([spec, "--------"] if spec else []), "物品等级: 80", "--------", *lines]))
+
+    def test_granted_modifier(self):
+        result = self.jewel("范围内的小型天赋同时提供 能量护盾上限提高 3%", "范围内的核心天赋同时提供 冰霜抗性 +6%")
+        self.assertEqual(result["unrecognized"], [])
+        self.assertIn("Small Passive Skills in Radius also grant 3% increased maximum Energy Shield\n"
+                      "Notable Passive Skills in Radius also grant +6% to Cold Resistance\n", result["text"])
+
+    def test_large_radius(self):
+        result = self.jewel("将范围升级为大型", "范围内的小型天赋效果降低 25%")
+        self.assertEqual(result["unrecognized"], [])
+        self.assertIn("Upgrades Radius to Large\n25% reduced Effect of Small Passive Skills in Radius\n", result["text"])
+
+    def test_radius_property(self):
+        for spec, english in ((None, "Small"), ("范围: 小", "Small"), ("半径: 大", "Large"), ("範圍: 中", "Medium"),
+                              ("范围: 未知写法", "Small")):
+            with self.subTest(spec):
+                text = self.jewel("范围内的小型天赋同时提供 能量护盾上限提高 3%", spec=spec)["text"]
+                self.assertEqual([x for x in text.splitlines() if x.startswith("Radius: ")], ["Radius: " + english])
+
+    def test_plain_jewel_has_no_radius(self):
+        self.assertNotIn("Radius", self.jewel("能量护盾上限提高 12%", base="蓝玉")["text"])
 
 
 class CommandTests(unittest.TestCase):

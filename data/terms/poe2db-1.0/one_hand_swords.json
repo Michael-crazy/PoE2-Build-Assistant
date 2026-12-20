@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "One_Hand_Swords",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/One_Hand_Swords",
     "file": "us/One_Hand_Swords.html",
-    "fetched": "2026-12-18T17:13:11+08:00"
+    "fetched": "2026-12-20T11:30:17+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/One_Hand_Swords",
     "file": "cn/One_Hand_Swords.html",
-    "fetched": "2026-12-18T17:13:15+08:00"
+    "fetched": "2026-12-20T11:30:22+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/One_Hand_Swords",
     "file": "tw/One_Hand_Swords.html",
-    "fetched": "2026-12-18T17:13:20+08:00"
+    "fetched": "2026-12-20T11:30:26+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -44,15 +44,26 @@
    "uniques": 5,
    "page_entries": 426,
    "pob_joined": 229,
-   "pob_text_differs": 2,
+   "pob_text_differs": 1,
    "missing_in_pob": 0,
-   "pob_only": 350,
+   "pob_only": 354,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 37,
+     "differ": 15,
+     "absent": 13
+    },
+    "names": {
+     "agree": 14,
+     "differ": 3,
+     "absent": 14
+    }
+   },
    "kept_from_previous": {
     "mods": 17,
     "base_types": 1
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "AbyssMod1HSwordAmanamuPrefixAttackDamageWhileSurrounded": {
@@ -459,7 +470,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Fire Resistance"
+    "Hits with this Weapon Penetrate #% Fire Resistance"
    ],
    "ranges": [
     [
@@ -468,10 +479,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的火焰抗性"
+    "使用该武器击中时穿透 #% 的火焰抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的火焰抗性"
+    "以此武器造成的擊中會穿透#%火焰抗性"
    ],
    "affix": {
     "en": "Amanamu's",
@@ -482,7 +493,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Fire Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的火焰抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的火焰抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
    "id": "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
@@ -525,7 +555,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Cold Resistance"
+    "Hits with this Weapon Penetrate #% Cold Resistance"
    ],
    "ranges": [
     [
@@ -534,10 +564,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的冰霜抗性"
+    "使用该武器击中时穿透 #% 的冰霜抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的冰冷抗性"
+    "以此武器造成的擊中會穿透#%冰冷抗性"
    ],
    "affix": {
     "en": "Kurgal's",
@@ -548,7 +578,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Cold Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的冰霜抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的冰冷抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
    "id": "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
@@ -591,7 +640,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Lightning Resistance"
+    "Hits with this Weapon Penetrate #% Lightning Resistance"
    ],
    "ranges": [
     [
@@ -600,10 +649,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的闪电抗性"
+    "使用该武器击中时穿透 #% 的闪电抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的閃電抗性"
+    "以此武器造成的擊中會穿透#%閃電抗性"
    ],
    "affix": {
     "en": "Ulaman's",
@@ -614,7 +663,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Lightning Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的闪电抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的閃電抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
    "id": "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
@@ -1339,8 +1407,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -1719,8 +1787,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -2572,7 +2640,7 @@
     "所有攻击技能等级 +#"
    ],
    "zh_hant": [
-    "全部攻擊技能等級+#"
+    "+#全部攻擊技能等級"
    ],
    "sections": [
     "perfect_essence"
@@ -2584,7 +2652,26 @@
      "zh_hant": "完美戰鬥精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部攻擊技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraCold1": {
    "id": "EssenceDamageasExtraCold1",
@@ -2618,7 +2705,26 @@
      "zh_hant": "完美寒冰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraFire1": {
    "id": "EssenceDamageasExtraFire1",
@@ -2652,7 +2758,26 @@
      "zh_hant": "完美烈焰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraLightning1": {
    "id": "EssenceDamageasExtraLightning1",
@@ -2686,7 +2811,26 @@
      "zh_hant": "完美電能精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraPhysical1": {
    "id": "EssenceDamageasExtraPhysical1",
@@ -2720,7 +2864,26 @@
      "zh_hant": "完美磨礪精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceOnslaughtonKill1": {
    "id": "EssenceOnslaughtonKill1",
@@ -4433,7 +4596,7 @@
    "essences": [
     {
      "en": "Greater Essence of Flames",
-     "zh_hans": "强效火焰精华",
+     "zh_hans": "强效烈焰精华",
      "zh_hant": "高階烈焰精髓",
      "line": {
       "en": [
@@ -9898,8 +10061,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -9943,8 +10106,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -9988,8 +10151,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -10033,8 +10196,8 @@
      ],
      "ranges": [
       [
-       6.0,
-       6.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -10078,8 +10241,8 @@
      ],
      "ranges": [
       [
-       2.0,
-       2.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -10123,8 +10286,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -10168,8 +10331,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -10213,8 +10376,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -11400,7 +11563,7 @@
    "lines": [
     {
      "en": [
-      "Minions gain #% of their Physical Damage as Extra Lightning Damage"
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
      ],
      "zh_hans": [
       "召唤生物获得相当于物理伤害 #% 的额外闪电伤害"
@@ -11433,6 +11596,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "召唤生物获得等同于其 #% 物理伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "召喚物獲得等同於其物理傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -12427,6 +12610,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of all Elements"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外所有元素伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%傷害的全元素額外傷害"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial7": {
@@ -12472,6 +12675,44 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial13": {
@@ -12499,6 +12740,26 @@
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部攻擊技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Attack Skills"
@@ -12673,6 +12934,51 @@
     "zh_hant": "特盧達納魔偶"
    },
    "lines": [
+    {
+     "en": [
+      "Poisons you inflict deal Damage #% slower",
+      "Targets can be affected by +# of your Poisons at the same time"
+     ],
+     "zh_hans": [
+      "你施加的中毒造成的伤害速度减慢 #%",
+      "目标可以同时受到你造成的 +# 个中毒效果影响"
+     ],
+     "zh_hant": [
+      "你造成的中毒傷害減慢#%",
+      "目標可同時受到你的+#個中毒影響"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Physical Damage as extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%物理伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%物理傷害的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "#% reduced Poison Duration",
@@ -13041,6 +13347,26 @@
    "lines": [
     {
      "en": [
+      "+# Suffix Modifier allowed"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#"
+     ],
+     "zh_hant": [
+      "允許+#條後綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
       "+# Suffix Modifier allowed",
       "local maximum mods allowed + [1]"
      ],
@@ -13096,6 +13422,21 @@
     "zh_hant": "阿德爾的傳承"
    },
    "lines": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
@@ -13252,37 +13593,93 @@
    "en": "Broadsword",
    "zh_hans": "阔剑",
    "zh_hant": "闊劍",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ]
   },
   "Charred_Shortsword": {
    "en": "Charred Shortsword",
    "zh_hans": "焦痕短剑",
    "zh_hant": "焦黑短劍",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    {
+     "en": "Ignites you inflict deal Damage #% faster",
+     "zh_hans": "你造成的点燃的伤害生效速度加快 #%",
+     "zh_hant": "加快#%你造成的點燃造成傷害的速度"
+    }
+   ]
   },
   "Commander_Sword": {
    "en": "Commander Sword",
    "zh_hans": "统帅利剑",
    "zh_hant": "指揮官劍",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    {
+     "en": "Rallies for #% of Weapon Damage",
+     "zh_hans": "获得相当于武器伤害 #% 的奋威",
+     "zh_hant": "號召#%武器傷害"
+    }
+   ]
   },
   "Cutlass": {
    "en": "Cutlass",
    "zh_hans": "军用长刀",
    "zh_hant": "軍用長刃",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    {
+     "en": "Ready Stance has #% less Movement Speed Penalty",
+     "zh_hans": "预备姿态的移动速度惩罚总降 #%",
+     "zh_hant": "準備姿態擁有#%更少移動速度懲罰"
+    }
+   ]
   },
   "Dark_Blade": {
    "en": "Dark Blade",
    "zh_hans": "黑暗之刃",
    "zh_hant": "黑暗劍",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    {
+     "en": "Grants # Rage on Hit",
+     "zh_hans": "击中时赋予 # 点怒火",
+     "zh_hant": "擊中時獲得#層盛怒"
+    },
+    {
+     "en": "Gains # to # Added Chaos damage per Rage",
+     "zh_hans": "每有一点怒火，获得 # 到 # 附加混沌伤害",
+     "zh_hant": "每1盛怒獲得#至#附加混沌傷害"
+    }
+   ]
   },
   "Energy_Blade": {
    "en": "Energy Blade",
    "zh_hans": "能量之刃",
    "zh_hant": "能量之刃",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "Adds to Lightning Damage",
      "zh_hans": "附加 - 闪电伤害",
@@ -13294,7 +13691,13 @@
    "en": "Falchion",
    "zh_hans": "弯刃大刀",
    "zh_hant": "厚背刀",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ]
   },
   "Golden_Blade": {
    "en": "Golden Blade",
@@ -13321,11 +13724,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     },
     {
      "en": "Your Strikes are Vampirically Boosted once every # seconds",
-     "zh_hans": "你造成的打击每 # 秒受到一次吸血加持"
+     "zh_hans": "你造成的打击每 # 秒受到一次吸血加持",
+     "zh_hant": "你的打擊每#秒會被吸血強化一次"
     }
    ]
   },
@@ -13336,11 +13741,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     },
     {
      "en": "Rallies for #% of Weapon Damage",
-     "zh_hans": "获得相当于武器伤害 #% 的奋威"
+     "zh_hans": "获得相当于武器伤害 #% 的奋威",
+     "zh_hant": "號召#%武器傷害"
     }
    ]
   },
@@ -13351,11 +13758,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     },
     {
      "en": "+# to maximum Sockets",
-     "zh_hans": "+# 插槽上限"
+     "zh_hans": "+# 插槽上限",
+     "zh_hant": "+#最大插槽"
     }
    ]
   },
@@ -13366,7 +13775,8 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     }
    ]
   },
@@ -13377,7 +13787,8 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     }
    ]
   },
@@ -13385,7 +13796,18 @@
    "en": "Messer",
    "zh_hans": "梅塞尔剑",
    "zh_hant": "梅瑟劍",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    {
+     "en": "Ready Stance has #% less Movement Speed Penalty",
+     "zh_hans": "预备姿态的移动速度惩罚总降 #%",
+     "zh_hant": "準備姿態擁有#%更少移動速度懲罰"
+    }
+   ]
   },
   "Molten_Shortsword": {
    "en": "Molten Shortsword",
@@ -13394,14 +13816,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     },
     {
      "en": "Ignites you inflict deal Damage #% faster",
-     "zh_hans": "你造成的点燃的伤害生效速度加快 #%"
-    },
-    {
-     "en": "local weapon implicit hidden % base damage is fire [30]"
+     "zh_hans": "你造成的点燃的伤害生效速度加快 #%",
+     "zh_hant": "加快#%你造成的點燃造成傷害的速度"
     }
    ]
   },
@@ -13412,11 +13833,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     },
     {
      "en": "Parried Debuff lasts for an additional +# second",
-     "zh_hans": "被招架减益额外持续 +# 秒"
+     "zh_hans": "被招架减益额外持续 +# 秒",
+     "zh_hant": "受招架減益會額外+#秒持續時間"
     }
    ]
   },
@@ -13424,7 +13847,18 @@
    "en": "Runic Shortsword",
    "zh_hans": "符文短剑",
    "zh_hant": "符文短劍",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    {
+     "en": "+# to maximum Sockets",
+     "zh_hans": "+# 插槽上限",
+     "zh_hant": "+#最大插槽"
+    }
+   ]
   },
   "Sabre": {
    "en": "Sabre",
@@ -13433,7 +13867,8 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     }
    ]
   },
@@ -13444,11 +13879,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     },
     {
      "en": "Parried Debuff lasts for an additional +# second",
-     "zh_hans": "被招架减益额外持续 +# 秒"
+     "zh_hans": "被招架减益额外持续 +# 秒",
+     "zh_hant": "受招架減益會額外+#秒持續時間"
     }
    ]
   },
@@ -13456,19 +13893,42 @@
    "en": "Scimitar",
    "zh_hans": "弯刀",
    "zh_hant": "短彎刀",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ]
   },
   "Shortsword": {
    "en": "Shortsword",
    "zh_hans": "短剑",
    "zh_hant": "短劍",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ]
   },
   "Sickle_Sword": {
    "en": "Sickle Sword",
    "zh_hans": "镰刃剑",
    "zh_hant": "鐮劍",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    {
+     "en": "#% increased Melee Strike Range with this weapon",
+     "zh_hans": "此武器的近战打击范围提高 #%",
+     "zh_hant": "此武器增加#%近戰打擊範圍"
+    }
+   ]
   },
   "Slaughter_Blade": {
    "en": "Slaughter Blade",
@@ -13477,7 +13937,8 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     }
    ]
   },
@@ -13497,13 +13958,25 @@
    "en": "Treasured Blade",
    "zh_hans": "珍奇之刃",
    "zh_hant": "貴重刀刃",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    {
+     "en": "#% increased Rarity of Items found",
+     "zh_hans": "物品稀有度提高 #%",
+     "zh_hant": "增加#%找到的物品稀有度"
+    }
+   ]
   },
   "Vampiric_Blade": {
    "en": "Vampiric Blade",
    "zh_hans": "喋血之刃",
    "zh_hant": "嗜血之刃",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "Vampiric_Sword": {
    "en": "Vampiric Sword",
@@ -13512,11 +13985,13 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     },
     {
      "en": "Your Strikes are Vampirically Boosted once every # seconds",
-     "zh_hans": "你造成的打击每 # 秒受到一次吸血加持"
+     "zh_hans": "你造成的打击每 # 秒受到一次吸血加持",
+     "zh_hant": "你的打擊每#秒會被吸血強化一次"
     }
    ]
   }
@@ -13534,36 +14009,40 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     },
     {
      "en": "Grants Skill: Level 13 Tear Through Reality",
-     "zh_hans": "获得技能: 等级 13 撕裂现实"
+     "zh_hans": "获得技能: 等级 13 撕裂现实",
+     "zh_hant": "賦予技能: 等級 13 撕裂現實"
     },
     {
      "en": "Rallies for #% of Weapon Damage",
-     "zh_hans": "获得相当于武器伤害 #% 的奋威"
+     "zh_hans": "获得相当于武器伤害 #% 的奋威",
+     "zh_hant": "號召#%武器傷害"
     }
    ],
    "explicits": [
     {
      "en": "+#% to Critical Hit Chance",
-     "zh_hans": "暴击几率 +#%"
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
     },
     {
      "en": "Adds # to # Chaos damage",
-     "zh_hans": "该装备附加 # - # 基础混沌伤害"
+     "zh_hans": "该装备附加 # - # 基础混沌伤害",
+     "zh_hant": "附加#至#混沌傷害"
     },
     {
      "en": "#% increased Magnitude of Ignite inflicted with this weapon",
-     "zh_hans": "使用该武器造成的点燃强度提高 #%"
+     "zh_hans": "使用该武器造成的点燃强度提高 #%",
+     "zh_hant": "增加#%以此武器施加的點燃幅度"
     },
     {
      "en": "Chaos Incarnate",
-     "zh_hans": "混沌化身"
-    },
-    {
-     "en": "play makoto chaos slash effects on strikes [1]"
+     "zh_hans": "混沌化身",
+     "zh_hant": "混沌化身"
     }
    ]
   },
@@ -13608,7 +14087,9 @@
      "en": "#% increased Damage while on Low Mana",
      "zh_hans": "伤害在低魔时提高 #%",
      "zh_hant": "貧魔時增加#%傷害"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "bluetongue sword glows blue [1]",
      "zh_hans": "bluetongue sword glows blue [1]",
@@ -13628,41 +14109,50 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     },
     {
      "en": "Grants Skill: Level 8 Siege of Sands",
-     "zh_hans": "获得技能: 等级 8 沙之围城"
+     "zh_hans": "获得技能: 等级 8 沙之围城",
+     "zh_hant": "賦予技能: 等級 8 群沙狂襲"
     },
     {
      "en": "#% increased Melee Strike Range with this weapon",
-     "zh_hans": "此武器的近战打击范围提高 #%"
+     "zh_hans": "此武器的近战打击范围提高 #%",
+     "zh_hant": "此武器增加#%近戰打擊範圍"
     }
    ],
    "explicits": [
     {
      "en": "Adds # to # Physical Damage",
-     "zh_hans": "附加 # - # 物理伤害"
+     "zh_hans": "附加 # - # 物理伤害",
+     "zh_hant": "附加#至#物理傷害"
     },
     {
      "en": "+# to Accuracy Rating",
-     "zh_hans": "+# 命中值"
+     "zh_hans": "+# 命中值",
+     "zh_hant": "+#命中值"
     },
     {
      "en": "#% increased Attack Speed",
-     "zh_hans": "攻击速度提高 #%"
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
     },
     {
      "en": "#% increased Area of Effect",
-     "zh_hans": "效果区域提高 #%"
+     "zh_hans": "效果区域提高 #%",
+     "zh_hant": "增加#%範圍效果"
     },
     {
      "en": "Gain Sand-Ingrained after using a Skill from Ready Stance",
-     "zh_hans": "在准备姿态下使用技能后，获得沙袭"
+     "zh_hans": "在准备姿态下使用技能后，获得沙袭",
+     "zh_hant": "從準備姿態下使用技能後獲得沙埋"
     },
     {
      "en": "Breaks # Armour on Hit",
-     "zh_hans": "击中时粉碎敌人 # 点护甲"
+     "zh_hans": "击中时粉碎敌人 # 点护甲",
+     "zh_hant": "擊中時破壞#護甲"
     }
    ]
   },
@@ -13678,37 +14168,45 @@
    "implicits": [
     {
      "en": "Grants Skill: Parry",
-     "zh_hans": "获得技能: 招架"
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     },
     {
      "en": "Parried Debuff lasts for an additional +# second",
-     "zh_hans": "被招架减益额外持续 +# 秒"
+     "zh_hans": "被招架减益额外持续 +# 秒",
+     "zh_hant": "受招架減益會額外+#秒持續時間"
     }
    ],
    "explicits": [
     {
      "en": "Adds # to # Physical Damage",
-     "zh_hans": "附加 # - # 物理伤害"
+     "zh_hans": "附加 # - # 物理伤害",
+     "zh_hant": "附加#至#物理傷害"
     },
     {
      "en": "#% increased Attack Speed",
-     "zh_hans": "攻击速度提高 #%"
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
     },
     {
      "en": "+# to Dexterity",
-     "zh_hans": "+# 敏捷"
+     "zh_hans": "+# 敏捷",
+     "zh_hant": "+#點敏捷"
     },
     {
      "en": "Engage applies Parried on Hit while in Off-hand",
-     "zh_hans": "副手装备时，迅猛突刺击中时会施加被招架"
+     "zh_hans": "副手装备时，迅猛突刺击中时会施加被招架",
+     "zh_hant": "在副手時，無畏突刺在擊中時會施加受招架"
     },
     {
      "en": "Hits do not remove the Parried Debuff while in your Main Hand",
-     "zh_hans": "主手装备时，击中时不会移除被招架减益"
+     "zh_hans": "主手装备时，击中时不会移除被招架减益",
+     "zh_hant": "在主手時，擊中不會移除受招架減益效果"
     },
     {
      "en": "All Hits count as Consuming the Parried Debuff while in your Main Hand",
-     "zh_hans": "主手装备时，所有击中均视作消耗了被招架减益"
+     "zh_hans": "主手装备时，所有击中均视作消耗了被招架减益",
+     "zh_hant": "在主手時，所有擊中皆視為消耗受招架減益效果"
     }
    ]
   },
@@ -13753,7 +14251,9 @@
      "en": "#% increased Damage while on Low Life",
      "zh_hans": "伤害在低血时提高 #%",
      "zh_hant": "貧血狀態時增加#%傷害"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "redbeak sword glows red [1]",
      "zh_hans": "redbeak sword glows red [1]",

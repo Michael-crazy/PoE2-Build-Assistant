@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Foci",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Foci",
     "file": "us/Foci.html",
-    "fetched": "2026-12-18T17:10:54+08:00"
+    "fetched": "2026-12-20T11:29:13+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Foci",
     "file": "cn/Foci.html",
-    "fetched": "2026-12-18T17:10:58+08:00"
+    "fetched": "2026-12-20T11:29:17+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Foci",
     "file": "tw/Foci.html",
-    "fetched": "2026-12-18T17:11:03+08:00"
+    "fetched": "2026-12-20T11:29:21+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -46,13 +46,24 @@
    "pob_joined": 162,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 349,
+   "pob_only": 353,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 27,
+     "differ": 8,
+     "absent": 4
+    },
+    "names": {
+     "agree": 8,
+     "differ": 0,
+     "absent": 52
+    }
+   },
    "kept_from_previous": {
     "mods": 39,
     "base_types": 2
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "AbyssModArmourJewelleryAmanamuSuffixFireChaosResistance": {
@@ -367,8 +378,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -528,7 +539,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Spell Skills have +# to maximum number of Summoned Totems"
+    "+# to maximum number of Summoned Totems which cast Spells"
    ],
    "ranges": [
     [
@@ -537,10 +548,10 @@
     ]
    ],
    "zh_hans": [
-    "法术技能获得 +# 召唤图腾数量上限"
+    "+# 施放法术的召唤图腾数量上限"
    ],
    "zh_hant": [
-    "法術技能+#召喚圖騰的最大數量"
+    "+#個已召喚施放法術的圖騰上限"
    ],
    "affix": {
     "en": "Ulaman's",
@@ -551,7 +562,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Spell Skills have +# to maximum number of Summoned Totems"
+     ],
+     "zh_hans": [
+      "法术技能获得 +# 召唤图腾数量上限"
+     ],
+     "zh_hant": [
+      "法術技能+#召喚圖騰的最大數量"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModFocusUlamanPrefixMoreSpellDamageWhileWieldingMeleeWeapon": {
    "id": "AbyssModFocusUlamanPrefixMoreSpellDamageWhileWieldingMeleeWeapon",
@@ -726,26 +756,26 @@
    "generation_type": "2",
    "level": 65,
    "en": [
-    "#% increased Cast Speed",
-    "Gain #% of Elemental Damage as Extra Cold Damage"
+    "Gain #% of Elemental Damage as Extra Cold Damage",
+    "#% increased Cast Speed"
    ],
    "ranges": [
     [
-     26.0,
-     31.0
-    ],
-    [
      7.0,
      11.0
+    ],
+    [
+     26.0,
+     31.0
     ]
    ],
    "zh_hans": [
-    "施法速度提高 #%",
-    "获得相当于元素伤害 #% 的额外冰霜伤害"
+    "获得相当于元素伤害 #% 的额外冰霜伤害",
+    "施法速度提高 #%"
    ],
    "zh_hant": [
-    "增加#%施法速度",
-    "獲得等同於#%元素傷害的額外冰冷傷害"
+    "獲得等同於#%元素傷害的額外冰冷傷害",
+    "增加#%施法速度"
    ],
    "sections": [
     "perfect_essence"
@@ -757,7 +787,33 @@
      "zh_hant": "超凡合金"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Cast Speed",
+      "Gain #% of Elemental Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "施法速度提高 #%",
+      "获得相当于元素伤害 #% 的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "增加#%施法速度",
+      "獲得等同於#%元素傷害的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       26.0,
+       31.0
+      ],
+      [
+       7.0,
+       11.0
+      ]
+     ]
+    }
+   ]
   },
   "AlloyExposureEffect1": {
    "id": "AlloyExposureEffect1",
@@ -1931,8 +1987,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -2043,8 +2099,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -3010,7 +3066,7 @@
    "ranges": [
     [
      13.0,
-     16.0
+     15.0
     ]
    ],
    "zh_hans": [
@@ -3046,7 +3102,7 @@
       "ranges": [
        [
         13.0,
-        16.0
+        15.0
        ]
       ]
      }
@@ -3066,8 +3122,8 @@
    ],
    "ranges": [
     [
-     17.0,
-     20.0
+     16.0,
+     18.0
     ]
    ],
    "zh_hans": [
@@ -3102,8 +3158,8 @@
       ],
       "ranges": [
        [
-        17.0,
-        20.0
+        16.0,
+        18.0
        ]
       ]
      }
@@ -3123,8 +3179,8 @@
    ],
    "ranges": [
     [
-     21.0,
-     24.0
+     19.0,
+     21.0
     ]
    ],
    "zh_hans": [
@@ -3156,8 +3212,8 @@
    ],
    "ranges": [
     [
-     25.0,
-     28.0
+     22.0,
+     24.0
     ]
    ],
    "zh_hans": [
@@ -3192,8 +3248,8 @@
       ],
       "ranges": [
        [
-        25.0,
-        28.0
+        22.0,
+        24.0
        ]
       ]
      }
@@ -3213,8 +3269,8 @@
    ],
    "ranges": [
     [
-     29.0,
-     32.0
+     25.0,
+     27.0
     ]
    ],
    "zh_hans": [
@@ -4586,7 +4642,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -4694,7 +4750,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -5501,7 +5557,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -5675,7 +5731,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -5783,7 +5839,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -5891,7 +5947,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -8397,8 +8453,8 @@
      ],
      "ranges": [
       [
-       45.0,
-       45.0
+       60.0,
+       60.0
       ]
      ],
      "section": "socketable"
@@ -8449,8 +8505,8 @@
      ],
      "ranges": [
       [
-       60.0,
-       60.0
+       75.0,
+       75.0
       ]
      ],
      "section": "socketable"
@@ -8501,8 +8557,8 @@
      ],
      "ranges": [
       [
-       75.0,
-       75.0
+       90.0,
+       90.0
       ]
      ],
      "section": "socketable"
@@ -9167,13 +9223,13 @@
    "lines": [
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
@@ -9208,6 +9264,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Stun Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩阈值"
+     ],
+     "zh_hant": [
+      "暈眩門檻+#"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneStun": {
@@ -9217,6 +9293,51 @@
     "zh_hant": "岩石符文"
    },
    "lines": [
+    {
+     "en": [
+      "+# to Stun and Ailment Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩和异常状态阈值"
+     ],
+     "zh_hant": [
+      "+#暈眩和異常狀態門檻"
+     ],
+     "ranges": [
+      [
+       80.0,
+       80.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Stun Threshold"
@@ -9234,6 +9355,33 @@
       ]
      ],
      "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStunGreater": {
+   "name": {
+    "en": "Greater Stone Rune",
+    "zh_hans": "高级磐石符文",
+    "zh_hant": "高階岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Stun and Ailment Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩和异常状态阈值"
+     ],
+     "zh_hant": [
+      "+#暈眩和異常狀態門檻"
+     ],
+     "ranges": [
+      [
+       110.0,
+       110.0
+      ]
+     ],
+     "section": "socketable"
     },
     {
      "en": [
@@ -9260,15 +9408,8 @@
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStunGreater": {
-   "name": {
-    "en": "Greater Stone Rune",
-    "zh_hans": "高级磐石符文",
-    "zh_hant": "高階岩石符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
       "+# to Stun Threshold"
@@ -9286,31 +9427,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -9323,18 +9439,18 @@
    "lines": [
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
-       125.0,
-       125.0
+       140.0,
+       140.0
       ]
      ],
      "section": "socketable"
@@ -9363,6 +9479,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Stun Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩阈值"
+     ],
+     "zh_hant": [
+      "暈眩門檻+#"
+     ],
+     "ranges": [
+      [
+       125.0,
+       125.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -9879,6 +10015,26 @@
      ],
      "zh_hans": [
       "你被感电的持续时间降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的感電持續時間"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% reduced Shock duration on you"
+     ],
+     "zh_hans": [
+      "你被感电的持续时间缩短 #%"
      ],
      "zh_hant": [
       "減少#%你身上的感電持續時間"
@@ -11253,6 +11409,26 @@
    "lines": [
     {
      "en": [
+      "+# Suffix Modifier allowed"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#"
+     ],
+     "zh_hant": [
+      "允許+#條後綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
       "+# Suffix Modifier allowed",
       "local maximum mods allowed + [1]"
      ],
@@ -11308,6 +11484,21 @@
     "zh_hant": "阿德爾的傳承"
    },
    "lines": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
@@ -11382,7 +11573,8 @@
    "en": "Elegant Focus",
    "zh_hans": "优雅法器",
    "zh_hant": "高雅法器",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "Engraved_Focus": {
    "en": "Engraved Focus",
@@ -11412,7 +11604,8 @@
    "en": "Magus Focus",
    "zh_hans": "术士法器",
    "zh_hant": "瑪格思法器",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   },
   "Oracular_Focus": {
    "en": "Oracular Focus",
@@ -11755,9 +11948,9 @@
      "zh_hant": "+#最大能量護盾"
     },
     {
-     "en": "#% increased Spell Damage",
-     "zh_hans": "法术伤害提高 #%",
-     "zh_hant": "增加#%法術傷害"
+     "en": "#% more Spell Damage",
+     "zh_hans": "法术伤害总增 #%",
+     "zh_hant": "#%更多法術傷害"
     },
     {
      "en": "+# to Intelligence",
@@ -11768,6 +11961,13 @@
      "en": "#% chance for Energy Shield Recharge to start when you Kill an Enemy",
      "zh_hans": "能量护盾充能有 #% 的几率在你消灭敌人时开始充能",
      "zh_hant": "當你擊殺一名敵人時，有#%機率開始能量護盾充能"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Spell Damage",
+     "zh_hans": "法术伤害提高 #%",
+     "zh_hant": "增加#%法術傷害"
     }
    ]
   },
@@ -11788,9 +11988,9 @@
      "zh_hant": "+#最大能量護盾"
     },
     {
-     "en": "#% increased Spell Damage",
-     "zh_hans": "法术伤害提高 #%",
-     "zh_hant": "增加#%法術傷害"
+     "en": "#% more Spell Damage",
+     "zh_hans": "法术伤害总增 #%",
+     "zh_hant": "#%更多法術傷害"
     },
     {
      "en": "+# to Intelligence",
@@ -11806,6 +12006,13 @@
      "en": "Critical Hits with Spells apply # Stacks of Critical Weakness",
      "zh_hans": "法术暴击施加 # 层暴击弱点",
      "zh_hant": "以法術暴擊時，施加#層的暴擊弱點"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Spell Damage",
+     "zh_hans": "法术伤害提高 #%",
+     "zh_hant": "增加#%法術傷害"
     }
    ]
   },
@@ -11835,6 +12042,18 @@
      "zh_hans": "非吟唱法术额外消耗 #% 的生命上限",
      "zh_hant": "非引導法術額外消耗你的#%最大生命"
     },
+    {
+     "en": "Non-Channelling Skills have #% increased Spell Critical Hit Chance per 100 maximum Life",
+     "zh_hans": "每 100 点生命上限使非吟唱技能的法术暴击率提高 #%",
+     "zh_hant": "每100最大生命會使非引導技能增加#%法術暴擊率"
+    },
+    {
+     "en": "Non-Channelling Skills deal #% increased Spell Damage per 100 maximum Life",
+     "zh_hans": "每 100 点生命上限使非吟唱技能的法术伤害提高 #%",
+     "zh_hant": "每100最大生命會使非引導技能增加#%造成的法術傷害"
+    }
+   ],
+   "previous": [
     {
      "en": "Non-Channelling Spells have #% increased Critical Hit Chance per 100 maximum Life",
      "zh_hans": "每 100 生命上限使非吟唱法术的暴击率提高 #%",
@@ -11916,6 +12135,13 @@
      "zh_hans": "魔力再生率提高 #%",
      "zh_hant": "增加#%魔力回復率"
     },
+    {
+     "en": "#% more Mana Recovery from Flasks",
+     "zh_hans": "药剂的魔力回复总增 #%",
+     "zh_hant": "#%更多來自藥劑的魔力恢復"
+    }
+   ],
+   "previous": [
     {
      "en": "#% increased Mana Regeneration Rate while stationary",
      "zh_hans": "静止时魔力回复速度提高 #%",

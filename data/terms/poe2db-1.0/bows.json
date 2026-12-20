@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Bows",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Bows",
     "file": "us/Bows.html",
-    "fetched": "2026-12-18T17:09:14+08:00"
+    "fetched": "2026-12-20T11:31:35+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Bows",
     "file": "cn/Bows.html",
-    "fetched": "2026-12-18T17:09:19+08:00"
+    "fetched": "2026-12-20T11:31:39+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Bows",
     "file": "tw/Bows.html",
-    "fetched": "2026-12-18T17:09:24+08:00"
+    "fetched": "2026-12-20T11:31:44+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -46,12 +46,23 @@
    "pob_joined": 212,
    "pob_text_differs": 1,
    "missing_in_pob": 0,
-   "pob_only": 351,
+   "pob_only": 355,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 44,
+     "differ": 13,
+     "absent": 7
+    },
+    "names": {
+     "agree": 37,
+     "differ": 1,
+     "absent": 12
+    }
+   },
    "kept_from_previous": {
     "mods": 10
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "AbyssModBowKurgalPrefixIncreasedQuiverStats": {
@@ -168,7 +179,7 @@
    "generation_type": "2",
    "level": 65,
    "en": [
-    "#% chance to Pierce an Enemy"
+    "+#% Surpassing chance to Pierce a target"
    ],
    "ranges": [
     [
@@ -177,10 +188,10 @@
     ]
    ],
    "zh_hans": [
-    "#% 的几率穿透一个敌人"
+    "穿透目标的溢出几率 +#%"
    ],
    "zh_hant": [
-    "有#%機率穿透一個敵人"
+    "有+#%滿溢機率穿透一個目標"
    ],
    "affix": {
     "en": "of Amanamu",
@@ -191,7 +202,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       40.0,
+       60.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModBowSpearAmanamuSuffixCompanionAndLocalAttackSpeed": {
    "id": "AbyssModBowSpearAmanamuSuffixCompanionAndLocalAttackSpeed",
@@ -275,7 +305,7 @@
    "generation_type": "2",
    "level": 65,
    "en": [
-    "#% increased Immobilisation buildup"
+    "#% increased Immobilisation Buildup"
    ],
    "ranges": [
     [
@@ -448,7 +478,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Fire Resistance"
+    "Hits with this Weapon Penetrate #% Fire Resistance"
    ],
    "ranges": [
     [
@@ -457,10 +487,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的火焰抗性"
+    "使用该武器击中时穿透 #% 的火焰抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的火焰抗性"
+    "以此武器造成的擊中會穿透#%火焰抗性"
    ],
    "affix": {
     "en": "Amanamu's",
@@ -471,7 +501,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Fire Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的火焰抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的火焰抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
    "id": "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
@@ -514,7 +563,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Cold Resistance"
+    "Hits with this Weapon Penetrate #% Cold Resistance"
    ],
    "ranges": [
     [
@@ -523,10 +572,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的冰霜抗性"
+    "使用该武器击中时穿透 #% 的冰霜抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的冰冷抗性"
+    "以此武器造成的擊中會穿透#%冰冷抗性"
    ],
    "affix": {
     "en": "Kurgal's",
@@ -537,7 +586,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Cold Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的冰霜抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的冰冷抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
    "id": "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
@@ -580,7 +648,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Lightning Resistance"
+    "Hits with this Weapon Penetrate #% Lightning Resistance"
    ],
    "ranges": [
     [
@@ -589,10 +657,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的闪电抗性"
+    "使用该武器击中时穿透 #% 的闪电抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的閃電抗性"
+    "以此武器造成的擊中會穿透#%閃電抗性"
    ],
    "affix": {
     "en": "Ulaman's",
@@ -603,7 +671,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Lightning Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的闪电抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的閃電抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
    "id": "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
@@ -646,7 +733,7 @@
    "generation_type": "2",
    "level": 46,
    "en": [
-    "+#% Surpassing chance to fire an additional Arrow"
+    "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
    ],
    "ranges": [
     [
@@ -655,10 +742,10 @@
     ]
    ],
    "zh_hans": [
-    "+#% 的溢出几率发射一支额外箭矢"
+    "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
    ],
    "zh_hant": [
-    "+#%滿溢機率發射額外一枚箭矢"
+    "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
    ],
    "affix": {
     "en": "of Surplus",
@@ -669,7 +756,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+#% Surpassing chance to fire an additional Arrow"
+     ],
+     "zh_hans": [
+      "+#% 的溢出几率发射一支额外箭矢"
+     ],
+     "zh_hant": [
+      "+#%滿溢機率發射額外一枚箭矢"
+     ],
+     "ranges": [
+      [
+       25.0,
+       50.0
+      ]
+     ]
+    }
+   ]
   },
   "AdditionalArrowChance2": {
    "id": "AdditionalArrowChance2",
@@ -679,7 +785,7 @@
    "generation_type": "2",
    "level": 55,
    "en": [
-    "+#% Surpassing chance to fire an additional Arrow"
+    "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
    ],
    "ranges": [
     [
@@ -688,10 +794,10 @@
     ]
    ],
    "zh_hans": [
-    "+#% 的溢出几率发射一支额外箭矢"
+    "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
    ],
    "zh_hant": [
-    "+#%滿溢機率發射額外一枚箭矢"
+    "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
    ],
    "affix": {
     "en": "of Splintering",
@@ -702,7 +808,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+#% Surpassing chance to fire an additional Arrow"
+     ],
+     "zh_hans": [
+      "+#% 的溢出几率发射一支额外箭矢"
+     ],
+     "zh_hant": [
+      "+#%滿溢機率發射額外一枚箭矢"
+     ],
+     "ranges": [
+      [
+       75.0,
+       100.0
+      ]
+     ]
+    }
+   ]
   },
   "AdditionalArrowChance3": {
    "id": "AdditionalArrowChance3",
@@ -712,7 +837,7 @@
    "generation_type": "2",
    "level": 66,
    "en": [
-    "+#% Surpassing chance to fire an additional Arrow"
+    "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
    ],
    "ranges": [
     [
@@ -721,10 +846,10 @@
     ]
    ],
    "zh_hans": [
-    "+#% 的溢出几率发射一支额外箭矢"
+    "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
    ],
    "zh_hant": [
-    "+#%滿溢機率發射額外一枚箭矢"
+    "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
    ],
    "affix": {
     "en": "of Shards",
@@ -735,7 +860,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+#% Surpassing chance to fire an additional Arrow"
+     ],
+     "zh_hans": [
+      "+#% 的溢出几率发射一支额外箭矢"
+     ],
+     "zh_hant": [
+      "+#%滿溢機率發射額外一枚箭矢"
+     ],
+     "ranges": [
+      [
+       125.0,
+       150.0
+      ]
+     ]
+    }
+   ]
   },
   "AdditionalArrowChance4": {
    "id": "AdditionalArrowChance4",
@@ -745,7 +889,7 @@
    "generation_type": "2",
    "level": 82,
    "en": [
-    "+#% Surpassing chance to fire an additional Arrow"
+    "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
    ],
    "ranges": [
     [
@@ -754,10 +898,10 @@
     ]
    ],
    "zh_hans": [
-    "+#% 的溢出几率发射一支额外箭矢"
+    "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
    ],
    "zh_hant": [
-    "+#%滿溢機率發射額外一枚箭矢"
+    "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
    ],
    "affix": {
     "en": "of Many",
@@ -768,7 +912,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+#% Surpassing chance to fire an additional Arrow"
+     ],
+     "zh_hans": [
+      "+#% 的溢出几率发射一支额外箭矢"
+     ],
+     "zh_hant": [
+      "+#%滿溢機率發射額外一枚箭矢"
+     ],
+     "ranges": [
+      [
+       175.0,
+       200.0
+      ]
+     ]
+    }
+   ]
   },
   "AlloyAccuracyAttackSpeedHybrid1": {
    "id": "AlloyAccuracyAttackSpeedHybrid1",
@@ -1372,8 +1535,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -1696,8 +1859,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -2549,7 +2712,7 @@
     "所有攻击技能等级 +#"
    ],
    "zh_hant": [
-    "全部攻擊技能等級+#"
+    "+#全部攻擊技能等級"
    ],
    "sections": [
     "perfect_essence"
@@ -2561,7 +2724,26 @@
      "zh_hant": "完美戰鬥精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部攻擊技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraCold1": {
    "id": "EssenceDamageasExtraCold1",
@@ -2595,7 +2777,26 @@
      "zh_hant": "完美寒冰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraFire1": {
    "id": "EssenceDamageasExtraFire1",
@@ -2629,7 +2830,26 @@
      "zh_hant": "完美烈焰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraLightning1": {
    "id": "EssenceDamageasExtraLightning1",
@@ -2663,7 +2883,26 @@
      "zh_hant": "完美電能精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraPhysical1": {
    "id": "EssenceDamageasExtraPhysical1",
@@ -2697,7 +2936,26 @@
      "zh_hant": "完美磨礪精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceOnslaughtonKill1": {
    "id": "EssenceOnslaughtonKill1",
@@ -2753,7 +3011,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Fletcher",
@@ -2764,7 +3022,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalProjectileSkillGemLevelWeapon3": {
    "id": "GlobalProjectileSkillGemLevelWeapon3",
@@ -2786,7 +3063,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Sharpshooter",
@@ -2797,7 +3074,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalProjectileSkillGemLevelWeapon4": {
    "id": "GlobalProjectileSkillGemLevelWeapon4",
@@ -2819,7 +3115,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Marksman",
@@ -2830,7 +3126,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalProjectileSkillGemLevelWeapon5": {
    "id": "GlobalProjectileSkillGemLevelWeapon5",
@@ -2852,7 +3167,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Sniper",
@@ -2863,7 +3178,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       4.0,
+       4.0
+      ]
+     ]
+    }
+   ]
   },
   "IncreasedAccuracy7": {
    "id": "IncreasedAccuracy7",
@@ -4344,7 +4678,7 @@
    "essences": [
     {
      "en": "Greater Essence of Flames",
-     "zh_hans": "强效火焰精华",
+     "zh_hans": "强效烈焰精华",
      "zh_hant": "高階烈焰精髓",
      "line": {
       "en": [
@@ -9086,8 +9420,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -9131,8 +9465,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -9176,8 +9510,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -9221,8 +9555,8 @@
      ],
      "ranges": [
       [
-       6.0,
-       6.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -9266,8 +9600,8 @@
      ],
      "ranges": [
       [
-       2.0,
-       2.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -9311,8 +9645,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -9356,8 +9690,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -9401,8 +9735,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -10588,7 +10922,7 @@
    "lines": [
     {
      "en": [
-      "Minions gain #% of their Physical Damage as Extra Lightning Damage"
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
      ],
      "zh_hans": [
       "召唤生物获得相当于物理伤害 #% 的额外闪电伤害"
@@ -10621,6 +10955,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "召唤生物获得等同于其 #% 物理伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "召喚物獲得等同於其物理傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -11615,6 +11969,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of all Elements"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外所有元素伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%傷害的全元素額外傷害"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial7": {
@@ -11660,6 +12034,44 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial13": {
@@ -11687,6 +12099,26 @@
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部攻擊技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Attack Skills"
@@ -11906,6 +12338,51 @@
     "zh_hant": "特盧達納魔偶"
    },
    "lines": [
+    {
+     "en": [
+      "Poisons you inflict deal Damage #% slower",
+      "Targets can be affected by +# of your Poisons at the same time"
+     ],
+     "zh_hans": [
+      "你施加的中毒造成的伤害速度减慢 #%",
+      "目标可以同时受到你造成的 +# 个中毒效果影响"
+     ],
+     "zh_hant": [
+      "你造成的中毒傷害減慢#%",
+      "目標可同時受到你的+#個中毒影響"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Physical Damage as extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%物理伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%物理傷害的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "#% reduced Poison Duration",
@@ -12256,13 +12733,13 @@
    "lines": [
     {
      "en": [
-      "+#% Surpassing chance to fire an additional Arrow"
+      "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
      ],
      "zh_hans": [
-      "+#% 的溢出几率发射一支额外箭矢"
+      "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
      ],
      "zh_hant": [
-      "+#%滿溢機率發射額外一枚箭矢"
+      "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
      ],
      "ranges": [
       [
@@ -12289,6 +12766,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+#% Surpassing chance to fire an additional Arrow"
+     ],
+     "zh_hans": [
+      "+#% 的溢出几率发射一支额外箭矢"
+     ],
+     "zh_hant": [
+      "+#%滿溢機率發射額外一枚箭矢"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -12346,6 +12843,26 @@
    "lines": [
     {
      "en": [
+      "+# Suffix Modifier allowed"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#"
+     ],
+     "zh_hant": [
+      "允許+#條後綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
       "+# Suffix Modifier allowed",
       "local maximum mods allowed + [1]"
      ],
@@ -12401,6 +12918,21 @@
     "zh_hant": "阿德爾的傳承"
    },
    "lines": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
@@ -12523,7 +13055,8 @@
    "en": "Adherent Bow",
    "zh_hans": "联排之弓",
    "zh_hant": "信徒之弓",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden added maximum chaos damage [32]",
      "zh_hans": "local weapon implicit hidden added maximum chaos damage [32]",
@@ -12541,6 +13074,13 @@
    "zh_hans": "轰击弓",
    "zh_hant": "砲火弓",
    "implicits": [
+    {
+     "en": "Bow Rain Skills fire #% increased number of Projectiles",
+     "zh_hans": "弓类雨技能发射的投射物数量提高 #%",
+     "zh_hant": "弓雨技能發射的投射物數量增加#%"
+    }
+   ],
+   "previous": [
     {
      "en": "#% reduced Projectile Range",
      "zh_hans": "投射物射程降低 #%",
@@ -12582,7 +13122,8 @@
    "en": "Cultist Bow",
    "zh_hans": "教徒弓",
    "zh_hant": "教徒之弓",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden added maximum chaos damage [19]",
      "zh_hans": "local weapon implicit hidden added maximum chaos damage [19]",
@@ -12599,13 +13140,26 @@
    "en": "Double Limb Bow",
    "zh_hans": "双臂弓",
    "zh_hant": "巨弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Repeatable Attacks have #% chance to Repeat an additional time",
+     "zh_hans": "可重复的攻击有 #% 的几率额外重复一次",
+     "zh_hant": "可重複攻擊有#%機率額外重複一次"
+    }
+   ]
   },
   "Dualstring_Bow": {
    "en": "Dualstring Bow",
    "zh_hans": "双弦弓",
    "zh_hant": "雙弦弓",
    "implicits": [
+    {
+     "en": "Bow Attacks have +#% Surpassing chance to fire an additional Projectile",
+     "zh_hans": "弓类攻击有 +#% 的溢出几率发射一个额外投射物",
+     "zh_hant": "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
+    }
+   ],
+   "previous": [
     {
      "en": "+#% Surpassing chance to fire an additional Arrow",
      "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
@@ -12617,7 +13171,8 @@
    "en": "Fanatic Bow",
    "zh_hans": "狂热之弓",
    "zh_hant": "盲信之弓",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden added maximum chaos damage [64]",
      "zh_hans": "local weapon implicit hidden added maximum chaos damage [64]",
@@ -12636,6 +13191,13 @@
    "zh_hant": "雙子之弓",
    "implicits": [
     {
+     "en": "Bow Attacks have +#% Surpassing chance to fire an additional Projectile",
+     "zh_hans": "弓类攻击有 +#% 的溢出几率发射一个额外投射物",
+     "zh_hant": "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
+    }
+   ],
+   "previous": [
+    {
      "en": "+#% Surpassing chance to fire an additional Arrow",
      "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
      "zh_hant": "+#%滿溢機率發射額外一枚箭矢"
@@ -12646,13 +13208,31 @@
    "en": "Greatbow",
    "zh_hans": "巨弓",
    "zh_hant": "雙肢弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "+#% to Maximum Quality",
+     "zh_hans": "品质上限 +#%",
+     "zh_hant": "+#%最大品質"
+    },
+    {
+     "en": "#% reduced Projectile Range",
+     "zh_hans": "投射物射程降低 #%",
+     "zh_hant": "減少#%投射物範圍"
+    }
+   ]
   },
   "Guardian_Bow": {
    "en": "Guardian Bow",
    "zh_hans": "守护者之弓",
    "zh_hant": "防衛者之弓",
    "implicits": [
+    {
+     "en": "Projectile Attacks have #% chance to Chain",
+     "zh_hans": "投射物攻击有 #% 几率连锁",
+     "zh_hant": "投射物攻擊有#%機率會連鎖"
+    }
+   ],
+   "previous": [
     {
      "en": "#% chance to Chain an additional time",
      "zh_hans": "#% 的几率额外连锁一次",
@@ -12670,7 +13250,13 @@
    "en": "Heavy Bow",
    "zh_hans": "重装强弓",
    "zh_hant": "重弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Mark Skills have +# to Limit",
+     "zh_hans": "印记技能的上限 +#",
+     "zh_hant": "+#印記技能上限"
+    }
+   ]
   },
   "Ironwood_Shortbow": {
    "en": "Ironwood Shortbow",
@@ -12690,6 +13276,13 @@
    "zh_hant": "毀滅者之弓",
    "implicits": [
     {
+     "en": "Bow Rain Skills fire #% increased number of Projectiles",
+     "zh_hans": "弓类雨技能发射的投射物数量提高 #%",
+     "zh_hant": "弓雨技能發射的投射物數量增加#%"
+    }
+   ],
+   "previous": [
+    {
      "en": "#% reduced Projectile Range",
      "zh_hans": "投射物射程降低 #%",
      "zh_hant": "減少#%投射物範圍"
@@ -12701,6 +13294,13 @@
    "zh_hans": "保护者之弓",
    "zh_hant": "保衛者之弓",
    "implicits": [
+    {
+     "en": "Projectile Attacks have #% chance to Chain",
+     "zh_hans": "投射物攻击有 #% 几率连锁",
+     "zh_hant": "投射物攻擊有#%機率會連鎖"
+    }
+   ],
+   "previous": [
     {
      "en": "#% chance to Chain an additional time",
      "zh_hans": "#% 的几率额外连锁一次",
@@ -12730,7 +13330,8 @@
    "en": "Runeforged Crude Bow",
    "zh_hans": "符文粗制弓",
    "zh_hant": "符鍛粗製弓",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden % base damage is chaos [100]",
      "zh_hans": "local weapon implicit hidden % base damage is chaos [100]",
@@ -12743,6 +13344,13 @@
    "zh_hans": "符文双弦弓",
    "zh_hant": "符鍛雙弦弓",
    "implicits": [
+    {
+     "en": "Bow Attacks have +#% Surpassing chance to fire an additional Projectile",
+     "zh_hans": "弓类攻击有 +#% 的溢出几率发射一个额外投射物",
+     "zh_hant": "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
+    }
+   ],
+   "previous": [
     {
      "en": "+#% Surpassing chance to fire an additional Arrow",
      "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
@@ -12780,6 +13388,13 @@
    "zh_hant": "符鍛守護者之弓",
    "implicits": [
     {
+     "en": "Projectile Attacks have #% chance to Chain",
+     "zh_hans": "投射物攻击有 #% 几率连锁",
+     "zh_hant": "投射物攻擊有#%機率會連鎖"
+    }
+   ],
+   "previous": [
+    {
      "en": "#% chance to Chain an additional time",
      "zh_hans": "#% 的几率额外连锁一次",
      "zh_hant": "有#%機率額外連鎖一次"
@@ -12790,7 +13405,8 @@
    "en": "Runeforged Zealot Bow",
    "zh_hans": "符文狂热弓",
    "zh_hant": "符鍛狂熱者之弓",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden added maximum chaos damage [19]",
      "zh_hans": "local weapon implicit hidden added maximum chaos damage [19]",
@@ -12819,13 +13435,26 @@
    "en": "Tribal Bow",
    "zh_hans": "部族弓",
    "zh_hant": "部落弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Targets can be affected by +# of your Poisons at the same time",
+     "zh_hans": "目标可以同时受到你造成的 +# 个中毒效果影响",
+     "zh_hant": "目標可同時受到你的+#個中毒影響"
+    }
+   ]
   },
   "Twin_Bow": {
    "en": "Twin Bow",
    "zh_hans": "双生之弓",
    "zh_hant": "雙生之弓",
    "implicits": [
+    {
+     "en": "Bow Attacks have +#% Surpassing chance to fire an additional Projectile",
+     "zh_hans": "弓类攻击有 +#% 的溢出几率发射一个额外投射物",
+     "zh_hant": "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
+    }
+   ],
+   "previous": [
     {
      "en": "+#% Surpassing chance to fire an additional Arrow",
      "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
@@ -12855,6 +13484,13 @@
    "zh_hans": "监守弓",
    "zh_hant": "守護者之弓",
    "implicits": [
+    {
+     "en": "Projectile Attacks have #% chance to Chain",
+     "zh_hans": "投射物攻击有 #% 几率连锁",
+     "zh_hant": "投射物攻擊有#%機率會連鎖"
+    }
+   ],
+   "previous": [
     {
      "en": "#% chance to Chain an additional time",
      "zh_hans": "#% 的几率额外连锁一次",
@@ -12887,9 +13523,9 @@
    },
    "implicits": [
     {
-     "en": "+#% Surpassing chance to fire an additional Arrow",
-     "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
-     "zh_hant": "+#%滿溢機率發射額外一枚箭矢"
+     "en": "Bow Attacks have +#% Surpassing chance to fire an additional Projectile",
+     "zh_hans": "弓类攻击有 +#% 的溢出几率发射一个额外投射物",
+     "zh_hant": "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
     }
    ],
    "explicits": [
@@ -12908,6 +13544,18 @@
      "zh_hans": "每击败一名敌人获得 # 点魔力",
      "zh_hant": "每個被擊殺的敵人，獲得#魔力"
     },
+    {
+     "en": "Bow Attacks have +#% Surpassing chance to fire an additional Projectile",
+     "zh_hans": "弓类攻击有 +#% 的溢出几率发射一个额外投射物",
+     "zh_hant": "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
+    },
+    {
+     "en": "Projectile Attacks with this weapon advance Death's Chords",
+     "zh_hans": "使用此武器的投射物攻击会推进冥使之弦",
+     "zh_hant": "以此武器造成的投射物攻擊會推進冥使和弦"
+    }
+   ],
+   "previous": [
     {
      "en": "+#% Surpassing chance to fire an additional Arrow",
      "zh_hans": "+#% 的溢出几率发射一支额外箭矢",
@@ -12942,9 +13590,21 @@
      "zh_hant": "增加#%魔力回復率"
     },
     {
+     "en": "Attacks with this Weapon Gain #% of Physical damage as extra damage of each Element",
+     "zh_hans": "此武器的攻击获得相当于物理伤害 #% 的额外每种元素伤害",
+     "zh_hant": "以此武器攻擊會獲得等同於物理傷害#%的每一元素額外傷害"
+    }
+   ],
+   "previous": [
+    {
      "en": "Attacks with this Weapon gain #% of Physical damage as Extra damage of each Element",
      "zh_hans": "此武器的攻击获得相当于物理伤害 #% 的额外每种元素伤害",
      "zh_hant": "以該武器攻擊獲得等同於物理傷害#%的各種元素額外傷害"
+    },
+    {
+     "en": "Attacks with this Weapon Gain #% of Physical damage as extra damage of each Element",
+     "zh_hans": "使用此武器的攻击获得等同于 #% 物理伤害的额外每种元素伤害",
+     "zh_hant": "以此武器攻擊會獲得等同於物理傷害#%的每一元素額外傷害"
     }
    ]
   },
@@ -12964,9 +13624,9 @@
      "zh_hant": "賦予技能: 等級 11 幻影箭矢"
     },
     {
-     "en": "#% reduced Projectile Range",
-     "zh_hans": "投射物射程降低 #%",
-     "zh_hant": "減少#%投射物範圍"
+     "en": "Bow Rain Skills fire #% increased number of Projectiles",
+     "zh_hans": "弓类雨技能发射的投射物数量提高 #%",
+     "zh_hant": "弓雨技能發射的投射物數量增加#%"
     }
    ],
    "explicits": [
@@ -13000,6 +13660,18 @@
      "zh_hans": "攻击击中施加持续 #% 的幽灵烈焰",
      "zh_hant": "攻擊擊中時施加#秒的靈體火焰"
     }
+   ],
+   "previous": [
+    {
+     "en": "#% reduced Projectile Range",
+     "zh_hans": "投射物射程降低 #%",
+     "zh_hant": "減少#%投射物範圍"
+    },
+    {
+     "en": "Attack Hits inflict Spectral Fire for # seconds",
+     "zh_hans": "攻击击中施加持续 # 秒的幽灵烈焰",
+     "zh_hant": "攻擊擊中時施加#秒的靈體火焰"
+    }
    ]
   },
   "Ironbound": {
@@ -13013,9 +13685,9 @@
    },
    "implicits": [
     {
-     "en": "#% chance to Chain an additional time",
-     "zh_hans": "#% 的几率额外连锁一次",
-     "zh_hant": "有#%機率額外連鎖一次"
+     "en": "Projectile Attacks have #% chance to Chain",
+     "zh_hans": "投射物攻击有 #% 几率连锁",
+     "zh_hant": "投射物攻擊有#%機率會連鎖"
     }
    ],
    "explicits": [
@@ -13049,6 +13721,13 @@
      "zh_hans": "若箭矢穿透了一个完全粉碎护甲的目标，则会归返",
      "zh_hant": "箭矢會於穿透一名護甲被完全破壞的目標後返回"
     }
+   ],
+   "previous": [
+    {
+     "en": "#% chance to Chain an additional time",
+     "zh_hans": "#% 的几率额外连锁一次",
+     "zh_hant": "有#%機率額外連鎖一次"
+    }
    ]
   },
   "Lioneyes_Glare": {
@@ -13060,7 +13739,13 @@
     "zh_hans": "重装强弓",
     "zh_hant": "重弓"
    },
-   "implicits": [],
+   "implicits": [
+    {
+     "en": "Mark Skills have +# to Limit",
+     "zh_hans": "印记技能的上限 +#",
+     "zh_hant": "+#印記技能上限"
+    }
+   ],
    "explicits": [
     {
      "en": "#% increased Physical Damage",
@@ -13096,7 +13781,9 @@
      "en": "Repeatable Attacks with this Bow Repeat +# times if no enemies are in your Presence",
      "zh_hans": "若你在场时没有敌人，使用该弓造成的可重复攻击会重复 +# 次",
      "zh_hant": "若你的存在範圍內沒有敵人，以此弓造成的可重複攻擊會重複+#次"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "enable lioneyes glow task [1]",
      "zh_hans": "enable lioneyes glow task [1]",
@@ -13313,7 +14000,9 @@
      "en": "Avatar of Fire",
      "zh_hans": "火之化身",
      "zh_hant": "火之化身"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "visual flaming arrows [1]",
      "zh_hant": "visual flaming arrows [1]"
@@ -13348,14 +14037,21 @@
      "zh_hant": "攻擊每擊中一名敵人，獲得#生命"
     },
     {
-     "en": "#% chance to Pierce an Enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
+     "en": "+#% Surpassing chance to Pierce a target",
+     "zh_hans": "穿透目标的溢出几率 +#%",
+     "zh_hant": "有+#%滿溢機率穿透一個目標"
     },
     {
      "en": "Bow Attacks consume #% of your maximum Life Flask Charges if possible to deal added Physical damage equal to #% of Flask's Life Recovery amount",
      "zh_hans": "弓类攻击尽量消耗生命上限药剂充能的 #%，附加相当于药剂生命回复量 #% 的物理伤害",
      "zh_hant": "情況許可時，弓的攻擊會消耗你所擁有最大生命藥劑充能的#%，造成等同於藥劑生命恢復量#%的附加物理傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% chance to Pierce an Enemy",
+     "zh_hans": "#% 的几率穿透一个敌人",
+     "zh_hant": "有#%機率穿透一個敵人"
     }
    ]
   },
@@ -13368,7 +14064,30 @@
     "zh_hans": "狂热之弓",
     "zh_hant": "盲信之弓"
    },
-   "implicits": [
+   "implicits": [],
+   "explicits": [
+    {
+     "en": "Adds # to # Lightning Damage",
+     "zh_hans": "附加 # - # 闪电伤害",
+     "zh_hant": "附加#至#閃電傷害"
+    },
+    {
+     "en": "#% of Lightning Damage Converted to Chaos Damage",
+     "zh_hans": "闪电伤害的 #% 转化为混沌伤害",
+     "zh_hant": "#%的閃電傷害轉換為混沌傷害"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "Chaos Damage from Hits also Contributes to Shock Chance",
+     "zh_hans": "击中造成的混沌伤害也会作用于感电几率",
+     "zh_hant": "擊中的混沌傷害也會貢獻至感電機率"
+    }
+   ],
+   "previous": [
     {
      "en": "local weapon implicit hidden added maximum chaos damage [64]",
      "zh_hans": "local weapon implicit hidden added maximum chaos damage [64]",
@@ -13378,28 +14097,6 @@
      "en": "local weapon implicit hidden added minimum chaos damage [28]",
      "zh_hans": "local weapon implicit hidden added minimum chaos damage [28]",
      "zh_hant": "local weapon implicit hidden added minimum chaos damage [28]"
-    }
-   ],
-   "explicits": [
-    {
-     "en": "Adds # to # Lightning Damage",
-     "zh_hans": "附加 # - # 闪电伤害",
-     "zh_hant": "附加#至#閃電傷害"
-    },
-    {
-     "en": "#% increased Attack Speed",
-     "zh_hans": "攻击速度提高 #%",
-     "zh_hant": "增加#%攻擊速度"
-    },
-    {
-     "en": "#% of Lightning Damage Converted to Chaos Damage",
-     "zh_hans": "闪电伤害的 #% 转化为混沌伤害",
-     "zh_hant": "#%的閃電傷害轉換為混沌傷害"
-    },
-    {
-     "en": "Chaos Damage from Hits also Contributes to Shock Chance",
-     "zh_hans": "击中造成的混沌伤害也会作用于感电几率",
-     "zh_hant": "擊中的混沌傷害也會貢獻至感電機率"
     }
    ]
   },
@@ -13426,20 +14123,25 @@
    "zh_hans": "裂风",
    "zh_hant": "裂風",
    "base": {
-    "en": "Double Limb Bow",
-    "zh_hans": "双臂弓",
-    "zh_hant": "巨弓"
+    "en": "Greatbow",
+    "zh_hans": "巨弓",
+    "zh_hant": "雙肢弓"
    },
    "implicits": [
     {
-     "en": "Grants Skill: Level 13 Perfect Squall",
-     "zh_hans": "获得技能: 等级 13 完美风暴",
-     "zh_hant": "賦予技能: 等級 13 完美颮風"
+     "en": "Grants Skill: Level 14 Perfect Squall",
+     "zh_hans": "获得技能: 等级 14 完美风暴",
+     "zh_hant": "賦予技能: 等級 14 完美颮風"
     },
     {
-     "en": "Repeatable Attacks have #% chance to Repeat an additional time",
-     "zh_hans": "可重复的攻击有 #% 的几率额外重复一次",
-     "zh_hant": "可重複攻擊有#%機率額外重複一次"
+     "en": "+#% to Maximum Quality",
+     "zh_hans": "品质上限 +#%",
+     "zh_hant": "+#%最大品質"
+    },
+    {
+     "en": "#% reduced Projectile Range",
+     "zh_hans": "投射物射程降低 #%",
+     "zh_hant": "減少#%投射物範圍"
     }
    ],
    "explicits": [
@@ -13477,6 +14179,13 @@
      "en": "#% increased Magnitude of Non-Damaging Ailments you inflict",
      "zh_hans": "你造成的非伤害性异常状态强度提高 #%",
      "zh_hant": "增加#%你所施加之非傷害型異常狀態的幅度"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Repeatable Attacks have #% chance to Repeat an additional time",
+     "zh_hans": "可重复的攻击有 #% 的几率额外重复一次",
+     "zh_hant": "可重複攻擊有#%機率額外重複一次"
     }
    ]
   }

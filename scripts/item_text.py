@@ -41,12 +41,14 @@ SPECS = {
     "Sockets": ("插槽",),
     "Item Level": ("物品等级", "物品等級"),
     "Charm Slots": ("护符栏位", "護符欄位"),
-    "Radius": ("半径", "半徑"),
+    "Radius": ("半径", "半徑", "范围", "範圍"),
     "Limited to": ("限定",),
     "Requires": ("需求",),
 }
 SPEC_NAMES = {alias: english for english, aliases in SPECS.items() for alias in (english, *aliases)}
 SPEC_NAMES["Requirements"] = "Requires"
+RADII = {"小": "Small", "小型": "Small", "中": "Medium", "中等": "Medium", "中型": "Medium", "大": "Large", "大型": "Large",
+         "特大": "Very Large", "极大": "Very Large", "極大": "Very Large", "超大": "Very Large", "超大型": "Very Large"}
 RARITIES = {"普通": "Normal", "魔法": "Magic", "稀有": "Rare", "传奇": "Unique", "傳奇": "Unique",
             "Normal": "Normal", "Magic": "Magic", "Rare": "Rare", "Unique": "Unique"}
 ATTRIBUTES = {"力量": "Str", "敏捷": "Dex", "智慧": "Int", "Str": "Str", "Dex": "Dex", "Int": "Int",
@@ -144,6 +146,7 @@ class Terms:
         self.index = {lang: {} for lang in LANGS}
         self.bases, self.uniques, self.affixes = {}, {}, {lang: {} for lang in LANGS}
         self.entries, self.mod_affix, self.skills = [], {}, {}
+        self.blocks = {lang: {} for lang in LANGS}  # skeleton of a whole modifier -> (entry, its lines)
         self.slotted = {lang: [] for lang in LANGS}  # (pattern on the skeleton, entry, slot word)
         self._passives = None
         # English base / unique key / English gem name -> names in every language.
@@ -160,6 +163,7 @@ class Terms:
                              gen=mod["generation_type"])
             if mod.get("affix"):
                 self.mod_affix[mod_id] = mod["affix"]["en"]
+            self.add_previous("mod", mod_id, mod, set(mod["classes"]), gen=mod.get("generation_type"))
             for lang in LANGS:
                 if mod.get("affix"):
                     self.affixes[lang].setdefault(mod["affix"][lang], set()).add(mod["affix"]["en"])
@@ -180,25 +184,28 @@ class Terms:
                         self.skills.setdefault((lang, gem[lang]), gem["en"])
                 self.names["skill"].setdefault(gem["en"], gem)
             for key, base in table.get("base_types", {}).items():
-                record = {"key": key, "class": item_class, **{lang: base.get(lang) for lang in LANGS}}
+                record = {"key": key, "class": item_class, "gone": bool(base.get("not_on_page")),
+                          **{lang: base.get(lang) for lang in LANGS}}
                 self.names["base"].setdefault(base["en"], record)
                 for lang in LANGS:
                     if base.get(lang):
                         self.bases.setdefault((lang, base[lang]), []).append(record)
+                former_names(base, record, self.bases)
                 for number, implicit in enumerate(base["implicits"]):
-                    self.add("implicit", f"{key}#{number}",
-                             {lang: [implicit[lang]] for lang in LANGS if implicit.get(lang)}, [], {item_class})
+                    self.add("implicit", f"{key}#{number}", split_lines(implicit), [], {item_class})
+                self.add_previous("implicit", f"{key}#", base, {item_class})
             for key, unique in table.get("uniques", {}).items():
-                record = {"key": key, "class": item_class, "base": unique["base"],
+                record = {"key": key, "class": item_class, "base": unique["base"], "gone": bool(unique.get("not_on_page")),
                           **{lang: unique.get(lang) for lang in LANGS}}
                 self.names["unique"].setdefault(key, record)
                 for lang in LANGS:
                     if unique.get(lang):
                         self.uniques.setdefault((lang, unique[lang]), []).append(record)
-                for number, line in enumerate(unique["implicits"] + unique["explicits"]):
-                    entry = self.add("unique", key, {lang: [line[lang]] for lang in LANGS if line.get(lang)},
-                                     [], {item_class})
+                former_names(unique, record, self.uniques)
+                for line in unique["implicits"] + unique["explicits"]:
+                    entry = self.add("unique", key, split_lines(line), [], {item_class})
                     self.add_slotted(entry)
+                self.add_previous("unique", key, unique, {item_class})
             for rune_id, rune in table.get("socketables", {}).items():
                 for line in rune["lines"]:
                     key = (rune_id, line["section"], tuple(line["en"]))
@@ -207,6 +214,37 @@ class Terms:
                     else:
                         socketables[key] = self.add("socketable", rune_id, line, line["ranges"], {item_class},
                                                     section=line["section"])
+                for line in rune.get("previous", []):
+                    key = (rune_id, line["section"], tuple(line["en"]), tuple(line.get("zh_hans") or ()))
+                    if key in socketables:
+                        socketables[key]["classes"].add(item_class)
+                    else:
+                        socketables[key] = self.add("socketable", rune_id, line, line["ranges"], {item_class},
+                                                    section=line["section"], previous=True)
+        # One Chinese name can be a current item's and that of the item it replaced ("隐士束衣": Hermit Garb,
+        # formerly Anchorite Garb): the one the pages still list comes first.
+        for records in [*self.bases.values(), *self.uniques.values()]:
+            records.sort(key=lambda record: (record["gone"], record["en"].startswith("[DNT")))  # DNT: not in the game
+        # Names the class pages lack in Simplified, from the item's own cn page.
+        pages = directory / "pages/passive_pages.json"
+        if pages.exists():
+            for item in json.loads(pages.read_text(encoding="utf-8")).get("items", {}).values():
+                known = {"base": self.bases, "unique": self.uniques}.get(item.get("kind"))
+                if known is None or not CJK.search(item.get("zh_hans") or ""):
+                    continue
+                record = next((r for (lang, name), records in known.items() if (lang, name) == ("en", item["en"])
+                               for r in records), None)
+                record = record or {"key": item["slug"], "class": None, "base": {"en": None}, "gone": False, "en": item["en"],
+                                    "zh_hans": item["zh_hans"]}
+                for lang in ("zh_hans", "en"):
+                    if record not in known.setdefault((lang, item[lang]), []):
+                        known[(lang, item[lang])].append(record)
+        # Radius jewel modifiers no jewel page lists (any more), as the Tencent trade site words them.
+        radius = directory / "pages/trade_radius_lines.json"
+        if radius.exists():
+            for stat, line in json.loads(radius.read_text(encoding="utf-8"))["lines"].items():
+                if skeleton(line["zh_hans"][0]) not in self.index["zh_hans"]:
+                    self.add("mod", f"trade/{stat}", line, [], {"Jewels"})
         # Gem names from before 1.0 (older shares), mapped to the 1.0 English name; read after the
         # current names, so a current name always wins.
         previous = directory.parent / "previous-names/gems_before_1_0.json"
@@ -216,11 +254,26 @@ class Terms:
                     if gem.get(lang):
                         self.skills.setdefault((lang, gem[lang]), gem["en"])
 
-    def add(self, kind, entry_id, texts, ranges, classes, gen=None, section=None):
+    def add_previous(self, kind, entry_id, record, classes, gen=None):
+        """Wordings the table had before the current one (poe2db_terms.merge_record)."""
+        for line in record.get("previous", []):
+            entry = self.add(kind, entry_id, split_lines(line), line.get("ranges") or [], classes, gen=gen, previous=True)
+            if kind == "unique":
+                self.add_slotted(entry)  # the pages can stop showing the slot ("+# to Level of all Skills")
+
+    def add(self, kind, entry_id, texts, ranges, classes, gen=None, section=None, previous=False):
         entry = {"kind": kind, "id": entry_id, "texts": {lang: list(texts.get(lang) or []) for lang in LANGS},
                  "ranges": [tuple(r) for r in ranges], "classes": classes,
                  "gen": gen or texts.get("generation_type"), "affix": texts.get("affix"),
-                 "section": section}
+                 "section": section, "previous": previous}
+        counts = {lang: [line.count("#") for line in entry["texts"][lang]] for lang in LANGS if entry["texts"][lang]}
+        if kind == "unique" and any(count != counts.get("en") for count in counts.values()):
+            # A modifier the languages break into lines differently: only matched whole (match_blocks).
+            self.entries.append(entry)
+            for lang in counts:
+                lines = entry["texts"][lang]
+                self.blocks[lang].setdefault(skeleton("".join(lines)), []).append((entry, len(lines)))
+            return entry
         for lang in ("en", "zh_hant"):
             # Some rune lines are split in two on one page and not the other.
             if len(entry["texts"][lang]) > 1 and len(entry["texts"]["zh_hans"]) == 1:
@@ -270,6 +323,18 @@ class Terms:
         return next(iter(names)) if len(names) == 1 else None
 
 
+
+
+def split_lines(record):
+    """{lang: lines} of a table text: a list of lines, or one string ("\n" between lines)."""
+    return {lang: record[lang].split("\n") if isinstance(record[lang], str) else record[lang]
+            for lang in LANGS if record.get(lang)}
+
+
+def former_names(entry, record, index):
+    for lang, names in (entry.get("previous_names") or {}).items():
+        for name in names:
+            index.setdefault((lang, name), []).append(record)
 
 
 _TERMS = None
@@ -406,6 +471,7 @@ def match_line(body, flags, lang, context, header=None, block=None):
         lambda c: context.get("class") in c[0]["classes"],
         lambda c: c[0]["kind"] != "socketable"
         or c[0]["section"] == ("bonded" if context.get("bonded") else "socketable"),
+        lambda c: not c[0]["previous"],
         lambda c: header.get("gen") is not None and c[0]["gen"] == header["gen"],
         lambda c: bool(header.get("name")) and (c[0]["affix"] or {}).get(lang) == header["name"],
         lambda c: role is not None or c[0]["gen"] in ("1", "2"),
@@ -448,6 +514,42 @@ def match_slotted(body, lang, values, context):
     if missing:
         return None, [], "unrecognized", "名称不在编年史宝石表/天赋表中：" + "、".join(sorted(set(missing)))
     return None
+
+
+def match_blocks(results, lang, context):
+    """Unique modifiers written in other lines than the English ones: consecutive lines of a section that
+    are together one modifier. The English text goes on the first line, the others are joined to it."""
+    index = terms().blocks[lang]
+    if not index or not context.get("unique"):
+        return
+    start = 0
+    while start < len(results):
+        for size in (3, 2, 1):
+            lines = results[start:start + size]
+            if len(lines) < size or any(r["kind"] != "modifier" or r["section"] != lines[0]["section"]
+                                        or r["english"] is not None for r in lines):
+                continue
+            body = "".join(LINE_FLAGS.sub("", r["text"]) for r in lines)
+            values = numbers(tokens(body.translate(PUNCTUATION)))
+            found = {}
+            for entry, count in index.get(skeleton(body), []):
+                whole = {"texts": {k: ["".join(v)] for k, v in entry["texts"].items()}}
+                slots = fit(whole, 0, lang, values) if count == size and entry["id"] == context["unique"] else None
+                if slots is not None:
+                    slots = iter(slots)
+                    text = "\n".join(render(line, slots) for line in entry["texts"]["en"])
+                    found.setdefault(text.casefold(), text)
+            if len(found) != 1:
+                continue
+            flags = LINE_FLAGS.search(lines[0]["text"])
+            flag = f" ({flags.group(1)})" if flags else ""
+            lines[0].update(english="\n".join(x + flag for x in next(iter(found.values())).split("\n")),
+                            status="matched", ids=[f"unique:{context['unique']}"])
+            for line in lines[1:]:
+                line.update(kind="joined", status="dropped", ids=lines[0]["ids"], note="与上一行是同一条词缀")
+            start += size - 1
+            break
+        start += 1
 
 
 def parse_header(text):
@@ -521,12 +623,20 @@ def translate_names(names, lang, rarity):
             # 1.0 adds base variants (e.g. Runemastered Shaman Mantle for Reverie's
             # Shaman Mantle); prefer an exact base, else accept the unique by name.
             uniques = [u for u in named if bases and u["base"]["en"] == bases[0]["en"]] or \
-                [u for u in named if bases and u["base"]["en"] in bases[0]["en"]] or named
+                [u for u in named if bases and u["base"]["en"] and u["base"]["en"] in bases[0]["en"]] or named
             if uniques:
                 context["unique"] = uniques[0]["key"]
+                # Two base types can share a Chinese name (隐士束衣: Hermit Garb and Anchorite Garb).
+                same = next((b for b in bases for u in uniques if u["base"]["en"] == b["en"]), None)
+                if same and same is not bases[0]:
+                    bases = [same]
+                    uniques = [u for u in uniques if u["base"]["en"] == same["en"]]
+                    context.update({"unique": uniques[0]["key"], "class": same["class"], "base": same["en"],
+                                    "base_key": same["key"]})
+                    base_line.update(english=same["en"], ids=[f"base:{same['key']}"])
                 context.setdefault("class", uniques[0]["class"])
                 note = None
-                if bases and uniques[0]["base"]["en"] != bases[0]["en"]:
+                if bases and uniques[0]["base"]["en"] and uniques[0]["base"]["en"] != bases[0]["en"]:
                     note = f"表中该传奇的基底是 {uniques[0]['base']['en']}"
                 name.update(english=uniques[0]["en"], status="matched", note=note,
                             ids=sorted({f"unique:{u['key']}" for u in uniques}))
@@ -633,6 +743,7 @@ def parse_item(text, lang=None):
 
     # Pass 2: translate with the item context (class, unique) known.
     context = translate_names(names, lang, rarity)
+    match_blocks(results, lang, context)
     for result in results:
         key, value = split_spec(result["text"])
         if result["kind"] == "header" and key == "Item Class":
@@ -644,9 +755,13 @@ def parse_item(text, lang=None):
             value = value.translate(PUNCTUATION).strip()
             if key.endswith("Damage"):
                 value = DAMAGE_RANGE.sub(r"\1-\2", value)
+            if key == "Radius":
+                value = RADII.get(value, value)
             english = translate_requirements(value) if key == "Requires" else f"{key}: {value}"
             if english and not CJK.search(english):
                 result.update(english=english, status="matched")
+        elif result["kind"] == "modifier" and result["status"] == "matched":
+            result.pop("block", None)
         elif result["kind"] == "modifier":
             body, flags, unscalable = result["text"], [], False
             while True:
@@ -706,6 +821,7 @@ def parse_item(text, lang=None):
 
     join_unique_lines(results)
     for result in results:
+        result.pop("block", None)  # left on the lines match_blocks joined
         if result["status"] is None:
             result.update(status="unrecognized", note=result["note"] or "无法识别")
     drop_descriptions(results, rarity)
@@ -718,6 +834,12 @@ def parse_item(text, lang=None):
             output.append(result["english"])
     while output and output[-1] == SEPARATOR:
         output.pop()
+    if (context.get("base") or "").startswith("Time-Lost ") and not any(
+            re.match(r"Radius: [A-Za-z]", line) for line in output):
+        # PoB gives a radius jewel no effect at all without this line. The base radius is small; the
+        # modifiers that upgrade it ("Upgrades Radius to Large") are read on their own.
+        place = next((i for i, line in enumerate(output) if line == SEPARATOR), len(output))
+        output[place:place] = [SEPARATOR, "Radius: Small"]
     prices = [price_note(r["text"], lang) for r in results if r["kind"] == "price"]
     return {
         "language": lang, "rarity": rarity, "item_class": context.get("class"),

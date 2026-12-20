@@ -287,6 +287,44 @@ class CarryForwardTests(unittest.TestCase):
         self.assertEqual(tables["Staves"]["mods"], {"New": {"zh_hans": ["加"]}, "Same": {"zh_hans": ["旧"]}})
 
 
+class MergeTests(unittest.TestCase):
+    """A refresh takes the pages' text and keeps the former wording beside it."""
+
+    def test_mod_wording(self):
+        old = {"en": ["#% increased Duration"], "zh_hans": ["持续时间延长 #%"], "ranges": [[1, 2]]}
+        new = {"en": ["#% increased Duration"], "zh_hans": ["持续时间提高 #%"], "ranges": [[1, 2]]}
+        merged = terms.merge_record("mods", new, old, {})
+        self.assertEqual(merged["zh_hans"], ["持续时间提高 #%"])
+        self.assertEqual([p["zh_hans"] for p in merged["previous"]], [["持续时间延长 #%"]])
+        # The next refresh, with nothing changed, keeps it.
+        again = terms.merge_record("mods", new, merged, {})
+        self.assertEqual(again, merged)
+        # The Tencent trade site words it the former way: that text stays in front.
+        client = terms.client_wordings({"a": {"en": "#% increased Duration", "zh": "持续时间延长 #%"}})
+        merged = terms.merge_record("mods", new, old, client)
+        self.assertEqual((merged["zh_hans"], merged["previous"][0]["zh_hans"]), (["持续时间延长 #%"], ["持续时间提高 #%"]))
+        self.assertEqual(terms.merge_record("mods", new, merged, client), merged)
+        self.assertNotIn("previous", terms.merge_record("mods", new, dict(new), client))
+
+    def test_unique_lines_and_names(self):
+        old = {"en": "U", "zh_hans": "旧名", "explicits": [{"en": "+# to Strength", "zh_hans": "+# 力量"},
+                                                          {"en": "Gone", "zh_hans": "已删"}], "implicits": []}
+        new = {"en": "U", "zh_hans": "新名", "explicits": [{"en": "+# to Strength", "zh_hans": "+# to Strength"}],
+               "implicits": []}
+        merged = terms.merge_record("uniques", new, old, {})
+        self.assertEqual((merged["zh_hans"], merged["previous_names"]), ("新名", {"zh_hans": ["旧名"]}))
+        self.assertEqual(merged["explicits"][0]["zh_hans"], "+# 力量")  # the page shows English
+        self.assertEqual([p["zh_hans"] for p in merged["previous"]], ["已删", "+# to Strength"])
+        self.assertEqual(terms.merge_record("uniques", {**new, "zh_hans": "U"}, old, {})["zh_hans"], "旧名")
+
+    def test_rune_lines(self):
+        line = {"en": ["Gain #%"], "zh_hans": ["获得等同于#%"], "ranges": [[1, 1]], "section": "socketable"}
+        was = {**line, "zh_hans": ["获得相当于 #%"]}
+        merged = terms.merge_record("socketables", {"name": {"en": "R", "zh_hans": "符"}, "lines": [line]},
+                                    {"name": {"en": "R", "zh_hans": "符"}, "lines": [was]}, {})
+        self.assertEqual((merged["lines"], merged["previous"]), ([line], [was]))
+
+
 class BuildTests(unittest.TestCase):
     def test_main_writes_table_and_reports(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -327,24 +365,50 @@ class BuildTests(unittest.TestCase):
 
 
 class P05bTableTests(unittest.TestCase):
-    def test_unique_kept_when_only_traditional_breaks_lines_differently(self):
+    @staticmethod
+    def unique(name, base, *mods):
+        """mods: (lines, ranges)"""
+        return {"X": {"name": name, "base": base, "implicits": [], "explicits": [(list(l), list(r)) for l, r in mods]}}
+
+    def test_modifier_broken_differently_pairs_whole(self):
         # From Nothing (PoE2DB 1.0): us and cn have two lines, the tw page writes them as one.
-        us = {"From_Nothing": {"name": "From Nothing", "base": "Diamond", "implicits": [],
-                               "explicits": ["Passives in Radius of Passive Skill can be Allocated",
-                                             "without being connected to your tree"]}}
-        cn = {"From_Nothing": {"name": "无根之源", "base": "宝钻", "implicits": [],
-                               "explicits": ["Passive Skill范围内的天赋可以在", "未连结至天赋树的情况下配置"]}}
-        tw = {"From_Nothing": {"name": "從無到有", "base": "鑽石", "implicits": [],
-                               "explicits": ["範圍Passive Skill內的天賦可以在沒有連結你的天賦樹下被配置"]}}
+        us = self.unique("From Nothing", "Diamond", (["Passives in Radius of Passive Skill can be Allocated",
+                                                      "without being connected to your tree"], []))
+        cn = self.unique("无根之源", "宝钻", (["Passive Skill范围内的天赋可以在", "未连结至天赋树的情况下配置"], []))
+        tw = self.unique("從無到有", "鑽石", (["範圍Passive Skill內的天賦可以在沒有連結你的天賦樹下被配置"], []))
         pairs, mismatches = terms.pair_items(us, cn, "unique", tw)
-        self.assertEqual(pairs["From_Nothing"]["explicits"][1],
-                         {"en": "without being connected to your tree", "zh_hans": "未连结至天赋树的情况下配置"})
-        self.assertEqual(pairs["From_Nothing"]["zh_hant"], "從無到有")
-        self.assertEqual(mismatches[0]["kept_without"], ["zh_hant"])
-        # When the Simplified side disagrees the item is still left out.
-        cn["From_Nothing"]["explicits"] = cn["From_Nothing"]["explicits"][:1]
-        pairs, mismatches = terms.pair_items(us, cn, "unique", tw)
-        self.assertEqual((pairs, "kept_without" in mismatches[0]), ({}, False))
+        self.assertEqual(mismatches, [])
+        self.assertEqual(pairs["X"]["explicits"][1:], [
+            {"en": "without being connected to your tree", "zh_hans": "未连结至天赋树的情况下配置"},
+            {"en": "Passives in Radius of Passive Skill can be Allocated\nwithout being connected to your tree",
+             "zh_hant": "範圍Passive Skill內的天賦可以在沒有連結你的天賦樹下被配置"}])
+
+    def test_numbers_on_other_lines_pair_whole(self):
+        # Hiltless: was left out of the table altogether.
+        us = self.unique("Hiltless", "Arced Blade", (["#% increased Attack Speed"], [[8.0, 12.0]]),
+                         (["Attacks that consume Blood-Soaked deal # to # Added Physical",
+                           "Damage per 10 Blood Loss on you"], [[3.0, 3.0], [6.0, 6.0]]))
+        cn = self.unique("无击", "弧刃长剑", (["攻击速度提高 #%"], [[8.0, 12.0]]),
+                         (["你每有 10 点失血，消耗浸血的攻击", "附加 # 到 # 点物理伤害"], [[3.0, 3.0], [6.0, 6.0]]))
+        pairs, mismatches = terms.pair_items(us, cn, "unique")
+        self.assertEqual(mismatches, [])
+        self.assertEqual(pairs["X"]["explicits"], [
+            {"en": "#% increased Attack Speed", "zh_hans": "攻击速度提高 #%"},
+            {"en": "Attacks that consume Blood-Soaked deal # to # Added Physical\nDamage per 10 Blood Loss on you",
+             "zh_hans": "你每有 10 点失血，消耗浸血的攻击\n附加 # 到 # 点物理伤害"}])
+
+    def test_constant_only_one_language_shows(self):
+        us = self.unique("Collapsing Horizon", "Staff", (["Trigger skills refund half of Energy spent"], []))
+        cn = self.unique("崩塌视界", "杖", (["触发技能有 #% 的几率返还消耗能量的一半"], [[100.0, 100.0]]))
+        pairs, mismatches = terms.pair_items(us, cn, "unique")
+        self.assertEqual((pairs["X"]["explicits"][0]["zh_hans"], mismatches), ("触发技能有 100% 的几率返还消耗能量的一半", []))
+
+    def test_only_the_modifier_that_disagrees_is_left_without_chinese(self):
+        us = self.unique("A", "B", (["+# to Strength"], [[1.0, 2.0]]), (["+# to Dexterity"], [[1.0, 2.0]]))
+        cn = self.unique("甲", "乙", (["+# 力量"], [[1.0, 2.0]]), (["+# 敏捷"], [[1.0, 9.0]]))
+        pairs, mismatches = terms.pair_items(us, cn, "unique")
+        self.assertEqual(pairs["X"]["explicits"], [{"en": "+# to Strength", "zh_hans": "+# 力量"}, {"en": "+# to Dexterity"}])
+        self.assertEqual(len(mismatches[0]["problems"]), 1)
 
     def test_cannon_base_page_feeds_crossbow_mods(self):
         self.assertIn("Trarthan_Cannon", terms.SUBPAGES["Crossbows"])
@@ -387,6 +451,38 @@ class SingleBasePageTests(unittest.TestCase):
         mod, = table["mods"].values()   # the row of raw stat names has no game text
         self.assertEqual((mod["en"], mod["zh_hans"], mod["ranges"], mod["generation_type"]),
                          (["#% increased Movement Speed while in Stealth"], ["潜行时移动速度提高 #%"], [[4.0, 5.0]], "1"))
+
+
+class RadiusJewelTests(unittest.TestCase):
+    def test_raw_stat_names_are_not_modifier_text(self):
+        self.assertEqual(terms.parse_mod_text(
+            'Upgrades Radius to Medium<br><span class="secondary">local jewel effect base radius [150]</span>'),
+            (["Upgrades Radius to Medium"], []))
+
+    def test_pob_modifiers_get_the_words_pob_adds_when_it_loads(self):
+        row = ('\t["{0}"] = {{ type = "Prefix", affix = "A", "(1-2)% increased Armour", statOrder = {{ 1 }}, level = 1, '
+               'group = "G", weightKey = {{ "jewel", }}, weightVal = {{ 0 }}, modTags = {{  }}, {1}tradeHashes = {{  }} }},\n')
+        with tempfile.TemporaryDirectory() as tmp:
+            data = Path(tmp) / "src/Data"
+            data.mkdir(parents=True)
+            (data / "ModJewel.lua").write_text(
+                row.format("Small", "nodeType = 1, ") + row.format("Notable", "nodeType = 2, ") + row.format("Plain", ""),
+                encoding="utf-8")
+            mods = terms.load_pob_mods(tmp)
+        self.assertEqual({k: v["lines"] for k, v in mods.items()}, {
+            "Small": ["Small Passive Skills in Radius also grant (1-2)% increased Armour"],
+            "Notable": ["Notable Passive Skills in Radius also grant (1-2)% increased Armour"],
+            "Plain": ["(1-2)% increased Armour"]})
+
+    def test_trade_lines_get_the_sign_items_show(self):
+        stats = {"explicit.stat_1": {"en": "Small Passive Skills in Radius also grant # to maximum Life",
+                                     "zh": "范围内的小型天赋同时提供 # 生命上限"},
+                 "fractured.stat_1": {"en": "Small Passive Skills in Radius also grant # to maximum Life",
+                                      "zh": "范围内的小型天赋同时提供 # 生命上限"},
+                 "explicit.stat_2": {"en": "# to maximum Life", "zh": "# 生命上限"}}
+        self.assertEqual(terms.trade_radius_lines(stats), {"stat_1": {
+            "en": ["Small Passive Skills in Radius also grant +# to maximum Life"],
+            "zh_hans": ["范围内的小型天赋同时提供 # 生命上限"]}})
 
 
 if __name__ == "__main__":

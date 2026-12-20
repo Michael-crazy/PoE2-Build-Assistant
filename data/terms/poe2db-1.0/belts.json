@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Belts",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Belts",
     "file": "us/Belts.html",
-    "fetched": "2026-12-18T17:08:31+08:00"
+    "fetched": "2026-12-20T11:27:42+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Belts",
     "file": "cn/Belts.html",
-    "fetched": "2026-12-18T17:08:36+08:00"
+    "fetched": "2026-12-20T11:27:46+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Belts",
     "file": "tw/Belts.html",
-    "fetched": "2026-12-18T17:08:41+08:00"
+    "fetched": "2026-12-20T11:27:50+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -37,22 +37,33 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 9,
+   "mismatches": 8,
    "mods": 292,
    "socketables": 0,
    "base_types": 21,
-   "uniques": 24,
+   "uniques": 25,
    "page_entries": 322,
    "pob_joined": 292,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 348,
+   "pob_only": 352,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 50,
+     "differ": 16,
+     "absent": 15
+    },
+    "names": {
+     "agree": 33,
+     "differ": 0,
+     "absent": 9
+    }
+   },
    "kept_from_previous": {
     "mods": 1,
-    "uniques": 5
+    "uniques": 4
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "AbyssModArmourJewelleryAmanamuSuffixFireChaosResistance": {
@@ -621,7 +632,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Life Regeneration rate during Effect of any Life Flask"
+     ],
+     "zh_hans": [
+      "任意生命药剂生效期间，生命再生速度提高 #%"
+     ],
+     "zh_hant": [
+      "在任何生命藥劑效果期間，增加#%生命回復率"
+     ],
+     "ranges": [
+      [
+       20.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModBeltUlamanSuffixReducedSlowPotencySelfIfCharmedRecently": {
    "id": "AbyssModBeltUlamanSuffixReducedSlowPotencySelfIfCharmedRecently",
@@ -635,8 +665,8 @@
    ],
    "ranges": [
     [
-     17.0,
-     25.0
+     25.0,
+     17.0
     ]
    ],
    "zh_hans": [
@@ -687,7 +717,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% reduced Ignite Duration on you"
+     ],
+     "zh_hans": [
+      "你被点燃的持续时间缩短 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的點燃持續時間"
+     ],
+     "ranges": [
+      [
+       20.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModBootsAndBeltKurgalSuffixReducedBleedDurationSelf": {
    "id": "AbyssModBootsAndBeltKurgalSuffixReducedBleedDurationSelf",
@@ -701,12 +750,12 @@
    ],
    "ranges": [
     [
-     20.0,
-     30.0
+     30.0,
+     20.0
     ]
    ],
    "zh_hans": [
-    "受到流血的持续时间降低 #%"
+    "受到流血的持续时间缩短 #%"
    ],
    "zh_hant": [
     "減少#%你身上的流血持續時間"
@@ -720,7 +769,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% reduced Duration of Bleeding on You"
+     ],
+     "zh_hans": [
+      "受到流血的持续时间降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的流血持續時間"
+     ],
+     "ranges": [
+      [
+       20.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModBootsAndBeltUlamanSuffixReducedPoisonDurationSelf": {
    "id": "AbyssModBootsAndBeltUlamanSuffixReducedPoisonDurationSelf",
@@ -734,12 +802,12 @@
    ],
    "ranges": [
     [
-     20.0,
-     30.0
+     30.0,
+     20.0
     ]
    ],
    "zh_hans": [
-    "你受到的中毒持续时间降低 #%"
+    "你受到的中毒持续时间缩短 #%"
    ],
    "zh_hant": [
     "減少#%你身上的中毒持續時間"
@@ -753,7 +821,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% reduced Poison Duration on you"
+     ],
+     "zh_hans": [
+      "你受到的中毒持续时间降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的中毒持續時間"
+     ],
+     "ranges": [
+      [
+       20.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "AlloyEffectOfResistanceMods1": {
    "id": "AlloyEffectOfResistanceMods1",
@@ -1668,7 +1755,7 @@
     "增加#%藥劑魔力恢復率"
    ],
    "affix": {
-    "en": "Galvanizing",
+    "en": "Galvanising",
     "zh_hans": "通电的",
     "zh_hant": "刺激的"
    },
@@ -1940,7 +2027,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charm Effect Duration"
+     ],
+     "zh_hans": [
+      "咒符效果的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%護符效果持續時間"
+     ],
+     "ranges": [
+      [
+       4.0,
+       9.0
+      ]
+     ]
+    }
+   ]
   },
   "BeltIncreasedCharmDuration2": {
    "id": "BeltIncreasedCharmDuration2",
@@ -1973,7 +2079,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charm Effect Duration"
+     ],
+     "zh_hans": [
+      "咒符效果的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%護符效果持續時間"
+     ],
+     "ranges": [
+      [
+       10.0,
+       15.0
+      ]
+     ]
+    }
+   ]
   },
   "BeltIncreasedCharmDuration3": {
    "id": "BeltIncreasedCharmDuration3",
@@ -2006,7 +2131,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charm Effect Duration"
+     ],
+     "zh_hans": [
+      "咒符效果的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%護符效果持續時間"
+     ],
+     "ranges": [
+      [
+       16.0,
+       21.0
+      ]
+     ]
+    }
+   ]
   },
   "BeltIncreasedCharmDuration4": {
    "id": "BeltIncreasedCharmDuration4",
@@ -2039,7 +2183,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charm Effect Duration"
+     ],
+     "zh_hans": [
+      "咒符效果的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%護符效果持續時間"
+     ],
+     "ranges": [
+      [
+       22.0,
+       27.0
+      ]
+     ]
+    }
+   ]
   },
   "BeltIncreasedCharmDuration5": {
    "id": "BeltIncreasedCharmDuration5",
@@ -2072,7 +2235,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charm Effect Duration"
+     ],
+     "zh_hans": [
+      "咒符效果的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%護符效果持續時間"
+     ],
+     "ranges": [
+      [
+       28.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "BeltIncreasedFlaskChargesGained1": {
    "id": "BeltIncreasedFlaskChargesGained1",
@@ -2284,8 +2466,8 @@
    ],
    "ranges": [
     [
-     8.0,
-     10.0
+     10.0,
+     8.0
     ]
    ],
    "zh_hans": [
@@ -2317,8 +2499,8 @@
    ],
    "ranges": [
     [
-     11.0,
-     13.0
+     13.0,
+     11.0
     ]
    ],
    "zh_hans": [
@@ -2350,8 +2532,8 @@
    ],
    "ranges": [
     [
-     14.0,
-     16.0
+     16.0,
+     14.0
     ]
    ],
    "zh_hans": [
@@ -2383,8 +2565,8 @@
    ],
    "ranges": [
     [
-     17.0,
-     19.0
+     19.0,
+     17.0
     ]
    ],
    "zh_hans": [
@@ -2416,8 +2598,8 @@
    ],
    "ranges": [
     [
-     20.0,
-     22.0
+     22.0,
+     20.0
     ]
    ],
    "zh_hans": [
@@ -2449,8 +2631,8 @@
    ],
    "ranges": [
     [
-     23.0,
-     25.0
+     25.0,
+     23.0
     ]
    ],
    "zh_hans": [
@@ -2482,8 +2664,8 @@
    ],
    "ranges": [
     [
-     8.0,
-     10.0
+     10.0,
+     8.0
     ]
    ],
    "zh_hans": [
@@ -2515,8 +2697,8 @@
    ],
    "ranges": [
     [
-     11.0,
-     13.0
+     13.0,
+     11.0
     ]
    ],
    "zh_hans": [
@@ -2548,8 +2730,8 @@
    ],
    "ranges": [
     [
-     14.0,
-     16.0
+     16.0,
+     14.0
     ]
    ],
    "zh_hans": [
@@ -2581,8 +2763,8 @@
    ],
    "ranges": [
     [
-     17.0,
-     19.0
+     19.0,
+     17.0
     ]
    ],
    "zh_hans": [
@@ -2614,8 +2796,8 @@
    ],
    "ranges": [
     [
-     20.0,
-     22.0
+     22.0,
+     20.0
     ]
    ],
    "zh_hans": [
@@ -2647,8 +2829,8 @@
    ],
    "ranges": [
     [
-     23.0,
-     25.0
+     25.0,
+     23.0
     ]
    ],
    "zh_hans": [
@@ -2676,7 +2858,7 @@
    "generation_type": "2",
    "level": 22,
    "en": [
-    "#% increased Cast Speed during any Flask Effect"
+    "#% increased Cast Speed during any Mana Flask Effect"
    ],
    "ranges": [
     [
@@ -2685,10 +2867,10 @@
     ]
    ],
    "zh_hans": [
-    "药剂持续期间，施法速度提高 #%"
+    "任何魔力药剂效果持续期间，施法速度提高 #%"
    ],
    "zh_hant": [
-    "在任何藥劑效果期間，增加#%施放速度"
+    "在任何藥劑效果期間，增加#%施法速度"
    ],
    "affix": {
     "en": "of Hurrying",
@@ -2699,7 +2881,26 @@
     "breach_caster"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Cast Speed during any Flask Effect"
+     ],
+     "zh_hans": [
+      "药剂持续期间，施法速度提高 #%"
+     ],
+     "zh_hant": [
+      "在任何藥劑效果期間，增加#%施放速度"
+     ],
+     "ranges": [
+      [
+       8.0,
+       10.0
+      ]
+     ]
+    }
+   ]
   },
   "CastSpeedDuringManaFlaskEffect2": {
    "id": "CastSpeedDuringManaFlaskEffect2",
@@ -2709,7 +2910,7 @@
    "generation_type": "2",
    "level": 41,
    "en": [
-    "#% increased Cast Speed during any Flask Effect"
+    "#% increased Cast Speed during any Mana Flask Effect"
    ],
    "ranges": [
     [
@@ -2718,10 +2919,10 @@
     ]
    ],
    "zh_hans": [
-    "药剂持续期间，施法速度提高 #%"
+    "任何魔力药剂效果持续期间，施法速度提高 #%"
    ],
    "zh_hant": [
-    "在任何藥劑效果期間，增加#%施放速度"
+    "在任何藥劑效果期間，增加#%施法速度"
    ],
    "affix": {
     "en": "of Quickening",
@@ -2732,7 +2933,26 @@
     "breach_caster"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Cast Speed during any Flask Effect"
+     ],
+     "zh_hans": [
+      "药剂持续期间，施法速度提高 #%"
+     ],
+     "zh_hant": [
+      "在任何藥劑效果期間，增加#%施放速度"
+     ],
+     "ranges": [
+      [
+       11.0,
+       13.0
+      ]
+     ]
+    }
+   ]
   },
   "CastSpeedDuringManaFlaskEffect3": {
    "id": "CastSpeedDuringManaFlaskEffect3",
@@ -2742,7 +2962,7 @@
    "generation_type": "2",
    "level": 59,
    "en": [
-    "#% increased Cast Speed during any Flask Effect"
+    "#% increased Cast Speed during any Mana Flask Effect"
    ],
    "ranges": [
     [
@@ -2751,10 +2971,10 @@
     ]
    ],
    "zh_hans": [
-    "药剂持续期间，施法速度提高 #%"
+    "任何魔力药剂效果持续期间，施法速度提高 #%"
    ],
    "zh_hant": [
-    "在任何藥劑效果期間，增加#%施放速度"
+    "在任何藥劑效果期間，增加#%施法速度"
    ],
    "affix": {
     "en": "of Hastening",
@@ -2765,7 +2985,26 @@
     "breach_caster"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Cast Speed during any Flask Effect"
+     ],
+     "zh_hans": [
+      "药剂持续期间，施法速度提高 #%"
+     ],
+     "zh_hant": [
+      "在任何藥劑效果期間，增加#%施放速度"
+     ],
+     "ranges": [
+      [
+       14.0,
+       16.0
+      ]
+     ]
+    }
+   ]
   },
   "CastSpeedDuringManaFlaskEffect4": {
    "id": "CastSpeedDuringManaFlaskEffect4",
@@ -2775,7 +3014,7 @@
    "generation_type": "2",
    "level": 76,
    "en": [
-    "#% increased Cast Speed during any Flask Effect"
+    "#% increased Cast Speed during any Mana Flask Effect"
    ],
    "ranges": [
     [
@@ -2784,10 +3023,10 @@
     ]
    ],
    "zh_hans": [
-    "药剂持续期间，施法速度提高 #%"
+    "任何魔力药剂效果持续期间，施法速度提高 #%"
    ],
    "zh_hant": [
-    "在任何藥劑效果期間，增加#%施放速度"
+    "在任何藥劑效果期間，增加#%施法速度"
    ],
    "affix": {
     "en": "of Accelerating",
@@ -2798,7 +3037,26 @@
     "breach_caster"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Cast Speed during any Flask Effect"
+     ],
+     "zh_hans": [
+      "药剂持续期间，施法速度提高 #%"
+     ],
+     "zh_hant": [
+      "在任何藥劑效果期間，增加#%施放速度"
+     ],
+     "ranges": [
+      [
+       17.0,
+       19.0
+      ]
+     ]
+    }
+   ]
   },
   "ChaosResist1": {
    "id": "ChaosResist1",
@@ -3535,7 +3793,7 @@
     ]
    ],
    "zh_hans": [
-    "该装备的闪避值提高 #%"
+    "闪避值提高 #%"
    ],
    "zh_hant": [
     "增加#%閃避值"
@@ -3544,7 +3802,26 @@
     "corrupted"
    ],
    "essences": [],
-   "pob_file": "ModCorrupted.lua"
+   "pob_file": "ModCorrupted.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Evasion Rating"
+     ],
+     "zh_hans": [
+      "该装备的闪避值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%閃避值"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionIncreasedLife1": {
    "id": "CorruptionIncreasedLife1",
@@ -3871,7 +4148,7 @@
     ]
    ],
    "zh_hans": [
-    "该装备的闪避值提高 #%"
+    "闪避值提高 #%"
    ],
    "zh_hant": [
     "增加#%閃避值"
@@ -3880,7 +4157,26 @@
     "corruption_upgrade"
    ],
    "essences": [],
-   "pob_file": "ModItemExclusive.lua"
+   "pob_file": "ModItemExclusive.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Evasion Rating"
+     ],
+     "zh_hans": [
+      "该装备的闪避值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%閃避值"
+     ],
+     "ranges": [
+      [
+       40.0,
+       60.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionUpgradeIncreasedLife1": {
    "id": "CorruptionUpgradeIncreasedLife1",
@@ -4810,7 +5106,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Archon Buff duration"
+     ],
+     "zh_hans": [
+      "执政官增益状态持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%統治者持續時間"
+     ],
+     "ranges": [
+      [
+       40.0,
+       50.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeBeltArchonEffect": {
    "id": "GenesisTreeBeltArchonEffect",
@@ -4853,7 +5168,7 @@
    "generation_type": "2",
    "level": 1,
    "en": [
-    "#% to gain Archon of Undeath when you create an Offering"
+    "#% chance to gain Archon of Undeath when you create an Offering"
    ],
    "ranges": [
     [
@@ -4876,7 +5191,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% to gain Archon of Undeath when you create an Offering"
+     ],
+     "zh_hans": [
+      "你生成奉献时，有 #% 的几率获得亡灵执政官"
+     ],
+     "zh_hant": [
+      "當你創造一個奉獻時，有#%機率獲得亡靈統治者"
+     ],
+     "ranges": [
+      [
+       35.0,
+       50.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeBeltChanceToNotConsumeInfusionIfLostArchonPast6Seconds": {
    "id": "GenesisTreeBeltChanceToNotConsumeInfusionIfLostArchonPast6Seconds",
@@ -4919,7 +5253,7 @@
    "generation_type": "1",
    "level": 1,
    "en": [
-    "#% increased Cold Damage if you've collected a Cold Infusion in the last 8 seconds"
+    "#% increased Cold Damage if you've collected a Cold Infusion in the past 8 seconds"
    ],
    "ranges": [
     [
@@ -4931,7 +5265,7 @@
     "若你在过去 8 秒内收集了一个冰霜灌注，冰霜伤害提高 #%"
    ],
    "zh_hant": [
-    "若你在過去8秒內拾起了冰冷灌注，增加#%冰冷傷害"
+    "若你在過去8秒內拾起過一個冰冷灌注，增加#%冰冷傷害"
    ],
    "affix": {
     "en": "Glacial",
@@ -4942,7 +5276,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Cold Damage if you've collected a Cold Infusion in the last 8 seconds"
+     ],
+     "zh_hans": [
+      "若你在过去 8 秒内收集了一个冰霜灌注，冰霜伤害提高 #%"
+     ],
+     "zh_hant": [
+      "若你在過去8秒內拾起了冰冷灌注，增加#%冰冷傷害"
+     ],
+     "ranges": [
+      [
+       41.0,
+       59.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeBeltDamageRemovedFromSpectres": {
    "id": "GenesisTreeBeltDamageRemovedFromSpectres",
@@ -4985,7 +5338,7 @@
    "generation_type": "1",
    "level": 1,
    "en": [
-    "#% increased Fire Damage if you've collected a Fire Infusion in the last 8 seconds"
+    "#% increased Fire Damage if you've collected a Fire Infusion in the past 8 seconds"
    ],
    "ranges": [
     [
@@ -4997,7 +5350,7 @@
     "若你在过去 8 秒内收集了一个火焰灌注，火焰伤害提高 #%"
    ],
    "zh_hant": [
-    "若你在過去8秒內拾起了火焰灌注，增加#%火焰傷害"
+    "若你在過去8秒內拾起過一個火焰灌注，增加#%火焰傷害"
    ],
    "affix": {
     "en": "Erupting",
@@ -5008,7 +5361,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Fire Damage if you've collected a Fire Infusion in the last 8 seconds"
+     ],
+     "zh_hans": [
+      "若你在过去 8 秒内收集了一个火焰灌注，火焰伤害提高 #%"
+     ],
+     "zh_hant": [
+      "若你在過去8秒內拾起了火焰灌注，增加#%火焰傷害"
+     ],
+     "ranges": [
+      [
+       41.0,
+       59.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeBeltLightningDamageIfLightningInfusionCollectedLast8Seconds": {
    "id": "GenesisTreeBeltLightningDamageIfLightningInfusionCollectedLast8Seconds",
@@ -5018,7 +5390,7 @@
    "generation_type": "1",
    "level": 1,
    "en": [
-    "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
+    "#% increased Lightning Damage if you've collected a Lightning Infusion in the past 8 seconds"
    ],
    "ranges": [
     [
@@ -5030,7 +5402,7 @@
     "若你在过去 8 秒内收集了一个闪电灌注，闪电伤害提高 #%"
    ],
    "zh_hant": [
-    "若你在過去8秒內拾起了閃電灌注，增加#%閃電傷害"
+    "若你在過去8秒內拾起過一個閃電灌注，增加#%閃電傷害"
    ],
    "affix": {
     "en": "Energising",
@@ -5041,7 +5413,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
+     ],
+     "zh_hans": [
+      "若你在过去 8 秒内收集了一个闪电灌注，闪电伤害提高 #%"
+     ],
+     "zh_hant": [
+      "若你在過去8秒內拾起了閃電灌注，增加#%閃電傷害"
+     ],
+     "ranges": [
+      [
+       41.0,
+       59.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeBeltMinionAdditionalProjectileChance": {
    "id": "GenesisTreeBeltMinionAdditionalProjectileChance",
@@ -5060,7 +5451,7 @@
     ]
    ],
    "zh_hans": [
-    "召唤生物有 +#% 的超越几率发射一个额外投射物"
+    "召唤生物有 +#% 的溢出几率发射一个额外投射物"
    ],
    "zh_hant": [
     "召喚物擁有+#%機率發射一個額外投射物"
@@ -5074,7 +5465,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Minions have +#% Surpassing chance to fire an additional Projectile"
+     ],
+     "zh_hans": [
+      "召唤生物有 +#% 的超越几率发射一个额外投射物"
+     ],
+     "zh_hant": [
+      "召喚物擁有+#%機率發射一個額外投射物"
+     ],
+     "ranges": [
+      [
+       50.0,
+       100.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15Seconds": {
    "id": "GenesisTreeBeltMinionDamagePerDifferentCommandSkillUsedLast15Seconds",
@@ -5140,7 +5550,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Minion Duration"
+     ],
+     "zh_hans": [
+      "召唤生物持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%召喚物持續時間"
+     ],
+     "ranges": [
+      [
+       35.0,
+       49.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeBeltMinionMeleeSplash": {
    "id": "GenesisTreeBeltMinionMeleeSplash",
@@ -5672,8 +6101,8 @@
    ],
    "ranges": [
     [
-     150.0,
-     174.0
+     160.0,
+     179.0
     ]
    ],
    "zh_hans": [
@@ -5829,7 +6258,7 @@
    "ranges": [
     [
      60.0,
-     69.0
+     79.0
     ]
    ],
    "zh_hans": [
@@ -5861,8 +6290,8 @@
    ],
    "ranges": [
     [
-     70.0,
-     84.0
+     80.0,
+     99.0
     ]
    ],
    "zh_hans": [
@@ -5894,8 +6323,8 @@
    ],
    "ranges": [
     [
-     85.0,
-     99.0
+     100.0,
+     119.0
     ]
    ],
    "zh_hans": [
@@ -5930,8 +6359,8 @@
       ],
       "ranges": [
        [
-        85.0,
-        99.0
+        100.0,
+        119.0
        ]
       ]
      }
@@ -5951,8 +6380,8 @@
    ],
    "ranges": [
     [
-     100.0,
-     119.0
+     120.0,
+     139.0
     ]
    ],
    "zh_hans": [
@@ -5987,8 +6416,8 @@
       ],
       "ranges": [
        [
-        100.0,
-        119.0
+        120.0,
+        139.0
        ]
       ]
      }
@@ -6008,8 +6437,8 @@
    ],
    "ranges": [
     [
-     120.0,
-     149.0
+     140.0,
+     159.0
     ]
    ],
    "zh_hans": [
@@ -8050,7 +8479,7 @@
     "所有召唤生物技能等级 +#"
    ],
    "zh_hant": [
-    "全部召喚物技能等級+#"
+    "+#全部召喚物技能等級"
    ],
    "affix": {
     "en": "of the Taskmaster",
@@ -8061,7 +8490,26 @@
     "breach_minion"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Minion Skills"
+     ],
+     "zh_hans": [
+      "所有召唤生物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部召喚物技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "MinionGemLevelBelt2": {
    "id": "MinionGemLevelBelt2",
@@ -8083,7 +8531,7 @@
     "所有召唤生物技能等级 +#"
    ],
    "zh_hant": [
-    "全部召喚物技能等級+#"
+    "+#全部召喚物技能等級"
    ],
    "affix": {
     "en": "of the Despot",
@@ -8094,7 +8542,26 @@
     "breach_minion"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Minion Skills"
+     ],
+     "zh_hans": [
+      "所有召唤生物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部召喚物技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "MinionImmobilisationBuildup1": {
    "id": "MinionImmobilisationBuildup1",
@@ -8787,7 +9254,26 @@
     "breach_minion"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Offering Skills have #% increased Duration"
+     ],
+     "zh_hans": [
+      "奉献技能的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "奉獻技能增加#%持續時間"
+     ],
+     "ranges": [
+      [
+       6.0,
+       15.0
+      ]
+     ]
+    }
+   ]
   },
   "OfferingDuration2": {
    "id": "OfferingDuration2",
@@ -8820,7 +9306,26 @@
     "breach_minion"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Offering Skills have #% increased Duration"
+     ],
+     "zh_hans": [
+      "奉献技能的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "奉獻技能增加#%持續時間"
+     ],
+     "ranges": [
+      [
+       16.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "OfferingDuration3": {
    "id": "OfferingDuration3",
@@ -8853,7 +9358,26 @@
     "breach_minion"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Offering Skills have #% increased Duration"
+     ],
+     "zh_hans": [
+      "奉献技能的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "奉獻技能增加#%持續時間"
+     ],
+     "ranges": [
+      [
+       26.0,
+       35.0
+      ]
+     ]
+    }
+   ]
   },
   "OfferingDuration4": {
    "id": "OfferingDuration4",
@@ -8886,7 +9410,26 @@
     "breach_minion"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Offering Skills have #% increased Duration"
+     ],
+     "zh_hans": [
+      "奉献技能的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "奉獻技能增加#%持續時間"
+     ],
+     "ranges": [
+      [
+       36.0,
+       45.0
+      ]
+     ]
+    }
+   ]
   },
   "OfferingDuration5": {
    "id": "OfferingDuration5",
@@ -8919,7 +9462,26 @@
     "breach_minion"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Offering Skills have #% increased Duration"
+     ],
+     "zh_hans": [
+      "奉献技能的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "奉獻技能增加#%持續時間"
+     ],
+     "ranges": [
+      [
+       46.0,
+       55.0
+      ]
+     ]
+    }
+   ]
   },
   "RemnantGrantEffectTwiceChance1": {
    "id": "RemnantGrantEffectTwiceChance1",
@@ -9109,9 +9671,9 @@
     "法術增加#%冷卻時間恢復率"
    ],
    "affix": {
-    "en": "Imagninative",
+    "en": "Imaginative",
     "zh_hans": "想象的",
-    "zh_hant": "想像的"
+    "zh_hant": "想像力的"
    },
    "sections": [
     "breach_caster"
@@ -10324,6 +10886,13 @@
      "zh_hans": "咒符效果的持续时间提高 #%",
      "zh_hant": "增加#%護符效果持續時間"
     }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Charm Effect Duration",
+     "zh_hans": "咒符效果的持续时间延长 #%",
+     "zh_hant": "增加#%護符效果持續時間"
+    }
    ]
   },
   "Mail_Belt": {
@@ -10645,13 +11214,8 @@
     },
     {
      "en": "#% reduced Charm Effect Duration",
-     "zh_hans": "咒符效果的持续时间降低 #%",
+     "zh_hans": "咒符效果的持续时间缩短 #%",
      "zh_hant": "減少#%護符效果持續時間"
-    },
-    {
-     "en": "+# Charm Slots",
-     "zh_hans": "咒符栏 +#",
-     "zh_hant": "+#護符欄位"
     },
     {
      "en": "+# to Dexterity",
@@ -10659,9 +11223,26 @@
      "zh_hant": "+#點敏捷"
     },
     {
+     "en": "Has +# Charm Slots",
+     "zh_hans": "咒符栏 +#",
+     "zh_hant": "擁有+#護符欄位"
+    },
+    {
      "en": "#% increased Charm Charges gained",
      "zh_hans": "获得的咒符充能提高 #%",
      "zh_hant": "增加#%護符充能獲取"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% reduced Charm Effect Duration",
+     "zh_hans": "咒符效果的持续时间降低 #%",
+     "zh_hant": "減少#%護符效果持續時間"
+    },
+    {
+     "en": "+# Charm Slots",
+     "zh_hans": "咒符栏 +#",
+     "zh_hant": "+#護符欄位"
     }
    ]
   },
@@ -10725,6 +11306,11 @@
    },
    "implicits": [
     {
+     "en": "Grants Skill: Level 5 Storm Caster",
+     "zh_hans": "获得技能: 等级 5 风暴歌者",
+     "zh_hant": "賦予技能: 等級 5 風暴施法"
+    },
+    {
      "en": "Has # Charm Slots",
      "zh_hans": "具有 # 个咒符位",
      "zh_hant": "有#個護符欄位"
@@ -10742,6 +11328,11 @@
      "zh_hant": "+#最大魔力"
     },
     {
+     "en": "+#% to Cold Resistance",
+     "zh_hans": "冰霜抗性 +#%",
+     "zh_hant": "+#%冰冷抗性"
+    },
+    {
      "en": "+#% to Lightning Resistance",
      "zh_hans": "闪电抗性 +#%",
      "zh_hant": "+#%閃電抗性"
@@ -10752,9 +11343,19 @@
      "zh_hant": "#每秒生命回復"
     },
     {
+     "en": "Cannot be Chilled",
+     "zh_hans": "无法被冰缓",
+     "zh_hant": "不能被冰緩"
+    },
+    {
      "en": "Cannot be Shocked",
      "zh_hans": "无法被感电",
      "zh_hant": "不會被感電"
+    },
+    {
+     "en": "Storm Skills have +# to Limit",
+     "zh_hans": "风暴技能的上限 +#",
+     "zh_hant": "技能上限+#"
     }
    ]
   },
@@ -10889,6 +11490,11 @@
    ],
    "explicits": [
     {
+     "en": "#% increased Movement Speed",
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    {
      "en": "# to Strength",
      "zh_hans": "# 力量",
      "zh_hant": "#點力量"
@@ -10903,6 +11509,18 @@
      "zh_hans": "药剂的生命和魔力回复提高 #%",
      "zh_hant": "增加#%藥劑的生命和魔力恢復"
     },
+    {
+     "en": "You are Cursed with Despair",
+     "zh_hans": "你遭到了绝望诅咒",
+     "zh_hant": "你受到絕望詛咒"
+    },
+    {
+     "en": "You count as on Low Life",
+     "zh_hans": "你视作低血",
+     "zh_hant": "你視為貧血"
+    }
+   ],
+   "previous": [
     {
      "en": "You are considered on Low Life while at #% of maximum Life or below instead",
      "zh_hans": "达到或低于生命上限的 #% 时将你视作低血",
@@ -10986,7 +11604,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Darkness_Enthroned#3": {
    "en": "Darkness Enthroned",
@@ -11025,7 +11644,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Darkness_Enthroned#4": {
    "en": "Darkness Enthroned",
@@ -11064,7 +11684,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Darkness_Enthroned#5": {
    "en": "Darkness Enthroned",
@@ -11103,7 +11724,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Goregirdle": {
    "en": "Goregirdle",
@@ -11381,6 +12003,16 @@
      "en": "#% increased Flask Charges gained",
      "zh_hans": "获得的药剂充能提高 #%",
      "zh_hant": "增加#%藥劑充能獲取"
+    },
+    {
+     "en": "Gain # Rage when any Life Flask effect ends if you have at least 200 Strength",
+     "zh_hans": "你拥有至少 200 点力量时，任意生命药剂效果结束时获得 # 点怒火",
+     "zh_hant": "若你擁有至少200力量，任意生命藥劑效果結束時獲得#盛怒"
+    },
+    {
+     "en": "Skills which require Glory generate # Glory every\nsecond if you have used a Life Flask Recently",
+     "zh_hans": "若你近期使用过生命药剂，\n需要荣耀的技能每秒产生 # 点荣耀",
+     "zh_hant": "若你近期使用過生命藥劑，\n需求榮耀的技能會每秒生成#榮耀"
     }
    ]
   },
@@ -11389,9 +12021,9 @@
    "zh_hans": "午夜穗带",
    "zh_hant": "午夜護鏈",
    "base": {
-    "en": "Rawhide Belt",
-    "zh_hans": "生皮腰带",
-    "zh_hant": "生皮腰帶"
+    "en": "Linen Belt",
+    "zh_hans": "亚麻腰带",
+    "zh_hant": "麻布腰帶"
    },
    "implicits": [
     {
@@ -11400,9 +12032,9 @@
      "zh_hant": "有#個護符欄位"
     },
     {
-     "en": "#% increased Life Recovery from Flasks",
-     "zh_hans": "药剂的生命回复提高 #%",
-     "zh_hant": "增加#%藥劑的生命恢復"
+     "en": "#% increased Mana Recovery from Flasks",
+     "zh_hans": "药剂的魔力回复提高 #%",
+     "zh_hant": "增加#%藥劑的魔力恢復"
     }
    ],
    "explicits": [
@@ -11420,6 +12052,18 @@
      "en": "#% of Damage taken Recouped as Mana",
      "zh_hans": "将所受伤害的#%吸纳为魔力",
      "zh_hant": "承受的#%傷害補償為魔力"
+    },
+    {
+     "en": "Gain Arcane Surge when you use a Mana Flask",
+     "zh_hans": "使用魔力药剂时获得秘术增强",
+     "zh_hant": "當你使用一個魔力藥劑時獲得秘能波動"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Life Recovery from Flasks",
+     "zh_hans": "药剂的生命回复提高 #%",
+     "zh_hant": "增加#%藥劑的生命恢復"
     }
    ]
   },
@@ -11710,6 +12354,13 @@
      "zh_hans": "偷取的溢出生命回复效果作用于能量护盾",
      "zh_hant": "偷取的多餘生命恢復會套用至能量護盾"
     }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Charm Effect Duration",
+     "zh_hans": "咒符效果的持续时间延长 #%",
+     "zh_hant": "增加#%護符效果持續時間"
+    }
    ]
   },
   "The_Gnashing_Sash": {
@@ -11761,9 +12412,9 @@
    "zh_hans": "不朽系命",
    "zh_hant": "不朽繫命",
    "base": {
-    "en": "Linen Belt",
-    "zh_hans": "亚麻腰带",
-    "zh_hant": "麻布腰帶"
+    "en": "Rawhide Belt",
+    "zh_hans": "生皮腰带",
+    "zh_hant": "生皮腰帶"
    },
    "implicits": [
     {
@@ -11772,17 +12423,12 @@
      "zh_hant": "有#個護符欄位"
     },
     {
-     "en": "#% increased Mana Recovery from Flasks",
-     "zh_hans": "药剂的魔力回复提高 #%",
-     "zh_hant": "增加#%藥劑的魔力恢復"
+     "en": "#% increased Life Recovery from Flasks",
+     "zh_hans": "药剂的生命回复提高 #%",
+     "zh_hant": "增加#%藥劑的生命恢復"
     }
    ],
    "explicits": [
-    {
-     "en": "#% reduced Flask Effect Duration",
-     "zh_hans": "药剂效果的持续时间降低 #%",
-     "zh_hant": "減少#%藥劑效果持續時間"
-    },
     {
      "en": "+# to Intelligence",
      "zh_hans": "+# 智慧",
@@ -11797,6 +12443,33 @@
      "en": "Your Life Flask also applies to your Minions",
      "zh_hans": "你的生命药剂同样作用于你的召唤生物",
      "zh_hant": "你的生命藥劑同時作用於你的召喚物"
+    },
+    {
+     "en": "Life Flasks gain # charges per Second",
+     "zh_hans": "生命药剂每秒获得 # 次充能",
+     "zh_hant": "生命藥劑每秒獲得#充能"
+    },
+    {
+     "en": "Undead Minions cannot be killed",
+     "zh_hans": "亡灵召唤生物无法被击败",
+     "zh_hant": "不死召喚物無法被擊殺"
+    },
+    {
+     "en": "Undead Minions deal #% less damage per 5% of maximum Life they have missing",
+     "zh_hans": "亡灵召唤生物每损失 5% 生命上限，造成的伤害总降 #%",
+     "zh_hant": "不死召喚物每失去5%最大生命，即造成#%更少傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Mana Recovery from Flasks",
+     "zh_hans": "药剂的魔力回复提高 #%",
+     "zh_hant": "增加#%藥劑的魔力恢復"
+    },
+    {
+     "en": "#% reduced Flask Effect Duration",
+     "zh_hans": "药剂效果的持续时间降低 #%",
+     "zh_hant": "減少#%藥劑效果持續時間"
     },
     {
      "en": "Minions cannot Die while affected by a Life Flask",
@@ -11910,6 +12583,13 @@
      "en": "Corrupted Blood cannot be inflicted on you",
      "zh_hans": "腐化之血无法施加于你",
      "zh_hant": "無法對你造成腐化之血"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Corrupted Charms effect duration",
+     "zh_hans": "被腐化咒符的效果持续时间延长 #%",
+     "zh_hant": "增加#%已污染護符效果持續時間"
     }
    ]
   }

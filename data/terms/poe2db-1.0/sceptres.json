@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Sceptres",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Sceptres",
     "file": "us/Sceptres.html",
-    "fetched": "2026-12-18T17:14:08+08:00"
+    "fetched": "2026-12-20T11:30:56+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Sceptres",
     "file": "cn/Sceptres.html",
-    "fetched": "2026-12-18T17:14:12+08:00"
+    "fetched": "2026-12-20T11:31:00+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Sceptres",
     "file": "tw/Sceptres.html",
-    "fetched": "2026-12-18T17:14:17+08:00"
+    "fetched": "2026-12-20T11:31:05+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -46,13 +46,24 @@
    "pob_joined": 182,
    "pob_text_differs": 0,
    "missing_in_pob": 1,
-   "pob_only": 348,
+   "pob_only": 352,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 24,
+     "differ": 8,
+     "absent": 5
+    },
+    "names": {
+     "agree": 8,
+     "differ": 12,
+     "absent": 4
+    }
+   },
    "kept_from_previous": {
     "mods": 4,
     "base_types": 1
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "AlloyEffectOfSocketedAugments1": {
@@ -208,7 +219,7 @@
     ]
    ],
    "zh_hans": [
-    "使用号令技能时，有 #% 的溢出几率获得一层奇术大师"
+    "使用命令技能时，有 #% 的溢出几率获得一层傀儡大师"
    ],
    "zh_hant": [
     "每當你使用號令技能時，有#%滿溢機率獲得一層傀儡大師"
@@ -221,6 +232,25 @@
      "en": "Adaptive Alloy",
      "zh_hans": "适性合金",
      "zh_hant": "適應合金"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill"
+     ],
+     "zh_hans": [
+      "使用号令技能时，有 #% 的溢出几率获得一层奇术大师"
+     ],
+     "zh_hant": [
+      "每當你使用號令技能時，有#%滿溢機率獲得一層傀儡大師"
+     ],
+     "ranges": [
+      [
+       30.0,
+       50.0
+      ]
+     ]
     }
    ]
   },
@@ -236,12 +266,12 @@
    ],
    "ranges": [
     [
-     4.0,
-     5.0
+     3.0,
+     4.0
     ]
    ],
    "zh_hans": [
-    "+# 奇术大师层数上限"
+    "+# 傀儡大师层数上限"
    ],
    "zh_hant": [
     "+#最大魁儡大師層數"
@@ -256,7 +286,26 @@
      "zh_hant": "符文縛者的合金"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# maximum stacks of Puppet Master"
+     ],
+     "zh_hans": [
+      "+# 奇术大师层数上限"
+     ],
+     "zh_hant": [
+      "+#最大魁儡大師層數"
+     ],
+     "ranges": [
+      [
+       4.0,
+       5.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionAlliesInPresenceAllDamage1": {
    "id": "CorruptionAlliesInPresenceAllDamage1",
@@ -410,8 +459,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -578,8 +627,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -7663,6 +7712,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Curse Duration"
+     ],
+     "zh_hans": [
+      "诅咒持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%詛咒持續時間"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/TalismanSpecial6": {
@@ -7684,8 +7753,8 @@
      ],
      "ranges": [
       [
-       0.2,
-       0.2
+       0.3,
+       0.3
       ]
      ],
      "section": "socketable"
@@ -7812,6 +7881,44 @@
       "Plants have a #% chance to immediately Overgrow when they enter your Presence for the first time"
      ],
      "zh_hans": [
+      "植物首次进入在场范围时，有 #% 的几率立即蔓生"
+     ],
+     "zh_hant": [
+      "植物在首次進入你的存在範圍時有#%機率立即過度生長"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Skill Effect Duration for Plant Skills"
+     ],
+     "zh_hans": [
+      "植物技能的效果持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%植物技能的持續時間"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Plants have a #% chance to immediately Overgrow when they enter your Presence for the first time"
+     ],
+     "zh_hans": [
       "植物首次进入在场范围时，有 #% 的几率立即过度生长"
      ],
      "zh_hant": [
@@ -7883,6 +7990,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Endurance, Frenzy and Power Charge Duration"
+     ],
+     "zh_hans": [
+      "耐力球，狂怒球，以及暴击球的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%耐力球、狂怒球、以及暴擊球的持續時間"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
    ]
   },
   "Metadata/Items/SoulCores/IdolSpecial4": {
@@ -7922,6 +8049,21 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "If you would gain an Endurance Charge, Allies in your Presence gain that Charge instead"
+     ],
+     "zh_hans": [
+      "若你可以获得耐力球，则在场的友军直接获得相应的耐力球"
+     ],
+     "zh_hant": [
+      "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球"
+     ],
+     "ranges": [],
+     "section": "socketable"
     }
    ]
   },
@@ -7963,6 +8105,21 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "If you would gain a Power Charge, Allies in your Presence gain that Charge instead"
+     ],
+     "zh_hans": [
+      "若你可以获得暴击球，则在场的友军直接获得相应的暴击球"
+     ],
+     "zh_hant": [
+      "如果你會獲得一顆暴擊球，改為由你存在中的友方獲得該能量球"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/IdolSpecial6": {
@@ -8003,6 +8160,21 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "If you would gain a Frenzy Charge, Allies in your Presence gain that Charge instead"
+     ],
+     "zh_hans": [
+      "若你可以获得狂怒球，则在场的友军直接获得相应的狂怒球"
+     ],
+     "zh_hant": [
+      "如果你會獲得一顆狂怒球，改為由你存在中的友方獲得該能量球"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/IdolSpecial7": {
@@ -8017,7 +8189,7 @@
       "Companions in your Presence gain # Rage on hit"
      ],
      "zh_hans": [
-      "在场伙伴击中时获得 # 点怒火"
+      "你在场范围内伙伴击中时获得 # 点怒火"
      ],
      "zh_hant": [
       "你存在範圍中盟友擊中時獲得#盛怒"
@@ -8048,6 +8220,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Companions in your Presence gain # Rage on hit"
+     ],
+     "zh_hans": [
+      "在场伙伴击中时获得 # 点怒火"
+     ],
+     "zh_hant": [
+      "你存在範圍中盟友擊中時獲得#盛怒"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/IdolCorrupted1": {
@@ -8057,6 +8249,58 @@
     "zh_hant": "奉承魔偶"
    },
    "lines": [
+    {
+     "en": [
+      "Companions in your Presence have #% to all Elemental Resistances",
+      "Companions in your Presence Gain #% of Damage as Extra Damage of a random Element"
+     ],
+     "zh_hans": [
+      "你在场范围内的伙伴的所有元素抗性#%",
+      "当你在场时，伙伴获得 等同于#%伤害的额外随机元素伤害"
+     ],
+     "zh_hant": [
+      "你存在範圍中盟友#%全元素抗性",
+      "你存在範圍中盟友獲得等同於#%傷害的額外隨機一種元素傷害"
+     ],
+     "ranges": [
+      [
+       -20.0,
+       -20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Allies in your Presence Gain #% of Damage as Extra Chaos Damage",
+      "Companions in your Presence have #% to Chaos Resistance"
+     ],
+     "zh_hans": [
+      "在场的友军获得等同于#%伤害的额外混沌伤害",
+      "你在场范围内的伙伴的混沌抗性#%"
+     ],
+     "zh_hant": [
+      "在你存在範圍內的友方獲得等同於#%傷害的額外混沌傷害",
+      "你存在範圍中盟友#%混沌抗性"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       -20.0,
+       -20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "Companions in your Presence have #% to all Elemental Resistances",
@@ -8200,6 +8444,33 @@
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "Temporary Minion Skills have +# to Limit of Minions summoned",
+      "#% reduced Reservation Efficiency of Minion Skills"
+     ],
+     "zh_hans": [
+      "临时召唤生物技能的召唤生物上限 +#",
+      "召唤生物技能的保留效能降低 #%"
+     ],
+     "zh_hant": [
+      "暫時召喚物技能具有 +# 召出召喚物上限",
+      "召喚物技能減少#%保留效用"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "#% reduced Reservation Efficiency of Minion Skills",
@@ -8414,6 +8685,26 @@
      ],
      "section": "socketable"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Totem Skill Gems"
+     ],
+     "zh_hans": [
+      "所有图腾技能宝石等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部圖騰技能寶石的等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/SoulCoreSpecial17": {
@@ -8423,6 +8714,26 @@
     "zh_hant": "吉卡尼的惡語靈魂核心"
    },
    "lines": [
+    {
+     "en": [
+      "+# to Level of all Curse Skills"
+     ],
+     "zh_hans": [
+      "所有诅咒技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部詛咒技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Curse Skills"
@@ -8450,6 +8761,26 @@
     "zh_hant": "吉卡尼的索敵靈魂核心"
    },
    "lines": [
+    {
+     "en": [
+      "+# to Level of all Mark Skills"
+     ],
+     "zh_hans": [
+      "+# 所有印记技能等级"
+     ],
+     "zh_hant": [
+      "+#全部印記技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Mark Skills"
@@ -8531,6 +8862,26 @@
     "zh_hant": "吉卡尼的斷切靈魂核心"
    },
    "lines": [
+    {
+     "en": [
+      "+# to Level of all Strike Skill Gems"
+     ],
+     "zh_hans": [
+      "所有打击技能宝石等级提高 +#"
+     ],
+     "zh_hant": [
+      "+#全部打擊技能寶石等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Strike Skill Gems"
@@ -8775,7 +9126,7 @@
       "Mana Recovery from Regeneration is also applied to Runic Ward"
      ],
      "zh_hans": [
-      "魔力回复速度总降 #%",
+      "魔力再生速度总降 #%",
       "魔力回复同样作用于符文结界"
      ],
      "zh_hant": [
@@ -8784,8 +9135,8 @@
      ],
      "ranges": [
       [
-       40.0,
-       40.0
+       60.0,
+       60.0
       ]
      ],
      "section": "socketable"
@@ -8807,6 +9158,29 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% less Mana Regeneration Rate",
+      "Mana Recovery from Regeneration is also applied to Runic Ward"
+     ],
+     "zh_hans": [
+      "魔力回复速度总降 #%",
+      "魔力回复同样作用于符文结界"
+     ],
+     "zh_hant": [
+      "#%更少魔力回復率",
+      "來自回復的魔力恢復也會套用於符文保護"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -9242,25 +9616,33 @@
   },
   "Metadata/Items/SoulCores/RuneOfTheAncients16": {
    "name": {
-    "en": "Rune of Acrobatics",
-    "zh_hans": "杂技符文",
-    "zh_hant": "崇敬巧技符文"
+    "en": "Rune of Liberation",
+    "zh_hans": "解放符文",
+    "zh_hant": "崇敬解放符文",
+    "previous_names": {
+     "zh_hans": [
+      "杂技符文"
+     ],
+     "zh_hant": [
+      "崇敬巧技符文"
+     ]
+    }
    },
    "lines": [
     {
      "en": [
-      "Flasks gain # charges per Second"
+      "+# Charm Slots"
      ],
      "zh_hans": [
-      "药剂每秒获得 # 次充能"
+      "咒符栏 +#"
      ],
      "zh_hant": [
-      "藥劑每秒獲得#充能"
+      "+#護符欄位"
      ],
      "ranges": [
       [
-       0.2,
-       0.2
+       1.0,
+       1.0
       ]
      ],
      "section": "socketable"
@@ -9282,6 +9664,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Flasks gain # charges per Second"
+     ],
+     "zh_hans": [
+      "药剂每秒获得 # 次充能"
+     ],
+     "zh_hant": [
+      "藥劑每秒獲得#充能"
+     ],
+     "ranges": [
+      [
+       0.2,
+       0.2
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -9316,6 +9718,26 @@
      ],
      "zh_hans": [
       "执政官增益状态持续时间提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%統治者持續時間"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Archon Buff duration"
+     ],
+     "zh_hans": [
+      "执政官增益状态持续时间延长 #%"
      ],
      "zh_hant": [
       "增加#%統治者持續時間"
@@ -9382,6 +9804,26 @@
     "zh_hant": "瑟雷的凱旋"
    },
    "lines": [
+    {
+     "en": [
+      "+# Suffix Modifier allowed"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#"
+     ],
+     "zh_hant": [
+      "允許+#條後綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# Suffix Modifier allowed",
@@ -9479,6 +9921,21 @@
     "zh_hant": "阿德爾的傳承"
    },
    "lines": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
@@ -9614,7 +10071,8 @@
      "zh_hans": "获得技能: 魔侍武士",
      "zh_hant": "賦予技能: 骷髏戰士"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Rattling_Sceptre": {
    "en": "Rattling Sceptre",
@@ -9716,11 +10174,6 @@
      "en": "Grants Skill: Heart of Ice",
      "zh_hans": "获得技能: 冰雪之心",
      "zh_hant": "賦予技能: 冰雪之心"
-    },
-    {
-     "en": "Grants Skill: Level 13 Heart of Ice",
-     "zh_hans": "获得技能: 等级 13 冰雪之心",
-     "zh_hant": "賦予技能: 等級 13 冰雪之心"
     }
    ],
    "explicits": [
@@ -9735,11 +10188,6 @@
      "zh_hant": "召喚物減少#%最大生命"
     },
     {
-     "en": "Grants Skill: Heart of Ice",
-     "zh_hans": "获得技能：冰雪之心",
-     "zh_hant": "Grants Skill: Heart of Ice"
-    },
-    {
      "en": "Gain Unholy Might for # seconds when your Minions Revive",
      "zh_hans": "你的召唤生物复活时，获得不洁之力，持续 # 秒",
      "zh_hant": "當你的召喚物復甦時，獲得不潔之力，持續#秒"
@@ -9750,14 +10198,26 @@
      "zh_hant": "當你的召喚物復甦時獲得不潔之力，持續#秒"
     },
     {
-     "en": "Minions Revive #% faster",
-     "zh_hans": "召唤生物的复活速度加快 #%",
-     "zh_hant": "召喚物的復甦速度加快#%"
-    },
-    {
      "en": "All Damage dealt by Minions Contributes to Freeze Buildup",
      "zh_hans": "召唤生物造成的所有伤害都会作用于冻结积蓄值",
      "zh_hant": "所有由召喚物造成的傷害都會貢獻至冰凍累積"
+    },
+    {
+     "en": "Minions Revive #% faster",
+     "zh_hans": "召唤生物的复活速度加快 #%",
+     "zh_hant": "召喚物的復甦速度加快#%"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Level 13 Heart of Ice",
+     "zh_hans": "获得技能: 等级 13 冰雪之心",
+     "zh_hant": "賦予技能: 等級 13 冰雪之心"
+    },
+    {
+     "en": "Grants Skill: Heart of Ice",
+     "zh_hans": "获得技能：冰雪之心",
+     "zh_hant": "Grants Skill: Heart of Ice"
     }
    ]
   },
@@ -9823,6 +10283,11 @@
    ],
    "explicits": [
     {
+     "en": "#% reduced Spirit",
+     "zh_hans": "该装备精魂降低 #%",
+     "zh_hant": "減少#%精魂"
+    },
+    {
      "en": "Gain #% of Damage as Extra Cold Damage",
      "zh_hans": "获得相当于伤害 #% 的额外冰霜伤害",
      "zh_hant": "獲得等同於傷害#%的額外冰冷傷害"
@@ -9852,6 +10317,13 @@
      "zh_hans": "获得导引霜寒神龛的效果",
      "zh_hant": "賦予引導霜寒神殿的效果"
     }
+   ],
+   "previous": [
+    {
+     "en": "Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "获得等同于#%伤害的额外冰霜伤害",
+     "zh_hant": "獲得等同於傷害#%的額外冰冷傷害"
+    }
    ]
   },
   "Guiding_Palm_of_the_Heart": {
@@ -9871,6 +10343,11 @@
     }
    ],
    "explicits": [
+    {
+     "en": "#% reduced Spirit",
+     "zh_hans": "该装备精魂降低 #%",
+     "zh_hant": "減少#%精魂"
+    },
     {
      "en": "Gain #% of Damage as Extra Fire Damage",
      "zh_hans": "获得相当于伤害 #% 的额外火焰伤害",
@@ -9901,6 +10378,13 @@
      "zh_hans": "获得导引陨星神龛的效果",
      "zh_hant": "賦予引導隕石神殿的效果"
     }
+   ],
+   "previous": [
+    {
+     "en": "Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "获得等同于#%伤害的额外火焰伤害",
+     "zh_hant": "獲得等同於傷害#%的額外火焰傷害"
+    }
    ]
   },
   "Guiding_Palm_of_the_Mind": {
@@ -9920,6 +10404,11 @@
     }
    ],
    "explicits": [
+    {
+     "en": "#% reduced Spirit",
+     "zh_hans": "该装备精魂降低 #%",
+     "zh_hant": "減少#%精魂"
+    },
     {
      "en": "Gain #% of Damage as Extra Lightning Damage",
      "zh_hans": "获得相当于伤害 #% 的额外闪电伤害",
@@ -9949,6 +10438,13 @@
      "en": "Grants effect of Guided Tempest Shrine",
      "zh_hans": "获得导引风暴神龛的效果",
      "zh_hant": "賦予引導暴風神殿的效果"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Gain #% of Damage as Extra Lightning Damage",
+     "zh_hans": "获得等同于#%伤害的额外闪电伤害",
+     "zh_hant": "獲得等同於傷害#%的額外閃電傷害"
     }
    ]
   },
@@ -10019,6 +10515,16 @@
    ],
    "explicits": [
     {
+     "en": "#% reduced Spirit",
+     "zh_hans": "该装备精魂降低 #%",
+     "zh_hant": "減少#%精魂"
+    },
+    {
+     "en": "Gain #% of Damage as Extra Chaos Damage",
+     "zh_hans": "获得相当于伤害 #% 的额外混沌伤害",
+     "zh_hant": "獲得等同於傷害#%的額外混沌傷害"
+    },
+    {
      "en": "Allies in your Presence deal # to # added Attack Chaos Damage",
      "zh_hans": "在场的友军附加 # - # 攻击混沌伤害",
      "zh_hant": "處於你存在範圍中的友方造成#至#附加攻擊混沌傷害"
@@ -10035,18 +10541,25 @@
     },
     {
      "en": "#% reduced Skill Effect Duration",
-     "zh_hans": "技能效果持续时间降低 #%",
+     "zh_hans": "技能效果持续时间缩短 #%",
      "zh_hant": "減少#%技能效果持續時間"
-    },
-    {
-     "en": "Gain #% of Damage as Extra Chaos Damage",
-     "zh_hans": "获得相当于伤害 #% 的额外混沌伤害",
-     "zh_hant": "獲得等同於傷害#%的額外混沌傷害"
     },
     {
      "en": "Grants effect of Dreaming Gloom Shrine",
      "zh_hans": "获得梦想隐忍神龛的效果",
      "zh_hant": "賦予夢境漆黑神殿的效果"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% reduced Skill Effect Duration",
+     "zh_hans": "技能效果持续时间降低 #%",
+     "zh_hant": "減少#%技能效果持續時間"
+    },
+    {
+     "en": "Gain #% of Damage as Extra Chaos Damage",
+     "zh_hans": "获得等同于#%伤害的额外混沌伤害",
+     "zh_hant": "獲得等同於傷害#%的額外混沌傷害"
     }
    ]
   },
@@ -10068,6 +10581,11 @@
    ],
    "explicits": [
     {
+     "en": "#% reduced Spirit",
+     "zh_hans": "该装备精魂降低 #%",
+     "zh_hant": "減少#%精魂"
+    },
+    {
      "en": "Gain #% of Damage as Extra Fire Damage",
      "zh_hans": "获得相当于伤害 #% 的额外火焰伤害",
      "zh_hant": "獲得等同於傷害#%的額外火焰傷害"
@@ -10086,6 +10604,18 @@
      "en": "Enemies in your Presence Resist Elemental Damage based on their Lowest Resistance",
      "zh_hans": "在场的敌人根据最低的抗性抵抗元素伤害",
      "zh_hant": "敵人身處你的存在範圍時，其元素傷害抵抗以最低抗性為依據"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "获得等同于#%伤害的额外火焰伤害",
+     "zh_hant": "獲得等同於傷害#%的額外火焰傷害"
+    },
+    {
+     "en": "Allies in your Presence Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "在场的友军获得等同于#%伤害的额外火焰伤害",
+     "zh_hant": "在你存在範圍內的友方獲得等同於#%傷害的額外火焰傷害"
     }
    ]
   },
@@ -10135,7 +10665,9 @@
      "en": "You can have any number of Companions of different types",
      "zh_hans": "你可以拥有任意数量的不同类型的伙伴",
      "zh_hant": "你可以擁有任意數量的不同類型盟友"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "discipline art variation [1]",
      "zh_hans": "discipline art variation [1]",
@@ -10161,6 +10693,11 @@
    ],
    "explicits": [
     {
+     "en": "Gain #% of Damage as Chaos Damage per Undead Minion",
+     "zh_hans": "每个亡灵召唤生物使你获得相当于 #% 伤害的混沌伤害",
+     "zh_hant": "每擁有一個不死召喚物，獲得等同於傷害#%的混沌傷害"
+    },
+    {
      "en": "+# to maximum Mana",
      "zh_hans": "+# 魔力上限",
      "zh_hant": "+#最大魔力"
@@ -10174,11 +10711,6 @@
      "en": "#% increased Mana Regeneration Rate",
      "zh_hans": "魔力再生率提高 #%",
      "zh_hant": "增加#%魔力回復率"
-    },
-    {
-     "en": "Gain #% of Damage as Chaos Damage per Undead Minion",
-     "zh_hans": "每个亡灵召唤生物使你获得相当于 #% 伤害的混沌伤害",
-     "zh_hant": "每擁有一個不死召喚物，獲得等同於傷害#%的混沌傷害"
     }
    ]
   },

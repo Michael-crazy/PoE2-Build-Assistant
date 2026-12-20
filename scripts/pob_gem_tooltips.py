@@ -296,10 +296,11 @@ def _vote(table, en, zh):
 
 
 def _resolved(table):
-    """en -> zh where every pair agrees (spacing aside: the most common spelling); the rest are conflicts."""
+    """en -> zh where every pair agrees (spacing and a "+" English lacks aside: the most common spelling);
+    the rest are conflicts."""
     names, conflicts = {}, {}
     for en, found in sorted(table.items()):
-        if len({re.sub(r"\s+", "", zh) for zh in found}) == 1:
+        if len({re.sub(r"\s+" if "+" in en else r"[\s+]+", "", zh) for zh in found}) == 1:
             names[en] = found.most_common(1)[0][0]
         else:
             conflicts[en] = dict(found)

@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Charms",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Charms",
     "file": "us/Charms.html",
-    "fetched": "2026-12-18T17:09:43+08:00"
+    "fetched": "2026-12-20T11:33:58+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Charms",
     "file": "cn/Charms.html",
-    "fetched": "2026-12-18T17:09:47+08:00"
+    "fetched": "2026-12-20T11:34:02+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Charms",
     "file": "tw/Charms.html",
-    "fetched": "2026-12-18T17:09:52+08:00"
+    "fetched": "2026-12-20T11:34:07+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -37,22 +37,33 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 1,
+   "mismatches": 0,
    "mods": 51,
    "socketables": 0,
    "base_types": 41,
-   "uniques": 38,
+   "uniques": 39,
    "page_entries": 51,
    "pob_joined": 51,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 687,
+   "pob_only": 691,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 7,
+     "differ": 1,
+     "absent": 1
+    },
+    "names": {
+     "agree": 47,
+     "differ": 0,
+     "absent": 29
+    }
+   },
    "kept_from_previous": {
     "base_types": 1,
-    "uniques": 6
+    "uniques": 5
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "CharmGainLifeOnUse1": {
@@ -798,7 +809,7 @@
     ]
    ],
    "zh_hans": [
-    "持续时间提高 #%"
+    "持续时间延长 #%"
    ],
    "zh_hant": [
     "增加#%持續時間"
@@ -812,7 +823,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Duration"
+     ],
+     "zh_hans": [
+      "持续时间提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%持續時間"
+     ],
+     "ranges": [
+      [
+       16.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "CharmIncreasedDuration2": {
    "id": "CharmIncreasedDuration2",
@@ -831,7 +861,7 @@
     ]
    ],
    "zh_hans": [
-    "持续时间提高 #%"
+    "持续时间延长 #%"
    ],
    "zh_hant": [
     "增加#%持續時間"
@@ -845,7 +875,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Duration"
+     ],
+     "zh_hans": [
+      "持续时间提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%持續時間"
+     ],
+     "ranges": [
+      [
+       21.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "CharmIncreasedDuration3": {
    "id": "CharmIncreasedDuration3",
@@ -864,7 +913,7 @@
     ]
    ],
    "zh_hans": [
-    "持续时间提高 #%"
+    "持续时间延长 #%"
    ],
    "zh_hant": [
     "增加#%持續時間"
@@ -878,7 +927,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Duration"
+     ],
+     "zh_hans": [
+      "持续时间提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%持續時間"
+     ],
+     "ranges": [
+      [
+       26.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "CharmIncreasedDuration4": {
    "id": "CharmIncreasedDuration4",
@@ -897,7 +965,7 @@
     ]
    ],
    "zh_hans": [
-    "持续时间提高 #%"
+    "持续时间延长 #%"
    ],
    "zh_hant": [
     "增加#%持續時間"
@@ -911,7 +979,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Duration"
+     ],
+     "zh_hans": [
+      "持续时间提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%持續時間"
+     ],
+     "ranges": [
+      [
+       31.0,
+       35.0
+      ]
+     ]
+    }
+   ]
   },
   "CharmIncreasedDuration5": {
    "id": "CharmIncreasedDuration5",
@@ -930,7 +1017,7 @@
     ]
    ],
    "zh_hans": [
-    "持续时间提高 #%"
+    "持续时间延长 #%"
    ],
    "zh_hant": [
     "增加#%持續時間"
@@ -944,7 +1031,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Duration"
+     ],
+     "zh_hans": [
+      "持续时间提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%持續時間"
+     ],
+     "ranges": [
+      [
+       36.0,
+       40.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskChanceRechargeOnKill1": {
    "id": "FlaskChanceRechargeOnKill1",
@@ -954,7 +1060,7 @@
    "generation_type": "2",
    "level": 8,
    "en": [
-    "#% Chance to gain a Charge when you kill an enemy"
+    "#% Chance to gain a charge when you kill an enemy"
    ],
    "ranges": [
     [
@@ -966,7 +1072,7 @@
     "击败敌人时有 #% 的几率获得一个能量球"
    ],
    "zh_hant": [
-    "殺死敵人時有#%機率獲得一顆充能"
+    "擊殺一名敵人時有#%機率獲得一個充能"
    ],
    "affix": {
     "en": "of the Medic",
@@ -977,7 +1083,43 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% Chance to gain a Charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一个能量球"
+     ],
+     "zh_hant": [
+      "殺死敵人時有#%機率獲得一顆充能"
+     ],
+     "ranges": [
+      [
+       21.0,
+       25.0
+      ]
+     ]
+    },
+    {
+     "en": [
+      "#% Chance to gain a charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一点充能"
+     ],
+     "zh_hant": [
+      "擊殺一名敵人時有#%機率獲得一個充能"
+     ],
+     "ranges": [
+      [
+       21.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskChanceRechargeOnKill2": {
    "id": "FlaskChanceRechargeOnKill2",
@@ -987,7 +1129,7 @@
    "generation_type": "2",
    "level": 26,
    "en": [
-    "#% Chance to gain a Charge when you kill an enemy"
+    "#% Chance to gain a charge when you kill an enemy"
    ],
    "ranges": [
     [
@@ -999,7 +1141,7 @@
     "击败敌人时有 #% 的几率获得一个能量球"
    ],
    "zh_hant": [
-    "殺死敵人時有#%機率獲得一顆充能"
+    "擊殺一名敵人時有#%機率獲得一個充能"
    ],
    "affix": {
     "en": "of the Doctor",
@@ -1010,7 +1152,43 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% Chance to gain a Charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一个能量球"
+     ],
+     "zh_hant": [
+      "殺死敵人時有#%機率獲得一顆充能"
+     ],
+     "ranges": [
+      [
+       26.0,
+       30.0
+      ]
+     ]
+    },
+    {
+     "en": [
+      "#% Chance to gain a charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一点充能"
+     ],
+     "zh_hant": [
+      "擊殺一名敵人時有#%機率獲得一個充能"
+     ],
+     "ranges": [
+      [
+       26.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskChanceRechargeOnKill3": {
    "id": "FlaskChanceRechargeOnKill3",
@@ -1020,7 +1198,7 @@
    "generation_type": "2",
    "level": 45,
    "en": [
-    "#% Chance to gain a Charge when you kill an enemy"
+    "#% Chance to gain a charge when you kill an enemy"
    ],
    "ranges": [
     [
@@ -1032,7 +1210,7 @@
     "击败敌人时有 #% 的几率获得一个能量球"
    ],
    "zh_hant": [
-    "殺死敵人時有#%機率獲得一顆充能"
+    "擊殺一名敵人時有#%機率獲得一個充能"
    ],
    "affix": {
     "en": "of the Surgeon",
@@ -1043,7 +1221,43 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% Chance to gain a Charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一个能量球"
+     ],
+     "zh_hant": [
+      "殺死敵人時有#%機率獲得一顆充能"
+     ],
+     "ranges": [
+      [
+       31.0,
+       35.0
+      ]
+     ]
+    },
+    {
+     "en": [
+      "#% Chance to gain a charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一点充能"
+     ],
+     "zh_hant": [
+      "擊殺一名敵人時有#%機率獲得一個充能"
+     ],
+     "ranges": [
+      [
+       31.0,
+       35.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskChargesAddedIncreasePercent1": {
    "id": "FlaskChargesAddedIncreasePercent1",
@@ -1255,8 +1469,8 @@
    ],
    "ranges": [
     [
-     15.0,
-     17.0
+     17.0,
+     15.0
     ]
    ],
    "zh_hans": [
@@ -1288,8 +1502,8 @@
    ],
    "ranges": [
     [
-     18.0,
-     20.0
+     20.0,
+     18.0
     ]
    ],
    "zh_hans": [
@@ -1321,8 +1535,8 @@
    ],
    "ranges": [
     [
-     21.0,
-     23.0
+     23.0,
+     21.0
     ]
    ],
    "zh_hans": [
@@ -1354,8 +1568,8 @@
    ],
    "ranges": [
     [
-     24.0,
-     26.0
+     26.0,
+     24.0
     ]
    ],
    "zh_hans": [
@@ -1387,8 +1601,8 @@
    ],
    "ranges": [
     [
-     27.0,
-     29.0
+     29.0,
+     27.0
     ]
    ],
    "zh_hans": [
@@ -1420,8 +1634,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     32.0
+     32.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -1449,7 +1663,7 @@
    "generation_type": "2",
    "level": 1,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -1458,10 +1672,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Wide",
@@ -1472,7 +1686,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       23.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraCharges2__": {
    "id": "FlaskExtraCharges2__",
@@ -1482,7 +1715,7 @@
    "generation_type": "2",
    "level": 12,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -1491,10 +1724,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Copious",
@@ -1505,7 +1738,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       31.0,
+       38.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraCharges3_": {
    "id": "FlaskExtraCharges3_",
@@ -1515,7 +1767,7 @@
    "generation_type": "2",
    "level": 32,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -1524,10 +1776,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Plentiful",
@@ -1538,7 +1790,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       39.0,
+       46.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraCharges4__": {
    "id": "FlaskExtraCharges4__",
@@ -1548,7 +1819,7 @@
    "generation_type": "2",
    "level": 47,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -1557,10 +1828,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Bountiful",
@@ -1571,7 +1842,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       47.0,
+       54.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraCharges5": {
    "id": "FlaskExtraCharges5",
@@ -1581,7 +1871,7 @@
    "generation_type": "2",
    "level": 62,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -1590,10 +1880,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Abundant",
@@ -1604,7 +1894,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       55.0,
+       62.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraCharges6": {
    "id": "FlaskExtraCharges6",
@@ -1614,7 +1923,7 @@
    "generation_type": "2",
    "level": 81,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -1623,10 +1932,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Ample",
@@ -1637,7 +1946,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       63.0,
+       70.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskFillChargesPerMinute1": {
    "id": "FlaskFillChargesPerMinute1",
@@ -1994,6 +2322,13 @@
    "zh_hant": "傳承．愛勒弗",
    "implicits": [
     {
+     "en": "Helmets: Use a Random Charm when you Deflect a Hit",
+     "zh_hans": "头盔: 偏转击中时随机使用一个咒符",
+     "zh_hant": "頭部: 當你偏斜一次擊中使用一個隨機護符"
+    }
+   ],
+   "previous": [
+    {
      "en": "Helmets: Charms gain # charge per Second, +# Charm Slots",
      "zh_hans": "头盔: 咒符每秒获得 # 次充能, 咒符栏 +#",
      "zh_hant": "頭部: 護符每秒獲得#充能, +#護符欄位"
@@ -2052,6 +2387,13 @@
     {
      "en": "#% increased Charm Effect Duration",
      "zh_hans": "咒符效果的持续时间提高 #%",
+     "zh_hant": "增加#%護符效果持續時間"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Charm Effect Duration",
+     "zh_hans": "咒符效果的持续时间延长 #%",
      "zh_hant": "增加#%護符效果持續時間"
     }
    ]
@@ -2151,7 +2493,8 @@
      "zh_hans": "鞋子: 闪避翻滚距离 +# 米",
      "zh_hant": "鞋子: 閃避翻滾距離+#公尺"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Rune_of_Liberation": {
    "en": "Rune of Liberation",
@@ -2469,14 +2812,26 @@
    ],
    "explicits": [
     {
-     "en": "#% Chance to gain a Charge when you kill an enemy",
+     "en": "#% Chance to gain a charge when you kill an enemy",
      "zh_hans": "击败敌人时有 #% 的几率获得一个能量球",
-     "zh_hant": "殺死敵人時有#%機率獲得一顆充能"
+     "zh_hant": "擊殺一名敵人時有#%機率獲得一個充能"
     },
     {
      "en": "Creates Ignited Ground for 4 seconds when used, Igniting enemies as though dealing Fire damage equal to #% of your maximum Life",
      "zh_hans": "使用时造成持续 4 秒的燃烧地面，地面点燃敌人时造成等同你生命上限 #% 的火焰伤害",
      "zh_hant": "使用時生成持續4秒的點燃地面來點燃敵人，造成等同於你最大生命#%的火焰傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% Chance to gain a Charge when you kill an enemy",
+     "zh_hans": "击败敌人时有 #% 的几率获得一个能量球",
+     "zh_hant": "殺死敵人時有#%機率獲得一顆充能"
+    },
+    {
+     "en": "#% Chance to gain a charge when you kill an enemy",
+     "zh_hans": "击败敌人时有 #% 的几率获得一点充能",
+     "zh_hant": "擊殺一名敵人時有#%機率獲得一個充能"
     }
    ]
   },
@@ -2563,13 +2918,8 @@
     },
     {
      "en": "#% reduced Charm Effect Duration",
-     "zh_hans": "咒符效果的持续时间降低 #%",
+     "zh_hans": "咒符效果的持续时间缩短 #%",
      "zh_hant": "減少#%護符效果持續時間"
-    },
-    {
-     "en": "+# Charm Slots",
-     "zh_hans": "咒符栏 +#",
-     "zh_hant": "+#護符欄位"
     },
     {
      "en": "+# to Dexterity",
@@ -2577,9 +2927,26 @@
      "zh_hant": "+#點敏捷"
     },
     {
+     "en": "Has +# Charm Slots",
+     "zh_hans": "咒符栏 +#",
+     "zh_hant": "擁有+#護符欄位"
+    },
+    {
      "en": "#% increased Charm Charges gained",
      "zh_hans": "获得的咒符充能提高 #%",
      "zh_hant": "增加#%護符充能獲取"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% reduced Charm Effect Duration",
+     "zh_hans": "咒符效果的持续时间降低 #%",
+     "zh_hant": "減少#%護符效果持續時間"
+    },
+    {
+     "en": "+# Charm Slots",
+     "zh_hans": "咒符栏 +#",
+     "zh_hant": "+#護符欄位"
     }
    ]
   },
@@ -2659,6 +3026,13 @@
      "zh_hans": "使用时给予一个能量球",
      "zh_hant": "使用時賦予一顆暴擊球"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants a Power Charge on use",
+     "zh_hans": "使用时给予一个暴击球",
+     "zh_hant": "使用時賦予一顆暴擊球"
+    }
    ]
   },
   "Byrnabas": {
@@ -2671,6 +3045,11 @@
     "zh_hant": "寬大腰帶"
    },
    "implicits": [
+    {
+     "en": "Grants Skill: Level 5 Storm Caster",
+     "zh_hans": "获得技能: 等级 5 风暴歌者",
+     "zh_hant": "賦予技能: 等級 5 風暴施法"
+    },
     {
      "en": "Has # Charm Slots",
      "zh_hans": "具有 # 个咒符位",
@@ -2689,6 +3068,11 @@
      "zh_hant": "+#最大魔力"
     },
     {
+     "en": "+#% to Cold Resistance",
+     "zh_hans": "冰霜抗性 +#%",
+     "zh_hant": "+#%冰冷抗性"
+    },
+    {
      "en": "+#% to Lightning Resistance",
      "zh_hans": "闪电抗性 +#%",
      "zh_hant": "+#%閃電抗性"
@@ -2699,9 +3083,19 @@
      "zh_hant": "#每秒生命回復"
     },
     {
+     "en": "Cannot be Chilled",
+     "zh_hans": "无法被冰缓",
+     "zh_hant": "不能被冰緩"
+    },
+    {
      "en": "Cannot be Shocked",
      "zh_hans": "无法被感电",
      "zh_hant": "不會被感電"
+    },
+    {
+     "en": "Storm Skills have +# to Limit",
+     "zh_hans": "风暴技能的上限 +#",
+     "zh_hant": "技能上限+#"
     }
    ]
   },
@@ -2836,6 +3230,11 @@
    ],
    "explicits": [
     {
+     "en": "#% increased Movement Speed",
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    {
      "en": "# to Strength",
      "zh_hans": "# 力量",
      "zh_hant": "#點力量"
@@ -2850,6 +3249,18 @@
      "zh_hans": "药剂的生命和魔力回复提高 #%",
      "zh_hant": "增加#%藥劑的生命和魔力恢復"
     },
+    {
+     "en": "You are Cursed with Despair",
+     "zh_hans": "你遭到了绝望诅咒",
+     "zh_hant": "你受到絕望詛咒"
+    },
+    {
+     "en": "You count as on Low Life",
+     "zh_hans": "你视作低血",
+     "zh_hant": "你視為貧血"
+    }
+   ],
+   "previous": [
     {
      "en": "You are considered on Low Life while at #% of maximum Life or below instead",
      "zh_hans": "达到或低于生命上限的 #% 时将你视作低血",
@@ -2933,7 +3344,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Darkness_Enthroned#3": {
    "en": "Darkness Enthroned",
@@ -2972,7 +3384,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Darkness_Enthroned#4": {
    "en": "Darkness Enthroned",
@@ -3011,7 +3424,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Darkness_Enthroned#5": {
    "en": "Darkness Enthroned",
@@ -3050,7 +3464,8 @@
      "zh_hans": "Has 2 Augment Sockets (Hidden)",
      "zh_hant": "Has 2 Augment Sockets (Hidden)"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Elevore": {
    "en": "Elevore",
@@ -3069,10 +3484,27 @@
      "zh_hant": "增加#%閃避值"
     },
     {
+     "en": "+# to maximum Life per Charm",
+     "zh_hans": "每有一个咒符，+# 生命上限",
+     "zh_hant": "每一護符+#最大生命"
+    },
+    {
      "en": "+# to Dexterity",
      "zh_hans": "+# 敏捷",
      "zh_hant": "+#點敏捷"
     },
+    {
+     "en": "Use a Random Charm when you Deflect a Hit",
+     "zh_hans": "偏转击中时随机使用一个咒符",
+     "zh_hant": "當你偏斜一次擊中使用一個隨機護符"
+    },
+    {
+     "en": "Charms use no Charges",
+     "zh_hans": "咒符不消耗充能",
+     "zh_hant": "護符不使用充能"
+    }
+   ],
+   "previous": [
     {
      "en": "Charms gain # charge per Second",
      "zh_hans": "咒符每秒获得 # 次充能",
@@ -3128,13 +3560,20 @@
    "explicits": [
     {
      "en": "#% increased Duration",
-     "zh_hans": "持续时间提高 #%",
+     "zh_hans": "持续时间延长 #%",
      "zh_hant": "增加#%持續時間"
     },
     {
      "en": "#% of Chaos damage you prevent when Hit Recouped as Life and Mana during effect",
      "zh_hans": "效果期间，你被击中时阻挡的混沌伤害的 #% 吸纳为生命和魔力",
      "zh_hant": "抵禦遭擊中所承受的混沌傷害時，其#%會補償為生命和魔力"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Duration",
+     "zh_hans": "持续时间提高 #%",
+     "zh_hant": "增加#%持續時間"
     }
    ]
   },
@@ -3268,7 +3707,8 @@
      "zh_hans": "火焰抗性 +#%",
      "zh_hant": "+#%火焰抗性"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Ingenuity": {
    "en": "Ingenuity",
@@ -3458,6 +3898,16 @@
      "en": "#% increased Flask Charges gained",
      "zh_hans": "获得的药剂充能提高 #%",
      "zh_hant": "增加#%藥劑充能獲取"
+    },
+    {
+     "en": "Gain # Rage when any Life Flask effect ends if you have at least 200 Strength",
+     "zh_hans": "你拥有至少 200 点力量时，任意生命药剂效果结束时获得 # 点怒火",
+     "zh_hant": "若你擁有至少200力量，任意生命藥劑效果結束時獲得#盛怒"
+    },
+    {
+     "en": "Skills which require Glory generate # Glory every\nsecond if you have used a Life Flask Recently",
+     "zh_hans": "若你近期使用过生命药剂，\n需要荣耀的技能每秒产生 # 点荣耀",
+     "zh_hant": "若你近期使用過生命藥劑，\n需求榮耀的技能會每秒生成#榮耀"
     }
    ]
   },
@@ -3466,9 +3916,9 @@
    "zh_hans": "午夜穗带",
    "zh_hant": "午夜護鏈",
    "base": {
-    "en": "Rawhide Belt",
-    "zh_hans": "生皮腰带",
-    "zh_hant": "生皮腰帶"
+    "en": "Linen Belt",
+    "zh_hans": "亚麻腰带",
+    "zh_hant": "麻布腰帶"
    },
    "implicits": [
     {
@@ -3477,9 +3927,9 @@
      "zh_hant": "有#個護符欄位"
     },
     {
-     "en": "#% increased Life Recovery from Flasks",
-     "zh_hans": "药剂的生命回复提高 #%",
-     "zh_hant": "增加#%藥劑的生命恢復"
+     "en": "#% increased Mana Recovery from Flasks",
+     "zh_hans": "药剂的魔力回复提高 #%",
+     "zh_hant": "增加#%藥劑的魔力恢復"
     }
    ],
    "explicits": [
@@ -3497,6 +3947,18 @@
      "en": "#% of Damage taken Recouped as Mana",
      "zh_hans": "将所受伤害的#%吸纳为魔力",
      "zh_hant": "承受的#%傷害補償為魔力"
+    },
+    {
+     "en": "Gain Arcane Surge when you use a Mana Flask",
+     "zh_hans": "使用魔力药剂时获得秘术增强",
+     "zh_hant": "當你使用一個魔力藥劑時獲得秘能波動"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Life Recovery from Flasks",
+     "zh_hans": "药剂的生命回复提高 #%",
+     "zh_hant": "增加#%藥劑的生命恢復"
     }
    ]
   },
@@ -3572,14 +4034,26 @@
    ],
    "explicits": [
     {
-     "en": "#% Chance to gain a Charge when you kill an enemy",
+     "en": "#% Chance to gain a charge when you kill an enemy",
      "zh_hans": "击败敌人时有 #% 的几率获得一个能量球",
-     "zh_hant": "殺死敵人時有#%機率獲得一顆充能"
+     "zh_hant": "擊殺一名敵人時有#%機率獲得一個充能"
     },
     {
      "en": "Energy Shield Recharge starts on use",
      "zh_hans": "使用时开始能量护盾充能",
      "zh_hant": "使用時開始能量護盾充能"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% Chance to gain a Charge when you kill an enemy",
+     "zh_hans": "击败敌人时有 #% 的几率获得一个能量球",
+     "zh_hant": "殺死敵人時有#%機率獲得一顆充能"
+    },
+    {
+     "en": "#% Chance to gain a charge when you kill an enemy",
+     "zh_hans": "击败敌人时有 #% 的几率获得一点充能",
+     "zh_hant": "擊殺一名敵人時有#%機率獲得一個充能"
     }
    ]
   },
@@ -3601,14 +4075,21 @@
    ],
    "explicits": [
     {
-     "en": "#% increased Charges",
-     "zh_hans": "充能次数提高 #%",
-     "zh_hant": "增加#%充能"
+     "en": "#% increased maximum Charges",
+     "zh_hans": "充能上限提高 #%",
+     "zh_hant": "增加#%最大充能"
     },
     {
      "en": "Grants up to your maximum Rage on use",
      "zh_hans": "使用时获得达到上限的怒火",
      "zh_hant": "使用時賦予你最大盛怒"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Charges",
+     "zh_hans": "充能次数提高 #%",
+     "zh_hant": "增加#%充能"
     }
    ]
   },
@@ -3617,9 +4098,9 @@
    "zh_hans": "独断专行",
    "zh_hant": "務實主義",
    "base": {
-    "en": "Explorer Armour",
-    "zh_hans": "探索者护甲",
-    "zh_hant": "探索者護甲"
+    "en": "Maji Platemail",
+    "zh_hans": "众神板甲",
+    "zh_hant": "聖賢重鎧"
    },
    "implicits": [],
    "explicits": [
@@ -3634,10 +4115,27 @@
      "zh_hant": "+#%全元素抗性"
     },
     {
-     "en": "#% to Chaos Resistance",
-     "zh_hans": "混沌抗性 #%",
-     "zh_hant": "#%混沌抗性"
+     "en": "+#% to Chaos Resistance",
+     "zh_hans": "混沌抗性 +#%",
+     "zh_hant": "+#%混沌抗性"
     },
+    {
+     "en": "+# Charm Slots",
+     "zh_hans": "咒符栏 +#",
+     "zh_hant": "+#護符欄位"
+    },
+    {
+     "en": "Charms cannot be Used",
+     "zh_hans": "无法使用咒符",
+     "zh_hant": "無法使用護符"
+    },
+    {
+     "en": "Grants Wildwood Empowerment Bonuses based on your Charms",
+     "zh_hans": "根据你的咒符获得荒林强化加成",
+     "zh_hant": "根據你的護符獲得荒林強化"
+    }
+   ],
+   "previous": [
     {
      "en": "Charms use no Charges",
      "zh_hans": "咒符不消耗充能",
@@ -3739,7 +4237,9 @@
      "en": "Creates Consecrated Ground on use",
      "zh_hans": "使用时产生奉献地面",
      "zh_hant": "使用時會製造奉獻地面"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "charm create consecrated ground when used duration ms [4000]",
      "zh_hans": "charm create consecrated ground when used duration ms [4000]",
@@ -3941,6 +4441,13 @@
      "zh_hans": "偷取的溢出生命回复效果作用于能量护盾",
      "zh_hant": "偷取的多餘生命恢復會套用至能量護盾"
     }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Charm Effect Duration",
+     "zh_hans": "咒符效果的持续时间延长 #%",
+     "zh_hant": "增加#%護符效果持續時間"
+    }
    ]
   },
   "The_Black_Cat": {
@@ -3962,13 +4469,20 @@
    "explicits": [
     {
      "en": "#% increased Duration",
-     "zh_hans": "持续时间提高 #%",
+     "zh_hans": "持续时间延长 #%",
      "zh_hant": "增加#%持續時間"
     },
     {
      "en": "Lightning Damage of Enemies Hitting you is Unlucky during effect",
      "zh_hans": "效果期间，敌人对你的击中闪电伤害不幸",
      "zh_hant": "在效果期間，敵人擊中你的閃電傷害相當不幸"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Duration",
+     "zh_hans": "持续时间提高 #%",
+     "zh_hant": "增加#%持續時間"
     }
    ]
   },
@@ -4045,9 +4559,9 @@
    "zh_hans": "不朽系命",
    "zh_hant": "不朽繫命",
    "base": {
-    "en": "Linen Belt",
-    "zh_hans": "亚麻腰带",
-    "zh_hant": "麻布腰帶"
+    "en": "Rawhide Belt",
+    "zh_hans": "生皮腰带",
+    "zh_hant": "生皮腰帶"
    },
    "implicits": [
     {
@@ -4056,17 +4570,12 @@
      "zh_hant": "有#個護符欄位"
     },
     {
-     "en": "#% increased Mana Recovery from Flasks",
-     "zh_hans": "药剂的魔力回复提高 #%",
-     "zh_hant": "增加#%藥劑的魔力恢復"
+     "en": "#% increased Life Recovery from Flasks",
+     "zh_hans": "药剂的生命回复提高 #%",
+     "zh_hant": "增加#%藥劑的生命恢復"
     }
    ],
    "explicits": [
-    {
-     "en": "#% reduced Flask Effect Duration",
-     "zh_hans": "药剂效果的持续时间降低 #%",
-     "zh_hant": "減少#%藥劑效果持續時間"
-    },
     {
      "en": "+# to Intelligence",
      "zh_hans": "+# 智慧",
@@ -4081,6 +4590,33 @@
      "en": "Your Life Flask also applies to your Minions",
      "zh_hans": "你的生命药剂同样作用于你的召唤生物",
      "zh_hant": "你的生命藥劑同時作用於你的召喚物"
+    },
+    {
+     "en": "Life Flasks gain # charges per Second",
+     "zh_hans": "生命药剂每秒获得 # 次充能",
+     "zh_hant": "生命藥劑每秒獲得#充能"
+    },
+    {
+     "en": "Undead Minions cannot be killed",
+     "zh_hans": "亡灵召唤生物无法被击败",
+     "zh_hant": "不死召喚物無法被擊殺"
+    },
+    {
+     "en": "Undead Minions deal #% less damage per 5% of maximum Life they have missing",
+     "zh_hans": "亡灵召唤生物每损失 5% 生命上限，造成的伤害总降 #%",
+     "zh_hant": "不死召喚物每失去5%最大生命，即造成#%更少傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Mana Recovery from Flasks",
+     "zh_hans": "药剂的魔力回复提高 #%",
+     "zh_hant": "增加#%藥劑的魔力恢復"
+    },
+    {
+     "en": "#% reduced Flask Effect Duration",
+     "zh_hans": "药剂效果的持续时间降低 #%",
+     "zh_hant": "減少#%藥劑效果持續時間"
     },
     {
      "en": "Minions cannot Die while affected by a Life Flask",
@@ -4223,6 +4759,13 @@
      "en": "Corrupted Blood cannot be inflicted on you",
      "zh_hans": "腐化之血无法施加于你",
      "zh_hant": "無法對你造成腐化之血"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Corrupted Charms effect duration",
+     "zh_hans": "被腐化咒符的效果持续时间延长 #%",
+     "zh_hant": "增加#%已污染護符效果持續時間"
     }
    ]
   }

@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Rings",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
-   {
-    "url": "https://poe2db.tw/us/Rings",
-    "file": "us/Rings.html",
-    "fetched": "2026-12-18T17:13:53+08:00"
-   },
    {
     "url": "https://poe2db.tw/cn/Rings",
     "file": "cn/Rings.html",
-    "fetched": "2026-12-18T17:13:58+08:00"
+    "fetched": "2026-12-20T11:27:15+08:00"
+   },
+   {
+    "url": "https://poe2db.tw/us/Rings",
+    "file": "us/Rings.html",
+    "fetched": "2026-12-20T11:27:20+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Rings",
     "file": "tw/Rings.html",
-    "fetched": "2026-12-18T17:14:03+08:00"
+    "fetched": "2026-12-20T11:27:24+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -46,9 +46,20 @@
    "pob_joined": 351,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 348
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+   "pob_only": 352,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 63,
+     "differ": 19,
+     "absent": 7
+    },
+    "names": {
+     "agree": 55,
+     "differ": 0,
+     "absent": 11
+    }
+   }
+  }
  },
  "mods": {
   "Strength1": {
@@ -2803,7 +2814,7 @@
    "ranges": [
     [
      60.0,
-     69.0
+     79.0
     ]
    ],
    "zh_hans": [
@@ -2835,8 +2846,8 @@
    ],
    "ranges": [
     [
-     70.0,
-     84.0
+     80.0,
+     99.0
     ]
    ],
    "zh_hans": [
@@ -2871,8 +2882,8 @@
       ],
       "ranges": [
        [
-        70.0,
-        84.0
+        80.0,
+        99.0
        ]
       ]
      }
@@ -2892,8 +2903,8 @@
    ],
    "ranges": [
     [
-     85.0,
-     99.0
+     100.0,
+     119.0
     ]
    ],
    "zh_hans": [
@@ -2925,8 +2936,8 @@
    ],
    "ranges": [
     [
-     100.0,
-     119.0
+     120.0,
+     139.0
     ]
    ],
    "zh_hans": [
@@ -6679,8 +6690,8 @@
    ],
    "ranges": [
     [
-     3.0,
-     7.0
+     8.0,
+     12.0
     ]
    ],
    "zh_hans": [
@@ -6712,8 +6723,8 @@
    ],
    "ranges": [
     [
-     8.0,
-     12.0
+     13.0,
+     17.0
     ]
    ],
    "zh_hans": [
@@ -6724,7 +6735,7 @@
    ],
    "affix": {
     "en": "Sizzling",
-    "zh_hans": "酷热的",
+    "zh_hans": "灼热的",
     "zh_hant": "嘶嘶作響的"
    },
    "sections": [
@@ -6745,8 +6756,8 @@
    ],
    "ranges": [
     [
-     13.0,
-     17.0
+     18.0,
+     22.0
     ]
    ],
    "zh_hans": [
@@ -6778,8 +6789,8 @@
    ],
    "ranges": [
     [
-     18.0,
-     22.0
+     23.0,
+     28.0
     ]
    ],
    "zh_hans": [
@@ -6811,8 +6822,8 @@
    ],
    "ranges": [
     [
-     23.0,
-     26.0
+     29.0,
+     34.0
     ]
    ],
    "zh_hans": [
@@ -6844,8 +6855,8 @@
    ],
    "ranges": [
     [
-     27.0,
-     30.0
+     35.0,
+     40.0
     ]
    ],
    "zh_hans": [
@@ -6877,8 +6888,8 @@
    ],
    "ranges": [
     [
-     3.0,
-     7.0
+     8.0,
+     12.0
     ]
    ],
    "zh_hans": [
@@ -6910,8 +6921,8 @@
    ],
    "ranges": [
     [
-     8.0,
-     12.0
+     13.0,
+     17.0
     ]
    ],
    "zh_hans": [
@@ -6943,8 +6954,8 @@
    ],
    "ranges": [
     [
-     13.0,
-     17.0
+     18.0,
+     22.0
     ]
    ],
    "zh_hans": [
@@ -6976,8 +6987,8 @@
    ],
    "ranges": [
     [
-     18.0,
-     22.0
+     23.0,
+     28.0
     ]
    ],
    "zh_hans": [
@@ -7009,8 +7020,8 @@
    ],
    "ranges": [
     [
-     23.0,
-     26.0
+     29.0,
+     34.0
     ]
    ],
    "zh_hans": [
@@ -7042,8 +7053,8 @@
    ],
    "ranges": [
     [
-     27.0,
-     30.0
+     35.0,
+     40.0
     ]
    ],
    "zh_hans": [
@@ -7075,8 +7086,8 @@
    ],
    "ranges": [
     [
-     3.0,
-     7.0
+     8.0,
+     12.0
     ]
    ],
    "zh_hans": [
@@ -7108,8 +7119,8 @@
    ],
    "ranges": [
     [
-     8.0,
-     12.0
+     13.0,
+     17.0
     ]
    ],
    "zh_hans": [
@@ -7141,8 +7152,8 @@
    ],
    "ranges": [
     [
-     13.0,
-     17.0
+     18.0,
+     22.0
     ]
    ],
    "zh_hans": [
@@ -7174,8 +7185,8 @@
    ],
    "ranges": [
     [
-     18.0,
-     22.0
+     23.0,
+     28.0
     ]
    ],
    "zh_hans": [
@@ -7207,8 +7218,8 @@
    ],
    "ranges": [
     [
-     23.0,
-     26.0
+     29.0,
+     34.0
     ]
    ],
    "zh_hans": [
@@ -7240,8 +7251,8 @@
    ],
    "ranges": [
     [
-     27.0,
-     30.0
+     35.0,
+     40.0
     ]
    ],
    "zh_hans": [
@@ -7273,8 +7284,8 @@
    ],
    "ranges": [
     [
-     3.0,
-     7.0
+     8.0,
+     12.0
     ]
    ],
    "zh_hans": [
@@ -7306,8 +7317,8 @@
    ],
    "ranges": [
     [
-     8.0,
-     12.0
+     13.0,
+     17.0
     ]
    ],
    "zh_hans": [
@@ -7339,8 +7350,8 @@
    ],
    "ranges": [
     [
-     13.0,
-     17.0
+     18.0,
+     22.0
     ]
    ],
    "zh_hans": [
@@ -7372,8 +7383,8 @@
    ],
    "ranges": [
     [
-     18.0,
-     22.0
+     23.0,
+     28.0
     ]
    ],
    "zh_hans": [
@@ -7405,8 +7416,8 @@
    ],
    "ranges": [
     [
-     23.0,
-     26.0
+     29.0,
+     34.0
     ]
    ],
    "zh_hans": [
@@ -7438,8 +7449,8 @@
    ],
    "ranges": [
     [
-     27.0,
-     30.0
+     35.0,
+     40.0
     ]
    ],
    "zh_hans": [
@@ -7505,7 +7516,7 @@
    "ranges": [
     [
      13.0,
-     15.0
+     14.0
     ]
    ],
    "zh_hans": [
@@ -7537,8 +7548,8 @@
    ],
    "ranges": [
     [
-     16.0,
-     18.0
+     15.0,
+     16.0
     ]
    ],
    "zh_hans": [
@@ -7570,8 +7581,8 @@
    ],
    "ranges": [
     [
-     19.0,
-     21.0
+     17.0,
+     18.0
     ]
    ],
    "zh_hans": [
@@ -7603,8 +7614,8 @@
    ],
    "ranges": [
     [
-     22.0,
-     24.0
+     19.0,
+     20.0
     ]
    ],
    "zh_hans": [
@@ -8289,7 +8300,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Skill Effect Duration"
+     ],
+     "zh_hans": [
+      "技能效果持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%技能效果持續時間"
+     ],
+     "ranges": [
+      [
+       8.0,
+       12.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModArmourJewelleryKurgalSuffixColdChaosResistance": {
    "id": "AbyssModArmourJewelleryKurgalSuffixColdChaosResistance",
@@ -8808,7 +8838,7 @@
     "召唤生物粉碎护甲，相当于造成物理伤害的 #%"
    ],
    "zh_hant": [
-    "召喚物破壞的護甲值等同於所造成物理傷害的#%"
+    "召喚物會破壞等同於#%造成物理傷害的護甲"
    ],
    "affix": {
     "en": "Scratching",
@@ -8819,7 +8849,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Minions Break Armour equal to #% of Physical damage dealt"
+     ],
+     "zh_hans": [
+      "召唤生物粉碎护甲，相当于造成物理伤害的 #%"
+     ],
+     "zh_hant": [
+      "召喚物破壞的護甲值等同於所造成物理傷害的#%"
+     ],
+     "ranges": [
+      [
+       2.0,
+       4.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeRingMinionAilmentMagnitude": {
    "id": "GenesisTreeRingMinionAilmentMagnitude",
@@ -8937,7 +8986,7 @@
     ]
    ],
    "zh_hans": [
-    "使用号令技能时，有 #% 的溢出几率获得一层奇术大师"
+    "使用命令技能时，有 #% 的溢出几率获得一层傀儡大师"
    ],
    "zh_hant": [
     "每當你使用號令技能時，有#%滿溢機率獲得一層傀儡大師"
@@ -8951,7 +9000,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% Surpassing Chance to gain a Puppet Master stack whenever you use a Command Skill"
+     ],
+     "zh_hans": [
+      "使用号令技能时，有 #% 的溢出几率获得一层奇术大师"
+     ],
+     "zh_hant": [
+      "每當你使用號令技能時，有#%滿溢機率獲得一層傀儡大師"
+     ],
+     "ranges": [
+      [
+       40.0,
+       50.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeRingSpellDamageAsExtraLightning": {
    "id": "GenesisTreeRingSpellDamageAsExtraLightning",
@@ -8984,7 +9052,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage with Spells"
+     ],
+     "zh_hans": [
+      "法术获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "法術獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       12.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeRingSpellDamageAsExtraFire": {
    "id": "GenesisTreeRingSpellDamageAsExtraFire",
@@ -9017,7 +9104,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage with Spells"
+     ],
+     "zh_hans": [
+      "法术获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "法術獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       12.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeRingSpellDamageAsExtraCold": {
    "id": "GenesisTreeRingSpellDamageAsExtraCold",
@@ -9050,7 +9156,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage with Spells"
+     ],
+     "zh_hans": [
+      "法术获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "法術獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       12.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeRingSpellDamageAsExtraChaos": {
    "id": "GenesisTreeRingSpellDamageAsExtraChaos",
@@ -9083,7 +9208,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Spells Gain #% of Damage as extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "法术获得等同于#%伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "法術獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       12.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeRingDamageTakenFromManaBeforeLife": {
    "id": "GenesisTreeRingDamageTakenFromManaBeforeLife",
@@ -11547,7 +11691,7 @@
     "所有法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部法術技能等級+#"
+    "+#全部法術技能等級"
    ],
    "affix": {
     "en": "of Jordan",
@@ -11558,7 +11702,26 @@
     "breach_caster"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Spell Skills"
+     ],
+     "zh_hans": [
+      "所有法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellAreaOfEffectPercent1": {
    "id": "SpellAreaOfEffectPercent1",
@@ -12262,7 +12425,7 @@
     "LocalMaximumQuality"
    ],
    "generation_type": "1",
-   "level": 1,
+   "level": 72,
    "en": [
     "+#% to Maximum Quality"
    ],
@@ -12452,6 +12615,18 @@
     {
      "en": "+# Prefix Modifier allowed",
      "zh_hans": "允许的前缀 +#",
+     "zh_hant": "允許+#條前綴"
+    },
+    {
+     "en": "# Suffix Modifier allowed",
+     "zh_hans": "允许的后缀 #",
+     "zh_hant": "允許#條後綴"
+    }
+   ],
+   "previous": [
+    {
+     "en": "+# Prefix Modifier allowed",
+     "zh_hans": "允许的前缀 +#",
      "zh_hant": "允許前綴+#"
     },
     {
@@ -12478,6 +12653,18 @@
    "zh_hans": "薄暮戒指",
    "zh_hant": "黃昏戒指",
    "implicits": [
+    {
+     "en": "# Prefix Modifier allowed",
+     "zh_hans": "允许的前缀 #",
+     "zh_hant": "允許#條前綴"
+    },
+    {
+     "en": "+# Suffix Modifier allowed",
+     "zh_hans": "允许的后缀 +#",
+     "zh_hant": "允許+#條後綴"
+    }
+   ],
+   "previous": [
     {
      "en": "# Prefix Modifier allowed",
      "zh_hans": "允许的前缀 #",
@@ -12606,6 +12793,18 @@
     {
      "en": "+# Prefix Modifiers allowed",
      "zh_hans": "允许的前缀 +#",
+     "zh_hant": "允許+#條前綴"
+    },
+    {
+     "en": "# Suffix Modifiers allowed",
+     "zh_hans": "允许的后缀 #",
+     "zh_hant": "允許#條後綴"
+    }
+   ],
+   "previous": [
+    {
+     "en": "+# Prefix Modifiers allowed",
+     "zh_hans": "允许的前缀 +#",
      "zh_hant": "允許前綴+#"
     },
     {
@@ -12674,6 +12873,18 @@
    "zh_hans": "暗黑戒指",
    "zh_hant": "黑暗戒指",
    "implicits": [
+    {
+     "en": "# Prefix Modifiers allowed",
+     "zh_hans": "允许的前缀 #",
+     "zh_hant": "允許#條前綴"
+    },
+    {
+     "en": "+# Suffix Modifiers allowed",
+     "zh_hans": "允许的后缀 +#",
+     "zh_hant": "允許+#條後綴"
+    }
+   ],
+   "previous": [
     {
      "en": "# Prefix Modifiers allowed",
      "zh_hans": "允许的前缀 #",
@@ -12960,6 +13171,23 @@
     },
     {
      "en": "#% reduced Ignite Duration on Enemies",
+     "zh_hans": "敌人被点燃的持续时间缩短 #%",
+     "zh_hant": "減少#%敵人點燃持續時間"
+    },
+    {
+     "en": "Withered you inflict also increases Fire Hit Damage Taken",
+     "zh_hans": "你施加的死亡凋零也会提高承受的火焰击中伤害",
+     "zh_hant": "你所施加的凋零同時會增加承受的火焰擊中傷害"
+    },
+    {
+     "en": "Withered does not expire on Enemies Ignited by you",
+     "zh_hans": "被你点燃的敌人身上的死亡凋零不会消减",
+     "zh_hant": "被你點燃的敵人身上的凋零不會失效"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% reduced Ignite Duration on Enemies",
      "zh_hans": "敌人被点燃的持续时间降低 #%",
      "zh_hant": "減少#%敵人點燃持續時間"
     },
@@ -12967,11 +13195,6 @@
      "en": "Withered you inflict also increases Fire Damage taken",
      "zh_hans": "你施加的死亡凋零还会使承受的火焰伤害提高",
      "zh_hant": "你施加的凋零同時增加受到的火焰傷害"
-    },
-    {
-     "en": "Withered does not expire on Enemies Ignited by you",
-     "zh_hans": "被你点燃的敌人身上的死亡凋零不会消减",
-     "zh_hant": "被你點燃的敵人身上的凋零不會失效"
     },
     {
      "en": "use unique blackflame ignite effect [1]",
@@ -13125,6 +13348,11 @@
    ],
    "explicits": [
     {
+     "en": "#% of Lightning Damage Converted to Cold Damage",
+     "zh_hans": "#% 的闪电伤害转化为冰霜伤害",
+     "zh_hant": "將#%的閃電傷害轉換為冰冷傷害"
+    },
+    {
      "en": "+# to Intelligence",
      "zh_hans": "+# 智慧",
      "zh_hant": "+#點智慧"
@@ -13138,11 +13366,6 @@
      "en": "#% increased Freeze Buildup",
      "zh_hans": "冻结积蓄值提高 #%",
      "zh_hant": "增加#%冰凍累積"
-    },
-    {
-     "en": "#% of Lightning Damage Converted to Cold Damage",
-     "zh_hans": "#% 的闪电伤害转化为冰霜伤害",
-     "zh_hant": "將#%的閃電傷害轉換為冰冷傷害"
     }
    ]
   },
@@ -13178,6 +13401,18 @@
      "zh_hans": "魔力再生率提高 #%",
      "zh_hant": "增加#%魔力回復率"
     },
+    {
+     "en": "Ignites you inflict spread to other Enemies that",
+     "zh_hans": "你施加的点燃会扩散至",
+     "zh_hant": "你施加的點燃會擴散至在 1.5 公尺"
+    },
+    {
+     "en": "stay within 1.5 metres for 0.5 seconds",
+     "zh_hans": "在 1.5 米范围内停留 0.5 秒的其他敌人身上",
+     "zh_hant": "內停留 0.5 秒的其他敵人"
+    }
+   ],
+   "previous": [
     {
      "en": "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second",
      "zh_hans": "你造成的点燃扩散给在 1.5 米停留 1 秒的其他敌人",
@@ -13362,6 +13597,18 @@
      "zh_hans": "在场的敌人获得相当于伤害 #% 的额外混沌伤害",
      "zh_hant": "在你存在範圍內的敵人獲得等同於#%傷害的額外混沌傷害"
     }
+   ],
+   "previous": [
+    {
+     "en": "Allies in your Presence Gain #% of Damage as Extra Chaos Damage",
+     "zh_hans": "在场的友军获得等同于#%伤害的额外混沌伤害",
+     "zh_hant": "在你存在範圍內的友方獲得等同於#%傷害的額外混沌傷害"
+    },
+    {
+     "en": "Enemies in your Presence Gain #% of Damage as Extra Chaos Damage",
+     "zh_hans": "在场的敌人获得等同于#%伤害的额外混沌伤害",
+     "zh_hant": "在你存在範圍內的敵人獲得等同於#%傷害的額外混沌傷害"
+    }
    ]
   },
   "Gifts_from_Above": {
@@ -13396,6 +13643,13 @@
      "zh_hans": "暴击击败敌人时物品稀有度提高 #%",
      "zh_hant": "暴擊殺死敵人時，增加#%其掉落的物品稀有度"
     },
+    {
+     "en": "You have Consecrated Ground around you while stationary",
+     "zh_hans": "静止时你的周围产生奉献地面",
+     "zh_hant": "當你處於靜止狀態時，周圍會產生奉獻地面"
+    }
+   ],
+   "previous": [
     {
      "en": "You have Consecrated Ground around you while stationary",
      "zh_hans": "静止时你的周围产生奉献地面",
@@ -13679,11 +13933,6 @@
      "zh_hant": "+#點敏捷"
     },
     {
-     "en": "#% chance to Poison on Hit",
-     "zh_hans": "击中时有 #% 的几率使目标中毒",
-     "zh_hant": "擊中時有#%機率造成中毒"
-    },
-    {
      "en": "All Damage taken from Hits while Poisoned Contributes to Magnitude of Chill on you",
      "zh_hans": "中毒时受到的所有击中伤害作用于你受到的冰缓强度",
      "zh_hant": "中毒時，承受來自擊中的所有傷害貢獻至對你造成的冰緩幅度"
@@ -13697,6 +13946,13 @@
      "en": "#% increased Magnitude of Poison you inflict",
      "zh_hans": "你造成的中毒强度提高 #%",
      "zh_hant": "增加#%你所施加之中毒的幅度"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% chance to Poison on Hit",
+     "zh_hans": "击中时有 #% 的几率使目标中毒",
+     "zh_hant": "擊中時有#%機率造成中毒"
     }
    ]
   },
@@ -13775,19 +14031,26 @@
    ],
    "explicits": [
     {
-     "en": "#% reduced maximum Life",
-     "zh_hans": "生命上限降低 #%",
-     "zh_hant": "減少#%最大生命"
-    },
-    {
      "en": "Gain #% of Damage as Extra Chaos Damage",
      "zh_hans": "获得相当于伤害 #% 的额外混沌伤害",
      "zh_hant": "獲得等同於傷害#%的額外混沌傷害"
     },
     {
+     "en": "#% reduced maximum Life",
+     "zh_hans": "生命上限降低 #%",
+     "zh_hant": "減少#%最大生命"
+    },
+    {
      "en": "#% reduced Global Armour, Evasion and Energy Shield",
      "zh_hans": "全局护甲，闪避与能量护盾降低 #%",
      "zh_hant": "減少#%全域護甲、閃避、和能量護盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Gain #% of Damage as Extra Chaos Damage",
+     "zh_hans": "获得等同于#%伤害的额外混沌伤害",
+     "zh_hant": "獲得等同於傷害#%的額外混沌傷害"
     }
    ]
   },
@@ -13809,13 +14072,25 @@
    ],
    "explicits": [
     {
+     "en": "#% of Elemental Damage Converted to Chaos Damage",
+     "zh_hans": "元素伤害的 #% 转化为混沌",
+     "zh_hant": "將#%的元素傷害轉換為混沌傷害"
+    },
+    {
      "en": "+#% to Chaos Resistance",
      "zh_hans": "混沌抗性 +#%",
      "zh_hant": "+#%混沌抗性"
     },
     {
+     "en": "Chaos Resistance of Enemies in your Presence is 0",
+     "zh_hans": "你在场范围内敌人的混沌抗性为 0",
+     "zh_hant": "你存在範圍內的敵人混沌[Resistance|抗性]為0"
+    }
+   ],
+   "previous": [
+    {
      "en": "#% of Elemental Damage Converted to Chaos Damage",
-     "zh_hans": "元素伤害的 #% 转化为混沌",
+     "zh_hans": "元素伤害的 #% 转化为混沌伤害",
      "zh_hant": "將#%的元素傷害轉換為混沌傷害"
     }
    ]
@@ -14135,6 +14410,28 @@
      "zh_hant": "每對敵人施加一種元素異常狀態，增加#%傷害"
     },
     {
+     "en": "Wind Skills which can be boosted by Elemental Ground Surfaces have:",
+     "zh_hans": "可被元素地面效果加持的风系技能有:",
+     "zh_hant": "可以被元素地面強化的疾風技能有："
+    },
+    {
+     "en": "#% chance to count as being boosted by Ignited Ground,",
+     "zh_hans": "#% 的几率视作被点燃地面加持，",
+     "zh_hant": "#%機率視為受到點燃地面強化、"
+    },
+    {
+     "en": "#% chance to count as being boosted by Shocked Ground,",
+     "zh_hans": "有 #% 的几率视作被感电地面加持，",
+     "zh_hant": "#%機率視為受到感電地面強化、"
+    },
+    {
+     "en": "#% chance to count as being boosted by Chilled Ground",
+     "zh_hans": "有 #% 的几率视作被冰缓地面加持",
+     "zh_hant": "#%機率視為受到冰緩地面強化"
+    }
+   ],
+   "previous": [
+    {
      "en": "Wind Skills which can be boosted by Elemental Ground Surfaces can be boosted by multiple Elemental Ground Surfaces",
      "zh_hans": "可被元素地面效果加持的风系技能可被多种元素地面效果加持",
      "zh_hant": "可被元素地表強化的疾風技能可被多個元素地表強化"
@@ -14193,6 +14490,13 @@
      "zh_hans": "攻击每击中一名敌人获得#点魔力",
      "zh_hant": "攻擊每擊中一名敵人，獲得#魔力"
     },
+    {
+     "en": "#% reduced Duration of Curses on you",
+     "zh_hans": "受到诅咒的持续时间缩短 #%",
+     "zh_hant": "減少#%你身上的詛咒持續時間"
+    }
+   ],
+   "previous": [
     {
      "en": "#% reduced Duration of Curses on you",
      "zh_hans": "受到诅咒的持续时间降低 #%",
@@ -14277,6 +14581,11 @@
      "zh_hant": "+#點力量"
     },
     {
+     "en": "#% increased Magnitude of Bleeding you inflict",
+     "zh_hans": "你造成的流血强度提高 #%",
+     "zh_hant": "增加#%你所施加之流血的幅度"
+    },
+    {
      "en": "All Damage taken from Hits while Bleeding Contributes to Magnitude of Chill on you",
      "zh_hans": "流血时受到的所有击中伤害作用于你受到的冰缓强度",
      "zh_hant": "流血時，承受來自擊中的所有傷害貢獻至對你造成的冰緩幅度"
@@ -14287,14 +14596,16 @@
      "zh_hant": "擊中流血目標的所有傷害貢獻至冰緩幅度"
     },
     {
+     "en": "Bleeding Enemies you Kill with Hits Shatter",
+     "zh_hans": "被你的击中所击败的流血敌人会破碎",
+     "zh_hant": "你擊中擊殺流血的敵人會粉碎"
+    }
+   ],
+   "previous": [
+    {
      "en": "#% chance to inflict Bleeding on Hit",
      "zh_hans": "击中时有 #% 的几率造成流血",
      "zh_hant": "擊中時有#%機率造成流血"
-    },
-    {
-     "en": "#% increased Magnitude of Bleeding you inflict",
-     "zh_hans": "你造成的流血强度提高 #%",
-     "zh_hant": "增加#%你所施加之流血的幅度"
     }
    ]
   },
@@ -14419,6 +14730,11 @@
      "zh_hant": "增加#%技能速度"
     },
     {
+     "en": "#% of Cold Damage Converted to Lightning Damage",
+     "zh_hans": "冰霜伤害的 #% 转化为闪电伤害",
+     "zh_hant": "將#%的冰冷傷害轉換為閃電傷害"
+    },
+    {
      "en": "+# to Dexterity",
      "zh_hans": "+# 敏捷",
      "zh_hant": "+#點敏捷"
@@ -14427,11 +14743,6 @@
      "en": "#% increased Mana Regeneration Rate",
      "zh_hans": "魔力再生率提高 #%",
      "zh_hant": "增加#%魔力回復率"
-    },
-    {
-     "en": "#% of Cold Damage Converted to Lightning Damage",
-     "zh_hans": "冰霜伤害的 #% 转化为闪电伤害",
-     "zh_hant": "將#%的冰冷傷害轉換為閃電傷害"
     }
    ]
   },

@@ -29,6 +29,7 @@ from collections import Counter
 from pathlib import Path
 
 import poe2db_fetch
+from item_text import CJK, skeleton
 
 FETCH = False   # --fetch: let _read_pages fetch pages missing from the cache
 _FETCHERS = {}
@@ -46,6 +47,7 @@ _NDASH = re.compile(r'<span class="ndash">\s*—\s*</span>')
 _VALUE_SPAN = re.compile(r"<span class='mod-value'>(.*?)</span>")
 _VALUE = re.compile(r"\((-?\d+(?:\.\d+)?)—(-?\d+(?:\.\d+)?)\)|(-?\d+(?:\.\d+)?)")
 _TAG = re.compile(r"<[^>]+>")
+_RAW_STAT = re.compile(r'(?:<br\s*/?>)?<span class="secondary">[^<>]*\[-?\d+\]</span>')  # stats without a game text
 _MOD_ID = re.compile(r"Data%5CMods%2F([^&\"]+)")
 
 
@@ -65,7 +67,7 @@ def parse_mod_text(markup):
 
         return _VALUE.sub(number, inner, count=1)
 
-    text = _VALUE_SPAN.sub(value, _NDASH.sub("—", markup))
+    text = _VALUE_SPAN.sub(value, _NDASH.sub("—", _RAW_STAT.sub("", markup)))
     lines = []
     for part in re.split(r"<br\s*/?>|\n", text):
         line = re.sub(r"\s+", " ", html.unescape(_TAG.sub("", part))).strip()
@@ -87,7 +89,6 @@ def extract_modsview(page):
 ITEM_PAGES = {"Coin": "Prosperos_Coin"}
 _MOD_TABLE = re.compile(r'id="[^"]*Mods" class="tab-pane.*?<tbody[^>]*>(.*?)</tbody>', re.S)
 _BADGE = re.compile(r'<span class="badge[^>]*>.*?</span>', re.S)
-_RAW_STAT = re.compile(r'(?:<br\s*/?>)?<span class="secondary">[^<>]*\[-?\d+\]</span>')  # stats without a game text
 _AFFIX_TYPES = {"Prefix": "1", "前缀": "1", "前綴": "1", "Suffix": "2", "后缀": "2", "後綴": "2"}
 
 
@@ -151,11 +152,10 @@ def _slug(href, seen):
     return slug if seen[slug] == 1 else f"{slug}#{seen[slug]}"
 
 
-def _lines(card, cls):
-    lines = []
-    for part in re.findall(rf'<div class="{cls}">(.*?)</div>', card, re.S):
-        lines.extend(parse_mod_text(part)[0])
-    return lines
+def _blocks(card, cls):
+    """[(lines, ranges)] for each modifier of a card: one <div>, whatever lines it is broken into."""
+    blocks = [parse_mod_text(part) for part in re.findall(rf'<div class="{cls}">(.*?)</div>', card, re.S)]
+    return [(lines, ranges) for lines, ranges in blocks if lines]
 
 
 def parse_items(page):
@@ -165,14 +165,14 @@ def parse_items(page):
         m = re.search(r'<a class="whiteitem[^"]*"[^>]*href="([^"]+)">([^<]+)</a>', card)
         if m:
             bases[_slug(m.group(1), seen)] = {"name": html.unescape(m.group(2)).strip(),
-                                        "implicits": _lines(card, "implicitMod")}
+                                        "implicits": _blocks(card, "implicitMod")}
             continue
         m = re.search(r'<a class="UniqueItem"[^>]*href="([^"]+)"><span class="uniqueName">(.*?)</span>\s*'
                       r'<span class="uniqueTypeLine">(.*?)</span>', card)
         if m:
             uniques[_slug(m.group(1), seen)] = {"name": link_text(m.group(2)), "base": link_text(m.group(3)),
-                                                "implicits": _lines(card, "implicitMod"),
-                                                "explicits": _lines(card, "explicitMod")}
+                                                "implicits": _blocks(card, "implicitMod"),
+                                                "explicits": _blocks(card, "explicitMod")}
     return bases, uniques
 
 
@@ -411,8 +411,48 @@ def _merge(mods, record, mismatches, pick_one=False):
         existing["affix"] = record["affix"]
 
 
+def _write_constants(block, count):
+    """The block with its fixed values written out when that leaves `count` placeholders, else None.
+
+    One language can show a constant the other leaves out or writes as text ("触发技能有 100% 的几率..." /
+    "Trigger skills refund half of Energy spent")."""
+    lines, ranges = block
+    if sum(line.count("#") for line in lines) != len(ranges) or \
+            len([r for r in ranges if r[0] != r[1]]) != count:
+        return None
+    values = iter(ranges)
+
+    def value(_):
+        lo, hi = next(values)
+        return "#" if lo != hi else f"{lo:g}"
+    return [re.sub("#", value, line) for line in lines], [r for r in ranges if r[0] != r[1]]
+
+
+def _pair_block(en, local):
+    """The local lines of one modifier that belong to the English lines, or None when its values differ
+    (another number of them, other ranges, or another order: '#' slots are filled in order).
+
+    Returns (lines, whole): whole is True when the languages break the sentence differently, so that only
+    the modifier as a whole corresponds (Hiltless: "附加 # 到 # 点物理伤害" is in the second Chinese line,
+    "deal # to # Added Physical" in the first English one)."""
+    count = sum(line.count("#") for line in en[0])
+    if sum(line.count("#") for line in local[0]) != count:
+        local = _write_constants(local, count)
+        if local is None:
+            return None
+        en = en[0], [r for r in en[1] if r[0] != r[1]] if len(local[1]) != len(en[1]) else en[1]
+    if en[1] != local[1]:
+        return None
+    lines = local[0]
+    return lines, [x.count("#") for x in en[0]] != [x.count("#") for x in lines]
+
+
 def pair_items(us_items, cn_items, kind, tw_items=None):
-    """Pair items by slug; slugs missing from a side are reported, not paired."""
+    """Pair items by slug; slugs missing from a side are reported, not paired.
+
+    Modifiers pair one by one, in page order. A modifier whose lines correspond gives one entry per line;
+    a language that breaks it differently gets an entry of the whole modifier, lines joined by "\\n". One that
+    cannot be paired is reported and left without that language; the item itself is always kept."""
     pairs, mismatches = {}, []
     sides = [(lang, side, items) for (lang, side), items in zip(LANGS, (cn_items, tw_items)) if items is not None]
     for slug in sorted(set(us_items).union(*(items for _, _, items in sides))):
@@ -424,32 +464,34 @@ def pair_items(us_items, cn_items, kind, tw_items=None):
         entry = {"en": us["name"], **{lang: items[slug]["name"] for lang, _, items in sides}}
         if "base" in us:
             entry["base"] = {"en": us["base"], **{lang: items[slug]["base"] for lang, _, items in sides}}
-        problems, dropped = [], set()
+        problems = []
         for key in ("implicits", "explicits"):
             if key not in us:
                 continue
-            en_lines = us[key]
-            entry[key] = [{"en": e} for e in en_lines]
+            entry[key] = []
+            paired = {}
             for lang, side, items in sides:
-                zh_lines = items[slug][key]
-                if [x.count("#") for x in en_lines] != [x.count("#") for x in zh_lines]:
-                    problems.append(f"{key} differ: us={en_lines} {side}={zh_lines}")
-                    dropped.add(lang)
+                local = items[slug][key]
+                if len(local) != len(us[key]):
+                    problems.append(f"{key}: us has {len(us[key])} modifiers, {side} has {len(local)}")
                     continue
-                for line, z in zip(entry[key], zh_lines):
-                    line[lang] = z
+                for number, (en, other) in enumerate(zip(us[key], local)):
+                    found = _pair_block(en, other)
+                    if found is None:
+                        problems.append(f"{key} differ: us={en[0]} {side}={other[0]}")
+                    else:
+                        paired.setdefault(number, {})[lang] = found
+            for number, (en_lines, _) in enumerate(us[key]):
+                local = paired.get(number, {})
+                by_line = {lang: lines for lang, (lines, whole) in local.items() if not whole}
+                whole = {lang: "\n".join(lines) for lang, (lines, whole) in local.items() if whole}
+                if by_line or not whole:
+                    entry[key] += [{"en": line, **{lang: lines[i] for lang, lines in by_line.items()}}
+                                   for i, line in enumerate(en_lines)]
+                if whole:
+                    entry[key].append({"en": "\n".join(en_lines), **whole})
         if problems:
-            # A page that breaks a line differently (tw writes From Nothing's two lines as one) only
-            # loses that language; the item is kept while the Simplified (Tencent) side agrees.
-            kept = LANGS[0][0] not in dropped
-            mismatches.append({"kind": kind, "slug": slug, "en": us["name"], "problems": problems,
-                               **({"kept_without": sorted(dropped)} if kept else {})})
-            if not kept:
-                continue
-            for key in ("implicits", "explicits"):
-                for line in entry.get(key, []):
-                    for lang in dropped:
-                        line.pop(lang, None)
+            mismatches.append({"kind": kind, "slug": slug, "en": us["name"], "problems": problems})
         pairs[slug] = entry
     return pairs, mismatches
 
@@ -564,6 +606,8 @@ def gem_pob_join(gems, pob_gems):
 # --- PoB join ---------------------------------------------------------------
 
 _POB_MOD = re.compile(r'^\t\["([^"]+)"\] = \{ (?:type = "([^"]*)", )?affix = "((?:[^"\\]|\\.)*)", (.*?)statOrder', re.M)
+# PoB writes a radius jewel mod without its first words and adds them when it loads (Modules/Data.lua).
+_POB_NODE_TYPES = {"1": "Small Passive Skills in Radius also grant ", "2": "Notable Passive Skills in Radius also grant "}
 _LUA_STR = re.compile(r'"((?:[^"\\]|\\.)*)"')
 
 
@@ -575,6 +619,9 @@ def load_pob_mods(pob_root):
             rest = m.string[m.end():m.string.find("\n", m.end())]
             level = re.search(r"\blevel = (\d+)", rest)
             group = re.search(r'\bgroup = "([^"]*)"', rest)
+            node_type = re.search(r"\bnodeType = (\d)", rest)
+            if lines and node_type:
+                lines[0] = _POB_NODE_TYPES.get(node_type.group(1), "") + lines[0]
             weights = re.search(r"weightKey = \{ (.*?)\}", rest)
             mods.setdefault(m.group(1), {"file": path.name, "type": m.group(2), "affix": m.group(3),
                                          "level": int(level.group(1)) if level else None, "lines": lines,
@@ -755,7 +802,9 @@ SUBPAGES = {
     # PoE2DB 1.0 (2026-12) dropped Shields_str/_str_dex/_str_int (404): Shields is a hub page now, and the
     # shields (with their own mods) are on one page per type (ITEM_SUBPAGES).
     "Shields": ["Tower_Shields", "Crest_Shields", "Targes"],
-    "Jewels": ["Ruby", "Emerald", "Sapphire", "Diamond", "Timeless_Jewel", "Basic_Jewel"],
+    # Radius jewels roll their own mods ("Small Passive Skills in Radius also grant ..."), one page per base.
+    "Jewels": ["Ruby", "Emerald", "Sapphire", "Diamond", "Timeless_Jewel", "Basic_Jewel",
+               "Time-Lost_Ruby", "Time-Lost_Emerald", "Time-Lost_Sapphire", "Time-Lost_Diamond"],
     # Mods that only spawn on the "cannon" base (grenade cooldown suffixes) are on its own
     # base page, not on the class page.
     "Crossbows": ["Trarthan_Cannon"],
@@ -929,13 +978,134 @@ def _read_table(path):
     return table if isinstance(table, dict) else None
 
 
-def carry_forward(tables, previous, keep_text=False):
+TEXT_LANGS = ("zh_hans", "zh_hant")
+
+
+RADIUS_LINE = re.compile(r"^(?:Small|Notable) Passive Skills in Radius also grant ")
+
+
+def trade_radius_lines(stats):
+    """{stat id: {en, zh_hans}}: radius jewel modifiers as the Tencent trade site words them.
+
+    The jewel pages list only what can roll now; jewels from before 1.0 carry others, and the site still
+    knows them. It writes added values without their sign ("# to maximum Life"), items and PoB with it."""
+    lines = {}
+    for key, stat in sorted(stats.items()):
+        en, zh = stat.get("en") or "", stat.get("zh") or ""
+        if RADIUS_LINE.match(en) and CJK.search(zh) and en.count("#") == zh.count("#"):
+            lines.setdefault(en, (key.partition(".")[2],
+                                  {"en": [re.sub(r" grant (#%?) to ", r" grant +\1 to ", en)], "zh_hans": [zh]}))
+    return dict(lines.values())
+
+
+def client_wordings(trade):
+    """{English template skeleton: Simplified template skeletons} of the Tencent trade site's stat list
+    (data/trade/stats.json), which words modifiers as the Tencent client does."""
+    found = {}
+    for stat in trade.values():
+        found.setdefault(skeleton(re.sub(r"\s*\(Local\)$", "", stat["en"])), set()).add(skeleton(stat["zh"]))
+    return found
+
+
+def _joined(text):
+    return "\n".join(text) if isinstance(text, list) else text
+
+
+def _wording(record):
+    return tuple(skeleton(_joined(record.get(lang) or "")) for lang in ("en",) + TEXT_LANGS)
+
+
+def _prefer_text(new, old, client):
+    """Chinese of `old` that stays in front for the same English text: where the page shows English, and
+    where the Tencent trade site words the modifier as `old` and not as the page does."""
+    chosen = dict(new)
+    if skeleton(_joined(new["en"])) != skeleton(_joined(old["en"])):
+        return chosen
+    for lang in TEXT_LANGS:
+        was, now = _joined(old.get(lang) or ""), _joined(new.get(lang) or "")
+        if not was or skeleton(was) == skeleton(now) or was.count("#") != _joined(new["en"]).count("#"):
+            continue
+        known = client.get(skeleton(_joined(new["en"])), ()) if lang == "zh_hans" else ()
+        if not CJK.search(now) or (skeleton(was) in known and skeleton(now) not in known):
+            chosen[lang] = old[lang]
+    return chosen
+
+
+def _add_previous(record, olds, current):
+    """record["previous"]: the texts of `olds` with a wording, in English or Chinese, no text of `current`
+    has, once each (PoB and EE2 can still have the former English)."""
+    have = [{w[i] for w in map(_wording, current)} for i in range(1 + len(TEXT_LANGS))]
+    kept, seen = [], set()
+    for old in olds:
+        wording = _wording(old)
+        if wording in seen or not any(wording[1:]) or not any(text and text not in have[i] for i, text in enumerate(wording)):
+            continue
+        seen.add(wording)
+        kept.append({k: old[k] for k in TEXT_KEYS + ("section",) if k in old})
+    if kept:
+        record["previous"] = kept
+
+
+def _merge_names(new, old):
+    """Chinese names: the page's, except where it shows English; former ones go to previous_names."""
+    for lang in TEXT_LANGS:
+        was = old.get(lang)
+        if was and CJK.search(was) and not CJK.search(new.get(lang) or ""):
+            new[lang] = was
+        former = [n for n in [was] + (old.get("previous_names") or {}).get(lang, [])
+                  if n and CJK.search(n) and n != new.get(lang)]
+        if former:
+            new.setdefault("previous_names", {})[lang] = list(dict.fromkeys(former))
+
+
+def merge_record(kind, new, old, client):
+    """`new` (from the pages) with what `old` (the table it replaces) knows and the pages no longer show.
+    Items made before a rewording, and clients that still use it, keep translating."""
+    new = dict(new)
+    if kind == "mods":
+        if new.get("en") and old.get("en"):
+            page = dict(new)
+            new.update(_prefer_text(new, old, client))
+            _add_previous(new, [old, page] + old.get("previous", []), [new])
+        return new
+    if kind == "socketables":
+        names = dict(new["name"])
+        _merge_names(names, old["name"])
+        olds = {}
+        for line in old["lines"]:
+            olds.setdefault((line["section"], skeleton(_joined(line["en"]))), line)
+        page = new["lines"]
+        new["name"] = names
+        new["lines"] = [_prefer_text(line, was, client) if was else line for line in page
+                        for was in [olds.get((line["section"], skeleton(_joined(line["en"]))))]]
+        _add_previous(new, old["lines"] + page + old.get("previous", []), new["lines"])
+        return new
+    _merge_names(new, old)
+    if kind in ("base_types", "uniques"):
+        before = [line for key in ("implicits", "explicits") for line in old.get(key, [])]
+        olds, page = {}, []
+        for line in before:
+            olds.setdefault(skeleton(line["en"]), line)
+        for key in ("implicits", "explicits"):
+            if key in new:
+                page += new[key]
+                new[key] = [_prefer_text(line, olds[skeleton(line["en"])], client)
+                            if skeleton(line["en"]) in olds else line for line in new[key]]
+        _add_previous(new, before + page + old.get("previous", []),
+                      [line for key in ("implicits", "explicits") for line in new.get(key, [])])
+    return new
+
+
+def carry_forward(tables, previous, keep_text=False, client=None):
     """Keep entries of the tables being replaced that no page lists any more.
 
     A new season takes mods, runes, bases and gems out of PoE2DB's lists, but items that carry them
     still exist and still need translating. An entry is kept only when no new table of the same kind has
     its key (one that moved to another class is not copied back). Changes the tables in place; returns
     {class: {kind: [kept keys]}}.
+
+    Entries both have take the pages' text; a wording that changed stays beside it as "previous" (names:
+    "previous_names"), see merge_record. client: client_wordings() of the Tencent trade site.
 
     keep_text: entries both tables have keep the previous record too, so only new keys come from the
     pages. For a refresh where the pages' wording is not the game's: PoE2DB's 1.0 cn pages of 12-18
@@ -957,7 +1127,16 @@ def carry_forward(tables, previous, keep_text=False):
             missing = sorted(key for key in old[k] if key not in present[k])
             for key in missing:
                 table[k][key] = old[k][key]
-            if keep_text:
+                if k in ("base_types", "uniques") and not keep_text:
+                    # A renamed base keeps its old entry too, often with the same Chinese name.
+                    table[k][key] = {**old[k][key], "not_on_page": True}
+            if not keep_text:
+                for key in table[k]:
+                    if key in old[k] and key not in missing:
+                        table[k][key] = merge_record(k, table[k][key], old[k][key], client or {})
+                    elif k == "mods" and key in old_mods:  # new on this class, known on another
+                        table[k][key] = merge_record(k, table[k][key], old_mods[key], client or {})
+            else:
                 for key in table[k]:
                     if key in old[k]:
                         table[k][key] = old[k][key]
@@ -975,7 +1154,8 @@ def merge_mods(tables):
     merged, conflicts = {}, []
     for item_class, table in tables.items():
         for ident, mod in table.get("mods", {}).items():
-            entry = {k: mod[k] for k in TEXT_KEYS + ("family", "generation_type", "level", "affix") if k in mod}
+            entry = {k: mod[k] for k in TEXT_KEYS + ("family", "generation_type", "level", "affix", "previous")
+                     if k in mod}
             existing = merged.get(ident)
             if existing is None:
                 merged[ident] = dict(entry, classes=[item_class], essences=[])
@@ -990,6 +1170,9 @@ def merge_mods(tables):
                 existing["classes"].append(item_class)
             else:
                 existing["classes"].append(item_class)
+                if "previous" in entry:
+                    existing.setdefault("previous", []).extend(
+                        p for p in entry["previous"] if p not in existing.get("previous", []))
             for essence in mod.get("essences", []):
                 if essence not in merged[ident]["essences"]:
                     merged[ident]["essences"].append(essence)
@@ -1005,6 +1188,8 @@ def main(argv=None):
     parser.add_argument("--fetch", action="store_true", help="fetch pages missing from the cache (4 s apart)")
     parser.add_argument("--add-only", action="store_true",
                         help="keep every entry the tables in --out already have; add only new keys from the pages")
+    parser.add_argument("--trade", type=Path, default=Path(__file__).resolve().parents[1] / "data/trade/stats.json",
+                        help="Tencent trade site stats: which wording the Tencent client uses")
     parser.add_argument("classes", nargs="+", help="page names, e.g. Rings Amulets Skill_Gems")
     args = parser.parse_args(argv)
     global FETCH
@@ -1068,7 +1253,9 @@ def main(argv=None):
         summaries[item_class] = summary
         print(item_class, json.dumps(summary, ensure_ascii=False))
     kept = carry_forward(tables, {c: _read_table(args.out / f"{class_slug(c)}.json") for c in tables},
-                         keep_text=args.add_only)
+                         keep_text=args.add_only,
+                         client=client_wordings(json.loads(args.trade.read_text(encoding="utf-8")))
+                         if args.trade.is_file() else {})
     for item_class, table in tables.items():
         if kept.get(item_class):
             summaries[item_class]["kept_from_previous"] = {k: len(v) for k, v in kept[item_class].items()}
@@ -1076,6 +1263,11 @@ def main(argv=None):
         if args.add_only:
             table["metadata"]["add_only"] = "entries the previous table had keep its text; only new keys are from these pages"
         _write(args.out / f"{class_slug(item_class)}.json", table)
+    if "Jewels" in tables and args.trade.is_file():
+        (args.out / "pages").mkdir(exist_ok=True)
+        _write(args.out / "pages/trade_radius_lines.json", {
+            "metadata": {"source": "Tencent trade site stats (data/trade/stats.json)", "class": "Jewels"},
+            "lines": trade_radius_lines(json.loads(args.trade.read_text(encoding="utf-8")))})
     if args.evidence:
         _write(args.evidence / "kept-from-previous.json", kept)
     if len(args.classes) > 1:

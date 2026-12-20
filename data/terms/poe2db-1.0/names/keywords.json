@@ -102,7 +102,7 @@
   },
   "Desecrated Ground": {
    "zh_hans": "腐化地面",
-   "zh_hant": "腐化地面",
+   "zh_hant": "褻瀆地面",
    "page": "Desecrated_Ground"
   },
   "Elemental Ailments": {
@@ -160,6 +160,11 @@
    "zh_hant": "貧魔狀態",
    "page": "Low_Mana"
   },
+  "High Mana": {
+   "zh_hans": "高魔",
+   "zh_hant": "高魔狀態",
+   "page": "High_Mana"
+  },
   "Lucky": {
    "zh_hans": "幸运",
    "zh_hant": "幸運",
@@ -169,6 +174,11 @@
    "zh_hans": "瘫痪",
    "zh_hant": "癱瘓",
    "page": "Maim"
+  },
+  "Snared": {
+   "zh_hans": "缠缚",
+   "zh_hant": "誘捕",
+   "page": "Snared"
   },
   "Mana Leech": {
    "zh_hans": "魔力偷取",
@@ -199,6 +209,11 @@
    "zh_hans": "中毒",
    "zh_hant": "中毒",
    "page": "Poison"
+  },
+  "Necrotic Poison": {
+   "zh_hans": "腐化中毒",
+   "zh_hant": "壞死劇毒",
+   "page": "Necrotic_Poison"
   },
   "Rage": {
    "zh_hans": "怒火",
@@ -402,7 +417,7 @@
   },
   "Empowered Skills": {
    "zh_hans": "强化技能",
-   "zh_hant": "強化技能",
+   "zh_hant": "賦能技能",
    "page": "Empowered_Skills"
   },
   "Monster Power": {
@@ -440,6 +455,11 @@
    "zh_hant": "能量護盾",
    "page": "Energy_Shield"
   },
+  "Primed for Immobilisation": {
+   "zh_hans": "可被施加不可移动",
+   "zh_hant": "可禁錮",
+   "page": "Primed_for_Immobilisation"
+  },
   "Primed for Electrocution": {
    "zh_hans": "可被触电",
    "zh_hant": "可觸電",
@@ -454,6 +474,11 @@
    "zh_hans": "可被冻结",
    "zh_hant": "可冰凍",
    "page": "Primed_for_Freeze"
+  },
+  "Primed for Pin": {
+   "zh_hans": "可被定身",
+   "zh_hant": "可釘身",
+   "page": "Primed_for_Pin"
   },
   "Iron Reflexes": {
    "zh_hans": "霸体",
@@ -585,10 +610,30 @@
    "zh_hant": "裝甲盾牌",
    "page": "Armoured_Shields"
   },
+  "Parrying Shields": {
+   "zh_hans": "招架盾牌",
+   "zh_hant": "招架盾牌",
+   "page": "Parrying_Shields"
+  },
+  "Tower Shields": {
+   "zh_hans": "塔盾",
+   "zh_hant": "塔盾",
+   "page": "Tower_Shields"
+  },
   "Bucklers": {
    "zh_hans": "轻盾",
    "zh_hant": "輕盾",
    "page": "Bucklers"
+  },
+  "Targes": {
+   "zh_hans": "圆盾",
+   "zh_hant": "圓盾",
+   "page": "Targes"
+  },
+  "Crest Shield": {
+   "zh_hans": "纹章盾",
+   "zh_hant": "紋章盾",
+   "page": "Crest_Shield"
   },
   "Foci": {
    "zh_hans": "法器",
@@ -791,14 +836,19 @@
    "page": "Resistance_Penetration"
   },
   "Armour Break": {
-   "zh_hans": "护甲破损",
+   "zh_hans": "护甲粉碎",
    "zh_hant": "護甲破壞",
    "page": "Armour_Break"
   },
   "Armour Break below 0": {
-   "zh_hans": "低于 0 时的护甲破损",
+   "zh_hans": "低于 0 时的护甲粉碎",
    "zh_hant": "破甲低於 0",
    "page": "Armour_Break_below_0"
+  },
+  "Missing Armour": {
+   "zh_hans": "损失护甲",
+   "zh_hant": "護甲失去",
+   "page": "Missing_Armour"
   },
   "Channelling": {
    "zh_hans": "持续吟唱",
@@ -814,11 +864,6 @@
    "zh_hans": "先祖加持",
    "zh_hant": "先祖強化",
    "page": "Ancestral_Boost"
-  },
-  "Ancestral Boosted Spells": {
-   "zh_hans": "先祖加持法术",
-   "zh_hant": "先祖強化法術",
-   "page": "Ancestral_Boosted_Spells"
   },
   "Buffs": {
    "zh_hans": "增益",
@@ -966,7 +1011,7 @@
    "page": "Giants_Blood"
   },
   "Vaal Pact": {
-   "zh_hans": "瓦尔契约",
+   "zh_hans": "瓦尔冥约",
    "zh_hant": "瓦爾冥約",
    "page": "Vaal_Pact"
   },
@@ -975,10 +1020,10 @@
    "zh_hant": "苦痛靈曲",
    "page": "Pain_Attunement"
   },
-  "Hex Master": {
-   "zh_hans": "邪法宗师",
-   "zh_hant": "邪法宗師",
-   "page": "Hex_Master"
+  "Whispers of Doom": {
+   "zh_hans": "灭世之语",
+   "zh_hant": "滅世之語",
+   "page": "Whispers_of_Doom"
   },
   "Glancing Blows": {
    "zh_hans": "斗转星移",
@@ -999,11 +1044,6 @@
    "zh_hans": "坚毅之心",
    "zh_hant": "堅毅之心",
    "page": "Resolute_Technique"
-  },
-  "Whispers of Doom": {
-   "zh_hans": "灭世之语",
-   "zh_hant": "滅世之語",
-   "page": "Whispers_of_Doom"
   },
   "Avatar of Fire": {
    "zh_hans": "火之化身",
@@ -1030,6 +1070,26 @@
    "zh_hant": "空掌之術",
    "page": "Hollow_Palm_Technique"
   },
+  "Emergency Aid": {
+   "zh_hans": "紧急救护",
+   "zh_hant": "緊急援助",
+   "page": "Emergency_Aid"
+  },
+  "Wayfarer": {
+   "zh_hans": "歧路旅者",
+   "zh_hant": "旅行者",
+   "page": "Wayfarer"
+  },
+  "Exploration Radius": {
+   "zh_hans": "探索半径",
+   "zh_hant": "探索加成",
+   "page": "Exploration_Radius"
+  },
+  "Feral": {
+   "zh_hans": "野性",
+   "zh_hant": "蠻野",
+   "page": "Feral"
+  },
   "Chaos Inoculation": {
    "zh_hans": "异灵之体",
    "zh_hant": "異靈之體",
@@ -1044,6 +1104,11 @@
    "zh_hans": "献祭",
    "zh_hant": "獻祭",
    "page": "Sacrifice"
+  },
+  "Death's Chords": {
+   "zh_hans": "死亡和弦",
+   "zh_hant": "冥使和弦",
+   "page": "Deaths_Chords"
   },
   "Travel Skills": {
    "zh_hans": "旅行技能",
@@ -1114,6 +1179,16 @@
    "zh_hans": "腐化之血",
    "zh_hant": "腐化之血",
    "page": "Corrupted_Blood"
+  },
+  "Petrified Blood": {
+   "zh_hans": "赤血凝结",
+   "zh_hant": "石化之血",
+   "page": "Petrified_Blood"
+  },
+  "Corrupting": {
+   "zh_hans": "腐蚀",
+   "zh_hant": "腐化的",
+   "page": "Corrupting"
   },
   "Aggravated Bleeding": {
    "zh_hans": "恶性流血",
@@ -1411,9 +1486,14 @@
    "page": "Charms"
   },
   "Zealot's Oath": {
-   "zh_hans": "狂热者誓言",
+   "zh_hans": "狂热誓言",
    "zh_hant": "狂熱者的誓言",
    "page": "Zealots_Oath"
+  },
+  "Redblade Ferocity": {
+   "zh_hans": "红刃凶威",
+   "zh_hant": "紅刃殘惡",
+   "page": "Redblade_Ferocity"
   },
   "Unbound Fury": {
    "zh_hans": "不羁狂怒",
@@ -1439,6 +1519,26 @@
    "zh_hans": "溢出",
    "zh_hant": "溢出",
    "page": "Overflow"
+  },
+  "Overloaded Ammunition": {
+   "zh_hans": "超量装填",
+   "zh_hant": "過載彈藥",
+   "page": "Overloaded_Ammunition"
+  },
+  "Magic Barrier": {
+   "zh_hans": "魔力屏障",
+   "zh_hant": "魔法護盾",
+   "page": "Magic_Barrier"
+  },
+  "Daresso's Dance": {
+   "zh_hans": "德瑞索之舞",
+   "zh_hant": "德瑞索之舞",
+   "page": "Daressos_Dance"
+  },
+  "Reaper's Touch": {
+   "zh_hans": "死神之触",
+   "zh_hant": "死神之觸",
+   "page": "Reapers_Touch"
   },
   "Minion Commands": {
    "zh_hans": "召唤生物命令",
@@ -1482,7 +1582,7 @@
   },
   "Spreading Ailments": {
    "zh_hans": "扩散异常状态",
-   "zh_hant": "散播異常狀態",
+   "zh_hant": "擴散異常狀態",
    "page": "Spreading_Ailments"
   },
   "Dance with Death": {
@@ -1645,11 +1745,6 @@
    "zh_hant": "荒林妖精",
    "page": "Wildwood_Wisp"
   },
-  "Close Range": {
-   "zh_hans": "近距离",
-   "zh_hant": "近距離",
-   "page": "Close_Range"
-  },
   "Unleash": {
    "zh_hans": "释出",
    "zh_hant": "釋放",
@@ -1679,6 +1774,11 @@
    "zh_hans": "维金残片",
    "zh_hant": "維里西姆遺物",
    "page": "Verisium_Remnant"
+  },
+  "Verisium Inscriptions": {
+   "zh_hans": "维金铭文",
+   "zh_hant": "維里西姆銘刻",
+   "page": "Verisium_Inscriptions"
   },
   "Grand Expedition": {
    "zh_hans": "宏大先祖秘藏",
@@ -1825,6 +1925,16 @@
    "zh_hant": "珠寶",
    "page": "Jewels"
   },
+  "Affinity Modifier": {
+   "zh_hans": "亲和词缀",
+   "zh_hant": "親和詞綴",
+   "page": "Affinity_Modifier"
+  },
+  "[DNT-UNUSED] Moderate Glacial Affinity": {
+   "zh_hans": "敬请期待",
+   "zh_hant": "[DNT-UNUSED] Moderate Glacial Affinity",
+   "page": "DNT-UNUSED_Moderate_Glacial_Affinity"
+  },
   "Iron Grip": {
    "zh_hans": "钢铁之握",
    "zh_hant": "堅鐵之力",
@@ -1844,6 +1954,11 @@
    "zh_hans": "被吞噬的灵魂",
    "zh_hant": "吞噬之魂",
    "page": "Eaten_Souls"
+  },
+  "Tempering in Soulflames": {
+   "zh_hans": "魂焰淬炼",
+   "zh_hant": "魂焰淬鍊",
+   "page": "Tempering_in_Soulflames"
   },
   "Leech": {
    "zh_hans": "偷取",
@@ -1940,11 +2055,6 @@
    "zh_hant": "獲得疊層的技能",
    "page": "Stage-Gaining_Skills"
   },
-  "Primed for Pin": {
-   "zh_hans": "可被定身",
-   "zh_hant": "可釘身",
-   "page": "Primed_for_Pin"
-  },
   "Elemental Surges": {
    "zh_hans": "元素涌动",
    "zh_hant": "元素波動",
@@ -1980,8 +2090,18 @@
    "zh_hant": "血漬",
    "page": "Bloodstained"
   },
+  "Weaknesses": {
+   "zh_hans": "弱点",
+   "zh_hant": "弱點",
+   "page": "Weaknesses"
+  },
+  "Inflicting Weakness": {
+   "zh_hans": "施加弱点",
+   "zh_hant": "施加弱點",
+   "page": "Inflicting_Weakness"
+  },
   "Revealing Weaknesses": {
-   "zh_hans": "揭示弱点",
+   "zh_hans": "揭露弱点",
    "zh_hant": "暴露弱點",
    "page": "Revealing_Weaknesses"
   },
@@ -2025,10 +2145,30 @@
    "zh_hant": "不潔之力",
    "page": "Unholy_Might"
   },
+  "Fortified": {
+   "zh_hans": "强固",
+   "zh_hant": "護體",
+   "page": "Fortified"
+  },
   "Impale": {
    "zh_hans": "穿刺",
    "zh_hant": "穿刺",
    "page": "Impale"
+  },
+  "Spectral Impale": {
+   "zh_hans": "灵体穿刺",
+   "zh_hant": "靈體穿刺",
+   "page": "Spectral_Impale"
+  },
+  "Electrified Impale": {
+   "zh_hans": "电化穿刺",
+   "zh_hant": "觸電穿刺",
+   "page": "Electrified_Impale"
+  },
+  "Black Venom Impale": {
+   "zh_hans": "黑毒穿刺",
+   "zh_hant": "黑死穿刺",
+   "page": "Black_Venom_Impale"
   },
   "Blood Loss": {
    "zh_hans": "失血",
@@ -2131,7 +2271,7 @@
    "page": "Basic_Strongbox"
   },
   "Effective Chance": {
-   "zh_hans": "实际几率",
+   "zh_hans": "有效几率",
    "zh_hant": "有效機率",
    "page": "Effective_Chance"
   },
@@ -2299,6 +2439,11 @@
    "zh_hans": "豹之灵",
    "zh_hant": "靈貓之魂",
    "page": "Spirit_Of_The_Cat"
+  },
+  "Spirit Of The Fox": {
+   "zh_hans": "狐狸之灵",
+   "zh_hant": "狡狐之魂",
+   "page": "Spirit_Of_The_Fox"
   },
   "Vulnerability": {
    "zh_hans": "脆弱",
@@ -2536,7 +2681,7 @@
    "page": "Siphons_Mana_and_Deals_Lightning_Damage"
   },
   "Damage Taken From Minions First": {
-   "zh_hans": "怪物仆从优先承受伤害",
+   "zh_hans": "怪物仆从优先受到伤害",
    "zh_hant": "召喚物優先承受傷害",
    "page": "Damage_Taken_From_Minions_First"
   },
@@ -2725,6 +2870,11 @@
    "zh_hant": "效用",
    "page": "Efficiency"
   },
+  "Chaos Incarnate": {
+   "zh_hans": "混沌化身",
+   "zh_hant": "混沌化身",
+   "page": "Chaos_Incarnate"
+  },
   "Blackflame Covenant": {
    "zh_hans": "黑焰血誓",
    "zh_hant": "黯炎盟約",
@@ -2811,7 +2961,7 @@
    "page": "DNT-UNUSED_Edict_Declaration"
   },
   "Gruelling Madness": {
-   "zh_hans": "苦痛狂乱",
+   "zh_hans": "煎熬疯狂",
    "zh_hant": "殘忍瘋狂",
    "page": "Gruelling_Madness"
   },
@@ -2841,7 +2991,7 @@
    "page": "Thaumaturgical_Dynamism"
   },
   "Armour Movement Penalties": {
-   "zh_hans": "护甲移动惩罚",
+   "zh_hans": "护甲移动速度惩罚",
    "zh_hant": "護甲移動懲罰",
    "page": "Armour_Movement_Penalties"
   },
@@ -2895,11 +3045,6 @@
    "zh_hant": "暫時召喚物",
    "page": "Temporary_Minion"
   },
-  "Minion Reforming": {
-   "zh_hans": "召唤生物重组",
-   "zh_hant": "召喚物重塑",
-   "page": "Minion_Reforming"
-  },
   "Gigantic": {
    "zh_hans": "庞然大物",
    "zh_hant": "極大",
@@ -2916,7 +3061,7 @@
    "page": "Riven_Armour"
   },
   "Molten Fissures": {
-   "zh_hans": "熔岩裂缝",
+   "zh_hans": "熔岩裂隙",
    "zh_hant": "熔岩裂縫",
    "page": "Molten_Fissures"
   },
@@ -2934,11 +3079,6 @@
    "zh_hans": "堤防光环",
    "zh_hant": "陣地光環",
    "page": "Embankment_Auras"
-  },
-  "Ice Fragments": {
-   "zh_hans": "冰霜碎片",
-   "zh_hant": "寒冰碎片",
-   "page": "Ice_Fragments"
   },
   "Fragment of Divinity": {
    "zh_hans": "神性碎片",
@@ -2961,7 +3101,7 @@
    "page": "Umbral_Souls"
   },
   "Deadly Map Boss": {
-   "zh_hans": "危险的地图首领",
+   "zh_hans": "危险地图首领",
    "zh_hant": "致命地圖頭目",
    "page": "Deadly_Map_Boss"
   },
@@ -3001,7 +3141,7 @@
    "page": "Default_Attack"
   },
   "Default Attack Damage": {
-   "zh_hans": "默认攻击伤害",
+   "zh_hans": "普通攻击伤害",
    "zh_hant": "普通攻擊傷害",
    "page": "Default_Attack_Damage"
   },
@@ -3060,6 +3200,11 @@
    "zh_hant": "怪物效用",
    "page": "Monster_Effectiveness"
   },
+  "Bloodwell": {
+   "zh_hans": "血泉",
+   "zh_hant": "鮮血之井",
+   "page": "Bloodwell"
+  },
   "Primal Hunger": {
    "zh_hans": "原始饥渴",
    "zh_hant": "原始飢餓",
@@ -3085,15 +3230,20 @@
    "zh_hant": "命定詞綴",
    "page": "Bonded_Modifiers"
   },
+  "Wildwood Empowerment Bonus": {
+   "zh_hans": "荒林强化加成",
+   "zh_hant": "荒林強化加成",
+   "page": "Wildwood_Empowerment_Bonus"
+  },
   "Vaal Siphoner": {
    "zh_hans": "瓦尔虹吸者",
    "zh_hant": "瓦爾汲取者",
    "page": "Vaal_Siphoner"
   },
-  "Chance can Surpass 100%": {
+  "Surpassing Chance": {
    "zh_hans": "溢出几率",
    "zh_hant": "滿溢機率",
-   "page": "Chance_can_Surpass_100%25"
+   "page": "Surpassing_Chance"
   },
   "Maximum Quality": {
    "zh_hans": "最大品质",
@@ -3109,6 +3259,11 @@
    "zh_hans": "溅射伤害",
    "zh_hant": "擴散傷害",
    "page": "Splash_Damage"
+  },
+  "Divine Strikes": {
+   "zh_hans": "至圣打击",
+   "zh_hant": "神聖打擊",
+   "page": "Divine_Strikes"
   },
   "Activating Marks": {
    "zh_hans": "激活印记",
@@ -3240,6 +3395,21 @@
    "zh_hant": "破碎幻鏡",
    "page": "Fragmented_Mirror"
   },
+  "Ready Stance": {
+   "zh_hans": "就绪姿态",
+   "zh_hant": "準備姿態",
+   "page": "Ready_Stance"
+  },
+  "Blood-Soaked": {
+   "zh_hans": "鲜血浸染",
+   "zh_hant": "血浸",
+   "page": "Blood-Soaked"
+  },
+  "Sand-Ingrained": {
+   "zh_hans": "黄沙漫灌",
+   "zh_hant": "沙埋",
+   "page": "Sand-Ingrained"
+  },
   "Soaring Ground": {
    "zh_hans": "腾飞之地",
    "zh_hant": "怒號地面",
@@ -3330,6 +3500,11 @@
    "zh_hant": "城市入侵",
    "page": "Invaded_City"
   },
+  "Wind Blades": {
+   "zh_hans": "疾风刃",
+   "zh_hant": "疾風刀刃",
+   "page": "Wind_Blades"
+  },
   "Crafted Modifiers": {
    "zh_hans": "工艺词缀",
    "zh_hant": "工藝詞綴",
@@ -3371,12 +3546,12 @@
    "page": "Savage_Hit"
   },
   "Foretold Proliferation": {
-   "zh_hans": "预兆蔓延",
+   "zh_hans": "预言激增",
    "zh_hant": "洞見擴散",
    "page": "Foretold_Proliferation"
   },
   "Foretold Bounty": {
-   "zh_hans": "预兆之赏",
+   "zh_hans": "预言赏金",
    "zh_hant": "洞見獎賞",
    "page": "Foretold_Bounty"
   },
@@ -3389,6 +3564,11 @@
    "zh_hans": "基底类型",
    "zh_hant": "基底",
    "page": "Base_Type"
+  },
+  "Wildwood Empowerment": {
+   "zh_hans": "荒林强化",
+   "zh_hant": "荒林強化",
+   "page": "Wildwood_Empowerment"
   },
   "Mage's Legacy": {
    "zh_hans": "法师的遗产",
@@ -3561,7 +3741,7 @@
    "page": "Temple_Currency"
   },
   "Anomaly Map": {
-   "zh_hans": "异常地图",
+   "zh_hans": "奇点地图",
    "zh_hant": "異常地圖",
    "page": "Anomaly_Map"
   },
@@ -3592,13 +3772,23 @@
   },
   "Puppet Master": {
    "zh_hans": "傀儡大师",
-   "zh_hant": "魁儡大師",
+   "zh_hant": "傀儡大師",
    "page": "Puppet_Master"
   },
   "Aldur's Legacies": {
    "zh_hans": "奥杜尔的遗产",
    "zh_hant": "阿德爾的傳承",
    "page": "Aldurs_Legacies"
+  },
+  "Leviathan Scales": {
+   "zh_hans": "海怪之鳞",
+   "zh_hant": "利維坦鱗片",
+   "page": "Leviathan_Scales"
+  },
+  "Changes to Allowed Modifier Count": {
+   "zh_hans": "对允许词缀数量的改动",
+   "zh_hant": "允許詞綴數量機率",
+   "page": "Changes_to_Allowed_Modifier_Count"
   },
   "Corrupted Monsters": {
    "zh_hans": "腐化怪物",
@@ -3630,6 +3820,11 @@
    "zh_hant": "純粹情感",
    "page": "Pure_Emotions"
   },
+  "Indomitable Will": {
+   "zh_hans": "不屈意志",
+   "zh_hant": "不摧堅志",
+   "page": "Indomitable_Will"
+  },
   "Otherworldly Nemesis": {
    "zh_hans": "异界宿敌",
    "zh_hant": "異界死敵",
@@ -3650,8 +3845,13 @@
    "zh_hant": "幻夢者之力",
    "page": "Dreamers_Might"
   },
+  "Molten Gold": {
+   "zh_hans": "熔金",
+   "zh_hant": "熔金",
+   "page": "Molten_Gold"
+  },
   "Verisium Sentry": {
-   "zh_hans": "维金哨卫",
+   "zh_hans": "维金哨兵",
    "zh_hant": "維里西姆守望",
    "page": "Verisium_Sentry"
   },
@@ -3691,12 +3891,12 @@
    "page": "Bloodletting_Rune"
   },
   "Stone Rune": {
-   "zh_hans": "岩石符文",
+   "zh_hans": "磐石符文",
    "zh_hant": "岩石符文",
    "page": "Stone_Rune"
   },
   "Adaptive Rune": {
-   "zh_hans": "适性符文",
+   "zh_hans": "自适应符文",
    "zh_hant": "適應符文",
    "page": "Adaptive_Rune"
   },
@@ -3711,7 +3911,7 @@
    "page": "Toxic_Rune"
   },
   "Electrocuting Rune": {
-   "zh_hans": "电殛符文",
+   "zh_hans": "触电符文",
    "zh_hant": "觸電符文",
    "page": "Electrocuting_Rune"
   },
@@ -3726,7 +3926,7 @@
    "page": "Cyclonic_Rune"
   },
   "Vision Rune": {
-   "zh_hans": "幻想符文",
+   "zh_hans": "幻象符文",
    "zh_hant": "遠見符文",
    "page": "Vision_Rune"
   },
@@ -3820,25 +4020,525 @@
    "zh_hant": "時間符文",
    "page": "Time_Rune"
   },
+  "Fragile Regrowth": {
+   "zh_hans": "脆弱重生",
+   "zh_hant": "脆弱再生",
+   "page": "Fragile_Regrowth"
+  },
+  "Avoiding Upfront Mana Costs": {
+   "zh_hans": "防止预支魔力消耗",
+   "zh_hant": "避免前期魔力消耗",
+   "page": "Avoiding_Upfront_Mana_Costs"
+  },
+  "Executioner": {
+   "zh_hans": "处刑者",
+   "zh_hant": "處刑者",
+   "page": "Executioner"
+  },
+  "Bladed Weapons": {
+   "zh_hans": "刃类武器",
+   "zh_hant": "刀刃武器",
+   "page": "Bladed_Weapons"
+  },
+  "Decay": {
+   "zh_hans": "腐蚀",
+   "zh_hant": "衰敗",
+   "page": "Decay"
+  },
+  "Undead": {
+   "zh_hans": "亡灵",
+   "zh_hant": "不死族",
+   "page": "Undead"
+  },
+  "Dismember": {
+   "zh_hans": "肢解",
+   "zh_hant": "肢解",
+   "page": "Dismember"
+  },
   "Ruin": {
    "zh_hans": "摧灭",
    "zh_hant": "毀滅",
    "page": "Ruin"
+  },
+  "Ruptured Bleeding": {
+   "zh_hans": "撕裂流血",
+   "zh_hant": "撕裂流血",
+   "page": "Ruptured_Bleeding"
+  },
+  "Blood Ground": {
+   "zh_hans": "鲜血地面",
+   "zh_hant": "鮮血地面",
+   "page": "Blood_Ground"
+  },
+  "Boosted by Blood Ground": {
+   "zh_hans": "鲜血地面加持",
+   "zh_hant": "受鮮血地面強化",
+   "page": "Boosted_by_Blood_Ground"
+  },
+  "Embrace the Night": {
+   "zh_hans": "拥抱黑夜",
+   "zh_hant": "擁抱黑夜",
+   "page": "Embrace_the_Night"
+  },
+  "Mysticism": {
+   "zh_hans": "神秘主义",
+   "zh_hant": "異能秘術",
+   "page": "Mysticism"
+  },
+  "Forged in Flame": {
+   "zh_hans": "熔炉炽焰",
+   "zh_hant": "鑄於烈火",
+   "page": "Forged_in_Flame"
   },
   "Abyssal Fissure": {
    "zh_hans": "深渊裂缝",
    "zh_hant": "深淵裂谷",
    "page": "Abyssal_Fissure"
   },
+  "Triggering Matching Skills": {
+   "zh_hans": "触发匹配技能",
+   "zh_hant": "觸發對應技能",
+   "page": "Triggering_Matching_Skills"
+  },
+  "Sacrificial Flame": {
+   "zh_hans": "奉献之焰",
+   "zh_hant": "獻祭之火",
+   "page": "Sacrificial_Flame"
+  },
+  "Defiler": {
+   "zh_hans": "亵渎者",
+   "zh_hant": "褻瀆者",
+   "page": "Defiler"
+  },
+  "Bone Skills": {
+   "zh_hans": "骨系技能",
+   "zh_hant": "骸骨法術",
+   "page": "Bone_Skills"
+  },
+  "Added Attack Time": {
+   "zh_hans": "附加攻击时间",
+   "zh_hant": "附加攻擊時間",
+   "page": "Added_Attack_Time"
+  },
+  "Purified Corpses": {
+   "zh_hans": "净化灵柩",
+   "zh_hant": "淨化屍體",
+   "page": "Purified_Corpses"
+  },
+  "Buried Blade": {
+   "zh_hans": "埋藏之刃",
+   "zh_hant": "埋藏之刃",
+   "page": "Buried_Blade"
+  },
+  "Bejewelled": {
+   "zh_hans": "已镶宝",
+   "zh_hant": "滿飾",
+   "page": "Bejewelled"
+  },
+  "Blood Harvest": {
+   "zh_hans": "鲜血收割",
+   "zh_hant": "鮮血收割",
+   "page": "Blood_Harvest"
+  },
+  "Vampirically Boosted": {
+   "zh_hans": "吸血加持",
+   "zh_hant": "吸血強化",
+   "page": "Vampirically_Boosted"
+  },
+  "Vampiric Sand Disks": {
+   "zh_hans": "吸血沙盘",
+   "zh_hant": "吸血沙盤",
+   "page": "Vampiric_Sand_Disks"
+  },
+  "Lunaris Boosted": {
+   "zh_hans": "月影加持",
+   "zh_hant": "月影強化",
+   "page": "Lunaris_Boosted"
+  },
+  "Holyflame Boosted": {
+   "zh_hans": "圣焰加持",
+   "zh_hant": "聖焰強化",
+   "page": "Holyflame_Boosted"
+  },
+  "Boosted": {
+   "zh_hans": "加持",
+   "zh_hant": "強化",
+   "page": "Boosted"
+  },
+  "Fragment": {
+   "zh_hans": "碎片",
+   "zh_hant": "碎片",
+   "page": "Fragment"
+  },
+  "Rallying": {
+   "zh_hans": "鼓舞",
+   "zh_hant": "集結",
+   "page": "Rallying"
+  },
   "Released Azmeri Spirits": {
    "zh_hans": "被释放的阿兹莫里之灵",
    "zh_hant": "被釋放的阿茲莫里魂靈",
    "page": "Released_Azmeri_Spirits"
   },
+  "Stealth": {
+   "zh_hans": "潜行",
+   "zh_hant": "潛行",
+   "page": "Stealth"
+  },
+  "Ambushing": {
+   "zh_hans": "伏击",
+   "zh_hant": "伏擊",
+   "page": "Ambushing"
+  },
+  "High Alert": {
+   "zh_hans": "高度戒备",
+   "zh_hant": "高度警覺",
+   "page": "High_Alert"
+  },
+  "Surprised": {
+   "zh_hans": "猝不及防",
+   "zh_hant": "驚嚇",
+   "page": "Surprised"
+  },
   "Vaal Relics": {
    "zh_hans": "瓦尔遗物",
    "zh_hant": "瓦爾遺物",
    "page": "Vaal_Relics"
+  },
+  "Arcane Archery": {
+   "zh_hans": "奥法箭术",
+   "zh_hant": "秘能箭術",
+   "page": "Arcane_Archery"
+  },
+  "Earthen Formation": {
+   "zh_hans": "土石构造",
+   "zh_hant": "大地尖刺",
+   "page": "Earthen_Formation"
+  },
+  "Rain Skills": {
+   "zh_hans": "降雨技能",
+   "zh_hant": "雨技能",
+   "page": "Rain_Skills"
+  },
+  "Jolt": {
+   "zh_hans": "震击",
+   "zh_hant": "電斥",
+   "page": "Jolt"
+  },
+  "Opening Blows": {
+   "zh_hans": "起手打击",
+   "zh_hant": "起手打擊",
+   "page": "Opening_Blows"
+  },
+  "Shade": {
+   "zh_hans": "幽影",
+   "zh_hant": "幽影",
+   "page": "Shade"
+  },
+  "Darkness": {
+   "zh_hans": "黑暗",
+   "zh_hant": "黑暗",
+   "page": "Darkness"
+  },
+  "Reckoning": {
+   "zh_hans": "清算",
+   "zh_hant": "清算",
+   "page": "Reckoning"
+  },
+  "Engulfed In Darkness": {
+   "zh_hans": "被黑暗吞噬",
+   "zh_hant": "沒於影中",
+   "page": "Engulfed_In_Darkness"
+  },
+  "Agility": {
+   "zh_hans": "灵巧",
+   "zh_hant": "靈敏",
+   "page": "Agility"
+  },
+  "Packleader": {
+   "zh_hans": "兽群领袖",
+   "zh_hant": "盟群領袖",
+   "page": "Packleader"
+  },
+  "Pack Companion": {
+   "zh_hans": "兽群伙伴",
+   "zh_hant": "群體盟友",
+   "page": "Pack_Companion"
+  },
+  "Champion of Theopolis": {
+   "zh_hans": "费欧普罗斯冠军",
+   "zh_hant": "費歐普羅斯之冠",
+   "page": "Champion_of_Theopolis"
+  },
+  "Champion of Sarn": {
+   "zh_hans": "萨恩冠军",
+   "zh_hant": "薩恩之冠",
+   "page": "Champion_of_Sarn"
+  },
+  "Master of the Arena": {
+   "zh_hans": "竞技场大师",
+   "zh_hant": "競技場主宰",
+   "page": "Master_of_the_Arena"
+  },
+  "Covered In Ash": {
+   "zh_hans": "灰烬缠身",
+   "zh_hant": "餘燼纏身",
+   "page": "Covered_In_Ash"
+  },
+  "Ravenous": {
+   "zh_hans": "贪婪吞噬",
+   "zh_hant": "饞癆",
+   "page": "Ravenous"
+  },
+  "Tribute of Beidat": {
+   "zh_hans": "贝达特之贡",
+   "zh_hant": "貝達特獻禮",
+   "page": "Tribute_of_Beidat"
+  },
+  "Charged Sparks": {
+   "zh_hans": "充能电球",
+   "zh_hant": "蓄能電球",
+   "page": "Charged_Sparks"
+  },
+  "Flame Training": {
+   "zh_hans": "烈焰锻炼",
+   "zh_hant": "黯焰之訓",
+   "page": "Flame_Training"
+  },
+  "Rearming Hazards": {
+   "zh_hans": "重新布置危害",
+   "zh_hant": "危險再次武裝",
+   "page": "Rearming_Hazards"
+  },
+  "Forgemarks": {
+   "zh_hans": "熔炉印记",
+   "zh_hant": "熔爐標記",
+   "page": "Forgemarks"
+  },
+  "Bloodmarks": {
+   "zh_hans": "鲜血印记",
+   "zh_hant": "鮮血標記",
+   "page": "Bloodmarks"
+  },
+  "Upgrading Forgemarks": {
+   "zh_hans": "升阶熔炉印记",
+   "zh_hant": "升級熔爐標記",
+   "page": "Upgrading_Forgemarks"
+  },
+  "Sprint": {
+   "zh_hans": "疾跑",
+   "zh_hant": "衝刺",
+   "page": "Sprint"
+  },
+  "Missions": {
+   "zh_hans": "任务",
+   "zh_hant": "任務",
+   "page": "Missions"
+  },
+  "Stolen Sight": {
+   "zh_hans": "被窃之视",
+   "zh_hant": "偷取視覺",
+   "page": "Stolen_Sight"
+  },
+  "Trarthan Rebellion Technique": {
+   "zh_hans": "特拉特斯起义战技",
+   "zh_hant": "特拉特斯叛軍之技",
+   "page": "Trarthan_Rebellion_Technique"
+  },
+  "Player Hideout": {
+   "zh_hans": "玩家藏身处",
+   "zh_hant": "玩家藏身處",
+   "page": "Player_Hideout"
+  },
+  "Corrupted Precursor Beacon": {
+   "zh_hans": "腐化先驱灯塔",
+   "zh_hant": "腐化先行者烽塔",
+   "page": "Corrupted_Precursor_Beacon"
+  },
+  "Runic Influx": {
+   "zh_hans": "符文涌流",
+   "zh_hant": "符文湧動",
+   "page": "Runic_Influx"
+  },
+  "Sulphite Intoxication": {
+   "zh_hans": "亚硫酸迷醉",
+   "zh_hant": "醉硫酸",
+   "page": "Sulphite_Intoxication"
+  },
+  "Neurotoxin": {
+   "zh_hans": "神经毒素",
+   "zh_hant": "神經毒素",
+   "page": "Neurotoxin"
+  },
+  "Crossbow Reloading": {
+   "zh_hans": "战弩装填",
+   "zh_hant": "裝填十字弓",
+   "page": "Crossbow_Reloading"
+  },
+  "Blood Fever": {
+   "zh_hans": "血热病",
+   "zh_hant": "血熱症",
+   "page": "Blood_Fever"
+  },
+  "Satiated": {
+   "zh_hans": "酒足饭饱",
+   "zh_hant": "吃飽喝足",
+   "page": "Satiated"
+  },
+  "Haunted": {
+   "zh_hans": "怨灵缠身",
+   "zh_hant": "驚恐",
+   "page": "Haunted"
+  },
+  "Killstreak": {
+   "zh_hans": "连杀",
+   "zh_hant": "連殺",
+   "page": "Killstreak"
+  },
+  "Shadowcloak": {
+   "zh_hans": "暗影之衣",
+   "zh_hant": "影之斗篷",
+   "page": "Shadowcloak"
+  },
+  "Beast": {
+   "zh_hans": "野兽",
+   "zh_hant": "野獸",
+   "page": "Beast"
+  },
+  "Ordnance": {
+   "zh_hans": "军火",
+   "zh_hant": "軍械補充",
+   "page": "Ordnance"
+  },
+  "Knight Standard": {
+   "zh_hans": "骑士战旗",
+   "zh_hant": "騎士之律",
+   "page": "Knight_Standard"
+  },
+  "Medved's Felling": {
+   "zh_hans": "梅德维德的砍伐",
+   "zh_hant": "梅德偉的殞落",
+   "page": "Medveds_Felling"
+  },
+  "Prospero's Coin": {
+   "zh_hans": "普洛斯彼罗的硬币",
+   "zh_hant": "普洛斯彼羅之幣",
+   "page": "Prosperos_Coin"
+  },
+  "Echoing Skills": {
+   "zh_hans": "回响技能",
+   "zh_hant": "迴響技能",
+   "page": "Echoing_Skills"
+  },
+  "Withering Disintegration": {
+   "zh_hans": "凋零崩解",
+   "zh_hant": "凋零衰解",
+   "page": "Withering_Disintegration"
+  },
+  "Spectral Shade": {
+   "zh_hans": "灵体幽影",
+   "zh_hant": "靈體幽影",
+   "page": "Spectral_Shade"
+  },
+  "Festering Wounds": {
+   "zh_hans": "溃烂伤口",
+   "zh_hant": "潰爛傷口",
+   "page": "Festering_Wounds"
+  },
+  "Pinnacle of Power": {
+   "zh_hans": "力量巅峰",
+   "zh_hant": "巔峰之力",
+   "page": "Pinnacle_of_Power"
+  },
+  "Fragments of Precursor Power": {
+   "zh_hans": "先驱者力量碎片",
+   "zh_hant": "先行者之力碎片",
+   "page": "Fragments_of_Precursor_Power"
+  },
+  "Troop Recruitment": {
+   "zh_hans": "部队招募",
+   "zh_hant": "部隊招募",
+   "page": "Troop_Recruitment"
+  },
+  "Recruitment Opportunity": {
+   "zh_hans": "招募机会",
+   "zh_hant": "招募機會",
+   "page": "Recruitment_Opportunity"
+  },
+  "Aimed Shot": {
+   "zh_hans": "精准射击",
+   "zh_hant": "瞄準射擊",
+   "page": "Aimed_Shot"
+  },
+  "Danced with Death": {
+   "zh_hans": "与死共舞",
+   "zh_hant": "與死共舞",
+   "page": "Danced_with_Death"
+  },
+  "Endgame Missions": {
+   "zh_hans": "终局任务",
+   "zh_hant": "終局任務",
+   "page": "Endgame_Missions"
+  },
+  "Recruitment Outpost": {
+   "zh_hans": "招募哨所",
+   "zh_hant": "招募前哨",
+   "page": "Recruitment_Outpost"
+  },
+  "Bloodbound Feeder": {
+   "zh_hans": "血誓饲养者",
+   "zh_hant": "血縛吞噬者",
+   "page": "Bloodbound_Feeder"
+  },
+  "Blocking": {
+   "zh_hans": "格挡",
+   "zh_hant": "主動格擋",
+   "page": "Blocking"
+  },
+  "Adjacent": {
+   "zh_hans": "相邻",
+   "zh_hant": "相鄰",
+   "page": "Adjacent"
+  },
+  "Aligned": {
+   "zh_hans": "对齐",
+   "zh_hant": "對齊",
+   "page": "Aligned"
+  },
+  "Invigorated": {
+   "zh_hans": "振奋",
+   "zh_hant": "受到振奮",
+   "page": "Invigorated"
+  },
+  "Inspired": {
+   "zh_hans": "鼓舞",
+   "zh_hant": "受到鼓舞",
+   "page": "Inspired"
+  },
+  "Siphoned": {
+   "zh_hans": "虹吸",
+   "zh_hant": "受到虹吸",
+   "page": "Siphoned"
+  },
+  "Endurance": {
+   "zh_hans": "耐力",
+   "zh_hant": "耐力",
+   "page": "Endurance"
+  },
+  "Supply Chest": {
+   "zh_hans": "补给箱",
+   "zh_hant": "Supply Chest",
+   "page": "Supply_Chest"
+  },
+  "Supplies": {
+   "zh_hans": "补给",
+   "zh_hant": "Supplies",
+   "page": "Supplies"
+  },
+  "Eviscerate Additional Strikes": {
+   "zh_hans": "剔骨额外打击",
+   "zh_hant": "Eviscerate Additional Strikes",
+   "page": "Eviscerate_Additional_Strikes"
   }
  },
  "names": {
@@ -3900,6 +4600,10 @@
   },
   "Crushed": {
    "zh_hans": "碾压",
+   "source": "Keywords"
+  },
+  "Covered in Ash": {
+   "zh_hans": "灰烬缠身",
    "source": "Keywords"
   },
   "Consecrated Ground": {
@@ -4011,7 +4715,7 @@
   {
    "name": "Alchemist's Genius",
    "page": "Alchemist%27s_Genius",
-   "why": "404",
+   "why": "no Chinese title",
    "zh_CN": null,
    "zh_TW": null,
    "poecharm": null
@@ -4036,14 +4740,6 @@
    "name": "Sap",
    "page": "Sap",
    "why": "404",
-   "zh_CN": null,
-   "zh_TW": null,
-   "poecharm": null
-  },
-  {
-   "name": "Covered in Ash",
-   "page": "Covered_in_Ash",
-   "why": "no Chinese title",
    "zh_CN": null,
    "zh_TW": null,
    "poecharm": null
