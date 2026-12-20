@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+import unittest.mock
 
 import pobg_data
 import pobg_gems
@@ -38,6 +39,19 @@ def terms(root):
         "FireballPlayer": {"page": "Fireball", "description": {"zh_hans": "发射一个火球。"}},
         "Other": {"page": "Fork", "description": "not a table"}}})
     return root
+
+
+class HtmlParserTests(unittest.TestCase):
+    def run_with(self, output):
+        done = subprocess.CompletedProcess([], 0, stdout=output, stderr="")
+        with unittest.mock.patch.object(pobg_data.subprocess, "run", return_value=done):
+            pobg_data.check_html_parser()
+
+    def test_a_parser_that_loses_lines_stops_the_run(self):
+        self.run_with("abc\n")
+        for output in ("ab\n", ""):
+            with self.assertRaises(SystemExit):
+                self.run_with(output)
 
 
 class TreeTests(unittest.TestCase):
