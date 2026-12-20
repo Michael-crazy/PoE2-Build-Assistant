@@ -54,14 +54,15 @@
 - `build.source`：`live` 表示用的是 PoB 正在打开的 BD（`build.unsaved` 为真时含未保存的修改，`build.path` 可能为 `null`）；`window`/`settings` 表示 PoB 没开或没打开 BD，用的是 BD 文件；`explicit` 是启动时固定的 BD。
 - `build.corrected_lines`：加载 BD 时自动纠正的抗性行数（导入错误的 `X Resistance is ±N%`：导入工具把 `-10% to Fire Resistance` 误写成 `Fire Resistance is -10%` 时，PoB 会当成“火抗固定为 -10%”）；大于 0 时浮层应提示“已自动纠正 BD 中 N 行抗性写法”。
 - `skill.main_skill_name`、`skill.minion_skill_name`：主技能和召唤物技能在客户端语言下的名称；宝石表里没有时用英文，没有召唤物时为 `null`。
-- `default_slot`：DPS 提升最大的槽位名；DPS 相同时取有效生命提升大的，再相同取靠前的。没有槽位时为 `null`。
+- `default_slot`：DPS 提升最大的槽位名；DPS 相同时依次比技能合计 DPS（有时）和有效生命的提升，再相同取靠前的。没有槽位时为 `null`。
 - 每个槽位另有：
   - `label`：中文槽位名，如 `武器 1`、`副武器组 1`、`戒指 2`、`胸甲`；珠宝插槽按返回顺序为 `珠宝槽 1..n`。
-  - `dps`：`{before, after, absolute, percent}`。`percent` 保留一位小数；基准 DPS 为 0 时为 `null`，只看 `absolute`。
+  - `dps`：`{before, after, absolute, percent}`。`percent` 保留一位小数；基准 DPS 为 0 时为 `null`，只看 `absolute`。这是主技能的 DPS。
+  - `full_dps`：技能合计 DPS（PoB 的 Full DPS），格式同 `dps`；BD 里没有技能组勾选“计入最终总和DPS”时为 `null`。有值时浮层显示“主技能 DPS”和“技能合计 DPS”两行，否则只显示“DPS”一行。
   - `resists`：`Fire`、`Cold`、`Lightning`、`Chaos` 各一项 `{label, before, value, change, max, total, overcap}`。`value` 是换上后的生效抗性，`max` 是引擎算出的上限（含提高上限的词缀），`total` 是未封顶总值，`overcap = max(0, total - max)`。
   - `attribute_gaps`：`Str`、`Dex`、`Int` 各一项 `{label, required, before, after}`，`before`、`after` 是换装前后的属性缺口。
   - `displaced` 的每一项另有 `label`：被挤掉装备所在槽位的中文名。
-  - `summary`：一句中文总结，例如 `比当前戒指 2 弱：DPS -97.8%，魔力 +114，火抗 -15，属性缺口 智慧 +30`。强弱看 DPS；DPS 不变时看有效生命，两者都不变时写“与当前…相当”。之后依次列出前两项有变化的有效生命、生命、能量护盾、魔力、四抗，以及这次换装新增或扩大的属性缺口。原槽位为空时写“空的…”。
+  - `summary`：一句中文总结，例如 `比当前戒指 2 弱：DPS -97.8%，魔力 +114，火抗 -15，属性缺口 智慧 +30`。有技能合计时写成 `主技能 DPS -1.0%，技能合计 DPS +2.0%`。强弱看主技能 DPS；不变时看技能合计 DPS（有时），再不变时看有效生命，两者都不变时写“与当前…相当”。之后依次列出前两项有变化的有效生命、生命、能量护盾、魔力、四抗，以及这次换装新增或扩大的属性缺口。原槽位为空时写“空的…”。
 - 每个槽位的 `metrics` 还带有引擎输出的 `resists`（`{value, max, total, overcap}`），`delta` 不变。
 
 ## `add-to-pob`（U06）

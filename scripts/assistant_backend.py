@@ -91,17 +91,28 @@ def dps_change(baseline, after):
             "percent": round(absolute / baseline * 100, 1) if baseline else None}
 
 
-def summarize(label, replaced, change, delta, gaps):
-    """One line such as 比当前武器 1 弱：DPS -97.8%，魔力 +114."""
-    shown = change["percent"] if change["percent"] is not None else change["absolute"]
-    if round(shown, 1):
+def shown_dps(change):
+    """The change as the overlay words it: rounded percent, or the amount when the baseline is 0."""
+    return round(change["percent"] if change["percent"] is not None else change["absolute"], 1)
+
+
+def dps_text(name, change):
+    shown = shown_dps(change)
+    if not shown:
+        return f"{name} 不变"
+    return f"{name} {shown:+.1f}%" if change["percent"] is not None else f"{name} {number(change['absolute'])}"
+
+
+def summarize(label, replaced, change, delta, gaps, full=None):
+    """One line such as 比当前武器 1 弱：DPS -97.8%，魔力 +114. full: the Full DPS change, if the build has one."""
+    shown = shown_dps(change) or (shown_dps(full) if full else 0)
+    if shown:
         verdict = "强" if shown > 0 else "弱"
-        dps = f"DPS {shown:+.1f}%" if change["percent"] is not None else f"DPS {number(shown)}"
     else:  # Float noise or a non-damaging skill: judge by EHP.
         ehp = delta.get("TotalEHP", 0)
         verdict = "强" if ehp >= 0.5 else "弱" if ehp <= -0.5 else None
-        dps = "DPS 不变"
-    parts = [dps] + [f"{name} {number(delta[key])}" for key, name in SUMMARY_METRICS if round(delta.get(key, 0))][:2]
+    dps = [dps_text("主技能 DPS", change), dps_text("技能合计 DPS", full)] if full else [dps_text("DPS", change)]
+    parts = dps + [f"{name} {number(delta[key])}" for key, name in SUMMARY_METRICS if round(delta.get(key, 0))][:2]
     # Only gaps this swap opens or widens; the build's existing gaps are shown per slot.
     wider = [f"{name} +{gap['after'] - gap['before']:.0f}" for key, name in ATTRIBUTES
              for gap in [gaps[key]] if gap["after"] > gap["before"]]
@@ -127,15 +138,19 @@ def overlay(result, language):
             other["name"] = item_display_name(other.get("name"), other.get("title"), other.get("base"),
                                               other.get("rarity"), language)
         slot["dps"] = dps_change(baseline["DPS"], after["DPS"])
+        slot["full_dps"] = dps_change(baseline["FullDPS"], after["FullDPS"]) \
+            if "FullDPS" in baseline and "FullDPS" in after else None
         slot["resists"] = {key: {"label": label, "before": baseline["resists"][key]["value"],
                                  "change": after["resists"][key]["value"] - baseline["resists"][key]["value"],
                                  **after["resists"][key]} for key, label, _ in RESISTS}
         slot["attribute_gaps"] = {key: {"label": label, "required": after["attributes"][key]["required"],
                                         "before": baseline["attributes"][key]["gap"],
                                         "after": after["attributes"][key]["gap"]} for key, label in ATTRIBUTES}
-        slot["summary"] = summarize(slot["label"], slot["replaced"], slot["dps"], slot["delta"], slot["attribute_gaps"])
-    # Largest DPS gain; ties (e.g. a ring with no damage) go to the larger EHP gain, then slot order.
-    best = max(enumerate(slots), key=lambda pair: (pair[1]["delta"]["DPS"], pair[1]["delta"]["TotalEHP"], -pair[0]),
+        slot["summary"] = summarize(slot["label"], slot["replaced"], slot["dps"], slot["delta"], slot["attribute_gaps"],
+                                    slot["full_dps"])
+    # Largest DPS gain; ties (e.g. a ring with no damage) go to the larger Full DPS gain, EHP gain, then slot order.
+    best = max(enumerate(slots), key=lambda pair: (pair[1]["delta"]["DPS"], pair[1]["delta"].get("FullDPS", 0),
+                                                   pair[1]["delta"]["TotalEHP"], -pair[0]),
                default=None)
     result["default_slot"] = best[1]["slot"] if best else None
     skill = result.get("skill")
