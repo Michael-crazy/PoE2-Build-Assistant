@@ -76,12 +76,12 @@ def make_work(pobg, work):
 
 
 def check_html_parser(python=sys.executable):
-    """Stop when this Python's Beautiful Soup loses text after a <br/> on a page that also has <br>
-    (4.12.3, Ubuntu 24.04's package, does): the second line of two-line modifiers would go missing."""
+    """Stop when this Python's Beautiful Soup puts what follows a <br/> inside it on a page that also
+    has <br> (4.12.3, Ubuntu 24.04's package, does): the collectors replace the <br>, so the second line of two-line modifiers would go missing."""
     probe = ("from bs4 import BeautifulSoup as B; "
-             "print(B('<p>a<br>b<br/>c</p>', 'html.parser').p.get_text(''))")
+             "print([len(br.contents) for br in B('<p>a<br>b<br/>c</p>', 'html.parser').find_all('br')])")
     result = subprocess.run([python, "-c", probe], capture_output=True, text=True)
-    if result.stdout.strip() != "abc":
+    if result.stdout.strip() != "[0, 0]":
         raise SystemExit("this Python has no Beautiful Soup that reads PoE2DB's line breaks; run with POBG's "
                          "locked packages (uv sync in the POBG checkout, then its .venv/bin/python)")
 

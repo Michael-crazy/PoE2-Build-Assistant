@@ -48,8 +48,8 @@ class HtmlParserTests(unittest.TestCase):
             pobg_data.check_html_parser()
 
     def test_a_parser_that_loses_lines_stops_the_run(self):
-        self.run_with("abc\n")
-        for output in ("ab\n", ""):
+        self.run_with("[0, 0]\n")
+        for output in ("[0, 1]\n", ""):
             with self.assertRaises(SystemExit):
                 self.run_with(output)
 
