@@ -59,6 +59,10 @@ class ItemRecognitionTests(unittest.TestCase):
         self.save()
         self.assertEqual(check.check(check.table_items(self.dir), {})[0], {})
 
+    def test_committed_affix_names_are_plain_text(self):
+        mods = json.loads((item_text.DATA / "mods.json").read_text(encoding="utf-8"))["mods"]
+        self.assertEqual([key for key, mod in mods.items() if "<" in str(mod.get("affix"))], [])
+
     def test_committed_radius_jewel_lines(self):
         item_text._TERMS = item_text.Terms()
         lines = json.loads((item_text.DATA / "pages/trade_radius_lines.json").read_text(encoding="utf-8"))["lines"]

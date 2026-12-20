@@ -355,7 +355,8 @@ def pair_mods(us_data, cn_data, tw_data=None, socketables=None, mods=None, resol
             if section in ESSENCE_SECTIONS:
                 record["essence"] = {"en": link_text(us.get("Name", "")),
                                      **{lang: link_text(name) for lang, name in names.items()}}
-            elif us.get("Name") and us.get("Name") != ident:
+            elif us.get("Name") and us.get("Name") != ident and "<" not in us["Name"]:
+                # (a liquid's entry names the currency that gives the mod, as a link: not an affix name)
                 record["affix"] = {"en": us["Name"], **names}
             if problems:
                 mismatches.append({"section": section, "index": index, "id": ident, "en": en_lines,
@@ -1117,6 +1118,8 @@ def carry_forward(tables, previous, keep_text=False, client=None):
     old_mods = {}
     for old in previous.values():
         for key, mod in ((old or {}).get("mods") or {}).items():
+            if "<" in str(mod.get("affix")):  # tables before 2026-12-20 had currency links for some
+                del mod["affix"]
             old_mods.setdefault(key, mod)
     kept = {}
     for item_class, table in tables.items():
