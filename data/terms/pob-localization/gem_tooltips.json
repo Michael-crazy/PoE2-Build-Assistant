@@ -122,7 +122,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "explosion radius is # metres": {
+     "zh_hans": "爆炸范围为 # 米"
+    }
+   },
    "description": {
     "en": "Grants your weapon Surges. Non-Melee Projectile Attacks with that weapon Consume Surges to cause the Projectiles fired to explode at the end of their flight.",
     "zh_hans": "使你的武器获得涌动效果。该武器的非近战投射物攻击会消耗涌动，使发射的投射物在飞行结束时爆炸。"
@@ -578,6 +582,9 @@
    "gem": "Metadata/Items/Gems/SkillGemArcticCyclone",
    "page": "Arctic_Cyclone",
    "lines": {
+    "#% less attack speed while dual wielding": {
+     "zh_hans": "双持时攻击速度总降 #%"
+    },
     "blood and sand enhancements last # seconds": {
      "zh_hans": "血与沙强化持续 # 秒"
     },
@@ -632,7 +639,11 @@
      "zh_hans": "冲击波范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% reduced movement speed penalty while moving": {
+     "zh_hans": "移动时移动速度惩罚降低 #%"
+    }
+   },
    "description": {
     "en": "Channel to spin rapidly, damaging targets around you and moving forward. Overlapping an Elemental Ground Surface takes on that Element, applying the Elemental Ground Surface's Debuff to enemies Hit. Using this Skill from Blood or Sand Stances causes blood waves or sand disks to fly out for the first few seconds of Channelling.",
     "zh_hans": "持续吟唱以快速旋转，伤害周围的目标并向前移动。与元素地面重叠时会吸收该元素，并对击中的敌人施加该元素地面的减益状态。在血之姿态或沙之姿态下使用此技能，会使持续吟唱的最初几秒内飞出鲜血浪涌或沙盘。"
@@ -1027,6 +1038,9 @@
     },
     "limit # fissures": {
      "zh_hans": "裂缝上限 # 个"
+    },
+    "modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "修正攻击速度的词缀同样影响该技能的消耗"
     }
    },
    "quality": {
@@ -1179,7 +1193,11 @@
      "zh_hans": "最多转化 # 个灵柩"
     }
    },
-   "quality": {},
+   "quality": {
+    "transforms # corpse": {
+     "zh_hans": "转化 +# 个灵柩"
+    }
+   },
    "description": {
     "en": "Spend Runic Ward and target an area, transforming Corpses into bitter cores that seek out enemies and Chill enemies near them. The cores explode at the end of their duration, creating runes which deal additional Cold damage over time.",
     "zh_hans": "消耗符文结界并选定一片区域，将灵柩转化为苦痛核心，这些核心会追踪敌人并冰缓其附近的敌人。核心在持续时间结束时爆炸，生成符文，造成额外的持续冰霜伤害。"
@@ -1258,11 +1276,18 @@
     "#% more attack speed": {
      "zh_hans": "攻击速度总增 #%"
     },
+    "#% more attack speed while dual wielding": {
+     "zh_hans": "双持时攻击速度总增 #%"
+    },
     "while dual wielding, both weapons hit separately with #% less damage": {
      "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
-   "quality": {},
+   "quality": {
+    "gains #% of damage as chaos damage": {
+     "zh_hans": "获得相当于伤害 #% 的额外混沌伤害"
+    }
+   },
    "description": {
     "en": "Inflicts the Engulfed in Darkness Debuff. Targets that are Engulfed in Darkness also explode if they are killed or Immobilised, or if the Debuff is Consumed. The explosion deals Attack damage, and leaves behind a Remnant that grants 3 Darkness when collected.",
     "zh_hans": "施加被黑暗吞噬减益。目标在被吞噬期间若死亡或陷入不可移动状态，或该减益被消耗，便会引发爆炸。爆炸造成攻击伤害，并留下一个残片，拾取时获得 3 点黑暗。"
@@ -1329,6 +1354,9 @@
     "while dual wielding, both weapons hit separately with #% less damage": {
      "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     },
+    "while dual wielding, both weapons hit separately with #% less damage modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "双持时分别使用两把武器击中，伤害总降 #%\n修正攻击速度的词缀同样影响该技能的消耗"
+    },
     "zaps # targets": {
      "zh_hans": "电击 # 个目标"
     },
@@ -1346,6 +1374,9 @@
    "gem": "Metadata/Items/Gems/SkillGemBladeVortex",
    "page": "Blade_Vortex",
    "lines": {
+    "#% more attack speed while dual wielding other modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "双持时攻击速度总增 #%\n其他修正攻击速度的词缀同样影响该技能的消耗"
+    },
     "blade orbit radius is # metres": {
      "zh_hans": "剑刃环绕范围为 # 米"
     },
@@ -1483,8 +1514,8 @@
    },
    "quality": {},
    "description": {
-    "en": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles. Vortices last for a duration, or until they have copied a number of Projectiles. Copied Projectiles can be copied by other Vortices.",
-    "zh_hans": "朝空中射击，在落点卷起炽焰漩涡，持续造成火焰伤害，并缓速站在其中的敌人。射向漩涡的箭矢、投出的战矛和战弩弩箭会被卷入，使漩涡向四周喷出一圈复制的投射物。漩涡会持续一段时间，或在复制一定数量的投射物后消失。复制的投射物也可被其他漩涡复制。"
+    "en": "Fire a skyward shot that whips up a fiery Vortex where it lands, dealing Fire damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Vortex are sucked into it, causing the Vortex to spit out a ring of copied Projectiles. Vortices last for a duration, or until they have copied a number of Projectiles. Copied Projectiles can be copied by other Vortices. Returning Projectiles cannot be copied.",
+    "zh_hans": "朝空中射击，在落点卷起炽焰漩涡，持续造成火焰伤害，并缓速站在其中的敌人。射向漩涡的箭矢、投出的战矛和战弩弩箭会被卷入，使漩涡向四周喷出一圈复制的投射物。漩涡会持续一段时间，或在复制一定数量的投射物后消失。复制的投射物也可被其他漩涡复制。正在返回的投射物无法被复制。"
    }
   },
   "BleedingConcoctionPlayer": {
@@ -1626,6 +1657,9 @@
     },
     "corrupted blood infliction radius is # metres": {
      "zh_hans": "腐化之血施加范围为 # 米"
+    },
+    "each blood boil on slain enemies pops to inflict corrupted blood equal to #% of slain enemy life": {
+     "zh_hans": "被击败敌人身上的每层血沸会爆开，\n并施加等同于被击败敌人生命 #% 的腐化之血"
     }
    },
    "quality": {
@@ -1640,6 +1674,30 @@
    "description": {
     "en": "Enemies in your Presence accumulate blood boils periodically. When they die, the boils pop applying Corrupted Blood to enemies near them.",
     "zh_hans": "在场的敌人周期性地积累沸腾，被击败时产生爆发，对周围的敌人施加腐化之血。"
+   }
+  },
+  "BloodHarvestReservationPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemBloodHarvestReservation",
+   "page": "Feasting_Blade",
+   "lines": {
+    "blood harvest duration is # seconds": {
+     "zh_hans": "鲜血收获持续时间为 # 秒"
+    },
+    "gain blood tithe instead of recovering life from leech": {
+     "zh_hans": "获得鲜血贡赋，而非通过偷取回复生命"
+    },
+    "lose # blood tithe when able to gain blood harvest": {
+     "zh_hans": "可获得鲜血收获时，失去 # 点鲜血贡赋"
+    }
+   },
+   "quality": {
+    "blood harvest duration is # second": {
+     "zh_hans": "鲜血收获持续时间为 # 秒"
+    }
+   },
+   "description": {
+    "en": "While active, Leech cannot restore your life but instead accumulates Blood Tithe. Once you have Tithed enough, you lose all Blood Tithe to gain Blood Harvest for a duration.",
+    "zh_hans": "激活时，生命偷取不再为你回复生命，转而积累鲜血供奉。鲜血供奉达到所需数值后，消耗全部鲜血供奉，使你在一段时间内获得鲜血收割。"
    }
   },
   "BloodHuntPlayer": {
@@ -1777,7 +1835,7 @@
      "zh_hans": "你的猎物被击败时，回复 #% 生命上限"
     },
     "shades have # maximum life": {
-     "zh_hans": "[shade|幽影]生命上限为 #"
+     "zh_hans": "幽影生命上限为 #"
     },
     "your prey is singled out for # second duration": {
      "zh_hans": "你的猎物被锁定，持续 # 秒"
@@ -1805,6 +1863,9 @@
     },
     "hits ignore enemy monster physical damage reduction": {
      "zh_hans": "击中忽略敌方怪物的物理伤害减免"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
    "quality": {}
@@ -1916,7 +1977,11 @@
      "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
-   "quality": {},
+   "quality": {
+    "deals #% more physical damage": {
+     "zh_hans": "物理伤害总增 #%"
+    }
+   },
    "description": {
     "en": "Attack enemies with a melee Strike. The Strike will cause a Heavy Stun on enemies that are Primed for Stun. Heavy Stunning enemies creates a Shockwave, dealing a large amount of damage in an area and granting an Endurance Charge, with higher Rarity monsters granting additional Charges.",
     "zh_hans": "使用近战打击攻击敌人。打击会对可被晕眩的敌人造成重度晕眩。在造成重度晕眩时产生一道震波，对区域内的敌人造成大量伤害，并赋予你 1 个耐力球，稀有度更高的怪物会赋予你额外的能量球"
@@ -1959,7 +2024,11 @@
      "zh_hans": "激活骨矛上限为 # 根"
     }
    },
-   "quality": {},
+   "quality": {
+    "hazards created by this skill have #% surpassing chance to rearm": {
+     "zh_hans": "该技能生成的危害有 #% 溢出几率重新武装"
+    }
+   },
    "description": {
     "en": "Stomp the ground causing a field of bone spears to burst out of the ground in front of you. The spears remain for a duration, or explode when enemies touch them, damaging, Maiming and Impaling them.",
     "zh_hans": "重踏地面，在你前方的地面上爆发出一片骨矛。骨矛会持续一段时间，或在敌人触碰时爆炸，造成伤害，并施加瘫痪和穿刺。"
@@ -1991,7 +2060,11 @@
      "zh_hans": "施法速度词缀也会影响该技能的消耗"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more cast speed": {
+     "zh_hans": "施法速度总增 #%"
+    }
+   },
    "description": {
     "en": "Channel to conjure a swarm of bone spikes in the air, then release to fire them at enemies and explode. Shrapnel Impales enemies Hit, causing subsequent Attack Hits against those targets to deal extra damage. Consumes your Power Charges to cause much larger explosions.",
     "zh_hans": "持续吟唱，召唤一阵悬浮的尖刺，随后将其射向敌人并爆炸。碎片穿刺被击中的敌人，使后续攻击击中这些目标时造成额外伤害。消耗你的暴击球会扩大爆炸范围。"
@@ -2057,10 +2130,14 @@
      "zh_hans": "在召回前无法使用投掷武器进行攻击"
     },
     "conduit can be hit up to # times": {
-     "zh_hans": "Conduit can be Hit up to # times"
+     "zh_hans": "导引可以被击中至多#次"
     }
    },
-   "quality": {},
+   "quality": {
+    "conduit can be hit up to # times": {
+     "zh_hans": "导引可以被击中至多#次"
+    }
+   },
    "description": {
     "en": "Charge your weapon and hurl it at the target location, creating an electrified Conduit. Striking the Conduit Triggers Living Conduits to emerge and fire lightning bolts at enemies. Projectiles that pass through the Conduit cause it to Trigger deadly Brinerot Arcs. Reusing this Skill recalls your weapon.",
     "zh_hans": "为武器充能并掷向目标位置，创造一个带电导体。打击导体会触发活体导体出现，并使其向敌人发射闪电矢。穿过导体的投射物会使其触发致命的布琳洛特电弧。再次使用此技能可召回武器。"
@@ -2282,7 +2359,11 @@
      "zh_hans": "双持时主手额外击中一次"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more magnitude of bleeding inflicted": {
+     "zh_hans": "造成的流血强度总增 #%"
+    }
+   },
    "description": {
     "en": "Channel to maintain a readied stance that causes many Sword Skills to have stronger effects. Most Skills end Ready Stance when used, but Warcries and Marks can be used while maintaining Ready Stance.",
     "zh_hans": "持续吟唱以维持就绪姿态，使许多剑技能获得更强效果。大多数技能在使用时会结束就绪姿态，但战吼和印记可以在维持就绪姿态时使用。"
@@ -2312,6 +2393,9 @@
     },
     "sends out # disks": {
      "zh_hans": "释放 # 个圆盘"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
    "quality": {
@@ -2416,6 +2500,9 @@
     "#% less attack speed": {
      "zh_hans": "攻击速度总降 #%"
     },
+    "#% less damage while dual wielding": {
+     "zh_hans": "双持时伤害总降 #%"
+    },
     "#% more attack speed": {
      "zh_hans": "攻击速度总增 #%"
     },
@@ -2436,6 +2523,9 @@
     },
     "performs # additional hits while dual wielding": {
      "zh_hans": "双持时额外击中 # 次"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
    "quality": {},
@@ -2661,7 +2751,11 @@
      "zh_hans": "每发射一个投射物，消耗一次冷却时间次数"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% increased cooldown recovery rate": {
+     "zh_hans": "冷却回复速度提高 #%"
+    }
+   },
    "description": {
     "en": "Fire a bouncing Grenade that explodes when its fuse expires, throwing out a ring of mini Grenades that explode when they come to a stop.",
     "zh_hans": "发射一枚弹跳的榴弹，引线燃尽时爆炸，射出一圈在延迟后爆炸的小型榴弹，落地时发生爆炸。"
@@ -2696,7 +2790,11 @@
      "zh_hans": "投射物不能分叉"
     }
    },
-   "quality": {}
+   "quality": {
+    "#% more impale magnitude": {
+     "zh_hans": "穿刺强度总增 #%"
+    }
+   }
   },
   "ClusterTrapThrowPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemClusterTrap",
@@ -2712,6 +2810,9 @@
    "gem": "Metadata/Items/Gems/SkillGemCobraLash",
    "page": "Cobra_Lash",
    "lines": {
+    "#% more attack speed while dual wielding": {
+     "zh_hans": "双持时攻击速度总增 #%"
+    },
     "cannot otherwise inflict poison": {
      "zh_hans": "无法以其他方式施加中毒"
     },
@@ -2755,7 +2856,11 @@
      "zh_hans": "投射物的分裂目标 #"
     }
    },
-   "quality": {},
+   "quality": {
+    "projectiles split towards # targets": {
+     "zh_hans": "投射物的分裂目标 +#"
+    }
+   },
    "description": {
     "en": "Simultaneously fires a Physical Projectile and a Chaos Projectile at the target. These projectiles Chain through any number of Cursed targets.",
     "zh_hans": "同时向目标发射一枚物理投射物与一枚混沌投射物。这些投射物可在任意数量的被诅咒目标间连锁。"
@@ -2793,7 +2898,11 @@
      "zh_hans": "冲击范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% chance to echo": {
+     "zh_hans": "有 #% 的几率产生回响"
+    }
+   },
    "description": {
     "en": "Call down a mass of ice from the sky, dealing high damage at the targeted location. Targeting close to you will cause you to jump back as you cast. Consumes a Fire Infusion if possible to cause a devastating blast of ice and fire.",
     "zh_hans": "从空中降下巨大的冰凌，在目标位置造成高额伤害。向近距离施放会使你在施法时向后跳跃。尽量消耗一次火焰灌注，造成毁灭性的冰火爆炸。"
@@ -2802,6 +2911,12 @@
   "CommandCorpseBeetleExplodePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemAscendancyCorpseBeetles",
    "page": "Kelaris_Malediction",
+   "lines": {},
+   "quality": {}
+  },
+  "CommandFireDjinnLivingBombPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemAscendancySummonFireDjinn",
+   "page": "Ruzhan,_the_Blazing_Sword",
    "lines": {},
    "quality": {}
   },
@@ -2826,6 +2941,18 @@
   "CommandPackleaderPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemAzmerianWolf",
    "page": "Azmerian_Wolf",
+   "lines": {},
+   "quality": {}
+  },
+  "CommandSandDjinnKnifeThrowPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemAscendancySummonSandDjinn",
+   "page": "Kelari,_the_Tainted_Sands",
+   "lines": {},
+   "quality": {}
+  },
+  "CommandWaterDjinnBubblePlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemAscendancySummonWaterDjinn",
+   "page": "Navira,_the_Last_Mirage",
    "lines": {},
    "quality": {}
   },
@@ -2892,7 +3019,11 @@
      "zh_hans": "震波范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {
+    "#% increased area of effect": {
+     "zh_hans": "效果区域提高 #%"
+    }
+   }
   },
   "ConcussiveTrapThrowPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemConcussiveTrap",
@@ -2977,7 +3108,7 @@
     }
    },
    "description": {
-    "en": "Afflict a single enemy with a Debuff that deals Chaos damage over time. If the enemy dies while affected by Contagion, it spreads itself, Curses, and other Chaos damage over time Debuffs on the target to nearby enemies. Each PoisonSpread this way is spread to one target in range, other spread [Debuffs] are spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the Minion or explosion to spread Contagion on hit.",
+    "en": "Afflict a single enemy with a Debuff that deals Chaos damage over time. If the enemy dies while affected by Contagion, it spreads itself, Curses, and other Chaos damage over time Debuffs on the target to nearby enemies. Each Poison Spread this way is spread to one target in range, other spread Debuffs are spread to all targets. Reanimating or detonating a corpse affected by Contagion will cause the Minion or explosion to spread Contagion on hit.",
     "zh_hans": "对单个敌人施加一个减益，持续造成混沌伤害。若敌人在受到瘟疫影响时死亡，瘟疫自身及该敌人身上的诅咒和其他造成持续混沌伤害的减益会传播给附近敌人。以此方式传播的每个中毒只会传给范围内的一个目标，其他传播的减益则会传给所有目标。复活或引爆受瘟疫影响的尸体后，产生的召唤生物或爆炸会在击中时传播瘟疫。"
    }
   },
@@ -3150,7 +3281,7 @@
    "page": "Scapegoat",
    "lines": {
     "shades have # maximum life": {
-     "zh_hans": "[shade|幽影]生命上限为 #"
+     "zh_hans": "幽影生命上限为 #"
     }
    },
    "quality": {}
@@ -3260,7 +3391,11 @@
      "zh_hans": "终结"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more area of effect": {
+     "zh_hans": "效果区域总增 #%"
+    }
+   },
    "description": {
     "en": "Dash to an enemy and Strike them, Culling enemies if their life is low enough. When this skill kills an enemy you draw out their final fears, crushing them to create a shockwave. Enemies around you that can be Culled will be highlighted.",
     "zh_hans": "向一名敌人冲刺并发起打击，若其生命值过低则直接将其终结。当此技能击杀敌人时，你会将其临死前的恐惧抽离并粉碎，从而制造出一道冲击波。周围可被终结的敌人将被高亮显示。"
@@ -3350,7 +3485,7 @@
      "zh_hans": "进入潜行后 # 秒内无法被侦测"
     },
     "shades have # maximum life": {
-     "zh_hans": "[shade|幽影]生命上限为 #"
+     "zh_hans": "幽影生命上限为 #"
     }
    },
    "quality": {
@@ -3410,9 +3545,16 @@
     },
     "wave radius is # metres": {
      "zh_hans": "冲击波范围为 # 米"
+    },
+    "while dual wielding, #% less attack speed and both weapons hit separately other modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "双持时分别使用两把武器击中，攻击速度总降 #%\n其他修正攻击速度的词缀同样影响该技能的消耗"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% reduced movement speed penalty while moving": {
+     "zh_hans": "移动时移动速度惩罚降低 #%"
+    }
+   },
    "description": {
     "en": "Channel to spin rapidly, damaging targets around you and moving forward. Overlapping an Elemental Ground Surface takes on that Element, applying the Elemental Ground Surface's Debuff to enemies Hit. Using this Skill from Blood or Sand Stances causes blood waves or sand disks to fly out for the first few seconds of Channelling, and spinning over Blood Ground causes it to become Blood-Enhanced.",
     "zh_hans": "持续吟唱以快速旋转，伤害周围的目标并向前移动。与元素地面重叠时会吸收该元素，并对击中的敌人施加该元素地面的减益。在血之姿态或沙之姿态下使用此技能，鲜血浪涌或沙盘会在持续吟唱的最初几秒内飞出。旋转经过鲜血地面时，会使该地面受到鲜血浸染。"
@@ -3643,7 +3785,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "deals physical damage equal to #% of corpse's maximum life": {
+     "zh_hans": "造成相当于灵柩生命上限 #% 的\n物理伤害"
+    }
+   },
    "description": {
     "en": "Spend Runic Ward to cause a destabilising Hit against an enemy under the Culling Strike Threshold, making them violently explode. Highlights enemies under the Culling Strike Threshold.",
     "zh_hans": "消耗符文结界对处于终结阈值以下的敌人造成一次失稳击中，使其猛烈爆炸。高亮显示处于终结阈值以下的敌人。"
@@ -3679,9 +3825,16 @@
     },
     "gain #% of damage as extra fire damage per stage maximum # stages": {
      "zh_hans": "每层获得等同于 #% 伤害的额外火焰伤害\n最多 # 层"
+    },
+    "modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "修正攻击速度的词缀同样影响该技能的消耗"
     }
    },
-   "quality": {},
+   "quality": {
+    "# to number of maximum stages": {
+     "zh_hans": "+# 最大层数"
+    }
+   },
    "description": {
     "en": "Channel to charge up before firing off a burning arrow. At maximum stages, the arrow will create a Detonating explosion at the end of its flight.",
     "zh_hans": "持续吟唱积蓄力量，随后发射一支燃烧箭矢。达到最大层数时，箭矢会在飞行结束时引爆。"
@@ -3841,7 +3994,7 @@
      "zh_hans": "可以格挡来自 # 米内敌人的投射物伤害"
     },
     "shades have # maximum life": {
-     "zh_hans": "[shade|幽影]生命上限为 #"
+     "zh_hans": "幽影生命上限为 #"
     },
     "triggers grasp of darkness on enemies within # metre radius": {
      "zh_hans": "对 # 米范围内的敌人触发黑暗之握"
@@ -3849,7 +4002,7 @@
    },
    "quality": {
     "shades have #% increased maximum life": {
-     "zh_hans": "[shade|幽影]生命上限提高 #%"
+     "zh_hans": "幽影生命上限提高 #%"
     }
    },
    "description": {
@@ -3883,7 +4036,11 @@
      "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
-   "quality": {},
+   "quality": {
+    "# to jagged ground patch limit": {
+     "zh_hans": "崎岖地面数量上限 +# 块"
+    }
+   },
    "description": {
     "en": "Smash the ground, dealing damage in an area and leaving behind Jagged Ground that slows enemies. The Jagged Ground erupts in a powerful Aftershock after its Detonation Time. Cannot create Jagged Ground if you already have the maximum number of active patches.",
     "zh_hans": "猛击地面，在区域内造成伤害，并留下崎岖之地使敌人减速。该崎岖之地在其引爆后爆发为强力的余震。如果你已经拥有最大数量的活跃地面区域，则无法创造崎岖之地。"
@@ -3900,7 +4057,11 @@
      "zh_hans": "在裂缝结束处触发埋藏之刃"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% increased area of effect": {
+     "zh_hans": "效果区域提高 #%"
+    }
+   },
    "description": {
     "en": "A blade erupts from the ground, damaging nearby enemies and persisting for a duration. Blades can be charged by Chaining Lightning beams, causing them to fire their own Chain Lightning at nearby targets.",
     "zh_hans": "一把刀刃从地面破土而出，伤害附近的敌人并持续一段时间。刀刃可以被连锁 闪电光束充能，使它们向附近目标发射自身的连锁 闪电。"
@@ -3926,7 +4087,11 @@
      "zh_hans": "双持时分别使用两把武器击中，\n攻击速度总降 #%"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more damage with hits for each earthen pillar": {
+     "zh_hans": "每有一个大地之柱，击中伤害总增 #%"
+    }
+   },
    "description": {
     "en": "Slam the ground, sending out a fissure that deals area damage to enemies it passes under and thrusts an Earthen pillar from the ground when it ends. Warcries performed near the Earthen pillar will cause it to shatter, damaging surrounding enemies.",
     "zh_hans": "猛击地面，打出一道裂缝，对经过的敌人造成范围伤害，裂缝尽头会从地面刺出大地之柱。在大地之柱附近发动的战吼会使其破裂，对周围的敌人造成伤害。"
@@ -3958,7 +4123,7 @@
      "zh_hans": "激活期间获得的黑暗总降 #%"
     },
     "attacks count as being used from stealth and expending maximum darkness shades' durations are paused after the first # seconds, drains # darkness per second, increasing by #% each second": {
-     "zh_hans": "攻击视作在潜行状态下使用，并\n消耗上限的黑暗\n[shade|幽影]的持续时间暂停\n最初 # 秒后，每秒吸取 # 点黑暗，\n且每秒增加 #%"
+     "zh_hans": "攻击视作在潜行状态下使用，并\n消耗上限的黑暗\n幽影的持续时间暂停\n最初 # 秒后，每秒吸取 # 点黑暗，\n且每秒增加 #%"
     },
     "requires # glory to use": {
      "zh_hans": "需要 # 点荣耀才能使用"
@@ -4129,7 +4294,11 @@
      "zh_hans": "风暴范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% increased cooldown recovery rate": {
+     "zh_hans": "冷却回复速度提高 #%"
+    }
+   },
    "description": {
     "en": "Create a stationary Fire, Cold or Lightning storm at a target location for a duration, based on the highest Elemental Damage type for the Hit that Triggered the storm. Hits which do not deal Elemental Damage will not Trigger the storm.",
     "zh_hans": "在目标位置创造一个持续一段时间并静止不动的火焰，冰霜或闪电风暴，类型由触发风暴的击中的最高元素伤害类型决定。不造成元素伤害的击中无法触发风暴。"
@@ -4161,7 +4330,11 @@
      "zh_hans": "脉冲范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "# metres to pulse radius": {
+     "zh_hans": "脉冲范围 +# 米"
+    }
+   },
    "description": {
     "en": "Plunge your Spear into the ground to emit a pulse that Consumes Freeze, Shock and Ignite on a number of nearby enemies, Allies and Corpses. The pulse itself deals no damage, but each Ailment Consumed causes an explosion of the corresponding elemental damage type.",
     "zh_hans": "将战矛刺入大地并释放一股脉冲，消耗周围多个敌人、友军和灵柩的冻结、感电和点燃。脉冲本身不造成伤害，但每消耗一个异常状态都会引发一次对应元素类型的爆炸。"
@@ -4223,7 +4396,11 @@
      "zh_hans": "悬浮持续时间为 # 秒"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more damage for each previous ember fired in sequence": {
+     "zh_hans": "此前连续发射的每一个灰烬使伤害总增 +#%"
+    }
+   },
    "description": {
     "en": "Conjure a blazing Ember that hovers above you. After a short duration, the Ember launches at an enemy, dealing Fire damage in an area on impact and prioritising the last enemy targeted. Recasting this spell resets the duration for all active Embers. Multiple Embers fired in the same Fusillade will attempt to target different enemies. Consumes a Lightning Infusion if possible to cause the entire Fusillade to create beams that Chain to enemies.",
     "zh_hans": "召唤出一团炽热的余烬在你头顶盘旋。短暂时间后，余烬会向敌人发射，在击中区域造成火焰伤害，优先攻击最后一个被瞄准的敌人。再次施放该法术将重置所有存在余烬的持续时间。在同一连射中发射的多个余烬会试图攻击不同的敌人。尽量消耗一次闪电灌注，使整个连射产生连锁到敌人的光束。"
@@ -4394,9 +4571,16 @@
     },
     "knocks back enemies": {
      "zh_hans": "击退敌人"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
-   "quality": {},
+   "quality": {
+    "# metres to explosion radius": {
+     "zh_hans": "爆炸范围 +# 米"
+    }
+   },
    "description": {
     "en": "Stab forward with your weapon, causing Knockback and Stun buildup. Hitting an enemy that has been Parried Consumes the Debuff to cause an explosion around them and grant you a Frenzy Charge. This Skill can be used while using other Skills to interrupt them.",
     "zh_hans": "用武器向前刺击，造成击退和晕眩积蓄。若击中一名带有被招架减益状态的敌人，则消耗该减益状态，在其周围引发爆炸，并为你提供一个狂怒球。此技能可打断其他技能使用。"
@@ -4544,7 +4728,11 @@
      "zh_hans": "法术伤害词缀会作用于减益的持续伤害"
     }
    },
-   "quality": {},
+   "quality": {
+    "# second to debuff duration": {
+     "zh_hans": "减益持续时间 +# 秒"
+    }
+   },
    "description": {
     "en": "Fire a Projectile that applies a powerful Chaos damage over time debuff to enemies it hits.",
     "zh_hans": "发射投射物，击中时对敌人施加一个造成高额持续混沌伤害的减益效果。"
@@ -4636,7 +4824,11 @@
      "zh_hans": "施加的穿刺为灵体穿刺"
     }
    },
-   "quality": {},
+   "quality": {
+    "fires # projectiles": {
+     "zh_hans": "发射 +# 个投射物"
+    }
+   },
    "description": {
     "en": "Flip backwards and throw a fan of daggers, multiple of which can Hit the same target, damaging and Impaling them. Using this Skill from Stealth does not break Stealth or backflip, and throws spectral knives in a tighter spread. The spectral knives do not Hit targets or deal damage, but inflict powerful Spectral Impales.",
     "zh_hans": "向后翻跃并投掷扇形匕首，多把匕首可多次击中同一目标，造成伤害并施加穿刺。从潜行状态使用此技能不会打破潜行，也不会后空翻，并以更集中的散布投掷灵体匕首。灵体匕首不会击中目标或造成伤害，但会施加强力的灵体穿刺。"
@@ -4649,11 +4841,17 @@
     "base zone radius is # metres": {
      "zh_hans": "基础区域范围为 # 米"
     },
+    "both weapons hit separately while dual wielding": {
+     "zh_hans": "双持时分别使用两把武器击中"
+    },
     "deals #% more damage per previous strike during skill use": {
      "zh_hans": "技能使用期间，之前每打击过一次，造成的伤害总增 #%"
     },
     "killing blows dismember targets": {
      "zh_hans": "最后一击肢解目标"
+    },
+    "killing blows grant additional strikes": {
+     "zh_hans": "致命一击会获得额外打击"
     },
     "requires # frenzy charge to use this skill": {
      "zh_hans": "使用该技能需要 # 个狂怒球"
@@ -4674,8 +4872,8 @@
     }
    },
    "description": {
-    "en": "Consumes your Frenzy Charges to teleport to enemies around you and Strike them. Killing blows Dismember enemies and increase the rest of the Skill use's effectiveness.",
-    "zh_hans": "消耗你的狂怒球，传送至周围敌人身边并对其发动打击。击杀敌人时会肢解该敌人，并强化本次技能余下的效果。"
+    "en": "Consumes your Frenzy Charges to teleport to enemies around you and Strike them. Killing blows Dismember enemies and prolong the Skill use, causing you to teleport and Strike even more times in a larger area.",
+    "zh_hans": "消耗你的狂怒球，传送至周围敌人身边并对其发动打击。击杀敌人时会肢解该敌人，并延长本次技能的施展时间，使你在更大范围内传送和打击更多次。"
    }
   },
   "ExplodeShadowIllusionPlayer": {
@@ -4686,7 +4884,7 @@
      "zh_hans": "爆炸范围为 # 米"
     },
     "modifiers to shade damage apply to explosion damage": {
-     "zh_hans": "修正[shade|幽影]伤害的词缀也作用于爆炸伤害"
+     "zh_hans": "修正幽影伤害的词缀也作用于爆炸伤害"
     }
    },
    "quality": {
@@ -4703,7 +4901,7 @@
      "zh_hans": "爆炸范围为 # 米"
     },
     "modifiers to shade damage apply to explosion damage": {
-     "zh_hans": "修正[shade|幽影]伤害的词缀也作用于爆炸伤害"
+     "zh_hans": "修正幽影伤害的词缀也作用于爆炸伤害"
     }
    },
    "quality": {
@@ -4810,7 +5008,11 @@
      "zh_hans": "装填速度总降 #%"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more reload speed": {
+     "zh_hans": "装填速度总增 #%"
+    }
+   },
    "description": {
     "en": "Fire a flaming bolt that explodes on impact. The explosion will cause a secondary Fire damage explosion from each Ignited target Hit, and cause any Grenades in its area of effect to also explode.",
     "zh_hans": "发射一枚火焰弩箭，在撞击时爆炸。爆炸会使每个被其击中的点燃目标产生一次额外的火焰伤害爆炸，并引爆其效果范围内的所有榴弹。"
@@ -4873,7 +5075,11 @@
      "zh_hans": "穿透所有目标"
     }
    },
-   "quality": {},
+   "quality": {
+    "# metres to explosion radius": {
+     "zh_hans": "爆炸范围 +# 米"
+    }
+   },
    "description": {
     "en": "Hurl a single payload Spear that pierces through enemies and lodges in terrain where it lands. The Spear will explode at the end of its Detonation Time or if Detonated. Consumes a Frenzy Charge if you have one to explode immediately, dealing more damage in a cross-shaped area and creating Ignited Ground.",
     "zh_hans": "掷出一柄负荷战矛，穿透敌人并嵌入地形。战矛会在引爆时间结束或被引爆时发生爆炸。尽量消耗一个狂怒球，使其立即爆炸，在十字形区域中造成更高的伤害，并产生点燃地面。"
@@ -5012,7 +5218,11 @@
      "zh_hans": "墙壁长度为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more area of effect": {
+     "zh_hans": "效果区域总增 #%"
+    }
+   },
    "description": {
     "en": "Swing your Sword once to each side, creating two walls of fang-like Ice Crystals before you. Then coat your blade in ice before Slamming it down, dealing damage and destroying Crystals in the area.",
     "zh_hans": "向两侧各挥剑 一次，在你面前创造出两堵獠牙般的冰晶之墙。随后以冰覆刃，将其猛击而下，造成伤害并摧毁区域内的冰晶。"
@@ -5038,7 +5248,11 @@
      "zh_hans": "爆炸和冰缓地面范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% chance to not consume parried debuff": {
+     "zh_hans": "有 #% 的几率不消耗招架减益效果"
+    }
+   },
    "description": {
     "en": "Perform an icy stab that exploits enemies who are already off balance. Hitting a Parried target Consumes the Debuff to cause an explosion of frost and leave Chilled Ground.",
     "zh_hans": "把握敌人失衡的时机，趁势发起寒冰戳刺。击中被招架的目标会消耗该减益状态，产生寒冰爆炸并留下冰缓地面。"
@@ -5166,7 +5380,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "inflicts #% more flammability magnitude": {
+     "zh_hans": "易燃强度总增 #%"
+    }
+   },
    "description": {
     "en": "Launch a fiery Projectile towards a target. The Projectile explodes on impact, damaging foes in a small area.",
     "zh_hans": "向目标发射一束燃烧的投射物。投射物在击中时爆炸，对小范围的敌人造成伤害。"
@@ -5213,7 +5431,11 @@
      "zh_hans": "风暴范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "# metres to impact radius": {
+     "zh_hans": "冲击范围 +# 米"
+    }
+   },
    "description": {
     "en": "Rain a storm of flaming bolts over the targeted area. Can Consume all three types of Elemental Infusion, creating a much larger storm when Fire-Infused, causing lightning bolts when Lightning-Infused, and raining ice bolts when Cold-Infused.",
     "zh_hans": "在目标区域降下燃烧箭雨。可以消耗全部三种元素灌注，火焰灌注时效果范围大幅扩大，闪电灌注时引发闪电箭雨，冰霜灌注时降下冰霜箭雨。"
@@ -5474,7 +5696,11 @@
      "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% increased cooldown recovery rate": {
+     "zh_hans": "冷却回复速度提高 #%"
+    }
+   },
    "description": {
     "en": "Hurl a fiery hammer that Slams into the ground and lodges there. While the hammer is lodged in the ground, reusing this Skill recalls the hammer and resets the Skill's cooldown. Alternatively, using a Warcry near the lodged hammer causes it to shatter, releasing a number of Molten Fissures in a spiral.",
     "zh_hans": "投掷一把烈焰之锤，猛击并嵌入地面。当锤子嵌在地面时，再次使用此技能会召回锤子并重置技能的冷却时间。或者，在嵌入的锤子附近使用战吼会使其粉碎，以螺旋形释放多道熔岩裂隙。"
@@ -5533,7 +5759,11 @@
      "zh_hans": "此攻击被坚韧战吼触发，并视作被其被强化"
     }
    },
-   "quality": {}
+   "quality": {
+    "shockwave radius is # metres": {
+     "zh_hans": "震波范围为 # 米"
+    }
+   }
   },
   "FragmentationRoundsAmmoPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemFragmentationRounds",
@@ -5569,7 +5799,11 @@
      "zh_hans": "每次射击发射 # 个碎片"
     }
    },
-   "quality": {}
+   "quality": {
+    "fires # fragments per shot": {
+     "zh_hans": "每次射击发射 # 个碎片"
+    }
+   }
   },
   "FragmentsOfThePastFragmentPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemFragmentsOfThePast",
@@ -5734,7 +5968,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {
+    "creates # small explosions": {
+     "zh_hans": "生成 +# 次小爆炸"
+    }
+   }
   },
   "FreezingTrapThrowPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemFreezingTrap",
@@ -5863,7 +6101,11 @@
      "zh_hans": "墙壁长度为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% increased cooldown recovery rate": {
+     "zh_hans": "冷却回复速度提高 #%"
+    }
+   },
    "description": {
     "en": "Create a wall of Ice Crystals which holds back enemies. The Crystals explode if sufficiently damaged, or if pushed hard enough, damaging nearby enemies. Consumes a Lightning Infusion if possible to add another Lightning explosion if destroyed.",
     "zh_hans": "制造一堵能阻挡敌人的冰晶之墙，冰晶受到足量伤害或遭到大力推挤时会爆炸，对周围的敌人造成伤害。尽量消耗一次闪电灌注，在被摧毁时额外造成一次闪电爆炸。"
@@ -5886,7 +6128,11 @@
      "zh_hans": "穿透所有目标"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more projectile damage after piercing an enemy": {
+     "zh_hans": "投射物伤害在穿透一个敌人后总增 #%"
+    }
+   },
    "description": {
     "en": "Fire a slow-moving Piercing Projectile that is effective at Chilling enemies and explodes on colliding with terrain.",
     "zh_hans": "发射出一个缓慢移动的穿透投射物，能够有效冰缓敌人，并在击中地形后爆炸。"
@@ -5957,7 +6203,11 @@
      "zh_hans": "冰晶的生命上限为 #"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more cold damage": {
+     "zh_hans": "冰霜伤害总增 #%"
+    }
+   },
    "description": {
     "en": "Leap backward and crack the ground with your staff to call forth an Ice Crystal which can be damaged by you and enemies. If the Crystal is destroyed it causes an icy explosion. This skill can be used while using other skills.",
     "zh_hans": "向后腾跃并持杖击碎地面，召唤一簇冰晶，它可以被你和敌人破坏。冰晶被摧毁时产生寒冰爆炸。该技能可以在使用其他技能时使用。"
@@ -6034,6 +6284,9 @@
     "deals # to # physical damage": {
      "zh_hans": "造成 # - # 物理伤害"
     },
+    "explosion radius is # metre": {
+     "zh_hans": "爆炸范围为 # 米"
+    },
     "hinder enemies on hit": {
      "zh_hans": "击中时使敌人缓速"
     },
@@ -6056,7 +6309,11 @@
      "zh_hans": "孢子迷云范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% increased cast speed": {
+     "zh_hans": "施法速度提高 #%"
+    }
+   },
    "description": {
     "en": "Rapidly cultivate a field of Hazardous mushrooms around target location. The mushrooms remain for a duration, or explode when enemies touch them. The explosion deals Physical damage and leaves a spore cloud that deals Physical damage over time to enemies that enter the space.",
     "zh_hans": "在目标位置周围迅速培育一片具有危害的蘑菇。蘑菇会存在一段时间，若被敌人碰到则会爆炸。爆炸造成物理伤害，并留下一团孢子云，对进入其中的敌人造成物理持续伤害。"
@@ -6085,7 +6342,11 @@
      "zh_hans": "如果可能，消耗 # 点怒火进行暴怒猛击"
     }
    },
-   "quality": {},
+   "quality": {
+    "gain #% of damage as extra physical damage": {
+     "zh_hans": "获得等同于#%伤害的额外物理伤害"
+    }
+   },
    "description": {
     "en": "Shapeshift into a Bear and Slam the ground with great force, causing a pair of shockwaves. Can spend Rage to create larger shockwaves that leave behind Jagged Ground.",
     "zh_hans": "变形为巨熊并猛力猛击地面，引发两道震波。可消耗怒火制造更大的震波，并留下崎岖之地。"
@@ -6239,7 +6500,11 @@
      "zh_hans": "对云雾内的目标施加腐化中毒时视作击中了目标"
     }
    },
-   "quality": {},
+   "quality": {
+    "# metres to impact radius": {
+     "zh_hans": "冲击范围 +# 米"
+    }
+   },
    "description": {
     "en": "Fire a noxious arrow at the ground, creating a cloud of flammable gas that inflicts Necrotic Poison on enemies within it. The cloud will detonate if hit by a Detonator Skill, creating a fiery blast.",
     "zh_hans": "向地面发射一支毒箭，产生一团可燃气云，对其中的敌人施加腐化中毒。若气云被引爆技能击中，便会引爆，产生炽烈爆炸。"
@@ -6255,6 +6520,9 @@
     "converts #% of physical damage to lightning damage": {
      "zh_hans": "将物理伤害的 #% 转化为闪电伤害"
     },
+    "modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "修正攻击速度的词缀同样影响该技能的消耗"
+    },
     "shockwave radius is # metres": {
      "zh_hans": "震波范围为 # 米"
     },
@@ -6262,7 +6530,11 @@
      "zh_hans": "震波范围为 # 米\n感电地面范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "skills have a #% longer perfect timing window": {
+     "zh_hans": "技能的完美时机窗口延长 #%"
+    }
+   },
    "description": {
     "en": "Flip backward and Channel to charge your Quarterstaff with Lightning. Releasing causes you to dash towards the target location, damaging enemies along the way. Releasing with Perfect Timing performs a Lightning-assisted dash that releases shockwaves from enemies you dash through. Perfectly Timed dash also explodes Tempest Bells on hit creating a shockwave that deals more damage and has a larger area, leaving Shocked Ground in its wake. This skill cannot be Ancestrally Boosted.",
     "zh_hans": "向后翻腾并持续吟唱，为你的节杖注入闪电之力。释放时，你会冲向目标位置，对沿途的敌人造成伤害。在完美时机释放会产生闪电加持的疾冲，从你穿越的敌人处释放出震波。完美时机的冲刺击中时还会引爆风雷钟，产生一道冲击波，造成更多伤害且范围更大，并在其路径上留下感电地面。此技能无法被先祖加持。"
@@ -6315,7 +6587,11 @@
      "zh_hans": "每次使用技能最多触发一次"
     }
    },
-   "quality": {},
+   "quality": {
+    "explosion radius is # metres": {
+     "zh_hans": "爆炸范围为 # 米"
+    }
+   },
    "description": {
     "en": "Grants your weapon Surges. Non-Melee Projectile Attacks with that weapon Consume Surges to cause the Projectiles fired to explode at the end of their flight.",
     "zh_hans": "使你的武器获得涌动效果。该武器的非近战投射物攻击会消耗涌动，使发射的投射物在飞行结束时爆炸。"
@@ -6447,7 +6723,11 @@
      "zh_hans": "冲击波长度为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "gains #% of physical damage as cold damage": {
+     "zh_hans": "获得冰霜伤害，其数值等同于物理伤害的 #%"
+    }
+   },
    "description": {
     "en": "Sweep your Quarterstaff upwards, releasing an icy fissure which deals damage in a series of bursts culminating in a large spike. Frozen enemies hit by the final spike are dealt heavy damage but the Freeze is Consumed. Ice Crystals hit by the final spike explode.",
     "zh_hans": "将节杖向上挑出，释放一道寒冰裂缝，持续爆发并造成伤害，最后爆发一根大型冰棱。最终冰棱击中被冻结的敌人可造成高额伤害，但会消耗冻结。被最终冰棱击中的冰晶将会爆炸。"
@@ -6491,7 +6771,11 @@
      "zh_hans": "投射物不能分裂"
     }
    },
-   "quality": {},
+   "quality": {
+    "# metres to chilling radius": {
+     "zh_hans": "冰缓范围 +# 米"
+    }
+   },
    "description": {
     "en": "Throw a single Piercing lance that leaves icy fragments in its wake. The fragments Chill nearby enemies. Consumes a Frenzy Charge if possible to cause the glacial fragments created by the first Projectile to explode outwards after a short duration, peppering enemies with shrapnel.",
     "zh_hans": "投掷一柄穿透战矛，在其轨迹上留下冰霜碎片。碎片对附近敌人施加冰缓。若可能消耗一个狂怒球，使第一个投射物产生的冰川碎片会在短暂延迟后向外爆炸，用破片轰击敌人。"
@@ -6625,7 +6909,11 @@
      "zh_hans": "阴森之柱上限为 # 个"
     }
    },
-   "quality": {},
+   "quality": {
+    "creates # grim pillars": {
+     "zh_hans": "生成 +# 个阴森之柱"
+    }
+   },
    "description": {
     "en": "Spend Runic Ward to cause damaging Ice-Crystal spears to erupt from the ground around you. These spears can be destroyed for an explosion of Cold damage.",
     "zh_hans": "消耗符文结界，在你的周围地面引发具有伤害的冰晶长矛。这些长矛可被摧毁，被摧毁时会爆炸，造成冰霜伤害。"
@@ -6677,6 +6965,9 @@
     "#% less attack speed": {
      "zh_hans": "攻击速度总降 #%"
     },
+    "#% less damage while dual wielding": {
+     "zh_hans": "双持时伤害总降 #%"
+    },
     "explosion radius is # metres": {
      "zh_hans": "爆炸范围为 # 米"
     },
@@ -6685,9 +6976,16 @@
     },
     "hitting a bleeding target ruptures bleeding equal to #% of physical hit damage dealt": {
      "zh_hans": "击中流血目标时，破裂之境使其流血，造成等同于物理击中伤害的 #%"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%"
+    }
+   },
    "description": {
     "en": "Perform a series of three extended slashes that open wounds in your target. Bleeding targets Hit have their Bleeding Ruptured, causing the Bleeding damage to be dealt more quickly. The Final Strike has a longer range, Ruptures more Bleeding, and is performed immediately if you use this Skill from Ready Stance. Hitting a Bleeding target causes its blood to erupt in an explosion of gore.",
     "zh_hans": "执行一连串 3 次延伸挥砍，在目标身上撕开伤口。被击中的流血目标，其流血伤势会被撕裂，流血伤害更快生效。绝杀打击拥有更长的范围，撕裂更多流血伤势，若你在就绪姿态下使用此技能，则会立即执行。击中一个流血目标会使其血液爆发为血腥爆炸。"
@@ -6757,6 +7055,9 @@
     },
     "this skill generates #% of monster power as glory when you heavy stun a target": {
      "zh_hans": "重度晕眩目标时，该技能产生等同于怪物威力值 #% 的荣耀"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
    "quality": {
@@ -6853,7 +7154,11 @@
      "zh_hans": "点燃时，视作造成等同于 #% 溢出伤害的\n不可增幅火焰伤害"
     }
    },
-   "quality": {},
+   "quality": {
+    "ignites as though dealing #% of overkill damage as unscalable fire damage": {
+     "zh_hans": "点燃时，视作造成等同于 +#% 溢出伤害的\n不可增幅火焰伤害"
+    }
+   },
    "description": {
     "en": "While active, enemies you sufficiently Overkill with non-Herald Attacks will cause an explosion that Ignites nearby enemies based on the Overkill damage dealt.",
     "zh_hans": "激活时，受到你的非捷技能攻击造成的足量溢出伤害的敌人会产生爆炸，并根据造成的溢出伤害点燃周围的敌人。"
@@ -6882,7 +7187,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "deals #% of exploded enemy's blood loss as unscalable physical attack damage": {
+     "zh_hans": "造成爆炸敌人的失血 +#% 的\n不可调整的物理攻击伤害"
+    }
+   },
    "description": {
     "en": "While active, Bleeding deals increased damage and killing an enemy with Blood Loss will cause a bloody explosion that deals Physical Attack damage to surrounding enemies. This damage is not based on your Weapon, but is partially based on their accumulated Blood Loss.",
     "zh_hans": "激活时，流血伤害提高。击败已失血的敌人会产生一次赤血爆炸，对周围的敌人造成物理攻击伤害。此伤害不基于你的武器，部分取决于目标累积的失血量。"
@@ -6954,7 +7263,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "explosion radius is # metres": {
+     "zh_hans": "爆炸范围为 # 米"
+    }
+   },
    "description": {
     "en": "While active, Shattering an enemy with a non-Herald Attack Hit will cause an icy explosion that deals Attack damage to surrounding enemies.",
     "zh_hans": "激活时，非捷技能攻击击中并击碎一名敌人会产生冰霜爆炸，对周围的敌人造成攻击伤害。"
@@ -6998,7 +7311,11 @@
      "zh_hans": "用攻击伤害击败感电的敌人后\n你的下 # 次攻击击中会以闪电打击目标"
     }
    },
-   "quality": {},
+   "quality": {
+    "lightning bolts strike the targets of your next # attack hits after killing a shocked enemy with attack damage": {
+     "zh_hans": "用攻击伤害击败感电的敌人后\n你的下 # 次攻击击中会以闪电打击目标"
+    }
+   },
    "description": {
     "en": "While active, killing Shocked enemies with a non-Herald Attack Hit will cause subsequent Attack Hits to release lightning bolts which deal Attack damage to all surrounding enemies.",
     "zh_hans": "激活时，非捷技能攻击击中并击败感电敌人会使后续的攻击击中释放出闪电，对周围所有的敌人造成攻击伤害。"
@@ -7074,7 +7391,11 @@
      "zh_hans": "弩箭穿透 # 个目标"
     }
    },
-   "quality": {}
+   "quality": {
+    "#% more projectile damage after piercing an enemy": {
+     "zh_hans": "投射物伤害在穿透一个敌人后总增 #%"
+    }
+   }
   },
   "HollowFocusPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemHollowFocus",
@@ -7110,7 +7431,7 @@
    },
    "quality": {
     "# metres to bell appearance radius": {
-     "zh_hans": "钟生成范围 # 米"
+     "zh_hans": "钟生成范围 +# 米"
     }
    },
    "description": {
@@ -7315,7 +7636,11 @@
      "zh_hans": "新星范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more damage with hits against enemies that are chilled": {
+     "zh_hans": "对冰缓的敌人造成的击中伤害总增 #%"
+    }
+   },
    "description": {
     "en": "Conjure a wave of ice in all directions, Knocking Back enemies based on how close they are to you. Casting Ice Nova targeting near a Frostbolt Projectile will cause it to originate from the Frostbolt instead of you. Consumes a Cold Infusion if possible to leave a patch of Chilled Ground.",
     "zh_hans": "向四面八方召唤寒冰波，根据敌人与你的距离将其击退。对寒冰弹投射物附近施放寒冰新星，会改为使它从寒冰弹发出。尽量消耗一次冰霜灌注，留下冰缓地面。"
@@ -7394,7 +7719,11 @@
      "zh_hans": "投射物数量无法被修改"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more magnitude of chill inflicted": {
+     "zh_hans": "造成的冰缓强度总增 #%"
+    }
+   },
    "description": {
     "en": "Fire an icy arrow that sprays a cone of ice shards when it hits a target.",
     "zh_hans": "射出一支冰箭，击中目标后在锥形范围内射出冰屑。"
@@ -7414,7 +7743,11 @@
      "zh_hans": "将物理伤害的 #% 转化为冰霜伤害"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%"
+    }
+   },
    "description": {
     "en": "Perform a fast icy Strike. Using this Attack three times in quick succession causes a final strike that is slower and more powerful.",
     "zh_hans": "发起迅猛而冷冽的打击，快速连续使用该攻击三次时，最后一次使用较为缓慢但更为强力。"
@@ -7486,7 +7819,11 @@
      "zh_hans": "风暴范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "# metres to impact radius": {
+     "zh_hans": "冲击范围 +# 米"
+    }
+   },
    "description": {
     "en": "Conjure a hail of icy bolts over the targeted area. Chill and Freeze on enemies in front of you are Consumed to fuel the Icestorm by creating improved bolts.",
     "zh_hans": "对目标区域召唤一阵冷冽箭雨。消耗你面前的敌人受到的冰缓和冰冻效果，将其化作冰风暴的燃料，以产生强化箭雨。"
@@ -7595,7 +7932,11 @@
      "zh_hans": "易燃强度总增 #%"
     }
    },
-   "quality": {}
+   "quality": {
+    "#% increased ignite duration for each fragment in a single hit": {
+     "zh_hans": "单次击中每有一个碎片，使点燃持续时间延长 +#%"
+    }
+   }
   },
   "IncineratePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemIncinerate",
@@ -7631,7 +7972,11 @@
      "zh_hans": "使用该技能时点燃产生复合效果，但不\n适用于点燃地面"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more ignite duration": {
+     "zh_hans": "点燃持续时间总增 #%"
+    }
+   },
    "description": {
     "en": "Gain fuel by spending Mana on any Skill, then use the accumulated fuel to conjure a torrent of Fire from your hand, Igniting enemies in front of you. The flames grow stronger the longer you Channel. Consumes a Fire Infusion if possible to also create Ignited Ground. Cannot gain fuel while using this skill.",
     "zh_hans": "通过为技能消耗魔力来获得燃料，然后使用积累的燃料从手中召唤火焰洪流，点燃你前方的敌人。火焰随着你持续吟唱时间的延长而增强。若可能，会消耗一次火焰灌注来同时产生点燃地面。使用此技能期间无法积累燃料。"
@@ -7799,7 +8144,7 @@
      "zh_hans": "敌人的感官迟钝 # 秒"
     },
     "shades have # maximum life": {
-     "zh_hans": "[shade|幽影]生命上限为 #"
+     "zh_hans": "幽影生命上限为 #"
     }
    },
    "quality": {
@@ -7921,6 +8266,12 @@
     },
     "minimum use time is # seconds": {
      "zh_hans": "使用时间下限为 # 秒"
+    },
+    "up to # seconds to attack time based on distance travelled": {
+     "zh_hans": "根据移动距离，攻击时间最多 +# 秒"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
    "quality": {
@@ -8027,6 +8378,40 @@
     "zh_hans": "汲取敌人的鲜血以回复你的生命。激活时，被你击败的敌人有几率生成一个生命残片，击中目标每隔几秒可以生成一个生命残片。拾取生命残片可获得生命，并且能够溢出生命上限。"
    }
   },
+  "LightlessStalkerEyeSummonPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemLightlessStalker",
+   "page": "Lightless_Stalker",
+   "lines": {
+    "foul eye duration is # seconds": {
+     "zh_hans": "邪眼持续时间为 # 秒"
+    },
+    "limit # foul eyes": {
+     "zh_hans": "上限 # 只邪眼"
+    }
+   },
+   "quality": {
+    "limit # foul eyes": {
+     "zh_hans": "上限 # 只邪眼"
+    }
+   }
+  },
+  "LightlessStalkerPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemLightlessStalker",
+   "page": "Lightless_Stalker",
+   "lines": {
+    "#% chance to trigger foul eye when you or your minions hit a rare or unique enemy under the watcher's gaze": {
+     "zh_hans": "你或你的召唤生物击中处于守望者凝视下的稀有或传奇敌人时，有 #% 的几率触发一只邪眼"
+    },
+    "lightless stalker's hits put targets under the watcher's gaze for # seconds #% surpassing chance per enemy power to trigger foul eye minion when you or your minions kill an enemy under the watcher's gaze": {
+     "zh_hans": "暗光潜行者的击中使目标承受守望者凝视 # 秒\n你或你的召唤生物击杀处于守望者凝视下的敌人时，每个敌人的威能有 #% 的溢出几率触发一只邪眼召唤生物"
+    }
+   },
+   "quality": {},
+   "description": {
+    "en": "Summons a temporary Foul Eye Minion. The minion casts a spell that deals Physical damage.",
+    "zh_hans": "召唤一个临时的邪眼召唤生物。该召唤生物会施放造成物理伤害的法术。"
+   }
+  },
   "LightningArrowPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemLightningArrow",
    "page": "Lightning_Arrow",
@@ -8047,7 +8432,11 @@
      "zh_hans": "向目标周围的额外 # 个敌人发射光束"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% more chance to shock": {
+     "zh_hans": "使敌人感电的几率总增 #%"
+    }
+   },
    "description": {
     "en": "Fire a charged arrow at the target. On hitting an enemy or wall, the arrow will fire Chaining Lightning beams at nearby enemies.",
     "zh_hans": "向目标射出一支箭矢。击中一个敌人或墙壁时，箭矢将对周围的敌人发射连锁闪电光束。"
@@ -8167,7 +8556,11 @@
      "zh_hans": "消耗一个狂怒球时分裂并射向 # 个目标"
     }
    },
-   "quality": {},
+   "quality": {
+    "fires # bolts": {
+     "zh_hans": "发射 +# 道闪电"
+    }
+   },
    "description": {
     "en": "Throw a single copy of your spear. When it hits an enemy it bursts, firing secondary lightning bolt Projectiles at multiple other enemies within a large area around it. Consumes a Frenzy Charge if possible to cause the main spear to split into multiple copies on impact, each of which then bursts.",
     "zh_hans": "复制你的战矛并将其掷出，击中一名敌人后爆发，向其周围大片区域内的其他多个敌人发射次级闪电箭投射物。尽量消耗一个狂怒球，使主战矛在击中时分裂成多个复制体，每一个复制体都会产生爆发。"
@@ -8409,7 +8802,11 @@
      "zh_hans": "冲击范围为 # 米"
     }
    },
-   "quality": {},
+   "quality": {
+    "fires up to # missiles": {
+     "zh_hans": "发射最多 +# 个飞弹"
+    }
+   },
    "description": {
     "en": "Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.",
     "zh_hans": "瞄准天空，发射能量飞弹，落向其他闪电攻击在你前方残留的弩箭或箭矢。飞弹落在残留的弩箭或箭矢附近时会产生爆炸，在较大范围内造成更高的伤害，但也会摧毁残留的弩箭和箭矢。"
@@ -8463,6 +8860,9 @@
     },
     "hits up to # targets per attack time removes impales from corpses instead if no target was hit": {
      "zh_hans": "每次攻击时最多击中 # 个目标\n若未击中目标，则改为从灵柩上移除穿刺"
+    },
+    "modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "修正攻击速度的词缀同样影响该技能的消耗"
     },
     "spectral blades gain #% of damage as chaos damage": {
      "zh_hans": "灵体剑刃获得等同于 #% 伤害的额外混沌伤害"
@@ -9468,7 +9868,11 @@
      "zh_hans": "双持时发射的投射物数量翻倍，由两把武器分摊，且攻击速度总降 #%"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% chance to inflict exposure on hit": {
+     "zh_hans": "击中时有 #% 的几率施加曝露"
+    }
+   },
    "description": {
     "en": "Gouge molten rock from the ground and fling it at the target. The Projectile explodes on collision, damaging enemies and scattering shrapnel in a cone behind it.",
     "zh_hans": "从地面挖出熔岩并将其抛向目标。投射物在碰撞时爆炸，对敌人造成伤害，并敌人身后的锥形区域散布弹片。"
@@ -9498,6 +9902,9 @@
     },
     "limit # fissures": {
      "zh_hans": "裂缝上限 # 个"
+    },
+    "up to # seconds to attack time based on distance travelled": {
+     "zh_hans": "根据移动距离，攻击时间最多 +# 秒"
     }
    },
    "quality": {},
@@ -9644,8 +10051,8 @@
    },
    "quality": {},
    "description": {
-    "en": "Build Glory by Attacking enemies. When you have maximum Glory, you may Channel to ride into battle on the Liberator's Chariot, causing significant Stun buildup, pushing through enemies and exploding when crashing into obstacles that cannot be pushed. Provides a Banner Aura while Channelling which is placed when the charge ends. The speed of this Skill is affected by movement speed insteaf of Attack speed.",
-    "zh_hans": "通过攻击敌人积累荣耀。荣耀达到上限时，可持续吟唱，驾着解放者战车冲入战场，造成大量晕眩积蓄并推开沿途的敌人。撞上无法推动的障碍时，战车会爆炸。持续吟唱期间提供旗帜光环，冲锋结束时放置该旗帜。此技能的速度受移动速度影响，而非攻击速度。"
+    "en": "Build Glory by Attacking enemies. When you have maximum Glory, you may Channel to ride into battle on the Liberator's Chariot, causing significant Stun buildup and exploding when crashing into obstacles. Provides a Banner Aura while Channelling which is placed when the charge ends. The speed of this Skill is affected by movement speed instead of Attack speed.",
+    "zh_hans": "通过攻击敌人积累荣耀。荣耀达到上限时，可持续吟唱，驾着解放者战车冲入战场，造成大量晕眩积蓄，并在撞上障碍物时爆炸。持续吟唱期间提供旗帜光环，冲锋结束时放置该旗帜。此技能的速度受移动速度影响，而非攻击速度。"
    }
   },
   "MutewindTempestPlayer": {
@@ -9668,7 +10075,11 @@
      "zh_hans": "风暴持续时间为 # 秒"
     }
    },
-   "quality": {},
+   "quality": {
+    "copied projectiles gain added cold damage equal to #% of thrown weapon's damage": {
+     "zh_hans": "被复制的投射物获得等同于投掷武器伤害 #% 的附加冰霜伤害"
+    }
+   },
    "description": {
     "en": "The Durability of your Tempest.",
     "zh_hans": "你的风暴当前的耐久度。"
@@ -9686,6 +10097,9 @@
     },
     "explosion radius is # metre": {
      "zh_hans": "爆炸范围为 # 米"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
    "quality": {}
@@ -9769,10 +10183,10 @@
    "page": "Nightmare",
    "lines": {
     "demon shade duration is # seconds": {
-     "zh_hans": "恶魔[shade|幽影]持续时间为 # 秒"
+     "zh_hans": "恶魔幽影持续时间为 # 秒"
     },
     "generate # glory for each shade you create": {
-     "zh_hans": "你每创造一个[shade|幽影]，产生 # 点荣耀"
+     "zh_hans": "你每创造一个幽影，产生 # 点荣耀"
     },
     "requires # glory to use": {
      "zh_hans": "需要 # 点荣耀才能使用"
@@ -9787,7 +10201,11 @@
   "NightmareStrikePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemNightmare",
    "page": "Nightmare",
-   "lines": {},
+   "lines": {
+    "#% more attack speed while dual wielding": {
+     "zh_hans": "双持时攻击速度总增 #%"
+    }
+   },
    "quality": {}
   },
   "NullTrapPlayer": {
@@ -9866,6 +10284,9 @@
     "impact radius is # metres": {
      "zh_hans": "冲击范围为 # 米"
     },
+    "modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "修正攻击速度的词缀同样影响该技能的消耗"
+    },
     "oil applies exposure, lowering total elemental resistances by #%": {
      "zh_hans": "黏油造成曝露，使全部\n元素抗性总降 #%"
     },
@@ -9891,7 +10312,11 @@
      "zh_hans": "使用该技能时你无法获得暴击球"
     }
    },
-   "quality": {},
+   "quality": {
+    "exposure lowers total elemental resistances by an additional #%": {
+     "zh_hans": "曝露使全部\n元素抗性额外总降 #%"
+    }
+   },
    "description": {
     "en": "Shapeshift into a Wyvern and spit Oil at enemies, creating Oil Ground where the Projectiles land. Consumes Power Charges if possible to instead Channel a sustained barrage of electrified Oil that does not create Oil Ground. Projectiles are fired in sequence, allowing multiple Projectiles to Hit the same target.",
     "zh_hans": "变形为双足飞龙，向敌人喷吐黏油，在投射物的落点生成黏油地面。若可能则消耗一个暴击球，转为持续吟唱喷吐带电的黏油炮弹，此模式下不会产生黏油地面。投射物将依次发射，允许多枚投射物击中同一目标。"
@@ -10043,7 +10468,7 @@
      "zh_hans": "可以格挡来自 # 米内敌人的伤害"
     },
     "can block projectile damage from enemies within # metres": {
-     "zh_hans": "可以格挡来自 # 米内敌人的投射物击中"
+     "zh_hans": "可以格挡来自 # 米内敌人的投射物伤害"
     },
     "can't be evaded": {
      "zh_hans": "无法被闪避"
@@ -10077,7 +10502,7 @@
      "zh_hans": "可以格挡来自 # 米内敌人的伤害"
     },
     "can block projectile damage from enemies within # metres": {
-     "zh_hans": "可以格挡来自 # 米内敌人的投射物击中"
+     "zh_hans": "可以格挡来自 # 米内敌人的投射物伤害"
     },
     "can't be evaded": {
      "zh_hans": "无法被闪避"
@@ -10103,7 +10528,7 @@
      "zh_hans": "可以格挡来自 # 米内敌人的伤害"
     },
     "can block projectile damage from enemies within # metres": {
-     "zh_hans": "可以格挡来自 # 米内敌人的投射物击中"
+     "zh_hans": "可以格挡来自 # 米内敌人的投射物伤害"
     },
     "can't be evaded": {
      "zh_hans": "无法被闪避"
@@ -10129,7 +10554,7 @@
      "zh_hans": "可以格挡来自 # 米内敌人的伤害"
     },
     "can block projectile damage from enemies within # metres": {
-     "zh_hans": "可以格挡来自 # 米内敌人的投射物击中"
+     "zh_hans": "可以格挡来自 # 米内敌人的投射物伤害"
     },
     "can't be evaded": {
      "zh_hans": "无法被闪避"
@@ -10142,6 +10567,42 @@
    "description": {
     "en": "Ready your Buckler or Targe to parry the next Hit you would take, Blocking the Hit and retaliating with a quick sweep that leaves enemies off balance, causing them to take massively increased Attack damage for a short duration. Parrying causes you to accumulate Heavy Stun buildup. You cannot Evade a Hit you could parry, but Evasion instead grants an equal chance to avoid this Heavy Stun buildup. Using this Skill in Ready Stance causes you to dash to the target before Parrying them.",
     "zh_hans": "举起轻盾或圆盾招架下一次击中，格挡该次击中，并以迅猛的横扫进行反击，使敌人失去平衡，使其在短时间内受到的攻击伤害大幅提高。招架会使你获得重度晕眩积蓄。你无法闪避可招架的击中，但闪避使你有同等的几率避免产生重度晕眩积蓄。在就绪姿态下使用此技能时，你会在招架目标前，先向目标冲刺。"
+   }
+  },
+  "PerfectDrawPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemPerfectDraw",
+   "page": "Perfect_Draw",
+   "lines": {
+    "# metre to melee strike range": {
+     "zh_hans": "+# 米近战打击范围"
+    },
+    "dash width is # metres": {
+     "zh_hans": "冲刺宽度为 # 米"
+    },
+    "does not break stealth until released": {
+     "zh_hans": "释放前不会打破潜行状态"
+    },
+    "increases to attack speed apply to critical damage bonus": {
+     "zh_hans": "攻击速度的提高同样作用于暴击伤害加成"
+    },
+    "inflicts parried on hit": {
+     "zh_hans": "击中时施加被招架"
+    },
+    "maximum channelling time is # seconds": {
+     "zh_hans": "吟唱时间上限为 # 秒"
+    },
+    "this skill's attack speed cannot be modified": {
+     "zh_hans": "该技能的攻击速度无法受到修改"
+    }
+   },
+   "quality": {
+    "#% increased cooldown recovery rate": {
+     "zh_hans": "冷却回复速度提高 #%"
+    }
+   },
+   "description": {
+    "en": "Channel to sheath your Sword before releasing to dash forward through enemies. Releasing with Perfect Timing causes you to draw and slash at a target enemy at the end of your dash. Hits against you while Channelling are Blocked and inflict enemies with the Parried Debuff. Failing to Perfectly Time this skill causes it to go on cooldown.",
+    "zh_hans": "持续吟唱以将剑收入鞘中，松开时向前冲刺并穿过敌人。若在完美时机松开，则在冲刺结束时拔剑斩击目标敌人。在持续吟唱期间，你受到的击中会被格挡，并使击中你的敌人受到被招架减益。若未在完美时机松开，此技能会进入冷却。"
    }
   },
   "PerfectSquallPlayer": {
@@ -10165,6 +10626,9 @@
     },
     "fires projectiles in a circle": {
      "zh_hans": "环形发射投射物"
+    },
+    "modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "修正攻击速度的词缀同样影响该技能的消耗"
     },
     "number of projectiles cannot be modified": {
      "zh_hans": "投射物数量无法被修改"
@@ -10226,6 +10690,9 @@
     "# metres to melee strike range": {
      "zh_hans": "+# 米近战打击范围"
     },
+    "#% less damage while dual wielding": {
+     "zh_hans": "双持时伤害总降 #%"
+    },
     "#% more area of effect with two-handed weapons": {
      "zh_hans": "使用双手武器时，效果区域总增 #%"
     },
@@ -10261,6 +10728,9 @@
     },
     "wave radius is # metre": {
      "zh_hans": "冲击波范围为 # 米"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
    "quality": {
@@ -10883,8 +11353,8 @@
     }
    },
    "description": {
-    "en": "While active, Fire Spells you use yourself will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly Attack them, ignoring commands. Enemies will not directly engage these Minions, and can pass through them.",
-    "zh_hans": "激活时，火焰法术还会召唤愤怒狂灵，这些只能存在极短时间的愤怒狂灵会无视命令，冲至敌人身边并快速攻击。敌方生物将不会主动攻击这些召唤生物，并可以穿越它们。"
+    "en": "While active, Fire Spells you or your Meta Minions use will also summon Raging Spirits, which are short-lived flaming skulls that rush at nearby enemies and rapidly Attack them, ignoring commands. Enemies will not directly engage these Minions, and can pass through them.",
+    "zh_hans": "激活后，每当你或你的非凡召唤生物使用火焰法术，都会同时召唤愤怒狂灵。愤怒狂灵是短暂存在的燃烧颅骨，无视命令，会冲向附近敌人并快速攻击。敌人不会主动攻击这些召唤生物，且可以穿过它们。"
    }
   },
   "RainOfArrowsPlayer": {
@@ -11204,6 +11674,9 @@
     },
     "eruption radius is # metres": {
      "zh_hans": "刀刃喷涌范围为 # 米"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
    "quality": {}
@@ -11220,6 +11693,9 @@
     },
     "flare length is # metres": {
      "zh_hans": "闪焰长度为 # 米"
+    },
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
     }
    },
    "quality": {}
@@ -11293,6 +11769,16 @@
     "zh_hans": "举起你的节杖，准备招架下一次即将受到的击中。格挡该次击中后迅速横扫还击，使敌人致盲并失去平衡，短时间内受到的攻击伤害大幅提高。格挡会使你积累重度晕眩。可格挡的击中无法被闪避。你的闪避几率会转而提供等量的几率来避免此次重度晕眩积蓄。"
    }
   },
+  "ReflectionPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemReflection",
+   "page": "Reflection",
+   "lines": {},
+   "quality": {},
+   "description": {
+    "en": "Slice through the fabric of reality itself. The fractured shards of existence reform into an invulnerable Reflection of you from a different reality. The Reflection acts on its own, using your Socketed Sword Skills and paying their costs with your resources.",
+    "zh_hans": "斩开现实本身，存在的碎片重新聚合，化作你在另一重现实中的镜像，且该镜像无法受到伤害。镜像会自主行动，使用你所镶嵌的剑技能，并以你的资源支付其消耗。"
+   }
+  },
   "RefutationPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemRefutation",
    "page": "Refutation",
@@ -11337,6 +11823,9 @@
    "gem": "Metadata/Items/Gems/SkillGemAscendancyReleaseDarts",
    "page": "Dart_Traps",
    "lines": {
+    "fires # projectiles in a circle": {
+     "zh_hans": "环形发射 # 个投射物"
+    },
     "hits inflict poison": {
      "zh_hans": "击中造成中毒"
     },
@@ -11441,6 +11930,9 @@
     },
     "hits break # armour": {
      "zh_hans": "击中粉碎 # 护甲"
+    },
+    "modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "修正攻击速度的词缀同样影响该技能的消耗"
     },
     "shockwave radius is # metres": {
      "zh_hans": "震波范围为 # 米"
@@ -11835,7 +12327,7 @@
    "lines": {},
    "quality": {
     "shades have #% increased maximum life": {
-     "zh_hans": "[shade|幽影]生命上限提高 #%"
+     "zh_hans": "幽影生命上限提高 #%"
     }
    },
    "description": {
@@ -12027,12 +12519,12 @@
    "page": "Shadow_Assault",
    "lines": {
     "shades have # maximum life": {
-     "zh_hans": "[shade|幽影]生命上限为 #"
+     "zh_hans": "幽影生命上限为 #"
     }
    },
    "quality": {
     "#% increased shade duration": {
-     "zh_hans": "[shade|幽影]持续时间提高 #%"
+     "zh_hans": "幽影持续时间提高 #%"
     }
    },
    "description": {
@@ -12053,7 +12545,11 @@
   "ShadowExtractionBackstabPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemShadowExtraction",
    "page": "Shadow_Extraction",
-   "lines": {},
+   "lines": {
+    "while dual wielding, both weapons hit separately with #% less damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总降 #%"
+    }
+   },
    "quality": {}
   },
   "ShadowExtractionPlayer": {
@@ -12064,7 +12560,7 @@
      "zh_hans": "双持时主手额外击中一次"
     },
     "shades have # maximum life": {
-     "zh_hans": "[shade|幽影]生命上限为 #"
+     "zh_hans": "幽影生命上限为 #"
     }
    },
    "quality": {
@@ -12092,7 +12588,7 @@
    "page": "Shadow_Illusion",
    "lines": {
     "shade duration is # seconds": {
-     "zh_hans": "[shade|幽影]持续时间为 # 秒"
+     "zh_hans": "幽影持续时间为 # 秒"
     }
    },
    "quality": {}
@@ -12364,6 +12860,9 @@
     },
     "knocks back enemies": {
      "zh_hans": "击退敌人"
+    },
+    "modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "修正攻击速度的词缀同样影响该技能的消耗"
     },
     "run speed is affected by movement speed modifiers instead of attack speed modifiers": {
      "zh_hans": "奔跑速度受到移动速度词缀影响而非攻击速度词缀"
@@ -12702,12 +13201,12 @@
      "zh_hans": "若该技能没有可用次数且\n你未处于潜行状态，击败敌人会重置其冷却时间"
     },
     "shades have # maximum life": {
-     "zh_hans": "[shade|幽影]生命上限为 #"
+     "zh_hans": "幽影生命上限为 #"
     }
    },
    "quality": {
     "shades have #% increased maximum life": {
-     "zh_hans": "[shade|幽影]生命上限提高 #%"
+     "zh_hans": "幽影生命上限提高 #%"
     }
    },
    "description": {
@@ -12937,6 +13436,9 @@
     },
     "inflicts a weakness equal to #% of the target's maximum life, or #% if they are heavy stunned": {
      "zh_hans": "施加一个等同于目标生命上限 #% 的弱点，若目标被重度晕眩则为 #%"
+    },
+    "while dual wielding, both weapons hit separately with #% more damage": {
+     "zh_hans": "双持时分别使用两把武器击中，\n伤害总增 #%"
     }
    },
    "quality": {},
@@ -12966,6 +13468,9 @@
     },
     "requires # glory to use": {
      "zh_hans": "需要 # 点荣耀才能使用"
+    },
+    "this skill generates #% of runic ward you spend as glory": {
+     "zh_hans": "该技能产生等同于你所消耗符文结界 #% 的荣耀"
     }
    },
    "quality": {
@@ -13077,6 +13582,9 @@
     },
     "explosion radius is # metres": {
      "zh_hans": "爆炸范围为 # 米"
+    },
+    "modifiers to attack speed also affect this skill's cost": {
+     "zh_hans": "修正攻击速度的词缀同样影响该技能的消耗"
     }
    },
    "quality": {
@@ -13190,6 +13698,9 @@
     "deals # chaos damage per second": {
      "zh_hans": "每秒造成 # 混沌伤害"
     },
+    "deals # chaos damage per second if target has decay": {
+     "zh_hans": "若目标身上有腐蚀，每秒造成 +# 混沌伤害"
+    },
     "modifiers to spell damage apply to debuff's damage over time": {
      "zh_hans": "[Spell|法术伤害词缀会作用于减益的持续伤害"
     },
@@ -13234,6 +13745,9 @@
    "lines": {
     "deals # chaos damage per second": {
      "zh_hans": "每秒造成 # 混沌伤害"
+    },
+    "deals # chaos damage per second if target has decay": {
+     "zh_hans": "若目标身上有腐蚀，每秒造成 +# 混沌伤害"
     },
     "deals # to # chaos damage": {
      "zh_hans": "造成 # - # 混沌伤害"
@@ -13487,8 +14001,8 @@
    },
    "quality": {},
    "description": {
-    "en": "While active, Fire Spells you use yourself will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell.",
-    "zh_hans": "激活时，你亲自使用的火焰法术还会显化出一个索瑞之灵，持续一小段时间。这些无法受到伤害的灵体会寻找敌人，并施放你的灵焰法术。"
+    "en": "While active, Fire Spells you or your Meta Minions use will also manifest a Spirit of Solerai for a short time. These invulnerable Spirits seek out enemies and cast your Spiritfire Spell.",
+    "zh_hans": "激活后，每当你或你的非凡召唤生物使用火焰法术，都会短暂显化出一个索瑞之灵。这些无敌的灵体会寻找敌人，并施放你的灵焰法术。"
    }
   },
   "SpiritsOfSoleraiSpell": {
@@ -13901,6 +14415,23 @@
    },
    "quality": {}
   },
+  "SummonFireDjinnPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemAscendancySummonFireDjinn",
+   "page": "Ruzhan,_the_Blazing_Sword",
+   "lines": {
+    "attacks with ruzhan's zealotry when you use a damaging skill with a # second cooldown, inflicting enemies struck with exposure": {
+     "zh_hans": "当你使用冷却时间为 # 秒的\n伤害技能时，鲁赞的奋锐光环会攻击敌人，并对被击打的\n敌人造成曝露。"
+    },
+    "ruzhan deals #% more damage for each damaging skill you've used recently": {
+     "zh_hans": "你近期使用的每个伤害技能使鲁赞造成的额外伤害总增 #%"
+    }
+   },
+   "quality": {},
+   "description": {
+    "en": "Summon Ruzhan, an invulnerable Flame Djinn Minion, to do your bidding. Ruzhan emerges to Strike enemies with his greatsword whenever you use a damaging Skill, and casts devastating Fire Spells when Commanded to do so.",
+    "zh_hans": "召唤无敌的火焰巨灵召唤生物鲁詹为你效命。每当你使用伤害技能时，鲁詹便会现身用巨剑打击敌人；当你对其下达命令时，他还会施放毁灭性的火焰法术。"
+   }
+  },
   "SummonInfernalHoundPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemAscendancySummonInfernalHound",
    "page": "Summon_Infernal_Hound",
@@ -13974,6 +14505,23 @@
    "description": {
     "en": "Summons a mysterious undamageable Mist Raven that can be Commanded to dive at target location, crashing through an otherworldly mirror and damaging enemies in an area. The raven grants you a Frenzy Charge for each enemy it Culls.",
     "zh_hans": "召唤一只神秘的、无法被伤害的雾鸦。可命令它向目标位置俯冲，撞破异界之镜，对一片区域内的敌人造成伤害。雾鸦每终结一名敌人，便会赋予你一个狂怒球。"
+   }
+  },
+  "SummonSandDjinnPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemAscendancySummonSandDjinn",
+   "page": "Kelari,_the_Tainted_Sands",
+   "lines": {
+    "#% increased critical damage bonus": {
+     "zh_hans": "暴击伤害加成提高 #%"
+    },
+    "inflicts critical weakness on hit": {
+     "zh_hans": "击中时施加暴击弱点"
+    }
+   },
+   "quality": {},
+   "description": {
+    "en": "Summon Kelari, an invulnerable Sand Djinn Minion, to do your bidding. Kelari will only act when you Command him to do so. Kelari delivers swift Hits with massive Critical Hit potential.",
+    "zh_hans": "召唤无敌的沙之巨灵召唤生物凯拉里为你效命。凯拉里仅在你下达命令时行动，能以迅猛的击中造成巨大的暴击威胁。"
    }
   },
   "SummonSkeletalArsonistsPlayer": {
@@ -14130,6 +14678,20 @@
    "description": {
     "en": "Deals fire damage and Covering targets in Ash in a cone-shaped area. You cannot cast this Spell yourself.",
     "zh_hans": "在锥形区域内造成火焰伤害，并对目标施加灰烬缠身。你无法自行施放此法术。"
+   }
+  },
+  "SummonWaterDjinnPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemAscendancySummonWaterDjinn",
+   "page": "Navira,_the_Last_Mirage",
+   "lines": {
+    "triggers navira's calming when commanded to use a skill, granting nearby allies #% increased mana regeneration for # seconds": {
+     "zh_hans": "使用命令技能时触发\n娜薇拉的平息，使附近友军的\n魔力再生提高 #%，持续 # 秒"
+    }
+   },
+   "quality": {},
+   "description": {
+    "en": "Summon Navira, an invulnerable Water Djinn Minion to do your bidding. Navira will only act when you Command her to do so, bestowing restorative blessings upon you and your Allies with her Spells.",
+    "zh_hans": "召唤无敌的流水巨灵召唤生物纳薇拉为你效命。纳薇拉仅在你下达命令时行动，通过其法术为你和你的友军施加恢复性祝福。"
    }
   },
   "SunderPlayer": {
@@ -14711,7 +15273,11 @@
   "SupportArakaalisLustPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemArakaalisLustSupport",
    "page": "Arakaalis_Lust",
-   "lines": {},
+   "lines": {
+    "supported skills deal #% more damage with hits for each poison on the enemy, up to #%": {
+     "zh_hans": "被辅助技能击中中毒目标时，每层中毒使伤害总增 #%，最多 #%"
+    }
+   },
    "quality": {},
    "description": {
     "en": "Supports any Skill that Hits, causing it to deal more damage the more Poisons are on the target.",
@@ -15047,7 +15613,7 @@
    "page": "Beguiling_Shades",
    "lines": {
     "sacrificing a shade avoids detection for # second": {
-     "zh_hans": "献祭一个[shade|幽影]可使你在 # 秒内避免被发现"
+     "zh_hans": "献祭一个幽影可使你在 # 秒内避免被发现"
     }
    },
    "quality": {},
@@ -15893,16 +16459,6 @@
     "zh_hans": "当被辅助技能受到元素地面增强时触发，造成攻击伤害；该伤害不基于你武器对应元素的伤害。"
    }
   },
-  "SupportCatharsisPlayer": {
-   "gem": "Metadata/Items/Gems/SkillGemCatharsisSupport",
-   "page": "Catharsis",
-   "lines": {},
-   "quality": {},
-   "description": {
-    "en": "Disabled, does nothing.",
-    "zh_hans": "已禁用，无效。"
-   }
-  },
   "SupportCathasBrilliance": {
    "gem": "Metadata/Items/Gems/SkillGemCathasBrillianceSupport",
    "page": "Cathas_Brilliance",
@@ -16147,14 +16703,8 @@
    "gem": "Metadata/Items/Gems/SkillGemCirelsCultivationSupport",
    "page": "Cirels_Cultivation",
    "lines": {
-    "counts allied totems in radius of # metres": {
-     "zh_hans": "计入 # 米范围内的友方图腾"
-    },
     "supported skills can only have one active totem": {
      "zh_hans": "被辅助技能只能激活一个图腾"
-    },
-    "supported totems can gain benefits for having up to # totems in effect radius": {
-     "zh_hans": "被辅助图腾可因效果范围内\n最多 # 个友方图腾而获得增益"
     },
     "totems created by supported skills deal #% more damage per allied totem in effect radius": {
      "zh_hans": "效果范围内每存在一个友方图腾，被辅助技能生成的图腾造成的伤害总增 #%"
@@ -17449,11 +17999,7 @@
   "SupportDoubleBarrelPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemDoubleBarrelSupport",
    "page": "Double_Barrel_I",
-   "lines": {
-    "supported skills have #% less reload speed": {
-     "zh_hans": "辅助技能的装填速度总降 #%"
-    }
-   },
+   "lines": {},
    "quality": {},
    "description": {
     "en": "Supports Crossbow Ammunition Skills, causing them to load an extra bolt at the cost of Reload speed.",
@@ -17473,11 +18019,7 @@
   "SupportDoubleBarrelPlayerTwo": {
    "gem": "Metadata/Items/Gems/SkillGemDoubleBarrelSupportTwo",
    "page": "Double_Barrel_II",
-   "lines": {
-    "supported skills have #% less reload speed": {
-     "zh_hans": "辅助技能的装填速度总降 #%"
-    }
-   },
+   "lines": {},
    "quality": {},
    "description": {
     "en": "Supports Crossbow Ammunition Skills, causing them to load an extra bolt at the cost of Reload speed.",
@@ -17706,8 +18248,8 @@
    },
    "quality": {},
    "description": {
-    "en": "Supports any Skill that Hits, causing it to deal more [Elementaldamage|Elemental damage] but be unable to inflict Elemental Ailments.",
-    "zh_hans": "辅助任意能击中的技能，造成更高的[Elementaldamage|元素伤害]，但无法施加元素异常状态。"
+    "en": "Supports any Skill that Hits, causing it to deal more Elemental damage but be unable to inflict Elemental Ailments.",
+    "zh_hans": "辅助任意能击中的技能，使其造成的元素伤害总增，但无法施加元素异常状态。"
    }
   },
   "SupportElementalInvocationPlayer": {
@@ -17771,7 +18313,7 @@
    "page": "Charged_Sparks",
    "lines": {
     "generate a power charge with supported skills provides a buff that causes your next # spell casts to trigger spark": {
-     "zh_hans": "获得一个增益，当你用被辅助技能产生暴击球时，接下来的 # 次法术施放会触发充能电球"
+     "zh_hans": "使用被辅助技能生成暴击球时，获得一个增益，使你接下来的 # 次法术施放触发电球。"
     }
    },
    "quality": {},
@@ -17785,7 +18327,7 @@
    "page": "Polar_Sparks",
    "lines": {
     "generate a power charge with supported skills provides a buff that causes your next # spell casts to trigger spark": {
-     "zh_hans": "获得一个增益，当你用被辅助技能产生暴击球时，接下来的 # 次法术施放会触发充能电球"
+     "zh_hans": "使用被辅助技能生成暴击球时，获得一个增益，使你接下来的 # 次法术施放触发电球。"
     }
    },
    "quality": {},
@@ -17896,7 +18438,7 @@
    "page": "Eonyrs_Thunder",
    "lines": {
     "enemies electrocuted by supported skills trigger voltaic fulmination on death": {
-     "zh_hans": "被辅助技能在击杀被电殛的敌人时触发轰鸣烈焰"
+     "zh_hans": "因被辅助技能触电的敌人在死亡时触发电流爆发"
     },
     "lightning damage from supported skills contributes to electrocution buildup": {
      "zh_hans": "被辅助技能的闪电伤害作用于触电积蓄"
@@ -19313,6 +19855,9 @@
     "#% more ice bite duration when freezing a unique target": {
      "zh_hans": "冻结传奇目标时，霜咬持续时间总增 #%"
     },
+    "ice bite duration is # seconds": {
+     "zh_hans": "霜咬持续时间为 # 秒"
+    },
     "supported skills grant ice bite buff when freezing a target ice bite grants #% of damage gained as extra cold damage": {
      "zh_hans": "被辅助技能冻结目标时提供霜咬增益\n霜咬使你获得等同于伤害 #% 的额外冰霜伤害"
     }
@@ -19329,6 +19874,9 @@
    "lines": {
     "#% more ice bite duration when freezing a unique target": {
      "zh_hans": "冻结传奇目标时，霜咬持续时间总增 #%"
+    },
+    "ice bite duration is # seconds": {
+     "zh_hans": "霜咬持续时间为 # 秒"
     },
     "supported skills grant ice bite buff when freezing a target ice bite grants #% of damage gained as extra cold damage": {
      "zh_hans": "被辅助技能冻结目标时提供霜咬增益\n霜咬使你获得等同于伤害 #% 的额外冰霜伤害"
@@ -19790,7 +20338,11 @@
   "SupportJaggedGroundPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemJaggedGroundSupport",
    "page": "Jagged_Ground",
-   "lines": {},
+   "lines": {
+    "supported skills create jagged ground lasting # seconds when consuming an endurance charge": {
+     "zh_hans": "被辅助技能消耗耐力球时生成崎岖之地，持续 # 秒"
+    }
+   },
    "quality": {},
    "description": {
     "en": "Supports Slam Skills, causing them to consume Endurance Charges on use to create Jagged Ground. Cannot Support Skills which already consume Endurance Charges.",
@@ -21077,8 +21629,8 @@
    },
    "quality": {},
    "description": {
-    "en": "Supports any Skill that Hits, causing it to Leech Mana based on [Elementaldamage|Elemental] damage instead of Physical damage.",
-    "zh_hans": "辅助任意能击中的技能，使其魔力偷取效果改为基于[Elementaldamage|元素]伤害而非物理伤害。"
+    "en": "Supports any Skill that Hits, causing it to Leech Mana based on Elemental damage instead of Physical damage.",
+    "zh_hans": "辅助任意能击中的技能，使其魔力偷取改为根据元素伤害计算，而非物理伤害。"
    }
   },
   "SupportOlrothsConvictionPlayer": {
@@ -21409,6 +21961,9 @@
    "lines": {
     "projectiles from supported skills deal #% less damage if they've pierced an enemy": {
      "zh_hans": "若被辅助技能的投射物穿透过敌人，造成的伤害总降 #%"
+    },
+    "projectiles from supported skills have #% surpassing chance to pierce a target": {
+     "zh_hans": "被辅助技能的投射物有 +#% 的溢出几率穿透一个目标"
     }
    },
    "quality": {},
@@ -21437,7 +21992,11 @@
   "SupportPiercePlayerTwo": {
    "gem": "Metadata/Items/Gems/SkillGemPierceSupportTwo",
    "page": "Pierce_II",
-   "lines": {},
+   "lines": {
+    "projectiles from supported skills have #% surpassing chance to pierce a target": {
+     "zh_hans": "被辅助技能的投射物有 +#% 的溢出几率穿透一个目标"
+    }
+   },
    "quality": {},
    "description": {
     "en": "Supports Projectile Skills, making their Projectiles Pierce a target.",
@@ -22304,8 +22863,8 @@
    },
    "quality": {},
    "description": {
-    "en": "Supports Skills which create Totems. Totems created by Supported Skills have additional [Elementaldamage|Elemental] Resistances.",
-    "zh_hans": "辅助产生图腾的技能。被辅助技能产生的图腾具有额外的[Elementaldamage|元素]抗性。"
+    "en": "Supports Skills which create Totems. Totems created by Supported Skills have additional Elemental Resistances.",
+    "zh_hans": "辅助能够制造图腾的技能。被辅助技能制造的图腾获得额外的元素抗性。"
    }
   },
   "SupportReinforcedTotemsPlayerTwo": {
@@ -22368,7 +22927,7 @@
    "page": "Resilient_Shades_I",
    "lines": {
     "shades from supported skills have #% more maximum life": {
-     "zh_hans": "被辅助技能生成的[shade|幽影]生命上限总增 #%"
+     "zh_hans": "被辅助技能生成的幽影生命上限总增 #%"
     }
    },
    "quality": {},
@@ -22382,10 +22941,10 @@
    "page": "Resilient_Shades_II",
    "lines": {
     "shades from supported skills have #% more maximum life": {
-     "zh_hans": "被辅助技能生成的[shade|幽影]生命上限总增 #%"
+     "zh_hans": "被辅助技能生成的幽影生命上限总增 #%"
     },
     "shades from supported skills have #% to all elemental resistances": {
-     "zh_hans": "被辅助技能生成的[shade|幽影]所有元素抗性 +#%"
+     "zh_hans": "被辅助技能生成的幽影所有元素抗性 +#%"
     }
    },
    "quality": {},
@@ -23586,7 +24145,7 @@
    "quality": {},
    "description": {
     "en": "Supports Strikes you use yourself, cvausing enemies Heavily Stunned bythose Strikes to grant Forged in Flame when Struck.",
-    "zh_hans": "辅助你亲自使用的打击。因这些打击陷入重度晕眩的敌人在受到打击时，会为你提供熔炉炽焰。"
+    "zh_hans": "辅助你使用的打击。因受辅助的打击而陷入重度晕眩的敌人受到打击时，你会获得熔炉炽焰。"
    }
   },
   "SupportStyrnsFerocity": {
@@ -23845,6 +24404,9 @@
    "gem": "Metadata/Items/Gems/SkillGemThrillOfTheKillSupport",
    "page": "Thrill_of_the_Kill_I",
    "lines": {
+    "gain thrill of the kill buff for # seconds on culling a shocked or electrocuted target with supported skills": {
+     "zh_hans": "使用被辅助技能终结被感电或触电的目标时，获得杀戮快感增益，持续时间 # 秒"
+    },
     "thrill of the kill buff grants #% of damage gained as extra lightning damage": {
      "zh_hans": "杀戮快感增益使你获得等同于伤害 #% 的额外闪电伤害"
     }
@@ -23859,6 +24421,9 @@
    "gem": "Metadata/Items/Gems/SkillGemThrillOfTheKillSupportTwo",
    "page": "Thrill_of_the_Kill_II",
    "lines": {
+    "gain thrill of the kill buff for # seconds on culling a shocked or electrocuted target with supported skills": {
+     "zh_hans": "使用被辅助技能终结被感电或触电的目标时，获得杀戮快感增益，持续时间 # 秒"
+    },
     "thrill of the kill buff grants #% increased shock chance": {
      "zh_hans": "杀戮快感增益使感电几率提高 #%"
     },
@@ -24284,6 +24849,9 @@
    "lines": {
     "gain # guard when you stun an enemy gain an additional # guard if heavy stunning": {
      "zh_hans": "晕眩敌人时，获得 # 点防卫\n若造成重度晕眩，额外获得 # 点防卫"
+    },
+    "guard duration is # seconds": {
+     "zh_hans": "防卫持续时间为 # 秒"
     }
    },
    "quality": {},
@@ -24298,6 +24866,9 @@
    "lines": {
     "gain # guard when you stun an enemy gain an additional # guard if heavy stunning": {
      "zh_hans": "晕眩敌人时，获得 # 点防卫\n若造成重度晕眩，额外获得 # 点防卫"
+    },
+    "guard duration is # seconds": {
+     "zh_hans": "防卫持续时间为 # 秒"
     }
    },
    "quality": {},
@@ -24891,6 +25462,33 @@
     "zh_hans": "招募炮兵召唤生物在你的身后就位。他们会等待你发出命令，随后向目标位置射出箭雨。"
    }
   },
+  "SuspendInTimePlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemSuspendInTime",
+   "page": "Suspend_in_Time",
+   "lines": {
+    "limit # sand mimics": {
+     "zh_hans": "沙之拟态上限 # 个"
+    },
+    "sand mimic duration is # seconds": {
+     "zh_hans": "沙之拟态的持续时间为 # 秒"
+    },
+    "sand mimic spells deal #% less damage": {
+     "zh_hans": "沙之拟态的法术造成的伤害总降 #%"
+    },
+    "sand mimics are created within # metres": {
+     "zh_hans": "沙之拟态在 # 米内生成"
+    }
+   },
+   "quality": {
+    "sand mimic duration is # seconds": {
+     "zh_hans": "沙之拟态的持续时间为 # 秒"
+    }
+   },
+   "description": {
+    "en": "Creates a Sand Mimic of yourself, suspended in time at the point of casting the Triggering Spell. If you reach the Limit of Sand Mimics, they will all finish casting their Spells and disappear.",
+    "zh_hans": "创造一个自身的沙之拟像，将它的时间定格在施放触发此技能的法术那一刻。沙之拟像达到上限时，所有拟像都会完成各自的法术施放并消失。"
+   }
+  },
   "TameBeastPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemTameBeast",
    "page": "Tame_Beast",
@@ -25296,6 +25894,9 @@
     "deals # to # lightning damage": {
      "zh_hans": "造成 # - # 闪电伤害"
     },
+    "drenched lingers on targets for a # second duration": {
+     "zh_hans": "浸湿状态持续 # 秒"
+    },
     "hits one target every # seconds": {
      "zh_hans": "每 # 秒击中一个目标"
     },
@@ -25452,8 +26053,8 @@
     }
    },
    "description": {
-    "en": "Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles. Copied Projectiles cannot be copied again, even by further Tornados.",
-    "zh_hans": "朝空中射出一支箭矢，在落点扇起一阵龙卷风，持续造成物理伤害，并缓速其中的敌人。射向龙卷风的箭矢、投掷的战矛和战弩的弩箭会被卷入其中，使龙卷风向外射出复制的环形投射物。复制的投射物无法再被复制，也无法被其他龙卷风复制。"
+    "en": "Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles. Copied Projectiles cannot be copied again, even by further Tornados. Returning Projectiles cannot be copied.",
+    "zh_hans": "向空中射出一支箭矢，在落点卷起龙卷风，持续造成物理伤害，并缓速其中的敌人。射向龙卷风的箭矢、投出的战矛和战弩弩箭会被卷入，使龙卷风向四周喷出一圈复制的投射物。复制的投射物无法再次被复制，即使被其他龙卷风卷入也一样。正在返回的投射物无法被复制。"
    }
   },
   "ToxicDomainPlayer": {
@@ -25498,6 +26099,12 @@
     },
     "overgrown pustules gain bonuses as though target is taking # additional poison damage per second": {
      "zh_hans": "蔓生孢芽获得加成时，视为目标每秒额外承受 # 点中毒伤害"
+    },
+    "poison damage taken adds up to # metres to explosion radius": {
+     "zh_hans": "承受的中毒伤害使爆炸范围最多扩大 # 米"
+    },
+    "poison damage taken grants up to #% more damage": {
+     "zh_hans": "承受的中毒伤害使造成的伤害最多总增 #%"
     },
     "pustule detonates after # seconds": {
      "zh_hans": "芽孢在 # 秒后引爆"
@@ -25578,6 +26185,15 @@
     },
     "limit # pustules": {
      "zh_hans": "芽孢上限 # 个"
+    },
+    "overgrown pustules count as taking # additional poison damage per second": {
+     "zh_hans": "蔓生芽孢视为每秒承受等同于 # 点额外中毒伤害"
+    },
+    "poison damage taken adds up to # metres to explosion radius": {
+     "zh_hans": "承受的中毒伤害使爆炸范围最多扩大 # 米"
+    },
+    "poison damage taken grants up to #% more damage": {
+     "zh_hans": "承受的中毒伤害使造成的伤害最多总增 #%"
     },
     "pustules detonate #% faster per # damage taken from poison": {
      "zh_hans": "每承受 # 点中毒伤害，孢芽的引爆速度加快 #%",
@@ -25816,7 +26432,11 @@
      "zh_hans": "在 # 米范围内电击目标"
     }
    },
-   "quality": {}
+   "quality": {
+    "# metres to eruption radius": {
+     "zh_hans": "刀刃喷涌范围为 +# 米"
+    }
+   }
   },
   "TriggeredBladePillarPlayerHighLimit": {
    "gem": "Metadata/Items/Gems/SkillGemRainOfSteel",
@@ -26384,7 +27004,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {
+    "# metres to explosion radius": {
+     "zh_hans": "爆炸范围 +# 米"
+    }
+   }
   },
   "TriggeredFanTheFlamesPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemFanTheFlamesSupport",
@@ -26484,7 +27108,7 @@
      "zh_hans": "无法点燃"
     },
     "flame pillars deal unscalable fire damage equal to #% of the highest expected remaining damage of the consumed ignites": {
-     "zh_hans": "烈焰之柱造成的伤害相当于消耗点燃的最高预期剩余伤害的 #%"
+     "zh_hans": "烈焰之柱造成不可增幅的火焰伤害，等同于已消耗点燃的最高预期剩余伤害的 #%"
     },
     "pillar radius is # metres": {
      "zh_hans": "烈焰之柱范围为 # 米"
@@ -26919,6 +27543,12 @@
     "overgrown pustules gain bonuses as though target is taking # additional poison damage per second": {
      "zh_hans": "蔓生孢芽获得加成时，视为目标每秒额外承受 # 点中毒伤害"
     },
+    "poison damage taken adds up to # metres to explosion radius": {
+     "zh_hans": "承受的中毒伤害使爆炸范围最多扩大 # 米"
+    },
+    "poison damage taken grants up to #% more damage": {
+     "zh_hans": "承受的中毒伤害使造成的伤害最多总增 #%"
+    },
     "pustules detonate #% faster per # damage target has taken from poison": {
      "zh_hans": "目标每承受 # 点中毒伤害，孢芽的引爆速度加快 #%",
      "order": [
@@ -27347,7 +27977,7 @@
      "zh_hans": "爆炸范围为 # 米"
     },
     "modifiers to shade damage apply to explosion damage": {
-     "zh_hans": "修正[shade|幽影]伤害的词缀也作用于爆炸伤害"
+     "zh_hans": "修正幽影伤害的词缀也作用于爆炸伤害"
     }
    },
    "quality": {}
@@ -27438,7 +28068,15 @@
      "zh_hans": "击中并造成元素伤害时，获得 # 点最高元素伤害类型的亲和，并失去 # 点其他类型的亲和"
     }
    },
-   "quality": {},
+   "quality": {
+    "#% increased skill speed while total affinity at least #": {
+     "zh_hans": "共鸣合计超过 # 时，技能速度提高 #%",
+     "order": [
+      1,
+      0
+     ]
+    }
+   },
    "description": {
     "en": "Become attuned to all Elements building up Fire, Cold and Lightning Affinity based off the highest Elemental Damage type dealt by your Hits. Your Elemental Damage is enhanced the more Affinity of any type you have.",
     "zh_hans": "与所有元素协同如一，根据你的击中造成的最高元素伤害类型，积蓄火焰、冰霜和闪电亲和。你拥有任意类型的亲和越多，你的元素伤害越高。"
@@ -27973,7 +28611,7 @@
    "page": "Void_Illusion",
    "lines": {
     "shade duration is # seconds": {
-     "zh_hans": "[shade|幽影]持续时间为 # 秒"
+     "zh_hans": "幽影持续时间为 # 秒"
     }
    },
    "quality": {}
@@ -28029,6 +28667,9 @@
     },
     "limit # fissures": {
      "zh_hans": "裂缝上限 # 个"
+    },
+    "while dual wielding, #% less attack speed and both weapons hit separately": {
+     "zh_hans": "双持时分别使用两把武器击中，\n攻击速度总降 #%"
     }
    },
    "quality": {
@@ -28361,8 +29002,8 @@
     }
    },
    "quality": {
-    "aura grants # life regeneration per second": {
-     "zh_hans": "光环每秒使生命回复 # 点"
+    "aura grants #% increased speed of recoup effects": {
+     "zh_hans": "光环使吸纳效果速度提高 #%"
     }
    },
    "description": {
@@ -28604,8 +29245,8 @@
     }
    },
    "description": {
-    "en": "Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to a portion the Chaos damage dealt. Also Empowers your subsequent Attacks to deal extra Chaos damage. Does not break Stealth.",
-    "zh_hans": "低语一道恶咒，使所有闻听者共赴同一命运。对一名被链接目标造成的混沌伤害，会使其他所有被链接目标遭受生命损失，其数值等同于所造成混沌伤害的一部分。同时强化你后续的攻击以造成额外混沌伤害。不会打破潜行状态。"
+    "en": "Whisper a malediction that condemns all who hear it to a shared fate. Chaos damage dealt to one linked target causes every other linked targets to Lose Life equal to a portion the Chaos damage dealt. Also Empowers subsequent Attacks you use or Trigger to deal extra Chaos damage. Does not break Stealth.",
+    "zh_hans": "低语一道恶咒，使所有听闻者共赴同一命运。任一被链接的目标受到混沌伤害时，其他所有被链接的目标都会承受生命损失，数值等于该次混沌伤害的一部分。此技能还会强化你随后使用或触发的攻击，使其造成额外混沌伤害。此技能不会打破潜行状态。"
    }
   },
   "WildProtectorPlayer": {
@@ -28987,6 +29628,9 @@
       1,
       0
      ]
+    },
+    "up to # seconds to attack time based on distance travelled": {
+     "zh_hans": "根据移动距离，攻击时间最多 +# 秒"
     }
    },
    "quality": {
@@ -29145,6 +29789,7 @@
   "Eternal Screams": "无尽尖啸",
   "Exsanguinate": "赤炼魔光",
   "Feast of Flesh": "血肉盛宴",
+  "Feasting Blade": "噬血之刃",
   "Feral Invocation": "野性召唤",
   "Fire": "火焰",
   "Fire Exposure": "火焰曝露",
@@ -29222,9 +29867,9 @@
   "Projectile": "投射物",
   "Raging Spirits": "愤怒狂灵",
   "Rain of Blades": "刀刃之雨",
-  "Rampage": "横冲直撞",
   "Ravenous Swarm": "饕餮虫群",
   "Reap": "赤炼收割",
+  "Reflection": "反射",
   "Refutation": "反制",
   "Remnants of Kalguur": "卡古兰残片",
   "Repeatable": "可重复",
@@ -29273,6 +29918,7 @@
   "Totem": "图腾",
   "Trail of Caltrops": "铁蒺藜之路",
   "Trap": "陷阱",
+  "Trigger": "触发",
   "Trinity": "三位一体",
   "Verglas": "雨淞",
   "Vine Arrow": "藤缠箭",
@@ -29288,6 +29934,7 @@
   "Wind Dancer": "风舞者"
  },
  "labels": {
+  "Added Attack Time": "附加攻击时间",
   "Additional Reservation": "额外保留",
   "Attack Damage": "攻击伤害",
   "Attack Speed": "攻击速度",
@@ -29509,6 +30156,7 @@
   "Forge Slam": "熔炉猛击",
   "Forge of the Molten One": "熔岩者的锻炉",
   "Fortifying Cry": "坚韧战吼",
+  "Foul Eye": "邪眼",
   "Fourth Strike": "第四次打击",
   "Fragment Self": "破碎拟像",
   "Fragments of the Past": "往昔碎片",
@@ -29554,9 +30202,11 @@
   "Jagged Ground Eruption": "崎岖之地喷发",
   "Keeper of the Flame": "守焰者",
   "Kelari's Malediction": "凯拉里之诅咒",
+  "Kelari, the Tainted Sands": "凯拉里，污秽沙暴",
   "Large Meteor": "大型陨石",
   "Large Squall": "大型风暴",
   "Large Star": "大型星辰",
+  "Lightless Stalker": "暗光潜行者",
   "Lightning": "闪电",
   "Lightning Bolts": "闪电矢",
   "Lightning Burst": "闪电爆发",
@@ -29572,10 +30222,10 @@
   "Lunar Blessing": "月神赐福",
   "Mad Flight": "群鸦掠镜",
   "Magma Spray": "岩浆溅射",
-  "Malignant Growth (<span class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/a59ef807fc314da20b04f94c606de6062c0fc4454a9a190dc72f56cd31debd36\">A</span>)": "恶性生长(<span class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/1ff3c9de2d700896fe40b2703baf1010a7ef8f5566189bae34eb4625404e36f0\">攻击</span>)",
-  "Malignant Growth (<span class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/us/Poe_Data_KeywordPopups_hover/a59ef807fc314da20b04f94c606de6062c0fc4454a9a190dc72f56cd31debd36\">S</span>)": "恶性生长(<span class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/1ff3c9de2d700896fe40b2703baf1010a7ef8f5566189bae34eb4625404e36f0\">法术</span>)",
+  "Malignant Growth (<span class=\"KeywordPopups\" data-hover=\"?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc%2BlHPMQH5YS\">A</span>)": "恶性生长(<span class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/1ff3c9de2d700896fe40b2703baf1010a7ef8f5566189bae34eb4625404e36f0\">攻击</span>)",
+  "Malignant Growth (<span class=\"KeywordPopups\" data-hover=\"?s=LZ4ujEwczH8fIdDA7bvjeiRmjWnyc%2BlHPMQH5YS\">S</span>)": "恶性生长(<span class=\"KeywordPopups\" data-hover=\"https://cdn.poe2db.tw/cache2/cn/Poe_Data_KeywordPopups_hover/1ff3c9de2d700896fe40b2703baf1010a7ef8f5566189bae34eb4625404e36f0\">法术</span>)",
   "Mana Flare (<<support_context_spell>>)": "魔力耀斑 (<<support_context_spell>>)",
-  "Mana Flare(<<support_context_attack>>)": "魔力耀斑(<<support_context_attack>>)",
+  "Mana Flare(<<support_context_attack>>)": "魔力耀斑 (<<support_context_attack>>)",
   "Manifest Rune": "化形符文",
   "Mark": "印记",
   "Melee": "近战",
@@ -29591,6 +30241,7 @@
   "Mortar Cannon": "迫击大炮",
   "Mushroom": "蘑菇",
   "Nature's Exchange": "自然交换",
+  "Navira, the Last Mirage": "纳薇拉，终末幻影",
   "Nightmare": "梦魇",
   "Normal Dash": "普通疾冲",
   "Normal Strikes": "普通打击",
@@ -29633,6 +30284,7 @@
   "Rune": "符文",
   "Runeforged Blades": "符文锻造之刃",
   "Runic Shockwave": "符文震波",
+  "Ruzhan, the Blazing Sword": "鲁詹，炽焰之剑",
   "Sand Dash": "沙之突进",
   "Sand Disk": "沙盘",
   "Sand Disks": "沙盘",

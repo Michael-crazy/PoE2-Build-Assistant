@@ -1,23 +1,12 @@
 {
  "bases": {
-  "ambiguous": 1,
-  "ambiguous_names": {
-   "Runemastered Vampiric Longsword": [
-    {
-     "zh_hans": "符文师匠吸血长剑",
-     "zh_hant": "符鍛吸血長劍"
-    },
-    {
-     "zh_hans": "符文师匠吸血长剑",
-     "zh_hant": "符煉吸血長劍"
-    }
-   ]
-  },
+  "ambiguous": 0,
+  "ambiguous_names": {},
   "fallback": {
    "i18n-zh_TW": 2,
    "poe2db-page": 14
   },
-  "matched": 1825,
+  "matched": 1826,
   "missing": 16,
   "missing_names": [
    "Calm Leg",
@@ -38,7 +27,7 @@
    "Surefooted Leg"
   ],
   "pob_total": 1842,
-  "poe2db_only": 377,
+  "poe2db_only": 380,
   "zh_hans_english_names": [],
   "zh_hans_from_zh_hant": 2
  },
@@ -67,7 +56,7 @@
    "Metadata/Items/Gems/SkillGemAscendancyCovenantOfGhorr",
    "Metadata/Items/Gems/SkillGemAscendancyCovenantOfKtash",
    "Metadata/Items/Gems/SkillGemBlueflameBracersChargedflame",
-   "Metadata/Items/Gems/SkillGemByrnabasTornadoCold",
+   "Metadata/Items/Gems/SkillGemByrnabasTornadoLightning",
    "Metadata/Items/Gems/SkillGemCadigansMasterwork",
    "Metadata/Items/Gems/SkillGemCastCurseOnBlock",
    "Metadata/Items/Gems/SkillGemCastOnMeleeKill",
@@ -307,46 +296,14 @@
   "zh_hant"
  ],
  "mods": {
-  "ambiguous": 75,
+  "ambiguous": 192,
   "ambiguous_ids": {
-   "AbyssMod1HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks": {
-    "pob": [
-     "(14-20)% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock"
-    ],
-    "poe2db": [
-     "#% chance for Mace Slam Skills you use yourself to cause an additional Aftershock"
-    ]
-   },
-   "AbyssMod2HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks": {
-    "pob": [
-     "(20-27)% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock"
-    ],
-    "poe2db": [
-     "#% chance for Mace Slam Skills you use yourself to cause an additional Aftershock"
-    ]
-   },
-   "AbyssModAllMacesUlamanPrefixMaximumMeleeAttackTotems": {
-    "pob": [
-     "+1 to maximum number of Summoned Totems which use Melee Attacks"
-    ],
-    "poe2db": [
-     "Melee Attack Skills have +# to maximum number of Summoned Totems"
-    ]
-   },
    "AbyssModBodyArmourAmanamuSuffixSpiritReservationEfficiency": {
     "pob": [
      "(6-12)% increased Spirit Reservation Efficiency"
     ],
     "poe2db": [
      "#% increased Spirit Reservation Efficiency of Skills"
-    ]
-   },
-   "AbyssModBowSpearAmanamuSuffixChancePierceAdditionalTime": {
-    "pob": [
-     "+(40-60)% Surpassing chance to Pierce a target"
-    ],
-    "poe2db": [
-     "#% chance to Pierce an Enemy"
     ]
    },
    "AbyssModCrossbowAmanamuPrefixGrenadeAdditionalCooldown": {
@@ -357,24 +314,6 @@
      "Grenade Skills have +# Cooldown Uses"
     ]
    },
-   "AbyssModCrossbowAmanamuPrefixGrenadeDamageAndDuration": {
-    "pob": [
-     "(101-121)% increased Grenade Damage",
-     "(20-30)% increased Skill Effect Duration for Grenade Skills"
-    ],
-    "poe2db": [
-     "#% increased Grenade Damage",
-     "#% increased Grenade Duration"
-    ]
-   },
-   "AbyssModCrossbowUlamanPrefixMaximumRangedAttackTotems": {
-    "pob": [
-     "+1 to Ballista Totem Limit"
-    ],
-    "poe2db": [
-     "+# to maximum number of Summoned Ballista Totems"
-    ]
-   },
    "AbyssModCrossbowUlamanSuffixAttacksChainAdditionalTime": {
     "pob": [
      "Attacks Chain an additional time"
@@ -383,44 +322,12 @@
      "Attacks Chain # additional times"
     ]
    },
-   "AbyssModFocusUlamanPrefixMaximumSpellTotems": {
-    "pob": [
-     "+1 to maximum number of Summoned Totems which cast Spells"
-    ],
-    "poe2db": [
-     "Spell Skills have +# to maximum number of Summoned Totems"
-    ]
-   },
-   "AbyssModGenWeaponAmanamuPrefixFirePenetration": {
-    "pob": [
-     "Hits with this Weapon Penetrate (15-25)% Fire Resistance"
-    ],
-    "poe2db": [
-     "Attacks with this Weapon Penetrate #% Fire Resistance"
-    ]
-   },
    "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
     "pob": [
      "(5-10)% increased Spirit Reservation Efficiency"
     ],
     "poe2db": [
      "#% increased Spirit Reservation Efficiency of Skills"
-    ]
-   },
-   "AbyssModGenWeaponKurgalPrefixColdPenetration": {
-    "pob": [
-     "Hits with this Weapon Penetrate (15-25)% Cold Resistance"
-    ],
-    "poe2db": [
-     "Attacks with this Weapon Penetrate #% Cold Resistance"
-    ]
-   },
-   "AbyssModGenWeaponUlamanPrefixLightningPenetration": {
-    "pob": [
-     "Hits with this Weapon Penetrate (15-25)% Lightning Resistance"
-    ],
-    "poe2db": [
-     "Attacks with this Weapon Penetrate #% Lightning Resistance"
     ]
    },
    "AbyssModGlovesUlamanSuffixBleedChance": {
@@ -449,14 +356,100 @@
      "#% increased chance to inflict Bleeding"
     ]
    },
-   "AbyssModShieldUlamanSuffixLightningTakenAsPhysAndGlancingWhileActiveBlocking": {
+   "AbyssModRadiusJewelPrefixCharmChargesPerSecond": {
     "pob": [
-     "(30-40)% of Physical damage taken as Lightning damage while Blocking",
-     "You take {0:+%}% of damage from Blocked Hits while Blocking"
+     "Charms gain 0.1 charges per Second"
     ],
     "poe2db": [
-     "#% of Physical Damage taken as Lightning while your Shield is raised",
-     "You take #% of damage from Blocked Hits with a raised Shield"
+     "Notable Passive Skills in Radius also grant Charms gain # charges per Second"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixDamageTakenFromManaBeforeLife": {
+    "pob": [
+     "1% of Damage is taken from Mana before Life"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% of Damage is taken from Mana before Life"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixDamageTakenRecoupLife": {
+    "pob": [
+     "1% of Damage taken Recouped as Life"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% of Damage taken Recouped as Life"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixDamageTakenRecoupMana": {
+    "pob": [
+     "1% of Damage taken Recouped as Mana"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% of Damage taken Recouped as Mana"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixGlobalDefences": {
+    "pob": [
+     "(2-3)% increased Global Armour, Evasion and Energy Shield"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Global Armour, Evasion and Energy Shield"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixLifeFlaskChargesPerSecond": {
+    "pob": [
+     "Life Flasks gain 0.1 charges per Second"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Life Flasks gain # charges per Second"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixManaCostEfficiency": {
+    "pob": [
+     "(2-3)% increased Mana Cost Efficiency"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Mana Cost Efficiency"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixManaFlaskChargesPerSecond": {
+    "pob": [
+     "Mana Flasks gain 0.1 charges per Second"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Mana Flasks gain # charges per Second"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixPercentMaximumLife": {
+    "pob": [
+     "1% increased maximum Life"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased maximum Life"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixPercentMaximumMana": {
+    "pob": [
+     "1% increased maximum Mana"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased maximum Mana"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixReducedCriticalHitChanceAgainstYou": {
+    "pob": [
+     "Hits have (3-5)% reduced Critical Hit Chance against you"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Hits have #% reduced Critical Hit Chance against you"
+    ]
+   },
+   "AbyssModRadiusJewelPrefixRegeneratePercentLifePerSecond": {
+    "pob": [
+     "Regenerate (0.1-0.15)% of maximum Life per second"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Regenerate #% of maximum Life per second"
     ]
    },
    "AbyssModTalismanKurgalPrefixWarcriesEmpowerXAdditionalAttacks": {
@@ -475,184 +468,12 @@
      "Skills which Throw Traps have +# Cooldown Uses"
     ]
    },
-   "AbyssModWandUlamanPrefixBleedMagnitude": {
-    "pob": [
-     "(74-89)% increased Damage over Time"
-    ],
-    "poe2db": [
-     "#% increased Magnitude of Bleeding you inflict"
-    ]
-   },
-   "AdditionalArrowChance1": {
-    "pob": [
-     "Bow Attacks have +(25-50)% Surpassing chance to fire an additional Projectile"
-    ],
-    "poe2db": [
-     "+#% Surpassing chance to fire an additional Arrow"
-    ]
-   },
-   "AdditionalArrowChance2": {
-    "pob": [
-     "Bow Attacks have +(75-100)% Surpassing chance to fire an additional Projectile"
-    ],
-    "poe2db": [
-     "+#% Surpassing chance to fire an additional Arrow"
-    ]
-   },
-   "AdditionalArrowChance3": {
-    "pob": [
-     "Bow Attacks have +(125-150)% Surpassing chance to fire an additional Projectile"
-    ],
-    "poe2db": [
-     "+#% Surpassing chance to fire an additional Arrow"
-    ]
-   },
-   "AdditionalArrowChance4": {
-    "pob": [
-     "Bow Attacks have +(175-200)% Surpassing chance to fire an additional Projectile"
-    ],
-    "poe2db": [
-     "+#% Surpassing chance to fire an additional Arrow"
-    ]
-   },
-   "AdditionalArrowChanceQuiver1": {
-    "pob": [
-     "Bow Attacks have +(25-40)% Surpassing chance to fire an additional Projectile"
-    ],
-    "poe2db": [
-     "+#% Surpassing chance to fire an additional Arrow"
-    ]
-   },
-   "AdditionalArrowChanceQuiver2": {
-    "pob": [
-     "Bow Attacks have +(41-60)% Surpassing chance to fire an additional Projectile"
-    ],
-    "poe2db": [
-     "+#% Surpassing chance to fire an additional Arrow"
-    ]
-   },
-   "AlloyBallistaLimit1": {
-    "pob": [
-     "+2 to Ballista Totem Limit"
-    ],
-    "poe2db": [
-     "+# to maximum number of Summoned Ballista Totems"
-    ]
-   },
-   "AlloyCastSpeedDamageAsExtraColdHybrid1": {
-    "pob": [
-     "Gain (11-16)% of Elemental Damage as Extra Cold Damage",
-     "(39-47)% increased Cast Speed"
-    ],
-    "poe2db": [
-     "#% increased Cast Speed",
-     "Gain #% of Elemental Damage as Extra Cold Damage"
-    ]
-   },
-   "AlloyCastSpeedDamageAsExtraColdHybridOneHand1": {
-    "pob": [
-     "Gain (7-11)% of Elemental Damage as Extra Cold Damage",
-     "(26-31)% increased Cast Speed"
-    ],
-    "poe2db": [
-     "#% increased Cast Speed",
-     "Gain #% of Elemental Damage as Extra Cold Damage"
-    ]
-   },
-   "AlloyChanceToChain1": {
-    "pob": [
-     "Projectile Attacks have (25-35)% chance to Chain"
-    ],
-    "poe2db": [
-     "#% chance to Chain an additional time"
-    ]
-   },
-   "ArrowPierceChance1": {
-    "pob": [
-     "+(12-14)% Surpassing chance to Pierce a target"
-    ],
-    "poe2db": [
-     "#% chance to Pierce an Enemy"
-    ]
-   },
-   "ArrowPierceChance2": {
-    "pob": [
-     "+(15-17)% Surpassing chance to Pierce a target"
-    ],
-    "poe2db": [
-     "#% chance to Pierce an Enemy"
-    ]
-   },
-   "ArrowPierceChance3": {
-    "pob": [
-     "+(18-20)% Surpassing chance to Pierce a target"
-    ],
-    "poe2db": [
-     "#% chance to Pierce an Enemy"
-    ]
-   },
-   "ArrowPierceChance4": {
-    "pob": [
-     "+(21-23)% Surpassing chance to Pierce a target"
-    ],
-    "poe2db": [
-     "#% chance to Pierce an Enemy"
-    ]
-   },
-   "ArrowPierceChance5": {
-    "pob": [
-     "+(24-26)% Surpassing chance to Pierce a target"
-    ],
-    "poe2db": [
-     "#% chance to Pierce an Enemy"
-    ]
-   },
-   "CastSpeedDuringManaFlaskEffect1": {
-    "pob": [
-     "(8-10)% increased Cast Speed during any Mana Flask Effect"
-    ],
-    "poe2db": [
-     "#% increased Cast Speed during any Flask Effect"
-    ]
-   },
-   "CastSpeedDuringManaFlaskEffect2": {
-    "pob": [
-     "(11-13)% increased Cast Speed during any Mana Flask Effect"
-    ],
-    "poe2db": [
-     "#% increased Cast Speed during any Flask Effect"
-    ]
-   },
-   "CastSpeedDuringManaFlaskEffect3": {
-    "pob": [
-     "(14-16)% increased Cast Speed during any Mana Flask Effect"
-    ],
-    "poe2db": [
-     "#% increased Cast Speed during any Flask Effect"
-    ]
-   },
-   "CastSpeedDuringManaFlaskEffect4": {
-    "pob": [
-     "(17-19)% increased Cast Speed during any Mana Flask Effect"
-    ],
-    "poe2db": [
-     "#% increased Cast Speed during any Flask Effect"
-    ]
-   },
    "CorruptionAdditionalArrows1": {
     "pob": [
      "Bow Attacks fire an additional Arrow"
     ],
     "poe2db": [
      "Bow Attacks fire # additional Arrows"
-    ]
-   },
-   "CorruptionChanceToPierce1": {
-    "pob": [
-     "+(20-30)% Surpassing chance to Pierce a target"
-    ],
-    "poe2db": [
-     "#% chance to Pierce an Enemy"
     ]
    },
    "CorruptionLocalChanceToBleed1": {
@@ -663,20 +484,44 @@
      "#% chance to cause Bleeding on Hit"
     ]
    },
-   "CorruptionUpgradeChanceToPierce1": {
-    "pob": [
-     "+(50-75)% Surpassing chance to Pierce a target"
-    ],
-    "poe2db": [
-     "#% chance to Pierce an Enemy"
-    ]
-   },
    "CorruptionUpgradeLocalChanceToBleed1": {
     "pob": [
      "(25-50)% chance to inflict Bleeding on Hit"
     ],
     "poe2db": [
      "#% chance to cause Bleeding on Hit"
+    ]
+   },
+   "CraftedJewelRadiusChaosResistance": {
+    "pob": [
+     "+(4-5)% to Chaos Resistance"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant +#% to Chaos Resistance"
+    ]
+   },
+   "CraftedJewelRadiusColdResistance": {
+    "pob": [
+     "+(5-7)% to Cold Resistance"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant +#% to Cold Resistance"
+    ]
+   },
+   "CraftedJewelRadiusFireResistance": {
+    "pob": [
+     "+(5-7)% to Fire Resistance"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant +#% to Fire Resistance"
+    ]
+   },
+   "CraftedJewelRadiusLightningResistance": {
+    "pob": [
+     "+(5-7)% to Lightning Resistance"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant +#% to Lightning Resistance"
     ]
    },
    "EssenceAbyssPrefix": {
@@ -709,130 +554,9 @@
     ],
     "poe2db": null
    },
-   "FlaskExtraCharges1": {
-    "pob": [
-     "(23-30)% increased maximum Charges"
-    ],
-    "poe2db": [
-     "#% increased Charges"
-    ]
-   },
-   "FlaskExtraCharges2__": {
-    "pob": [
-     "(31-38)% increased maximum Charges"
-    ],
-    "poe2db": [
-     "#% increased Charges"
-    ]
-   },
-   "FlaskExtraCharges3_": {
-    "pob": [
-     "(39-46)% increased maximum Charges"
-    ],
-    "poe2db": [
-     "#% increased Charges"
-    ]
-   },
-   "FlaskExtraCharges4__": {
-    "pob": [
-     "(47-54)% increased maximum Charges"
-    ],
-    "poe2db": [
-     "#% increased Charges"
-    ]
-   },
-   "FlaskExtraCharges5": {
-    "pob": [
-     "(55-62)% increased maximum Charges"
-    ],
-    "poe2db": [
-     "#% increased Charges"
-    ]
-   },
-   "FlaskExtraCharges6": {
-    "pob": [
-     "(63-70)% increased maximum Charges"
-    ],
-    "poe2db": [
-     "#% increased Charges"
-    ]
-   },
-   "GenesisTreeAmuletAnaemiaOnHit": {
-    "pob": [
-     "Inflict Anaemia on Hit, increasing additional Life Loss from Corrupted Blood by (2-3)%"
-    ],
-    "poe2db": [
-     "Inflict Anaemia on Hit",
-     "Anaemia allows +# Corrupted Blood debuffs to be inflicted on enemies"
-    ]
-   },
-   "GenesisTreeBeltArchonUndeathOnOfferingUse": {
-    "pob": [
-     "(35-50)% chance to gain Archon of Undeath when you create an Offering"
-    ],
-    "poe2db": [
-     "#% to gain Archon of Undeath when you create an Offering"
-    ]
-   },
-   "GenesisTreeBeltColdDamageIfColdInfusionCollectedLast8Seconds": {
-    "pob": [
-     "(41-59)% increased Cold Damage if you've collected a Cold Infusion in the past 8 seconds"
-    ],
-    "poe2db": [
-     "#% increased Cold Damage if you've collected a Cold Infusion in the last 8 seconds"
-    ]
-   },
-   "GenesisTreeBeltFireDamageIfFireInfusionCollectedLast8Seconds": {
-    "pob": [
-     "(41-59)% increased Fire Damage if you've collected a Fire Infusion in the past 8 seconds"
-    ],
-    "poe2db": [
-     "#% increased Fire Damage if you've collected a Fire Infusion in the last 8 seconds"
-    ]
-   },
-   "GenesisTreeBeltLightningDamageIfLightningInfusionCollectedLast8Seconds": {
-    "pob": [
-     "(41-59)% increased Lightning Damage if you've collected a Lightning Infusion in the past 8 seconds"
-    ],
-    "poe2db": [
-     "#% increased Lightning Damage if you've collected a Lightning Infusion in the last 8 seconds"
-    ]
-   },
    "GlobalTrapSkillGemLevelWeapon1": {
     "pob": [
      "+1 to Level of all Trap Skills"
-    ],
-    "poe2db": [
-     "+# to Level of all Trap Skill Gems"
-    ]
-   },
-   "GlobalTrapSkillGemLevelWeapon2": {
-    "pob": [
-     "+2 to Level of all Trap Skills"
-    ],
-    "poe2db": [
-     "+# to Level of all Trap Skill Gems"
-    ]
-   },
-   "GlobalTrapSkillGemLevelWeapon3": {
-    "pob": [
-     "+3 to Level of all Trap Skills"
-    ],
-    "poe2db": [
-     "+# to Level of all Trap Skill Gems"
-    ]
-   },
-   "GlobalTrapSkillGemLevelWeapon4": {
-    "pob": [
-     "+4 to Level of all Trap Skills"
-    ],
-    "poe2db": [
-     "+# to Level of all Trap Skill Gems"
-    ]
-   },
-   "GlobalTrapSkillGemLevelWeapon5": {
-    "pob": [
-     "+5 to Level of all Trap Skills"
     ],
     "poe2db": [
      "+# to Level of all Trap Skill Gems"
@@ -854,14 +578,6 @@
      "Grenade Skills Fire # additional Projectiles"
     ]
    },
-   "JewelAilmentThresholdfromEnergyShield": {
-    "pob": [
-     "Add (8-12)% of maximum Energy Shield to your Ailment Threshold"
-    ],
-    "poe2db": [
-     "Gain additional Ailment Threshold equal to #% of maximum Energy Shield"
-    ]
-   },
    "JewelBleedingChance": {
     "pob": [
      "(4-6)% chance to inflict Bleeding"
@@ -870,36 +586,1236 @@
      "#% chance to inflict Bleeding on Hit"
     ]
    },
-   "JewelPiercingProjectiles": {
+   "JewelRadiusAccuracy": {
     "pob": [
-     "+(12-18)% Surpassing chance to Pierce a target"
+     "(1-2)% increased Accuracy Rating"
     ],
     "poe2db": [
-     "#% chance to Pierce an Enemy"
+     "Small Passive Skills in Radius also grant #% increased Accuracy Rating"
     ]
    },
-   "JewelStunThresholdfromEnergyShield": {
+   "JewelRadiusAilmentChance": {
     "pob": [
-     "Add (8-12)% of maximum Energy Shield to your Stun Threshold"
+     "(4-6)% increased chance to inflict Ailments"
     ],
     "poe2db": [
-     "Gain additional Stun Threshold equal to #% of maximum Energy Shield"
+     "Notable Passive Skills in Radius also grant #% increased chance to inflict Ailments"
     ]
    },
-   "MarksmanInfluenceChanceToPierce1": {
+   "JewelRadiusAilmentEffect": {
     "pob": [
-     "+(25-50)% Surpassing chance to Pierce a target"
+     "(4-6)% increased Magnitude of Ailments you inflict"
     ],
     "poe2db": [
-     "#% chance to Pierce an Enemy"
+     "Notable Passive Skills in Radius also grant #% increased Magnitude of Ailments you inflict"
     ]
    },
-   "MarksmanInfluenceChanceToPierce2": {
+   "JewelRadiusAilmentThreshold": {
     "pob": [
-     "+(51-100)% Surpassing chance to Pierce a target"
+     "(2-3)% increased Elemental Ailment Threshold"
     ],
     "poe2db": [
-     "#% chance to Pierce an Enemy"
+     "Small Passive Skills in Radius also grant #% increased Elemental Ailment Threshold"
+    ]
+   },
+   "JewelRadiusAilmentThresholdfromEnergyShield": {
+    "pob": [
+     "Add (1-2)% of maximum Energy Shield to your Ailment Threshold"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Ailment Threshold"
+    ]
+   },
+   "JewelRadiusAmbushDamage": {
+    "pob": [
+     "(2-3)% increased Damage with Ambushing Skills"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Ambushing Skills"
+    ]
+   },
+   "JewelRadiusAreaofEffect": {
+    "pob": [
+     "(2-3)% increased Area of Effect"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Area of Effect"
+    ]
+   },
+   "JewelRadiusArmour": {
+    "pob": [
+     "(2-3)% increased Armour"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Armour"
+    ]
+   },
+   "JewelRadiusArmourBreak": {
+    "pob": [
+     "Break (1-2)% increased Armour"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Break #% increased Armour"
+    ]
+   },
+   "JewelRadiusArmourBreakDuration": {
+    "pob": [
+     "(6-9)% increased Armour Break Duration"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Armour Break Duration"
+    ]
+   },
+   "JewelRadiusAttackDamage": {
+    "pob": [
+     "(1-2)% increased Attack Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Attack Damage"
+    ]
+   },
+   "JewelRadiusAttackSpeed": {
+    "pob": [
+     "(1-2)% increased Attack Speed"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Attack Speed"
+    ]
+   },
+   "JewelRadiusBannerArea": {
+    "pob": [
+     "Banner Skills have (2-3)% increased Area of Effect"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect"
+    ]
+   },
+   "JewelRadiusBannerDuration": {
+    "pob": [
+     "Banner Skills have (3-4)% increased Duration"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Banner Skills have #% increased Duration"
+    ]
+   },
+   "JewelRadiusBannerValourGained": {
+    "pob": [
+     "(8-12)% increased Glory generation for Banner Skills"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Glory generation for Banner Skills"
+    ]
+   },
+   "JewelRadiusBleedingDuration": {
+    "pob": [
+     "(4-6)% increased Bleeding Duration"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Bleeding Duration"
+    ]
+   },
+   "JewelRadiusBleedingEffect": {
+    "pob": [
+     "(4-6)% increased Magnitude of Bleeding you inflict"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Magnitude of Bleeding you inflict"
+    ]
+   },
+   "JewelRadiusBlindEffect": {
+    "pob": [
+     "(3-5)% increased Blind Effect"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Blind Effect"
+    ]
+   },
+   "JewelRadiusBlock": {
+    "pob": [
+     "(1-3)% increased Block chance"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Block chance"
+    ]
+   },
+   "JewelRadiusBowAccuracyRating": {
+    "pob": [
+     "(1-2)% increased Accuracy Rating with Bows"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Accuracy Rating with Bows"
+    ]
+   },
+   "JewelRadiusBowDamage": {
+    "pob": [
+     "(1-2)% increased Damage with Bows"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Bows"
+    ]
+   },
+   "JewelRadiusCastSpeed": {
+    "pob": [
+     "(1-2)% increased Cast Speed"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Cast Speed"
+    ]
+   },
+   "JewelRadiusChainFromTerrain": {
+    "pob": [
+     "Projectiles have (1-2)% chance to Chain an additional time from terrain"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Projectiles have #% chance to Chain an additional time from terrain"
+    ]
+   },
+   "JewelRadiusChaosDamage": {
+    "pob": [
+     "(1-2)% increased Chaos Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Chaos Damage"
+    ]
+   },
+   "JewelRadiusCharmChargesGained": {
+    "pob": [
+     "(4-6)% increased Charm Charges gained"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Charm Charges gained"
+    ]
+   },
+   "JewelRadiusCharmDamageWhileUsing": {
+    "pob": [
+     "(2-3)% increased Damage while you have an active Charm"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage while you have an active Charm"
+    ]
+   },
+   "JewelRadiusCharmDuration": {
+    "pob": [
+     "(1-2)% increased Charm Effect Duration"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Charm Effect Duration"
+    ]
+   },
+   "JewelRadiusChillDuration": {
+    "pob": [
+     "(8-12)% increased Chill Duration on Enemies"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Chill Duration on Enemies"
+    ]
+   },
+   "JewelRadiusColdDamage": {
+    "pob": [
+     "(1-2)% increased Cold Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Cold Damage"
+    ]
+   },
+   "JewelRadiusColdPenetration": {
+    "pob": [
+     "Damage Penetrates (1-2)% Cold Resistance"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Damage Penetrates #% Cold Resistance"
+    ]
+   },
+   "JewelRadiusCompanionDamage": {
+    "pob": [
+     "Companions deal (2-3)% increased Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Companions deal #% increased Damage"
+    ]
+   },
+   "JewelRadiusCompanionLife": {
+    "pob": [
+     "Companions have (2-3)% increased maximum Life"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Companions have #% increased maximum Life"
+    ]
+   },
+   "JewelRadiusCooldownSpeed": {
+    "pob": [
+     "(1-3)% increased Cooldown Recovery Rate"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Cooldown Recovery Rate"
+    ]
+   },
+   "JewelRadiusCorpses": {
+    "pob": [
+     "(2-3)% increased Damage if you have Consumed a Corpse Recently"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage if you have Consumed a Corpse Recently"
+    ]
+   },
+   "JewelRadiusCriticalAilmentEffect": {
+    "pob": [
+     "(6-9)% increased Magnitude of Damaging Ailments you inflict with Critical Hits"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Magnitude of Damaging Ailments you inflict with Critical Hits"
+    ]
+   },
+   "JewelRadiusCriticalDamage": {
+    "pob": [
+     "(6-9)% increased Critical Damage Bonus"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Critical Damage Bonus"
+    ]
+   },
+   "JewelRadiusCrossbowDamage": {
+    "pob": [
+     "(1-2)% increased Damage with Crossbows"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Crossbows"
+    ]
+   },
+   "JewelRadiusCrossbowReloadSpeed": {
+    "pob": [
+     "(5-7)% increased Crossbow Reload speed"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Crossbow Reload speed"
+    ]
+   },
+   "JewelRadiusCurseArea": {
+    "pob": [
+     "(4-6)% increased Area of Effect of Curses"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Area of Effect of Curses"
+    ]
+   },
+   "JewelRadiusCurseDuration": {
+    "pob": [
+     "(2-4)% increased Curse Duration"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Curse Duration"
+    ]
+   },
+   "JewelRadiusCurseEffect": {
+    "pob": [
+     "1% increased Curse Magnitudes"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Curse Magnitudes"
+    ]
+   },
+   "JewelRadiusDaggerDamage": {
+    "pob": [
+     "(1-2)% increased Damage with Daggers"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Daggers"
+    ]
+   },
+   "JewelRadiusDamageVsRareOrUnique": {
+    "pob": [
+     "(2-3)% increased Damage with Hits against Rare and Unique Enemies"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Hits against Rare and Unique Enemies"
+    ]
+   },
+   "JewelRadiusDamagefromMana": {
+    "pob": [
+     "1% of Damage is taken from Mana before Life"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% of Damage is taken from Mana before Life"
+    ]
+   },
+   "JewelRadiusDamagevsArmourBrokenEnemies": {
+    "pob": [
+     "(3-4)% increased Damage against Enemies with Fully Broken Armour"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage against Enemies with Fully Broken Armour"
+    ]
+   },
+   "JewelRadiusDamagingAilmentDuration": {
+    "pob": [
+     "(4-5)% increased Duration of Damaging Ailments on Enemies"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Duration of Damaging Ailments on Enemies"
+    ]
+   },
+   "JewelRadiusDebuffExpiry": {
+    "pob": [
+     "Debuffs on you expire (3-5)% faster"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Debuffs on you expire #% faster"
+    ]
+   },
+   "JewelRadiusElementalAilmentDuration": {
+    "pob": [
+     "(3-5)% increased Duration of Ignite, Shock and Chill on Enemies"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Duration of Ignite, Shock and Chill on Enemies"
+    ]
+   },
+   "JewelRadiusElementalDamage": {
+    "pob": [
+     "(1-2)% increased Elemental Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Elemental Damage"
+    ]
+   },
+   "JewelRadiusEmpoweredAttackDamage": {
+    "pob": [
+     "Empowered Attacks deal (2-3)% increased Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Empowered Attacks deal #% increased Damage"
+    ]
+   },
+   "JewelRadiusEnergy": {
+    "pob": [
+     "Meta Skills gain (2-4)% increased Energy"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Meta Skills gain #% increased Energy"
+    ]
+   },
+   "JewelRadiusEnergyShield": {
+    "pob": [
+     "(2-3)% increased maximum Energy Shield"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased maximum Energy Shield"
+    ]
+   },
+   "JewelRadiusEnergyShieldDelay": {
+    "pob": [
+     "(5-7)% faster start of Energy Shield Recharge"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% faster start of Energy Shield Recharge"
+    ]
+   },
+   "JewelRadiusEvasion": {
+    "pob": [
+     "(2-3)% increased Evasion Rating"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Evasion Rating"
+    ]
+   },
+   "JewelRadiusFasterAilments": {
+    "pob": [
+     "Damaging Ailments deal damage (2-3)% faster"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Damaging Ailments deal damage #% faster"
+    ]
+   },
+   "JewelRadiusFireDamage": {
+    "pob": [
+     "(1-2)% increased Fire Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Fire Damage"
+    ]
+   },
+   "JewelRadiusFirePenetration": {
+    "pob": [
+     "Damage Penetrates (1-2)% Fire Resistance"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Damage Penetrates #% Fire Resistance"
+    ]
+   },
+   "JewelRadiusFlaskChargesGained": {
+    "pob": [
+     "(3-5)% increased Flask Charges gained"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Flask Charges gained"
+    ]
+   },
+   "JewelRadiusFlaskDuration": {
+    "pob": [
+     "(1-2)% increased Flask Effect Duration"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Flask Effect Duration"
+    ]
+   },
+   "JewelRadiusFocusEnergyShield": {
+    "pob": [
+     "(16-24)% increased Energy Shield from Equipped Focus"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Energy Shield from Equipped Focus"
+    ]
+   },
+   "JewelRadiusForkingProjectiles": {
+    "pob": [
+     "Projectiles have (5-7)% chance for an additional Projectile when Forking"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Projectiles have #% chance for an additional Projectile when Forking"
+    ]
+   },
+   "JewelRadiusFragmentDamage": {
+    "pob": [
+     "Fragment Skills deal (2-3)% increased Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Fragment Skills deal #% increased Damage"
+    ]
+   },
+   "JewelRadiusFreezeAmount": {
+    "pob": [
+     "(6-9)% increased Freeze Buildup"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Freeze Buildup"
+    ]
+   },
+   "JewelRadiusFreezeThreshold": {
+    "pob": [
+     "(2-4)% increased Freeze Threshold"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Freeze Threshold"
+    ]
+   },
+   "JewelRadiusHazardDamage": {
+    "pob": [
+     "(2-3)% increased Hazard Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Hazard Damage"
+    ]
+   },
+   "JewelRadiusHazardRearmChance": {
+    "pob": [
+     "Hazards have (3-5)% Surpassing Chance to Rearm"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Hazards have #% Surpassing Chance to Rearm"
+    ]
+   },
+   "JewelRadiusHeraldDamage": {
+    "pob": [
+     "Herald Skills deal (2-4)% increased Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Herald Skills deal #% increased Damage"
+    ]
+   },
+   "JewelRadiusIgniteChance": {
+    "pob": [
+     "(2-3)% increased Flammability Magnitude"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Flammability Magnitude"
+    ]
+   },
+   "JewelRadiusIgniteEffect": {
+    "pob": [
+     "(4-6)% increased Ignite Magnitude"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Ignite Magnitude"
+    ]
+   },
+   "JewelRadiusImpaleMagnitude": {
+    "pob": [
+     "(2-3)% increased Impale Magnitude"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Impale Magnitude"
+    ]
+   },
+   "JewelRadiusImpaleSurpassingExtract": {
+    "pob": [
+     "(3-4)% Surpassing chance to extract an additional Impale"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% Surpassing chance to extract an additional Impale"
+    ]
+   },
+   "JewelRadiusIncreasedDuration": {
+    "pob": [
+     "(3-5)% increased Skill Effect Duration"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Skill Effect Duration"
+    ]
+   },
+   "JewelRadiusKnockback": {
+    "pob": [
+     "(4-6)% increased Knockback Distance"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Knockback Distance"
+    ]
+   },
+   "JewelRadiusLifeCost": {
+    "pob": [
+     "(2-3)% of Skill Mana Costs Converted to Life Costs"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% of Skill Mana Costs Converted to Life Costs"
+    ]
+   },
+   "JewelRadiusLifeFlaskChargeGen": {
+    "pob": [
+     "(6-9)% increased Life Flask Charges gained"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Life Flask Charges gained"
+    ]
+   },
+   "JewelRadiusLifeFlaskRecovery": {
+    "pob": [
+     "(2-3)% increased Life Recovery from Flasks"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Life Recovery from Flasks"
+    ]
+   },
+   "JewelRadiusLifeLeech": {
+    "pob": [
+     "(2-3)% increased amount of Life Leeched"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased amount of Life Leeched"
+    ]
+   },
+   "JewelRadiusLifeRecoup": {
+    "pob": [
+     "1% of Damage taken Recouped as Life"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% of Damage taken Recouped as Life"
+    ]
+   },
+   "JewelRadiusLifeRegeneration": {
+    "pob": [
+     "(3-5)% increased Life Regeneration rate"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Life Regeneration rate"
+    ]
+   },
+   "JewelRadiusLifeonKill": {
+    "pob": [
+     "Recover 1% of maximum Life on Kill"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Recover #% of maximum Life on Kill"
+    ]
+   },
+   "JewelRadiusLightningDamage": {
+    "pob": [
+     "(1-2)% increased Lightning Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Lightning Damage"
+    ]
+   },
+   "JewelRadiusLightningPenetration": {
+    "pob": [
+     "Damage Penetrates (1-2)% Lightning Resistance"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Damage Penetrates #% Lightning Resistance"
+    ]
+   },
+   "JewelRadiusMaceDamage": {
+    "pob": [
+     "(1-2)% increased Damage with Maces"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Maces"
+    ]
+   },
+   "JewelRadiusMaceStun": {
+    "pob": [
+     "(8-12)% increased Stun Buildup with Maces"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Stun Buildup with Maces"
+    ]
+   },
+   "JewelRadiusManaFlaskChargeGen": {
+    "pob": [
+     "(6-9)% increased Mana Flask Charges gained"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Mana Flask Charges gained"
+    ]
+   },
+   "JewelRadiusManaFlaskRecovery": {
+    "pob": [
+     "(1-2)% increased Mana Recovery from Flasks"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Mana Recovery from Flasks"
+    ]
+   },
+   "JewelRadiusManaLeech": {
+    "pob": [
+     "(1-2)% increased amount of Mana Leeched"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased amount of Mana Leeched"
+    ]
+   },
+   "JewelRadiusManaRegeneration": {
+    "pob": [
+     "(1-2)% increased Mana Regeneration Rate"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Mana Regeneration Rate"
+    ]
+   },
+   "JewelRadiusManaonKill": {
+    "pob": [
+     "Recover 1% of maximum Mana on Kill"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Recover #% of maximum Mana on Kill"
+    ]
+   },
+   "JewelRadiusMarkCastSpeed": {
+    "pob": [
+     "Mark Skills have (2-3)% increased Use Speed"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Mark Skills have #% increased Use Speed"
+    ]
+   },
+   "JewelRadiusMarkDuration": {
+    "pob": [
+     "Mark Skills have (3-4)% increased Skill Effect Duration"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Mark Skills have #% increased Skill Effect Duration"
+    ]
+   },
+   "JewelRadiusMarkEffect": {
+    "pob": [
+     "(2-3)% increased Effect of your Mark Skills"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Effect of your Mark Skills"
+    ]
+   },
+   "JewelRadiusMaximumRage": {
+    "pob": [
+     "+1 to Maximum Rage"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant +# to Maximum Rage"
+    ]
+   },
+   "JewelRadiusMeleeDamage": {
+    "pob": [
+     "(1-2)% increased Melee Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Melee Damage"
+    ]
+   },
+   "JewelRadiusMeleeDamageIfProjectileHitRecently": {
+    "pob": [
+     "(2-3)% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds"
+    ]
+   },
+   "JewelRadiusMinionArea": {
+    "pob": [
+     "Minions have (3-5)% increased Area of Effect"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Minions have #% increased Area of Effect"
+    ]
+   },
+   "JewelRadiusMinionAttackandCastSpeed": {
+    "pob": [
+     "Minions have (1-2)% increased Attack and Cast Speed"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Minions have #% increased Attack and Cast Speed"
+    ]
+   },
+   "JewelRadiusMinionChaosResistance": {
+    "pob": [
+     "Minions have +(1-2)% to Chaos Resistance"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Minions have +#% to Chaos Resistance"
+    ]
+   },
+   "JewelRadiusMinionCriticalChance": {
+    "pob": [
+     "Minions have (6-9)% increased Critical Hit Chance"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Minions have #% increased Critical Hit Chance"
+    ]
+   },
+   "JewelRadiusMinionCriticalMultiplier": {
+    "pob": [
+     "Minions have (8-12)% increased Critical Damage Bonus"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Minions have #% increased Critical Damage Bonus"
+    ]
+   },
+   "JewelRadiusMinionDamage": {
+    "pob": [
+     "Minions deal (1-2)% increased Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Minions deal #% increased Damage"
+    ]
+   },
+   "JewelRadiusMinionLife": {
+    "pob": [
+     "Minions have (1-2)% increased maximum Life"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Minions have #% increased maximum Life"
+    ]
+   },
+   "JewelRadiusMinionPhysicalDamageReduction": {
+    "pob": [
+     "Minions have (1-2)% additional Physical Damage Reduction"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Minions have #% additional Physical Damage Reduction"
+    ]
+   },
+   "JewelRadiusMinionResistances": {
+    "pob": [
+     "Minions have +(1-2)% to all Elemental Resistances"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Minions have +#% to all Elemental Resistances"
+    ]
+   },
+   "JewelRadiusMovementSpeed": {
+    "pob": [
+     "1% increased Movement Speed"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Movement Speed"
+    ]
+   },
+   "JewelRadiusOfferingDuration": {
+    "pob": [
+     "Offering Skills have (8-12)% increased Duration"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Offering Skills have #% increased Duration"
+    ]
+   },
+   "JewelRadiusOfferingLife": {
+    "pob": [
+     "Offerings have (2-3)% increased Maximum Life"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Offerings have #% increased Maximum Life"
+    ]
+   },
+   "JewelRadiusParriedDebuffDuration": {
+    "pob": [
+     "(6-9)% increased Parried Debuff Duration"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Parried Debuff Duration"
+    ]
+   },
+   "JewelRadiusParryDamage": {
+    "pob": [
+     "(2-3)% increased Parry Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Parry Damage"
+    ]
+   },
+   "JewelRadiusPhysicalDamage": {
+    "pob": [
+     "(1-2)% increased Global Physical Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Global Physical Damage"
+    ]
+   },
+   "JewelRadiusPiercingProjectiles": {
+    "pob": [
+     "+(6-9)% Surpassing chance to Pierce a target"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant +#% Surpassing chance to Pierce a target"
+    ]
+   },
+   "JewelRadiusPinBuildup": {
+    "pob": [
+     "(6-9)% increased Pin Buildup"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Pin Buildup"
+    ]
+   },
+   "JewelRadiusPlantDamage": {
+    "pob": [
+     "(1-2)% increased Damage with Plant Skills"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Plant Skills"
+    ]
+   },
+   "JewelRadiusPoisonDamage": {
+    "pob": [
+     "(4-6)% increased Magnitude of Poison you inflict"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Magnitude of Poison you inflict"
+    ]
+   },
+   "JewelRadiusPoisonDuration": {
+    "pob": [
+     "(4-6)% increased Poison Duration"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Poison Duration"
+    ]
+   },
+   "JewelRadiusPresenceRadius": {
+    "pob": [
+     "(8-12)% increased Presence Area of Effect"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Presence Area of Effect"
+    ]
+   },
+   "JewelRadiusProjectileDamage": {
+    "pob": [
+     "(1-2)% increased Projectile Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Projectile Damage"
+    ]
+   },
+   "JewelRadiusProjectileDamageIfMeleeHitRecently": {
+    "pob": [
+     "(2-3)% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds"
+    ]
+   },
+   "JewelRadiusProjectileSpeed": {
+    "pob": [
+     "(2-3)% increased Projectile Speed"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Projectile Speed"
+    ]
+   },
+   "JewelRadiusQuarterstaffDamage": {
+    "pob": [
+     "(1-2)% increased Damage with Quarterstaves"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Quarterstaves"
+    ]
+   },
+   "JewelRadiusQuarterstaffFreezeBuildup": {
+    "pob": [
+     "(6-9)% increased Freeze Buildup with Quarterstaves"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Freeze Buildup with Quarterstaves"
+    ]
+   },
+   "JewelRadiusQuiverEffect": {
+    "pob": [
+     "(2-3)% increased bonuses gained from Equipped Quiver"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased bonuses gained from Equipped Quiver"
+    ]
+   },
+   "JewelRadiusRageonHit": {
+    "pob": [
+     "Gain 1 Rage on Melee Hit"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Gain # Rage on Melee Hit"
+    ]
+   },
+   "JewelRadiusRagewhenHit": {
+    "pob": [
+     "Gain (1-2) Rage when Hit by an Enemy"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Gain # Rage when Hit by an Enemy"
+    ]
+   },
+   "JewelRadiusSanddiskArea": {
+    "pob": [
+     "Sand Disks have (3-4)% increased Area of Effect"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant Sand Disks have #% increased Area of Effect"
+    ]
+   },
+   "JewelRadiusSanddiskTravelDistance": {
+    "pob": [
+     "(3-4)% increased Sand Disk Travel Distance"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Sand Disk Travel Distance"
+    ]
+   },
+   "JewelRadiusShadeDuration": {
+    "pob": [
+     "(2-3)% increased Shade duration"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Shade duration"
+    ]
+   },
+   "JewelRadiusShadeLife": {
+    "pob": [
+     "Shades have (2-3)% increased maximum Life"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Shades have #% increased maximum Life"
+    ]
+   },
+   "JewelRadiusShapeshiftDamage": {
+    "pob": [
+     "(1-2)% increased Damage while Shapeshifted"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage while Shapeshifted"
+    ]
+   },
+   "JewelRadiusShieldDefences": {
+    "pob": [
+     "(9-14)% increased Armour, Evasion and Energy Shield from Equipped Shield"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Armour, Evasion and Energy Shield from Equipped Shield"
+    ]
+   },
+   "JewelRadiusShockChance": {
+    "pob": [
+     "(2-3)% increased chance to Shock"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased chance to Shock"
+    ]
+   },
+   "JewelRadiusShockDuration": {
+    "pob": [
+     "(2-3)% increased Shock Duration"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Shock Duration"
+    ]
+   },
+   "JewelRadiusShockEffect": {
+    "pob": [
+     "(5-7)% increased Magnitude of Shock you inflict"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Magnitude of Shock you inflict"
+    ]
+   },
+   "JewelRadiusSlowEffectOnSelf": {
+    "pob": [
+     "(2-5)% reduced Slowing Potency of Debuffs on You"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% reduced Slowing Potency of Debuffs on You"
+    ]
+   },
+   "JewelRadiusSpearDamage": {
+    "pob": [
+     "(1-2)% increased Damage with Spears"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Spears"
+    ]
+   },
+   "JewelRadiusSpellDamage": {
+    "pob": [
+     "(1-2)% increased Spell Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Spell Damage"
+    ]
+   },
+   "JewelRadiusStunBuildup": {
+    "pob": [
+     "(6-9)% increased Stun Buildup"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Stun Buildup"
+    ]
+   },
+   "JewelRadiusStunThreshold": {
+    "pob": [
+     "(1-2)% increased Stun Threshold"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Stun Threshold"
+    ]
+   },
+   "JewelRadiusStunThresholdDuringParry": {
+    "pob": [
+     "(8-12)% increased Stun Threshold while Parrying"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Stun Threshold while Parrying"
+    ]
+   },
+   "JewelRadiusStunThresholdIfNotStunnedRecently": {
+    "pob": [
+     "(2-3)% increased Stun Threshold if you haven't been Stunned Recently"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Stun Threshold if you haven't been Stunned Recently"
+    ]
+   },
+   "JewelRadiusStunThresholdfromEnergyShield": {
+    "pob": [
+     "Add (1-2)% of maximum Energy Shield to your Stun Threshold"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Add #% of maximum Energy Shield to your Stun Threshold"
+    ]
+   },
+   "JewelRadiusSurpassingFissure": {
+    "pob": [
+     "(3-4)% Surpassing Chance to create an additional Fissure"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% Surpassing Chance to create an additional Fissure"
+    ]
+   },
+   "JewelRadiusSwordDamage": {
+    "pob": [
+     "(1-2)% increased Damage with Swords"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Swords"
+    ]
+   },
+   "JewelRadiusThorns": {
+    "pob": [
+     "(2-3)% increased Thorns damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Thorns damage"
+    ]
+   },
+   "JewelRadiusTotemDamage": {
+    "pob": [
+     "(2-3)% increased Totem Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Totem Damage"
+    ]
+   },
+   "JewelRadiusTotemLife": {
+    "pob": [
+     "(2-3)% increased Totem Life"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Totem Life"
+    ]
+   },
+   "JewelRadiusTotemPlacementSpeed": {
+    "pob": [
+     "(2-3)% increased Totem Placement speed"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Totem Placement speed"
+    ]
+   },
+   "JewelRadiusTrapCooldownRecovery": {
+    "pob": [
+     "(3-4)% increased Cooldown Recovery Rate for throwing Traps"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Cooldown Recovery Rate for throwing Traps"
+    ]
+   },
+   "JewelRadiusTrapDamage": {
+    "pob": [
+     "(1-2)% increased Trap Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Trap Damage"
+    ]
+   },
+   "JewelRadiusTriggeredSpellDamage": {
+    "pob": [
+     "Triggered Spells deal (2-3)% increased Spell Damage"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant Triggered Spells deal #% increased Spell Damage"
+    ]
+   },
+   "JewelRadiusWarcryCooldown": {
+    "pob": [
+     "(4-6)% increased Warcry Cooldown Recovery Rate"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Warcry Cooldown Recovery Rate"
+    ]
+   },
+   "JewelRadiusWarcryDamage": {
+    "pob": [
+     "(2-3)% increased Damage with Warcries"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Damage with Warcries"
+    ]
+   },
+   "JewelRadiusWarcrySpeed": {
+    "pob": [
+     "(2-3)% increased Warcry Speed"
+    ],
+    "poe2db": [
+     "Small Passive Skills in Radius also grant #% increased Warcry Speed"
+    ]
+   },
+   "JewelRadiusWitheredEffect": {
+    "pob": [
+     "(3-5)% increased Withered Magnitude"
+    ],
+    "poe2db": [
+     "Notable Passive Skills in Radius also grant #% increased Withered Magnitude"
     ]
    },
    "WarcryEmpowerments1": {
@@ -913,20 +1829,20 @@
   },
   "by_file": {
    "ModCharm": {
-    "ambiguous": 6,
-    "matched": 45,
+    "ambiguous": 0,
+    "matched": 51,
     "missing": 0,
     "pob_total": 51
    },
    "ModCorrupted": {
-    "ambiguous": 3,
-    "matched": 111,
+    "ambiguous": 2,
+    "matched": 112,
     "missing": 13,
     "pob_total": 127
    },
    "ModFlask": {
-    "ambiguous": 6,
-    "matched": 61,
+    "ambiguous": 0,
+    "matched": 67,
     "missing": 11,
     "pob_total": 78
    },
@@ -937,53 +1853,53 @@
     "pob_total": 0
    },
    "ModItem": {
-    "ambiguous": 34,
-    "matched": 1809,
+    "ambiguous": 9,
+    "matched": 1834,
     "missing": 829,
     "pob_total": 2672
    },
    "ModItemExclusive": {
-    "ambiguous": 2,
-    "matched": 108,
+    "ambiguous": 1,
+    "matched": 109,
     "missing": 6318,
     "pob_total": 6428
    },
    "ModJewel": {
-    "ambiguous": 4,
-    "matched": 179,
-    "missing": 215,
+    "ambiguous": 159,
+    "matched": 189,
+    "missing": 50,
     "pob_total": 398
    },
    "ModVeiled": {
-    "ambiguous": 26,
-    "matched": 293,
-    "missing": 124,
+    "ambiguous": 21,
+    "matched": 310,
+    "missing": 112,
     "pob_total": 443
    }
   },
   "line_index": {
-   "ambiguous": 12,
-   "keys": 537,
-   "opposite_verb": 1215,
+   "ambiguous": 4,
+   "keys": 579,
+   "opposite_verb": 1223,
    "poe2db_tables": {
-    "poe2db-tree": 1168,
-    "poe2db-uniques": 192
+    "poe2db-tree": 1172,
+    "poe2db-uniques": 273
    },
    "tencent_trade": {
-    "from_tencent_trade": 884,
-    "pob_keys_without_poe2db": 2994,
+    "from_tencent_trade": 869,
+    "pob_keys_without_poe2db": 2952,
     "skill_levels_from_gem_names": 942,
     "trade_ambiguous": 7,
     "trade_only_keys": 2295,
     "trade_templates": 3648
    },
-   "zh_tw_fallback": 1240
+   "zh_tw_fallback": 1227
   },
-  "matched": 2588,
-  "missing": 7510,
+  "matched": 2648,
+  "missing": 7333,
   "pob_total": 10173,
   "poe2db_only": 359,
-  "zh_hans_from_zh_hant": 1240
+  "zh_hans_from_zh_hant": 1227
  },
  "passives": {
   "ambiguous": 0,
@@ -993,7 +1909,7 @@
   },
   "by_kind": {
    "ascendancy": {
-    "lines_matched": 646,
+    "lines_matched": 647,
     "lines_total": 664,
     "matched": 493,
     "name_matched": 502,
@@ -1028,7 +1944,7 @@
     "pob_total": 434
    },
    "notable": {
-    "lines_matched": 1944,
+    "lines_matched": 1945,
     "lines_total": 1962,
     "matched": 1052,
     "name_matched": 1066,
@@ -1591,11 +2507,11 @@
    "Amulets+lines": 883,
    "Ascendancy_class": 23,
    "Ascendancy_class+lines": 225,
-   "node-page": 174,
-   "node-page+lines": 702
+   "node-page": 177,
+   "node-page+lines": 705
   },
   "zh_hans_from_previous_tree": 6528,
-  "zh_hans_from_zh_hant": 857
+  "zh_hans_from_zh_hant": 848
  },
  "pob_commit": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
  "terms_version": "poe2db-1.0",
@@ -1614,26 +2530,22 @@
    ]
   },
   "fallback": {
-   "poe2db-page": 10
+   "poe2db-page": 6
   },
-  "matched": 421,
-  "missing": 11,
+  "matched": 425,
+  "missing": 7,
   "missing_names": [
    "Blessed Bonds",
-   "Collapsing Horizon",
    "Forbidden Gaze",
    "Guiding Palm",
    "Merit of Service",
-   "Rampart Raptor",
-   "The Adorned",
    "The Deepest Tower",
    "The Road Warrior",
-   "Wylund's Stake",
-   "Yoke of Suffering"
+   "Wylund's Stake"
   ],
   "pob_total": 433,
-  "poe2db_only": 75,
+  "poe2db_only": 78,
   "zh_hans_english_names": [],
-  "zh_hans_from_zh_hant": 0
+  "zh_hans_from_zh_hant": 2
  }
 }

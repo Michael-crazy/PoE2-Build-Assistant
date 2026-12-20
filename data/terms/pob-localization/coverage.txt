@@ -1,25 +1,25 @@
 PoB 2e216b1 vs poe2db-1.0
 category  pob_total  matched  missing  ambiguous  poe2db_only
 gems           1243     1179       64          0          108
-mods          10173     2588     7510         75          359
-bases          1842     1825       16          1          377
-uniques         433      421       11          1           75
+mods          10173     2648     7333        192          359
+bases          1842     1826       16          0          380
+uniques         433      425        7          1           78
 passives       5443     5390       53          0          171
-  ModItem             2672     1809      829         34
-  ModJewel             398      179      215          4
-  ModCorrupted         127      111       13          3
-  ModFlask              78       61       11          6
-  ModCharm              51       45        0          6
+  ModItem             2672     1834      829          9
+  ModJewel             398      189       50        159
+  ModCorrupted         127      112       13          2
+  ModFlask              78       67       11          0
+  ModCharm              51       51        0          0
   ModIncursionLimb       0        0        0          0
-  ModVeiled            443      293      124         26
-  ModItemExclusive    6428      108     6318          2
-mod lines from the Tencent trade site (Simplified): 884 of 2994 PoB line keys PoE2DB has no template for
-mod lines with the opposite verb (reduced/less from increased/more and back): 1215
+  ModVeiled            443      310      112         21
+  ModItemExclusive    6428      109     6318          1
+mod lines from the Tencent trade site (Simplified): 869 of 2952 PoB line keys PoE2DB has no template for
+mod lines with the opposite verb (reduced/less from increased/more and back): 1223
 passives: PoB tree 1_0 vs https://poe2db.tw/data/passive-skill-tree/1.0/data_{us,cn,tw}.json (matched = name and every stat line)
   kind          pob_total  matched  name_matched  lines_total  lines_matched
-  ascendancy          509      493           502          664            646
+  ascendancy          509      493           502          664            647
   keystone             38       37            38           94             88
-  notable            1066     1052          1066         1962           1944
+  notable            1066     1052          1066         1962           1945
   jewel_socket         66       66            66            1              1
   small              3324     3302          3305         3864           3839
   mastery             434      434           434            0              0

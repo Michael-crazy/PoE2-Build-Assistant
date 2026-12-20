@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Amulets",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Amulets",
     "file": "us/Amulets.html",
-    "fetched": "2026-12-18T17:08:01+08:00"
+    "fetched": "2026-12-20T11:27:28+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Amulets",
     "file": "cn/Amulets.html",
-    "fetched": "2026-12-18T17:08:06+08:00"
+    "fetched": "2026-12-20T11:27:33+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Amulets",
     "file": "tw/Amulets.html",
-    "fetched": "2026-12-18T17:08:11+08:00"
+    "fetched": "2026-12-20T11:27:37+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -37,18 +37,29 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 10,
+   "mismatches": 9,
    "mods": 280,
    "socketables": 0,
    "base_types": 26,
-   "uniques": 32,
+   "uniques": 33,
    "page_entries": 320,
    "pob_joined": 280,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 348
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+   "pob_only": 352,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 57,
+     "differ": 12,
+     "absent": 8
+    },
+    "names": {
+     "agree": 27,
+     "differ": 15,
+     "absent": 15
+    }
+   }
+  }
  },
  "mods": {
   "Strength1": {
@@ -3001,7 +3012,7 @@
    "ranges": [
     [
      60.0,
-     69.0
+     79.0
     ]
    ],
    "zh_hans": [
@@ -3033,8 +3044,8 @@
    ],
    "ranges": [
     [
-     70.0,
-     84.0
+     80.0,
+     99.0
     ]
    ],
    "zh_hans": [
@@ -3069,8 +3080,8 @@
       ],
       "ranges": [
        [
-        70.0,
-        84.0
+        80.0,
+        99.0
        ]
       ]
      }
@@ -3090,8 +3101,8 @@
    ],
    "ranges": [
     [
-     85.0,
-     99.0
+     100.0,
+     119.0
     ]
    ],
    "zh_hans": [
@@ -3126,8 +3137,8 @@
       ],
       "ranges": [
        [
-        85.0,
-        99.0
+        100.0,
+        119.0
        ]
       ]
      }
@@ -3147,8 +3158,8 @@
    ],
    "ranges": [
     [
-     100.0,
-     119.0
+     120.0,
+     139.0
     ]
    ],
    "zh_hans": [
@@ -3180,8 +3191,8 @@
    ],
    "ranges": [
     [
-     120.0,
-     149.0
+     140.0,
+     159.0
     ]
    ],
    "zh_hans": [
@@ -4478,7 +4489,7 @@
     ]
    ],
    "zh_hans": [
-    "该装备的闪避值提高 #%"
+    "闪避值提高 #%"
    ],
    "zh_hant": [
     "增加#%閃避值"
@@ -4492,7 +4503,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Evasion Rating"
+     ],
+     "zh_hans": [
+      "该装备的闪避值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%閃避值"
+     ],
+     "ranges": [
+      [
+       10.0,
+       14.0
+      ]
+     ]
+    }
+   ]
   },
   "IncreasedEvasionRatingPercent2": {
    "id": "IncreasedEvasionRatingPercent2",
@@ -4511,7 +4541,7 @@
     ]
    ],
    "zh_hans": [
-    "该装备的闪避值提高 #%"
+    "闪避值提高 #%"
    ],
    "zh_hant": [
     "增加#%閃避值"
@@ -4525,7 +4555,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Evasion Rating"
+     ],
+     "zh_hans": [
+      "该装备的闪避值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%閃避值"
+     ],
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "IncreasedEvasionRatingPercent3": {
    "id": "IncreasedEvasionRatingPercent3",
@@ -4544,7 +4593,7 @@
     ]
    ],
    "zh_hans": [
-    "该装备的闪避值提高 #%"
+    "闪避值提高 #%"
    ],
    "zh_hant": [
     "增加#%閃避值"
@@ -4558,7 +4607,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Evasion Rating"
+     ],
+     "zh_hans": [
+      "该装备的闪避值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%閃避值"
+     ],
+     "ranges": [
+      [
+       21.0,
+       26.0
+      ]
+     ]
+    }
+   ]
   },
   "IncreasedEvasionRatingPercent4": {
    "id": "IncreasedEvasionRatingPercent4",
@@ -4577,7 +4645,7 @@
     ]
    ],
    "zh_hans": [
-    "该装备的闪避值提高 #%"
+    "闪避值提高 #%"
    ],
    "zh_hant": [
     "增加#%閃避值"
@@ -4591,7 +4659,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Evasion Rating"
+     ],
+     "zh_hans": [
+      "该装备的闪避值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%閃避值"
+     ],
+     "ranges": [
+      [
+       27.0,
+       32.0
+      ]
+     ]
+    }
+   ]
   },
   "IncreasedEvasionRatingPercent5": {
    "id": "IncreasedEvasionRatingPercent5",
@@ -4610,7 +4697,7 @@
     ]
    ],
    "zh_hans": [
-    "该装备的闪避值提高 #%"
+    "闪避值提高 #%"
    ],
    "zh_hant": [
     "增加#%閃避值"
@@ -4624,7 +4711,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Evasion Rating"
+     ],
+     "zh_hans": [
+      "该装备的闪避值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%閃避值"
+     ],
+     "ranges": [
+      [
+       33.0,
+       38.0
+      ]
+     ]
+    }
+   ]
   },
   "IncreasedEvasionRatingPercent6": {
    "id": "IncreasedEvasionRatingPercent6",
@@ -4643,7 +4749,7 @@
     ]
    ],
    "zh_hans": [
-    "该装备的闪避值提高 #%"
+    "闪避值提高 #%"
    ],
    "zh_hant": [
     "增加#%閃避值"
@@ -4657,7 +4763,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Evasion Rating"
+     ],
+     "zh_hans": [
+      "该装备的闪避值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%閃避值"
+     ],
+     "ranges": [
+      [
+       39.0,
+       44.0
+      ]
+     ]
+    }
+   ]
   },
   "IncreasedEvasionRatingPercent7": {
    "id": "IncreasedEvasionRatingPercent7",
@@ -4676,7 +4801,7 @@
     ]
    ],
    "zh_hans": [
-    "该装备的闪避值提高 #%"
+    "闪避值提高 #%"
    ],
    "zh_hant": [
     "增加#%閃避值"
@@ -4690,7 +4815,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Evasion Rating"
+     ],
+     "zh_hans": [
+      "该装备的闪避值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%閃避值"
+     ],
+     "ranges": [
+      [
+       45.0,
+       50.0
+      ]
+     ]
+    }
+   ]
   },
   "IncreasedEnergyShieldPercent1": {
    "id": "IncreasedEnergyShieldPercent1",
@@ -4943,7 +5087,7 @@
     "所有法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部法術技能等級+#"
+    "+#全部法術技能等級"
    ],
    "affix": {
     "en": "of the Mage",
@@ -4954,7 +5098,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Spell Skills"
+     ],
+     "zh_hans": [
+      "所有法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalSpellGemsLevel2": {
    "id": "GlobalSpellGemsLevel2",
@@ -4976,7 +5139,7 @@
     "所有法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部法術技能等級+#"
+    "+#全部法術技能等級"
    ],
    "affix": {
     "en": "of the Enchanter",
@@ -4987,7 +5150,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Spell Skills"
+     ],
+     "zh_hans": [
+      "所有法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalSpellGemsLevel3": {
    "id": "GlobalSpellGemsLevel3",
@@ -5009,7 +5191,7 @@
     "所有法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部法術技能等級+#"
+    "+#全部法術技能等級"
    ],
    "affix": {
     "en": "of the Sorcerer",
@@ -5020,7 +5202,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Spell Skills"
+     ],
+     "zh_hans": [
+      "所有法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalMinionSpellSkillGemLevel1": {
    "id": "GlobalMinionSpellSkillGemLevel1",
@@ -5042,7 +5243,7 @@
     "所有召唤生物技能等级 +#"
    ],
    "zh_hant": [
-    "全部召喚物技能等級+#"
+    "+#全部召喚物技能等級"
    ],
    "affix": {
     "en": "of the Taskmaster",
@@ -5053,7 +5254,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Minion Skills"
+     ],
+     "zh_hans": [
+      "所有召唤生物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部召喚物技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalMinionSpellSkillGemLevel2": {
    "id": "GlobalMinionSpellSkillGemLevel2",
@@ -5075,7 +5295,7 @@
     "所有召唤生物技能等级 +#"
    ],
    "zh_hant": [
-    "全部召喚物技能等級+#"
+    "+#全部召喚物技能等級"
    ],
    "affix": {
     "en": "of the Despot",
@@ -5086,7 +5306,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Minion Skills"
+     ],
+     "zh_hans": [
+      "所有召唤生物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部召喚物技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalMinionSpellSkillGemLevel3": {
    "id": "GlobalMinionSpellSkillGemLevel3",
@@ -5108,7 +5347,7 @@
     "所有召唤生物技能等级 +#"
    ],
    "zh_hant": [
-    "全部召喚物技能等級+#"
+    "+#全部召喚物技能等級"
    ],
    "affix": {
     "en": "of the Overseer",
@@ -5119,7 +5358,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Minion Skills"
+     ],
+     "zh_hans": [
+      "所有召唤生物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部召喚物技能等級+#"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalTrapSkillGemLevel1": {
    "id": "GlobalTrapSkillGemLevel1",
@@ -5339,7 +5597,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Archer",
@@ -5350,7 +5608,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalProjectileSkillGemLevel2": {
    "id": "GlobalProjectileSkillGemLevel2",
@@ -5372,7 +5649,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Fletcher",
@@ -5383,7 +5660,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalProjectileSkillGemLevel3": {
    "id": "GlobalProjectileSkillGemLevel3",
@@ -5405,7 +5701,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Sharpshooter",
@@ -5416,7 +5712,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ]
+    }
+   ]
   },
   "LifeRegeneration1": {
    "id": "LifeRegeneration1",
@@ -6388,7 +6703,7 @@
    "ranges": [
     [
      35.0,
-     38.0
+     40.0
     ]
    ],
    "zh_hans": [
@@ -7390,8 +7705,8 @@
    ],
    "ranges": [
     [
-     3.0,
-     7.0
+     9.0,
+     14.0
     ]
    ],
    "zh_hans": [
@@ -7423,8 +7738,8 @@
    ],
    "ranges": [
     [
-     8.0,
-     12.0
+     15.0,
+     20.0
     ]
    ],
    "zh_hans": [
@@ -7456,8 +7771,8 @@
    ],
    "ranges": [
     [
-     13.0,
-     17.0
+     21.0,
+     26.0
     ]
    ],
    "zh_hans": [
@@ -7489,8 +7804,8 @@
    ],
    "ranges": [
     [
-     18.0,
-     22.0
+     27.0,
+     32.0
     ]
    ],
    "zh_hans": [
@@ -7522,8 +7837,8 @@
    ],
    "ranges": [
     [
-     23.0,
-     26.0
+     33.0,
+     38.0
     ]
    ],
    "zh_hans": [
@@ -7555,8 +7870,8 @@
    ],
    "ranges": [
     [
-     27.0,
-     30.0
+     39.0,
+     45.0
     ]
    ],
    "zh_hans": [
@@ -7622,7 +7937,7 @@
    "ranges": [
     [
      13.0,
-     15.0
+     14.0
     ]
    ],
    "zh_hans": [
@@ -7654,8 +7969,8 @@
    ],
    "ranges": [
     [
-     16.0,
-     18.0
+     15.0,
+     16.0
     ]
    ],
    "zh_hans": [
@@ -7687,8 +8002,8 @@
    ],
    "ranges": [
     [
-     19.0,
-     21.0
+     17.0,
+     18.0
     ]
    ],
    "zh_hans": [
@@ -7720,8 +8035,8 @@
    ],
    "ranges": [
     [
-     22.0,
-     24.0
+     19.0,
+     20.0
     ]
    ],
    "zh_hans": [
@@ -7753,8 +8068,8 @@
    ],
    "ranges": [
     [
-     25.0,
-     28.0
+     21.0,
+     24.0
     ]
    ],
    "zh_hans": [
@@ -8386,8 +8701,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     15.0
+     15.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -8538,7 +8853,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Skill Effect Duration"
+     ],
+     "zh_hans": [
+      "技能效果持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%技能效果持續時間"
+     ],
+     "ranges": [
+      [
+       8.0,
+       12.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModArmourJewelleryKurgalSuffixColdChaosResistance": {
    "id": "AbyssModArmourJewelleryKurgalSuffixColdChaosResistance",
@@ -9167,7 +9501,26 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Physical Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%物理伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%物理傷害的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeAmuletAnaemiaOnHit": {
    "id": "GenesisTreeAmuletAnaemiaOnHit",
@@ -9177,8 +9530,7 @@
    "generation_type": "1",
    "level": 1,
    "en": [
-    "Inflict Anaemia on Hit",
-    "Anaemia allows +# Corrupted Blood debuffs to be inflicted on enemies"
+    "Inflict Anaemia on Hit, increasing additional Life Loss from Corrupted Blood by #%"
    ],
    "ranges": [
     [
@@ -9187,12 +9539,10 @@
     ]
    ],
    "zh_hans": [
-    "击中时施加贫血",
-    "贫血使敌人可被额外施加 +# 层腐化之血减益"
+    "击中时施加贫血，使腐化之血造成的额外生命损失提高 #%"
    ],
    "zh_hant": [
-    "擊中時施加缺血",
-    "缺血允許敵人被施加+#層腐化之血減益"
+    "擊中時施加缺血，增加#%腐化之血造成的額外生命失去"
    ],
    "affix": {
     "en": "Uul-Netol's",
@@ -9203,7 +9553,29 @@
     "breach_otherworldly"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Inflict Anaemia on Hit",
+      "Anaemia allows +# Corrupted Blood debuffs to be inflicted on enemies"
+     ],
+     "zh_hans": [
+      "击中时施加贫血",
+      "贫血使敌人可被额外施加 +# 层腐化之血减益"
+     ],
+     "zh_hant": [
+      "擊中時施加缺血",
+      "缺血允許敵人被施加+#層腐化之血減益"
+     ],
+     "ranges": [
+      [
+       2.0,
+       3.0
+      ]
+     ]
+    }
+   ]
   },
   "GenesisTreeFireSpellBaseCriticalChance": {
    "id": "GenesisTreeFireSpellBaseCriticalChance",
@@ -9817,7 +10189,7 @@
     "LocalMaximumQuality"
    ],
    "generation_type": "1",
-   "level": 1,
+   "level": 72,
    "en": [
     "+#% to Maximum Quality"
    ],
@@ -9959,12 +10331,29 @@
     {
      "en": "# Prefix Modifier allowed",
      "zh_hans": "允许的前缀 #",
+     "zh_hant": "允許#條前綴"
+    },
+    {
+     "en": "# Suffix Modifier allowed",
+     "zh_hans": "允许的后缀 #",
+     "zh_hant": "允許#條後綴"
+    }
+   ],
+   "previous": [
+    {
+     "en": "# Prefix Modifier allowed",
+     "zh_hans": "允许的前缀 #",
      "zh_hant": "允許前綴#"
     },
     {
      "en": "# Suffix Modifier allowed",
      "zh_hans": "允许的后缀 #",
      "zh_hant": "允許後綴#"
+    },
+    {
+     "en": "Grants Skill: Level 12 Cast on Dodge",
+     "zh_hans": "获得技能: 等级 12 翻滚时施放",
+     "zh_hant": "賦予技能: 等級 12 閃避時施放"
     }
    ]
   },
@@ -10036,6 +10425,13 @@
     {
      "en": "# Suffix Modifier allowed",
      "zh_hans": "允许的后缀 #",
+     "zh_hant": "允許#條後綴"
+    }
+   ],
+   "previous": [
+    {
+     "en": "# Suffix Modifier allowed",
+     "zh_hans": "允许的后缀 #",
      "zh_hant": "允許後綴#"
     }
    ]
@@ -10045,6 +10441,18 @@
    "zh_hans": "暮色项链",
    "zh_hant": "幽暗項鍊",
    "implicits": [
+    {
+     "en": "+# Prefix Modifier allowed",
+     "zh_hans": "允许的前缀 +#",
+     "zh_hant": "允許+#條前綴"
+    },
+    {
+     "en": "# Suffix Modifier allowed",
+     "zh_hans": "允许的后缀 #",
+     "zh_hant": "允許#條後綴"
+    }
+   ],
+   "previous": [
     {
      "en": "+# Prefix Modifier allowed",
      "zh_hans": "允许的前缀 +#",
@@ -10062,6 +10470,18 @@
    "zh_hans": "薄暮项链",
    "zh_hant": "黃昏項鍊",
    "implicits": [
+    {
+     "en": "# Prefix Modifier allowed",
+     "zh_hans": "允许的前缀 #",
+     "zh_hant": "允許#條前綴"
+    },
+    {
+     "en": "+# Suffix Modifier allowed",
+     "zh_hans": "允许的后缀 +#",
+     "zh_hant": "允許+#條後綴"
+    }
+   ],
+   "previous": [
     {
      "en": "# Prefix Modifier allowed",
      "zh_hans": "允许的前缀 #",
@@ -10152,6 +10572,11 @@
      "en": "Grants Skill: Level 11 Magma Barrier",
      "zh_hans": "获得技能: 等级 11 岩浆屏障",
      "zh_hant": "賦予技能: 等級 11 熔岩屏障"
+    },
+    {
+     "en": "Grants Skill: Level 11 Arcane Parry",
+     "zh_hans": "获得技能: 等级 11 奥术招架",
+     "zh_hant": "賦予技能: 等級 11 祕法招架"
     },
     {
      "en": "Grants Skill: Level 11 Raging Spirits",
@@ -10289,6 +10714,33 @@
      "zh_hant": "賦予技能: 等級 11 木質外膚"
     },
     {
+     "en": "Grants Skill: Level 11 Seething Metal",
+     "zh_hans": "获得技能: 等级 11 沸腾金属",
+     "zh_hant": "賦予技能: 等級 11 狂躁金屬"
+    },
+    {
+     "en": "Grants Skill: Level 11 Scrap Collector",
+     "zh_hans": "获得技能: 等级 11 废料回收",
+     "zh_hant": "賦予技能: 等級 11 碎屑回收"
+    },
+    {
+     "en": "Grants Skill: Level 11 Jagged Edge",
+     "zh_hans": "获得技能: 等级 11 锯齿锋刃",
+     "zh_hant": "賦予技能: 等級 11 裂碎刺刃"
+    },
+    {
+     "en": "Grants Skill: Level 11 Spirits of Solerai",
+     "zh_hans": "获得技能: 等级 11 索瑞之灵",
+     "zh_hant": "賦予技能: 等級 11 索拉萊之魂"
+    },
+    {
+     "en": "# Prefix Modifier allowed",
+     "zh_hans": "允许的前缀 #",
+     "zh_hant": "允許#條前綴"
+    }
+   ],
+   "previous": [
+    {
      "en": "# Prefix Modifier allowed",
      "zh_hans": "允许的前缀 #",
      "zh_hant": "允許前綴#"
@@ -10339,6 +10791,18 @@
     {
      "en": "+# Prefix Modifiers allowed",
      "zh_hans": "允许的前缀 +#",
+     "zh_hant": "允許+#條前綴"
+    },
+    {
+     "en": "# Suffix Modifiers allowed",
+     "zh_hans": "允许的后缀 #",
+     "zh_hant": "允許#條後綴"
+    }
+   ],
+   "previous": [
+    {
+     "en": "+# Prefix Modifiers allowed",
+     "zh_hans": "允许的前缀 +#",
      "zh_hant": "允許前綴+#"
     },
     {
@@ -10379,14 +10843,36 @@
      "zh_hant": "賦予技能: 等級 11 獻祭"
     },
     {
-     "en": "Grants Skill: Level 11 Mirage Archer",
-     "zh_hans": "获得技能: 等级 11 幻影射手",
-     "zh_hant": "賦予技能: 等級 11 幻影射手"
+     "en": "Grants Skill: Level 11 Projected Mirage",
+     "zh_hans": "获得技能: 等级 11 蜃影射手",
+     "zh_hant": "賦予技能: 等級 11 幻影投射"
     },
     {
      "en": "Grants Skill: Level 11 Feral Invocation",
      "zh_hans": "获得技能: 等级 11 野性召唤",
      "zh_hant": "賦予技能: 等級 11 野性祈求"
+    },
+    {
+     "en": "Grants Skill: Level 11 Grim Bargain",
+     "zh_hans": "获得技能: 等级 11 黑暗交易",
+     "zh_hant": "賦予技能: 等級 11 幽冥血契"
+    },
+    {
+     "en": "Grants Skill: Level 11 Cloak of Darkness",
+     "zh_hans": "获得技能: 等级 11 黑暗斗篷",
+     "zh_hant": "賦予技能: 等級 11 Cloak of Darkness"
+    },
+    {
+     "en": "# Suffix Modifier allowed",
+     "zh_hans": "允许的后缀 #",
+     "zh_hant": "允許#條後綴"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Level 11 Mirage Archer",
+     "zh_hans": "获得技能: 等级 11 幻影射手",
+     "zh_hant": "賦予技能: 等級 11 幻影射手"
     },
     {
      "en": "# Suffix Modifier allowed",
@@ -10422,6 +10908,13 @@
      "zh_hans": "+# 符文结界上限",
      "zh_hant": "+#最大符文保護"
     },
+    {
+     "en": "+# to Level of all Cold Skills",
+     "zh_hans": "所有冰霜技能等级 +#",
+     "zh_hant": "+#全部冰冷技能等級"
+    }
+   ],
+   "previous": [
     {
      "en": "+# to Level of all Cold Skills",
      "zh_hans": "所有冰霜技能等级 +#",
@@ -10485,6 +10978,18 @@
     {
      "en": "# Prefix Modifiers allowed",
      "zh_hans": "允许的前缀 #",
+     "zh_hant": "允許#條前綴"
+    },
+    {
+     "en": "+# Suffix Modifiers allowed",
+     "zh_hans": "允许的后缀 +#",
+     "zh_hant": "允許+#條後綴"
+    }
+   ],
+   "previous": [
+    {
+     "en": "# Prefix Modifiers allowed",
+     "zh_hans": "允许的前缀 #",
      "zh_hant": "允許前綴#"
     },
     {
@@ -10499,6 +11004,13 @@
    "zh_hans": "畸变项链",
    "zh_hant": "扭曲項鍊",
    "implicits": [
+    {
+     "en": "# Prefix Modifier allowed",
+     "zh_hans": "允许的前缀 #",
+     "zh_hant": "允許#條前綴"
+    }
+   ],
+   "previous": [
     {
      "en": "# Prefix Modifier allowed",
      "zh_hans": "允许的前缀 #",
@@ -10665,14 +11177,21 @@
      "zh_hant": "+#%全元素抗性"
     },
     {
-     "en": "#% increased amount of Life Leeched",
-     "zh_hans": "生命偷取量提高 #%",
-     "zh_hant": "增加#%生命偷取量"
+     "en": "Leech #% of Physical Attack Damage as Life",
+     "zh_hans": "物理攻击伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理攻擊傷害偷取生命"
     },
     {
      "en": "#% increased Damage while Leeching",
      "zh_hans": "偷取时伤害提高 #%",
      "zh_hant": "偷取時增加#%傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased amount of Life Leeched",
+     "zh_hans": "生命偷取量提高 #%",
+     "zh_hant": "增加#%生命偷取量"
     }
    ]
   },
@@ -11049,11 +11568,6 @@
    },
    "implicits": [
     {
-     "en": "Grants Skill: Level 11 Future-Past",
-     "zh_hans": "获得技能: 等级 11 未来的过去",
-     "zh_hant": "賦予技能: 等級 11 未來昔日"
-    },
-    {
      "en": "+# to all Attributes",
      "zh_hans": "+# 全属性",
      "zh_hant": "+#點全部能力值"
@@ -11074,6 +11588,18 @@
      "en": "Cannot be Blinded",
      "zh_hans": "免疫致盲",
      "zh_hant": "不會被致盲"
+    },
+    {
+     "en": "Inevitable Attack Critical Hits",
+     "zh_hans": "命定攻击暴击",
+     "zh_hant": "絕對暴擊"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Level 11 Future-Past",
+     "zh_hans": "获得技能: 等级 11 未来的过去",
+     "zh_hant": "賦予技能: 等級 11 未來昔日"
     }
    ]
   },
@@ -11181,6 +11707,11 @@
    },
    "implicits": [
     {
+     "en": "Grants Skill: Level 15 Warmth",
+     "zh_hans": "获得技能: 等级 15 温暖",
+     "zh_hant": "賦予技能: 等級 15 溫暖"
+    },
+    {
      "en": "# Life Regeneration per second",
      "zh_hans": "生命每秒再生 #",
      "zh_hant": "#每秒生命回復"
@@ -11207,6 +11738,13 @@
      "zh_hans": "生命回复无效",
      "zh_hant": "不會套用至來自回復的生命恢復"
     },
+    {
+     "en": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+     "zh_hans": "每 4 秒，生命再生每秒每恢复 0.5 点生命，就恢复 4 点生命",
+     "zh_hant": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration"
+    }
+   ],
+   "previous": [
     {
      "en": "Every 4 seconds, Recover 1 Life for every # Life Recovery per second from Regeneration",
      "zh_hans": "每隔 4 秒，恢复中每有 # 点每秒生命回复，为你回复 1 点生命",
@@ -11273,6 +11811,11 @@
     "zh_hant": "海玉護身符"
    },
    "implicits": [
+    {
+     "en": "Grants Skill: Level 9 Self Sacrifice",
+     "zh_hans": "获得技能: 等级 9 自我牺牲",
+     "zh_hant": "賦予技能: 等級 9 自我獻祭"
+    },
     {
      "en": "+# to Intelligence",
      "zh_hans": "+# 智慧",
@@ -11455,6 +11998,11 @@
    },
    "implicits": [
     {
+     "en": "Grants Skill: Level 5 Empower Medallion",
+     "zh_hans": "获得技能: 等级 5 强能徽章",
+     "zh_hant": "賦予技能: 等級 5 強化聖徽"
+    },
+    {
      "en": "+# to maximum Energy Shield",
      "zh_hans": "+# 能量护盾上限",
      "zh_hant": "+#最大能量護盾"
@@ -11480,6 +12028,11 @@
      "en": "#% increased Damage",
      "zh_hans": "伤害提高 #%",
      "zh_hant": "增加#%傷害"
+    },
+    {
+     "en": "Incubating a New Modifier",
+     "zh_hans": "Incubating a New Modifier",
+     "zh_hant": "Incubating a New Modifier"
     }
    ]
   },
@@ -11550,6 +12103,23 @@
      "zh_hant": "增加#%施法速度"
     },
     {
+     "en": "#% increased Mana Cost Efficiency",
+     "zh_hans": "魔力消耗效能提高 #%",
+     "zh_hant": "增加#%魔力消耗效用"
+    },
+    {
+     "en": "+#% to Block chance per 10% of maximum Mana you have",
+     "zh_hans": "每 10% 魔力上限使格挡几率 +#%",
+     "zh_hant": "你每擁有10%最大魔力，即+#%格擋率"
+    },
+    {
+     "en": "Lose #% of your maximum Mana when you Block",
+     "zh_hans": "格挡时失去魔力上限的 #%",
+     "zh_hant": "當你格擋時，你損失#%最大魔力"
+    }
+   ],
+   "previous": [
+    {
      "en": "+#% to Block Chance while holding a Focus",
      "zh_hans": "装备法器时格挡几率 +#%",
      "zh_hant": "手持法器時，+#%至格擋機率"
@@ -11616,6 +12186,11 @@
      "en": "#% increased Evasion Rating if you've Dodge Rolled Recently",
      "zh_hans": "若你近期使用过闪避翻滚，闪避值提高 #%",
      "zh_hant": "若你近期用過閃避翻滾，增加#%閃避值"
+    },
+    {
+     "en": "Skills which leap into the air grant Agility when you land",
+     "zh_hans": "会跳跃的技能在落地时提供敏捷",
+     "zh_hant": "會躍至空中的技能會於落地時賦予你靈敏"
     }
    ]
   },
@@ -11723,6 +12298,11 @@
    },
    "implicits": [
     {
+     "en": "Grants Skill: Heart of Ice",
+     "zh_hans": "获得技能: 冰雪之心",
+     "zh_hant": "賦予技能: 冰雪之心"
+    },
+    {
      "en": "+# to Intelligence",
      "zh_hans": "+# 智慧",
      "zh_hant": "+#點智慧"
@@ -11735,14 +12315,21 @@
      "zh_hant": "+#%冰冷抗性"
     },
     {
-     "en": "Damage Penetrates #% Cold Resistance",
-     "zh_hans": "伤害穿透 #% 冰霜抗性",
-     "zh_hant": "傷害穿透#%冰冷抗性"
+     "en": "Hits treat Frozen Enemy Monster Elemental Resistance values as inverted",
+     "zh_hans": "击中将冻结的敌方怪物的元素抗性值视作反转",
+     "zh_hant": "擊中冰凍敵人時視怪物元素抗性數值為顛倒"
     },
     {
      "en": "Blind Chilled enemies on Hit",
      "zh_hans": "击中冰缓的敌人时使其致盲",
      "zh_hant": "擊中受冰緩敵人時致盲"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Damage Penetrates #% Cold Resistance",
+     "zh_hans": "伤害穿透 #% 冰霜抗性",
+     "zh_hant": "傷害穿透#%冰冷抗性"
     }
    ]
   },
@@ -11831,7 +12418,9 @@
      "en": "Consume all Power Charges every 8 seconds to cause Mana Flasks to gain # Flask Charges per Power Charge Consumed",
      "zh_hans": "每 8 秒消耗所有暴击球，每消耗一个暴击球，魔力药剂获得 # 点药剂充能",
      "zh_hant": "每8秒消耗所有暴擊球，以使所有魔力藥劑根據每一消耗的暴擊球獲得#藥劑充能"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "feast of entropy surge [1]",
      "zh_hant": "feast of entropy surge [1]"
@@ -11879,6 +12468,52 @@
      "en": "Avatar of Fire",
      "zh_hans": "火之化身",
      "zh_hant": "火之化身"
+    }
+   ]
+  },
+  "Yoke_of_Suffering": {
+   "en": "Yoke of Suffering",
+   "zh_hans": "苦难羁绊",
+   "zh_hant": "磨難之軛",
+   "base": {
+    "en": "Bloodstone Amulet",
+    "zh_hans": "血岩项链",
+    "zh_hant": "血石項鍊"
+   },
+   "implicits": [
+    {
+     "en": "+# to maximum Life",
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+#% to all Elemental Resistances",
+     "zh_hans": "所有元素抗性 +#%",
+     "zh_hant": "+#%全元素抗性"
+    },
+    {
+     "en": "#% increased Elemental Damage",
+     "zh_hans": "元素伤害提高 #%",
+     "zh_hant": "增加#%元素傷害"
+    },
+    {
+     "en": "Enemies take #% increased Damage for each Elemental Ailment type among",
+     "zh_hant": "你對敵人施加的異常狀態中每有一種元素異常狀態，增加#%"
+    },
+    {
+     "en": "your Ailments on them",
+     "zh_hant": "敵人承受的傷害"
+    },
+    {
+     "en": "Enemies take #% increased Damage for each Elemental Ailment type among\nyour Ailments on them",
+     "zh_hans": "敌人每受到一种你施加的元素异常状态类型影响，\n其受到的伤害提高 #%"
+    },
+    {
+     "en": "#% reduced Duration of Ignite, Shock and Chill on Enemies",
+     "zh_hans": "敌人受到的点燃、感电和冰缓持续时间缩短 #%",
+     "zh_hant": "減少#%敵人身上的點燃、感電和冰緩持續時間"
     }
    ]
   }

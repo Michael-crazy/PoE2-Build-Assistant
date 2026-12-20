@@ -261,7 +261,8 @@ def main(argv=None):
     previous = json.loads(args.out.read_text(encoding="utf-8")) if args.out.is_file() else {}
     table, report, sources = build(fetcher, need, args.fetch, args.limit, items=items)
     # Pages read in an earlier run stay (their names may be translated now and no longer "needed").
-    for section in ("nodes", "items"):
+    # A list page that could not be read (--offline) leaves its earlier entries.
+    for section in ["nodes", "items"] + [s for s in ("notables", "ascendancies") if not table[s]]:
         for key, entry in (previous.get(section) or {}).items():
             table[section].setdefault(key, entry)
     old_sources = {s.get("url"): s for s in (previous.get("metadata") or {}).get("sources", [])}

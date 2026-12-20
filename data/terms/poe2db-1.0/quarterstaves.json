@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Quarterstaves",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Quarterstaves",
     "file": "us/Quarterstaves.html",
-    "fetched": "2026-12-18T17:13:25+08:00"
+    "fetched": "2026-12-20T11:32:40+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Quarterstaves",
     "file": "cn/Quarterstaves.html",
-    "fetched": "2026-12-18T17:13:30+08:00"
+    "fetched": "2026-12-20T11:32:44+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Quarterstaves",
     "file": "tw/Quarterstaves.html",
-    "fetched": "2026-12-18T17:13:35+08:00"
+    "fetched": "2026-12-20T11:32:49+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -37,23 +37,33 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 8,
+   "mismatches": 6,
    "mods": 216,
    "socketables": 99,
    "base_types": 39,
-   "uniques": 6,
+   "uniques": 8,
    "page_entries": 420,
    "pob_joined": 216,
    "pob_text_differs": 1,
    "missing_in_pob": 0,
-   "pob_only": 348,
+   "pob_only": 352,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 41,
+     "differ": 13,
+     "absent": 6
+    },
+    "names": {
+     "agree": 31,
+     "differ": 0,
+     "absent": 14
+    }
+   },
    "kept_from_previous": {
     "mods": 15,
-    "base_types": 1,
-    "uniques": 1
+    "base_types": 1
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "AbyssModGenWeaponAmanamuPrefixFirePenetration": {
@@ -64,7 +74,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Fire Resistance"
+    "Hits with this Weapon Penetrate #% Fire Resistance"
    ],
    "ranges": [
     [
@@ -73,10 +83,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的火焰抗性"
+    "使用该武器击中时穿透 #% 的火焰抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的火焰抗性"
+    "以此武器造成的擊中會穿透#%火焰抗性"
    ],
    "affix": {
     "en": "Amanamu's",
@@ -87,7 +97,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Fire Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的火焰抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的火焰抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
    "id": "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
@@ -130,7 +159,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Cold Resistance"
+    "Hits with this Weapon Penetrate #% Cold Resistance"
    ],
    "ranges": [
     [
@@ -139,10 +168,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的冰霜抗性"
+    "使用该武器击中时穿透 #% 的冰霜抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的冰冷抗性"
+    "以此武器造成的擊中會穿透#%冰冷抗性"
    ],
    "affix": {
     "en": "Kurgal's",
@@ -153,7 +182,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Cold Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的冰霜抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的冰冷抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
    "id": "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
@@ -196,7 +244,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Lightning Resistance"
+    "Hits with this Weapon Penetrate #% Lightning Resistance"
    ],
    "ranges": [
     [
@@ -205,10 +253,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的闪电抗性"
+    "使用该武器击中时穿透 #% 的闪电抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的閃電抗性"
+    "以此武器造成的擊中會穿透#%閃電抗性"
    ],
    "affix": {
     "en": "Ulaman's",
@@ -219,7 +267,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Lightning Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的闪电抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的閃電抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
    "id": "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
@@ -1106,8 +1173,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -1458,8 +1525,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -2245,7 +2312,7 @@
     "所有攻击技能等级 +#"
    ],
    "zh_hant": [
-    "全部攻擊技能等級+#"
+    "+#全部攻擊技能等級"
    ],
    "sections": [
     "perfect_essence"
@@ -2257,7 +2324,26 @@
      "zh_hant": "完美戰鬥精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部攻擊技能等級+#"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraCold2H": {
    "id": "EssenceDamageasExtraCold2H",
@@ -2291,7 +2377,26 @@
      "zh_hant": "完美寒冰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraFire2H": {
    "id": "EssenceDamageasExtraFire2H",
@@ -2325,7 +2430,26 @@
      "zh_hant": "完美烈焰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraLightning2H": {
    "id": "EssenceDamageasExtraLightning2H",
@@ -2359,7 +2483,26 @@
      "zh_hant": "完美電能精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraPhysical2H": {
    "id": "EssenceDamageasExtraPhysical2H",
@@ -2393,7 +2536,26 @@
      "zh_hant": "完美磨礪精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceOnslaughtonKill1": {
    "id": "EssenceOnslaughtonKill1",
@@ -3510,12 +3672,12 @@
    ],
    "ranges": [
     [
-     112.0,
-     124.0
+     102.0,
+     114.0
     ],
     [
-     168.0,
-     189.0
+     154.0,
+     173.0
     ]
    ],
    "zh_hans": [
@@ -3551,8 +3713,8 @@
      8.0
     ],
     [
-     9.0,
-     14.0
+     8.0,
+     13.0
     ]
    ],
    "zh_hans": [
@@ -3591,8 +3753,8 @@
         8.0
        ],
        [
-        9.0,
-        14.0
+        8.0,
+        13.0
        ]
       ]
      }
@@ -3612,12 +3774,12 @@
    ],
    "ranges": [
     [
-     10.0,
-     14.0
+     9.0,
+     13.0
     ],
     [
-     15.0,
-     23.0
+     14.0,
+     22.0
     ]
    ],
    "zh_hans": [
@@ -3649,12 +3811,12 @@
    ],
    "ranges": [
     [
-     16.0,
-     23.0
+     15.0,
+     22.0
     ],
     [
-     25.0,
-     35.0
+     23.0,
+     32.0
     ]
    ],
    "zh_hans": [
@@ -3686,12 +3848,12 @@
    ],
    "ranges": [
     [
-     25.0,
-     30.0
+     23.0,
+     28.0
     ],
     [
-     38.0,
-     46.0
+     35.0,
+     43.0
     ]
    ],
    "zh_hans": [
@@ -3726,12 +3888,12 @@
       ],
       "ranges": [
        [
-        25.0,
-        30.0
+        23.0,
+        28.0
        ],
        [
-        38.0,
-        46.0
+        35.0,
+        43.0
        ]
       ]
      }
@@ -3751,12 +3913,12 @@
    ],
    "ranges": [
     [
-     32.0,
-     43.0
+     29.0,
+     40.0
     ],
     [
-     49.0,
-     66.0
+     45.0,
+     61.0
     ]
    ],
    "zh_hans": [
@@ -3788,12 +3950,12 @@
    ],
    "ranges": [
     [
-     46.0,
-     57.0
+     42.0,
+     53.0
     ],
     [
-     70.0,
-     88.0
+     64.0,
+     81.0
     ]
    ],
    "zh_hans": [
@@ -3828,12 +3990,12 @@
       ],
       "ranges": [
        [
-        46.0,
-        57.0
+        42.0,
+        53.0
        ],
        [
-        70.0,
-        88.0
+        64.0,
+        81.0
        ]
       ]
      }
@@ -3853,12 +4015,12 @@
    ],
    "ranges": [
     [
-     60.0,
-     80.0
+     55.0,
+     74.0
     ],
     [
-     92.0,
-     121.0
+     84.0,
+     111.0
     ]
    ],
    "zh_hans": [
@@ -3890,12 +4052,12 @@
    ],
    "ranges": [
     [
-     84.0,
-     107.0
+     77.0,
+     98.0
     ],
     [
-     126.0,
-     161.0
+     115.0,
+     148.0
     ]
    ],
    "zh_hans": [
@@ -3964,12 +4126,12 @@
    ],
    "ranges": [
     [
-     135.0,
-     156.0
+     123.0,
+     143.0
     ],
     [
-     205.0,
-     236.0
+     187.0,
+     216.0
     ]
    ],
    "zh_hans": [
@@ -4001,12 +4163,12 @@
    ],
    "ranges": [
     [
-     6.0,
+     5.0,
      9.0
     ],
     [
-     10.0,
-     16.0
+     9.0,
+     15.0
     ]
    ],
    "zh_hans": [
@@ -4041,12 +4203,12 @@
       ],
       "ranges": [
        [
-        6.0,
+        5.0,
         9.0
        ],
        [
-        10.0,
-        16.0
+        9.0,
+        15.0
        ]
       ]
      }
@@ -4066,12 +4228,12 @@
    ],
    "ranges": [
     [
-     11.0,
-     17.0
+     10.0,
+     16.0
     ],
     [
-     19.0,
-     28.0
+     17.0,
+     26.0
     ]
    ],
    "zh_hans": [
@@ -4103,12 +4265,12 @@
    ],
    "ranges": [
     [
-     19.0,
-     27.0
+     17.0,
+     25.0
     ],
     [
-     30.0,
-     42.0
+     27.0,
+     39.0
     ]
    ],
    "zh_hans": [
@@ -4140,12 +4302,12 @@
    ],
    "ranges": [
     [
-     30.0,
-     37.0
+     27.0,
+     34.0
     ],
     [
-     45.0,
-     56.0
+     41.0,
+     52.0
     ]
    ],
    "zh_hans": [
@@ -4180,12 +4342,12 @@
       ],
       "ranges": [
        [
-        30.0,
-        37.0
+        27.0,
+        34.0
        ],
        [
-        45.0,
-        56.0
+        41.0,
+        52.0
        ]
       ]
      }
@@ -4205,12 +4367,12 @@
    ],
    "ranges": [
     [
-     39.0,
-     53.0
+     36.0,
+     49.0
     ],
     [
-     59.0,
-     80.0
+     54.0,
+     74.0
     ]
    ],
    "zh_hans": [
@@ -4242,12 +4404,12 @@
    ],
    "ranges": [
     [
-     56.0,
-     70.0
+     51.0,
+     64.0
     ],
     [
-     84.0,
-     107.0
+     77.0,
+     98.0
     ]
    ],
    "zh_hans": [
@@ -4268,7 +4430,7 @@
    "essences": [
     {
      "en": "Greater Essence of Flames",
-     "zh_hans": "强效火焰精华",
+     "zh_hans": "强效烈焰精华",
      "zh_hant": "高階烈焰精髓",
      "line": {
       "en": [
@@ -4282,12 +4444,12 @@
       ],
       "ranges": [
        [
-        56.0,
-        70.0
+        51.0,
+        64.0
        ],
        [
-        84.0,
-        107.0
+        77.0,
+        98.0
        ]
       ]
      }
@@ -4307,12 +4469,12 @@
    ],
    "ranges": [
     [
-     73.0,
-     97.0
+     67.0,
+     89.0
     ],
     [
-     112.0,
-     149.0
+     102.0,
+     137.0
     ]
    ],
    "zh_hans": [
@@ -4344,12 +4506,12 @@
    ],
    "ranges": [
     [
-     102.0,
-     130.0
+     93.0,
+     119.0
     ],
     [
-     155.0,
-     198.0
+     142.0,
+     182.0
     ]
    ],
    "zh_hans": [
@@ -4382,11 +4544,11 @@
    "ranges": [
     [
      1.0,
-     19.0
+     18.0
     ],
     [
-     310.0,
-     358.0
+     283.0,
+     328.0
     ]
    ],
    "zh_hans": [
@@ -4422,7 +4584,7 @@
      1.0
     ],
     [
-     7.0,
+     6.0,
      10.0
     ]
    ],
@@ -4459,8 +4621,8 @@
      2.0
     ],
     [
-     19.0,
-     27.0
+     17.0,
+     25.0
     ]
    ],
    "zh_hans": [
@@ -4499,8 +4661,8 @@
         2.0
        ],
        [
-        19.0,
-        27.0
+        17.0,
+        25.0
        ]
       ]
      }
@@ -4524,8 +4686,8 @@
      3.0
     ],
     [
-     31.0,
-     43.0
+     28.0,
+     40.0
     ]
    ],
    "zh_hans": [
@@ -4561,8 +4723,8 @@
      4.0
     ],
     [
-     53.0,
-     76.0
+     48.0,
+     70.0
     ]
    ],
    "zh_hans": [
@@ -4598,8 +4760,8 @@
      4.0
     ],
     [
-     80.0,
-     88.0
+     73.0,
+     81.0
     ]
    ],
    "zh_hans": [
@@ -4638,8 +4800,8 @@
         4.0
        ],
        [
-        80.0,
-        88.0
+        73.0,
+        81.0
        ]
       ]
      }
@@ -4663,8 +4825,8 @@
      6.0
     ],
     [
-     93.0,
-     122.0
+     85.0,
+     112.0
     ]
    ],
    "zh_hans": [
@@ -4700,8 +4862,8 @@
      8.0
     ],
     [
-     128.0,
-     162.0
+     117.0,
+     149.0
     ]
    ],
    "zh_hans": [
@@ -4740,8 +4902,8 @@
         8.0
        ],
        [
-        128.0,
-        162.0
+        117.0,
+        149.0
        ]
       ]
      }
@@ -4762,11 +4924,11 @@
    "ranges": [
     [
      1.0,
-     13.0
+     12.0
     ],
     [
-     168.0,
-     231.0
+     154.0,
+     212.0
     ]
    ],
    "zh_hans": [
@@ -4799,11 +4961,11 @@
    "ranges": [
     [
      1.0,
-     16.0
+     15.0
     ],
     [
-     239.0,
-     300.0
+     219.0,
+     275.0
     ]
    ],
    "zh_hans": [
@@ -4876,8 +5038,8 @@
      8.0
     ],
     [
-     10.0,
-     15.0
+     9.0,
+     14.0
     ]
    ],
    "zh_hans": [
@@ -4916,8 +5078,8 @@
         8.0
        ],
        [
-        10.0,
-        15.0
+        9.0,
+        14.0
        ]
       ]
      }
@@ -4937,12 +5099,12 @@
    ],
    "ranges": [
     [
-     8.0,
-     12.0
+     7.0,
+     11.0
     ],
     [
-     15.0,
-     22.0
+     14.0,
+     21.0
     ]
    ],
    "zh_hans": [
@@ -4974,12 +5136,12 @@
    ],
    "ranges": [
     [
-     11.0,
-     17.0
+     10.0,
+     16.0
     ],
     [
-     20.0,
-     30.0
+     18.0,
+     28.0
     ]
    ],
    "zh_hans": [
@@ -5011,12 +5173,12 @@
    ],
    "ranges": [
     [
-     14.0,
-     21.0
+     13.0,
+     20.0
     ],
     [
-     25.0,
-     37.0
+     23.0,
+     34.0
     ]
    ],
    "zh_hans": [
@@ -5051,12 +5213,12 @@
       ],
       "ranges": [
        [
-        14.0,
-        21.0
+        13.0,
+        20.0
        ],
        [
-        25.0,
-        37.0
+        23.0,
+        34.0
        ]
       ]
      }
@@ -5076,12 +5238,12 @@
    ],
    "ranges": [
     [
-     19.0,
-     29.0
+     17.0,
+     27.0
     ],
     [
-     33.0,
-     49.0
+     30.0,
+     45.0
     ]
    ],
    "zh_hans": [
@@ -5113,12 +5275,12 @@
    ],
    "ranges": [
     [
-     23.0,
-     35.0
+     21.0,
+     32.0
     ],
     [
-     39.0,
-     59.0
+     36.0,
+     54.0
     ]
    ],
    "zh_hans": [
@@ -5153,12 +5315,12 @@
       ],
       "ranges": [
        [
-        23.0,
-        35.0
+        21.0,
+        32.0
        ],
        [
-        39.0,
-        59.0
+        36.0,
+        54.0
        ]
       ]
      }
@@ -5178,12 +5340,12 @@
    ],
    "ranges": [
     [
-     29.0,
-     44.0
+     27.0,
+     41.0
     ],
     [
-     50.0,
-     75.0
+     46.0,
+     69.0
     ]
    ],
    "zh_hans": [
@@ -5215,12 +5377,12 @@
    ],
    "ranges": [
     [
-     37.0,
-     55.0
+     34.0,
+     51.0
     ],
     [
-     63.0,
-     94.0
+     58.0,
+     86.0
     ]
    ],
    "zh_hans": [
@@ -9439,8 +9601,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -9484,8 +9646,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -9529,8 +9691,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -9574,8 +9736,8 @@
      ],
      "ranges": [
       [
-       6.0,
-       6.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -9619,8 +9781,8 @@
      ],
      "ranges": [
       [
-       2.0,
-       2.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -9664,8 +9826,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -9709,8 +9871,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -9754,8 +9916,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -10941,7 +11103,7 @@
    "lines": [
     {
      "en": [
-      "Minions gain #% of their Physical Damage as Extra Lightning Damage"
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
      ],
      "zh_hans": [
       "召唤生物获得相当于物理伤害 #% 的额外闪电伤害"
@@ -10974,6 +11136,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "召唤生物获得等同于其 #% 物理伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "召喚物獲得等同於其物理傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -11968,6 +12150,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of all Elements"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外所有元素伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%傷害的全元素額外傷害"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial7": {
@@ -12013,6 +12215,44 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial13": {
@@ -12040,6 +12280,26 @@
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部攻擊技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Attack Skills"
@@ -12214,6 +12474,51 @@
     "zh_hant": "特盧達納魔偶"
    },
    "lines": [
+    {
+     "en": [
+      "Poisons you inflict deal Damage #% slower",
+      "Targets can be affected by +# of your Poisons at the same time"
+     ],
+     "zh_hans": [
+      "你施加的中毒造成的伤害速度减慢 #%",
+      "目标可以同时受到你造成的 +# 个中毒效果影响"
+     ],
+     "zh_hant": [
+      "你造成的中毒傷害減慢#%",
+      "目標可同時受到你的+#個中毒影響"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Physical Damage as extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%物理伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%物理傷害的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "#% reduced Poison Duration",
@@ -12537,7 +12842,7 @@
    "lines": [
     {
      "en": [
-      "#% increased Immobilisation buildup"
+      "#% increased Immobilisation Buildup"
      ],
      "zh_hans": [
       "不可移动积蓄提高 #%"
@@ -12611,6 +12916,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Bleeding Duration"
+     ],
+     "zh_hans": [
+      "流血持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%流血持續時間"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneOfTheAncients26": {
@@ -12647,6 +12972,26 @@
     },
     {
      "en": [
+      "#% increased effects of Rage"
+     ],
+     "zh_hans": [
+      "怒火效果提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%盛怒效果"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
       "rage effect +% [10]"
      ],
      "zh_hans": [
@@ -12667,6 +13012,26 @@
     "zh_hant": "瑟雷的凱旋"
    },
    "lines": [
+    {
+     "en": [
+      "+# Suffix Modifier allowed"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#"
+     ],
+     "zh_hant": [
+      "允許+#條後綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# Suffix Modifier allowed",
@@ -12729,6 +13094,21 @@
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
      ],
      "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
       "当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
      ],
      "zh_hant": [
@@ -12764,6 +13144,26 @@
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "Gain Finality for # seconds per Combo expended when using Skills"
+     ],
+     "zh_hans": [
+      "使用技能时，每消耗一个连击，获得绝杀，持续 # 秒"
+     ],
+     "zh_hant": [
+      "使用技能時每消耗一個連擊可獲得終極#秒"
+     ],
+     "ranges": [
+      [
+       0.2,
+       0.2
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "Gain Finality for # seconds per Combo expended when using Skills"
@@ -12849,6 +13249,48 @@
    "lines": [
     {
      "en": [
+      "Adds # to # Physical Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 物理伤害"
+     ],
+     "zh_hant": [
+      "附加#至#物理傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ],
+      [
+       17.0,
+       17.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+#% to Thorns Critical Hit Chance"
+     ],
+     "zh_hans": [
+      "荆棘暴击几率 +#%"
+     ],
+     "zh_hant": [
+      "+#%荊棘的暴擊率"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
       "Adds # to # Physical Damage",
       "Causes Bleeding on Hit"
      ],
@@ -12922,13 +13364,20 @@
    "en": "Anima Quarterstaff",
    "zh_hans": "心能节杖",
    "zh_hant": "靈魂細杖",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "#% increased Spirit",
+     "zh_hans": "精魂提高 #%",
+     "zh_hant": "增加#%精魂"
+    }
+   ]
   },
   "Arcing_Quarterstaff": {
    "en": "Arcing Quarterstaff",
    "zh_hans": "弧影节杖",
    "zh_hant": "電弧細杖",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden added maximum lightning damage [75]",
      "zh_hans": "local weapon implicit hidden added maximum lightning damage [75]",
@@ -12969,7 +13418,8 @@
    "en": "Bolting Quarterstaff",
    "zh_hans": "霹雳节杖",
    "zh_hant": "雷霆細杖",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden added maximum lightning damage [100]",
      "zh_hans": "local weapon implicit hidden added maximum lightning damage [100]",
@@ -12986,7 +13436,8 @@
    "en": "Crackling Quarterstaff",
    "zh_hans": "霹雳节杖",
    "zh_hant": "裂紋細杖",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden added maximum lightning damage [35]",
      "zh_hans": "local weapon implicit hidden added maximum lightning damage [35]",
@@ -13003,13 +13454,25 @@
    "en": "Crescent Quarterstaff",
    "zh_hans": "月牙节杖",
    "zh_hant": "新月細杖",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Freeze you inflict can be Consumed +# times before being removed",
+     "zh_hans": "你施加的冻结在被移除前可被消耗 +# 次",
+     "zh_hant": "你所施加的冰凍可以於移除之前被消耗+#次"
+    }
+   ]
   },
   "Dreaming_Quarterstaff": {
    "en": "Dreaming Quarterstaff",
    "zh_hans": "梦境节杖",
    "zh_hant": "夢境細杖",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "#% increased Broken Stance Magnitude",
+     "zh_hans": "破碎姿态强度提高 #%",
+     "zh_hant": "增加#%卸防姿態幅度"
+    }
+   ]
   },
   "Gothic_Quarterstaff": {
    "en": "Gothic Quarterstaff",
@@ -13021,7 +13484,13 @@
    "en": "Graceful Quarterstaff",
    "zh_hans": "风雅节杖",
    "zh_hant": "優雅細杖",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Gain 1 Tailwind after expending a total of # Combo",
+     "zh_hans": "累计消耗 # 次连击后，获得 1 层提速尾流",
+     "zh_hant": "在消耗#連擊後獲得1層流順之風"
+    }
+   ]
   },
   "Guardian_Quarterstaff": {
    "en": "Guardian Quarterstaff",
@@ -13063,7 +13532,13 @@
    "en": "Lunar Quarterstaff",
    "zh_hans": "月光节杖",
    "zh_hant": "月神細杖",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Freeze you inflict can be Consumed +# times before being removed",
+     "zh_hans": "你施加的冻结在被移除前可被消耗 +# 次",
+     "zh_hant": "你所施加的冰凍可以於移除之前被消耗+#次"
+    }
+   ]
   },
   "Pious_Quarterstaff": {
    "en": "Pious Quarterstaff",
@@ -13081,7 +13556,13 @@
    "en": "Razor Quarterstaff",
    "zh_hans": "刀锋节杖",
    "zh_hant": "剃刃細杖",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Fissures Branch an additional time",
+     "zh_hans": "裂缝额外分叉一次",
+     "zh_hant": "裂縫會額外分支一次"
+    }
+   ]
   },
   "Reaching_Quarterstaff": {
    "en": "Reaching Quarterstaff",
@@ -13099,7 +13580,8 @@
    "en": "Runeforged Crescent Quarterstaff",
    "zh_hans": "符文月牙节杖",
    "zh_hant": "符鍛新月細杖",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden % base damage is cold [50]",
      "zh_hans": "local weapon implicit hidden % base damage is cold [50]",
@@ -13116,7 +13598,8 @@
    "en": "Runeforged Gothic Quarterstaff",
    "zh_hans": "符文哥特节杖",
    "zh_hant": "符鍛歌德細杖",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden % base damage is fire [100]",
      "zh_hans": "local weapon implicit hidden % base damage is fire [100]",
@@ -13160,14 +13643,16 @@
    "zh_hant": "符煉歌德細杖",
    "implicits": [
     {
-     "en": "local weapon implicit hidden % base damage is fire [100]",
-     "zh_hans": "local weapon implicit hidden % base damage is fire [100]",
-     "zh_hant": "local weapon implicit hidden % base damage is fire [100]"
-    },
-    {
      "en": "Ignites you inflict deal Damage #% faster",
      "zh_hans": "你造成的点燃的伤害生效速度加快 #%",
      "zh_hant": "加快#%你造成的點燃造成傷害的速度"
+    }
+   ],
+   "previous": [
+    {
+     "en": "local weapon implicit hidden % base damage is fire [100]",
+     "zh_hans": "local weapon implicit hidden % base damage is fire [100]",
+     "zh_hant": "local weapon implicit hidden % base damage is fire [100]"
     }
    ]
   },
@@ -13180,7 +13665,9 @@
      "en": "#% increased Melee Strike Range with this weapon",
      "zh_hans": "此武器的近战打击范围提高 #%",
      "zh_hant": "此武器增加#%近戰打擊範圍"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "local weapon implicit hidden % base damage is cold [100]",
      "zh_hans": "local weapon implicit hidden % base damage is cold [100]",
@@ -13246,13 +13733,25 @@
    "en": "Slicing Quarterstaff",
    "zh_hans": "锋缘节杖",
    "zh_hant": "斬割細杖",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Fissures Branch an additional time",
+     "zh_hans": "裂缝额外分叉一次",
+     "zh_hant": "裂縫會額外分支一次"
+    }
+   ]
   },
   "Smooth_Quarterstaff": {
    "en": "Smooth Quarterstaff",
    "zh_hans": "优雅节杖",
    "zh_hant": "平滑細杖",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "#% increased Broken Stance Magnitude",
+     "zh_hans": "破碎姿态强度提高 #%",
+     "zh_hant": "增加#%卸防姿態幅度"
+    }
+   ]
   },
   "Steelpoint_Quarterstaff": {
    "en": "Steelpoint Quarterstaff",
@@ -13300,7 +13799,8 @@
    "en": "Wyrm Quarterstaff",
    "zh_hans": "腾龙节杖",
    "zh_hant": "蠕蟲細杖",
-   "implicits": []
+   "implicits": [],
+   "not_on_page": true
   }
  },
  "uniques": {
@@ -13327,14 +13827,14 @@
      "zh_hant": "增加#%物理傷害"
     },
     {
-     "en": "#% increased Stun Buildup",
-     "zh_hans": "晕眩积蓄值提高 #%",
-     "zh_hant": "增加#%暈眩累積"
-    },
-    {
      "en": "+# to Level of all Melee Skills",
      "zh_hans": "所有近战技能等级 +#",
      "zh_hant": "全部近戰技能的等級+#"
+    },
+    {
+     "en": "#% increased Stun Buildup",
+     "zh_hans": "晕眩积蓄值提高 #%",
+     "zh_hant": "增加#%暈眩累積"
     },
     {
      "en": "Strike skills which create Bells are Ancestrally Boosted",
@@ -13355,6 +13855,45 @@
      "en": "Hits with this weapon do not count towards the number of Hits Bells take to destroy",
      "zh_hans": "使用该武器造成的击中不会计入摧毁钟所需的击中次数",
      "zh_hant": "以此武器造成的擊中不會被記入鐘被摧毀所需的擊中次數"
+    }
+   ]
+  },
+  "Collapsing_Horizon": {
+   "en": "Collapsing Horizon",
+   "zh_hans": "崩塌视界",
+   "zh_hant": "崩塌的地平線",
+   "base": {
+    "en": "Aeonic Quarterstaff",
+    "zh_hans": "亘古节杖",
+    "zh_hant": "亙古細杖"
+   },
+   "implicits": [
+    {
+     "en": "You can apply an additional Curse",
+     "zh_hans": "你能施加一个额外诅咒",
+     "zh_hant": "你可以施加1個額外的詛咒"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+#% to Critical Hit Chance",
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    {
+     "en": "+# to Level of all Elemental Skills",
+     "zh_hans": "所有元素技能等级 +#",
+     "zh_hant": "+#至全部元素技能的等級"
+    },
+    {
+     "en": "#% increased Elemental Damage",
+     "zh_hans": "元素伤害提高 #%",
+     "zh_hant": "增加#%元素傷害"
+    },
+    {
+     "en": "Trigger skills refund half of Energy spent",
+     "zh_hans": "触发技能有 100% 的几率返还消耗能量的一半",
+     "zh_hant": "觸發技能返還消耗的一半能量"
     }
    ]
   },
@@ -13392,13 +13931,20 @@
     },
     {
      "en": "Gain Finality for # seconds per Combo expended when using Skills",
-     "zh_hans": "使用技能时，每消耗一个连击，获得殒殁，持续 # 秒",
+     "zh_hans": "使用技能时，每消耗一个连击，获得绝杀，持续 # 秒",
      "zh_hant": "使用技能時每消耗一個連擊可獲得終極#秒"
     },
     {
      "en": "Gain # Guard for 0.5 seconds per Combo expended when using Skills",
      "zh_hans": "使用技能时，每消耗一个连击，获得 # 层 防卫，持续 0.5 秒",
      "zh_hant": "使用技能時每消耗一個連擊可獲得#守護，持續0.5秒"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Gain Finality for # seconds per Combo expended when using Skills",
+     "zh_hans": "使用技能时，每消耗一个连击，获得殒殁，持续 # 秒",
+     "zh_hant": "使用技能時每消耗一個連擊可獲得終極#秒"
     }
    ]
   },
@@ -13411,7 +13957,13 @@
     "zh_hans": "月牙节杖",
     "zh_hant": "新月細杖"
    },
-   "implicits": [],
+   "implicits": [
+    {
+     "en": "Freeze you inflict can be Consumed +# times before being removed",
+     "zh_hans": "你施加的冻结在被移除前可被消耗 +# 次",
+     "zh_hant": "你所施加的冰凍可以於移除之前被消耗+#次"
+    }
+   ],
    "explicits": [
     {
      "en": "Adds # to # Cold Damage",
@@ -13481,6 +14033,13 @@
      "zh_hans": "对重度晕眩的敌人的近战伤害提高 #%",
      "zh_hant": "增加#%對遭沉重暈眩的敵人的近戰傷害"
     }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Stun Duration",
+     "zh_hans": "晕眩持续时间延长 #%",
+     "zh_hant": "增加#%暈眩持續時間"
+    }
    ]
   },
   "Pillar_of_the_Caged_God": {
@@ -13539,7 +14098,7 @@
      "zh_hant": "+#點力量"
     },
     {
-     "en": "Causes Bleeding on Hit",
+     "en": "Inflicts Bleeding on Hit",
      "zh_hans": "击中造成流血",
      "zh_hant": "擊中時會造成流血"
     },
@@ -13547,6 +14106,13 @@
      "en": "# to # Physical Thorns damage",
      "zh_hans": "# - # 物理荆棘伤害",
      "zh_hant": "#至#點物理荊棘傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Causes Bleeding on Hit",
+     "zh_hans": "击中造成流血",
+     "zh_hant": "擊中時會造成流血"
     }
    ]
   },
@@ -13572,11 +14138,6 @@
      "zh_hant": "附加#至#火焰傷害"
     },
     {
-     "en": "+# to Accuracy Rating",
-     "zh_hans": "+# 命中值",
-     "zh_hant": "+#命中值"
-    },
-    {
      "en": "+#% to Fire Resistance",
      "zh_hans": "火焰抗性 +#%",
      "zh_hant": "+#%火焰抗性"
@@ -13590,6 +14151,18 @@
      "en": "#% increased Light Radius",
      "zh_hans": "照亮范围提高 #%",
      "zh_hant": "增加#%照亮範圍"
+    },
+    {
+     "en": "Ignites you inflict deal Damage #% faster per Ignite you\nhave inflicted Recently, up to a maximum of 200%",
+     "zh_hans": "近期每施加过一次点燃，\n施加的点燃造成伤害的速度提高 #%，最高 200%",
+     "zh_hant": "你近期內每施加一個點燃，你所施加的點燃\n造成傷害的速度便加快 #%，最多加快 200%"
+    }
+   ],
+   "previous": [
+    {
+     "en": "+# to Accuracy Rating",
+     "zh_hans": "+# 命中值",
+     "zh_hant": "+#命中值"
     }
    ]
   }

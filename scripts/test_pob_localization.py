@@ -57,7 +57,7 @@ TERMS = {
             "explicits": [{"en": "# Physical Damage taken from Attack Hits", "zh_hans": "攻击击中承受 # 物理伤害",
                            "zh_hant": "#受到的攻擊擊中物理傷害"}]}}},
     "gloves": {"uniques": {"Thunderfist": {"en": "Thunderfist", "zh_hans": "轰天雷", "zh_hant": "雷拳"}}},
-    "rings": {"uniques": {"Thunderfist": {"en": "Thunderfist", "zh_hans": "轰天雷", "zh_hant": "轟天雷"}}},
+    "rings": {"uniques": {"Thunderfist": {"en": "Thunderfist", "zh_hans": "雷拳", "zh_hant": "轟天雷"}}},
     "mods": {"mods": {
         "Strength1": {"en": ["+# to Strength"], "zh_hans": ["+# 力量"], "zh_hant": ["+#點力量"],
                       "affix": {"en": "of the Brute", "zh_hans": "野蛮之", "zh_hant": "野蠻之"}},
@@ -117,6 +117,19 @@ class BuildTests(unittest.TestCase):
         uniques = self.read("uniques")["uniques"]
         self.assertEqual(uniques["Astramentis"]["lines"]["# to all attributes"]["zh_hans"], "+# 全属性")
         self.assertNotIn("Thunderfist", uniques)
+
+    def test_only_the_traditional_differs(self):
+        names = {"Thunderfist": [{"zh_hans": "轰天雷", "zh_hant": "雷拳"}, {"zh_hans": "轰天雷", "zh_hant": "轟天雷"}]}
+        self.assertEqual(loc._resolve(names), ({"Thunderfist": {"zh_hans": "轰天雷", "zh_hant": "雷拳"}}, {}))
+
+    def test_unique_modifier_broken_differently_and_former_wording(self):
+        tables = {"x": {"uniques": {"A": {
+            "en": "A", "zh_hans": "甲", "zh_hant": "甲", "implicits": [],
+            "explicits": [{"en": "Attacks deal # Added\nDamage on you", "zh_hans": "你的攻击\n附加 # 点伤害"}],
+            "previous": [{"en": "+# to Strength", "zh_hans": "+# 力量", "zh_hant": "+#點力量"}]}}}}
+        self.assertEqual(loc.build_uniques(tables, {"A"})[0]["A"]["lines"], {
+            "attacks deal # added damage on you": {"zh_hans": "你的攻击附加 # 点伤害"},
+            "# to strength": {"zh_hans": "+# 力量", "zh_hant": "+#點力量"}})
 
     def test_coverage_counts(self):
         cov = self.read("coverage")
@@ -516,6 +529,15 @@ class TreePagesTest(unittest.TestCase):
         table = loc.build_table_lines(passives, uniques, {"#% increased armour"})
         self.assertEqual(table, {"# to strength": {"zh_hans": "力量 #", "source": "poe2db-tree"},
                                  "#% more x": {"zh_hans": "更多 #% 叉", "source": "poe2db-uniques"}})
+
+    def test_table_line_two_wordings_take_the_one_most_passives_use(self):
+        def node(text):
+            return {"lines": [{"key": "opening blows deal #% increased damage", "zh_hans": text}]}
+        nodes = {"1": node("起手打击造成的伤害提高 #%"), "2": node("起手重击造成的伤害提高 #%")}
+        self.assertEqual(loc.build_table_lines({"nodes": nodes}, {}, set()), {})
+        nodes["3"] = node("起手重击造成的伤害提高 #%")
+        table = loc.build_table_lines({"nodes": nodes}, {}, set())
+        self.assertEqual([v["zh_hans"] for v in table.values()], ["起手重击造成的伤害提高 #%"])
 
 
 class NameFallbackTest(unittest.TestCase):

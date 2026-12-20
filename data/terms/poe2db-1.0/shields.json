@@ -2,71 +2,71 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Shields",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Shields",
     "file": "us/Shields.html",
-    "fetched": "2026-12-18T17:14:22+08:00"
+    "fetched": "2026-12-20T11:28:47+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Shields",
     "file": "cn/Shields.html",
-    "fetched": "2026-12-18T17:14:26+08:00"
+    "fetched": "2026-12-20T11:28:51+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Shields",
     "file": "tw/Shields.html",
-    "fetched": "2026-12-18T17:14:31+08:00"
+    "fetched": "2026-12-20T11:28:55+08:00"
    },
    {
     "url": "https://poe2db.tw/us/Tower_Shields",
     "file": "us/Tower_Shields.html",
-    "fetched": "2026-12-18T17:30:25+08:00"
+    "fetched": "2026-12-20T14:49:10+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Tower_Shields",
     "file": "cn/Tower_Shields.html",
-    "fetched": "2026-12-18T17:31+08:00"
-   },
-   {
-    "url": "https://poe2db.tw/us/Crest_Shields",
-    "file": "us/Crest_Shields.html",
-    "fetched": "2026-12-18T17:49:05+08:00"
-   },
-   {
-    "url": "https://poe2db.tw/cn/Crest_Shields",
-    "file": "cn/Crest_Shields.html",
-    "fetched": "2026-12-18T17:49:15+08:00"
-   },
-   {
-    "url": "https://poe2db.tw/tw/Crest_Shields",
-    "file": "tw/Crest_Shields.html",
-    "fetched": "2026-12-18T17:49:24+08:00"
-   },
-   {
-    "url": "https://poe2db.tw/us/Targes",
-    "file": "us/Targes.html",
-    "fetched": "2026-12-18T17:49:33+08:00"
-   },
-   {
-    "url": "https://poe2db.tw/cn/Targes",
-    "file": "cn/Targes.html",
-    "fetched": "2026-12-18T17:49:43+08:00"
-   },
-   {
-    "url": "https://poe2db.tw/tw/Targes",
-    "file": "tw/Targes.html",
-    "fetched": "2026-12-18T17:49:52+08:00"
+    "fetched": "2026-12-20T14:49:14+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Tower_Shields",
     "file": "tw/Tower_Shields.html",
-    "fetched": "2026-12-18T17:50:02+08:00"
+    "fetched": "2026-12-20T14:49:18+08:00"
+   },
+   {
+    "url": "https://poe2db.tw/us/Crest_Shields",
+    "file": "us/Crest_Shields.html",
+    "fetched": "2026-12-20T14:49:23+08:00"
+   },
+   {
+    "url": "https://poe2db.tw/cn/Crest_Shields",
+    "file": "cn/Crest_Shields.html",
+    "fetched": "2026-12-20T14:49:27+08:00"
+   },
+   {
+    "url": "https://poe2db.tw/tw/Crest_Shields",
+    "file": "tw/Crest_Shields.html",
+    "fetched": "2026-12-20T14:49:31+08:00"
+   },
+   {
+    "url": "https://poe2db.tw/us/Targes",
+    "file": "us/Targes.html",
+    "fetched": "2026-12-20T14:49:36+08:00"
+   },
+   {
+    "url": "https://poe2db.tw/cn/Targes",
+    "file": "cn/Targes.html",
+    "fetched": "2026-12-20T14:49:40+08:00"
+   },
+   {
+    "url": "https://poe2db.tw/tw/Targes",
+    "file": "tw/Targes.html",
+    "fetched": "2026-12-20T14:49:44+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -82,7 +82,7 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 0,
+   "mismatches": 1,
    "mods": 254,
    "socketables": 95,
    "base_types": 152,
@@ -91,12 +91,23 @@
    "pob_joined": 254,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 351,
+   "pob_only": 355,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 43,
+     "differ": 8,
+     "absent": 5
+    },
+    "names": {
+     "agree": 22,
+     "differ": 0,
+     "absent": 145
+    }
+   },
    "kept_from_previous": {
     "uniques": 1
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "Strength1": {
@@ -1882,7 +1893,7 @@
    "ranges": [
     [
      60.0,
-     69.0
+     79.0
     ]
    ],
    "zh_hans": [
@@ -1914,8 +1925,8 @@
    ],
    "ranges": [
     [
-     70.0,
-     84.0
+     80.0,
+     99.0
     ]
    ],
    "zh_hans": [
@@ -1947,8 +1958,8 @@
    ],
    "ranges": [
     [
-     85.0,
-     99.0
+     100.0,
+     119.0
     ]
    ],
    "zh_hans": [
@@ -1983,8 +1994,8 @@
       ],
       "ranges": [
        [
-        85.0,
-        99.0
+        100.0,
+        119.0
        ]
       ]
      }
@@ -2004,8 +2015,8 @@
    ],
    "ranges": [
     [
-     100.0,
-     119.0
+     120.0,
+     139.0
     ]
    ],
    "zh_hans": [
@@ -2040,8 +2051,8 @@
       ],
       "ranges": [
        [
-        100.0,
-        119.0
+        120.0,
+        139.0
        ]
       ]
      }
@@ -2061,8 +2072,8 @@
    ],
    "ranges": [
     [
-     120.0,
-     149.0
+     140.0,
+     159.0
     ]
    ],
    "zh_hans": [
@@ -2094,8 +2105,8 @@
    ],
    "ranges": [
     [
-     150.0,
-     174.0
+     160.0,
+     179.0
     ]
    ],
    "zh_hans": [
@@ -2127,8 +2138,8 @@
    ],
    "ranges": [
     [
-     175.0,
-     189.0
+     180.0,
+     199.0
     ]
    ],
    "zh_hans": [
@@ -2692,7 +2703,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -4779,8 +4790,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -5074,8 +5085,8 @@
    ],
    "ranges": [
     [
-     25.0,
-     35.0
+     35.0,
+     25.0
     ]
    ],
    "zh_hans": [
@@ -5370,8 +5381,8 @@
    "generation_type": "2",
    "level": 65,
    "en": [
-    "#% of Physical Damage taken as Lightning while your Shield is raised",
-    "You take #% of damage from Blocked Hits with a raised Shield"
+    "#% of Physical damage taken as Lightning damage while Blocking",
+    "You take +#% of damage from Blocked Hits while Blocking"
    ],
    "ranges": [
     [
@@ -5384,12 +5395,12 @@
     ]
    ],
    "zh_hans": [
-    "举起盾牌时，受到物理伤害的 #% 转化为闪电伤害",
-    "主动举起盾牌格挡时，被格挡的击中对你造成 #% 伤害"
+    "格挡时受到的 #% 物理伤害转化为闪电伤害",
+    "格挡时，你受到的被格挡击中伤害 +#%"
    ],
    "zh_hant": [
-    "當你舉起盾牌時，你承受的#%物理傷害視為閃電傷害",
-    "你僅承受舉起盾牌格檔的#%擊中傷害。"
+    "格擋時，承受的#%物理傷害轉換為閃電",
+    "當你格擋時，承受+#%來自格擋擊中的傷害"
    ],
    "affix": {
     "en": "of Ulaman",
@@ -5400,7 +5411,33 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% of Physical Damage taken as Lightning while your Shield is raised",
+      "You take #% of damage from Blocked Hits with a raised Shield"
+     ],
+     "zh_hans": [
+      "举起盾牌时，受到物理伤害的 #% 转化为闪电伤害",
+      "主动举起盾牌格挡时，被格挡的击中对你造成 #% 伤害"
+     ],
+     "zh_hant": [
+      "當你舉起盾牌時，你承受的#%物理傷害視為閃電傷害",
+      "你僅承受舉起盾牌格檔的#%擊中傷害。"
+     ],
+     "ranges": [
+      [
+       30.0,
+       40.0
+      ],
+      [
+       8.0,
+       15.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModShieldUlamanSuffixMaximumBlockChance": {
    "id": "AbyssModShieldUlamanSuffixMaximumBlockChance",
@@ -5447,8 +5484,8 @@
    ],
    "ranges": [
     [
-     17.0,
-     25.0
+     25.0,
+     17.0
     ]
    ],
    "zh_hans": [
@@ -5654,8 +5691,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -6383,7 +6420,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -6419,7 +6456,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -6456,7 +6493,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -6513,7 +6550,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -6569,7 +6606,7 @@
    "essences": [
     {
      "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效增强精华",
+     "zh_hans": "强效强化精华",
      "zh_hant": "高階強化精髓",
      "line": {
       "en": [
@@ -9411,7 +9448,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Parried Debuff Duration"
+     ],
+     "zh_hans": [
+      "被招架减益状态的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%受招架減益效果持續時間"
+     ],
+     "ranges": [
+      [
+       25.0,
+       35.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModShieldUlamanSuffixParryDebuffMagnitude": {
    "id": "AbyssModShieldUlamanSuffixParryDebuffMagnitude",
@@ -9483,49 +9539,6 @@
     "zh_hant": "低階沙漠符文"
    },
    "lines": [
-    {
-     "en": [
-      "+#% to Fire Resistance"
-     ],
-     "zh_hans": [
-      "火焰抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%火焰抗性"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+#% to Fire Resistance"
@@ -9706,49 +9719,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+#% to Fire Resistance"
-     ],
-     "zh_hans": [
-      "火焰抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%火焰抗性"
-     ],
-     "ranges": [
-      [
-       14.0,
-       14.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -9759,49 +9729,6 @@
     "zh_hant": "高階沙漠符文"
    },
    "lines": [
-    {
-     "en": [
-      "+#% to Fire Resistance"
-     ],
-     "zh_hans": [
-      "火焰抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%火焰抗性"
-     ],
-     "ranges": [
-      [
-       18.0,
-       18.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+#% to Fire Resistance"
@@ -9982,49 +9909,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+#% to Fire Resistance"
-     ],
-     "zh_hans": [
-      "火焰抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%火焰抗性"
-     ],
-     "ranges": [
-      [
-       22.0,
-       22.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -10035,49 +9919,6 @@
     "zh_hant": "低階冰川符文"
    },
    "lines": [
-    {
-     "en": [
-      "+#% to Cold Resistance"
-     ],
-     "zh_hans": [
-      "冰霜抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%冰冷抗性"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+#% to Cold Resistance"
@@ -10258,49 +10099,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+#% to Cold Resistance"
-     ],
-     "zh_hans": [
-      "冰霜抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%冰冷抗性"
-     ],
-     "ranges": [
-      [
-       14.0,
-       14.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -10311,49 +10109,6 @@
     "zh_hant": "高階冰川符文"
    },
    "lines": [
-    {
-     "en": [
-      "+#% to Cold Resistance"
-     ],
-     "zh_hans": [
-      "冰霜抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%冰冷抗性"
-     ],
-     "ranges": [
-      [
-       18.0,
-       18.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+#% to Cold Resistance"
@@ -10534,49 +10289,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+#% to Cold Resistance"
-     ],
-     "zh_hans": [
-      "冰霜抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%冰冷抗性"
-     ],
-     "ranges": [
-      [
-       22.0,
-       22.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -10587,49 +10299,6 @@
     "zh_hant": "低階暴風符文"
    },
    "lines": [
-    {
-     "en": [
-      "+#% to Lightning Resistance"
-     ],
-     "zh_hans": [
-      "闪电抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%閃電抗性"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+#% to Lightning Resistance"
@@ -10810,49 +10479,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+#% to Lightning Resistance"
-     ],
-     "zh_hans": [
-      "闪电抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%閃電抗性"
-     ],
-     "ranges": [
-      [
-       14.0,
-       14.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -10863,49 +10489,6 @@
     "zh_hant": "高階暴風符文"
    },
    "lines": [
-    {
-     "en": [
-      "+#% to Lightning Resistance"
-     ],
-     "zh_hans": [
-      "闪电抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%閃電抗性"
-     ],
-     "ranges": [
-      [
-       18.0,
-       18.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+#% to Lightning Resistance"
@@ -11086,49 +10669,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+#% to Lightning Resistance"
-     ],
-     "zh_hans": [
-      "闪电抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%閃電抗性"
-     ],
-     "ranges": [
-      [
-       22.0,
-       22.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -11139,49 +10679,6 @@
     "zh_hant": "低階鍛鐵符文"
    },
    "lines": [
-    {
-     "en": [
-      "#% increased Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "护甲、闪避和能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%護甲值、閃避和能量護盾"
-     ],
-     "ranges": [
-      [
-       14.0,
-       14.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "#% increased Armour, Evasion and Energy Shield"
@@ -11362,49 +10859,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "护甲、闪避和能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%護甲值、閃避和能量護盾"
-     ],
-     "ranges": [
-      [
-       16.0,
-       16.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -11415,49 +10869,6 @@
     "zh_hant": "高階鍛鐵符文"
    },
    "lines": [
-    {
-     "en": [
-      "#% increased Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "护甲、闪避和能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%護甲值、閃避和能量護盾"
-     ],
-     "ranges": [
-      [
-       18.0,
-       18.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "#% increased Armour, Evasion and Energy Shield"
@@ -11638,49 +11049,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "护甲、闪避和能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%護甲值、閃避和能量護盾"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -11691,49 +11059,6 @@
     "zh_hant": "低階肉體符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Life"
-     ],
-     "zh_hans": [
-      "+# 生命上限"
-     ],
-     "zh_hant": [
-      "+#最大生命"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to maximum Life"
@@ -11841,8 +11166,8 @@
      ],
      "ranges": [
       [
-       45.0,
-       45.0
+       60.0,
+       60.0
       ]
      ],
      "section": "socketable"
@@ -11884,51 +11209,8 @@
      ],
      "ranges": [
       [
-       45.0,
-       45.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to maximum Life"
-     ],
-     "zh_hans": [
-      "+# 生命上限"
-     ],
-     "zh_hant": [
-      "+#最大生命"
-     ],
-     "ranges": [
-      [
-       45.0,
-       45.0
+       60.0,
+       60.0
       ]
      ],
      "section": "socketable"
@@ -11979,8 +11261,8 @@
      ],
      "ranges": [
       [
-       60.0,
-       60.0
+       75.0,
+       75.0
       ]
      ],
      "section": "socketable"
@@ -12022,51 +11304,8 @@
      ],
      "ranges": [
       [
-       60.0,
-       60.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to maximum Life"
-     ],
-     "zh_hans": [
-      "+# 生命上限"
-     ],
-     "zh_hant": [
-      "+#最大生命"
-     ],
-     "ranges": [
-      [
-       60.0,
-       60.0
+       75.0,
+       75.0
       ]
      ],
      "section": "socketable"
@@ -12117,8 +11356,8 @@
      ],
      "ranges": [
       [
-       75.0,
-       75.0
+       90.0,
+       90.0
       ]
      ],
      "section": "socketable"
@@ -12160,51 +11399,8 @@
      ],
      "ranges": [
       [
-       75.0,
-       75.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to maximum Life"
-     ],
-     "zh_hans": [
-      "+# 生命上限"
-     ],
-     "zh_hant": [
-      "+#最大生命"
-     ],
-     "ranges": [
-      [
-       75.0,
-       75.0
+       90.0,
+       90.0
       ]
      ],
      "section": "socketable"
@@ -12243,49 +11439,6 @@
     "zh_hant": "低階心靈符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to maximum Mana"
@@ -12466,49 +11619,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -12519,49 +11629,6 @@
     "zh_hant": "高階心靈符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to maximum Mana"
@@ -12742,49 +11809,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -12795,49 +11819,6 @@
     "zh_hant": "低階重生符文"
    },
    "lines": [
-    {
-     "en": [
-      "Regenerate #% of maximum Life per second"
-     ],
-     "zh_hans": [
-      "生命每秒再生 #%"
-     ],
-     "zh_hant": [
-      "每秒回復#%生命"
-     ],
-     "ranges": [
-      [
-       0.35,
-       0.35
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "Regenerate #% of maximum Life per second"
@@ -13018,49 +11999,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "Regenerate #% of maximum Life per second"
-     ],
-     "zh_hans": [
-      "生命每秒再生 #%"
-     ],
-     "zh_hant": [
-      "每秒回復#%生命"
-     ],
-     "ranges": [
-      [
-       0.4,
-       0.4
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -13071,49 +12009,6 @@
     "zh_hant": "高階重生符文"
    },
    "lines": [
-    {
-     "en": [
-      "Regenerate #% of maximum Life per second"
-     ],
-     "zh_hans": [
-      "生命每秒再生 #%"
-     ],
-     "zh_hant": [
-      "每秒回復#%生命"
-     ],
-     "ranges": [
-      [
-       0.45,
-       0.45
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "Regenerate #% of maximum Life per second"
@@ -13294,49 +12189,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "Regenerate #% of maximum Life per second"
-     ],
-     "zh_hans": [
-      "生命每秒再生 #%"
-     ],
-     "zh_hant": [
-      "每秒回復#%生命"
-     ],
-     "ranges": [
-      [
-       0.5,
-       0.5
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -13347,49 +12199,6 @@
     "zh_hant": "低階啟發符文"
    },
    "lines": [
-    {
-     "en": [
-      "#% increased Mana Regeneration Rate"
-     ],
-     "zh_hans": [
-      "魔力再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%魔力回復率"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "#% increased Mana Regeneration Rate"
@@ -13570,49 +12379,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Mana Regeneration Rate"
-     ],
-     "zh_hans": [
-      "魔力再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%魔力回復率"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -13623,49 +12389,6 @@
     "zh_hant": "高階啟發符文"
    },
    "lines": [
-    {
-     "en": [
-      "#% increased Mana Regeneration Rate"
-     ],
-     "zh_hans": [
-      "魔力再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%魔力回復率"
-     ],
-     "ranges": [
-      [
-       18.0,
-       18.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "#% increased Mana Regeneration Rate"
@@ -13846,49 +12569,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Mana Regeneration Rate"
-     ],
-     "zh_hans": [
-      "魔力再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%魔力回復率"
-     ],
-     "ranges": [
-      [
-       21.0,
-       21.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -13901,13 +12581,13 @@
    "lines": [
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
@@ -13944,13 +12624,13 @@
     },
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
@@ -13984,7 +12664,9 @@
       ]
      ],
      "section": "bonded"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Stun Threshold"
@@ -14002,31 +12684,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -14039,18 +12696,18 @@
    "lines": [
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
-       75.0,
-       75.0
+       80.0,
+       80.0
       ]
      ],
      "section": "socketable"
@@ -14082,18 +12739,18 @@
     },
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
-       75.0,
-       75.0
+       80.0,
+       80.0
       ]
      ],
      "section": "socketable"
@@ -14122,7 +12779,9 @@
       ]
      ],
      "section": "bonded"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Stun Threshold"
@@ -14140,31 +12799,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -14177,18 +12811,18 @@
    "lines": [
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
-       100.0,
-       100.0
+       110.0,
+       110.0
       ]
      ],
      "section": "socketable"
@@ -14220,18 +12854,18 @@
     },
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
-       100.0,
-       100.0
+       110.0,
+       110.0
       ]
      ],
      "section": "socketable"
@@ -14260,7 +12894,9 @@
       ]
      ],
      "section": "bonded"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Stun Threshold"
@@ -14278,31 +12914,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -14315,18 +12926,18 @@
    "lines": [
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
-       125.0,
-       125.0
+       140.0,
+       140.0
       ]
      ],
      "section": "socketable"
@@ -14358,61 +12969,18 @@
     },
     {
      "en": [
-      "+# to Stun Threshold"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+# 晕眩阈值"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "暈眩門檻+#"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
-       125.0,
-       125.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to Stun Threshold"
-     ],
-     "zh_hans": [
-      "+# 晕眩阈值"
-     ],
-     "zh_hant": [
-      "暈眩門檻+#"
-     ],
-     "ranges": [
-      [
-       125.0,
-       125.0
+       140.0,
+       140.0
       ]
      ],
      "section": "socketable"
@@ -14442,6 +13010,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Stun Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩阈值"
+     ],
+     "zh_hant": [
+      "暈眩門檻+#"
+     ],
+     "ranges": [
+      [
+       125.0,
+       125.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneAccuracyLesser": {
@@ -14451,49 +13039,6 @@
     "zh_hant": "低階遠見符文"
    },
    "lines": [
-    {
-     "en": [
-      "#% increased Life and Mana Recovery from Flasks"
-     ],
-     "zh_hans": [
-      "药剂的生命和魔力回复提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%藥劑的生命和魔力恢復"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "#% increased Life and Mana Recovery from Flasks"
@@ -14674,49 +13219,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Life and Mana Recovery from Flasks"
-     ],
-     "zh_hans": [
-      "药剂的生命和魔力回复提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%藥劑的生命和魔力恢復"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -14727,49 +13229,6 @@
     "zh_hant": "高階遠見符文"
    },
    "lines": [
-    {
-     "en": [
-      "#% increased Life and Mana Recovery from Flasks"
-     ],
-     "zh_hans": [
-      "药剂的生命和魔力回复提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%藥劑的生命和魔力恢復"
-     ],
-     "ranges": [
-      [
-       16.0,
-       16.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "#% increased Life and Mana Recovery from Flasks"
@@ -14950,49 +13409,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Life and Mana Recovery from Flasks"
-     ],
-     "zh_hans": [
-      "药剂的生命和魔力回复提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%藥劑的生命和魔力恢復"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -15038,24 +13454,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "+#% to Chaos Resistance"
-     ],
-     "zh_hans": [
-      "混沌抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%混沌抗性"
-     ],
-     "ranges": [
-      [
-       13.0,
-       13.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -15066,24 +13464,6 @@
     "zh_hant": "希特克拉多靈魂核心"
    },
    "lines": [
-    {
-     "en": [
-      "+#% to all Elemental Resistances"
-     ],
-     "zh_hans": [
-      "所有元素抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%全元素抗性"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    },
     {
      "en": [
       "+#% to all Elemental Resistances"
@@ -15227,24 +13607,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "Convert #% of Requirements to Strength"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为力量"
-     ],
-     "zh_hant": [
-      "#%需求轉換為力量"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -15255,24 +13617,6 @@
     "zh_hant": "斯拉托靈魂核心"
    },
    "lines": [
-    {
-     "en": [
-      "Convert #% of Requirements to Dexterity"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为敏捷"
-     ],
-     "zh_hant": [
-      "#%需求轉換為敏捷"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    },
     {
      "en": [
       "Convert #% of Requirements to Dexterity"
@@ -15353,24 +13697,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "Convert #% of Requirements to Intelligence"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为智慧"
-     ],
-     "zh_hant": [
-      "#%需求轉換為智慧"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -15381,42 +13707,6 @@
     "zh_hant": "高階領導符文"
    },
    "lines": [
-    {
-     "en": [
-      "Minions take #% of Physical Damage as Lightning Damage"
-     ],
-     "zh_hans": [
-      "召唤生物受到物理伤害的 #% 转化为闪电伤害"
-     ],
-     "zh_hant": [
-      "召喚物受到的#%物理傷害會承受為閃電傷害"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Minions have +#% to all Elemental Resistances"
-     ],
-     "zh_hans": [
-      "召唤生物有 +#% 元素抗性"
-     ],
-     "zh_hant": [
-      "召喚物+#%全部元素抗性"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "Minions take #% of Physical Damage as Lightning Damage"
@@ -15577,46 +13867,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "# to # Lightning Thorns damage"
-     ],
-     "zh_hans": [
-      "# - # 闪电荆棘伤害"
-     ],
-     "zh_hant": [
-      "#至#點閃電荊棘傷害"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ],
-      [
-       100.0,
-       100.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Thorns damage"
-     ],
-     "zh_hans": [
-      "荆棘伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%荊棘傷害"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -15627,42 +13877,6 @@
     "zh_hant": "高階迅捷符文"
    },
    "lines": [
-    {
-     "en": [
-      "Debuffs on you expire #% faster"
-     ],
-     "zh_hans": [
-      "你身上的减益消失速度加快 #%"
-     ],
-     "zh_hant": [
-      "你身上的減益效果加快#%失效"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Elemental Ailment Threshold"
-     ],
-     "zh_hans": [
-      "元素异常状态阈值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%元素異常狀態門檻"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "Debuffs on you expire #% faster"
@@ -15815,31 +14029,15 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% reduced effect of Shock on you"
-     ],
-     "zh_hans": [
-      "你受到的感电效果降低 #%"
-     ],
-     "zh_hant": [
-      "減少#%你身上的感電效果"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": [
       "#% reduced Shock duration on you"
      ],
      "zh_hans": [
-      "你被感电的持续时间降低 #%"
+      "你被感电的持续时间缩短 #%"
      ],
      "zh_hant": [
       "減少#%你身上的感電持續時間"
@@ -15861,49 +14059,6 @@
     "zh_hant": "低階堅實符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to Strength"
@@ -16084,49 +14239,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       9.0,
-       9.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -16137,49 +14249,6 @@
     "zh_hant": "高階堅實符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to Strength"
@@ -16360,49 +14429,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -16413,49 +14439,6 @@
     "zh_hant": "低階嫻熟符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to Dexterity"
@@ -16636,49 +14619,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       9.0,
-       9.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -16689,49 +14629,6 @@
     "zh_hant": "高階嫻熟符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to Dexterity"
@@ -16912,49 +14809,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -16965,49 +14819,6 @@
     "zh_hant": "低階決心符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to Intelligence"
-     ],
-     "zh_hans": [
-      "+# 智慧"
-     ],
-     "zh_hant": [
-      "+#點智慧"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to Intelligence"
@@ -17188,49 +14999,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to Intelligence"
-     ],
-     "zh_hans": [
-      "+# 智慧"
-     ],
-     "zh_hant": [
-      "+#點智慧"
-     ],
-     "ranges": [
-      [
-       9.0,
-       9.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -17241,49 +15009,6 @@
     "zh_hant": "高階決心符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to Intelligence"
-     ],
-     "zh_hans": [
-      "+# 智慧"
-     ],
-     "zh_hant": [
-      "+#點智慧"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to Intelligence"
@@ -17464,49 +15189,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to Intelligence"
-     ],
-     "zh_hans": [
-      "+# 智慧"
-     ],
-     "zh_hant": [
-      "+#點智慧"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -17517,28 +15199,6 @@
     "zh_hant": "低階鍛煉符文"
    },
    "lines": [
-    {
-     "en": [
-      "# to # Physical Thorns damage"
-     ],
-     "zh_hans": [
-      "# - # 物理荆棘伤害"
-     ],
-     "zh_hant": [
-      "#至#點物理荊棘傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       9.0,
-       9.0
-      ]
-     ],
-     "section": "socketable"
-    },
     {
      "en": [
       "# to # Physical Thorns damage"
@@ -17635,28 +15295,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "# to # Physical Thorns damage"
-     ],
-     "zh_hans": [
-      "# - # 物理荆棘伤害"
-     ],
-     "zh_hant": [
-      "#至#點物理荊棘傷害"
-     ],
-     "ranges": [
-      [
-       14.0,
-       14.0
-      ],
-      [
-       21.0,
-       21.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -17667,28 +15305,6 @@
     "zh_hant": "高階鍛煉符文"
    },
    "lines": [
-    {
-     "en": [
-      "# to # Physical Thorns damage"
-     ],
-     "zh_hans": [
-      "# - # 物理荆棘伤害"
-     ],
-     "zh_hant": [
-      "#至#點物理荊棘傷害"
-     ],
-     "ranges": [
-      [
-       31.0,
-       31.0
-      ],
-      [
-       52.0,
-       52.0
-      ]
-     ],
-     "section": "socketable"
-    },
     {
      "en": [
       "# to # Physical Thorns damage"
@@ -17933,18 +15549,18 @@
     },
     {
      "en": [
-      "+#% of Armour also applies to Elemental Damage"
+      "Gain Deflection Rating equal to #% of Evasion Rating"
      ],
      "zh_hans": [
-      "+#% 的护甲同样作用于元素伤害"
+      "获得相当于闪避值 #% 的偏转值"
      ],
      "zh_hant": [
-      "+#%的護甲值也會套用至元素傷害"
+      "獲得等同#%閃避值的偏斜值"
      ],
      "ranges": [
       [
-       25.0,
-       25.0
+       20.0,
+       20.0
       ]
      ],
      "section": "socketable"
@@ -18084,6 +15700,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Block chance while your Companion is in your Presence"
+     ],
+     "zh_hans": [
+      "你的伙伴处于你的在场范围内时，格挡几率提高 #%"
+     ],
+     "zh_hant": [
+      "當你的盟友位於你的存在範圍時增加#%格擋機率"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneUpgrade": {
@@ -18093,19 +15729,6 @@
     "zh_hant": "匠鍛符文"
    },
    "lines": [
-    {
-     "en": [
-      "Upgrades a socketed Rune"
-     ],
-     "zh_hans": [
-      "晋升一个镶嵌的符文"
-     ],
-     "zh_hant": [
-      "升級插槽中的符文"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    },
     {
      "en": [
       "Upgrades a socketed Rune"
@@ -18141,42 +15764,6 @@
     "zh_hant": "低階保護符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "+# 符文结界上限"
-     ],
-     "zh_hant": [
-      "+#最大符文保護"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Global Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "全局护甲，闪避与能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%全域護甲、閃避、和能量護盾"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to maximum Runic Ward"
@@ -18329,42 +15916,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "+# 符文结界上限"
-     ],
-     "zh_hant": [
-      "+#最大符文保護"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Global Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "全局护甲，闪避与能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%全域護甲、閃避、和能量護盾"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -18375,42 +15926,6 @@
     "zh_hant": "高階保護符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "+# 符文结界上限"
-     ],
-     "zh_hant": [
-      "+#最大符文保護"
-     ],
-     "ranges": [
-      [
-       25.0,
-       25.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Global Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "全局护甲，闪避与能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%全域護甲、閃避、和能量護盾"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "+# to maximum Runic Ward"
@@ -18563,42 +16078,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "+# to maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "+# 符文结界上限"
-     ],
-     "zh_hant": [
-      "+#最大符文保護"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Global Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "全局护甲，闪避与能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%全域護甲、閃避、和能量護盾"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -18609,42 +16088,6 @@
     "zh_hant": "低階充能符文"
    },
    "lines": [
-    {
-     "en": [
-      "#% increased Runic Ward Regeneration Rate"
-     ],
-     "zh_hans": [
-      "符文结界再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%符文保護回復率"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Regenerate # Runic Ward per second"
-     ],
-     "zh_hans": [
-      "每秒回复 # 符文结界"
-     ],
-     "zh_hant": [
-      "每秒回復#點符文保護"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "#% increased Runic Ward Regeneration Rate"
@@ -18797,42 +16240,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Runic Ward Regeneration Rate"
-     ],
-     "zh_hans": [
-      "符文结界再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%符文保護回復率"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Regenerate # Runic Ward per second"
-     ],
-     "zh_hans": [
-      "每秒回复 # 符文结界"
-     ],
-     "zh_hant": [
-      "每秒回復#點符文保護"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -18843,42 +16250,6 @@
     "zh_hant": "高階充能符文"
    },
    "lines": [
-    {
-     "en": [
-      "#% increased Runic Ward Regeneration Rate"
-     ],
-     "zh_hans": [
-      "符文结界再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%符文保護回復率"
-     ],
-     "ranges": [
-      [
-       16.0,
-       16.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Regenerate # Runic Ward per second"
-     ],
-     "zh_hans": [
-      "每秒回复 # 符文结界"
-     ],
-     "zh_hant": [
-      "每秒回復#點符文保護"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "#% increased Runic Ward Regeneration Rate"
@@ -19031,42 +16402,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Runic Ward Regeneration Rate"
-     ],
-     "zh_hans": [
-      "符文结界再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%符文保護回復率"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Regenerate # Runic Ward per second"
-     ],
-     "zh_hans": [
-      "每秒回复 # 符文结界"
-     ],
-     "zh_hant": [
-      "每秒回復#點符文保護"
-     ],
-     "ranges": [
-      [
-       25.0,
-       25.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -19148,42 +16483,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Runic Ward"
-     ],
-     "zh_hans": [
-      "符文结界提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%符文保護"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Gain #% of maximum Life as Extra maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "获得相当于生命上限 #% 的额外符文结界上限"
-     ],
-     "zh_hant": [
-      "獲得等同於#%最大生命的額外最大符文保護"
-     ],
-     "ranges": [
-      [
-       2.0,
-       2.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -19194,42 +16493,6 @@
     "zh_hant": "護佑保護符文"
    },
    "lines": [
-    {
-     "en": [
-      "Every 4 seconds, gain Guard equal to #% of maximum Runic Ward for 2 seconds"
-     ],
-     "zh_hans": [
-      "每 4 秒，获得相当于符文结界上限 #% 的 防卫，持续 2 秒"
-     ],
-     "zh_hant": [
-      "每4秒獲得等同於#%最大符文保護的守護，持續2秒"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Guard gained"
-     ],
-     "zh_hans": [
-      "获得的防卫提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%獲得的守護"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "Every 4 seconds, gain Guard equal to #% of maximum Runic Ward for 2 seconds"
@@ -19428,42 +16691,6 @@
     "zh_hant": "滋養保護符文"
    },
    "lines": [
-    {
-     "en": [
-      "#% Life Recovery from Flasks also applies to Runic Ward"
-     ],
-     "zh_hans": [
-      "药剂的 #% 生命回复效果也作用于符文结界"
-     ],
-     "zh_hant": [
-      "來自藥劑的#%生命回復會套用至符文保護"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Life Recovery from Flasks"
-     ],
-     "zh_hans": [
-      "药剂的生命回复提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%藥劑的生命恢復"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    },
     {
      "en": [
       "#% Life Recovery from Flasks also applies to Runic Ward"
@@ -19781,16 +17008,13 @@
    "lines": [
     {
      "en": [
-      "+# Suffix Modifier allowed",
-      "local maximum mods allowed + [1]"
+      "+# Suffix Modifier allowed"
      ],
      "zh_hans": [
-      "允许的后缀 +#",
-      "local maximum mods allowed + [1]"
+      "允许的后缀 +#"
      ],
      "zh_hant": [
-      "允許後綴+#",
-      "local maximum mods allowed + [1]"
+      "允許+#條後綴"
      ],
      "ranges": [
       [
@@ -19802,16 +17026,13 @@
     },
     {
      "en": [
-      "+# Suffix Modifier allowed",
-      "local maximum mods allowed + [1]"
+      "+# Suffix Modifier allowed"
      ],
      "zh_hans": [
-      "允许的后缀 +#",
-      "local maximum mods allowed + [1]"
+      "允许的后缀 +#"
      ],
      "zh_hant": [
-      "允許後綴+#",
-      "local maximum mods allowed + [1]"
+      "允許+#條後綴"
      ],
      "ranges": [
       [
@@ -19820,7 +17041,9 @@
       ]
      ],
      "section": "socketable"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# Suffix Modifier allowed",
@@ -19886,24 +17109,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "Can have # additional Crafted Modifiers"
-     ],
-     "zh_hans": [
-      "可以有# 个额外工艺词缀"
-     ],
-     "zh_hant": [
-      "可以有#個額外工藝詞綴"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -19919,7 +17124,7 @@
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
      ],
      "zh_hans": [
-      "当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
      ],
      "zh_hant": [
       "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
@@ -19932,14 +17137,16 @@
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
      ],
      "zh_hans": [
-      "当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
      ],
      "zh_hant": [
       "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
      ],
      "ranges": [],
      "section": "socketable"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": [
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
@@ -19964,13 +17171,13 @@
    "lines": [
     {
      "en": [
-      "Double Stun Threshold while Shield is Raised"
+      "Stun Threshold is Doubled while Blocking"
      ],
      "zh_hans": [
-      "举起盾牌时晕眩阈值翻倍"
+      "格挡时，晕眩阈值翻倍"
      ],
      "zh_hant": [
-      "舉起盾牌時，暈眩門檻加倍"
+      "格擋時擁有兩倍的暈眩門檻"
      ],
      "ranges": [],
      "section": "socketable"
@@ -19995,13 +17202,13 @@
     },
     {
      "en": [
-      "Double Stun Threshold while Shield is Raised"
+      "Stun Threshold is Doubled while Blocking"
      ],
      "zh_hans": [
-      "举起盾牌时晕眩阈值翻倍"
+      "格挡时，晕眩阈值翻倍"
      ],
      "zh_hant": [
-      "舉起盾牌時，暈眩門檻加倍"
+      "格擋時擁有兩倍的暈眩門檻"
      ],
      "ranges": [],
      "section": "socketable"
@@ -20026,13 +17233,13 @@
     },
     {
      "en": [
-      "Double Stun Threshold while Shield is Raised"
+      "Stun Threshold is Doubled while Blocking"
      ],
      "zh_hans": [
-      "举起盾牌时晕眩阈值翻倍"
+      "格挡时，晕眩阈值翻倍"
      ],
      "zh_hant": [
-      "舉起盾牌時，暈眩門檻加倍"
+      "格擋時擁有兩倍的暈眩門檻"
      ],
      "ranges": [],
      "section": "socketable"
@@ -20054,6 +17261,21 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Double Stun Threshold while Shield is Raised"
+     ],
+     "zh_hans": [
+      "举起盾牌时晕眩阈值翻倍"
+     ],
+     "zh_hant": [
+      "舉起盾牌時，暈眩門檻加倍"
+     ],
+     "ranges": [],
+     "section": "socketable"
     }
    ]
   },
@@ -20306,7 +17528,7 @@
       "被格挡伤害的 #% 吸纳为魔力"
      ],
      "zh_hant": [
-      "格擋傷害的#%補償為魔力"
+      "#%的已格擋傷害補償為魔力"
      ],
      "ranges": [
       [
@@ -20324,7 +17546,7 @@
       "被格挡伤害的 #% 吸纳为魔力"
      ],
      "zh_hant": [
-      "格擋傷害的#%補償為魔力"
+      "#%的已格擋傷害補償為魔力"
      ],
      "ranges": [
       [
@@ -20342,7 +17564,7 @@
       "被格挡伤害的 #% 吸纳为魔力"
      ],
      "zh_hant": [
-      "格擋傷害的#%補償為魔力"
+      "#%的已格擋傷害補償為魔力"
      ],
      "ranges": [
       [
@@ -20360,7 +17582,7 @@
       "被格挡伤害的 #% 吸纳为魔力"
      ],
      "zh_hant": [
-      "格擋傷害的#%補償為魔力"
+      "#%的已格擋傷害補償為魔力"
      ],
      "ranges": [
       [
@@ -20378,7 +17600,7 @@
       "被格挡伤害的 #% 吸纳为魔力"
      ],
      "zh_hant": [
-      "格擋傷害的#%補償為魔力"
+      "#%的已格擋傷害補償為魔力"
      ],
      "ranges": [
       [
@@ -20396,7 +17618,7 @@
       "被格挡伤害的 #% 吸纳为魔力"
      ],
      "zh_hant": [
-      "格擋傷害的#%補償為魔力"
+      "#%的已格擋傷害補償為魔力"
      ],
      "ranges": [
       [
@@ -20405,6 +17627,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% of damage Blocked is Recouped as Mana"
+     ],
+     "zh_hans": [
+      "被格挡伤害的 #% 吸纳为魔力"
+     ],
+     "zh_hant": [
+      "格擋傷害的#%補償為魔力"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -20653,9 +17895,17 @@
   },
   "Metadata/Items/SoulCores/RuneOlrothsLegacyEyesOfTheRunefather": {
    "name": {
-    "en": "Legacy of A Worthy Foe",
-    "zh_hans": "劲敌之遗产",
-    "zh_hant": "傳承．崇敬之敵"
+    "en": "Legacy of Eyes of the Runefather",
+    "zh_hans": "符父之眼之遗产",
+    "zh_hant": "傳承．符文之父的視界",
+    "previous_names": {
+     "zh_hans": [
+      "劲敌之遗产"
+     ],
+     "zh_hant": [
+      "傳承．崇敬之敵"
+     ]
+    }
    },
    "lines": [
     {
@@ -20925,6 +18175,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -20934,6 +18191,13 @@
    "zh_hans": "先祖塔盾",
    "zh_hant": "先祖塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -20947,6 +18211,13 @@
    "zh_hant": "鍍金圓盾",
    "implicits": [
     {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
@@ -20959,6 +18230,13 @@
    "zh_hant": "飛羽圓盾",
    "implicits": [
     {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
@@ -20970,6 +18248,13 @@
    "zh_hans": "巴洛克圆盾",
    "zh_hant": "巴洛克圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -20985,6 +18270,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -20994,6 +18286,13 @@
    "zh_hans": "黑钢纹章盾",
    "zh_hant": "烏鋼紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21009,6 +18308,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21018,6 +18324,13 @@
    "zh_hans": "饰印纹章盾",
    "zh_hant": "家徽紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21033,6 +18346,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21042,6 +18362,13 @@
    "zh_hans": "堡垒塔盾",
    "zh_hant": "守護塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21055,6 +18382,13 @@
    "zh_hant": "雕刻圓盾",
    "implicits": [
     {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
@@ -21067,6 +18401,13 @@
    "zh_hant": "鑿刻圓盾",
    "implicits": [
     {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
@@ -21078,6 +18419,13 @@
    "zh_hans": "新月圆盾",
    "zh_hant": "新月圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21093,6 +18441,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21102,6 +18457,13 @@
    "zh_hans": "密会塔盾",
    "zh_hant": "教徒塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21129,6 +18491,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21138,6 +18507,13 @@
    "zh_hans": "神尊纹章盾",
    "zh_hant": "神化紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21153,6 +18529,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21162,6 +18545,13 @@
    "zh_hans": "圣印纹章盾",
    "zh_hant": "遠見紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21177,6 +18567,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21186,6 +18583,13 @@
    "zh_hans": "圣徽纹章盾",
    "zh_hant": "徽印紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21201,6 +18605,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21213,6 +18624,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21222,6 +18640,13 @@
    "zh_hans": "羽饰圆盾",
    "zh_hant": "羽毛圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21237,6 +18662,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21246,6 +18678,13 @@
    "zh_hans": "毛皮衬里圆盾",
    "zh_hant": "皮襯圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21261,6 +18700,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21270,6 +18716,13 @@
    "zh_hans": "怒视纹章盾",
    "zh_hant": "怒視紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21301,6 +18754,13 @@
    "zh_hant": "耀金圓盾",
    "implicits": [
     {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
@@ -21315,6 +18775,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21324,6 +18791,13 @@
    "zh_hans": "华丽圆盾",
    "zh_hant": "宏偉圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21336,6 +18810,13 @@
    "zh_hans": "硬木圆盾",
    "zh_hant": "硬木圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21351,6 +18832,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21363,6 +18851,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21372,6 +18867,13 @@
    "zh_hans": "铁木圆盾",
    "zh_hant": "鐵木圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21387,6 +18889,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21396,6 +18905,13 @@
    "zh_hans": "猛犸圆盾",
    "zh_hant": "猛獁圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21408,6 +18924,13 @@
    "zh_hans": "佣兵圆盾",
    "zh_hant": "傭兵圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21423,6 +18946,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21432,6 +18962,13 @@
    "zh_hans": "厚装圆盾",
    "zh_hant": "鑲嵌圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21447,6 +18984,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21456,6 +19000,13 @@
    "zh_hans": "噩兆纹章盾",
    "zh_hant": "預兆紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21471,6 +19022,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21483,6 +19041,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21492,6 +19057,13 @@
    "zh_hans": "毛皮圆盾",
    "zh_hant": "毛皮圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21507,6 +19079,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21516,6 +19095,13 @@
    "zh_hans": "抛光圆盾",
    "zh_hant": "拋光圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21531,6 +19117,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21540,6 +19133,13 @@
    "zh_hans": "壁垒塔盾",
    "zh_hant": "壁壘塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21555,6 +19155,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21564,6 +19171,13 @@
    "zh_hans": "符文先祖塔盾",
    "zh_hant": "符鍛先祖塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21577,6 +19191,13 @@
    "zh_hant": "符鍛鍍金圓盾",
    "implicits": [
     {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
@@ -21589,6 +19210,13 @@
    "zh_hant": "符鍛飛羽圓盾",
    "implicits": [
     {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
@@ -21600,6 +19228,13 @@
    "zh_hans": "符文巴洛克圆盾",
    "zh_hant": "符鍛巴洛克圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21615,6 +19250,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21624,6 +19266,13 @@
    "zh_hans": "符文黑钢纹章盾",
    "zh_hant": "符鍛烏鋼紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21639,6 +19288,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21648,6 +19304,13 @@
    "zh_hans": "符文饰印纹章盾",
    "zh_hant": "符鍛家徽紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21663,6 +19326,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21672,6 +19342,13 @@
    "zh_hans": "符文堡垒塔盾",
    "zh_hant": "符鍛守護塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21685,6 +19362,13 @@
    "zh_hant": "符鍛雕刻圓盾",
    "implicits": [
     {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
@@ -21697,6 +19381,13 @@
    "zh_hant": "符鍛鑿刻圓盾",
    "implicits": [
     {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
@@ -21708,6 +19399,13 @@
    "zh_hans": "符文新月圆盾",
    "zh_hant": "符鍛新月圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21723,6 +19421,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21732,6 +19437,13 @@
    "zh_hans": "符文无畏塔盾",
    "zh_hant": "符鍛忤逆塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21747,6 +19459,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21756,6 +19475,13 @@
    "zh_hans": "符文德卡拉纹章盾",
    "zh_hant": "符鍛部下紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21771,6 +19497,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21780,6 +19513,13 @@
    "zh_hans": "符文圣徽纹章盾",
    "zh_hant": "符鍛徽印紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21795,6 +19535,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21804,6 +19551,13 @@
    "zh_hans": "符文羽饰圆盾",
    "zh_hant": "符鍛羽毛圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21819,6 +19573,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21831,6 +19592,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21840,6 +19608,13 @@
    "zh_hans": "符文耀金圆盾",
    "zh_hant": "符鍛耀金圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21855,6 +19630,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21864,6 +19646,13 @@
    "zh_hans": "符文华丽圆盾",
    "zh_hant": "符鍛宏偉圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21876,6 +19665,13 @@
    "zh_hans": "符文硬木圆盾",
    "zh_hant": "符鍛硬木圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21891,6 +19687,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21900,6 +19703,13 @@
    "zh_hans": "符文精巧纹章盾",
    "zh_hant": "符鍛錯綜紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21915,6 +19725,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21924,6 +19741,13 @@
    "zh_hans": "符文猛犸圆盾",
    "zh_hant": "符鍛猛獁圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21936,6 +19760,13 @@
    "zh_hans": "符文厚装圆盾",
    "zh_hant": "符鍛鑲嵌圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21951,6 +19782,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21960,6 +19798,13 @@
    "zh_hans": "符文噩兆纹章盾",
    "zh_hant": "符鍛預兆紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21975,6 +19820,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -21984,6 +19836,13 @@
    "zh_hans": "符文毛皮圆盾",
    "zh_hant": "符鍛毛皮圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -21999,6 +19858,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22008,6 +19874,13 @@
    "zh_hans": "符文抛光圆盾",
    "zh_hant": "符鍛拋光圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22023,6 +19896,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22032,6 +19912,13 @@
    "zh_hans": "符文壁垒塔盾",
    "zh_hant": "符鍛壁壘塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22047,6 +19934,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22056,6 +19950,13 @@
    "zh_hans": "符文宗室纹章盾",
    "zh_hant": "符鍛宗派紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22071,6 +19972,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22080,6 +19988,13 @@
    "zh_hans": "符文丝克玛纹章盾",
    "zh_hant": "符鍛絲克瑪紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22095,6 +20010,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22104,6 +20026,18 @@
    "zh_hans": "符文翱翔圆盾",
    "zh_hant": "符鍛翱翔圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    {
+     "en": "Maintain Ready Stance when you Parry",
+     "zh_hans": "招架时保持预备姿态",
+     "zh_hant": "當你格擋時維持準備姿態"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22119,6 +20053,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22131,6 +20072,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22140,6 +20088,13 @@
    "zh_hans": "符文石制圆盾",
    "zh_hant": "符鍛岩石圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22155,6 +20110,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22164,6 +20126,13 @@
    "zh_hans": "符文分层圆盾",
    "zh_hant": "符鍛分層圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22176,6 +20145,13 @@
    "zh_hans": "符文镶钉圆盾",
    "zh_hant": "符鍛鑲釘圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22191,6 +20167,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22200,6 +20183,13 @@
    "zh_hans": "符文瓦尔纹章盾",
    "zh_hant": "符鍛瓦爾紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22215,6 +20205,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22224,6 +20221,13 @@
    "zh_hans": "符文无定纹章盾",
    "zh_hant": "符鍛剛愎紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22239,6 +20243,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22248,6 +20259,13 @@
    "zh_hans": "符文师匠黑钢塔盾",
    "zh_hant": "符煉黑鋼塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22263,6 +20281,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22275,6 +20300,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22284,6 +20316,13 @@
    "zh_hans": "符文师匠新月圆盾",
    "zh_hant": "符煉新月圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22299,6 +20338,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22311,12 +20357,19 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     },
     {
      "en": "Recover # Runic Ward when you Block",
      "zh_hans": "格挡时回复 # 层符文结界",
      "zh_hant": "你格擋時恢復#點符文保護"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
     }
    ]
   },
@@ -22340,12 +20393,19 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     },
     {
      "en": "#% of Damage is taken from Mana before Life",
      "zh_hans": "#% 的伤害优先从魔力扣除",
      "zh_hant": "生命值所受的#%傷害由魔力扣除"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
     }
    ]
   },
@@ -22354,6 +20414,13 @@
    "zh_hans": "符文师匠塑像塔盾",
    "zh_hant": "符煉靈像塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22369,6 +20436,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22381,6 +20455,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22390,6 +20471,13 @@
    "zh_hans": "符文师匠硬木圆盾",
    "zh_hant": "符煉硬木圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22405,6 +20493,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22414,6 +20509,13 @@
    "zh_hans": "符文师匠精巧纹章盾",
    "zh_hant": "符煉錯綜紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22429,6 +20531,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22438,6 +20547,13 @@
    "zh_hans": "符文师匠噩兆纹章盾",
    "zh_hant": "符煉預兆紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22453,6 +20569,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22462,6 +20585,13 @@
    "zh_hans": "符文师匠壁垒塔盾",
    "zh_hant": "符煉壁壘塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22477,6 +20607,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22486,6 +20623,13 @@
    "zh_hans": "符文师匠朽木塔盾",
    "zh_hant": "符煉朽木塔盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22501,6 +20645,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22510,6 +20661,13 @@
    "zh_hans": "符文师匠庄严护卫",
    "zh_hant": "符煉古老護衛盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22523,6 +20681,13 @@
    "zh_hant": "符煉古老護衛盾",
    "implicits": [
     {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
@@ -22534,6 +20699,13 @@
    "zh_hans": "符文师匠庄严护卫",
    "zh_hant": "符煉古老護衛盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22561,6 +20733,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22570,6 +20749,13 @@
    "zh_hans": "先知纹章盾",
    "zh_hant": "先知紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22585,6 +20771,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22597,6 +20790,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22606,6 +20806,13 @@
    "zh_hans": "翱翔圆盾",
    "zh_hant": "翱翔圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22621,6 +20828,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22633,6 +20847,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22642,6 +20863,13 @@
    "zh_hans": "石制圆盾",
    "zh_hant": "岩石圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22657,6 +20885,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22666,6 +20901,13 @@
    "zh_hans": "分层圆盾",
    "zh_hant": "分層圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22678,6 +20920,13 @@
    "zh_hans": "镶钉圆盾",
    "zh_hant": "鑲釘圓盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22693,6 +20942,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22702,6 +20958,13 @@
    "zh_hans": "瓦尔纹章盾",
    "zh_hant": "瓦爾紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22717,6 +20980,13 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
      "zh_hant": "賦予技能: 展開護盾"
     }
    ]
@@ -22726,6 +20996,13 @@
    "zh_hans": "庄严护卫",
    "zh_hant": "古老護衛盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22738,6 +21015,13 @@
    "zh_hans": "无定纹章盾",
    "zh_hant": "剛愎紋章盾",
    "implicits": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
+    }
+   ],
+   "previous": [
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
@@ -22799,7 +21083,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -22823,6 +21107,13 @@
      "zh_hans": "被格挡的伤害吸纳为魔力",
      "zh_hant": "格擋的傷害補償為魔力"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    }
    ]
   },
   "Arvils_Wheel": {
@@ -22836,9 +21127,9 @@
    },
    "implicits": [
     {
-     "en": "Grants Skill: Raise Shield",
-     "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     }
    ],
    "explicits": [
@@ -22872,6 +21163,18 @@
      "zh_hans": "技能效果持续时间提高 #%",
      "zh_hant": "增加#%技能效果持續時間"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    },
+    {
+     "en": "#% increased Skill Effect Duration",
+     "zh_hans": "技能效果持续时间延长 #%",
+     "zh_hant": "增加#%技能效果持續時間"
+    }
    ]
   },
   "Chernobogs_Pillar": {
@@ -22887,7 +21190,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -22895,6 +21198,11 @@
      "en": "#% increased Armour",
      "zh_hans": "护甲提高 #%",
      "zh_hant": "增加#%護甲值"
+    },
+    {
+     "en": "Gain #% of damage as Fire damage per 1% Chance to Block",
+     "zh_hans": "每 1% 格挡几率获得相当于伤害 #% 的火焰伤害",
+     "zh_hant": "每擁有1%格擋率，獲得等同於#%傷害的火焰傷害"
     },
     {
      "en": "+#% to Fire Resistance",
@@ -22910,11 +21218,13 @@
      "en": "+# to Stun Threshold",
      "zh_hans": "+# 晕眩阈值",
      "zh_hant": "暈眩門檻+#"
-    },
+    }
+   ],
+   "previous": [
     {
-     "en": "Gain #% of damage as Fire damage per 1% Chance to Block",
-     "zh_hans": "每 1% 格挡几率获得相当于伤害 #% 的火焰伤害",
-     "zh_hant": "每擁有1%格擋率，獲得等同於#%傷害的火焰傷害"
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
     }
    ]
   },
@@ -22931,7 +21241,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -22955,6 +21265,13 @@
      "zh_hans": "冷却回复速度提高 #%",
      "zh_hant": "增加#%冷卻時間恢復率"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    }
    ]
   },
   "Dionadair": {
@@ -22970,7 +21287,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -22995,6 +21312,18 @@
      "zh_hant": "減少#%暈眩門檻"
     },
     {
+     "en": "Stun Threshold is Doubled while Blocking",
+     "zh_hans": "格挡时，晕眩阈值翻倍",
+     "zh_hant": "格擋時擁有兩倍的暈眩門檻"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    },
+    {
      "en": "Double Stun Threshold while Shield is Raised",
      "zh_hans": "举起盾牌时晕眩阈值翻倍",
      "zh_hant": "舉起盾牌時，暈眩門檻加倍"
@@ -23014,7 +21343,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -23042,6 +21371,13 @@
      "en": "Enemies are Culled on Block",
      "zh_hans": "格挡时终结敌人",
      "zh_hant": "格擋時撲殺敵人"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
     }
    ]
   },
@@ -23100,9 +21436,9 @@
    },
    "implicits": [
     {
-     "en": "Grants Skill: Raise Shield",
-     "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
     }
    ],
    "explicits": [
@@ -23127,6 +21463,18 @@
      "zh_hant": "+#%冰冷抗性"
     },
     {
+     "en": "No Movement Speed Penalty from Blocking Skills",
+     "zh_hans": "使用格挡技能时不会受到移动速度惩罚",
+     "zh_hant": "格擋技能沒有移動速度懲罰"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    },
+    {
      "en": "No Movement Speed Penalty while Shield is Raised",
      "zh_hans": "举起盾牌时没有移动速度惩罚",
      "zh_hant": "舉起盾牌時無移動速度懲罰"
@@ -23146,7 +21494,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -23170,6 +21518,13 @@
      "zh_hans": "格挡伤害对敌人造成相当于 # 基础混沌伤害的中毒",
      "zh_hant": "格擋傷害會使敵人中毒，視同造成#基礎混沌傷害"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    }
    ]
   },
   "Mahuxotls_Machination": {
@@ -23185,7 +21540,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -23204,6 +21559,13 @@
      "zh_hans": "永恒献祭",
      "zh_hant": "永恆奉獻"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    }
    ]
   },
   "Nightfall": {
@@ -23219,7 +21581,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     },
     {
      "en": "Grants Skill: Level 16 Soaring Midnight",
@@ -23258,6 +21620,13 @@
      "zh_hans": "受到的闪电伤害的 #% 转化为冰霜伤害",
      "zh_hant": "#%承受的閃電傷害改為冰冷傷害"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    }
    ]
   },
   "Oaksworn": {
@@ -23273,7 +21642,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -23297,6 +21666,13 @@
      "zh_hans": "生命再生率提高 #%",
      "zh_hant": "增加#%生命回復率"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    }
    ]
   },
   "Prism_Guardian": {
@@ -23312,7 +21688,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -23340,6 +21716,13 @@
      "en": "#% increased Spirit Reservation Efficiency of Buff Skills per 100 Maximum Life",
      "zh_hans": "每 100 点生命上限使增益技能的精魂保留效能提高 #%",
      "zh_hant": "每100最大生命增加#%增益技能的精魂保留效用"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
     }
    ]
   },
@@ -23405,7 +21788,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -23434,6 +21817,13 @@
      "zh_hans": "低血时每秒回复 #% 生命",
      "zh_hant": "貧血狀態時，每秒回復#%最大生命"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    }
    ]
   },
   "Saffells_Frame": {
@@ -23449,7 +21839,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -23478,6 +21868,13 @@
      "zh_hans": "格挡几率上限词缀改为对抗性上限生效",
      "zh_hant": "最大格擋率的詞綴改為套用於最大抗性"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    }
    ]
   },
   "Svalinn": {
@@ -23493,7 +21890,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     },
     {
      "en": "Grants Skill: Level 14 Cast on Block",
@@ -23522,6 +21919,13 @@
      "zh_hans": "击中被格挡时，你承受伤害的 #%",
      "zh_hant": "你受到來自格擋擊中的#%傷害"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
+    }
    ]
   },
   "The_Surrender": {
@@ -23537,7 +21941,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -23560,6 +21964,13 @@
      "en": "Recover #% of maximum Life when you Block",
      "zh_hans": "格挡时回复生命上限的 #%",
      "zh_hant": "當你格擋時，恢復#%最大生命"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
     }
    ]
   },
@@ -23600,7 +22011,8 @@
      "zh_hans": "无法使用盾牌技能",
      "zh_hant": "無法使用盾牌技能"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Window_to_Paradise": {
    "en": "Window to Paradise",
@@ -23615,7 +22027,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -23633,6 +22045,23 @@
      "en": "+#% to all Elemental Resistances",
      "zh_hans": "所有元素抗性 +#%",
      "zh_hant": "+#%全元素抗性"
+    },
+    {
+     "en": "Inflict Elemental Exposure to enemies 3 metres in front of you",
+     "zh_hans": "举盾时，每 0.25 秒使前方 3 米内的敌人",
+     "zh_hant": "對你前方3公尺內的敵人施加元素曝曬，"
+    },
+    {
+     "en": "for 4 seconds, every 0.25 seconds while Raised",
+     "zh_hans": "受到元素曝露，持续 4 秒",
+     "zh_hant": "持續4秒，於舉盾期間每0.25秒一次"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
     },
     {
      "en": "Inflict Elemental Exposure to Enemies 3 metres in front of you",
@@ -23659,7 +22088,7 @@
     {
      "en": "Grants Skill: Raise Shield",
      "zh_hans": "获得技能: 架盾",
-     "zh_hant": "賦予技能: 展開護盾"
+     "zh_hant": "賦予技能: 舉盾"
     }
    ],
    "explicits": [
@@ -23682,6 +22111,13 @@
      "en": "Intimidate Enemies on Block for # seconds",
      "zh_hans": "格挡时威吓敌人 # 秒",
      "zh_hant": "格擋時威嚇敵人，持續#秒"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Raise Shield",
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 展開護盾"
     }
    ]
   }

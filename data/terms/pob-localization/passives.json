@@ -12594,7 +12594,7 @@
      "zh_hant": "增加#%引導技能的魔力消耗效用"
     }
    ],
-   "zh_hans": "永動機",
+   "zh_hans": "持久运动",
    "zh_hant": "永動機"
   },
   "15438": {
@@ -20269,7 +20269,7 @@
    "lines": [
     {
      "key": "opening blows have #% increased critical damage bonus",
-     "zh_hans": "起手重击的暴击伤害加成提高 #%",
+     "zh_hans": "起手打击的暴击伤害加成提高 #%",
      "zh_hant": "增加#%起手打擊的暴擊傷害加成"
     }
    ],
@@ -20864,7 +20864,7 @@
    "lines": [
     {
      "key": "enemies within # metres of your shades are haunted",
-     "zh_hans": "你的幽影 # 米范围内的敌人处于鬼语状态",
+     "zh_hans": "你的幽影 # 米范围内的敌人处于怨灵缠身状态",
      "zh_hant": "位於你幽影#公尺範圍內的敵人很驚恐"
     }
    ],
@@ -30172,7 +30172,7 @@
     },
     {
      "key": "opening blows deal #% increased damage",
-     "zh_hans": "起手重击造成的伤害提高 #%",
+     "zh_hans": "起手打击造成的伤害提高 #%",
      "zh_hant": "增加#%起手打擊傷害"
     }
    ],
@@ -30554,7 +30554,7 @@
      "zh_hant": "若你的存在範圍內有一把埋藏之刃，增加#%傷害"
     }
    ],
-   "zh_hans": "占位",
+   "zh_hans": "埋藏之刃位于在场范围内时伤害",
    "zh_hant": "存在範圍內有埋藏之刃時的傷害"
   },
   "29930": {
@@ -34852,11 +34852,11 @@
    "lines": [
     {
      "key": "# to buried blade limit",
-     "zh_hans": "#埋藏之刃的上限",
+     "zh_hans": "# 把埋藏之刃上限",
      "zh_hant": "#埋藏之刃的上限"
     }
    ],
-   "zh_hans": "刀刃宗師",
+   "zh_hans": "刀剑宗师",
    "zh_hant": "刀刃宗師"
   },
   "32984": {
@@ -51683,7 +51683,7 @@
    "lines": [
     {
      "key": "#% surpassing chance to pierce a target",
-     "zh_hans": "#% 的几率穿透一个敌人"
+     "zh_hans": "穿透目标的溢出几率 #%"
     }
    ],
    "zh_hans": "穿射箭矢",
@@ -56404,7 +56404,7 @@
    "lines": [
     {
      "key": "enemies in your presence are slowed by #%",
-     "zh_hans": "在场的敌人被减速 # %",
+     "zh_hans": "在场的敌人被减速 #%",
      "zh_hant": "處於你的存在範圍中的敵人會被減緩#%"
     }
    ],
@@ -61106,7 +61106,10 @@
    "en": "Lightning Strikes",
    "kind": "ascendancy",
    "lines": [
-    null
+    {
+     "key": "conduit of the stormy seas also triggers brinerot arc when you use a strike within its radius",
+     "zh_hans": "在怒海导体的范围内使用打击时，怒海导体还会触发布琳洛特电弧。"
+    }
    ],
    "zh_hans": "雷霆打击",
    "zh_hant": "落雷"
@@ -61580,7 +61583,17 @@
    "en": "Shredding Force",
    "kind": "notable",
    "lines": [
-    null
+    {
+     "key": "#% increased critical damage bonus for each enemy you've pinned in the past # seconds, up to #%",
+     "order": {
+      "zh_hans": [
+       1,
+       0,
+       2
+      ]
+     },
+     "zh_hans": "过去 # 秒内每有一个敌人被定身，暴击伤害加成提高 #%，最多提高 #%"
+    }
    ],
    "zh_hans": "粉碎巨力",
    "zh_hant": "粉碎之力"
@@ -61999,11 +62012,11 @@
    "lines": [
     {
      "key": "#% increased rage effect per buried blade in your presence",
-     "zh_hans": "你的存在範圍每內有一把埋藏之刃，即增加#%盛怒效果",
+     "zh_hans": "在场每有一把埋藏之刃，怒火效果提高 #%",
      "zh_hant": "你的存在範圍每內有一把埋藏之刃，即增加#%盛怒效果"
     }
    ],
-   "zh_hans": "護刃者",
+   "zh_hans": "守刃者",
    "zh_hant": "護刃者"
   },
   "5324": {
@@ -62533,11 +62546,11 @@
        0
       ]
      },
-     "zh_hans": "若你的存在範圍內至少有#把埋藏之刃，增加#%傷害",
+     "zh_hans": "在场至少有 # 把埋藏之刃时，伤害提高 #%",
      "zh_hant": "若你的存在範圍內至少有#把埋藏之刃，增加#%傷害"
     }
    ],
-   "zh_hans": "刀刃王座",
+   "zh_hans": "剑刃王座",
    "zh_hant": "刀刃王座"
   },
   "53607": {
@@ -64363,7 +64376,7 @@
    "lines": [
     {
      "key": "#% surpassing chance to pierce a target",
-     "zh_hans": "#% 的几率穿透一个敌人"
+     "zh_hans": "穿透目标的溢出几率 #%"
     },
     {
      "key": "projectiles have #% chance to chain an additional time from terrain",
@@ -77223,7 +77236,7 @@
      "zh_hant": "若你的存在範圍內有一把埋藏之刃，增加#%傷害"
     }
    ],
-   "zh_hans": "占位",
+   "zh_hans": "埋藏之刃位于在场范围内时伤害",
    "zh_hant": "存在範圍內有埋藏之刃時的傷害"
   },
   "65243": {
@@ -78623,7 +78636,7 @@
      "zh_hant": "減少#%護甲、閃避、和能量護盾"
     }
    ],
-   "zh_hans": "暴擊傷害，和減少護甲、閃避、和能量護盾",
+   "zh_hans": "暴击伤害与降低的护甲、闪避和能量护盾",
    "zh_hant": "暴擊傷害，和減少護甲、閃避、和能量護盾"
   },
   "7378": {
@@ -80798,7 +80811,7 @@
      "zh_hant": "減少#%護甲、閃避、和能量護盾"
     }
    ],
-   "zh_hans": "暴擊傷害，和減少護甲、閃避、和能量護盾",
+   "zh_hans": "暴击伤害与降低的护甲、闪避和能量护盾",
    "zh_hant": "暴擊傷害，和減少護甲、閃避、和能量護盾"
   },
   "9050": {
@@ -81693,7 +81706,7 @@
      "zh_hant": "若你的存在範圍內有一把埋藏之刃，增加#%傷害"
     }
    ],
-   "zh_hans": "占位",
+   "zh_hans": "埋藏之刃位于在场范围内时伤害",
    "zh_hant": "存在範圍內有埋藏之刃時的傷害"
   },
   "968": {

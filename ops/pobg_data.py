@@ -75,6 +75,17 @@ def make_work(pobg, work):
     return work
 
 
+def check_html_parser(python=sys.executable):
+    """Stop when this Python's Beautiful Soup puts what follows a <br/> inside it on a page that also
+    has <br> (4.12.3, Ubuntu 24.04's package, does): the collectors replace the <br>, so the second line of two-line modifiers would go missing."""
+    probe = ("from bs4 import BeautifulSoup as B; "
+             "print([len(br.contents) for br in B('<p>a<br>b<br/>c</p>', 'html.parser').find_all('br')])")
+    result = subprocess.run([python, "-c", probe], capture_output=True, text=True)
+    if result.stdout.strip() != "[0, 0]":
+        raise SystemExit("this Python has no Beautiful Soup that reads PoE2DB's line breaks; run with POBG's "
+                         "locked packages (uv sync in the POBG checkout, then its .venv/bin/python)")
+
+
 def env_for(cache, offline=False):
     env = dict(os.environ, POBG_ZH="cn", POBG_POE2DB_CACHE=str(cache), POBG_POLITE_DELAY=DELAY,
                PYTHONDONTWRITEBYTECODE="1")
@@ -159,6 +170,7 @@ def main(argv=None):
     if unknown:
         parser.error(f"unknown steps: {sorted(unknown)}")
 
+    check_html_parser()
     import pobg_tree, pobg_gems, pobg_names  # noqa: E401  (the parts, imported late so --help is cheap)
 
     pobg, engine, cache = args.pobg.resolve(), args.engine.resolve(), args.cache.expanduser().resolve()

@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Support_Gems",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Support_Gems",
     "file": "us/Support_Gems.html",
-    "fetched": "2026-12-18T16:36:26+08:00"
+    "fetched": "2026-12-20T11:34:51+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Support_Gems",
     "file": "cn/Support_Gems.html",
-    "fetched": "2026-12-18T17:15:39+08:00"
+    "fetched": "2026-12-20T11:34:55+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Support_Gems",
     "file": "tw/Support_Gems.html",
-    "fetched": "2026-12-18T17:15:44+08:00"
+    "fetched": "2026-12-20T11:35:00+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -33,11 +33,22 @@
    "gems": 727,
    "pob_joined": 657,
    "missing_in_pob": 70,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 0,
+     "differ": 0,
+     "absent": 0
+    },
+    "names": {
+     "agree": 463,
+     "differ": 17,
+     "absent": 247
+    }
+   },
    "kept_from_previous": {
     "gems": 3
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "gems": {
   "Abiding_Hex": {
@@ -1095,13 +1106,18 @@
   "Bone_Shrapnel": {
    "en": "Bone Shrapnel",
    "zh_hans": "钙质碎片",
-   "zh_hant": "骨片爆炸",
+   "zh_hant": "骨片",
    "colour": "blue",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SupportGemBoneShrapnel",
     "variantId": "BoneShrapnelSupport",
     "grantedEffectId": "SupportBoneShrapnelPlayer"
+   },
+   "previous_names": {
+    "zh_hant": [
+     "骨片爆炸"
+    ]
    }
   },
   "Boundless_Energy_I": {
@@ -1447,12 +1463,7 @@
    "zh_hans": "泄除",
    "zh_hant": "宣洩",
    "colour": "blue",
-   "tags": [],
-   "pob": {
-    "gameId": "Metadata/Items/Gem/SupportGemCatharsis",
-    "variantId": "CatharsisSupport",
-    "grantedEffectId": "SupportCatharsisPlayer"
-   }
+   "tags": []
   },
   "Cathas_Brilliance": {
    "en": "Catha's Brilliance",
@@ -1896,13 +1907,18 @@
   "Compound_Fracture": {
    "en": "Compound Fracture",
    "zh_hans": "破裂之境",
-   "zh_hant": "殘破",
+   "zh_hant": "破裂累積",
    "colour": "red",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SupportGemRupture",
     "variantId": "RuptureSupport",
     "grantedEffectId": "SupportRupturePlayer"
+   },
+   "previous_names": {
+    "zh_hant": [
+     "殘破"
+    ]
    }
   },
   "Compressed_Duration_I": {
@@ -2148,13 +2164,18 @@
   "Crater": {
    "en": "Crater",
    "zh_hans": "陨坑",
-   "zh_hant": "隕坑衝擊",
+   "zh_hant": "隕石坑",
    "colour": "red",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SupportGemCrater",
     "variantId": "CraterSupport",
     "grantedEffectId": "SupportCraterPlayer"
+   },
+   "previous_names": {
+    "zh_hant": [
+     "隕坑衝擊"
+    ]
    }
   },
   "Crazed_Minions": {
@@ -2280,6 +2301,7 @@
   "DNT-UNUSED_From_the_Grave": {
    "en": "[DNT-UNUSED] From the Grave",
    "zh_hans": "敬请期待",
+   "zh_hant": "[DNT-UNUSED] From the Grave",
    "colour": "blue",
    "tags": [],
    "description": {
@@ -2350,6 +2372,8 @@
   },
   "DNT-UNUSED_Spectral_Palm": {
    "en": "[DNT-UNUSED] Spectral Palm",
+   "zh_hans": "[DNT-UNUSED] Spectral Palm",
+   "zh_hant": "[DNT-UNUSED] Spectral Palm",
    "colour": "green",
    "tags": [],
    "description": {
@@ -2385,11 +2409,14 @@
   "DNT-UNUSED_Stone_Slam_Aegis": {
    "en": "[DNT-UNUSED] Stone Slam Aegis",
    "zh_hans": "敬请期待",
+   "zh_hant": "[DNT-UNUSED] Stone Slam Aegis",
    "colour": "red",
    "tags": []
   },
   "DNT-UNUSED_Timerot": {
    "en": "[DNT-UNUSED] Timerot",
+   "zh_hans": "[DNT-UNUSED] Timerot",
+   "zh_hant": "[DNT-UNUSED] Timerot",
    "colour": "red",
    "tags": [],
    "description": {
@@ -2406,6 +2433,8 @@
   },
   "DNT-UNUSED_Titanic_Arrows": {
    "en": "[DNT-UNUSED] Titanic Arrows",
+   "zh_hans": "[DNT-UNUSED] Titanic Arrows",
+   "zh_hant": "[DNT-UNUSED] Titanic Arrows",
    "colour": "green",
    "tags": [],
    "description": {
@@ -2423,6 +2452,7 @@
   "DNT-UNUSED_Totemic_Aegis": {
    "en": "[DNT-UNUSED] Totemic Aegis",
    "zh_hans": "敬请期待",
+   "zh_hant": "[DNT-UNUSED] Totemic Aegis",
    "colour": "red",
    "tags": [],
    "description": {
@@ -2440,6 +2470,7 @@
   "DNT-UNUSED_Wendigos_Authority": {
    "en": "[DNT-UNUSED] Wendigos Authority",
    "zh_hans": "敬请期待",
+   "zh_hant": "[DNT-UNUSED] Wendigos Authority",
    "colour": "",
    "tags": [],
    "description": {
@@ -2474,6 +2505,8 @@
   },
   "DNT_Arbiters_Calling": {
    "en": "[DNT] Arbiters Calling",
+   "zh_hans": "[DNT] Arbiters Calling",
+   "zh_hant": "[DNT] Arbiters Calling",
    "colour": "",
    "tags": [],
    "description": {
@@ -2508,6 +2541,8 @@
   },
   "DNT_Greybeards_Fuse": {
    "en": "[DNT] Greybeard's Fuse",
+   "zh_hans": "[DNT] Greybeard's Fuse",
+   "zh_hant": "[DNT] Greybeard's Fuse",
    "colour": "",
    "tags": [],
    "description": {
@@ -2524,6 +2559,8 @@
   },
   "DNT_Mhachas_Guidance": {
    "en": "[DNT] Mhacha's Guidance",
+   "zh_hans": "[DNT] Mhacha's Guidance",
+   "zh_hant": "[DNT] Mhacha's Guidance",
    "colour": "",
    "tags": [],
    "description": {
@@ -2558,6 +2595,8 @@
   },
   "DNT_Tangmazu_Lineage": {
    "en": "[DNT] Tangmazu Lineage",
+   "zh_hans": "[DNT] Tangmazu Lineage",
+   "zh_hant": "[DNT] Tangmazu Lineage",
    "colour": "green",
    "tags": [],
    "description": {
@@ -2574,6 +2613,8 @@
   },
   "DNT_Tekarus_Snare": {
    "en": "[DNT] Tekaru's Snare",
+   "zh_hans": "[DNT] Tekaru's Snare",
+   "zh_hant": "[DNT] Tekaru's Snare",
    "colour": "green",
    "tags": [],
    "description": {
@@ -2608,6 +2649,8 @@
   },
   "DNT_Voranas_Touch": {
    "en": "[DNT] Vorana's Touch",
+   "zh_hans": "[DNT] Vorana's Touch",
+   "zh_hant": "[DNT] Vorana's Touch",
    "colour": "",
    "tags": [],
    "description": {
@@ -2624,6 +2667,8 @@
   },
   "DNT_Wendigos_Pareidolia": {
    "en": "[DNT] Wendigo's Pareidolia",
+   "zh_hans": "[DNT] Wendigo's Pareidolia",
+   "zh_hant": "[DNT] Wendigo's Pareidolia",
    "colour": "",
    "tags": [],
    "description": {
@@ -3796,6 +3841,17 @@
    "zh_hant": "狂暴",
    "colour": "green",
    "tags": [],
+   "description": {
+    "zh_hans": [
+     "辅助你使用的技能。若可能，使其消耗 1 个狂怒球，消耗时大幅提高技能速度。被辅助技能无法产生狂怒球。无法辅助已经会消耗狂怒球的技能。"
+    ],
+    "zh_hant": [
+     "輔助由自身使用的技能。若有可消耗的狂怒球，在使用被輔助的技能時，會消耗一顆狂怒球並大幅提高技能速度。被輔助的技能不能產生狂怒球。無法輔助本身就已經會消耗狂怒球的技能。"
+    ],
+    "en": [
+     "Supports Skills that you use yourself. Supported Skills will consume a Frenzy Charge on use if possible, and will gain significant Skill Speed if they do, but cannot generate Frenzy Charges. Cannot Support Skills which already consume Frenzy Charges."
+    ]
+   },
    "pob": {
     "gameId": "Metadata/Items/Gem/SupportGemFerocity",
     "variantId": "FerocitySupport",
@@ -4863,7 +4919,7 @@
   },
   "Imminent_Doom": {
    "en": "Imminent Doom",
-   "zh_hans": "末日将至",
+   "zh_hans": "末日迫近",
    "zh_hant": "緊迫厄運",
    "colour": "blue",
    "tags": [],
@@ -4871,6 +4927,11 @@
     "gameId": "Metadata/Items/Gems/SupportGemImpendingDoomTwo",
     "variantId": "ImpendingDoomTwoSupport",
     "grantedEffectId": "SupportImpendingDoomTwoPlayer"
+   },
+   "previous_names": {
+    "zh_hans": [
+     "末日将至"
+    ]
    }
   },
   "Immolate": {

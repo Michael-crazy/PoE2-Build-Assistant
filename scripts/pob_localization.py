@@ -86,10 +86,12 @@ def _collect(by_key, key, value):
 
 
 def _resolve(by_key):
-    """Keys with exactly one distinct translation are matched; the rest are ambiguous."""
+    """Keys with exactly one distinct translation are matched; the rest are ambiguous. Where only the
+    Traditional differs (PoE2DB's pages are not all from one day) the first one is taken."""
     matched, ambiguous = {}, {}
     for key, values in sorted(by_key.items()):
-        if len(values) == 1:
+        hans = {v.get("zh_hans") if isinstance(v, dict) else None for v in values}
+        if len(values) == 1 or (len(hans) == 1 and _CJK.search(next(iter(hans)) or "")):
             matched[key] = values[0]
         else:
             ambiguous[key] = values
@@ -160,7 +162,11 @@ def build_mods(mods, pob_mods):
             if mod is None:
                 stats["missing"] += 1
                 continue
-            templates = [_line_template(line, mod, i) for i, line in enumerate(lines)]
+            # PoB's English can be the wording from before the last PoE2DB refresh ("previous").
+            for text in [mod] + mod.get("previous", []):
+                templates = [_line_template(line, text, i) for i, line in enumerate(lines)]
+                if None not in templates:
+                    break
             if not lines or None in templates:
                 stats["ambiguous"] += 1
                 report.setdefault("ambiguous_ids", {})[ident] = {"pob": lines, "poe2db": mod.get("en")}
@@ -232,9 +238,14 @@ def build_uniques(tables, pob_names):
         for entry in (data.get("uniques") or {}).values():
             if entry.get("en") not in names:
                 continue
-            for line in entry.get("implicits", []) + entry.get("explicits", []):
-                if all(line.get(lang) for lang in LANGS):
-                    lines[entry["en"]].setdefault(number_key(line["en"]), {lang: line[lang] for lang in LANGS})
+            for line in entry.get("implicits", []) + entry.get("explicits", []) + entry.get("previous", []):
+                # A modifier the languages break into lines differently ("\n" in it) is one line in PoB.
+                whole = "\n" in line["en"]
+                if whole or all(line.get(lang) for lang in LANGS):
+                    found = lines[entry["en"]].setdefault(number_key(line["en"].replace("\n", " ")), {})
+                    for lang in LANGS:
+                        if line.get(lang):
+                            found.setdefault(lang, line[lang].replace("\n", "" if _CJK.search(line[lang]) else " "))
     table = {name: {**zh, "lines": lines.get(name, {})} for name, zh in names.items()}
     return table, report
 
@@ -1134,33 +1145,40 @@ def tree_name_index(passives):
 
 def build_table_lines(passives, uniques, known):
     """Item line keys no mod template covers, from PoE2DB's passive lines (tree, cn pages, the season
-    before) and unique lines with the same number_key. Only a key with one Simplified text (and order)
-    across all of them, and as many '#' as the key. Read before fill_simplified, so the text is PoE2DB's."""
-    found = defaultdict(lambda: defaultdict(set))
+    before), else from unique lines with the same number_key. Only a key with one Simplified text (and
+    order) in that table, whatever its colons, or one most passives use, and as many '#' as the key. Read before fill_simplified, so the text is PoE2DB's."""
+    found = defaultdict(lambda: defaultdict(Counter))
     if passives:
         entries = list(passives.get("nodes", {}).values()) + list(passives.get("node_options", {}).get("options", {}).values())
         for entry in entries:
             for line in entry.get("lines") or []:
                 if isinstance(line, dict) and _genuine(line):
-                    found[line["key"]]["poe2db-tree"].add(_line_value(line))
+                    found[line["key"]]["poe2db-tree"][_line_value(line)] += 1
     for unique in (uniques or {}).values():
         for key, line in (unique.get("lines") or {}).items():
             if _genuine(line):
-                found[key]["poe2db-uniques"].add(_line_value(line))
+                found[key]["poe2db-uniques"][_line_value(line)] += 1
     table = {}
     for key, by_source in sorted(found.items()):
         if key in known:
             continue
-        values = {v for vs in by_source.values() for v in vs}
-        hans = {(json.loads(v)["zh_hans"], str(json.loads(v).get("order", {}).get("zh_hans"))) for v in values}
-        if len(hans) != 1:
+        source = "poe2db-tree" if "poe2db-tree" in by_source else "poe2db-uniques"
+        values = by_source[source]
+        hans = Counter()
+        for text, count in values.items():
+            hans[_hans_order(json.loads(text))] += count
+        (chosen, most), *others = hans.most_common()
+        if others and (source != "poe2db-tree" or most == others[0][1]):
             continue
-        value = json.loads(next(v for v in sorted(values)))
+        value = next(v for v in map(json.loads, sorted(values)) if _hans_order(v) == chosen)
         if value["zh_hans"].count("#") != key.count("#"):
             continue
-        source = "poe2db-tree" if "poe2db-tree" in by_source else "poe2db-uniques"
         table[key] = {**value, "source": source}
     return table
+
+
+def _hans_order(value):
+    return re.sub(r"\s*[:：]\s*", ":", value["zh_hans"]), str(value.get("order", {}).get("zh_hans"))
 
 
 def _line_value(line):

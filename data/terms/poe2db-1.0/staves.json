@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Staves",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Staves",
     "file": "us/Staves.html",
-    "fetched": "2026-12-18T17:15:24+08:00"
+    "fetched": "2026-12-20T11:31:48+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Staves",
     "file": "cn/Staves.html",
-    "fetched": "2026-12-18T17:15:29+08:00"
+    "fetched": "2026-12-20T11:31:52+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Staves",
     "file": "tw/Staves.html",
-    "fetched": "2026-12-18T17:15:33+08:00"
+    "fetched": "2026-12-20T11:31:57+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -37,22 +37,33 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 5,
+   "mismatches": 4,
    "mods": 227,
    "socketables": 97,
    "base_types": 19,
-   "uniques": 12,
+   "uniques": 13,
    "page_entries": 414,
    "pob_joined": 227,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 353,
+   "pob_only": 357,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 43,
+     "differ": 10,
+     "absent": 7
+    },
+    "names": {
+     "agree": 23,
+     "differ": 0,
+     "absent": 9
+    }
+   },
    "kept_from_previous": {
     "mods": 86,
     "base_types": 1
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "AbyssModStaffAmanamuPrefixDamageAsChaos": {
@@ -86,7 +97,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       40.0,
+       50.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModStaffAmanamuPrefixFlatSpirit": {
    "id": "AbyssModStaffAmanamuPrefixFlatSpirit",
@@ -218,7 +248,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Archon Buff duration"
+     ],
+     "zh_hans": [
+      "执政官增益状态持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%統治者持續時間"
+     ],
+     "ranges": [
+      [
+       25.0,
+       35.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModStaffAmanamuSuffixBlockChance": {
    "id": "AbyssModStaffAmanamuSuffixBlockChance",
@@ -402,7 +451,7 @@
     ]
    ],
    "zh_hans": [
-    "+# 奇术大师层数上限"
+    "+# 傀儡大师层数上限"
    ],
    "zh_hant": [
     "+#最大魁儡大師層數"
@@ -416,7 +465,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "+# maximum stacks of Puppet Master"
+     ],
+     "zh_hans": [
+      "+# 奇术大师层数上限"
+     ],
+     "zh_hant": [
+      "+#最大魁儡大師層數"
+     ],
+     "ranges": [
+      [
+       3.0,
+       4.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments": {
    "id": "AbyssModStaffUlamanPrefixMagnitudeOfDamagingAilments",
@@ -558,26 +626,26 @@
    "generation_type": "2",
    "level": 65,
    "en": [
-    "#% increased Cast Speed",
-    "Gain #% of Elemental Damage as Extra Cold Damage"
+    "Gain #% of Elemental Damage as Extra Cold Damage",
+    "#% increased Cast Speed"
    ],
    "ranges": [
     [
-     39.0,
-     47.0
-    ],
-    [
      11.0,
      16.0
+    ],
+    [
+     39.0,
+     47.0
     ]
    ],
    "zh_hans": [
-    "施法速度提高 #%",
-    "获得相当于元素伤害 #% 的额外冰霜伤害"
+    "获得相当于元素伤害 #% 的额外冰霜伤害",
+    "施法速度提高 #%"
    ],
    "zh_hant": [
-    "增加#%施法速度",
-    "獲得等同於#%元素傷害的額外冰冷傷害"
+    "獲得等同於#%元素傷害的額外冰冷傷害",
+    "增加#%施法速度"
    ],
    "sections": [
     "perfect_essence"
@@ -589,7 +657,33 @@
      "zh_hant": "超凡合金"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Cast Speed",
+      "Gain #% of Elemental Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "施法速度提高 #%",
+      "获得相当于元素伤害 #% 的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "增加#%施法速度",
+      "獲得等同於#%元素傷害的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       39.0,
+       47.0
+      ],
+      [
+       11.0,
+       16.0
+      ]
+     ]
+    }
+   ]
   },
   "AlloyDamageAsExtraFireTwoHandWhileMissingRunicWard1": {
    "id": "AlloyDamageAsExtraFireTwoHandWhileMissingRunicWard1",
@@ -623,7 +717,26 @@
      "zh_hant": "適應合金"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage while you are missing Runic Ward"
+     ],
+     "zh_hans": [
+      "损失符文结界时，获得等同于 #% 伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "當你損失符文保護時，獲得#%傷害的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       42.0,
+       52.0
+      ]
+     ]
+    }
+   ]
   },
   "AlloyEffectOfSocketedAugments1": {
    "id": "AlloyEffectOfSocketedAugments1",
@@ -778,7 +891,7 @@
     ]
    ],
    "zh_hans": [
-    "植物过度生长时，有 #% 的几率获得自然执政官"
+    "植物蔓生时，有 #% 的几率获得自然执政官"
    ],
    "zh_hant": [
     "當你的植物過度生長時有#%機率獲得自然統治者"
@@ -793,7 +906,26 @@
      "zh_hant": "符文縛者的合金"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to gain Nature's Archon when your Plants Overgrow"
+     ],
+     "zh_hans": [
+      "植物过度生长时，有 #% 的几率获得自然执政官"
+     ],
+     "zh_hant": [
+      "當你的植物過度生長時有#%機率獲得自然統治者"
+     ],
+     "ranges": [
+      [
+       25.0,
+       50.0
+      ]
+     ]
+    }
+   ]
   },
   "AlloySpellLevelManaHybrid1": {
    "id": "AlloySpellLevelManaHybrid1",
@@ -822,7 +954,7 @@
    ],
    "zh_hant": [
     "+#最大魔力",
-    "全部法術技能等級+#"
+    "+#全部法術技能等級"
    ],
    "sections": [
     "perfect_essence"
@@ -834,7 +966,33 @@
      "zh_hant": "星界合金"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to maximum Mana",
+      "+# to Level of all Spell Skills"
+     ],
+     "zh_hans": [
+      "+# 魔力上限",
+      "所有法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#最大魔力",
+      "全部法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       142.0,
+       188.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "ChanceForAdditionalPower1": {
    "id": "ChanceForAdditionalPower1",
@@ -1445,13 +1603,32 @@
     "所有混沌法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部混沌法術技能等級+#"
+    "+#全部混沌法術技能等級"
    ],
    "sections": [
     "corrupted"
    ],
    "essences": [],
-   "pob_file": "ModCorrupted.lua"
+   "pob_file": "ModCorrupted.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Chaos Spell Skills"
+     ],
+     "zh_hans": [
+      "所有混沌法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部混沌法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionGlobalColdSpellGemsLevel1": {
    "id": "CorruptionGlobalColdSpellGemsLevel1",
@@ -1473,13 +1650,32 @@
     "所有冰霜法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部冰冷法術技能等級+#"
+    "+#全部冰冷法術技能等級"
    ],
    "sections": [
     "corrupted"
    ],
    "essences": [],
-   "pob_file": "ModCorrupted.lua"
+   "pob_file": "ModCorrupted.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Cold Spell Skills"
+     ],
+     "zh_hans": [
+      "所有冰霜法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部冰冷法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionGlobalFireSpellGemsLevel1": {
    "id": "CorruptionGlobalFireSpellGemsLevel1",
@@ -1501,13 +1697,32 @@
     "所有火焰法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部火焰法術技能等級+#"
+    "+#全部火焰法術技能等級"
    ],
    "sections": [
     "corrupted"
    ],
    "essences": [],
-   "pob_file": "ModCorrupted.lua"
+   "pob_file": "ModCorrupted.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Fire Spell Skills"
+     ],
+     "zh_hans": [
+      "所有火焰法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部火焰法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionGlobalLightningSpellGemsLevel1": {
    "id": "CorruptionGlobalLightningSpellGemsLevel1",
@@ -1529,13 +1744,32 @@
     "所有闪电法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部閃電法術技能等級+#"
+    "+#全部閃電法術技能等級"
    ],
    "sections": [
     "corrupted"
    ],
    "essences": [],
-   "pob_file": "ModCorrupted.lua"
+   "pob_file": "ModCorrupted.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Lightning Spell Skills"
+     ],
+     "zh_hans": [
+      "所有闪电法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部閃電法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionGlobalPhysicalSpellGemsLevel1": {
    "id": "CorruptionGlobalPhysicalSpellGemsLevel1",
@@ -1557,13 +1791,32 @@
     "所有物理法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部物理法術技能等級+#"
+    "+#全部物理法術技能等級"
    ],
    "sections": [
     "corrupted"
    ],
    "essences": [],
-   "pob_file": "ModCorrupted.lua"
+   "pob_file": "ModCorrupted.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Physical Spell Skills"
+     ],
+     "zh_hans": [
+      "所有物理法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部物理法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionIgniteChanceIncrease1": {
    "id": "CorruptionIgniteChanceIncrease1",
@@ -1689,8 +1942,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -1837,13 +2090,32 @@
     "所有混沌法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部混沌法術技能等級+#"
+    "+#全部混沌法術技能等級"
    ],
    "sections": [
     "corruption_upgrade"
    ],
    "essences": [],
-   "pob_file": "ModItemExclusive.lua"
+   "pob_file": "ModItemExclusive.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Chaos Spell Skills"
+     ],
+     "zh_hans": [
+      "所有混沌法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部混沌法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionUpgradeGlobalColdSpellGemsLevel1": {
    "id": "CorruptionUpgradeGlobalColdSpellGemsLevel1",
@@ -1865,13 +2137,32 @@
     "所有冰霜法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部冰冷法術技能等級+#"
+    "+#全部冰冷法術技能等級"
    ],
    "sections": [
     "corruption_upgrade"
    ],
    "essences": [],
-   "pob_file": "ModItemExclusive.lua"
+   "pob_file": "ModItemExclusive.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Cold Spell Skills"
+     ],
+     "zh_hans": [
+      "所有冰霜法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部冰冷法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionUpgradeGlobalFireSpellGemsLevel1": {
    "id": "CorruptionUpgradeGlobalFireSpellGemsLevel1",
@@ -1893,13 +2184,32 @@
     "所有火焰法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部火焰法術技能等級+#"
+    "+#全部火焰法術技能等級"
    ],
    "sections": [
     "corruption_upgrade"
    ],
    "essences": [],
-   "pob_file": "ModItemExclusive.lua"
+   "pob_file": "ModItemExclusive.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Fire Spell Skills"
+     ],
+     "zh_hans": [
+      "所有火焰法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部火焰法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionUpgradeGlobalLightningSpellGemsLevel1": {
    "id": "CorruptionUpgradeGlobalLightningSpellGemsLevel1",
@@ -1921,13 +2231,32 @@
     "所有闪电法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部閃電法術技能等級+#"
+    "+#全部閃電法術技能等級"
    ],
    "sections": [
     "corruption_upgrade"
    ],
    "essences": [],
-   "pob_file": "ModItemExclusive.lua"
+   "pob_file": "ModItemExclusive.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Lightning Spell Skills"
+     ],
+     "zh_hans": [
+      "所有闪电法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部閃電法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionUpgradeGlobalPhysicalSpellGemsLevel1": {
    "id": "CorruptionUpgradeGlobalPhysicalSpellGemsLevel1",
@@ -1949,13 +2278,32 @@
     "所有物理法术技能等级 +#"
    ],
    "zh_hant": [
-    "全部物理法術技能等級+#"
+    "+#全部物理法術技能等級"
    ],
    "sections": [
     "corruption_upgrade"
    ],
    "essences": [],
-   "pob_file": "ModItemExclusive.lua"
+   "pob_file": "ModItemExclusive.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Physical Spell Skills"
+     ],
+     "zh_hans": [
+      "所有物理法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部物理法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionUpgradeIgniteChanceIncrease1": {
    "id": "CorruptionUpgradeIgniteChanceIncrease1",
@@ -2081,8 +2429,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -5469,7 +5817,7 @@
    "ranges": [
     [
      14.0,
-     19.0
+     18.0
     ]
    ],
    "zh_hans": [
@@ -5501,8 +5849,8 @@
    ],
    "ranges": [
     [
-     20.0,
-     25.0
+     19.0,
+     23.0
     ]
    ],
    "zh_hans": [
@@ -5537,8 +5885,8 @@
       ],
       "ranges": [
        [
-        20.0,
-        25.0
+        19.0,
+        23.0
        ]
       ]
      }
@@ -5558,8 +5906,8 @@
    ],
    "ranges": [
     [
-     26.0,
-     31.0
+     24.0,
+     28.0
     ]
    ],
    "zh_hans": [
@@ -5594,8 +5942,8 @@
       ],
       "ranges": [
        [
-        26.0,
-        31.0
+        24.0,
+        28.0
        ]
       ]
      }
@@ -5615,8 +5963,8 @@
    ],
    "ranges": [
     [
-     32.0,
-     37.0
+     29.0,
+     33.0
     ]
    ],
    "zh_hans": [
@@ -5648,8 +5996,8 @@
    ],
    "ranges": [
     [
-     38.0,
-     43.0
+     34.0,
+     37.0
     ]
    ],
    "zh_hans": [
@@ -5684,8 +6032,8 @@
       ],
       "ranges": [
        [
-        38.0,
-        43.0
+        34.0,
+        37.0
        ]
       ]
      }
@@ -5705,8 +6053,8 @@
    ],
    "ranges": [
     [
-     44.0,
-     49.0
+     38.0,
+     42.0
     ]
    ],
    "zh_hans": [
@@ -5738,8 +6086,8 @@
    ],
    "ranges": [
     [
-     50.0,
-     52.0
+     43.0,
+     48.0
     ]
    ],
    "zh_hans": [
@@ -9689,7 +10037,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       26.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsColdTwoHand2": {
    "id": "SpellDamageGainedAsColdTwoHand2",
@@ -9722,7 +10089,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       31.0,
+       36.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsColdTwoHand3": {
    "id": "SpellDamageGainedAsColdTwoHand3",
@@ -9755,7 +10141,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       37.0,
+       42.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsColdTwoHand4": {
    "id": "SpellDamageGainedAsColdTwoHand4",
@@ -9788,7 +10193,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       43.0,
+       48.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsColdTwoHand5": {
    "id": "SpellDamageGainedAsColdTwoHand5",
@@ -9821,7 +10245,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       49.0,
+       54.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsColdTwoHand6": {
    "id": "SpellDamageGainedAsColdTwoHand6",
@@ -9854,7 +10297,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       55.0,
+       60.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsFireTwoHand1": {
    "id": "SpellDamageGainedAsFireTwoHand1",
@@ -9887,7 +10349,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       26.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsFireTwoHand2": {
    "id": "SpellDamageGainedAsFireTwoHand2",
@@ -9920,7 +10401,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       31.0,
+       36.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsFireTwoHand3": {
    "id": "SpellDamageGainedAsFireTwoHand3",
@@ -9953,7 +10453,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       37.0,
+       42.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsFireTwoHand4": {
    "id": "SpellDamageGainedAsFireTwoHand4",
@@ -9986,7 +10505,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       43.0,
+       48.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsFireTwoHand5": {
    "id": "SpellDamageGainedAsFireTwoHand5",
@@ -10019,7 +10557,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       49.0,
+       54.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsFireTwoHand6": {
    "id": "SpellDamageGainedAsFireTwoHand6",
@@ -10052,7 +10609,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       55.0,
+       60.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsLightningTwoHand1": {
    "id": "SpellDamageGainedAsLightningTwoHand1",
@@ -10085,7 +10661,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       26.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsLightningTwoHand2": {
    "id": "SpellDamageGainedAsLightningTwoHand2",
@@ -10118,7 +10713,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       31.0,
+       36.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsLightningTwoHand3": {
    "id": "SpellDamageGainedAsLightningTwoHand3",
@@ -10151,7 +10765,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       37.0,
+       42.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsLightningTwoHand4": {
    "id": "SpellDamageGainedAsLightningTwoHand4",
@@ -10184,7 +10817,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       43.0,
+       48.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsLightningTwoHand5": {
    "id": "SpellDamageGainedAsLightningTwoHand5",
@@ -10217,7 +10869,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       49.0,
+       54.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageGainedAsLightningTwoHand6": {
    "id": "SpellDamageGainedAsLightningTwoHand6",
@@ -10250,7 +10921,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       55.0,
+       60.0
+      ]
+     ]
+    }
+   ]
   },
   "SpellDamageOnTwoHandWeapon1": {
    "id": "SpellDamageOnTwoHandWeapon1",
@@ -10783,8 +11473,8 @@
      ],
      "ranges": [
       [
-       6.0,
-       6.0
+       12.0,
+       12.0
       ]
      ],
      "section": "socketable"
@@ -10806,6 +11496,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -10828,8 +11538,8 @@
      ],
      "ranges": [
       [
-       8.0,
-       8.0
+       14.0,
+       14.0
       ]
      ],
      "section": "socketable"
@@ -10851,6 +11561,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       14.0,
+       14.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -10873,8 +11603,8 @@
      ],
      "ranges": [
       [
-       10.0,
-       10.0
+       16.0,
+       16.0
       ]
      ],
      "section": "socketable"
@@ -10896,6 +11626,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -10918,8 +11668,8 @@
      ],
      "ranges": [
       [
-       12.0,
-       12.0
+       18.0,
+       18.0
       ]
      ],
      "section": "socketable"
@@ -10942,6 +11692,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       18.0,
+       18.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneColdLesser": {
@@ -10963,8 +11733,8 @@
      ],
      "ranges": [
       [
-       6.0,
-       6.0
+       12.0,
+       12.0
       ]
      ],
      "section": "socketable"
@@ -10986,6 +11756,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -11008,8 +11798,8 @@
      ],
      "ranges": [
       [
-       8.0,
-       8.0
+       14.0,
+       14.0
       ]
      ],
      "section": "socketable"
@@ -11031,6 +11821,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       14.0,
+       14.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -11053,8 +11863,8 @@
      ],
      "ranges": [
       [
-       10.0,
-       10.0
+       16.0,
+       16.0
       ]
      ],
      "section": "socketable"
@@ -11076,6 +11886,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -11098,8 +11928,8 @@
      ],
      "ranges": [
       [
-       12.0,
-       12.0
+       18.0,
+       18.0
       ]
      ],
      "section": "socketable"
@@ -11122,6 +11952,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       18.0,
+       18.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneLightningLesser": {
@@ -11129,141 +11979,6 @@
     "en": "Lesser Storm Rune",
     "zh_hans": "次级风暴符文",
     "zh_hant": "低階暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain #% of Damage as Extra Lightning Damage"
-     ],
-     "zh_hans": [
-      "获得相当于伤害 #% 的额外闪电伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於傷害#%的額外閃電傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Magnitude of Shock you inflict"
-     ],
-     "zh_hans": [
-      "你造成的感电强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%你所施加之感電的幅度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightning": {
-   "name": {
-    "en": "Storm Rune",
-    "zh_hans": "风暴符文",
-    "zh_hant": "暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain #% of Damage as Extra Lightning Damage"
-     ],
-     "zh_hans": [
-      "获得相当于伤害 #% 的额外闪电伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於傷害#%的額外閃電傷害"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Magnitude of Shock you inflict"
-     ],
-     "zh_hans": [
-      "你造成的感电强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%你所施加之感電的幅度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightningGreater": {
-   "name": {
-    "en": "Greater Storm Rune",
-    "zh_hans": "高级风暴符文",
-    "zh_hant": "高階暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain #% of Damage as Extra Lightning Damage"
-     ],
-     "zh_hans": [
-      "获得相当于伤害 #% 的额外闪电伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於傷害#%的額外閃電傷害"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Magnitude of Shock you inflict"
-     ],
-     "zh_hans": [
-      "你造成的感电强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%你所施加之感電的幅度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightningPerfect": {
-   "name": {
-    "en": "Perfect Storm Rune",
-    "zh_hans": "完美风暴符文",
-    "zh_hant": "完美暴風符文"
    },
    "lines": [
     {
@@ -11302,6 +12017,221 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLightning": {
+   "name": {
+    "en": "Storm Rune",
+    "zh_hans": "风暴符文",
+    "zh_hant": "暴風符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得相当于伤害 #% 的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       14.0,
+       14.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Magnitude of Shock you inflict"
+     ],
+     "zh_hans": [
+      "你造成的感电强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%你所施加之感電的幅度"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       14.0,
+       14.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLightningGreater": {
+   "name": {
+    "en": "Greater Storm Rune",
+    "zh_hans": "高级风暴符文",
+    "zh_hant": "高階暴風符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得相当于伤害 #% 的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Magnitude of Shock you inflict"
+     ],
+     "zh_hans": [
+      "你造成的感电强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%你所施加之感電的幅度"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLightningPerfect": {
+   "name": {
+    "en": "Perfect Storm Rune",
+    "zh_hans": "完美风暴符文",
+    "zh_hant": "完美暴風符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得相当于伤害 #% 的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       18.0,
+       18.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Magnitude of Shock you inflict"
+     ],
+     "zh_hans": [
+      "你造成的感电强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%你所施加之感電的幅度"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       18.0,
+       18.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneEnhanceLesser": {
@@ -11323,12 +12253,32 @@
      ],
      "ranges": [
       [
-       20.0,
-       20.0
+       25.0,
+       25.0
       ]
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "#% increased Immobilisation Buildup"
+     ],
+     "zh_hans": [
+      "不可移动积蓄提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%禁錮累積"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt"
@@ -11368,12 +12318,32 @@
      ],
      "ranges": [
       [
-       25.0,
-       25.0
+       40.0,
+       40.0
       ]
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "#% increased Immobilisation Buildup"
+     ],
+     "zh_hans": [
+      "不可移动积蓄提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%禁錮累積"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt"
@@ -11413,12 +12383,32 @@
      ],
      "ranges": [
       [
-       30.0,
-       30.0
+       50.0,
+       50.0
       ]
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "#% increased Immobilisation Buildup"
+     ],
+     "zh_hans": [
+      "不可移动积蓄提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%禁錮累積"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt"
@@ -11458,12 +12448,32 @@
      ],
      "ranges": [
       [
-       35.0,
-       35.0
+       60.0,
+       60.0
       ]
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "#% increased Immobilisation Buildup"
+     ],
+     "zh_hans": [
+      "不可移动积蓄提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%禁錮累積"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "Break Armour on Critical Hit with Spells equal to #% of Physical Damage dealt"
@@ -11548,8 +12558,8 @@
      ],
      "ranges": [
       [
-       40.0,
-       40.0
+       45.0,
+       45.0
       ]
      ],
      "section": "socketable"
@@ -11593,8 +12603,8 @@
      ],
      "ranges": [
       [
-       50.0,
-       50.0
+       60.0,
+       60.0
       ]
      ],
      "section": "socketable"
@@ -11638,8 +12648,8 @@
      ],
      "ranges": [
       [
-       60.0,
-       60.0
+       75.0,
+       75.0
       ]
      ],
      "section": "socketable"
@@ -12213,13 +13223,13 @@
    "lines": [
     {
      "en": [
-      "Gain additional Stun Threshold equal to #% of maximum Energy Shield"
+      "Add #% of maximum Energy Shield to your Stun Threshold"
      ],
      "zh_hans": [
-      "获得相当于能量护盾上限 #% 的晕眩阈值"
+      "最大能量护盾的 #% 加入你的晕眩阈值"
      ],
      "zh_hant": [
-      "獲得等同於最大能量護盾#%的額外暈眩門檻"
+      "增加等同於你#%最大能量護盾的暈眩門檻"
      ],
      "ranges": [
       [
@@ -12231,7 +13241,7 @@
     },
     {
      "en": [
-      "#% increased Immobilisation buildup"
+      "#% increased Immobilisation Buildup"
      ],
      "zh_hans": [
       "不可移动积蓄提高 #%"
@@ -12247,6 +13257,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain additional Stun Threshold equal to #% of maximum Energy Shield"
+     ],
+     "zh_hans": [
+      "获得相当于能量护盾上限 #% 的晕眩阈值"
+     ],
+     "zh_hant": [
+      "獲得等同於最大能量護盾#%的額外暈眩門檻"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneStun": {
@@ -12256,6 +13286,44 @@
     "zh_hant": "岩石符文"
    },
    "lines": [
+    {
+     "en": [
+      "Add #% of maximum Energy Shield to your Stun Threshold"
+     ],
+     "zh_hans": [
+      "最大能量护盾的 #% 加入你的晕眩阈值"
+     ],
+     "zh_hant": [
+      "增加等同於你#%最大能量護盾的暈眩門檻"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Immobilisation Buildup"
+     ],
+     "zh_hans": [
+      "不可移动积蓄提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%禁錮累積"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "Gain additional Stun Threshold equal to #% of maximum Energy Shield"
@@ -12273,10 +13341,37 @@
       ]
      ],
      "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStunGreater": {
+   "name": {
+    "en": "Greater Stone Rune",
+    "zh_hans": "高级磐石符文",
+    "zh_hant": "高階岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Add #% of maximum Energy Shield to your Stun Threshold"
+     ],
+     "zh_hans": [
+      "最大能量护盾的 #% 加入你的晕眩阈值"
+     ],
+     "zh_hant": [
+      "增加等同於你#%最大能量護盾的暈眩門檻"
+     ],
+     "ranges": [
+      [
+       14.0,
+       14.0
+      ]
+     ],
+     "section": "socketable"
     },
     {
      "en": [
-      "#% increased Immobilisation buildup"
+      "#% increased Immobilisation Buildup"
      ],
      "zh_hans": [
       "不可移动积蓄提高 #%"
@@ -12292,15 +13387,8 @@
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStunGreater": {
-   "name": {
-    "en": "Greater Stone Rune",
-    "zh_hans": "高级磐石符文",
-    "zh_hant": "高階岩石符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
       "Gain additional Stun Threshold equal to #% of maximum Energy Shield"
@@ -12318,10 +13406,37 @@
       ]
      ],
      "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStunPerfect": {
+   "name": {
+    "en": "Perfect Stone Rune",
+    "zh_hans": "完美磐石符文",
+    "zh_hant": "完美岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Add #% of maximum Energy Shield to your Stun Threshold"
+     ],
+     "zh_hans": [
+      "最大能量护盾的 #% 加入你的晕眩阈值"
+     ],
+     "zh_hant": [
+      "增加等同於你#%最大能量護盾的暈眩門檻"
+     ],
+     "ranges": [
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "socketable"
     },
     {
      "en": [
-      "#% increased Immobilisation buildup"
+      "#% increased Immobilisation Buildup"
      ],
      "zh_hans": [
       "不可移动积蓄提高 #%"
@@ -12337,15 +13452,8 @@
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStunPerfect": {
-   "name": {
-    "en": "Perfect Stone Rune",
-    "zh_hans": "完美磐石符文",
-    "zh_hant": "完美岩石符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
       "Gain additional Stun Threshold equal to #% of maximum Energy Shield"
@@ -12363,24 +13471,6 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Immobilisation buildup"
-     ],
-     "zh_hans": [
-      "不可移动积蓄提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%禁錮累積"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -12583,8 +13673,8 @@
      ],
      "ranges": [
       [
-       30.0,
-       30.0
+       20.0,
+       20.0
       ]
      ],
      "section": "socketable"
@@ -13146,7 +14236,7 @@
       "所有法术技能等级 +#"
      ],
      "zh_hant": [
-      "全部法術技能等級+#"
+      "+#全部法術技能等級"
      ],
      "ranges": [
       [
@@ -13174,6 +14264,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Spell Skills"
+     ],
+     "zh_hans": [
+      "所有法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial6": {
@@ -13195,8 +14305,28 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       7.0,
+       7.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of all Elements"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外所有元素伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%傷害的全元素額外傷害"
+     ],
+     "ranges": [
+      [
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -13234,6 +14364,44 @@
      ],
      "zh_hans": [
       "获得相当于伤害 #% 的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
      ],
      "zh_hant": [
       "獲得等同於傷害#%的額外物理傷害"
@@ -13300,6 +14468,58 @@
     "zh_hant": "奉承魔偶"
    },
    "lines": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of a random Element",
+      "#% to all Elemental Resistances"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外1个随机元素伤害",
+      "所有元素抗性 #%"
+     ],
+     "zh_hant": [
+      "獲得#%傷害的額外隨機元素傷害",
+      "#%全元素抗性"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       -20.0,
+       -20.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage",
+      "#% to Chaos Resistance"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外混沌伤害",
+      "混沌抗性 #%"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害",
+      "#%混沌抗性"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       -20.0,
+       -20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "#% to all Elemental Resistances",
@@ -13420,25 +14640,25 @@
    "lines": [
     {
      "en": [
-      "#% reduced maximum Mana",
-      "Gain #% of Damage as Extra Physical Damage per ten percent missing Mana"
+      "Gain #% of Damage as Extra Physical Damage per ten percent missing Mana",
+      "#% reduced maximum Mana"
      ],
      "zh_hans": [
-      "魔力上限降低 #%",
-      "每损失百分之十的魔力，获得等同于伤害 #% 的额外物理伤害"
+      "每损失百分之十的魔力，获得等同于#%伤害的额外物理伤害",
+      "魔力上限降低 #%"
      ],
      "zh_hant": [
-      "減少#%最大魔力",
-      "每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害"
+      "每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害",
+      "減少#%最大魔力"
      ],
      "ranges": [
       [
-       30.0,
-       30.0
-      ],
-      [
        2.0,
        2.0
+      ],
+      [
+       30.0,
+       30.0
       ]
      ],
      "section": "socketable"
@@ -13467,6 +14687,33 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% reduced maximum Mana",
+      "Gain #% of Damage as Extra Physical Damage per ten percent missing Mana"
+     ],
+     "zh_hans": [
+      "魔力上限降低 #%",
+      "每损失百分之十的魔力，获得等同于伤害 #% 的额外物理伤害"
+     ],
+     "zh_hant": [
+      "減少#%最大魔力",
+      "每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ],
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -13603,6 +14850,26 @@
      ],
      "section": "socketable"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Totem Skill Gems"
+     ],
+     "zh_hans": [
+      "所有图腾技能宝石等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部圖騰技能寶石的等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/SoulCoreSpecial17": {
@@ -13612,6 +14879,26 @@
     "zh_hant": "吉卡尼的惡語靈魂核心"
    },
    "lines": [
+    {
+     "en": [
+      "+# to Level of all Curse Skills"
+     ],
+     "zh_hans": [
+      "所有诅咒技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部詛咒技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Curse Skills"
@@ -13639,6 +14926,26 @@
     "zh_hant": "吉卡尼的索敵靈魂核心"
    },
    "lines": [
+    {
+     "en": [
+      "+# to Level of all Mark Skills"
+     ],
+     "zh_hans": [
+      "+# 所有印记技能等级"
+     ],
+     "zh_hant": [
+      "+#全部印記技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Mark Skills"
@@ -13720,6 +15027,26 @@
     "zh_hant": "吉卡尼的斷切靈魂核心"
    },
    "lines": [
+    {
+     "en": [
+      "+# to Level of all Strike Skill Gems"
+     ],
+     "zh_hans": [
+      "所有打击技能宝石等级提高 +#"
+     ],
+     "zh_hant": [
+      "+#全部打擊技能寶石等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Strike Skill Gems"
@@ -13954,8 +15281,13 @@
   "Metadata/Items/SoulCores/RuneWardSpecial4": {
    "name": {
     "en": "Warding Rune of Desperation",
-    "zh_hans": "迫急之结界符文",
-    "zh_hant": "絕望保護符文"
+    "zh_hans": "绝望之结界符文",
+    "zh_hant": "絕望保護符文",
+    "previous_names": {
+     "zh_hans": [
+      "迫急之结界符文"
+     ]
+    }
    },
    "lines": [
     {
@@ -14009,7 +15341,7 @@
       "Mana Recovery from Regeneration is also applied to Runic Ward"
      ],
      "zh_hans": [
-      "魔力回复速度总降 #%",
+      "魔力再生速度总降 #%",
       "魔力回复同样作用于符文结界"
      ],
      "zh_hant": [
@@ -14018,8 +15350,8 @@
      ],
      "ranges": [
       [
-       40.0,
-       40.0
+       60.0,
+       60.0
       ]
      ],
      "section": "socketable"
@@ -14041,6 +15373,29 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% less Mana Regeneration Rate",
+      "Mana Recovery from Regeneration is also applied to Runic Ward"
+     ],
+     "zh_hans": [
+      "魔力回复速度总降 #%",
+      "魔力回复同样作用于符文结界"
+     ],
+     "zh_hant": [
+      "#%更少魔力回復率",
+      "來自回復的魔力恢復也會套用於符文保護"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -14348,25 +15703,33 @@
   },
   "Metadata/Items/SoulCores/RuneOfTheAncients16": {
    "name": {
-    "en": "Rune of Acrobatics",
-    "zh_hans": "杂技符文",
-    "zh_hant": "崇敬巧技符文"
+    "en": "Rune of Liberation",
+    "zh_hans": "解放符文",
+    "zh_hant": "崇敬解放符文",
+    "previous_names": {
+     "zh_hans": [
+      "杂技符文"
+     ],
+     "zh_hant": [
+      "崇敬巧技符文"
+     ]
+    }
    },
    "lines": [
     {
      "en": [
-      "Flasks gain # charges per Second"
+      "+# Charm Slots"
      ],
      "zh_hans": [
-      "药剂每秒获得 # 次充能"
+      "咒符栏 +#"
      ],
      "zh_hant": [
-      "藥劑每秒獲得#充能"
+      "+#護符欄位"
      ],
      "ranges": [
       [
-       0.2,
-       0.2
+       1.0,
+       1.0
       ]
      ],
      "section": "socketable"
@@ -14388,6 +15751,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Flasks gain # charges per Second"
+     ],
+     "zh_hans": [
+      "药剂每秒获得 # 次充能"
+     ],
+     "zh_hant": [
+      "藥劑每秒獲得#充能"
+     ],
+     "ranges": [
+      [
+       0.2,
+       0.2
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -14422,6 +15805,26 @@
      ],
      "zh_hans": [
       "执政官增益状态持续时间提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%統治者持續時間"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Archon Buff duration"
+     ],
+     "zh_hans": [
+      "执政官增益状态持续时间延长 #%"
      ],
      "zh_hant": [
       "增加#%統治者持續時間"
@@ -14490,25 +15893,25 @@
    "lines": [
     {
      "en": [
-      "Remnants can be collected from #% further away",
-      "Remnants you create have #% reduced effect"
+      "Remnants you create have #% reduced effect",
+      "Remnants can be collected from #% further away"
      ],
      "zh_hans": [
-      "残片收集距离延长 #%",
-      "你生成的残片效果降低 #%"
+      "你生成的残片效果降低 #%",
+      "残片收集距离延长 #%"
      ],
      "zh_hant": [
-      "痕跡可從#%更遠距離撿拾",
-      "減少#%你產生的痕跡效果"
+      "減少#%你產生的痕跡效果",
+      "痕跡可從#%更遠距離撿拾"
      ],
      "ranges": [
       [
-       50.0,
-       50.0
-      ],
-      [
        25.0,
        25.0
+      ],
+      [
+       50.0,
+       50.0
       ]
      ],
      "section": "socketable"
@@ -14531,6 +15934,33 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Remnants can be collected from #% further away",
+      "Remnants you create have #% reduced effect"
+     ],
+     "zh_hans": [
+      "残片收集距离延长 #%",
+      "你生成的残片效果降低 #%"
+     ],
+     "zh_hant": [
+      "痕跡可從#%更遠距離撿拾",
+      "減少#%你產生的痕跡效果"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneWarpingAdditionalSuffix": {
@@ -14540,6 +15970,26 @@
     "zh_hant": "瑟雷的凱旋"
    },
    "lines": [
+    {
+     "en": [
+      "+# Suffix Modifier allowed"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#"
+     ],
+     "zh_hant": [
+      "允許+#條後綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# Suffix Modifier allowed",
@@ -14642,6 +16092,21 @@
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
      ],
      "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
       "当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
      ],
      "zh_hant": [
@@ -14664,7 +16129,7 @@
       "Gain #% of Physical Damage as Extra Fire Damage"
      ],
      "zh_hans": [
-      "获得额外火焰伤害， 其数值等同于物理伤害的 #%"
+      "获得等同于#%物理伤害的额外火焰伤害"
      ],
      "zh_hant": [
       "獲得等同於#%物理傷害的額外火焰傷害"
@@ -14694,6 +16159,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Physical Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得额外火焰伤害， 其数值等同于物理伤害的 #%"
+     ],
+     "zh_hant": [
+      "獲得等同於#%物理傷害的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -14836,6 +16321,13 @@
    "zh_hant": "棲羽長杖",
    "implicits": [
     {
+     "en": "Grants Skill: Spiralling Conspiracy",
+     "zh_hans": "获得技能: 鸦群密谋",
+     "zh_hant": "賦予技能: 邪鴉旋纏"
+    }
+   ],
+   "previous": [
+    {
      "en": "Grants Skill: Spiraling Conspiracy",
      "zh_hans": "获得技能: 鸦群密谋",
      "zh_hant": "賦予技能: 邪鴉旋纏"
@@ -14960,7 +16452,8 @@
      "zh_hans": "获得技能: 火焰弹",
      "zh_hant": "賦予技能: 火彈"
     }
-   ]
+   ],
+   "not_on_page": true
   },
   "Voltaic_Staff": {
    "en": "Voltaic Staff",
@@ -15048,9 +16541,9 @@
      "zh_hant": "獲得等同於傷害#%的額外火焰傷害"
     },
     {
-     "en": "#% increased Spell Damage",
-     "zh_hans": "法术伤害提高 #%",
-     "zh_hant": "增加#%法術傷害"
+     "en": "#% more Spell Damage",
+     "zh_hans": "法术伤害总增 #%",
+     "zh_hant": "#%更多法術傷害"
     },
     {
      "en": "Gain # Life per enemy killed",
@@ -15066,6 +16559,18 @@
      "en": "Trigger Ember Fusillade Skill on casting a Spell",
      "zh_hans": "施放法术时触发灰烬连射技能",
      "zh_hant": "施放一個法術時觸發餘燼齊射技能"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Spell Damage",
+     "zh_hans": "法术伤害提高 #%",
+     "zh_hant": "增加#%法術傷害"
+    },
+    {
+     "en": "Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "获得等同于#%伤害的额外火焰伤害",
+     "zh_hant": "獲得等同於傷害#%的額外火焰傷害"
     }
    ]
   },
@@ -15085,16 +16590,21 @@
      "zh_hant": "賦予技能: 雷彈"
     },
     {
-     "en": "Grants Skill: Level 1 Spark",
-     "zh_hans": "获得技能: 等级 1 电球",
-     "zh_hant": "賦予技能: 等級 1 電球"
+     "en": "Grants Skill: Level 13 Lightning Bolt",
+     "zh_hans": "获得技能: 等级 13 闪电",
+     "zh_hant": "賦予技能: 等級 13 雷彈"
+    },
+    {
+     "en": "Grants Skill: Level 13 Spark",
+     "zh_hans": "获得技能: 等级 13 电球",
+     "zh_hant": "賦予技能: 等級 13 電球"
     }
    ],
    "explicits": [
     {
-     "en": "#% increased Spell Damage",
-     "zh_hans": "法术伤害提高 #%",
-     "zh_hant": "增加#%法術傷害"
+     "en": "#% more Spell Damage",
+     "zh_hans": "法术伤害总增 #%",
+     "zh_hant": "#%更多法術傷害"
     },
     {
      "en": "#% increased Cast Speed",
@@ -15112,9 +16622,21 @@
      "zh_hant": "增加#%感電機率"
     },
     {
+     "en": "Trigger Lightning Bolt Skill on Critical Hit",
+     "zh_hans": "暴击时触发雷光霹雳技能",
+     "zh_hant": "暴擊時觸發雷彈技能"
+    },
+    {
      "en": "Trigger Spark Skill on killing a Shocked Enemy",
      "zh_hans": "击败感电的敌人时触发电球技能",
      "zh_hant": "擊殺感電敵人時觸發電球技能"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Spell Damage",
+     "zh_hans": "法术伤害提高 #%",
+     "zh_hant": "增加#%法術傷害"
     }
    ]
   },
@@ -15151,14 +16673,14 @@
      "zh_hant": "#%更多法術物理傷害"
     },
     {
-     "en": "#% increased Stun Buildup",
-     "zh_hans": "晕眩积蓄值提高 #%",
-     "zh_hant": "增加#%暈眩累積"
-    },
-    {
      "en": "#% increased Cast Speed",
      "zh_hans": "施法速度提高 #%",
      "zh_hant": "增加#%施法速度"
+    },
+    {
+     "en": "#% increased Stun Buildup",
+     "zh_hans": "晕眩积蓄值提高 #%",
+     "zh_hant": "增加#%暈眩累積"
     },
     {
      "en": "#% increased Area of Effect",
@@ -15264,9 +16786,9 @@
    ],
    "explicits": [
     {
-     "en": "#% increased Spell Damage",
-     "zh_hans": "法术伤害提高 #%",
-     "zh_hant": "增加#%法術傷害"
+     "en": "#% more Spell Damage",
+     "zh_hans": "法术伤害总增 #%",
+     "zh_hant": "#%更多法術傷害"
     },
     {
      "en": "#% increased Cast Speed",
@@ -15293,6 +16815,13 @@
      "zh_hans": "法术以环形发射投射物",
      "zh_hant": "法術的投射物以環狀射出"
     }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Spell Damage",
+     "zh_hans": "法术伤害提高 #%",
+     "zh_hant": "增加#%法術傷害"
+    }
    ]
   },
   "Taryns_Shiver": {
@@ -15313,9 +16842,9 @@
    ],
    "explicits": [
     {
-     "en": "#% increased Spell Damage",
-     "zh_hans": "法术伤害提高 #%",
-     "zh_hant": "增加#%法術傷害"
+     "en": "#% more Spell Damage",
+     "zh_hans": "法术伤害总增 #%",
+     "zh_hant": "#%更多法術傷害"
     },
     {
      "en": "#% increased Cast Speed",
@@ -15331,6 +16860,13 @@
      "en": "Enemies Frozen by you take #% increased Damage",
      "zh_hans": "被你冻结的敌人受到的伤害提高 #%",
      "zh_hant": "增加#%被你冰凍的敵人所受到的傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Spell Damage",
+     "zh_hans": "法术伤害提高 #%",
+     "zh_hant": "增加#%法術傷害"
     }
    ]
   },
@@ -15352,6 +16888,11 @@
    ],
    "explicits": [
     {
+     "en": "Skills Gain #% of Damage as Chaos Damage per 3 Life Cost",
+     "zh_hans": "技能每消耗 3 点生命，获得相当于伤害 #% 的混沌伤害",
+     "zh_hant": "技能每消耗3生命，獲得等同於#%傷害的混沌傷害"
+    },
+    {
      "en": "#% increased Cast Speed",
      "zh_hans": "施法速度提高 #%",
      "zh_hant": "增加#%施法速度"
@@ -15360,11 +16901,18 @@
      "en": "Skill Mana Costs Converted to Life Costs",
      "zh_hans": "技能的魔力消耗转化为生命消耗",
      "zh_hant": "技能魔力消耗轉換為生命消耗"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "Skills gain #% of Damage as Chaos Damage per 3 Life Cost",
      "zh_hans": "技能每消耗 3 点生命，获得相当于伤害 #% 的混沌伤害",
      "zh_hant": "技能每消耗3生命，獲得等同於傷害#%的混沌傷害"
+    },
+    {
+     "en": "Skills Gain #% of Damage as Chaos Damage per 3 Life Cost",
+     "zh_hans": "每消耗 3 点生命，技能获得等同于 #% 伤害的混沌伤害",
+     "zh_hant": "技能每消耗3生命，獲得等同於#%傷害的混沌傷害"
     }
    ]
   },
@@ -15379,7 +16927,7 @@
    },
    "implicits": [
     {
-     "en": "Grants Skill: Spiraling Conspiracy",
+     "en": "Grants Skill: Spiralling Conspiracy",
      "zh_hans": "获得技能: 鸦群密谋",
      "zh_hant": "賦予技能: 邪鴉旋纏"
     }
@@ -15410,6 +16958,13 @@
      "zh_hans": "技能的精魂保留效能提高 #%",
      "zh_hant": "技能增加#%精魂保留效用"
     }
+   ],
+   "previous": [
+    {
+     "en": "Grants Skill: Spiraling Conspiracy",
+     "zh_hans": "获得技能: 鸦群密谋",
+     "zh_hant": "賦予技能: 邪鴉旋纏"
+    }
    ]
   },
   "The_Searing_Touch": {
@@ -15430,9 +16985,9 @@
    ],
    "explicits": [
     {
-     "en": "#% increased Fire Damage",
-     "zh_hans": "火焰伤害提高 #%",
-     "zh_hant": "增加#%火焰傷害"
+     "en": "#% more Spell Fire Damage",
+     "zh_hans": "法术火焰伤害总增 #%",
+     "zh_hant": "#%更多法術火焰傷害"
     },
     {
      "en": "#% increased Cast Speed",
@@ -15448,6 +17003,23 @@
      "en": "#% increased Ignite Magnitude",
      "zh_hans": "点燃强度提高 #%",
      "zh_hant": "增加#%點燃幅度"
+    },
+    {
+     "en": "Ignites you inflict spread to other Enemies that",
+     "zh_hans": "你施加的点燃会扩散至",
+     "zh_hant": "你施加的點燃會擴散至在 1.5 公尺"
+    },
+    {
+     "en": "stay within 1.5 metres for 0.5 seconds",
+     "zh_hans": "在 1.5 米范围内停留 0.5 秒的其他敌人身上",
+     "zh_hant": "內停留 0.5 秒的其他敵人"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Fire Damage",
+     "zh_hans": "火焰伤害提高 #%",
+     "zh_hant": "增加#%火焰傷害"
     },
     {
      "en": "Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second",
@@ -15500,6 +17072,55 @@
     }
    ]
   },
+  "The_Watcher_in_the_Dark": {
+   "en": "The Watcher in the Dark",
+   "zh_hans": "黑暗守望者",
+   "zh_hant": "黑暗中的看守者",
+   "base": {
+    "en": "Rotwood Oar",
+    "zh_hans": "朽木长桨",
+    "zh_hant": "腐木槳"
+   },
+   "implicits": [
+    {
+     "en": "Grants Skill: Abyssal Pact",
+     "zh_hans": "获得技能: 深渊契约",
+     "zh_hant": "賦予技能: 深淵冥約"
+    },
+    {
+     "en": "Grants Skill: Level 15 Lightless Stalker",
+     "zh_hans": "获得技能: 等级 15 暗光潜行者",
+     "zh_hant": "賦予技能: 等級 15 黯光懼靈"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "+# to Spirit",
+     "zh_hans": "+# 精魂",
+     "zh_hant": "+#精魂"
+    },
+    {
+     "en": "+# to Level of all Minion Skills",
+     "zh_hans": "所有召唤生物技能等级 +#",
+     "zh_hant": "+#全部召喚物技能等級"
+    },
+    {
+     "en": "#% reduced Cast Speed",
+     "zh_hans": "施法速度降低 #%",
+     "zh_hant": "減少#%施法速度"
+    },
+    {
+     "en": "Minions deal #% increased Damage",
+     "zh_hans": "召唤生物的伤害提高 #%",
+     "zh_hant": "增加#%召喚物造成的傷害"
+    },
+    {
+     "en": "Minions explode on death, dealing #% of their maximum\nlife as Physical Damage to enemies within 2 metres",
+     "zh_hans": "召唤生物死亡时爆炸，并对 2 米范围内的敌人造成等同于生命上限 #% 的物理伤害",
+     "zh_hant": "召喚物死亡時爆炸，對2公尺內的敵人造成等同於\n其#%最大生命的物理傷害"
+    }
+   ]
+  },
   "The_Whispering_Ice": {
    "en": "The Whispering Ice",
    "zh_hans": "冰点低语",
@@ -15525,7 +17146,7 @@
     {
      "en": "+# to Level of all Cold Spell Skills",
      "zh_hans": "所有冰霜法术技能等级 +#",
-     "zh_hant": "全部冰冷法術技能等級+#"
+     "zh_hant": "+#全部冰冷法術技能等級"
     },
     {
      "en": "#% reduced Cast Speed",
@@ -15546,6 +17167,13 @@
      "en": "Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by #%",
      "zh_hans": "击中时施加元素曝露，使总元素抗性降低 #%",
      "zh_hant": "擊中時造成元素曝曬，使元素抗性總值降低#%"
+    }
+   ],
+   "previous": [
+    {
+     "en": "+# to Level of all Cold Spell Skills",
+     "zh_hans": "所有冰霜法术技能等级 +#",
+     "zh_hant": "全部冰冷法術技能等級+#"
     }
    ]
   }

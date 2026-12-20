@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Lineage_Supports",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Lineage_Supports",
     "file": "us/Lineage_Supports.html",
-    "fetched": "2026-12-18T17:12:05+08:00"
+    "fetched": "2026-12-20T11:35:29+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Lineage_Supports",
     "file": "cn/Lineage_Supports.html",
-    "fetched": "2026-12-18T17:12:10+08:00"
+    "fetched": "2026-12-20T11:35:34+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Lineage_Supports",
     "file": "tw/Lineage_Supports.html",
-    "fetched": "2026-12-18T17:12:14+08:00"
+    "fetched": "2026-12-20T11:35:38+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -32,9 +32,20 @@
    "mismatches": 0,
    "gems": 101,
    "pob_joined": 90,
-   "missing_in_pob": 11
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+   "missing_in_pob": 11,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 0,
+     "differ": 0,
+     "absent": 0
+    },
+    "names": {
+     "agree": 39,
+     "differ": 0,
+     "absent": 62
+    }
+   }
+  }
  },
  "gems": {
   "Ahns_Citadel": {
@@ -449,6 +460,7 @@
   "DNT-UNUSED_Wendigos_Authority": {
    "en": "[DNT-UNUSED] Wendigos Authority",
    "zh_hans": "敬请期待",
+   "zh_hant": "[DNT-UNUSED] Wendigos Authority",
    "colour": "",
    "tags": [],
    "description": {
@@ -465,6 +477,8 @@
   },
   "DNT_Arbiters_Calling": {
    "en": "[DNT] Arbiters Calling",
+   "zh_hans": "[DNT] Arbiters Calling",
+   "zh_hant": "[DNT] Arbiters Calling",
    "colour": "",
    "tags": [],
    "description": {
@@ -481,6 +495,8 @@
   },
   "DNT_Greybeards_Fuse": {
    "en": "[DNT] Greybeard's Fuse",
+   "zh_hans": "[DNT] Greybeard's Fuse",
+   "zh_hant": "[DNT] Greybeard's Fuse",
    "colour": "",
    "tags": [],
    "description": {
@@ -497,6 +513,8 @@
   },
   "DNT_Mhachas_Guidance": {
    "en": "[DNT] Mhacha's Guidance",
+   "zh_hans": "[DNT] Mhacha's Guidance",
+   "zh_hant": "[DNT] Mhacha's Guidance",
    "colour": "",
    "tags": [],
    "description": {
@@ -513,6 +531,8 @@
   },
   "DNT_Tangmazu_Lineage": {
    "en": "[DNT] Tangmazu Lineage",
+   "zh_hans": "[DNT] Tangmazu Lineage",
+   "zh_hant": "[DNT] Tangmazu Lineage",
    "colour": "green",
    "tags": [],
    "description": {
@@ -547,6 +567,8 @@
   },
   "DNT_Voranas_Touch": {
    "en": "[DNT] Vorana's Touch",
+   "zh_hans": "[DNT] Vorana's Touch",
+   "zh_hant": "[DNT] Vorana's Touch",
    "colour": "",
    "tags": [],
    "description": {
@@ -563,6 +585,8 @@
   },
   "DNT_Wendigos_Pareidolia": {
    "en": "[DNT] Wendigo's Pareidolia",
+   "zh_hans": "[DNT] Wendigo's Pareidolia",
+   "zh_hant": "[DNT] Wendigo's Pareidolia",
    "colour": "",
    "tags": [],
    "description": {
@@ -1260,13 +1284,13 @@
    "tags": [],
    "description": {
     "zh_hans": [
-     "辅助任意能击中的技能，使其魔力偷取效果改为基于[Elementaldamage|元素]伤害而非物理伤害。Dropped by: Global"
+     "辅助任意能击中的技能，使其魔力偷取改为根据元素伤害计算，而非物理伤害。Dropped by: Global"
     ],
     "zh_hant": [
      "輔助會擊中敵人的技能，使其魔力偷取基於元素傷害而不是物理傷害。Dropped by: Global"
     ],
     "en": [
-     "Supports any Skill that Hits, causing it to Leech Mana based on [Elementaldamage|Elemental] damage instead of Physical damage.Dropped by: Global"
+     "Supports any Skill that Hits, causing it to Leech Mana based on Elemental damage instead of Physical damage.Dropped by: Global"
     ]
    },
    "pob": {

@@ -2,41 +2,41 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Crossbows",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Crossbows",
     "file": "us/Crossbows.html",
-    "fetched": "2026-12-18T17:10:11+08:00"
+    "fetched": "2026-12-20T11:32:53+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Crossbows",
     "file": "cn/Crossbows.html",
-    "fetched": "2026-12-18T17:10:15+08:00"
+    "fetched": "2026-12-20T11:32:57+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Crossbows",
     "file": "tw/Crossbows.html",
-    "fetched": "2026-12-18T17:10:20+08:00"
+    "fetched": "2026-12-20T11:33:02+08:00"
    },
    {
     "url": "https://poe2db.tw/us/Trarthan_Cannon",
     "file": "us/Trarthan_Cannon.html",
-    "fetched": "2026-12-18T17:30:06+08:00"
+    "fetched": "2026-12-20T11:44:14+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Trarthan_Cannon",
     "file": "cn/Trarthan_Cannon.html",
-    "fetched": "2026-12-18T17:30:15+08:00"
+    "fetched": "2026-12-20T11:44:18+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Trarthan_Cannon",
     "file": "tw/Trarthan_Cannon.html",
-    "fetched": "2026-12-18T17:30:29+08:00"
+    "fetched": "2026-12-20T11:44:23+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -52,21 +52,32 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 11,
+   "mismatches": 9,
    "mods": 222,
    "socketables": 96,
    "base_types": 39,
-   "uniques": 8,
+   "uniques": 10,
    "page_entries": 827,
    "pob_joined": 222,
    "pob_text_differs": 3,
    "missing_in_pob": 0,
-   "pob_only": 350,
+   "pob_only": 354,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 42,
+     "differ": 13,
+     "absent": 7
+    },
+    "names": {
+     "agree": 29,
+     "differ": 1,
+     "absent": 17
+    }
+   },
    "kept_from_previous": {
     "mods": 11
    }
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+  }
  },
  "mods": {
   "AbyssModCrossbowAmanamuPrefixGrenadeAdditionalCooldown": {
@@ -112,7 +123,7 @@
    "level": 65,
    "en": [
     "#% increased Grenade Damage",
-    "#% increased Grenade Duration"
+    "#% increased Skill Effect Duration for Grenade Skills"
    ],
    "ranges": [
     [
@@ -126,11 +137,11 @@
    ],
    "zh_hans": [
     "榴弹伤害提高 #%",
-    "榴弹持续时间提高 #%"
+    "榴弹技能的技能效果持续时间提高 #%"
    ],
    "zh_hant": [
     "增加#%擲彈傷害",
-    "增加#%擲彈持續時間"
+    "增加#%擲彈技能的持續時間"
    ],
    "affix": {
     "en": "Amanamu's",
@@ -141,7 +152,33 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Grenade Damage",
+      "#% increased Grenade Duration"
+     ],
+     "zh_hans": [
+      "榴弹伤害提高 #%",
+      "榴弹持续时间提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%擲彈傷害",
+      "增加#%擲彈持續時間"
+     ],
+     "ranges": [
+      [
+       101.0,
+       121.0
+      ],
+      [
+       20.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModCrossbowAmanamuSuffixAdditionalGrenadeTriggerChance": {
    "id": "AbyssModCrossbowAmanamuSuffixAdditionalGrenadeTriggerChance",
@@ -250,7 +287,7 @@
    "generation_type": "2",
    "level": 65,
    "en": [
-    "#% increased Reload Speed"
+    "#% increased Reload speed"
    ],
    "ranges": [
     [
@@ -283,7 +320,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "+# to maximum number of Summoned Ballista Totems"
+    "+# to Ballista Totem Limit"
    ],
    "ranges": [
     [
@@ -292,10 +329,10 @@
     ]
    ],
    "zh_hans": [
-    "+# 召唤弩炮图腾数量上限"
+    "+# 个弩炮图腾上限"
    ],
    "zh_hant": [
-    "召喚砲塔圖騰最大數量+#"
+    "+#個砲塔圖騰上限"
    ],
    "affix": {
     "en": "Ulaman's",
@@ -306,7 +343,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to maximum number of Summoned Ballista Totems"
+     ],
+     "zh_hans": [
+      "+# 召唤弩炮图腾数量上限"
+     ],
+     "zh_hant": [
+      "召喚砲塔圖騰最大數量+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModCrossbowUlamanSuffixAttacksChainAdditionalTime": {
    "id": "AbyssModCrossbowUlamanSuffixAttacksChainAdditionalTime",
@@ -382,7 +438,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Fire Resistance"
+    "Hits with this Weapon Penetrate #% Fire Resistance"
    ],
    "ranges": [
     [
@@ -391,10 +447,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的火焰抗性"
+    "使用该武器击中时穿透 #% 的火焰抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的火焰抗性"
+    "以此武器造成的擊中會穿透#%火焰抗性"
    ],
    "affix": {
     "en": "Amanamu's",
@@ -405,7 +461,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Fire Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的火焰抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的火焰抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency": {
    "id": "AbyssModGenWeaponAmanamuSuffixSpiritReservationEfficiency",
@@ -448,7 +523,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Cold Resistance"
+    "Hits with this Weapon Penetrate #% Cold Resistance"
    ],
    "ranges": [
     [
@@ -457,10 +532,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的冰霜抗性"
+    "使用该武器击中时穿透 #% 的冰霜抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的冰冷抗性"
+    "以此武器造成的擊中會穿透#%冰冷抗性"
    ],
    "affix": {
     "en": "Kurgal's",
@@ -471,7 +546,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Cold Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的冰霜抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的冰冷抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency": {
    "id": "AbyssModGenWeaponKurgalSuffixAttackCostEfficiency",
@@ -514,7 +608,7 @@
    "generation_type": "1",
    "level": 65,
    "en": [
-    "Attacks with this Weapon Penetrate #% Lightning Resistance"
+    "Hits with this Weapon Penetrate #% Lightning Resistance"
    ],
    "ranges": [
     [
@@ -523,10 +617,10 @@
     ]
    ],
    "zh_hans": [
-    "该武器的攻击穿透 #% 的闪电抗性"
+    "使用该武器击中时穿透 #% 的闪电抗性"
    ],
    "zh_hant": [
-    "此武器的攻擊穿透#%的閃電抗性"
+    "以此武器造成的擊中會穿透#%閃電抗性"
    ],
    "affix": {
     "en": "Ulaman's",
@@ -537,7 +631,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Lightning Resistance"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的闪电抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的閃電抗性"
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife": {
    "id": "AbyssModGenWeaponUlamanSuffixSkillCostConvertedToLife",
@@ -800,7 +913,7 @@
    "generation_type": "2",
    "level": 65,
    "en": [
-    "+# to maximum number of Summoned Ballista Totems"
+    "+# to Ballista Totem Limit"
    ],
    "ranges": [
     [
@@ -809,10 +922,10 @@
     ]
    ],
    "zh_hans": [
-    "+# 召唤弩炮图腾数量上限"
+    "+# 个弩炮图腾上限"
    ],
    "zh_hant": [
-    "召喚砲塔圖騰最大數量+#"
+    "+#個砲塔圖騰上限"
    ],
    "sections": [
     "perfect_essence"
@@ -824,7 +937,26 @@
      "zh_hant": "符文縛者的合金"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to maximum number of Summoned Ballista Totems"
+     ],
+     "zh_hans": [
+      "+# 召唤弩炮图腾数量上限"
+     ],
+     "zh_hant": [
+      "召喚砲塔圖騰最大數量+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "AlloyEffectOfSocketedAugments1": {
    "id": "AlloyEffectOfSocketedAugments1",
@@ -1197,8 +1329,8 @@
    ],
    "ranges": [
     [
-     10.0,
-     20.0
+     20.0,
+     10.0
     ]
    ],
    "zh_hans": [
@@ -1521,8 +1653,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     50.0
+     50.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -2374,7 +2506,7 @@
     "所有攻击技能等级 +#"
    ],
    "zh_hant": [
-    "全部攻擊技能等級+#"
+    "+#全部攻擊技能等級"
    ],
    "sections": [
     "perfect_essence"
@@ -2386,7 +2518,26 @@
      "zh_hant": "完美戰鬥精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部攻擊技能等級+#"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraCold2H": {
    "id": "EssenceDamageasExtraCold2H",
@@ -2420,7 +2571,26 @@
      "zh_hant": "完美寒冰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Cold Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外冰霜伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外冰冷傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraFire2H": {
    "id": "EssenceDamageasExtraFire2H",
@@ -2454,7 +2624,26 @@
      "zh_hant": "完美烈焰精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Fire Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外火焰伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外火焰傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraLightning2H": {
    "id": "EssenceDamageasExtraLightning2H",
@@ -2488,7 +2677,26 @@
      "zh_hant": "完美電能精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceDamageasExtraPhysical2H": {
    "id": "EssenceDamageasExtraPhysical2H",
@@ -2522,7 +2730,26 @@
      "zh_hant": "完美磨礪精髓"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       33.0
+      ]
+     ]
+    }
+   ]
   },
   "EssenceOnslaughtonKill1": {
    "id": "EssenceOnslaughtonKill1",
@@ -2578,7 +2805,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Fletcher",
@@ -2589,7 +2816,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalProjectileSkillGemLevelTwoHandWeapon3": {
    "id": "GlobalProjectileSkillGemLevelTwoHandWeapon3",
@@ -2611,7 +2857,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Sharpshooter",
@@ -2622,7 +2868,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalProjectileSkillGemLevelTwoHandWeapon4": {
    "id": "GlobalProjectileSkillGemLevelTwoHandWeapon4",
@@ -2644,7 +2909,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Marksman",
@@ -2655,7 +2920,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       4.0,
+       4.0
+      ]
+     ]
+    }
+   ]
   },
   "GlobalProjectileSkillGemLevelTwoHandWeapon5": {
    "id": "GlobalProjectileSkillGemLevelTwoHandWeapon5",
@@ -2677,7 +2961,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Sniper",
@@ -2688,7 +2972,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ]
+    }
+   ]
   },
   "GrenadeSkillAdditionalCooldownUse1": {
    "id": "GrenadeSkillAdditionalCooldownUse1",
@@ -2696,7 +2999,7 @@
     "GrenadeCooldownUse"
    ],
    "generation_type": "2",
-   "level": 72,
+   "level": 65,
    "en": [
     "Grenade Skills have +# Cooldown Uses"
    ],
@@ -2729,7 +3032,7 @@
     "GrenadeCooldownUse"
    ],
    "generation_type": "2",
-   "level": 81,
+   "level": 72,
    "en": [
     "Grenade Skills have +# Cooldown Uses"
    ],
@@ -3774,12 +4077,12 @@
    ],
    "ranges": [
     [
-     112.0,
-     124.0
+     102.0,
+     114.0
     ],
     [
-     168.0,
-     189.0
+     154.0,
+     173.0
     ]
    ],
    "zh_hans": [
@@ -3815,8 +4118,8 @@
      8.0
     ],
     [
-     9.0,
-     14.0
+     8.0,
+     13.0
     ]
    ],
    "zh_hans": [
@@ -3855,8 +4158,8 @@
         8.0
        ],
        [
-        9.0,
-        14.0
+        8.0,
+        13.0
        ]
       ]
      }
@@ -3876,12 +4179,12 @@
    ],
    "ranges": [
     [
-     10.0,
-     14.0
+     9.0,
+     13.0
     ],
     [
-     15.0,
-     23.0
+     14.0,
+     22.0
     ]
    ],
    "zh_hans": [
@@ -3913,12 +4216,12 @@
    ],
    "ranges": [
     [
-     16.0,
-     23.0
+     15.0,
+     22.0
     ],
     [
-     25.0,
-     35.0
+     23.0,
+     32.0
     ]
    ],
    "zh_hans": [
@@ -3950,12 +4253,12 @@
    ],
    "ranges": [
     [
-     25.0,
-     30.0
+     23.0,
+     28.0
     ],
     [
-     38.0,
-     46.0
+     35.0,
+     43.0
     ]
    ],
    "zh_hans": [
@@ -3990,12 +4293,12 @@
       ],
       "ranges": [
        [
-        25.0,
-        30.0
+        23.0,
+        28.0
        ],
        [
-        38.0,
-        46.0
+        35.0,
+        43.0
        ]
       ]
      }
@@ -4015,12 +4318,12 @@
    ],
    "ranges": [
     [
-     32.0,
-     43.0
+     29.0,
+     40.0
     ],
     [
-     49.0,
-     66.0
+     45.0,
+     61.0
     ]
    ],
    "zh_hans": [
@@ -4052,12 +4355,12 @@
    ],
    "ranges": [
     [
-     46.0,
-     57.0
+     42.0,
+     53.0
     ],
     [
-     70.0,
-     88.0
+     64.0,
+     81.0
     ]
    ],
    "zh_hans": [
@@ -4092,12 +4395,12 @@
       ],
       "ranges": [
        [
-        46.0,
-        57.0
+        42.0,
+        53.0
        ],
        [
-        70.0,
-        88.0
+        64.0,
+        81.0
        ]
       ]
      }
@@ -4117,12 +4420,12 @@
    ],
    "ranges": [
     [
-     60.0,
-     80.0
+     55.0,
+     74.0
     ],
     [
-     92.0,
-     121.0
+     84.0,
+     111.0
     ]
    ],
    "zh_hans": [
@@ -4154,12 +4457,12 @@
    ],
    "ranges": [
     [
-     84.0,
-     107.0
+     77.0,
+     98.0
     ],
     [
-     126.0,
-     161.0
+     115.0,
+     148.0
     ]
    ],
    "zh_hans": [
@@ -4228,12 +4531,12 @@
    ],
    "ranges": [
     [
-     135.0,
-     156.0
+     123.0,
+     143.0
     ],
     [
-     205.0,
-     236.0
+     187.0,
+     216.0
     ]
    ],
    "zh_hans": [
@@ -4265,12 +4568,12 @@
    ],
    "ranges": [
     [
-     6.0,
+     5.0,
      9.0
     ],
     [
-     10.0,
-     16.0
+     9.0,
+     15.0
     ]
    ],
    "zh_hans": [
@@ -4305,12 +4608,12 @@
       ],
       "ranges": [
        [
-        6.0,
+        5.0,
         9.0
        ],
        [
-        10.0,
-        16.0
+        9.0,
+        15.0
        ]
       ]
      }
@@ -4330,12 +4633,12 @@
    ],
    "ranges": [
     [
-     11.0,
-     17.0
+     10.0,
+     16.0
     ],
     [
-     19.0,
-     28.0
+     17.0,
+     26.0
     ]
    ],
    "zh_hans": [
@@ -4367,12 +4670,12 @@
    ],
    "ranges": [
     [
-     19.0,
-     27.0
+     17.0,
+     25.0
     ],
     [
-     30.0,
-     42.0
+     27.0,
+     39.0
     ]
    ],
    "zh_hans": [
@@ -4404,12 +4707,12 @@
    ],
    "ranges": [
     [
-     30.0,
-     37.0
+     27.0,
+     34.0
     ],
     [
-     45.0,
-     56.0
+     41.0,
+     52.0
     ]
    ],
    "zh_hans": [
@@ -4444,12 +4747,12 @@
       ],
       "ranges": [
        [
-        30.0,
-        37.0
+        27.0,
+        34.0
        ],
        [
-        45.0,
-        56.0
+        41.0,
+        52.0
        ]
       ]
      }
@@ -4469,12 +4772,12 @@
    ],
    "ranges": [
     [
-     39.0,
-     53.0
+     36.0,
+     49.0
     ],
     [
-     59.0,
-     80.0
+     54.0,
+     74.0
     ]
    ],
    "zh_hans": [
@@ -4506,12 +4809,12 @@
    ],
    "ranges": [
     [
-     56.0,
-     70.0
+     51.0,
+     64.0
     ],
     [
-     84.0,
-     107.0
+     77.0,
+     98.0
     ]
    ],
    "zh_hans": [
@@ -4532,7 +4835,7 @@
    "essences": [
     {
      "en": "Greater Essence of Flames",
-     "zh_hans": "强效火焰精华",
+     "zh_hans": "强效烈焰精华",
      "zh_hant": "高階烈焰精髓",
      "line": {
       "en": [
@@ -4546,12 +4849,12 @@
       ],
       "ranges": [
        [
-        56.0,
-        70.0
+        51.0,
+        64.0
        ],
        [
-        84.0,
-        107.0
+        77.0,
+        98.0
        ]
       ]
      }
@@ -4571,12 +4874,12 @@
    ],
    "ranges": [
     [
-     73.0,
-     97.0
+     67.0,
+     89.0
     ],
     [
-     112.0,
-     149.0
+     102.0,
+     137.0
     ]
    ],
    "zh_hans": [
@@ -4608,12 +4911,12 @@
    ],
    "ranges": [
     [
-     102.0,
-     130.0
+     93.0,
+     119.0
     ],
     [
-     155.0,
-     198.0
+     142.0,
+     182.0
     ]
    ],
    "zh_hans": [
@@ -4646,11 +4949,11 @@
    "ranges": [
     [
      1.0,
-     19.0
+     18.0
     ],
     [
-     310.0,
-     358.0
+     283.0,
+     328.0
     ]
    ],
    "zh_hans": [
@@ -4686,7 +4989,7 @@
      1.0
     ],
     [
-     7.0,
+     6.0,
      10.0
     ]
    ],
@@ -4723,8 +5026,8 @@
      2.0
     ],
     [
-     19.0,
-     27.0
+     17.0,
+     25.0
     ]
    ],
    "zh_hans": [
@@ -4763,8 +5066,8 @@
         2.0
        ],
        [
-        19.0,
-        27.0
+        17.0,
+        25.0
        ]
       ]
      }
@@ -4788,8 +5091,8 @@
      3.0
     ],
     [
-     31.0,
-     43.0
+     28.0,
+     40.0
     ]
    ],
    "zh_hans": [
@@ -4825,8 +5128,8 @@
      4.0
     ],
     [
-     53.0,
-     76.0
+     48.0,
+     70.0
     ]
    ],
    "zh_hans": [
@@ -4862,8 +5165,8 @@
      4.0
     ],
     [
-     80.0,
-     88.0
+     73.0,
+     81.0
     ]
    ],
    "zh_hans": [
@@ -4902,8 +5205,8 @@
         4.0
        ],
        [
-        80.0,
-        88.0
+        73.0,
+        81.0
        ]
       ]
      }
@@ -4927,8 +5230,8 @@
      6.0
     ],
     [
-     93.0,
-     122.0
+     85.0,
+     112.0
     ]
    ],
    "zh_hans": [
@@ -4964,8 +5267,8 @@
      8.0
     ],
     [
-     128.0,
-     162.0
+     117.0,
+     149.0
     ]
    ],
    "zh_hans": [
@@ -5004,8 +5307,8 @@
         8.0
        ],
        [
-        128.0,
-        162.0
+        117.0,
+        149.0
        ]
       ]
      }
@@ -5026,11 +5329,11 @@
    "ranges": [
     [
      1.0,
-     13.0
+     12.0
     ],
     [
-     168.0,
-     231.0
+     154.0,
+     212.0
     ]
    ],
    "zh_hans": [
@@ -5063,11 +5366,11 @@
    "ranges": [
     [
      1.0,
-     16.0
+     15.0
     ],
     [
-     239.0,
-     300.0
+     219.0,
+     275.0
     ]
    ],
    "zh_hans": [
@@ -5140,8 +5443,8 @@
      8.0
     ],
     [
-     10.0,
-     15.0
+     9.0,
+     14.0
     ]
    ],
    "zh_hans": [
@@ -5180,8 +5483,8 @@
         8.0
        ],
        [
-        10.0,
-        15.0
+        9.0,
+        14.0
        ]
       ]
      }
@@ -5201,12 +5504,12 @@
    ],
    "ranges": [
     [
-     8.0,
-     12.0
+     7.0,
+     11.0
     ],
     [
-     15.0,
-     22.0
+     14.0,
+     21.0
     ]
    ],
    "zh_hans": [
@@ -5238,12 +5541,12 @@
    ],
    "ranges": [
     [
-     11.0,
-     17.0
+     10.0,
+     16.0
     ],
     [
-     20.0,
-     30.0
+     18.0,
+     28.0
     ]
    ],
    "zh_hans": [
@@ -5275,12 +5578,12 @@
    ],
    "ranges": [
     [
-     14.0,
-     21.0
+     13.0,
+     20.0
     ],
     [
-     25.0,
-     37.0
+     23.0,
+     34.0
     ]
    ],
    "zh_hans": [
@@ -5315,12 +5618,12 @@
       ],
       "ranges": [
        [
-        14.0,
-        21.0
+        13.0,
+        20.0
        ],
        [
-        25.0,
-        37.0
+        23.0,
+        34.0
        ]
       ]
      }
@@ -5340,12 +5643,12 @@
    ],
    "ranges": [
     [
-     19.0,
-     29.0
+     17.0,
+     27.0
     ],
     [
-     33.0,
-     49.0
+     30.0,
+     45.0
     ]
    ],
    "zh_hans": [
@@ -5377,12 +5680,12 @@
    ],
    "ranges": [
     [
-     23.0,
-     35.0
+     21.0,
+     32.0
     ],
     [
-     39.0,
-     59.0
+     36.0,
+     54.0
     ]
    ],
    "zh_hans": [
@@ -5417,12 +5720,12 @@
       ],
       "ranges": [
        [
-        23.0,
-        35.0
+        21.0,
+        32.0
        ],
        [
-        39.0,
-        59.0
+        36.0,
+        54.0
        ]
       ]
      }
@@ -5442,12 +5745,12 @@
    ],
    "ranges": [
     [
-     29.0,
-     44.0
+     27.0,
+     41.0
     ],
     [
-     50.0,
-     75.0
+     46.0,
+     69.0
     ]
    ],
    "zh_hans": [
@@ -5479,12 +5782,12 @@
    ],
    "ranges": [
     [
-     37.0,
-     55.0
+     34.0,
+     51.0
     ],
     [
-     63.0,
-     94.0
+     58.0,
+     86.0
     ]
    ],
    "zh_hans": [
@@ -10126,8 +10429,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -10162,8 +10465,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -10207,8 +10510,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -10243,8 +10546,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -10288,8 +10591,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -10324,8 +10627,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -10369,8 +10672,8 @@
      ],
      "ranges": [
       [
-       6.0,
-       6.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -10405,8 +10708,8 @@
      ],
      "ranges": [
       [
-       6.0,
-       6.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -10450,8 +10753,8 @@
      ],
      "ranges": [
       [
-       2.0,
-       2.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -10486,8 +10789,8 @@
      ],
      "ranges": [
       [
-       2.0,
-       2.0
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
@@ -10531,8 +10834,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -10567,8 +10870,8 @@
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       6.0,
+       6.0
       ]
      ],
      "section": "socketable"
@@ -10612,8 +10915,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -10648,8 +10951,8 @@
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       7.0,
+       7.0
       ]
      ],
      "section": "socketable"
@@ -10693,8 +10996,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -10729,8 +11032,8 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       8.0,
+       8.0
       ]
      ],
      "section": "socketable"
@@ -12780,7 +13083,7 @@
    "lines": [
     {
      "en": [
-      "Minions gain #% of their Physical Damage as Extra Lightning Damage"
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
      ],
      "zh_hans": [
       "召唤生物获得相当于物理伤害 #% 的额外闪电伤害"
@@ -12816,7 +13119,7 @@
     },
     {
      "en": [
-      "Minions gain #% of their Physical Damage as Extra Lightning Damage"
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
      ],
      "zh_hans": [
       "召唤生物获得相当于物理伤害 #% 的额外闪电伤害"
@@ -12849,6 +13152,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "召唤生物获得等同于其 #% 物理伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "召喚物獲得等同於其物理傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -14665,6 +14988,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of all Elements"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外所有元素伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%傷害的全元素額外傷害"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial7": {
@@ -14746,6 +15089,44 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial13": {
@@ -14781,7 +15162,7 @@
       "所有攻击技能等级 +#"
      ],
      "zh_hant": [
-      "全部攻擊技能等級+#"
+      "+#全部攻擊技能等級"
      ],
      "ranges": [
       [
@@ -14809,6 +15190,26 @@
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部攻擊技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# to Level of all Attack Skills"
@@ -15105,21 +15506,21 @@
    "lines": [
     {
      "en": [
-      "#% reduced Poison Duration",
+      "Poisons you inflict deal Damage #% slower",
       "Targets can be affected by +# of your Poisons at the same time"
      ],
      "zh_hans": [
-      "中毒持续时间降低 #%",
+      "你施加的中毒造成的伤害速度减慢 #%",
       "目标可以同时受到你造成的 +# 个中毒效果影响"
      ],
      "zh_hant": [
-      "減少#%中毒持續時間",
+      "你造成的中毒傷害減慢#%",
       "目標可同時受到你的+#個中毒影響"
      ],
      "ranges": [
       [
-       25.0,
-       25.0
+       10.0,
+       10.0
       ],
       [
        1.0,
@@ -15133,7 +15534,7 @@
       "Gain #% of Physical Damage as extra Chaos Damage"
      ],
      "zh_hans": [
-      "获得额外混沌伤害，其数值等同于物理伤害的 #%"
+      "获得等同于#%物理伤害的额外混沌伤害"
      ],
      "zh_hant": [
       "獲得等同於#%物理傷害的額外混沌傷害"
@@ -15146,6 +15547,51 @@
      ],
      "section": "bonded"
     },
+    {
+     "en": [
+      "Poisons you inflict deal Damage #% slower",
+      "Targets can be affected by +# of your Poisons at the same time"
+     ],
+     "zh_hans": [
+      "你施加的中毒造成的伤害速度减慢 #%",
+      "目标可以同时受到你造成的 +# 个中毒效果影响"
+     ],
+     "zh_hant": [
+      "你造成的中毒傷害減慢#%",
+      "目標可同時受到你的+#個中毒影響"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Physical Damage as extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%物理伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%物理傷害的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "#% reduced Poison Duration",
@@ -15684,7 +16130,7 @@
     },
     {
      "en": [
-      "#% increased Crossbow Reload Speed"
+      "#% increased Crossbow Reload speed"
      ],
      "zh_hans": [
       "战弩装填速度提高 #%"
@@ -15720,7 +16166,7 @@
     },
     {
      "en": [
-      "#% increased Crossbow Reload Speed"
+      "#% increased Crossbow Reload speed"
      ],
      "zh_hans": [
       "战弩装填速度提高 #%"
@@ -15828,16 +16274,13 @@
    "lines": [
     {
      "en": [
-      "+# Suffix Modifier allowed",
-      "local maximum mods allowed + [1]"
+      "+# Suffix Modifier allowed"
      ],
      "zh_hans": [
-      "允许的后缀 +#",
-      "local maximum mods allowed + [1]"
+      "允许的后缀 +#"
      ],
      "zh_hant": [
-      "允許後綴+#",
-      "local maximum mods allowed + [1]"
+      "允許+#條後綴"
      ],
      "ranges": [
       [
@@ -15847,6 +16290,26 @@
      ],
      "section": "socketable"
     },
+    {
+     "en": [
+      "+# Suffix Modifier allowed"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#"
+     ],
+     "zh_hant": [
+      "允許+#條後綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "+# Suffix Modifier allowed",
@@ -15927,7 +16390,7 @@
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
      ],
      "zh_hans": [
-      "当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
      ],
      "zh_hant": [
       "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
@@ -15935,6 +16398,21 @@
      "ranges": [],
      "section": "socketable"
     },
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
@@ -16017,7 +16495,13 @@
    "en": "Alloy Crossbow",
    "zh_hans": "合金战弩",
    "zh_hant": "合金十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "#% reduced Movement Speed Penalty from using Skills while moving",
+     "zh_hans": "移动时使用技能的移动速度惩罚降低 #%",
+     "zh_hant": "減少#%在移動時使用技能的移動速度懲罰"
+    }
+   ]
   },
   "Ancient_Rune_of_Detonation": {
    "en": "Ancient Rune of Detonation",
@@ -16035,13 +16519,25 @@
    "en": "Blackfire Crossbow",
    "zh_hans": "黯焰战弩",
    "zh_hant": "黑火十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "#% more Ignite duration",
+     "zh_hans": "点燃持续时间总增 #%",
+     "zh_hant": "#%更多點燃持續時間"
+    }
+   ]
   },
   "Bleak_Crossbow": {
    "en": "Bleak Crossbow",
    "zh_hans": "刺骨战弩",
    "zh_hant": "無情十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Loads an additional bolt",
+     "zh_hans": "额外装填一支弩箭",
+     "zh_hant": "裝填額外1發弩箭"
+    }
+   ]
   },
   "Bombard_Crossbow": {
    "en": "Bombard Crossbow",
@@ -16077,13 +16573,26 @@
    "en": "Construct Crossbow",
    "zh_hans": "构造战弩",
    "zh_hant": "絕命十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "#% increased Cooldown Recovery Rate",
+     "zh_hans": "冷却回复速度提高 #%",
+     "zh_hant": "增加#%冷卻時間恢復率"
+    }
+   ]
   },
   "Cumbrous_Crossbow": {
    "en": "Cumbrous Crossbow",
    "zh_hans": "重装战弩",
    "zh_hant": "笨重十字弓",
    "implicits": [
+    {
+     "en": "+# to Ballista Totem Limit",
+     "zh_hans": "+# 个弩炮图腾上限",
+     "zh_hant": "+#個砲塔圖騰上限"
+    }
+   ],
+   "previous": [
     {
      "en": "+# to maximum number of Summoned Ballista Totems",
      "zh_hans": "+# 召唤弩炮图腾数量上限",
@@ -16095,19 +16604,38 @@
    "en": "Dedalian Crossbow",
    "zh_hans": "机巧战弩",
    "zh_hant": "精巧十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Aimed Shot",
+     "zh_hans": "精准射击",
+     "zh_hant": "瞄準射擊"
+    }
+   ]
   },
   "Desolate_Crossbow": {
    "en": "Desolate Crossbow",
    "zh_hans": "苍凉战弩",
    "zh_hant": "蒼涼十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "#% increased Cooldown Recovery Rate",
+     "zh_hans": "冷却回复速度提高 #%",
+     "zh_hant": "增加#%冷卻時間恢復率"
+    }
+   ]
   },
   "Dyad_Crossbow": {
    "en": "Dyad Crossbow",
    "zh_hans": "双联战弩",
    "zh_hant": "雙生十字弓",
    "implicits": [
+    {
+     "en": "Rain Skills fire # additional Projectiles",
+     "zh_hans": "雨技能额外发射 # 个投射物",
+     "zh_hant": "雨技能會額外發射#個投射物"
+    }
+   ],
+   "previous": [
     {
      "en": "Loads an additional bolt",
      "zh_hans": "额外装填一支弩箭",
@@ -16121,6 +16649,13 @@
    "zh_hant": "優雅十字弓",
    "implicits": [
     {
+     "en": "Bolts Pierce # additional targets",
+     "zh_hans": "弩箭穿透 # 个额外目标",
+     "zh_hant": "弩箭會額外穿透#名目標"
+    }
+   ],
+   "previous": [
+    {
      "en": "#% chance to Pierce an Enemy",
      "zh_hans": "#% 的几率穿透一个敌人",
      "zh_hant": "有#%機率穿透一個敵人"
@@ -16131,19 +16666,38 @@
    "en": "Engraved Crossbow",
    "zh_hans": "雕饰战弩",
    "zh_hant": "紋刻十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Loads an additional bolt",
+     "zh_hans": "额外装填一支弩箭",
+     "zh_hant": "裝填額外1發弩箭"
+    }
+   ]
   },
   "Esoteric_Crossbow": {
    "en": "Esoteric Crossbow",
    "zh_hans": "玄奥战弩",
    "zh_hant": "秘傳十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "#% chance to double Projectiles of Merging Skills",
+     "zh_hans": "融合技能有 #% 的几率使投射物数量翻倍",
+     "zh_hant": "融合技能有#%機率會使投射物數量變為兩倍"
+    }
+   ]
   },
   "Extravagant_Crossbow": {
    "en": "Extravagant Crossbow",
    "zh_hans": "奢华战弩",
    "zh_hant": "奢華十字弓",
    "implicits": [
+    {
+     "en": "#% chance to double Projectiles of Merging Skills",
+     "zh_hans": "融合技能有 #% 的几率使投射物数量翻倍",
+     "zh_hant": "融合技能有#%機率會使投射物數量變為兩倍"
+    }
+   ],
+   "previous": [
     {
      "en": "#% chance to double Projectiles of Merging Skills",
      "zh_hans": "融合技能有 #% 的几率使投射物数量翻倍",
@@ -16169,6 +16723,13 @@
    "zh_hant": "雙子十字弓",
    "implicits": [
     {
+     "en": "Rain Skills fire # additional Projectiles",
+     "zh_hans": "雨技能额外发射 # 个投射物",
+     "zh_hant": "雨技能會額外發射#個投射物"
+    }
+   ],
+   "previous": [
+    {
      "en": "Loads an additional bolt",
      "zh_hans": "额外装填一支弩箭",
      "zh_hant": "裝填額外1發弩箭"
@@ -16184,7 +16745,9 @@
      "en": "#% more Ignite duration",
      "zh_hans": "点燃持续时间总增 #%",
      "zh_hant": "#%更多點燃持續時間"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "local weapon implicit hidden % base damage is fire [35]",
      "zh_hant": "local weapon implicit hidden % base damage is fire [35]"
@@ -16221,6 +16784,13 @@
    "zh_hant": "穿刺十字弓",
    "implicits": [
     {
+     "en": "Bolts Pierce # additional targets",
+     "zh_hans": "弩箭穿透 # 个额外目标",
+     "zh_hant": "弩箭會額外穿透#名目標"
+    }
+   ],
+   "previous": [
+    {
      "en": "#% chance to Pierce an Enemy",
      "zh_hans": "#% 的几率穿透一个敌人",
      "zh_hant": "有#%機率穿透一個敵人"
@@ -16237,19 +16807,32 @@
    "en": "Runeforged Bombard Crossbow",
    "zh_hans": "符文轰炸战弩",
    "zh_hant": "符鍛轟擊十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Grenade Skills Fire # additional Projectiles",
+     "zh_hans": "榴弹技能发射 # 个额外投射物",
+     "zh_hant": "擲彈技能發射額外#個投射物"
+    }
+   ]
   },
   "Runeforged_Dyad_Crossbow": {
    "en": "Runeforged Dyad Crossbow",
    "zh_hans": "符文双联战弩",
    "zh_hant": "符鍛雙生十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Rain Skills fire # additional Projectiles",
+     "zh_hans": "雨技能额外发射 # 个投射物",
+     "zh_hant": "雨技能會額外發射#個投射物"
+    }
+   ]
   },
   "Runeforged_Makeshift_Crossbow": {
    "en": "Runeforged Makeshift Crossbow",
    "zh_hans": "符文拼凑战弩",
    "zh_hant": "符鍛臨時十字弓",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden % base damage is cold [45]",
      "zh_hans": "local weapon implicit hidden % base damage is cold [45]",
@@ -16261,7 +16844,8 @@
    "en": "Runeforged Sturdy Crossbow",
    "zh_hans": "符文坚固战弩",
    "zh_hant": "符鍛堅固十字弓",
-   "implicits": [
+   "implicits": [],
+   "previous": [
     {
      "en": "local weapon implicit hidden added maximum lightning damage [67]",
      "zh_hans": "local weapon implicit hidden added maximum lightning damage [67]",
@@ -16283,19 +16867,37 @@
    "en": "Runeforged Tense Crossbow",
    "zh_hans": "符文紧弦战弩",
    "zh_hant": "符鍛緊繃十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "#% increased Bolt Speed",
+     "zh_hans": "弩箭速度提高 #%",
+     "zh_hant": "增加#%弩箭速度"
+    }
+   ]
   },
   "Runemastered_Dyad_Crossbow": {
    "en": "Runemastered Dyad Crossbow",
    "zh_hans": "符文师匠双联战弩",
    "zh_hant": "符煉雙生十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Rain Skills fire # additional Projectiles",
+     "zh_hans": "雨技能额外发射 # 个投射物",
+     "zh_hant": "雨技能會額外發射#個投射物"
+    }
+   ]
   },
   "Runemastered_Tense_Crossbow": {
    "en": "Runemastered Tense Crossbow",
    "zh_hans": "符文师匠紧弦战弩",
    "zh_hant": "符煉緊繃十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "#% increased Bolt Speed",
+     "zh_hans": "弩箭速度提高 #%",
+     "zh_hant": "增加#%弩箭速度"
+    }
+   ]
   },
   "Siege_Crossbow": {
    "en": "Siege Crossbow",
@@ -16354,6 +16956,11 @@
      "en": "Cannot load or fire Ammunition",
      "zh_hans": "无法装填或发射弹药",
      "zh_hant": "無法裝填或發射彈藥"
+    },
+    {
+     "en": "#% increased Cooldown Recovery Rate for Grenade Skills",
+     "zh_hans": "榴弹技能的冷却回复速度提高 #%",
+     "zh_hant": "增加#%擲彈技能冷卻時間恢復率"
     }
    ]
   },
@@ -16362,6 +16969,13 @@
    "zh_hans": "双生战弩",
    "zh_hant": "成雙十字弓",
    "implicits": [
+    {
+     "en": "Rain Skills fire # additional Projectiles",
+     "zh_hans": "雨技能额外发射 # 个投射物",
+     "zh_hant": "雨技能會額外發射#個投射物"
+    }
+   ],
+   "previous": [
     {
      "en": "Loads an additional bolt",
      "zh_hans": "额外装填一支弩箭",
@@ -16373,7 +16987,13 @@
    "en": "Varnished Crossbow",
    "zh_hans": "浸漆战弩",
    "zh_hant": "亮漆十字弓",
-   "implicits": []
+   "implicits": [
+    {
+     "en": "Loads an additional bolt",
+     "zh_hans": "额外装填一支弩箭",
+     "zh_hant": "裝填額外1發弩箭"
+    }
+   ]
   }
  },
  "uniques": {
@@ -16428,7 +17048,9 @@
      "en": "Ancestral Bond",
      "zh_hans": "先祖魂约",
      "zh_hant": "先祖魂約"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "totem art variation from ancestral commander unique [10]",
      "zh_hans": "totem art variation from ancestral commander unique [10]",
@@ -16501,9 +17123,9 @@
      "zh_hant": "賦予技能: 等級 6 雙靈波動"
     },
     {
-     "en": "Loads an additional bolt",
-     "zh_hans": "额外装填一支弩箭",
-     "zh_hant": "裝填額外1發弩箭"
+     "en": "Rain Skills fire # additional Projectiles",
+     "zh_hans": "雨技能额外发射 # 个投射物",
+     "zh_hant": "雨技能會額外發射#個投射物"
     }
    ],
    "explicits": [
@@ -16518,12 +17140,12 @@
      "zh_hant": "+#%暴擊率"
     },
     {
-     "en": "#% increased Reload Speed",
+     "en": "#% increased Reload speed",
      "zh_hans": "装填速度提高 #%",
      "zh_hant": "增加#%裝填速度"
     },
     {
-     "en": "When you reload, triggers Gemini Surge to alternately",
+     "en": "When you Reload, triggers Gemini Surge to alternately",
      "zh_hans": "当你装填时，触发双灵涌动",
      "zh_hant": "當你裝填時，觸發雙靈波動，"
     },
@@ -16531,6 +17153,13 @@
      "en": "gain # Cold Surges or # Fire Surges",
      "zh_hans": "交替获得 # 次冰霜涌动或 # 次火焰涌动",
      "zh_hant": "交替獲得#冰冷波動或#火焰波動"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Loads an additional bolt",
+     "zh_hans": "额外装填一支弩箭",
+     "zh_hant": "裝填額外1發弩箭"
     },
     {
      "en": "trigger reload infusion on reload [1]",
@@ -16574,6 +17203,13 @@
      "en": "Attacks Chain # additional times",
      "zh_hans": "攻击有额外 # 次连锁弹射",
      "zh_hant": "攻擊會額外連鎖#次"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% increased Chill Duration on Enemies",
+     "zh_hans": "敌人被冰缓的持续时间延长 #%",
+     "zh_hant": "增加#%敵人身上的冰緩持續時間"
     }
    ]
   },
@@ -16626,6 +17262,84 @@
     }
    ]
   },
+  "Rampart_Raptor": {
+   "en": "Rampart Raptor",
+   "zh_hans": "要塞的猛禽",
+   "zh_hant": "壁壘猛禽",
+   "base": {
+    "en": "Tense Crossbow",
+    "zh_hans": "紧弦战弩",
+    "zh_hant": "緊繃十字弓"
+   },
+   "implicits": [
+    {
+     "en": "#% increased Bolt Speed",
+     "zh_hans": "弩箭速度提高 #%",
+     "zh_hant": "增加#%弩箭速度"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "#% reduced Reload speed",
+     "zh_hans": "装填速度降低 #%",
+     "zh_hant": "減少#%裝填速度"
+    },
+    {
+     "en": "Bolts fired by Crossbow Attacks have #% chance to not\nexpend Ammunition if you've Reloaded Recently",
+     "zh_hans": "若你近期内装填过弹药则获得\n战弩攻击有 #% 几率不消耗弹药",
+     "zh_hant": "若你近期裝填過時，十字弓攻擊發射的弩箭有#%機率不會消耗彈藥"
+    }
+   ]
+  },
+  "Rampart_Raptor#2": {
+   "en": "Rampart Raptor",
+   "zh_hans": "要塞的猛禽",
+   "zh_hant": "壁壘猛禽",
+   "base": {
+    "en": "Tense Crossbow",
+    "zh_hans": "紧弦战弩",
+    "zh_hant": "緊繃十字弓"
+   },
+   "implicits": [
+    {
+     "en": "#% increased Bolt Speed",
+     "zh_hans": "弩箭速度提高 #%",
+     "zh_hant": "增加#%弩箭速度"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "#% increased Attack Speed",
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    {
+     "en": "#% reduced Reload speed",
+     "zh_hans": "装填速度降低 #%",
+     "zh_hant": "減少#%裝填速度"
+    },
+    {
+     "en": "Bolts fired by Crossbow Attacks have #% chance to not\nexpend Ammunition if you've Reloaded Recently",
+     "zh_hans": "若你近期内装填过弹药则获得\n战弩攻击有 #% 几率不消耗弹药",
+     "zh_hant": "若你近期裝填過時，十字弓攻擊發射的弩箭有#%機率不會消耗彈藥"
+    }
+   ]
+  },
   "Redemption": {
    "en": "Redemption",
    "zh_hans": "救赎",
@@ -16640,6 +17354,11 @@
      "en": "Cannot load or fire Ammunition",
      "zh_hans": "无法装填或发射弹药",
      "zh_hant": "無法裝填或發射彈藥"
+    },
+    {
+     "en": "#% increased Cooldown Recovery Rate for Grenade Skills",
+     "zh_hans": "榴弹技能的冷却回复速度提高 #%",
+     "zh_hant": "增加#%擲彈技能冷卻時間恢復率"
     }
    ],
    "explicits": [
@@ -16658,6 +17377,18 @@
      "zh_hans": "冷却回复速度降低 #%",
      "zh_hant": "減少#%冷卻時間恢復率"
     },
+    {
+     "en": "Gain 1 Explosive Rhythm every # time you use a Grenade Skill",
+     "zh_hans": "每使用 # 次榴弹技能，获得 1 层爆破韵律",
+     "zh_hant": "每使用擲彈技能#次獲得1層炸裂節奏"
+    },
+    {
+     "en": "Remove all Explosive Rhythm on reaching 10 to gain Explosive Fervour for 10 Seconds",
+     "zh_hans": "达到 10 层时，移除所有爆破韵律并获得持续 10 秒的爆破热忱",
+     "zh_hant": "擁有10層時移除所有炸裂節奏並獲得炸裂狂熱，持續10秒"
+    }
+   ],
+   "previous": [
     {
      "en": "Gain 1 Explosive Rhythm every # times you use a Grenade Skill",
      "zh_hans": "每使用 # 次榴弹技能，获得 1 层爆破节奏",
@@ -16684,6 +17415,11 @@
      "en": "Grants Skill: Level 17 Requiem",
      "zh_hans": "获得技能: 等级 17 镇魂曲",
      "zh_hant": "賦予技能: 等級 17 安魂曲"
+    },
+    {
+     "en": "#% increased Cooldown Recovery Rate",
+     "zh_hans": "冷却回复速度提高 #%",
+     "zh_hant": "增加#%冷卻時間恢復率"
     }
    ],
    "explicits": [
@@ -16698,7 +17434,7 @@
      "zh_hant": "增加#%攻擊速度"
     },
     {
-     "en": "#% reduced Reload Speed",
+     "en": "#% reduced Reload speed",
      "zh_hans": "装填速度降低 #%",
      "zh_hant": "減少#%裝填速度"
     },
@@ -16716,7 +17452,9 @@
      "en": "Sacrifice # Life to not consume the last bolt when firing",
      "zh_hans": "献祭 # 生命，以在发射时不消耗最后一发弩箭",
      "zh_hant": "犧牲#點生命以在射擊時不會消耗最後一發弩箭"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "enable grand design clip handling [1]",
      "zh_hans": "enable grand design clip handling [1]",
@@ -16738,6 +17476,11 @@
      "en": "Grants Skill: Level 17 Requiem",
      "zh_hans": "获得技能: 等级 17 镇魂曲",
      "zh_hant": "賦予技能: 等級 17 安魂曲"
+    },
+    {
+     "en": "#% increased Cooldown Recovery Rate",
+     "zh_hans": "冷却回复速度提高 #%",
+     "zh_hant": "增加#%冷卻時間恢復率"
     }
    ],
    "explicits": [
@@ -16752,7 +17495,7 @@
      "zh_hant": "增加#%攻擊速度"
     },
     {
-     "en": "#% reduced Reload Speed",
+     "en": "#% reduced Reload speed",
      "zh_hans": "装填速度降低 #%",
      "zh_hant": "減少#%裝填速度"
     },
@@ -16770,7 +17513,9 @@
      "en": "Sacrifice # Life to not consume the last bolt when firing",
      "zh_hans": "献祭 # 生命，以在发射时不消耗最后一发弩箭",
      "zh_hant": "犧牲#點生命以在射擊時不會消耗最後一發弩箭"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "enable grand design clip handling [1]",
      "zh_hans": "enable grand design clip handling [1]",

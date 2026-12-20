@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Quivers",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Quivers",
     "file": "us/Quivers.html",
-    "fetched": "2026-12-18T17:13:39+08:00"
+    "fetched": "2026-12-20T11:29:26+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Quivers",
     "file": "cn/Quivers.html",
-    "fetched": "2026-12-18T17:13:44+08:00"
+    "fetched": "2026-12-20T11:29:30+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Quivers",
     "file": "tw/Quivers.html",
-    "fetched": "2026-12-18T17:13:48+08:00"
+    "fetched": "2026-12-20T11:29:34+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -46,9 +46,20 @@
    "pob_joined": 133,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 348
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+   "pob_only": 352,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 22,
+     "differ": 5,
+     "absent": 3
+    },
+    "names": {
+     "agree": 9,
+     "differ": 1,
+     "absent": 12
+    }
+   }
+  }
  },
  "mods": {
   "Dexterity1": {
@@ -1628,7 +1639,7 @@
     "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "全部投射物技能等級+#"
+    "+#全部投射物技能等級"
    ],
    "affix": {
     "en": "of the Archer",
@@ -1639,7 +1650,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Projectile Skills"
+     ],
+     "zh_hans": [
+      "所有投射物技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部投射物技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ]
+    }
+   ]
   },
   "LifeGainedFromEnemyDeath1": {
    "id": "LifeGainedFromEnemyDeath1",
@@ -2719,7 +2749,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Critical Damage Bonus for Attack Damage"
+     ],
+     "zh_hans": [
+      "攻击伤害的暴击伤害加成提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%攻擊傷害的暴擊傷害加成"
+     ],
+     "ranges": [
+      [
+       10.0,
+       14.0
+      ]
+     ]
+    }
+   ]
   },
   "AttackCriticalStrikeMultiplier2": {
    "id": "AttackCriticalStrikeMultiplier2",
@@ -2752,7 +2801,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Critical Damage Bonus for Attack Damage"
+     ],
+     "zh_hans": [
+      "攻击伤害的暴击伤害加成提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%攻擊傷害的暴擊傷害加成"
+     ],
+     "ranges": [
+      [
+       15.0,
+       19.0
+      ]
+     ]
+    }
+   ]
   },
   "AttackCriticalStrikeMultiplier3": {
    "id": "AttackCriticalStrikeMultiplier3",
@@ -2785,7 +2853,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Critical Damage Bonus for Attack Damage"
+     ],
+     "zh_hans": [
+      "攻击伤害的暴击伤害加成提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%攻擊傷害的暴擊傷害加成"
+     ],
+     "ranges": [
+      [
+       20.0,
+       24.0
+      ]
+     ]
+    }
+   ]
   },
   "AttackCriticalStrikeMultiplier4": {
    "id": "AttackCriticalStrikeMultiplier4",
@@ -2818,7 +2905,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Critical Damage Bonus for Attack Damage"
+     ],
+     "zh_hans": [
+      "攻击伤害的暴击伤害加成提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%攻擊傷害的暴擊傷害加成"
+     ],
+     "ranges": [
+      [
+       25.0,
+       29.0
+      ]
+     ]
+    }
+   ]
   },
   "AttackCriticalStrikeMultiplier5": {
    "id": "AttackCriticalStrikeMultiplier5",
@@ -2851,7 +2957,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Critical Damage Bonus for Attack Damage"
+     ],
+     "zh_hans": [
+      "攻击伤害的暴击伤害加成提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%攻擊傷害的暴擊傷害加成"
+     ],
+     "ranges": [
+      [
+       30.0,
+       34.0
+      ]
+     ]
+    }
+   ]
   },
   "AttackCriticalStrikeMultiplier6": {
    "id": "AttackCriticalStrikeMultiplier6",
@@ -2884,7 +3009,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Critical Damage Bonus for Attack Damage"
+     ],
+     "zh_hans": [
+      "攻击伤害的暴击伤害加成提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%攻擊傷害的暴擊傷害加成"
+     ],
+     "ranges": [
+      [
+       35.0,
+       39.0
+      ]
+     ]
+    }
+   ]
   },
   "ArrowPierceChance1": {
    "id": "ArrowPierceChance1",
@@ -2894,7 +3038,7 @@
    "generation_type": "2",
    "level": 11,
    "en": [
-    "#% chance to Pierce an Enemy"
+    "+#% Surpassing chance to Pierce a target"
    ],
    "ranges": [
     [
@@ -2903,10 +3047,10 @@
     ]
    ],
    "zh_hans": [
-    "#% 的几率穿透一个敌人"
+    "穿透目标的溢出几率 +#%"
    ],
    "zh_hant": [
-    "有#%機率穿透一個敵人"
+    "有+#%滿溢機率穿透一個目標"
    ],
    "affix": {
     "en": "of Piercing",
@@ -2917,7 +3061,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       12.0,
+       14.0
+      ]
+     ]
+    }
+   ]
   },
   "ArrowPierceChance2": {
    "id": "ArrowPierceChance2",
@@ -2927,7 +3090,7 @@
    "generation_type": "2",
    "level": 26,
    "en": [
-    "#% chance to Pierce an Enemy"
+    "+#% Surpassing chance to Pierce a target"
    ],
    "ranges": [
     [
@@ -2936,10 +3099,10 @@
     ]
    ],
    "zh_hans": [
-    "#% 的几率穿透一个敌人"
+    "穿透目标的溢出几率 +#%"
    ],
    "zh_hant": [
-    "有#%機率穿透一個敵人"
+    "有+#%滿溢機率穿透一個目標"
    ],
    "affix": {
     "en": "of Drilling",
@@ -2950,7 +3113,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       15.0,
+       17.0
+      ]
+     ]
+    }
+   ]
   },
   "ArrowPierceChance3": {
    "id": "ArrowPierceChance3",
@@ -2960,7 +3142,7 @@
    "generation_type": "2",
    "level": 44,
    "en": [
-    "#% chance to Pierce an Enemy"
+    "+#% Surpassing chance to Pierce a target"
    ],
    "ranges": [
     [
@@ -2969,10 +3151,10 @@
     ]
    ],
    "zh_hans": [
-    "#% 的几率穿透一个敌人"
+    "穿透目标的溢出几率 +#%"
    ],
    "zh_hant": [
-    "有#%機率穿透一個敵人"
+    "有+#%滿溢機率穿透一個目標"
    ],
    "affix": {
     "en": "of Puncturing",
@@ -2983,7 +3165,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       18.0,
+       20.0
+      ]
+     ]
+    }
+   ]
   },
   "ArrowPierceChance4": {
    "id": "ArrowPierceChance4",
@@ -2993,7 +3194,7 @@
    "generation_type": "2",
    "level": 61,
    "en": [
-    "#% chance to Pierce an Enemy"
+    "+#% Surpassing chance to Pierce a target"
    ],
    "ranges": [
     [
@@ -3002,10 +3203,10 @@
     ]
    ],
    "zh_hans": [
-    "#% 的几率穿透一个敌人"
+    "穿透目标的溢出几率 +#%"
    ],
    "zh_hant": [
-    "有#%機率穿透一個敵人"
+    "有+#%滿溢機率穿透一個目標"
    ],
    "affix": {
     "en": "of Skewering",
@@ -3016,7 +3217,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       21.0,
+       23.0
+      ]
+     ]
+    }
+   ]
   },
   "ArrowPierceChance5": {
    "id": "ArrowPierceChance5",
@@ -3026,7 +3246,7 @@
    "generation_type": "2",
    "level": 77,
    "en": [
-    "#% chance to Pierce an Enemy"
+    "+#% Surpassing chance to Pierce a target"
    ],
    "ranges": [
     [
@@ -3035,10 +3255,10 @@
     ]
    ],
    "zh_hans": [
-    "#% 的几率穿透一个敌人"
+    "穿透目标的溢出几率 +#%"
    ],
    "zh_hant": [
-    "有#%機率穿透一個敵人"
+    "有+#%滿溢機率穿透一個目標"
    ],
    "affix": {
     "en": "of Penetrating",
@@ -3049,7 +3269,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       24.0,
+       26.0
+      ]
+     ]
+    }
+   ]
   },
   "AdditionalArrowChanceQuiver1": {
    "id": "AdditionalArrowChanceQuiver1",
@@ -3059,7 +3298,7 @@
    "generation_type": "2",
    "level": 46,
    "en": [
-    "+#% Surpassing chance to fire an additional Arrow"
+    "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
    ],
    "ranges": [
     [
@@ -3068,10 +3307,10 @@
     ]
    ],
    "zh_hans": [
-    "+#% 的溢出几率发射一支额外箭矢"
+    "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
    ],
    "zh_hant": [
-    "+#%滿溢機率發射額外一枚箭矢"
+    "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
    ],
    "affix": {
     "en": "of Surplus",
@@ -3082,7 +3321,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+#% Surpassing chance to fire an additional Arrow"
+     ],
+     "zh_hans": [
+      "+#% 的溢出几率发射一支额外箭矢"
+     ],
+     "zh_hant": [
+      "+#%滿溢機率發射額外一枚箭矢"
+     ],
+     "ranges": [
+      [
+       25.0,
+       40.0
+      ]
+     ]
+    }
+   ]
   },
   "AdditionalArrowChanceQuiver2": {
    "id": "AdditionalArrowChanceQuiver2",
@@ -3092,7 +3350,7 @@
    "generation_type": "2",
    "level": 80,
    "en": [
-    "+#% Surpassing chance to fire an additional Arrow"
+    "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
    ],
    "ranges": [
     [
@@ -3101,10 +3359,10 @@
     ]
    ],
    "zh_hans": [
-    "+#% 的溢出几率发射一支额外箭矢"
+    "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
    ],
    "zh_hant": [
-    "+#%滿溢機率發射額外一枚箭矢"
+    "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
    ],
    "affix": {
     "en": "of Splintering",
@@ -3115,7 +3373,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+#% Surpassing chance to fire an additional Arrow"
+     ],
+     "zh_hans": [
+      "+#% 的溢出几率发射一支额外箭矢"
+     ],
+     "zh_hant": [
+      "+#%滿溢機率發射額外一枚箭矢"
+     ],
+     "ranges": [
+      [
+       41.0,
+       60.0
+      ]
+     ]
+    }
+   ]
   },
   "ProjectileSpeed1": {
    "id": "ProjectileSpeed1",
@@ -3196,7 +3473,7 @@
    "ranges": [
     [
      26.0,
-     33.0
+     30.0
     ]
    ],
    "zh_hans": [
@@ -3228,8 +3505,8 @@
    ],
    "ranges": [
     [
-     34.0,
-     41.0
+     31.0,
+     35.0
     ]
    ],
    "zh_hans": [
@@ -3261,8 +3538,8 @@
    ],
    "ranges": [
     [
-     42.0,
-     46.0
+     36.0,
+     40.0
     ]
    ],
    "zh_hans": [
@@ -3328,7 +3605,7 @@
    "ranges": [
     [
      21.0,
-     30.0
+     25.0
     ]
    ],
    "zh_hans": [
@@ -3360,8 +3637,8 @@
    ],
    "ranges": [
     [
-     31.0,
-     36.0
+     26.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -3393,8 +3670,8 @@
    ],
    "ranges": [
     [
-     37.0,
-     42.0
+     31.0,
+     35.0
     ]
    ],
    "zh_hans": [
@@ -3426,8 +3703,8 @@
    ],
    "ranges": [
     [
-     43.0,
-     50.0
+     36.0,
+     40.0
     ]
    ],
    "zh_hans": [
@@ -3466,8 +3743,8 @@
    ],
    "ranges": [
     [
-     51.0,
-     59.0
+     41.0,
+     45.0
     ]
    ],
    "zh_hans": [
@@ -3691,7 +3968,7 @@
    "generation_type": "5",
    "level": 1,
    "en": [
-    "#% chance to Pierce an Enemy"
+    "+#% Surpassing chance to Pierce a target"
    ],
    "ranges": [
     [
@@ -3700,16 +3977,35 @@
     ]
    ],
    "zh_hans": [
-    "#% 的几率穿透一个敌人"
+    "穿透目标的溢出几率 +#%"
    ],
    "zh_hant": [
-    "有#%機率穿透一個敵人"
+    "有+#%滿溢機率穿透一個目標"
    ],
    "sections": [
     "corrupted"
    ],
    "essences": [],
-   "pob_file": "ModCorrupted.lua"
+   "pob_file": "ModCorrupted.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       20.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionChainFromTerrain1": {
    "id": "CorruptionChainFromTerrain1",
@@ -4062,7 +4358,7 @@
    "generation_type": "3",
    "level": 1,
    "en": [
-    "#% chance to Pierce an Enemy"
+    "+#% Surpassing chance to Pierce a target"
    ],
    "ranges": [
     [
@@ -4071,16 +4367,35 @@
     ]
    ],
    "zh_hans": [
-    "#% 的几率穿透一个敌人"
+    "穿透目标的溢出几率 +#%"
    ],
    "zh_hant": [
-    "有#%機率穿透一個敵人"
+    "有+#%滿溢機率穿透一個目標"
    ],
    "sections": [
     "corruption_upgrade"
    ],
    "essences": [],
-   "pob_file": "ModItemExclusive.lua"
+   "pob_file": "ModItemExclusive.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       50.0,
+       75.0
+      ]
+     ]
+    }
+   ]
   },
   "CorruptionUpgradeCriticalStrikeMultiplier1": {
    "id": "CorruptionUpgradeCriticalStrikeMultiplier1",
@@ -4572,7 +4887,7 @@
    "generation_type": "2",
    "level": 45,
    "en": [
-    "#% chance to Chain an additional time"
+    "Projectile Attacks have #% chance to Chain"
    ],
    "ranges": [
     [
@@ -4581,10 +4896,10 @@
     ]
    ],
    "zh_hans": [
-    "#% 的几率额外连锁一次"
+    "投射物攻击有 #% 几率连锁"
    ],
    "zh_hant": [
-    "有#%機率額外連鎖一次"
+    "投射物攻擊有#%機率會連鎖"
    ],
    "sections": [
     "perfect_essence"
@@ -4596,7 +4911,26 @@
      "zh_hant": "秘能合金"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Chain an additional time"
+     ],
+     "zh_hans": [
+      "#% 的几率额外连锁一次"
+     ],
+     "zh_hant": [
+      "有#%機率額外連鎖一次"
+     ],
+     "ranges": [
+      [
+       25.0,
+       35.0
+      ]
+     ]
+    }
+   ]
   }
  },
  "socketables": {},
@@ -4643,6 +4977,13 @@
    "zh_hant": "穿透箭袋",
    "implicits": [
     {
+     "en": "+#% Surpassing chance to Pierce a target",
+     "zh_hans": "穿透目标的溢出几率 +#%",
+     "zh_hant": "有+#%滿溢機率穿透一個目標"
+    }
+   ],
+   "previous": [
+    {
      "en": "#% chance to Pierce an Enemy",
      "zh_hans": "#% 的几率穿透一个敌人",
      "zh_hant": "有#%機率穿透一個敵人"
@@ -4679,6 +5020,13 @@
    "zh_hant": "鋸齒箭袋",
    "implicits": [
     {
+     "en": "Attacks have #% chance to Maim on Hit",
+     "zh_hans": "攻击击中时有 #% 的几率造成瘫痪",
+     "zh_hant": "攻擊擊中時有#%機率造成癱瘓"
+    }
+   ],
+   "previous": [
+    {
      "en": "Attacks have #% chance to cause Bleeding",
      "zh_hans": "攻击有 #% 的几率导致流血",
      "zh_hant": "攻擊有#%機率造成流血"
@@ -4690,6 +5038,13 @@
    "zh_hans": "淬毒箭袋",
    "zh_hant": "劇毒箭袋",
    "implicits": [
+    {
+     "en": "#% increased Magnitude of Poison you inflict",
+     "zh_hans": "你造成的中毒强度提高 #%",
+     "zh_hant": "增加#%你所施加之中毒的幅度"
+    }
+   ],
+   "previous": [
     {
      "en": "#% chance to Poison on Hit with Attacks",
      "zh_hans": "攻击击中时有 #% 的几率使目标中毒",
@@ -4777,6 +5132,13 @@
      "zh_hans": "被你的击中冰缓的敌人受到的伤害提高，取决于冰缓强度",
      "zh_hant": "被你的擊中所冰緩的敵人根據冰緩幅度增加承受傷害"
     }
+   ],
+   "previous": [
+    {
+     "en": "Attacks Gain #% of Damage as Extra Cold Damage",
+     "zh_hans": "攻击获得等同于#%伤害的额外冰霜伤害",
+     "zh_hant": "攻擊獲得等同於傷害#%的額外冰冷傷害"
+    }
    ]
   },
   "Beyond_Reach": {
@@ -4797,14 +5159,14 @@
    ],
    "explicits": [
     {
-     "en": "#% reduced Attack Speed",
-     "zh_hans": "攻击速度降低 #%",
-     "zh_hant": "減少#%攻擊速度"
-    },
-    {
      "en": "Attacks Gain #% of Physical Damage as extra Chaos Damage",
      "zh_hans": "攻击获得相当于物理伤害 #% 的额外混沌伤害",
      "zh_hant": "攻擊獲得等同於物理傷害#%的額外混沌傷害"
+    },
+    {
+     "en": "#% reduced Attack Speed",
+     "zh_hans": "攻击速度降低 #%",
+     "zh_hant": "減少#%攻擊速度"
     },
     {
      "en": "Chaos Damage from Hits also Contributes to Freeze Buildup",
@@ -4815,6 +5177,13 @@
      "en": "Chaos Damage from Hits also Contributes to Electrocute Buildup",
      "zh_hans": "击中混沌伤害同时作用于触电积蓄",
      "zh_hant": "擊中的混沌傷害也會貢獻至觸電累積"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Attacks Gain #% of Physical Damage as extra Chaos Damage",
+     "zh_hans": "攻击获得等同于#%物理伤害的额外混沌伤害",
+     "zh_hant": "攻擊獲得等同於物理傷害#%的額外混沌傷害"
     }
    ]
   },
@@ -4860,6 +5229,13 @@
      "zh_hans": "投射物穿透所有点燃的敌人",
      "zh_hant": "投射物會穿透所有被點燃的敵人"
     }
+   ],
+   "previous": [
+    {
+     "en": "Attacks Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "攻击获得等同于#%伤害的额外火焰伤害",
+     "zh_hant": "攻擊獲得等同於傷害#%的額外火焰傷害"
+    }
    ]
   },
   "Cadiros_Gambit": {
@@ -4897,9 +5273,9 @@
    },
    "implicits": [
     {
-     "en": "#% chance to Pierce an Enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
+     "en": "+#% Surpassing chance to Pierce a target",
+     "zh_hans": "穿透目标的溢出几率 +#%",
+     "zh_hant": "有+#%滿溢機率穿透一個目標"
     }
    ],
    "explicits": [
@@ -4924,14 +5300,21 @@
      "zh_hant": "攻擊投射物會在穿透#次後返回"
     },
     {
-     "en": "Projectiles have #% increased Critical Hit chance for each time they have Pierced",
-     "zh_hans": "投射物每穿透一次，暴击几率提高 #%",
-     "zh_hant": "投射物每穿透1次，增加#%暴擊機率"
-    },
-    {
      "en": "Projectiles deal #% increased Damage with Hits for each time they have Pierced",
      "zh_hans": "投射物每穿透一次，造成的击中伤害提高 #%",
      "zh_hant": "投射物每穿透1次，增加#%造成的擊中傷害"
+    },
+    {
+     "en": "Projectiles have #% increased Critical Hit chance for each time they have Pierced",
+     "zh_hans": "投射物每穿透一次，暴击几率提高 #%",
+     "zh_hant": "投射物每穿透1次，增加#%暴擊機率"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% chance to Pierce an Enemy",
+     "zh_hans": "#% 的几率穿透一个敌人",
+     "zh_hant": "有#%機率穿透一個敵人"
     }
    ]
   },
@@ -4951,9 +5334,9 @@
      "zh_hant": "賦予技能: 等級 10 爆發沼地蟾蜍"
     },
     {
-     "en": "#% chance to Poison on Hit with Attacks",
-     "zh_hans": "攻击击中时有 #% 的几率使目标中毒",
-     "zh_hant": "攻擊有#%機率在擊中時造成中毒"
+     "en": "#% increased Magnitude of Poison you inflict",
+     "zh_hans": "你造成的中毒强度提高 #%",
+     "zh_hant": "增加#%你所施加之中毒的幅度"
     }
    ],
    "explicits": [
@@ -4981,11 +5364,18 @@
      "en": "Blind Targets when you Poison them",
      "zh_hans": "使目标中毒时还会使其致盲",
      "zh_hant": "對目標施加中毒時，對其致盲"
-    },
+    }
+   ],
+   "previous": [
     {
      "en": "local display triggers level x toad on kill [1]",
      "zh_hans": "local display triggers level x toad on kill [1]",
      "zh_hant": "local display triggers level x toad on kill [1]"
+    },
+    {
+     "en": "#% increased Poison Duration",
+     "zh_hans": "中毒持续时间延长 #%",
+     "zh_hant": "增加#%中毒持續時間"
     }
    ]
   },
@@ -5040,8 +5430,8 @@
    "implicits": [
     {
      "en": "+#% Surpassing chance to Pierce a target",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
+     "zh_hans": "穿透目标的溢出几率 +#%",
+     "zh_hant": "有+#%滿溢機率穿透一個目標"
     }
    ],
    "explicits": [
@@ -5069,6 +5459,13 @@
      "en": "Bow Attacks that Sacrifice a Minion Gain #% of Damage as Extra Physical Damage",
      "zh_hans": "献祭召唤生物的弓类攻击获得等同于 #% 伤害的额外物理伤害",
      "zh_hant": "獻祭了一名召喚物的弓攻擊會獲得等同於#%傷害的額外物理傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "+#% Surpassing chance to Pierce a target",
+     "zh_hans": "#% 的几率穿透一个敌人",
+     "zh_hant": "有#%機率穿透一個敵人"
     }
    ]
   },
@@ -5100,14 +5497,21 @@
      "zh_hant": "攻擊每擊中一名敵人，獲得#生命"
     },
     {
-     "en": "#% chance to Pierce an Enemy",
-     "zh_hans": "#% 的几率穿透一个敌人",
-     "zh_hant": "有#%機率穿透一個敵人"
+     "en": "+#% Surpassing chance to Pierce a target",
+     "zh_hans": "穿透目标的溢出几率 +#%",
+     "zh_hant": "有+#%滿溢機率穿透一個目標"
     },
     {
      "en": "Bow Attacks consume #% of your maximum Life Flask Charges if possible to deal added Physical damage equal to #% of Flask's Life Recovery amount",
      "zh_hans": "弓类攻击尽量消耗生命上限药剂充能的 #%，附加相当于药剂生命回复量 #% 的物理伤害",
      "zh_hant": "情況許可時，弓的攻擊會消耗你所擁有最大生命藥劑充能的#%，造成等同於藥劑生命恢復量#%的附加物理傷害"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% chance to Pierce an Enemy",
+     "zh_hans": "#% 的几率穿透一个敌人",
+     "zh_hant": "有#%機率穿透一個敵人"
     }
    ]
   },

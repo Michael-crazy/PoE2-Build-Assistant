@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Life_Flasks",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Life_Flasks",
     "file": "us/Life_Flasks.html",
-    "fetched": "2026-12-18T17:11:50+08:00"
+    "fetched": "2026-12-20T11:33:32+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Life_Flasks",
     "file": "cn/Life_Flasks.html",
-    "fetched": "2026-12-18T17:11:55+08:00"
+    "fetched": "2026-12-20T11:33:36+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Life_Flasks",
     "file": "tw/Life_Flasks.html",
-    "fetched": "2026-12-18T17:12:00+08:00"
+    "fetched": "2026-12-20T11:33:41+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -46,9 +46,20 @@
    "pob_joined": 57,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 324
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+   "pob_only": 328,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 11,
+     "differ": 2,
+     "absent": 1
+    },
+    "names": {
+     "agree": 7,
+     "differ": 0,
+     "absent": 5
+    }
+   }
+  }
  },
  "mods": {
   "FlaskChanceRechargeOnKill1": {
@@ -59,7 +70,7 @@
    "generation_type": "2",
    "level": 8,
    "en": [
-    "#% Chance to gain a Charge when you kill an enemy"
+    "#% Chance to gain a charge when you kill an enemy"
    ],
    "ranges": [
     [
@@ -71,7 +82,7 @@
     "击败敌人时有 #% 的几率获得一个能量球"
    ],
    "zh_hant": [
-    "殺死敵人時有#%機率獲得一顆充能"
+    "擊殺一名敵人時有#%機率獲得一個充能"
    ],
    "affix": {
     "en": "of the Medic",
@@ -82,7 +93,43 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% Chance to gain a Charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一个能量球"
+     ],
+     "zh_hant": [
+      "殺死敵人時有#%機率獲得一顆充能"
+     ],
+     "ranges": [
+      [
+       21.0,
+       25.0
+      ]
+     ]
+    },
+    {
+     "en": [
+      "#% Chance to gain a charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一点充能"
+     ],
+     "zh_hant": [
+      "擊殺一名敵人時有#%機率獲得一個充能"
+     ],
+     "ranges": [
+      [
+       21.0,
+       25.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskChanceRechargeOnKill2": {
    "id": "FlaskChanceRechargeOnKill2",
@@ -92,7 +139,7 @@
    "generation_type": "2",
    "level": 26,
    "en": [
-    "#% Chance to gain a Charge when you kill an enemy"
+    "#% Chance to gain a charge when you kill an enemy"
    ],
    "ranges": [
     [
@@ -104,7 +151,7 @@
     "击败敌人时有 #% 的几率获得一个能量球"
    ],
    "zh_hant": [
-    "殺死敵人時有#%機率獲得一顆充能"
+    "擊殺一名敵人時有#%機率獲得一個充能"
    ],
    "affix": {
     "en": "of the Doctor",
@@ -115,7 +162,43 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% Chance to gain a Charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一个能量球"
+     ],
+     "zh_hant": [
+      "殺死敵人時有#%機率獲得一顆充能"
+     ],
+     "ranges": [
+      [
+       26.0,
+       30.0
+      ]
+     ]
+    },
+    {
+     "en": [
+      "#% Chance to gain a charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一点充能"
+     ],
+     "zh_hant": [
+      "擊殺一名敵人時有#%機率獲得一個充能"
+     ],
+     "ranges": [
+      [
+       26.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskChanceRechargeOnKill3": {
    "id": "FlaskChanceRechargeOnKill3",
@@ -125,7 +208,7 @@
    "generation_type": "2",
    "level": 45,
    "en": [
-    "#% Chance to gain a Charge when you kill an enemy"
+    "#% Chance to gain a charge when you kill an enemy"
    ],
    "ranges": [
     [
@@ -137,7 +220,7 @@
     "击败敌人时有 #% 的几率获得一个能量球"
    ],
    "zh_hant": [
-    "殺死敵人時有#%機率獲得一顆充能"
+    "擊殺一名敵人時有#%機率獲得一個充能"
    ],
    "affix": {
     "en": "of the Surgeon",
@@ -148,7 +231,43 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% Chance to gain a Charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一个能量球"
+     ],
+     "zh_hant": [
+      "殺死敵人時有#%機率獲得一顆充能"
+     ],
+     "ranges": [
+      [
+       31.0,
+       35.0
+      ]
+     ]
+    },
+    {
+     "en": [
+      "#% Chance to gain a charge when you kill an enemy"
+     ],
+     "zh_hans": [
+      "击败敌人时有 #% 的几率获得一点充能"
+     ],
+     "zh_hant": [
+      "擊殺一名敵人時有#%機率獲得一個充能"
+     ],
+     "ranges": [
+      [
+       31.0,
+       35.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskChargesAddedIncreasePercent1": {
    "id": "FlaskChargesAddedIncreasePercent1",
@@ -360,8 +479,8 @@
    ],
    "ranges": [
     [
-     15.0,
-     17.0
+     17.0,
+     15.0
     ]
    ],
    "zh_hans": [
@@ -393,8 +512,8 @@
    ],
    "ranges": [
     [
-     18.0,
-     20.0
+     20.0,
+     18.0
     ]
    ],
    "zh_hans": [
@@ -426,8 +545,8 @@
    ],
    "ranges": [
     [
-     21.0,
-     23.0
+     23.0,
+     21.0
     ]
    ],
    "zh_hans": [
@@ -459,8 +578,8 @@
    ],
    "ranges": [
     [
-     24.0,
-     26.0
+     26.0,
+     24.0
     ]
    ],
    "zh_hans": [
@@ -492,8 +611,8 @@
    ],
    "ranges": [
     [
-     27.0,
-     29.0
+     29.0,
+     27.0
     ]
    ],
    "zh_hans": [
@@ -525,8 +644,8 @@
    ],
    "ranges": [
     [
-     30.0,
-     32.0
+     32.0,
+     30.0
     ]
    ],
    "zh_hans": [
@@ -554,7 +673,7 @@
    "generation_type": "2",
    "level": 1,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -563,10 +682,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Wide",
@@ -577,7 +696,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       23.0,
+       30.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraCharges2__": {
    "id": "FlaskExtraCharges2__",
@@ -587,7 +725,7 @@
    "generation_type": "2",
    "level": 12,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -596,10 +734,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Copious",
@@ -610,7 +748,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       31.0,
+       38.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraCharges3_": {
    "id": "FlaskExtraCharges3_",
@@ -620,7 +777,7 @@
    "generation_type": "2",
    "level": 32,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -629,10 +786,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Plentiful",
@@ -643,7 +800,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       39.0,
+       46.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraCharges4__": {
    "id": "FlaskExtraCharges4__",
@@ -653,7 +829,7 @@
    "generation_type": "2",
    "level": 47,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -662,10 +838,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Bountiful",
@@ -676,7 +852,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       47.0,
+       54.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraCharges5": {
    "id": "FlaskExtraCharges5",
@@ -686,7 +881,7 @@
    "generation_type": "2",
    "level": 62,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -695,10 +890,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Abundant",
@@ -709,7 +904,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       55.0,
+       62.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraCharges6": {
    "id": "FlaskExtraCharges6",
@@ -719,7 +933,7 @@
    "generation_type": "2",
    "level": 81,
    "en": [
-    "#% increased Charges"
+    "#% increased maximum Charges"
    ],
    "ranges": [
     [
@@ -728,10 +942,10 @@
     ]
    ],
    "zh_hans": [
-    "充能次数提高 #%"
+    "充能上限提高 #%"
    ],
    "zh_hant": [
-    "增加#%充能"
+    "增加#%最大充能"
    ],
    "affix": {
     "en": "of the Ample",
@@ -742,7 +956,26 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModCharm.lua"
+   "pob_file": "ModCharm.lua",
+   "previous": [
+    {
+     "en": [
+      "#% increased Charges"
+     ],
+     "zh_hans": [
+      "充能次数提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%充能"
+     ],
+     "ranges": [
+      [
+       63.0,
+       70.0
+      ]
+     ]
+    }
+   ]
   },
   "FlaskExtraLifeCostsMana1": {
    "id": "FlaskExtraLifeCostsMana1",
@@ -2053,7 +2286,7 @@
     {
      "en": "#% of Damage taken during effect Recouped as Life",
      "zh_hans": "效果期间将所受伤害的 #% 吸纳为生命",
-     "zh_hant": "在效果期間所受傷害的#%補償為生命"
+     "zh_hant": "效果期間內#%的承受傷害會補償為生命"
     },
     {
      "en": "Gain # Rage when Hit by an Enemy during effect",
@@ -2064,6 +2297,18 @@
      "en": "No Inherent loss of Rage during effect",
      "zh_hans": "效果期间不具有固有的怒火损失",
      "zh_hant": "效果期間內無固有盛怒損失"
+    },
+    {
+     "en": "#% increased Duration",
+     "zh_hans": "持续时间延长 #%",
+     "zh_hant": "增加#%持續時間"
+    }
+   ],
+   "previous": [
+    {
+     "en": "#% of Damage taken during effect Recouped as Life",
+     "zh_hans": "效果期间将所受伤害的 #% 吸纳为生命",
+     "zh_hant": "在效果期間所受傷害的#%補償為生命"
     },
     {
      "en": "#% increased Duration",
@@ -2088,6 +2333,18 @@
      "zh_hans": "每次使用消耗的充能次数提高 #%",
      "zh_hant": "每次使用增加#%充能"
     },
+    {
+     "en": "Lose #% of current Runic Ward when Effect ends to gain",
+     "zh_hans": "效果结束时，失去当前 #% 的符文结界，",
+     "zh_hant": "當效果結束時，失去等同於當前符文保護的#%，"
+    },
+    {
+     "en": "#% of that amount as Guard for # seconds",
+     "zh_hans": "并获得等同于其 #% 的防卫，持续 # 秒",
+     "zh_hant": "以獲得等同於該數值#%的守護，持續#秒"
+    }
+   ],
+   "previous": [
     {
      "en": "Regenerate #% of maximum Runic Ward per second during Effect",
      "zh_hans": "效果期间，每秒回复符文结界上限的 #%",

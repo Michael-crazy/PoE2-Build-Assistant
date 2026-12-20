@@ -2,26 +2,26 @@
  "metadata": {
   "version": "poe2db-1.0",
   "item_class": "Spirit_Gems",
-  "site_version": null,
+  "site_version": "Release (腾讯服) 1.0 / 1.0 Conquerors of Wraeclast (cn home page, 2026-11-17)",
   "sources": [
    {
     "url": "https://poe2db.tw/us/Spirit_Gems",
     "file": "us/Spirit_Gems.html",
-    "fetched": "2026-12-18T16:36:30+08:00"
+    "fetched": "2026-12-20T11:35:04+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Spirit_Gems",
     "file": "cn/Spirit_Gems.html",
-    "fetched": "2026-12-18T17:15:00+08:00"
+    "fetched": "2026-12-20T11:35:08+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Spirit_Gems",
     "file": "tw/Spirit_Gems.html",
-    "fetched": "2026-12-18T17:15:05+08:00"
+    "fetched": "2026-12-20T11:35:13+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
-  "manifest_license_note": null,
+  "manifest_license_note": "page footer: Wikis Content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with site owner",
   "languages": [
    "en",
    "zh_hans",
@@ -32,9 +32,20 @@
    "mismatches": 0,
    "gems": 60,
    "pob_joined": 60,
-   "missing_in_pob": 0
-  },
-  "add_only": "entries the previous table had keep its text; only new keys are from these pages"
+   "missing_in_pob": 0,
+   "poecharm": {
+    "mod_lines": {
+     "agree": 0,
+     "differ": 0,
+     "absent": 0
+    },
+    "names": {
+     "agree": 42,
+     "differ": 5,
+     "absent": 13
+    }
+   }
+  }
  },
  "gems": {
   "Alchemists_Boon": {
@@ -232,6 +243,7 @@
   "Cloak_of_Darkness": {
    "en": "Cloak of Darkness",
    "zh_hans": "黑暗斗篷",
+   "zh_hant": "Cloak of Darkness",
    "colour": "",
    "tags": [],
    "pob": {
