@@ -362,5 +362,32 @@ class P05bTableTests(unittest.TestCase):
         self.assertEqual(items["us"], terms.parse_items(load("us")))
         self.assertEqual(sorted(items), ["cn", "us"])
 
+
+class SingleBasePageTests(unittest.TestCase):
+    """Prosperos_Coin: one base, and a plain mod table instead of ModsView data."""
+    PAGE = ('<meta property="og:title" content="{title}" /><div id="CoinMods" class="tab-pane fade"><table><thead>'
+            '<tr><th>Level</th></tr></thead><tbody id="x"><tr><td>1</td><td>{kind}</td><td>{text} '
+            '<span class="badge bg-primary">{tag}</span></td></tr><tr><td>1</td><td>{kind}</td><td>'
+            '<span class="secondary">raw stat [1]</span><br><span class="secondary">other [2]</span></td></tr>'
+            '</tbody></table></div>')
+
+    def test_table_and_base(self):
+        value = "<span class='mod-value'>(4<span class=\"ndash\">—</span>5)</span>"
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = Path(tmp)
+            for side, title, kind, text, tag in (
+                    ("us", "Prospero&#039;s Coin", "Prefix", value + "% increased Movement Speed while in Stealth", "Speed"),
+                    ("cn", "普洛斯彼罗的硬币", "前缀", "潜行时移动速度提高 " + value + "%", "速度")):
+                (cache / f"Prosperos_Coin.{side}.html").write_text(
+                    self.PAGE.format(title=title, kind=kind, text=text, tag=tag), encoding="utf-8")
+            table, mismatches, _ = terms.build_class(cache, "Coin", {})
+        self.assertEqual(mismatches, [])
+        self.assertEqual(table["base_types"]["Prosperos_Coin"]["zh_hans"], "普洛斯彼罗的硬币")
+        self.assertEqual(table["base_types"]["Prosperos_Coin"]["en"], "Prospero's Coin")
+        mod, = table["mods"].values()   # the row of raw stat names has no game text
+        self.assertEqual((mod["en"], mod["zh_hans"], mod["ranges"], mod["generation_type"]),
+                         (["#% increased Movement Speed while in Stealth"], ["潜行时移动速度提高 #%"], [[4.0, 5.0]], "1"))
+
+
 if __name__ == "__main__":
     unittest.main()

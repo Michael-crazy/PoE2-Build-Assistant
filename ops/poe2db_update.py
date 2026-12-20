@@ -46,7 +46,7 @@ STATE = Path.home() / ".local/state/poe2-assistant"
 # Page names for scripts/poe2db_terms.py: D01's 39 classes plus M08a's currency page. Sub pages come
 # from poe2db_terms.SUBPAGES.
 CLASSES = [
-    "Amulets", "Augment", "Belts", "Body_Armours", "Boots", "Bows", "Bucklers", "Charms", "Claws", "Crossbows",
+    "Amulets", "Augment", "Belts", "Body_Armours", "Boots", "Bows", "Bucklers", "Charms", "Claws", "Coin", "Crossbows",
     "Daggers", "Flails", "Foci", "Gloves", "Helmets", "Jewels", "Life_Flasks", "Lineage_Supports", "Mana_Flasks",
     "Meta_Skill_Gem", "One_Hand_Axes", "One_Hand_Maces", "One_Hand_Swords", "Quarterstaves", "Quivers", "Rings",
     "Sceptres", "Shields", "Skill_Gems", "Spears", "Spirit_Gems", "Stackable_Currency", "Staves", "Support_Gems",
@@ -131,7 +131,7 @@ def main(argv=None):
 
     if "fetch" in steps and not args.offline:
         import poe2db_terms
-        pages = list(CLASSES) + [p for c in CLASSES for p in poe2db_terms.SUBPAGES.get(c, [])] + EXTRA_PAGES
+        pages = [poe2db_terms.ITEM_PAGES.get(c, c) for c in CLASSES] + [p for c in CLASSES for p in poe2db_terms.SUBPAGES.get(c, [])] + EXTRA_PAGES
         fetch = [ROOT / "scripts/poe2db_fetch.py", "--cache", cache]
         if args.refresh_before:  # R03 new season: every cached page again, then the lists below
             run(*fetch, "--refresh-before", args.refresh_before, "refresh", env=env)

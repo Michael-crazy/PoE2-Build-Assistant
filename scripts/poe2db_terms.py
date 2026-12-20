@@ -18,6 +18,7 @@ Usage:
 import argparse
 import ast
 import csv
+import hashlib
 import html
 import json
 import re
@@ -80,6 +81,44 @@ def extract_modsview(page):
         raise ValueError("page has no ModsView data")
     data, _ = json.JSONDecoder().raw_decode(page, start + len(marker))
     return data
+
+
+# Class -> its page where the name differs. A coin has one base with a page of its own; the class page is empty.
+ITEM_PAGES = {"Coin": "Prosperos_Coin"}
+_MOD_TABLE = re.compile(r'id="[^"]*Mods" class="tab-pane.*?<tbody[^>]*>(.*?)</tbody>', re.S)
+_BADGE = re.compile(r'<span class="badge[^>]*>.*?</span>', re.S)
+_RAW_STAT = re.compile(r'(?:<br\s*/?>)?<span class="secondary">[^<>]*\[-?\d+\]</span>')  # stats without a game text
+_AFFIX_TYPES = {"Prefix": "1", "前缀": "1", "前綴": "1", "Suffix": "2", "后缀": "2", "後綴": "2"}
+
+
+def mod_table(page):
+    """A page's plain mod table (Level, Pre/Suf, Description) as ModsView-like data, or None.
+
+    The rows carry neither a mod ID nor an affix name (single_base_mods makes the IDs)."""
+    table = _MOD_TABLE.search(page)
+    if not table:
+        return None
+    rows = [re.findall(r"<td>(.*?)</td>", row, re.S) for row in re.findall(r"<tr>(.*?)</tr>", table.group(1), re.S)]
+    return {"normal": [{"Level": level, "ModGenerationTypeID": _AFFIX_TYPES[kind], "str": _RAW_STAT.sub("", _BADGE.sub("", text).strip())}
+                       for level, kind, text in rows if _RAW_STAT.sub("", text).strip()]}
+
+
+def single_base_mods(pages):
+    """{side: data} of mod_table for a class with one base; every row gets an ID made from its English text."""
+    data = {side: mod_table(page) for side, page in pages.items()}
+    data = {side: table for side, table in data.items() if table}
+    if "us" in data:
+        for row in data["us"]["normal"]:
+            lines, ranges = parse_mod_text(row["str"])
+            key = json.dumps([row["ModGenerationTypeID"], lines, ranges])
+            row["Code"] = "Coin" + hashlib.sha1(key.encode("utf-8")).hexdigest()[:12]
+    return data
+
+
+def page_base(pages, slug):
+    """The base an item's own page is about: {side: ({slug: base}, {})}, as _items returns."""
+    return {side: ({slug: {"name": html.unescape(re.search(r'property="og:title" content="([^"]*)"', page).group(1)),
+                           "implicits": []}}, {}) for side, page in pages.items()}
 
 
 def mod_sections(data):
@@ -776,7 +815,7 @@ def pair_currency(us_names, localized):
 
 
 def _metadata(item_class, sides, manifest, **extra):
-    files = {f"{side}/{page}.html" for side in sides for page in [item_class] + SUBPAGES.get(item_class, [])}
+    files = {f"{side}/{page}.html" for side in sides for page in [ITEM_PAGES.get(item_class, item_class)] + SUBPAGES.get(item_class, [])}
     return {
         "version": TABLE_VERSION, "item_class": item_class,
         "site_version": manifest.get("site_version"),
@@ -835,7 +874,8 @@ def build_class(cache, item_class, manifest, resolve_id=None, socket_id=None):
     """Returns (table, mismatches, us ModsView data list). Missing tw pages are skipped.
 
     Mods of SUBPAGES are merged into their parent class table."""
-    pages = _read_pages(cache, item_class)
+    single = ITEM_PAGES.get(item_class)
+    pages = _read_pages(cache, single or item_class)
     if item_class in CURRENCY_PAGES:
         parsed = {side: parse_currency(page) for side, page in pages.items()}
         currencies, mismatches = pair_currency(parsed["us"][0], {
@@ -854,19 +894,20 @@ def build_class(cache, item_class, manifest, resolve_id=None, socket_id=None):
         return {"metadata": meta, "gems": gems}, mismatches, []
     mismatches, mods, socketables, us_data = [], {}, {}, []
     for page in [item_class] + SUBPAGES.get(item_class, []):
-        data = _modsviews(pages if page == item_class else _read_pages(cache, page))
+        data = (single_base_mods(pages) if single else
+                _modsviews(pages if page == item_class else _read_pages(cache, page)))
         if "us" not in data:
             continue
         _, page_mm = pair_mods(data["us"], data.get("cn"), data.get("tw"), socketables, mods, resolve_id,
                                socket_id or socket_resolver(lambda name: _fetcher(cache).page("us", name)))
         mismatches += [dict(m, page=page) for m in page_mm]
         us_data.append(data["us"])
-    items = _items(cache, item_class, pages)
+    items = page_base(pages, single) if single else _items(cache, item_class, pages)
     bases, base_mm = pair_items(items["us"][0], items["cn"][0], "base", items.get("tw", (None,))[0])
     uniques, unique_mm = pair_items(items["us"][1], items["cn"][1], "unique", items.get("tw", (None, None))[1])
     meta = _metadata(item_class, pages, manifest,
                      item_class_code=us_data[0].get("opt", {}).get("ItemClassesCode") if us_data else None,
-                     mods_source=("ModsView" if us_data else "none: page embeds no ModsView data"),
+                     mods_source=("mod table on the base's page" if us_data and single else "ModsView" if us_data else "none: page embeds no ModsView data"),
                      placeholders="'#' replaces each rolled value; ranges lists [min, max] per '#' in English order",
                      generation_types=GENERATION_TYPES)
     table = {"metadata": meta, "mods": mods, "socketables": socketables, "base_types": bases, "uniques": uniques}
