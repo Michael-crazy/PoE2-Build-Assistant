@@ -370,6 +370,19 @@ class TencentSecondRoundTests(unittest.TestCase):
         self.assertIn("Allocates Immolation\n", result["text"])
 
 
+class CoinTests(unittest.TestCase):
+    def test_prosperos_coin(self):
+        result = parse_item(read("real/tencent-magic-coin-corrupted.txt"))
+        self.assertEqual((result["base"], result["item_class"], result["unrecognized"]), ("Prospero's Coin", "Coin", []))
+        self.assertIn("\nProspero's Coin\n", result["text"])
+        self.assertIn("5(4-5)% increased Movement Speed while in Stealth\n", result["text"])
+        self.assertIn("+4(4-5) to Maximum Darkness\n", result["text"])
+
+    def test_coin_only_modifier(self):
+        result = parse_item("稀有度: 魔法\n普洛斯彼罗的硬币\n--------\n火焰技能的上限 +1")
+        self.assertIn("+1 to Limit for Fire Skills", result["text"])
+
+
 class CommandTests(unittest.TestCase):
     def run_cli(self, *args, stdin=None):
         return subprocess.run([sys.executable, "-B", str(ENTRY), "parse-item", *args], input=stdin,
