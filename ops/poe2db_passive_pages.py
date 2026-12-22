@@ -9,10 +9,12 @@ file in the 1.0 season, while its cn pages are translated. This script reads tho
   ascendancies  /us|cn/Ascendancy_class: the ascendancy notables, keyed by ascendancy and English name
   node pages    /cn/<Name> (one page per passive name): every node with that name, keyed by
                 PassiveSkillsHash (= the node's skill id in the tree and in PoB)
+  quest rewards /cn/<Name> for PoB's 1.0 quest reward nodes and their choices (--pob), which PoE2DB's tree
+                file does not have; same node page format, keyed by PassiveSkillsHash (a choice's effectId)
   item pages    /cn|us/<Name> for the gems, bases and uniques PoB has and PoE2DB's item class pages
                 lack (coverage.json missing_names): the page's own popup name, "items"
 
-  python3 -B ops/poe2db_passive_pages.py [--need <pob-localization dir>] [--fetch] [--limit N] \
+  python3 -B ops/poe2db_passive_pages.py [--need <pob-localization dir>] [--pob <PoB checkout>] [--fetch] [--limit N] \
       --out data/terms/poe2db-1.0/pages/passive_pages.json
 
 --need reads passives.json/fallback.json from a pob_localization run and lists the English names whose
@@ -81,7 +83,8 @@ def parse_node_page(page):
         if not ident:
             continue
         name = re.search(r'<div class="itemName[^"]*">(.*?)</div>', seg, re.S)
-        en = re.search(r'</div>\s*</div>\s*<div>\s*([^<]+?)\s*</div>\s*</div>\s*</div>', seg)
+        # The English name closes the popup; a quest reward has its flavour text just before it.
+        en = re.search(r'</div>\s*(?:</div>\s*)?<div>\s*([^<]+?)\s*</div>\s*</div>\s*</div>', seg)
         node_id = re.search(r'<div class="name">ID</div>\s*<div class="value">([^<]*)</div>', seg)
         stats = seg.split('<div class="Stats">', 1)
         out.append({"hash": ident.group(1), "id": node_id.group(1) if node_id else None,
@@ -179,7 +182,11 @@ def build(fetcher, need=(), fetch=False, limit=None, log=print, items=None):
                 us_url, us_available, us_page = get("us", slug)
                 if us_page:
                     used.append(us_url)
-                    en_lines = {n["hash"]: n["lines"] for n in parse_node_page(us_page) if n["en"] == name}
+                    # The us popup's own name is the English one, so its name line under it can be blank:
+                    # pair by PassiveSkillsHash.
+                    hashes = {n["hash"] for n in nodes}
+                    en_lines = {n["hash"]: n["lines"] for n in parse_node_page(us_page)
+                                if n["hash"] in hashes and name in (n["en"], n["name"])}
             for node in nodes:
                 entry = {"en": name, "zh_hans": node["name"], "lines": node["lines"], "slug": slug,
                          "source": "node-page"}
@@ -234,6 +241,23 @@ def need_names(localization):
     return names
 
 
+def pob_page_names(pob_root):
+    """English names of the PoB nodes and choices PoE2DB's 1.0 tree file lacks: the quest reward nodes
+    (isQuestReward) and their choices, which have their own cn pages keyed by PassiveSkillsHash."""
+    import pob_localization
+    version = pob_localization.pob_tree_version(pob_root)
+    nodes, _ = pob_localization.load_pob_tree(pob_root, version)
+    names = set()
+    for node in nodes.values():
+        if not node.get("isQuestReward"):
+            continue
+        names.add(node.get("name"))
+        for option in (node.get("options") or {}).values():
+            option = pob_localization._unwrap(option)
+            names.add(option.get("name"))
+    return {name for name in names if name}
+
+
 def need_items(localization):
     """{English name: kind} of the gems, bases and uniques pob_localization found no PoE2DB entry for, or
     only a Traditional name (coverage.json missing_names, zh_hans_english_names)."""
@@ -250,6 +274,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     parser.add_argument("--cache", type=Path, default=poe2db_fetch.DEFAULT_CACHE)
     parser.add_argument("--need", type=Path, help="pob_localization output dir: names still lacking Simplified")
+    parser.add_argument("--pob", type=Path, help="PoB checkout: also its quest reward nodes and their choices")
     parser.add_argument("--fetch", action="store_true", help="fetch the node pages not in the cache yet")
     parser.add_argument("--limit", type=int, help="fetch at most this many new pages")
     parser.add_argument("--report", type=Path)
@@ -257,6 +282,8 @@ def main(argv=None):
     args = parser.parse_args(argv)
     fetcher = poe2db_fetch.Fetcher(args.cache, offline=not args.fetch, log=lambda m: print("fetch", m, flush=True))
     need = need_names(args.need) if args.need else set()
+    if args.pob:
+        need |= pob_page_names(args.pob)
     items = need_items(args.need) if args.need and (args.need / "coverage.json").is_file() else {}
     previous = json.loads(args.out.read_text(encoding="utf-8")) if args.out.is_file() else {}
     table, report, sources = build(fetcher, need, args.fetch, args.limit, items=items)

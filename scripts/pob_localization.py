@@ -585,6 +585,28 @@ def _page_stats(us_lines, entry):
     return out if used else None
 
 
+def page_entry(name, pob_lines, page):
+    """{en, zh_hans, lines} for a PoB node or option PoE2DB's tree file does not have (the 1.0 quest
+    rewards and their choices), from its own cn page (ops/poe2db_passive_pages.py, keyed by
+    PassiveSkillsHash). None unless the page's English name is the node's and its name is Chinese.
+    Lines join as in overlay_tree_pages; a line the page cannot place stays None."""
+    if not page or page.get("en") != name or not _CJK.search(page.get("zh_hans") or ""):
+        return None
+    cn = _page_stats(pob_lines, page) or [None] * len(pob_lines)
+    templates = []
+    for en, zh in zip(pob_lines, cn):
+        found = _zh_template(en, zh) if zh and _CJK.search(zh) else None
+        if found:
+            template = {"key": number_key(en), "zh_hans": found[0]}
+            if found[1]:
+                template["order"] = {"zh_hans": found[1]}
+            templates.append(template)
+        else:
+            templates.append(None)
+    _whole_stats(pob_lines, templates)
+    return {"en": name, "zh_hans": page["zh_hans"], "lines": templates, "zh_hans_source": PAGE_SOURCE}
+
+
 def tree_node_kind(node):
     if node.get("ascendancyName"):
         return "ascendancy"
@@ -856,7 +878,7 @@ def _unwrap(value):
     return {k: _unwrap(v) for k, v in value["fields"].items()} if isinstance(value, dict) and "fields" in value else value
 
 
-def build_node_options(pob_nodes, db):
+def build_node_options(pob_nodes, db, pages=None):
     """Switchable node alternatives (PoB node.options: attribute choices keyed 1..n, class/ascendancy
     variants keyed by name). Their ids are not PoE2DB node ids, so the name comes from the PoE2DB
     nodes with the same English name and each stat line from PoE2DB tree lines with the same
@@ -897,15 +919,32 @@ def build_node_options(pob_nodes, db):
         hosts[host] = {}
         for key, option in node["options"].items():
             option = _unwrap(option)
-            if "id" not in option:  # frame overlay only: the host node's own text is shown
+            ident = option.get("id")
+            # Quest reward choices carry an effectId (a passive hash) in place of an id; they are not on
+            # PoE2DB's tree file, only on their own pages (keyed by that hash).
+            effect = option.get("effectId")
+            if ident is None and effect is not None and ((pages or {}).get(str(effect)) or {}).get("en") == option.get("name"):
+                ident = effect
+            if ident is None:  # frame overlay only: the host node's own text is shown
                 overlay_only += 1
                 continue
-            hosts[host][str(key)] = str(option["id"])
-            options.setdefault(str(option["id"]), option)
+            hosts[host][str(key)] = str(ident)
+            options.setdefault(str(ident), option)
     table, unjoined = {}, {}
     lines_total = lines_matched = names_matched = 0
     for ident, option in sorted(options.items(), key=lambda kv: int(kv[0])):
         pob_lines = [line for i in sorted(option.get("stats") or {}) for line in option["stats"][i].split("\n")]
+        from_page = page_entry(option["name"], pob_lines, (pages or {}).get(ident))
+        if from_page and option["name"] not in names:
+            # Not on PoE2DB's tree (quest reward choices): the option's own cn page.
+            table[ident] = from_page
+            names_matched += 1
+            lines_total += len(pob_lines)
+            lines_matched += sum(t is not None for t in from_page["lines"])
+            missing = [line for line, t in zip(pob_lines, from_page["lines"]) if t is None]
+            if missing:
+                unjoined[ident] = {"en": option["name"], "problems": ["lines_unjoined"], "lines": missing}
+            continue
         entry = {"en": option["name"]}
         problems = []
         zh_names = names.get(option["name"], {})
@@ -948,7 +987,7 @@ def build_node_options(pob_nodes, db):
     return {"hosts": {host: slots for host, slots in hosts.items() if slots}, "options": table}, report
 
 
-def build_passives(pob_nodes, pob_ascendancies, db, pob_classes=None):
+def build_passives(pob_nodes, pob_ascendancies, db, pob_classes=None, pages=None):
     """Join PoB tree nodes to PoE2DB nodes by skill id. Names only when the English names agree;
     stat lines by number_key within the node, so value changes between versions keep the template."""
     db_nodes = {lang: data["nodes"] for lang, data in db.items()}
@@ -964,7 +1003,19 @@ def build_passives(pob_nodes, pob_ascendancies, db, pob_classes=None):
         stats["lines_total"] += len(pob_lines)
         found = {lang: nodes.get(ident) for lang, nodes in db_nodes.items()}
         if None in found.values():
-            reasons["not_in_poe2db"].append(ident)
+            # PoE2DB's tree file lacks the 1.0 quest reward nodes; their own cn pages have them.
+            entry = page_entry(node.get("name", ""), pob_lines, (pages or {}).get(ident))
+            if entry is None:
+                reasons["not_in_poe2db"].append(ident)
+                continue
+            table[ident] = {"kind": kind, **entry}
+            stats["name_matched"] += 1
+            stats["lines_matched"] += sum(t is not None for t in entry["lines"])
+            if None in entry["lines"]:
+                reasons["lines_from_page_unjoined"].append(ident)
+            else:
+                stats["matched"] += 1
+            reasons["from_node_page"].append(ident)
             continue
         entry, problems = _join_node(node.get("name", ""), pob_lines, found)
         entry = {"kind": kind, **entry}
@@ -985,7 +1036,7 @@ def build_passives(pob_nodes, pob_ascendancies, db, pob_classes=None):
         # A start node PoB names after its ascendancy, under an older name on PoE2DB.
         if pob_nodes[ident].get("isAscendancyStart") and "zh_hans" not in entry and entry["en"] in ascendancies:
             entry.update(ascendancies[entry["en"]])
-    node_options, option_report = build_node_options(pob_nodes, db)
+    node_options, option_report = build_node_options(pob_nodes, db, pages)
     classes, class_report = build_classes(pob_classes or {}, db)
     report = {"pob_total": len(pob_nodes), "matched": sum(k["matched"] for k in kinds.values()),
               "missing": len(pob_nodes) - sum(k["matched"] for k in kinds.values()), "ambiguous": 0,
@@ -1027,11 +1078,13 @@ def build(terms_dir, pob_root, pob_commit, tree_dir=None, trade=None, zh_tw=None
     if tree_dir:
         version = pob_tree_version(pob_root)
         db = load_poe2db_tree(tree_dir)
-        pages_report = None
+        pages_report, page_nodes = None, None
         if tree_pages and Path(tree_pages).is_file():
-            pages_report = overlay_tree_pages(db, json.loads(Path(tree_pages).read_text(encoding="utf-8")))
+            page_table = json.loads(Path(tree_pages).read_text(encoding="utf-8"))
+            pages_report = overlay_tree_pages(db, page_table)
+            page_nodes = page_table.get("nodes") or {}
         passives, passive_report = build_passives(*load_pob_tree(pob_root, version), db,
-                                                  pob_classes=load_pob_classes(pob_root, version))
+                                                  pob_classes=load_pob_classes(pob_root, version), pages=page_nodes)
         tree_meta = {"pob_tree_version": version, "poe2db_tree": POE2DB_TREE_URL}
         if pages_report is not None:
             passive_report["zh_hans_from_pages"] = pages_report

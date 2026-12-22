@@ -342,12 +342,33 @@ def convert_quest_stats(lines, report):
     return out
 
 
+def choice_stats(info, report, node):
+    """English lines of a chosen option (a quest reward choice such as 努葛玛呼的力量文身), for PoB's side to
+    pick the node option with the same lines (AssistantWeGameImport.resolveChoices). None when a line
+    does not convert."""
+    out = []
+    for line in info.get("stats") or []:
+        english = match_line(_clean(line), [], LANG, {})[0]
+        if not english:
+            report["lines"].append({"where": f"passive {node}", "item": _clean(info.get("name", "")), "field": "skill_overrides",
+                                    "text": _clean(line), "status": "unrecognized", "note": "天赋选项行无对应模板"})
+            return None
+        out.append(english)
+    return out or None
+
+
 def convert_tree(tree, report):
     overrides = {}
     for node, info in (tree.get("skill_overrides") or {}).items():
         short = ATTRIBUTES.get(_clean((info or {}).get("name", "")))
         if short:
             overrides[str(node)] = {**info, "name": ATTRIBUTE_EN[short]}
+        elif isinstance(info, dict) and info.get("stats"):
+            # A chosen option of a multiple-choice node (1.0 quest rewards: the share names the choice
+            # and gives its lines). PoB matches options by English name, which the share does not have.
+            stats = choice_stats(info, report, node)
+            if stats:
+                overrides[str(node)] = {"name": _clean(info.get("name", "")), "stats_en": stats}
     return {
         "hashes": [int(h) for h in tree.get("hashes") or []],
         "specialisations": {k: [int(h) for h in v or []] for k, v in (tree.get("specialisations") or {}).items()},
@@ -356,9 +377,10 @@ def convert_tree(tree, report):
         "mastery_effects": tree.get("mastery_effects") or {},
         "alternate_ascendancy": tree.get("alternate_ascendancy"),
         "quest_stats": convert_quest_stats(tree.get("quest_stats"), report),
-        # 1.0 shares carry quest rewards as tree hashes (PoB's 1.0 tree has them as quest reward nodes),
-        # and the ones that are a choice (Tattoo of Ngamahu, ...) come with an empty skill override. PoB's
-        # side reports those as left for the user to pick (AssistantWeGameImport.applyQuestNodes).
+        # 1.0 shares carry quest rewards as tree hashes (PoB's 1.0 tree has them as quest reward nodes).
+        # A choice (Tattoo of Ngamahu, ...) comes with the chosen option as its skill override, or with an
+        # empty one before the player has chosen; PoB's side reports those as left for the user to pick
+        # (AssistantWeGameImport.applyQuestNodes).
         "quest_choice_hashes": sorted(int(k) for k, v in (tree.get("skill_overrides") or {}).items()
                                       if v is None and str(k).isdigit()),
     }
@@ -381,10 +403,11 @@ def _jewel_item(entry):
             "ilvl": jewel.get("ilvl") or jewel.get("level") or 0}
 
 
-# talent_tree.jewel_data[x].radius is in game units: PoB's radius (Data.lua jewelRadii "outer") times
-# PassiveTreeJewelDistanceMultiplier (1.2, Data/Misc.lua). PoB reads the jewel's radius only from a
-# "Radius" property; a radius jewel without one (From Nothing) stops PoB in PassiveSpec.
-JEWEL_RADII = {round(outer * 1.2): label for outer, label in
+# talent_tree.jewel_data[x].radius is in game units: PoB's radius (Data.lua jewelRadii "outer") times the
+# game's PassiveTreeJewelDistanceMultiplier: 1.2 in 0.x shares (Small = 1200), 0.84 in 1.0 shares
+# (Small = 840, PoB's Data/Misc.lua value). PoB reads the jewel's radius only from a "Radius" property;
+# a radius jewel without one (From Nothing) stops PoB in PassiveSpec.
+JEWEL_RADII = {round(outer * multiplier): label for multiplier in (1.2, 0.84) for outer, label in
                ((1000, "Small"), (1150, "Medium"), (1300, "Large"), (1500, "Very Large"))}
 
 

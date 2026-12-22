@@ -33,11 +33,11 @@
  },
  "fallback": {
   "by_source": {
-   "i18n-zh_TW": 328,
-   "poe2db-tree": 1803
+   "i18n-zh_TW": 312,
+   "poe2db-tree": 1819
   },
   "node_names": 2131,
-  "zh_hans_from_zh_hant": 328
+  "zh_hans_from_zh_hant": 312
  },
  "format": "poe2-pob-localization/1",
  "gems": {
@@ -1881,7 +1881,7 @@
    "keys": 579,
    "opposite_verb": 1236,
    "poe2db_tables": {
-    "poe2db-tree": 1172,
+    "poe2db-tree": 1185,
     "poe2db-uniques": 423
    },
    "tencent_trade": {
@@ -1892,13 +1892,13 @@
     "trade_only_keys": 2287,
     "trade_templates": 3648
    },
-   "zh_tw_fallback": 1220
+   "zh_tw_fallback": 1210
   },
   "matched": 2648,
   "missing": 7333,
   "pob_total": 10173,
   "poe2db_only": 359,
-  "zh_hans_from_zh_hant": 1220
+  "zh_hans_from_zh_hant": 1210
  },
  "passives": {
   "ambiguous": 0,
@@ -1911,7 +1911,7 @@
     "lines_matched": 647,
     "lines_total": 664,
     "matched": 493,
-    "name_matched": 502,
+    "name_matched": 504,
     "pob_total": 509
    },
    "class_start": {
@@ -1950,10 +1950,10 @@
     "pob_total": 1066
    },
    "small": {
-    "lines_matched": 3839,
+    "lines_matched": 3852,
     "lines_total": 3864,
-    "matched": 3302,
-    "name_matched": 3305,
+    "matched": 3321,
+    "name_matched": 3324,
     "pob_total": 3324
    }
   },
@@ -1962,40 +1962,46 @@
    "pob_total": 10,
    "unjoined": []
   },
-  "matched": 5390,
-  "missing": 53,
+  "matched": 5409,
+  "missing": 34,
   "options": {
    "hosts": 501,
-   "lines_matched": 242,
-   "lines_total": 256,
-   "matched": 116,
-   "missing": 59,
-   "name_matched": 116,
-   "option_slots": 1999,
-   "overlay_only": 66,
-   "pob_total": 175,
+   "lines_matched": 204,
+   "lines_total": 295,
+   "matched": 146,
+   "missing": 58,
+   "name_matched": 183,
+   "option_slots": 2028,
+   "overlay_only": 37,
+   "pob_total": 204,
    "unjoined": {
     "10850": {
      "en": "Block and Parry Debuff Magnitude",
-     "lines": [],
+     "lines": [
+      "3% increased Block chance",
+      "5% increased Parried Debuff Magnitude"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "10941": {
      "en": "Entropy",
-     "lines": [],
+     "lines": [
+      "20% increased Chaos Damage",
+      "18% increased Skill Effect Duration"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "11489": {
      "en": "Reaping",
      "lines": [
+      "Recover 1% of maximum Life on Kill",
       "Gain 10 Life on dealing an Opening Blow"
      ],
      "problems": [
-      "name_not_in_poe2db",
       "lines_unjoined"
      ]
     },
@@ -2005,7 +2011,6 @@
       "Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition"
      ],
      "problems": [
-      "name_not_in_poe2db",
       "lines_unjoined"
      ]
     },
@@ -2013,10 +2018,10 @@
      "en": "Weak Points",
      "lines": [
       "16% increased Damage if your Hits have Extracted Impale in the past 8 seconds",
-      "16% increased Damage if you've inflicted a Damaging Ailment in the past 8 seconds"
+      "16% increased Damage if you've inflicted a Damaging Ailment in the past 8 seconds",
+      "10% increased Duration of Damaging Ailments on Enemies"
      ],
      "problems": [
-      "name_not_in_poe2db",
       "lines_unjoined"
      ]
     },
@@ -2027,25 +2032,11 @@
       "name_ambiguous"
      ]
     },
-    "15373": {
-     "en": "Minion Reservation Efficiency",
-     "lines": [],
-     "problems": [
-      "name_not_in_poe2db"
-     ]
-    },
     "15734": {
      "en": "Attack Speed",
      "lines": [],
      "problems": [
       "name_ambiguous"
-     ]
-    },
-    "16160": {
-     "en": "Skill Speed while Shapeshifted",
-     "lines": [],
-     "problems": [
-      "name_not_in_poe2db"
      ]
     },
     "17021": {
@@ -2057,9 +2048,12 @@
     },
     "17324": {
      "en": "Power of the Dead",
-     "lines": [],
+     "lines": [
+      "Minions deal 20% increased Damage",
+      "Minions have 4% increased Attack and Cast Speed"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "1907": {
@@ -2083,39 +2077,55 @@
       "name_ambiguous"
      ]
     },
-    "22652": {
-     "en": "Skill Speed while Shapeshifted",
-     "lines": [],
-     "problems": [
-      "name_not_in_poe2db"
-     ]
-    },
     "24854": {
      "en": "Melee and Projectile Damage",
-     "lines": [],
+     "lines": [
+      "10% increased Melee Damage",
+      "10% increased Projectile Damage"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
+     ]
+    },
+    "26283": {
+     "en": "Choice of Mana",
+     "lines": [
+      "Remnants you create have 50% increased effect",
+      "Remnants can be collected from 50% further away",
+      "All Flames of Chayula that you manifest are Blue"
+     ],
+     "problems": [
+      "lines_unjoined"
      ]
     },
     "28255": {
      "en": "Melee and Projectile Damage",
-     "lines": [],
+     "lines": [
+      "10% increased Melee Damage",
+      "10% increased Projectile Damage"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "29915": {
      "en": "Melee and Projectile Damage",
-     "lines": [],
+     "lines": [
+      "10% increased Melee Damage",
+      "10% increased Projectile Damage"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "30276": {
      "en": "Nimble Hands",
-     "lines": [],
+     "lines": [
+      "8% increased Skill Speed",
+      "+5 to Dexterity and Intelligence"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "31204": {
@@ -2127,9 +2137,13 @@
     },
     "32062": {
      "en": "Primal Instinct",
-     "lines": [],
+     "lines": [
+      "8% increased Attack Speed",
+      "6% increased Area of Effect",
+      "+10 to Dexterity"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "32558": {
@@ -2141,26 +2155,35 @@
     },
     "33232": {
      "en": "Untouchable",
-     "lines": [],
+     "lines": [
+      "15% increased Armour",
+      "10% increased Block chance",
+      "+5 to Strength and Dexterity"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "33858": {
      "en": "Armed to the Teeth",
      "lines": [
-      "15% increased Critical Hit Chance with One Handed Melee Weapons"
+      "15% increased Melee Damage",
+      "15% increased Critical Hit Chance with One Handed Melee Weapons",
+      "15% increased Area of Effect while wielding a Two Handed Melee Weapon"
      ],
      "problems": [
-      "name_not_in_poe2db",
       "lines_unjoined"
      ]
     },
     "3448": {
      "en": "Shadewalk",
-     "lines": [],
+     "lines": [
+      "4% increased Movement Speed",
+      "15% increased Mana Regeneration Rate",
+      "+5 to Dexterity and Intelligence"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "35114": {
@@ -2173,10 +2196,11 @@
     "3680": {
      "en": "From the Shadows",
      "lines": [
-      "30% increased Evasion Rating if Stealth has broken Recently"
+      "30% increased Damage with Ambushing Skills",
+      "30% increased Evasion Rating if Stealth has broken Recently",
+      "6% increased Movement Speed while in Stealth"
      ],
      "problems": [
-      "name_not_in_poe2db",
       "lines_unjoined"
      ]
     },
@@ -2188,15 +2212,17 @@
       "Offerings created by Culling Enemies have 1% increased Effect per Power of Culled Enemy"
      ],
      "problems": [
-      "name_not_in_poe2db",
       "lines_unjoined"
      ]
     },
     "38496": {
      "en": "Block and Parry Debuff Magnitude",
-     "lines": [],
+     "lines": [
+      "3% increased Block chance",
+      "5% increased Parried Debuff Magnitude"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "38659": {
@@ -2204,16 +2230,6 @@
      "lines": [],
      "problems": [
       "name_ambiguous"
-     ]
-    },
-    "390": {
-     "en": "Rupture the Flesh",
-     "lines": [
-      "Cursed Enemies Killed by you, or by Allies in your Presence, have a 33% chance to Explode, dealing a quarter of their maximum Life as Physical Damage"
-     ],
-     "problems": [
-      "name_not_in_poe2db",
-      "lines_unjoined"
      ]
     },
     "39263": {
@@ -2232,9 +2248,12 @@
     },
     "39628": {
      "en": "Reflex Action",
-     "lines": [],
+     "lines": [
+      "30% increased Parry Damage",
+      "30% increased Evasion Rating while Parrying"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "39740": {
@@ -2244,39 +2263,36 @@
       "name_ambiguous"
      ]
     },
-    "41162": {
-     "en": "Umbral Well",
-     "lines": [
-      "Skeletal Minions you would create instead grant you Umbral Souls for each Minion you would have created"
-     ],
-     "problems": [
-      "name_not_in_poe2db",
-      "lines_unjoined"
-     ]
-    },
     "42895": {
      "en": "Stalk and Leap",
-     "lines": [],
+     "lines": [
+      "30% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds",
+      "30% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "44961": {
      "en": "Assassinate",
      "lines": [
       "10% increased Critical Hit Chance against targets that are on Low Life",
+      "20% increased Critical Damage Bonus",
       "Recover 10 Mana when you Kill an Enemy with a Critical Hit"
      ],
      "problems": [
-      "name_not_in_poe2db",
       "lines_unjoined"
      ]
     },
     "49869": {
      "en": "Effortless Grace",
-     "lines": [],
+     "lines": [
+      "20% increased Stun Threshold",
+      "10% increased Cost Efficiency of Attacks",
+      "20% increased Evasion Rating if you have Hit an Enemy Recently"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "50624": {
@@ -2288,40 +2304,53 @@
     },
     "50882": {
      "en": "Primal Spirit",
-     "lines": [],
+     "lines": [
+      "15% increased Physical Damage while Shapeshifted",
+      "8% increased Skill Speed while Shapeshifted"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "53204": {
      "en": "Paralysed in Fear",
      "lines": [
-      "20% increased Blind Duration"
+      "20% increased Blind Duration",
+      "Enemies are Intimidated for 4 seconds when you Immobilise them",
+      "20% increased Immobilisation Buildup"
      ],
      "problems": [
-      "name_not_in_poe2db",
       "lines_unjoined"
      ]
     },
-    "5375": {
-     "en": "Cost Efficiency",
-     "lines": [],
+    "53229": {
+     "en": "Sun Clan Relic",
+     "lines": [
+      "+1 Charm Slot"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "54594": {
      "en": "Natural Essence",
-     "lines": [],
+     "lines": [
+      "16% increased Armour",
+      "16% increased maximum Energy Shield",
+      "20% increased Elemental Ailment Threshold"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "55535": {
      "en": "Attuned with Nature",
-     "lines": [],
+     "lines": [
+      "25% increased Stun Threshold while on Full Life",
+      "25% increased Elemental Ailment Threshold"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "55896": {
@@ -2331,18 +2360,45 @@
       "name_ambiguous"
      ]
     },
+    "56331": {
+     "en": "Choice of Life",
+     "lines": [
+      "Remnants you create have 50% increased effect",
+      "Remnants can be collected from 50% further away",
+      "All Flames of Chayula that you manifest are Red"
+     ],
+     "problems": [
+      "lines_unjoined"
+     ]
+    },
     "56845": {
      "en": "Harbinger of Disaster",
-     "lines": [],
+     "lines": [
+      "10% increased Damage",
+      "10% increased Area Damage"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "5788": {
      "en": "Raw Destruction",
-     "lines": [],
+     "lines": [
+      "16% increased Spell Damage",
+      "Minions deal 16% increased Damage",
+      "+10 to Intelligence"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
+     ]
+    },
+    "59392": {
+     "en": "Kabala Clan Relic",
+     "lines": [
+      "+1 Charm Slot"
+     ],
+     "problems": [
+      "lines_unjoined"
      ]
     },
     "59576": {
@@ -2361,16 +2417,24 @@
     },
     "63630": {
      "en": "Guts and Glory",
-     "lines": [],
+     "lines": [
+      "15% increased Attack Damage",
+      "10% increased Damage if you've Killed Recently",
+      "+5 to Strength and Dexterity"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "64346": {
      "en": "Combatant",
-     "lines": [],
+     "lines": [
+      "Attack Skills deal 20% increased Damage while holding a Shield",
+      "15% increased Parried Debuff Magnitude",
+      "15% increased Parried Debuff Duration"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "64393": {
@@ -2389,9 +2453,12 @@
     },
     "64801": {
      "en": "Jagged Shards",
-     "lines": [],
+     "lines": [
+      "Gain 5% of Damage as Extra Physical Damage",
+      "20% increased Physical Damage"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "65297": {
@@ -2399,6 +2466,17 @@
      "lines": [],
      "problems": [
       "name_ambiguous"
+     ]
+    },
+    "664": {
+     "en": "Choice of Power",
+     "lines": [
+      "Remnants you create have 50% increased effect",
+      "Remnants can be collected from 50% further away",
+      "All Flames of Chayula that you manifest are Purple"
+     ],
+     "problems": [
+      "lines_unjoined"
      ]
     },
     "6751": {
@@ -2410,16 +2488,25 @@
     },
     "7130": {
      "en": "Bastion of the Forest",
-     "lines": [],
+     "lines": [
+      "15% increased Armour",
+      "+15% of Armour also applies to Elemental Damage",
+      "10% faster start of Energy Shield Recharge",
+      "+5 to Strength and Intelligence"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     },
     "7197": {
      "en": "Guardian of the Wilds",
-     "lines": [],
+     "lines": [
+      "Gain 5% of Damage as Extra Damage of a random Element",
+      "10% increased Damage",
+      "+5 to Strength and Intelligence"
+     ],
      "problems": [
-      "name_not_in_poe2db"
+      "lines_unjoined"
      ]
     }
    }
@@ -2429,18 +2516,11 @@
   "poe2db_only": 171,
   "poe2db_tree": "https://poe2db.tw/data/passive-skill-tree/1.0/data_{us,cn,tw}.json",
   "reason_ids": {
-   "name_differs": [
-    "9994",
-    "23710",
-    "33812",
-    "55536"
-   ],
-   "not_in_poe2db": [
+   "from_node_page": [
     "7753",
     "7855",
     "9654",
     "12795",
-    "13254",
     "14354",
     "17386",
     "22820",
@@ -2458,6 +2538,19 @@
     "61559",
     "61963",
     "64768"
+   ],
+   "lines_from_page_unjoined": [
+    "12795",
+    "57253"
+   ],
+   "name_differs": [
+    "9994",
+    "23710",
+    "33812",
+    "55536"
+   ],
+   "not_in_poe2db": [
+    "13254"
    ],
    "stat_lines_differ": [
     "23557",
@@ -2495,8 +2588,10 @@
    ]
   },
   "reasons": {
+   "from_node_page": 21,
+   "lines_from_page_unjoined": 2,
    "name_differs": 4,
-   "not_in_poe2db": 22,
+   "not_in_poe2db": 1,
    "stat_lines_differ": 2,
    "zh_line_count_differs": 7,
    "zh_numbers_differ": 19
@@ -2509,7 +2604,7 @@
    "node-page": 177,
    "node-page+lines": 705
   },
-  "zh_hans_from_previous_tree": 6528,
+  "zh_hans_from_previous_tree": 6519,
   "zh_hans_from_zh_hant": 848
  },
  "pob_commit": "4ca8cb203a5220c38c9be970bf7124c62391b790",
