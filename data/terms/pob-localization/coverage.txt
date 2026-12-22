@@ -1,9 +1,9 @@
-PoB 2e216b1 vs poe2db-1.0
+PoB 4ca8cb2 vs poe2db-1.0
 category  pob_total  matched  missing  ambiguous  poe2db_only
-gems           1243     1179       64          0          108
+gems           1244     1180       64          0          107
 mods          10173     2648     7333        192          359
 bases          1842     1826       16          0          380
-uniques         433      425        7          1           78
+uniques         497      489        7          1           14
 passives       5443     5390       53          0          171
   ModItem             2672     1834      829          9
   ModJewel             398      189       50        159
@@ -13,8 +13,8 @@ passives       5443     5390       53          0          171
   ModIncursionLimb       0        0        0          0
   ModVeiled            443      310      112         21
   ModItemExclusive    6428      109     6318          1
-mod lines from the Tencent trade site (Simplified): 869 of 2952 PoB line keys PoE2DB has no template for
-mod lines with the opposite verb (reduced/less from increased/more and back): 1223
+mod lines from the Tencent trade site (Simplified): 877 of 3130 PoB line keys PoE2DB has no template for
+mod lines with the opposite verb (reduced/less from increased/more and back): 1236
 passives: PoB tree 1_0 vs https://poe2db.tw/data/passive-skill-tree/1.0/data_{us,cn,tw}.json (matched = name and every stat line)
   kind          pob_total  matched  name_matched  lines_total  lines_matched
   ascendancy          509      493           502          664            647

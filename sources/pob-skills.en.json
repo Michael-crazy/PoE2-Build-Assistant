@@ -3,7 +3,7 @@
   "source": {
     "repository": "https://github.com/Michael-crazy/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
+    "commit": "4ca8cb203a5220c38c9be970bf7124c62391b790",
     "files": [
       {
         "path": "src/Data/Skills/SkillAssets.lua",
@@ -12,17 +12,17 @@
       },
       {
         "path": "src/Data/Skills/act_dex.lua",
-        "sha256": "2f7a06638aa37f750e17a45624425d8f52c61bc21072b23e7702cdbc594e4537",
+        "sha256": "21e6c8413e4d3814685897db878dba4aa3db6f258517c98f80893be0d48d4d61",
         "record_count": 69
       },
       {
         "path": "src/Data/Skills/act_int.lua",
-        "sha256": "a05326ad26ce70d1db0004d6dd7d6b95b9a8bd3a95ac9ff81c88560e91abeb6b",
-        "record_count": 219
+        "sha256": "7eb487876cc9a3b32a60720f5148e2b1d4d4d74e33b16b7e28ef605efb17fc5b",
+        "record_count": 220
       },
       {
         "path": "src/Data/Skills/act_str.lua",
-        "sha256": "cddc0df2eb6f177f330f92a36ddd41895a62757f2304b7048eca76597c90a04c",
+        "sha256": "4c3acf6c31f3dc50b4459466cceedaf2fc0fc2c00c0adb4ab623d08260e3b837",
         "record_count": 185
       },
       {
@@ -32,7 +32,7 @@
       },
       {
         "path": "src/Data/Skills/other.lua",
-        "sha256": "dccbf1ce45028d15334f0f9cdec5099b27fe7085b033cd65ede03614abea8e47",
+        "sha256": "0a53192e4d5960053f5b40f286defbaa078b79e48f208f791ba3e51a8db9bc94",
         "record_count": 334
       },
       {
@@ -47,7 +47,7 @@
       },
       {
         "path": "src/Data/Skills/sup_int.lua",
-        "sha256": "c1e02ba39adaecd78ec3d09a18e00a639087cd34208904b498b30ffc20bc5b2e",
+        "sha256": "99f453a55c7625a36bb503048d94619a393d2d3b3bd554f28e2ff808942b78c2",
         "record_count": 256
       },
       {
@@ -58,8 +58,8 @@
     ]
   },
   "summary": {
-    "record_count": 1842,
-    "declaration_count": 1845,
+    "record_count": 1843,
+    "declaration_count": 1846,
     "unnamed_count": 9,
     "ambiguous_name_count": 145
   },
@@ -71,6 +71,16 @@
         {
           "source_file": "src/Data/Skills/spectre.lua",
           "source_line": 33
+        }
+      ]
+    },
+    {
+      "id": "AbyssalPactPlayer",
+      "name_en": "Abyssal Pact",
+      "declarations": [
+        {
+          "source_file": "src/Data/Skills/act_int.lua",
+          "source_line": 32953
         }
       ]
     },
@@ -170,7 +180,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 28891
+          "source_line": 28900
         }
       ]
     },
@@ -180,7 +190,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 21279
+          "source_line": 21277
         }
       ]
     },
@@ -280,7 +290,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 21683
+          "source_line": 21692
         }
       ]
     },
@@ -290,7 +300,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 21567
+          "source_line": 21576
         }
       ]
     },
@@ -340,7 +350,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 21816
+          "source_line": 21825
         }
       ]
     },
@@ -350,7 +360,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 21724
+          "source_line": 21722
         }
       ]
     },
@@ -370,7 +380,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 8340
+          "source_line": 8346
         }
       ]
     },
@@ -380,7 +390,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 8462
+          "source_line": 8468
         }
       ]
     },
@@ -390,7 +400,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 24308
+          "source_line": 24312
         }
       ]
     },
@@ -400,7 +410,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 24165
+          "source_line": 24169
         }
       ]
     },
@@ -430,7 +440,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 24343
+          "source_line": 24341
         }
       ]
     },
@@ -440,7 +450,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27285
+          "source_line": 27283
         }
       ]
     },
@@ -450,7 +460,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27143
+          "source_line": 27141
         }
       ]
     },
@@ -460,7 +470,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30057
+          "source_line": 30055
         }
       ]
     },
@@ -470,7 +480,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33505
+          "source_line": 33503
         }
       ]
     },
@@ -480,7 +490,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 21963
+          "source_line": 21961
         }
       ]
     },
@@ -590,7 +600,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40049
+          "source_line": 40047
         }
       ]
     },
@@ -600,7 +610,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 22091
+          "source_line": 22089
         }
       ]
     },
@@ -610,7 +620,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 6538
+          "source_line": 6544
         }
       ]
     },
@@ -630,7 +640,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 15795
+          "source_line": 15801
         }
       ]
     },
@@ -640,7 +650,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 22217
+          "source_line": 22215
         }
       ]
     },
@@ -710,7 +720,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 22135
+          "source_line": 22144
         }
       ]
     },
@@ -720,7 +730,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 24757
+          "source_line": 24761
         }
       ]
     },
@@ -730,7 +740,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 22262
+          "source_line": 22271
         }
       ]
     },
@@ -740,7 +750,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 24443
+          "source_line": 24447
         }
       ]
     },
@@ -760,7 +770,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 22341
+          "source_line": 22339
         }
       ]
     },
@@ -770,7 +780,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 11957
+          "source_line": 11964
         }
       ]
     },
@@ -790,7 +800,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 23012
+          "source_line": 23021
         }
       ]
     },
@@ -800,7 +810,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 22896
+          "source_line": 22905
         }
       ]
     },
@@ -830,7 +840,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33627
+          "source_line": 33625
         }
       ]
     },
@@ -850,7 +860,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 26775
+          "source_line": 26773
         }
       ]
     },
@@ -880,7 +890,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 23141
+          "source_line": 23150
         }
       ]
     },
@@ -890,7 +900,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 22864
+          "source_line": 22862
         }
       ]
     },
@@ -900,7 +910,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 21400
+          "source_line": 21398
         }
       ]
     },
@@ -930,7 +940,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 23112
+          "source_line": 23110
         }
       ]
     },
@@ -940,7 +950,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 23257
+          "source_line": 23255
         }
       ]
     },
@@ -1020,7 +1030,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 11506
+          "source_line": 11513
         }
       ]
     },
@@ -1050,7 +1060,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41241
+          "source_line": 41239
         }
       ]
     },
@@ -1060,7 +1070,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40782
+          "source_line": 40780
         }
       ]
     },
@@ -1070,7 +1080,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40995
+          "source_line": 40993
         }
       ]
     },
@@ -1080,7 +1090,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41110
+          "source_line": 41108
         }
       ]
     },
@@ -1090,7 +1100,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 23520
+          "source_line": 23518
         }
       ]
     },
@@ -1120,7 +1130,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36257
+          "source_line": 36255
         }
       ]
     },
@@ -1130,7 +1140,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36505
+          "source_line": 36503
         }
       ]
     },
@@ -1140,7 +1150,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36122
+          "source_line": 36120
         }
       ]
     },
@@ -1150,7 +1160,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36370
+          "source_line": 36368
         }
       ]
     },
@@ -1250,7 +1260,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 23788
+          "source_line": 23786
         }
       ]
     },
@@ -1260,7 +1270,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 25335
+          "source_line": 25339
         }
       ]
     },
@@ -1270,7 +1280,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 23256
+          "source_line": 23265
         }
       ]
     },
@@ -1280,7 +1290,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 27177
+          "source_line": 27186
         }
       ]
     },
@@ -1320,7 +1330,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 28101
+          "source_line": 28110
         }
       ]
     },
@@ -1330,7 +1340,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 23569
+          "source_line": 23578
         }
       ]
     },
@@ -1360,7 +1370,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 23905
+          "source_line": 23903
         }
       ]
     },
@@ -1370,7 +1380,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 26065
+          "source_line": 26063
         }
       ]
     },
@@ -1380,7 +1390,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29682
+          "source_line": 29680
         }
       ]
     },
@@ -1390,7 +1400,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29804
+          "source_line": 29802
         }
       ]
     },
@@ -1400,7 +1410,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 24142
+          "source_line": 24140
         }
       ]
     },
@@ -1430,7 +1440,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 25480
+          "source_line": 25484
         }
       ]
     },
@@ -1440,7 +1450,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34931
+          "source_line": 34929
         }
       ]
     },
@@ -1450,7 +1460,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35178
+          "source_line": 35176
         }
       ]
     },
@@ -1490,7 +1500,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 25709
+          "source_line": 25713
         }
       ]
     },
@@ -1500,7 +1510,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 25592
+          "source_line": 25596
         }
       ]
     },
@@ -1510,7 +1520,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 25905
+          "source_line": 25909
         }
       ]
     },
@@ -1570,7 +1580,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15605
+          "source_line": 15603
         }
       ]
     },
@@ -1580,7 +1590,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37111
+          "source_line": 37109
         }
       ]
     },
@@ -1590,7 +1600,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 21380
+          "source_line": 21384
         }
       ]
     },
@@ -1630,7 +1640,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40617
+          "source_line": 40615
         }
       ]
     },
@@ -1640,7 +1650,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40672
+          "source_line": 40670
         }
       ]
     },
@@ -1650,7 +1660,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40727
+          "source_line": 40725
         }
       ]
     },
@@ -1720,7 +1730,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 26156
+          "source_line": 26160
         }
       ]
     },
@@ -1730,7 +1740,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 26036
+          "source_line": 26040
         }
       ]
     },
@@ -1760,7 +1770,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 26411
+          "source_line": 26415
         }
       ]
     },
@@ -1830,7 +1840,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 24676
+          "source_line": 24674
         }
       ]
     },
@@ -1840,7 +1850,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 24812
+          "source_line": 24810
         }
       ]
     },
@@ -1850,7 +1860,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 24948
+          "source_line": 24946
         }
       ]
     },
@@ -1870,7 +1880,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33860
+          "source_line": 33858
         }
       ]
     },
@@ -1900,7 +1910,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 26534
+          "source_line": 26538
         }
       ]
     },
@@ -1940,7 +1950,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 26546
+          "source_line": 26544
         }
       ]
     },
@@ -1950,7 +1960,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29132
+          "source_line": 29130
         }
       ]
     },
@@ -1960,7 +1970,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29251
+          "source_line": 29249
         }
       ]
     },
@@ -1970,7 +1980,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29442
+          "source_line": 29440
         }
       ]
     },
@@ -1980,7 +1990,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29561
+          "source_line": 29559
         }
       ]
     },
@@ -1990,7 +2000,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31267
+          "source_line": 31265
         }
       ]
     },
@@ -2000,7 +2010,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31387
+          "source_line": 31385
         }
       ]
     },
@@ -2010,7 +2020,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39429
+          "source_line": 39427
         }
       ]
     },
@@ -2020,7 +2030,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39313
+          "source_line": 39311
         }
       ]
     },
@@ -2030,7 +2040,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 14303
+          "source_line": 14301
         }
       ]
     },
@@ -2040,7 +2050,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 14430
+          "source_line": 14428
         }
       ]
     },
@@ -2050,7 +2060,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 25207
+          "source_line": 25205
         }
       ]
     },
@@ -2060,7 +2070,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 23835
+          "source_line": 23844
         }
       ]
     },
@@ -2130,7 +2140,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 25570
+          "source_line": 25568
         }
       ]
     },
@@ -2160,7 +2170,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 26697
+          "source_line": 26701
         }
       ]
     },
@@ -2230,7 +2240,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36873
+          "source_line": 36871
         }
       ]
     },
@@ -2280,7 +2290,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 32550
+          "source_line": 32586
         }
       ]
     },
@@ -2320,7 +2330,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 25816
+          "source_line": 25814
         }
       ]
     },
@@ -2330,7 +2340,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5839
+          "source_line": 5836
         }
       ]
     },
@@ -2340,7 +2350,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10600
+          "source_line": 10597
         }
       ]
     },
@@ -2370,7 +2380,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 26934
+          "source_line": 26938
         }
       ]
     },
@@ -2440,7 +2450,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 4075
+          "source_line": 4077
         }
       ]
     },
@@ -2450,7 +2460,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 24154
+          "source_line": 24163
         }
       ]
     },
@@ -2460,7 +2470,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 4300
+          "source_line": 4306
         }
       ]
     },
@@ -2470,7 +2480,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 24338
+          "source_line": 24347
         }
       ]
     },
@@ -2480,7 +2490,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 27070
+          "source_line": 27074
         }
       ]
     },
@@ -2500,7 +2510,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 27332
+          "source_line": 27336
         }
       ]
     },
@@ -2510,7 +2520,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 27213
+          "source_line": 27217
         }
       ]
     },
@@ -2580,7 +2590,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 4495
+          "source_line": 4501
         }
       ]
     },
@@ -2590,7 +2600,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41376
+          "source_line": 41374
         }
       ]
     },
@@ -2610,7 +2620,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 26321
+          "source_line": 26319
         }
       ]
     },
@@ -2620,7 +2630,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 21436
+          "source_line": 21434
         }
       ]
     },
@@ -2630,7 +2640,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4313
+          "source_line": 4310
         }
       ]
     },
@@ -2650,7 +2660,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 24472
+          "source_line": 24481
         }
       ]
     },
@@ -2660,7 +2670,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42119
+          "source_line": 42117
         }
       ]
     },
@@ -2670,7 +2680,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 24944
+          "source_line": 24948
         }
       ]
     },
@@ -2690,7 +2700,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 4618
+          "source_line": 4624
         }
       ]
     },
@@ -2730,7 +2740,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 28908
+          "source_line": 28923
         }
       ]
     },
@@ -2750,7 +2760,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 4833
+          "source_line": 4839
         }
       ]
     },
@@ -2760,7 +2770,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41495
+          "source_line": 41493
         }
       ]
     },
@@ -2770,7 +2780,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 27452
+          "source_line": 27456
         }
       ]
     },
@@ -2780,7 +2790,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 24670
+          "source_line": 24679
         }
       ]
     },
@@ -2800,7 +2810,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34332
+          "source_line": 34330
         }
       ]
     },
@@ -2810,7 +2820,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39553
+          "source_line": 39551
         }
       ]
     },
@@ -2840,7 +2850,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 4953
+          "source_line": 4959
         }
       ]
     },
@@ -2850,7 +2860,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 8601
+          "source_line": 8607
         }
       ]
     },
@@ -2860,7 +2870,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 8726
+          "source_line": 8732
         }
       ]
     },
@@ -2930,7 +2940,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 24830
+          "source_line": 24839
         }
       ]
     },
@@ -2970,7 +2980,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 5341
+          "source_line": 5347
         }
       ]
     },
@@ -3000,7 +3010,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 27782
+          "source_line": 27786
         }
       ]
     },
@@ -3010,7 +3020,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 27665
+          "source_line": 27669
         }
       ]
     },
@@ -3080,7 +3090,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 25081
+          "source_line": 25085
         }
       ]
     },
@@ -3090,7 +3100,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 25205
+          "source_line": 25209
         }
       ]
     },
@@ -3130,7 +3140,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 26892
+          "source_line": 26890
         }
       ]
     },
@@ -3140,7 +3150,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 5722
+          "source_line": 5728
         }
       ]
     },
@@ -3150,7 +3160,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 9159
+          "source_line": 9160
         }
       ]
     },
@@ -3160,7 +3170,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 5867
+          "source_line": 5873
         }
       ]
     },
@@ -3170,7 +3180,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 6079
+          "source_line": 6085
         }
       ]
     },
@@ -3180,7 +3190,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 6210
+          "source_line": 6216
         }
       ]
     },
@@ -3190,7 +3200,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 8948
+          "source_line": 8954
         }
       ]
     },
@@ -3200,7 +3210,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 9072
+          "source_line": 9078
         }
       ]
     },
@@ -3230,7 +3240,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 9308
+          "source_line": 9309
         }
       ]
     },
@@ -3250,7 +3260,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 9444
+          "source_line": 9445
         }
       ]
     },
@@ -3260,7 +3270,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 28018
+          "source_line": 28022
         }
       ]
     },
@@ -3270,7 +3280,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 27901
+          "source_line": 27905
         }
       ]
     },
@@ -3290,7 +3300,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 9577
+          "source_line": 9578
         }
       ]
     },
@@ -3300,7 +3310,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 9719
+          "source_line": 9720
         }
       ]
     },
@@ -3310,7 +3320,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 10014
+          "source_line": 10015
         }
       ]
     },
@@ -3320,7 +3330,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 10244
+          "source_line": 10245
         }
       ]
     },
@@ -3340,7 +3350,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27415
+          "source_line": 27413
         }
       ]
     },
@@ -3350,7 +3360,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 10453
+          "source_line": 10454
         }
       ]
     },
@@ -3370,7 +3380,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 10661
+          "source_line": 10662
         }
       ]
     },
@@ -3390,7 +3400,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 28328
+          "source_line": 28332
         }
       ]
     },
@@ -3400,7 +3410,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 6341
+          "source_line": 6347
         }
       ]
     },
@@ -4310,7 +4320,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 23779
+          "source_line": 23783
         }
       ]
     },
@@ -4320,7 +4330,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 10779
+          "source_line": 10780
         }
       ]
     },
@@ -4330,7 +4340,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 9310
+          "source_line": 9316
         }
       ]
     },
@@ -4340,7 +4350,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 9435
+          "source_line": 9441
         }
       ]
     },
@@ -4370,7 +4380,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 10989
+          "source_line": 10990
         }
       ]
     },
@@ -4390,7 +4400,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 6984
+          "source_line": 6990
         }
       ]
     },
@@ -4400,7 +4410,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 28530
+          "source_line": 28534
         }
       ]
     },
@@ -4410,7 +4420,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 11353
+          "source_line": 11354
         }
       ]
     },
@@ -4420,7 +4430,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 9655
+          "source_line": 9661
         }
       ]
     },
@@ -4430,7 +4440,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 9778
+          "source_line": 9784
         }
       ]
     },
@@ -4440,7 +4450,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 11474
+          "source_line": 11475
         }
       ]
     },
@@ -4460,7 +4470,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 25093
+          "source_line": 25102
         }
       ]
     },
@@ -4480,7 +4490,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30704
+          "source_line": 30702
         }
       ]
     },
@@ -4490,7 +4500,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30828
+          "source_line": 30826
         }
       ]
     },
@@ -4530,7 +4540,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 28664
+          "source_line": 28668
         }
       ]
     },
@@ -4540,7 +4550,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 11685
+          "source_line": 11689
         }
       ]
     },
@@ -4550,7 +4560,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 11804
+          "source_line": 11808
         }
       ]
     },
@@ -4570,7 +4580,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 25349
+          "source_line": 25358
         }
       ]
     },
@@ -4580,7 +4590,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 25494
+          "source_line": 25503
         }
       ]
     },
@@ -4590,7 +4600,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 10008
+          "source_line": 10014
         }
       ]
     },
@@ -4600,7 +4610,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 10136
+          "source_line": 10142
         }
       ]
     },
@@ -4610,7 +4620,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 7171
+          "source_line": 7177
         }
       ]
     },
@@ -4620,7 +4630,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 11919
+          "source_line": 11923
         }
       ]
     },
@@ -4660,7 +4670,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 12156
+          "source_line": 12160
         }
       ]
     },
@@ -4680,7 +4690,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 7304
+          "source_line": 7310
         }
       ]
     },
@@ -4690,7 +4700,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 7501
+          "source_line": 7507
         }
       ]
     },
@@ -4700,7 +4710,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27867
+          "source_line": 27865
         }
       ]
     },
@@ -4710,7 +4720,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27651
+          "source_line": 27649
         }
       ]
     },
@@ -4720,7 +4730,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 12282
+          "source_line": 12286
         }
       ]
     },
@@ -4750,7 +4760,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 12483
+          "source_line": 12487
         }
       ]
     },
@@ -4760,7 +4770,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 10271
+          "source_line": 10277
         }
       ]
     },
@@ -4770,7 +4780,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 10393
+          "source_line": 10399
         }
       ]
     },
@@ -4780,7 +4790,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 12616
+          "source_line": 12620
         }
       ]
     },
@@ -4790,7 +4800,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 13108
+          "source_line": 13112
         }
       ]
     },
@@ -4830,7 +4840,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42256
+          "source_line": 42254
         }
       ]
     },
@@ -4840,7 +4850,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28008
+          "source_line": 28006
         }
       ]
     },
@@ -4850,7 +4860,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28126
+          "source_line": 28124
         }
       ]
     },
@@ -4940,7 +4950,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 28201
+          "source_line": 28205
         }
       ]
     },
@@ -4950,7 +4960,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 16320
+          "source_line": 16318
         }
       ]
     },
@@ -4960,7 +4970,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 13359
+          "source_line": 13363
         }
       ]
     },
@@ -4970,7 +4980,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 10622
+          "source_line": 10628
         }
       ]
     },
@@ -4980,7 +4990,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 10744
+          "source_line": 10750
         }
       ]
     },
@@ -5000,7 +5010,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 13579
+          "source_line": 13583
         }
       ]
     },
@@ -5030,7 +5040,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 13768
+          "source_line": 13772
         }
       ]
     },
@@ -5040,7 +5050,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28372
+          "source_line": 28370
         }
       ]
     },
@@ -5060,7 +5070,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 14002
+          "source_line": 14006
         }
       ]
     },
@@ -5070,7 +5080,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 10978
+          "source_line": 10984
         }
       ]
     },
@@ -5080,7 +5090,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 11100
+          "source_line": 11106
         }
       ]
     },
@@ -5090,7 +5100,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 14125
+          "source_line": 14129
         }
       ]
     },
@@ -5110,7 +5120,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 7849
+          "source_line": 7855
         }
       ]
     },
@@ -5120,7 +5130,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 7715
+          "source_line": 7721
         }
       ]
     },
@@ -5140,7 +5150,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28615
+          "source_line": 28613
         }
       ]
     },
@@ -5150,7 +5160,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 25759
+          "source_line": 25768
         }
       ]
     },
@@ -5170,7 +5180,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28770
+          "source_line": 28768
         }
       ]
     },
@@ -5180,7 +5190,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 8080
+          "source_line": 8086
         }
       ]
     },
@@ -5190,7 +5200,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 7968
+          "source_line": 7974
         }
       ]
     },
@@ -5200,7 +5210,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28892
+          "source_line": 28890
         }
       ]
     },
@@ -5210,7 +5220,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29014
+          "source_line": 29012
         }
       ]
     },
@@ -5220,7 +5230,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 28778
+          "source_line": 28782
         }
       ]
     },
@@ -5240,7 +5250,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 14379
+          "source_line": 14383
         }
       ]
     },
@@ -5250,7 +5260,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29916
+          "source_line": 29914
         }
       ]
     },
@@ -5280,7 +5290,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 8200
+          "source_line": 8206
         }
       ]
     },
@@ -5290,7 +5300,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 22741
+          "source_line": 22739
         }
       ]
     },
@@ -5300,7 +5310,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 22623
+          "source_line": 22621
         }
       ]
     },
@@ -5330,7 +5340,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30586
+          "source_line": 30584
         }
       ]
     },
@@ -5340,7 +5350,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30468
+          "source_line": 30466
         }
       ]
     },
@@ -5360,7 +5370,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 14513
+          "source_line": 14517
         }
       ]
     },
@@ -5370,7 +5380,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 14771
+          "source_line": 14775
         }
       ]
     },
@@ -5400,7 +5410,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 14902
+          "source_line": 14906
         }
       ]
     },
@@ -5410,7 +5420,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 15035
+          "source_line": 15039
         }
       ]
     },
@@ -5420,7 +5430,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 15146
+          "source_line": 15150
         }
       ]
     },
@@ -5440,7 +5450,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 15264
+          "source_line": 15268
         }
       ]
     },
@@ -5490,7 +5500,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 13158
+          "source_line": 13164
         }
       ]
     },
@@ -6278,7 +6288,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 13529
+          "source_line": 13535
         }
       ]
     },
@@ -6288,7 +6298,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 13654
+          "source_line": 13660
         }
       ]
     },
@@ -6308,7 +6318,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 15400
+          "source_line": 15404
         }
       ]
     },
@@ -6318,7 +6328,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31040
+          "source_line": 31038
         }
       ]
     },
@@ -6328,7 +6338,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 15523
+          "source_line": 15527
         }
       ]
     },
@@ -6338,7 +6348,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 15642
+          "source_line": 15646
         }
       ]
     },
@@ -6348,7 +6358,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 15766
+          "source_line": 15770
         }
       ]
     },
@@ -6368,7 +6378,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 15895
+          "source_line": 15899
         }
       ]
     },
@@ -6408,7 +6418,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37586
+          "source_line": 37584
         }
       ]
     },
@@ -6428,7 +6438,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37906
+          "source_line": 37904
         }
       ]
     },
@@ -6578,7 +6588,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 25325
+          "source_line": 25323
         }
       ]
     },
@@ -6588,7 +6598,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 25448
+          "source_line": 25446
         }
       ]
     },
@@ -6658,7 +6668,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 13341
+          "source_line": 13339
         }
       ]
     },
@@ -6668,7 +6678,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 17203
+          "source_line": 17201
         }
       ]
     },
@@ -6678,7 +6688,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 17323
+          "source_line": 17321
         }
       ]
     },
@@ -6688,7 +6698,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 38226
+          "source_line": 38224
         }
       ]
     },
@@ -6698,7 +6708,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 38546
+          "source_line": 38544
         }
       ]
     },
@@ -6708,7 +6718,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 13225
+          "source_line": 13223
         }
       ]
     },
@@ -6758,7 +6768,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 19311
+          "source_line": 19317
         }
       ]
     },
@@ -6868,7 +6878,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 5102
+          "source_line": 5108
         }
       ]
     },
@@ -6908,7 +6918,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 14188
+          "source_line": 14194
         }
       ]
     },
@@ -6918,7 +6928,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 17559
+          "source_line": 17563
         }
       ]
     },
@@ -6928,7 +6938,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 13997
+          "source_line": 13995
         }
       ]
     },
@@ -6938,7 +6948,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 21016
+          "source_line": 21020
         }
       ]
     },
@@ -7028,7 +7038,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 16025
+          "source_line": 16029
         }
       ]
     },
@@ -7038,7 +7048,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 13779
+          "source_line": 13785
         }
       ]
     },
@@ -7048,7 +7058,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 13988
+          "source_line": 13994
         }
       ]
     },
@@ -7058,7 +7068,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 26130
+          "source_line": 26139
         }
       ]
     },
@@ -7068,7 +7078,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 26003
+          "source_line": 26012
         }
       ]
     },
@@ -7088,7 +7098,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30182
+          "source_line": 30180
         }
       ]
     },
@@ -7128,7 +7138,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42893
+          "source_line": 42891
         }
       ]
     },
@@ -7138,7 +7148,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 43116
+          "source_line": 43114
         }
       ]
     },
@@ -7148,7 +7158,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 16950
+          "source_line": 16948
         }
       ]
     },
@@ -7158,7 +7168,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 16814
+          "source_line": 16812
         }
       ]
     },
@@ -7168,7 +7178,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 29032
+          "source_line": 29047
         }
       ]
     },
@@ -7178,7 +7188,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 29158
+          "source_line": 29173
         }
       ]
     },
@@ -7188,7 +7198,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 29391
+          "source_line": 29406
         }
       ]
     },
@@ -7198,7 +7208,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 29274
+          "source_line": 29289
         }
       ]
     },
@@ -7208,7 +7218,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31771
+          "source_line": 31769
         }
       ]
     },
@@ -7218,7 +7228,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 14454
+          "source_line": 14460
         }
       ]
     },
@@ -7228,7 +7238,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 14751
+          "source_line": 14757
         }
       ]
     },
@@ -7238,7 +7248,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 16149
+          "source_line": 16153
         }
       ]
     },
@@ -7248,7 +7258,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 14983
+          "source_line": 14989
         }
       ]
     },
@@ -7258,7 +7268,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 16290
+          "source_line": 16294
         }
       ]
     },
@@ -7268,7 +7278,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31892
+          "source_line": 31890
         }
       ]
     },
@@ -7288,7 +7298,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32029
+          "source_line": 32027
         }
       ]
     },
@@ -7298,7 +7308,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32167
+          "source_line": 32165
         }
       ]
     },
@@ -7318,7 +7328,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32305
+          "source_line": 32303
         }
       ]
     },
@@ -7328,7 +7338,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32502
+          "source_line": 32500
         }
       ]
     },
@@ -7338,7 +7348,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 15096
+          "source_line": 15102
         }
       ]
     },
@@ -7348,7 +7358,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 26336
+          "source_line": 26345
         }
       ]
     },
@@ -7358,7 +7368,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 11252
+          "source_line": 11258
         }
       ]
     },
@@ -7368,7 +7378,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 11376
+          "source_line": 11382
         }
       ]
     },
@@ -7378,7 +7388,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 29507
+          "source_line": 29522
         }
       ]
     },
@@ -7398,7 +7408,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 12903
+          "source_line": 12901
         }
       ]
     },
@@ -7408,7 +7418,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 5603
+          "source_line": 5606
         }
       ]
     },
@@ -7438,7 +7448,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 11522
+          "source_line": 11528
         }
       ]
     },
@@ -7448,7 +7458,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 11645
+          "source_line": 11651
         }
       ]
     },
@@ -7458,7 +7468,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 5727
+          "source_line": 5730
         }
       ]
     },
@@ -7468,7 +7478,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 29905
+          "source_line": 29935
         }
       ]
     },
@@ -7478,7 +7488,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 29788
+          "source_line": 29818
         }
       ]
     },
@@ -7488,7 +7498,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32937
+          "source_line": 32935
         }
       ]
     },
@@ -7498,7 +7508,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 16429
+          "source_line": 16433
         }
       ]
     },
@@ -7508,7 +7518,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 12960
+          "source_line": 12958
         }
       ]
     },
@@ -7518,7 +7528,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 13072
+          "source_line": 13070
         }
       ]
     },
@@ -7528,7 +7538,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 5942
+          "source_line": 5945
         }
       ]
     },
@@ -7538,7 +7548,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 16557
+          "source_line": 16561
         }
       ]
     },
@@ -7568,7 +7578,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 16687
+          "source_line": 16691
         }
       ]
     },
@@ -7578,7 +7588,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 16808
+          "source_line": 16812
         }
       ]
     },
@@ -7588,7 +7598,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 16929
+          "source_line": 16933
         }
       ]
     },
@@ -7598,7 +7608,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33059
+          "source_line": 33057
         }
       ]
     },
@@ -7658,7 +7668,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33189
+          "source_line": 33187
         }
       ]
     },
@@ -7668,7 +7678,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 17050
+          "source_line": 17054
         }
       ]
     },
@@ -7678,7 +7688,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 6225
+          "source_line": 6228
         }
       ]
     },
@@ -7688,7 +7698,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 13461
+          "source_line": 13459
         }
       ]
     },
@@ -7698,7 +7708,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 13595
+          "source_line": 13593
         }
       ]
     },
@@ -7708,7 +7718,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 26707
+          "source_line": 26716
         }
       ]
     },
@@ -7718,7 +7728,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 30090
+          "source_line": 30120
         }
       ]
     },
@@ -7728,7 +7738,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 17175
+          "source_line": 17179
         }
       ]
     },
@@ -7738,7 +7748,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 6375
+          "source_line": 6378
         }
       ]
     },
@@ -7748,7 +7758,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 6512
+          "source_line": 6515
         }
       ]
     },
@@ -7758,7 +7768,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 11869
+          "source_line": 11875
         }
       ]
     },
@@ -7768,7 +7778,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 11992
+          "source_line": 11998
         }
       ]
     },
@@ -7788,7 +7798,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 17307
+          "source_line": 17311
         }
       ]
     },
@@ -7798,7 +7808,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 23450
+          "source_line": 23459
         }
       ]
     },
@@ -7808,7 +7818,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 17429
+          "source_line": 17433
         }
       ]
     },
@@ -7818,7 +7828,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41982
+          "source_line": 41980
         }
       ]
     },
@@ -7828,7 +7838,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41844
+          "source_line": 41842
         }
       ]
     },
@@ -7838,7 +7848,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41623
+          "source_line": 41621
         }
       ]
     },
@@ -7848,7 +7858,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42375
+          "source_line": 42373
         }
       ]
     },
@@ -7858,7 +7868,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42514
+          "source_line": 42512
         }
       ]
     },
@@ -7868,7 +7878,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 13868
+          "source_line": 13866
         }
       ]
     },
@@ -7878,7 +7888,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 25690
+          "source_line": 25688
         }
       ]
     },
@@ -7888,7 +7898,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33316
+          "source_line": 33314
         }
       ]
     },
@@ -7898,7 +7908,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 27037
+          "source_line": 27046
         }
       ]
     },
@@ -7908,7 +7918,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 15927
+          "source_line": 15933
         }
       ]
     },
@@ -7918,7 +7928,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 6767
+          "source_line": 6770
         }
       ]
     },
@@ -7928,7 +7938,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 14561
+          "source_line": 14559
         }
       ]
     },
@@ -7968,7 +7978,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 14881
+          "source_line": 14879
         }
       ]
     },
@@ -7978,7 +7988,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 16065
+          "source_line": 16071
         }
       ]
     },
@@ -7988,7 +7998,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 16205
+          "source_line": 16211
         }
       ]
     },
@@ -7998,7 +8008,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15226
+          "source_line": 15224
         }
       ]
     },
@@ -8008,7 +8018,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15357
+          "source_line": 15355
         }
       ]
     },
@@ -8038,7 +8048,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 14749
+          "source_line": 14747
         }
       ]
     },
@@ -8048,7 +8058,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 17789
+          "source_line": 17793
         }
       ]
     },
@@ -8058,7 +8068,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42767
+          "source_line": 42765
         }
       ]
     },
@@ -8068,7 +8078,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 27375
+          "source_line": 27384
         }
       ]
     },
@@ -8078,7 +8088,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15722
+          "source_line": 15720
         }
       ]
     },
@@ -8088,7 +8098,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 16585
+          "source_line": 16591
         }
       ]
     },
@@ -8098,7 +8108,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 16473
+          "source_line": 16479
         }
       ]
     },
@@ -8108,7 +8118,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33747
+          "source_line": 33745
         }
       ]
     },
@@ -8118,7 +8128,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 12755
+          "source_line": 12759
         }
       ]
     },
@@ -8128,7 +8138,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 16717
+          "source_line": 16723
         }
       ]
     },
@@ -8138,7 +8148,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 30217
+          "source_line": 30247
         }
       ]
     },
@@ -8148,7 +8158,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 27698
+          "source_line": 27707
         }
       ]
     },
@@ -8158,7 +8168,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 27574
+          "source_line": 27583
         }
       ]
     },
@@ -8168,7 +8178,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 16852
+          "source_line": 16858
         }
       ]
     },
@@ -8178,7 +8188,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33970
+          "source_line": 33968
         }
       ]
     },
@@ -8188,7 +8198,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 11834
+          "source_line": 11841
         }
       ]
     },
@@ -8198,7 +8208,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 11718
+          "source_line": 11725
         }
       ]
     },
@@ -8228,7 +8238,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 30334
+          "source_line": 30364
         }
       ]
     },
@@ -8238,7 +8248,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 30460
+          "source_line": 30490
         }
       ]
     },
@@ -8248,7 +8258,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 30706
+          "source_line": 30736
         }
       ]
     },
@@ -8258,7 +8268,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 30583
+          "source_line": 30613
         }
       ]
     },
@@ -8268,7 +8278,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34087
+          "source_line": 34085
         }
       ]
     },
@@ -8278,7 +8288,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34217
+          "source_line": 34215
         }
       ]
     },
@@ -8288,7 +8298,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34449
+          "source_line": 34447
         }
       ]
     },
@@ -8298,7 +8308,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 30963
+          "source_line": 30993
         }
       ]
     },
@@ -8308,7 +8318,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 30821
+          "source_line": 30851
         }
       ]
     },
@@ -8318,7 +8328,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 16989
+          "source_line": 16995
         }
       ]
     },
@@ -8328,7 +8338,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15913
+          "source_line": 15911
         }
       ]
     },
@@ -8338,7 +8348,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 18037
+          "source_line": 18041
         }
       ]
     },
@@ -8348,7 +8358,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 17910
+          "source_line": 17914
         }
       ]
     },
@@ -8368,7 +8378,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 6888
+          "source_line": 6891
         }
       ]
     },
@@ -8428,7 +8438,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 13730
+          "source_line": 13728
         }
       ]
     },
@@ -8438,7 +8448,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 17110
+          "source_line": 17116
         }
       ]
     },
@@ -8448,7 +8458,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 27825
+          "source_line": 27834
         }
       ]
     },
@@ -8458,7 +8468,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 17361
+          "source_line": 17367
         }
       ]
     },
@@ -8468,7 +8478,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 27970
+          "source_line": 27979
         }
       ]
     },
@@ -8478,7 +8488,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 20533
+          "source_line": 20539
         }
       ]
     },
@@ -8488,7 +8498,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 12132
+          "source_line": 12138
         }
       ]
     },
@@ -8498,7 +8508,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 12257
+          "source_line": 12263
         }
       ]
     },
@@ -8508,7 +8518,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 7016
+          "source_line": 7019
         }
       ]
     },
@@ -8518,7 +8528,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 17501
+          "source_line": 17507
         }
       ]
     },
@@ -8528,7 +8538,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 17646
+          "source_line": 17652
         }
       ]
     },
@@ -8538,7 +8548,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34687
+          "source_line": 34685
         }
       ]
     },
@@ -8548,7 +8558,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34569
+          "source_line": 34567
         }
       ]
     },
@@ -8558,7 +8568,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 31098
+          "source_line": 31128
         }
       ]
     },
@@ -8568,7 +8578,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 17844
+          "source_line": 17850
         }
       ]
     },
@@ -8578,7 +8588,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 17976
+          "source_line": 17982
         }
       ]
     },
@@ -8588,7 +8598,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 12483
+          "source_line": 12489
         }
       ]
     },
@@ -8598,7 +8608,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 12609
+          "source_line": 12615
         }
       ]
     },
@@ -8608,7 +8618,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34803
+          "source_line": 34801
         }
       ]
     },
@@ -8618,7 +8628,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35048
+          "source_line": 35046
         }
       ]
     },
@@ -8628,7 +8638,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35296
+          "source_line": 35294
         }
       ]
     },
@@ -8638,7 +8648,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 18160
+          "source_line": 18164
         }
       ]
     },
@@ -8648,7 +8658,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 18298
+          "source_line": 18302
         }
       ]
     },
@@ -8658,7 +8668,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 18417
+          "source_line": 18421
         }
       ]
     },
@@ -8668,7 +8678,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35414
+          "source_line": 35412
         }
       ]
     },
@@ -8688,7 +8698,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 28224
+          "source_line": 28233
         }
       ]
     },
@@ -8698,7 +8708,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 16449
+          "source_line": 16447
         }
       ]
     },
@@ -8708,7 +8718,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 28354
+          "source_line": 28363
         }
       ]
     },
@@ -8718,7 +8728,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 28482
+          "source_line": 28491
         }
       ]
     },
@@ -8728,7 +8738,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 16676
+          "source_line": 16674
         }
       ]
     },
@@ -8738,7 +8748,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 19590
+          "source_line": 19594
         }
       ]
     },
@@ -8748,7 +8758,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 7226
+          "source_line": 7229
         }
       ]
     },
@@ -8758,7 +8768,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 7529
+          "source_line": 7532
         }
       ]
     },
@@ -8768,7 +8778,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 19894
+          "source_line": 19898
         }
       ]
     },
@@ -8778,7 +8788,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39937
+          "source_line": 39935
         }
       ]
     },
@@ -8788,7 +8798,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 17077
+          "source_line": 17075
         }
       ]
     },
@@ -8798,7 +8808,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 31230
+          "source_line": 31260
         }
       ]
     },
@@ -8808,7 +8818,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 31356
+          "source_line": 31386
         }
       ]
     },
@@ -8818,7 +8828,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 20106
+          "source_line": 20110
         }
       ]
     },
@@ -8828,7 +8838,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 20233
+          "source_line": 20237
         }
       ]
     },
@@ -8838,7 +8848,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 20445
+          "source_line": 20449
         }
       ]
     },
@@ -8848,7 +8858,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 7663
+          "source_line": 7666
         }
       ]
     },
@@ -8858,7 +8868,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 17444
+          "source_line": 17442
         }
       ]
     },
@@ -8868,7 +8878,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 7940
+          "source_line": 7943
         }
       ]
     },
@@ -8878,7 +8888,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 8143
+          "source_line": 8146
         }
       ]
     },
@@ -8888,7 +8898,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35766
+          "source_line": 35764
         }
       ]
     },
@@ -8898,7 +8908,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 17639
+          "source_line": 17637
         }
       ]
     },
@@ -8908,7 +8918,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 17759
+          "source_line": 17757
         }
       ]
     },
@@ -8918,7 +8928,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 32671
+          "source_line": 32707
         }
       ]
     },
@@ -8928,7 +8938,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 32792
+          "source_line": 32828
         }
       ]
     },
@@ -8958,7 +8968,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37228
+          "source_line": 37226
         }
       ]
     },
@@ -8968,7 +8978,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37356
+          "source_line": 37354
         }
       ]
     },
@@ -8988,7 +8998,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 21499
+          "source_line": 21503
         }
       ]
     },
@@ -8998,7 +9008,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 21627
+          "source_line": 21631
         }
       ]
     },
@@ -9008,7 +9018,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 18443
+          "source_line": 18449
         }
       ]
     },
@@ -9018,7 +9028,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 17873
+          "source_line": 17871
         }
       ]
     },
@@ -9038,7 +9048,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36010
+          "source_line": 36008
         }
       ]
     },
@@ -9048,7 +9058,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35893
+          "source_line": 35891
         }
       ]
     },
@@ -9058,7 +9068,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 8283
+          "source_line": 8286
         }
       ]
     },
@@ -9068,7 +9078,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 21749
+          "source_line": 21753
         }
       ]
     },
@@ -9078,7 +9088,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 12826
+          "source_line": 12832
         }
       ]
     },
@@ -9088,7 +9098,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 12952
+          "source_line": 12958
         }
       ]
     },
@@ -9098,7 +9108,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 8667
+          "source_line": 8670
         }
       ]
     },
@@ -9108,7 +9118,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36618
+          "source_line": 36616
         }
       ]
     },
@@ -9118,7 +9128,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36746
+          "source_line": 36744
         }
       ]
     },
@@ -9128,7 +9138,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 29018
+          "source_line": 29027
         }
       ]
     },
@@ -9158,7 +9168,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 25946
+          "source_line": 25944
         }
       ]
     },
@@ -9168,7 +9178,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15482
+          "source_line": 15480
         }
       ]
     },
@@ -9178,7 +9188,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 18156
+          "source_line": 18154
         }
       ]
     },
@@ -9188,7 +9198,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 18183
+          "source_line": 18189
         }
       ]
     },
@@ -9218,7 +9228,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 18610
+          "source_line": 18614
         }
       ]
     },
@@ -9228,7 +9238,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 18731
+          "source_line": 18735
         }
       ]
     },
@@ -9238,7 +9248,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 18852
+          "source_line": 18856
         }
       ]
     },
@@ -9248,7 +9258,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 18973
+          "source_line": 18977
         }
       ]
     },
@@ -9258,7 +9268,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 19094
+          "source_line": 19098
         }
       ]
     },
@@ -9268,7 +9278,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 19225
+          "source_line": 19229
         }
       ]
     },
@@ -9278,7 +9288,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 19345
+          "source_line": 19349
         }
       ]
     },
@@ -9288,7 +9298,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 19466
+          "source_line": 19470
         }
       ]
     },
@@ -9298,7 +9308,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 20895
+          "source_line": 20899
         }
       ]
     },
@@ -9308,7 +9318,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 21248
+          "source_line": 21252
         }
       ]
     },
@@ -9318,7 +9328,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35647
+          "source_line": 35645
         }
       ]
     },
@@ -9338,7 +9348,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 18725
+          "source_line": 18731
         }
       ]
     },
@@ -9348,7 +9358,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 18930
+          "source_line": 18936
         }
       ]
     },
@@ -9418,7 +9428,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9228
+          "source_line": 9225
         }
       ]
     },
@@ -9428,7 +9438,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9258
+          "source_line": 9255
         }
       ]
     },
@@ -9838,7 +9848,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9405
+          "source_line": 9402
         }
       ]
     },
@@ -9938,7 +9948,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9435
+          "source_line": 9432
         }
       ]
     },
@@ -10198,7 +10208,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9957
+          "source_line": 9954
         }
       ]
     },
@@ -10428,7 +10438,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9465
+          "source_line": 9462
         }
       ]
     },
@@ -10618,7 +10628,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5147
+          "source_line": 5144
         }
       ]
     },
@@ -10708,7 +10718,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9805
+          "source_line": 9802
         }
       ]
     },
@@ -10998,7 +11008,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10357
+          "source_line": 10354
         }
       ]
     },
@@ -11098,7 +11108,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 26661
+          "source_line": 26659
         }
       ]
     },
@@ -11108,7 +11118,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5568
+          "source_line": 5565
         }
       ]
     },
@@ -11178,7 +11188,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 26819
+          "source_line": 26823
         }
       ]
     },
@@ -11298,7 +11308,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10110
+          "source_line": 10107
         }
       ]
     },
@@ -11398,7 +11408,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36994
+          "source_line": 36992
         }
       ]
     },
@@ -11508,7 +11518,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3366
+          "source_line": 3363
         }
       ]
     },
@@ -11618,7 +11628,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3631
+          "source_line": 3628
         }
       ]
     },
@@ -11628,7 +11638,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3661
+          "source_line": 3658
         }
       ]
     },
@@ -11638,7 +11648,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3831
+          "source_line": 3828
         }
       ]
     },
@@ -11658,7 +11668,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10327
+          "source_line": 10324
         }
       ]
     },
@@ -11668,7 +11678,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3867
+          "source_line": 3864
         }
       ]
     },
@@ -11688,7 +11698,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3900
+          "source_line": 3897
         }
       ]
     },
@@ -11698,7 +11708,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3930
+          "source_line": 3927
         }
       ]
     },
@@ -11708,7 +11718,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4222
+          "source_line": 4219
         }
       ]
     },
@@ -11718,7 +11728,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 26435
+          "source_line": 26433
         }
       ]
     },
@@ -11728,7 +11738,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4253
+          "source_line": 4250
         }
       ]
     },
@@ -11738,7 +11748,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4283
+          "source_line": 4280
         }
       ]
     },
@@ -11748,7 +11758,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8158
+          "source_line": 8155
         }
       ]
     },
@@ -11828,7 +11838,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4446
+          "source_line": 4443
         }
       ]
     },
@@ -11838,7 +11848,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4479
+          "source_line": 4476
         }
       ]
     },
@@ -11848,7 +11858,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4510
+          "source_line": 4507
         }
       ]
     },
@@ -11858,7 +11868,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4538
+          "source_line": 4535
         }
       ]
     },
@@ -11878,7 +11888,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4575
+          "source_line": 4572
         }
       ]
     },
@@ -11918,7 +11928,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4615
+          "source_line": 4612
         }
       ]
     },
@@ -11928,7 +11938,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4657
+          "source_line": 4654
         }
       ]
     },
@@ -11988,7 +11998,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4694
+          "source_line": 4691
         }
       ]
     },
@@ -12038,7 +12048,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4726
+          "source_line": 4723
         }
       ]
     },
@@ -12048,7 +12058,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4765
+          "source_line": 4762
         }
       ]
     },
@@ -12058,7 +12068,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 5224
+          "source_line": 5230
         }
       ]
     },
@@ -12068,7 +12078,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 5464
+          "source_line": 5470
         }
       ]
     },
@@ -12088,7 +12098,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4804
+          "source_line": 4801
         }
       ]
     },
@@ -12118,7 +12128,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4874
+          "source_line": 4871
         }
       ]
     },
@@ -12178,7 +12188,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5251
+          "source_line": 5248
         }
       ]
     },
@@ -12188,7 +12198,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5281
+          "source_line": 5278
         }
       ]
     },
@@ -12198,7 +12208,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4904
+          "source_line": 4901
         }
       ]
     },
@@ -12208,7 +12218,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6090
+          "source_line": 6087
         }
       ]
     },
@@ -12218,7 +12228,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4937
+          "source_line": 4934
         }
       ]
     },
@@ -12248,7 +12258,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5082
+          "source_line": 5079
         }
       ]
     },
@@ -12258,7 +12268,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5112
+          "source_line": 5109
         }
       ]
     },
@@ -12308,7 +12318,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5178
+          "source_line": 5175
         }
       ]
     },
@@ -12348,7 +12358,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5311
+          "source_line": 5308
         }
       ]
     },
@@ -12368,7 +12378,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5216
+          "source_line": 5213
         }
       ]
     },
@@ -12388,7 +12398,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5344
+          "source_line": 5341
         }
       ]
     },
@@ -12408,7 +12418,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10390
+          "source_line": 10387
         }
       ]
     },
@@ -12418,7 +12428,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10536
+          "source_line": 10533
         }
       ]
     },
@@ -12428,7 +12438,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5375
+          "source_line": 5372
         }
       ]
     },
@@ -12448,7 +12458,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 12044
+          "source_line": 12048
         }
       ]
     },
@@ -12488,7 +12498,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5409
+          "source_line": 5406
         }
       ]
     },
@@ -12608,7 +12618,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5598
+          "source_line": 5595
         }
       ]
     },
@@ -12648,7 +12658,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5628
+          "source_line": 5625
         }
       ]
     },
@@ -12658,7 +12668,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5665
+          "source_line": 5662
         }
       ]
     },
@@ -12678,7 +12688,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5693
+          "source_line": 5690
         }
       ]
     },
@@ -12688,7 +12698,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5734
+          "source_line": 5731
         }
       ]
     },
@@ -12698,7 +12708,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5775
+          "source_line": 5772
         }
       ]
     },
@@ -12818,7 +12828,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10567
+          "source_line": 10564
         }
       ]
     },
@@ -12858,7 +12868,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8532
+          "source_line": 8529
         }
       ]
     },
@@ -12868,7 +12878,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5961
+          "source_line": 5958
         }
       ]
     },
@@ -12878,7 +12888,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6002
+          "source_line": 5999
         }
       ]
     },
@@ -12928,7 +12938,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10722
+          "source_line": 10719
         }
       ]
     },
@@ -12948,7 +12958,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6051
+          "source_line": 6048
         }
       ]
     },
@@ -13018,7 +13028,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6129
+          "source_line": 6126
         }
       ]
     },
@@ -13038,7 +13048,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6162
+          "source_line": 6159
         }
       ]
     },
@@ -13068,7 +13078,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6192
+          "source_line": 6189
         }
       ]
     },
@@ -13078,7 +13088,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6225
+          "source_line": 6222
         }
       ]
     },
@@ -13088,7 +13098,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6258
+          "source_line": 6255
         }
       ]
     },
@@ -13198,7 +13208,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6288
+          "source_line": 6285
         }
       ]
     },
@@ -13218,7 +13228,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6318
+          "source_line": 6315
         }
       ]
     },
@@ -13228,7 +13238,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6601
+          "source_line": 6598
         }
       ]
     },
@@ -13268,7 +13278,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6884
+          "source_line": 6881
         }
       ]
     },
@@ -13278,7 +13288,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10754
+          "source_line": 10751
         }
       ]
     },
@@ -13288,7 +13298,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10905
+          "source_line": 10902
         }
       ]
     },
@@ -13298,7 +13308,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6920
+          "source_line": 6917
         }
       ]
     },
@@ -13308,7 +13318,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6950
+          "source_line": 6947
         }
       ]
     },
@@ -13318,7 +13328,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6981
+          "source_line": 6978
         }
       ]
     },
@@ -13348,7 +13358,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7012
+          "source_line": 7009
         }
       ]
     },
@@ -13358,7 +13368,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11196
+          "source_line": 11193
         }
       ]
     },
@@ -13378,7 +13388,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4972
+          "source_line": 4969
         }
       ]
     },
@@ -13388,7 +13398,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7079
+          "source_line": 7076
         }
       ]
     },
@@ -13428,7 +13438,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7141
+          "source_line": 7138
         }
       ]
     },
@@ -13438,7 +13448,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7110
+          "source_line": 7107
         }
       ]
     },
@@ -13518,7 +13528,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 19429
+          "source_line": 19435
         }
       ]
     },
@@ -13618,7 +13628,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 18316
+          "source_line": 18322
         }
       ]
     },
@@ -13628,7 +13638,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7171
+          "source_line": 7168
         }
       ]
     },
@@ -13638,7 +13648,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7207
+          "source_line": 7204
         }
       ]
     },
@@ -13668,7 +13678,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7237
+          "source_line": 7234
         }
       ]
     },
@@ -13678,7 +13688,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7274
+          "source_line": 7271
         }
       ]
     },
@@ -13728,7 +13738,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7311
+          "source_line": 7308
         }
       ]
     },
@@ -13748,7 +13758,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 14321
+          "source_line": 14327
         }
       ]
     },
@@ -13788,7 +13798,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7356
+          "source_line": 7353
         }
       ]
     },
@@ -13798,7 +13808,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7391
+          "source_line": 7388
         }
       ]
     },
@@ -13808,7 +13818,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7427
+          "source_line": 7424
         }
       ]
     },
@@ -13868,11 +13878,11 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7467
+          "source_line": 7464
         },
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7497
+          "source_line": 7494
         }
       ]
     },
@@ -14032,7 +14042,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7533
+          "source_line": 7530
         }
       ]
     },
@@ -14072,7 +14082,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7563
+          "source_line": 7560
         }
       ]
     },
@@ -14152,7 +14162,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11337
+          "source_line": 11334
         }
       ]
     },
@@ -14162,7 +14172,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7593
+          "source_line": 7590
         }
       ]
     },
@@ -14222,7 +14232,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7632
+          "source_line": 7629
         }
       ]
     },
@@ -14232,7 +14242,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7662
+          "source_line": 7659
         }
       ]
     },
@@ -14242,7 +14252,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7693
+          "source_line": 7690
         }
       ]
     },
@@ -14282,7 +14292,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7724
+          "source_line": 7721
         }
       ]
     },
@@ -14292,7 +14302,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7757
+          "source_line": 7754
         }
       ]
     },
@@ -14352,7 +14362,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11367
+          "source_line": 11364
         }
       ]
     },
@@ -14362,7 +14372,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 13191
+          "source_line": 13189
         }
       ]
     },
@@ -14382,7 +14392,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11399
+          "source_line": 11396
         }
       ]
     },
@@ -14392,7 +14402,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11429
+          "source_line": 11426
         }
       ]
     },
@@ -14552,7 +14562,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7790
+          "source_line": 7787
         }
       ]
     },
@@ -14562,7 +14572,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7852
+          "source_line": 7849
         }
       ]
     },
@@ -14572,7 +14582,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7821
+          "source_line": 7818
         }
       ]
     },
@@ -14582,7 +14592,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 17674
+          "source_line": 17678
         }
       ]
     },
@@ -14682,7 +14692,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11459
+          "source_line": 11456
         }
       ]
     },
@@ -14692,7 +14702,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11523
+          "source_line": 11520
         }
       ]
     },
@@ -14702,7 +14712,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11553
+          "source_line": 11550
         }
       ]
     },
@@ -14812,7 +14822,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7919
+          "source_line": 7916
         }
       ]
     },
@@ -14822,7 +14832,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7955
+          "source_line": 7952
         }
       ]
     },
@@ -14832,7 +14842,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15006
+          "source_line": 15004
         }
       ]
     },
@@ -14842,7 +14852,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15153
+          "source_line": 15151
         }
       ]
     },
@@ -14852,7 +14862,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15185
+          "source_line": 15183
         }
       ]
     },
@@ -14882,7 +14892,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8057
+          "source_line": 8054
         }
       ]
     },
@@ -14892,7 +14902,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7994
+          "source_line": 7991
         }
       ]
     },
@@ -14902,7 +14912,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8025
+          "source_line": 8022
         }
       ]
     },
@@ -14942,7 +14952,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15844
+          "source_line": 15842
         }
       ]
     },
@@ -14992,7 +15002,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15881
+          "source_line": 15879
         }
       ]
     },
@@ -15012,7 +15022,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11584
+          "source_line": 11581
         }
       ]
     },
@@ -15042,7 +15052,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8094
+          "source_line": 8091
         }
       ]
     },
@@ -15052,7 +15062,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8125
+          "source_line": 8122
         }
       ]
     },
@@ -15082,7 +15092,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3401
+          "source_line": 3398
         }
       ]
     },
@@ -15122,7 +15132,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11618
+          "source_line": 11615
         }
       ]
     },
@@ -15172,7 +15182,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39905
+          "source_line": 39903
         }
       ]
     },
@@ -15222,7 +15232,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8228
+          "source_line": 8225
         }
       ]
     },
@@ -15232,7 +15242,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8269
+          "source_line": 8266
         }
       ]
     },
@@ -15242,7 +15252,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 21133
+          "source_line": 21137
         }
       ]
     },
@@ -15252,7 +15262,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11650
+          "source_line": 11647
         }
       ]
     },
@@ -15282,7 +15292,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8307
+          "source_line": 8304
         }
       ]
     },
@@ -15352,7 +15362,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8467
+          "source_line": 8464
         }
       ]
     },
@@ -15372,7 +15382,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8497
+          "source_line": 8494
         }
       ]
     },
@@ -15422,7 +15432,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 18079
+          "source_line": 18077
         }
       ]
     },
@@ -15432,7 +15442,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 18118
+          "source_line": 18116
         }
       ]
     },
@@ -15492,7 +15502,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 18409
+          "source_line": 18407
         }
       ]
     },
@@ -15522,7 +15532,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8569
+          "source_line": 8566
         }
       ]
     },
@@ -15532,7 +15542,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7883
+          "source_line": 7880
         }
       ]
     },
@@ -15562,7 +15572,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8603
+          "source_line": 8600
         }
       ]
     },
@@ -15572,7 +15582,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8635
+          "source_line": 8632
         }
       ]
     },
@@ -15592,7 +15602,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 19412
+          "source_line": 19410
         }
       ]
     },
@@ -15602,7 +15612,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5443
+          "source_line": 5440
         }
       ]
     },
@@ -15612,7 +15622,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 19684
+          "source_line": 19682
         }
       ]
     },
@@ -15662,7 +15672,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 19842
+          "source_line": 19840
         }
       ]
     },
@@ -15672,7 +15682,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 19876
+          "source_line": 19874
         }
       ]
     },
@@ -15702,7 +15712,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8668
+          "source_line": 8665
         }
       ]
     },
@@ -15742,7 +15752,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8706
+          "source_line": 8703
         }
       ]
     },
@@ -15752,7 +15762,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8736
+          "source_line": 8733
         }
       ]
     },
@@ -15842,7 +15852,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8766
+          "source_line": 8763
         }
       ]
     },
@@ -15852,7 +15862,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8799
+          "source_line": 8796
         }
       ]
     },
@@ -15862,7 +15872,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8831
+          "source_line": 8828
         }
       ]
     },
@@ -15902,7 +15912,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 12105
+          "source_line": 12102
         }
       ]
     },
@@ -15912,7 +15922,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8863
+          "source_line": 8860
         }
       ]
     },
@@ -15942,7 +15952,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 20960
+          "source_line": 20958
         }
       ]
     },
@@ -15952,7 +15962,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 20998
+          "source_line": 20996
         }
       ]
     },
@@ -15972,7 +15982,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5008
+          "source_line": 5005
         }
       ]
     },
@@ -15982,7 +15992,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5045
+          "source_line": 5042
         }
       ]
     },
@@ -16002,7 +16012,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 12248
+          "source_line": 12245
         }
       ]
     },
@@ -16012,7 +16022,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 32177
+          "source_line": 32213
         }
       ]
     },
@@ -16032,7 +16042,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8894
+          "source_line": 8891
         }
       ]
     },
@@ -16042,7 +16052,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8924
+          "source_line": 8921
         }
       ]
     },
@@ -16052,7 +16062,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8194
+          "source_line": 8191
         }
       ]
     },
@@ -16062,7 +16072,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8954
+          "source_line": 8951
         }
       ]
     },
@@ -16102,7 +16112,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8984
+          "source_line": 8981
         }
       ]
     },
@@ -16112,7 +16122,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 15431
+          "source_line": 15437
         }
       ]
     },
@@ -16122,7 +16132,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9021
+          "source_line": 9018
         }
       ]
     },
@@ -16142,7 +16152,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9091
+          "source_line": 9088
         }
       ]
     },
@@ -16152,7 +16162,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9125
+          "source_line": 9122
         }
       ]
     },
@@ -16162,7 +16172,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9165
+          "source_line": 9162
         }
       ]
     },
@@ -16172,7 +16182,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9196
+          "source_line": 9193
         }
       ]
     },
@@ -16192,7 +16202,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 18279
+          "source_line": 18277
         }
       ]
     },
@@ -16202,7 +16212,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37468
+          "source_line": 37466
         }
       ]
     },
@@ -16312,7 +16322,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 8877
+          "source_line": 8880
         }
       ]
     },
@@ -16332,7 +16342,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 38867
+          "source_line": 38865
         }
       ]
     },
@@ -16342,7 +16352,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39124
+          "source_line": 39122
         }
       ]
     },
@@ -16352,7 +16362,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 18592
+          "source_line": 18590
         }
       ]
     },
@@ -16362,7 +16372,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 18452
+          "source_line": 18450
         }
       ]
     },
@@ -16372,7 +16382,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 21878
+          "source_line": 21882
         }
       ]
     },
@@ -16382,7 +16392,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 22156
+          "source_line": 22160
         }
       ]
     },
@@ -16392,7 +16402,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 22417
+          "source_line": 22421
         }
       ]
     },
@@ -16402,7 +16412,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 18724
+          "source_line": 18722
         }
       ]
     },
@@ -16412,7 +16422,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 18967
+          "source_line": 18965
         }
       ]
     },
@@ -16422,7 +16432,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 18843
+          "source_line": 18841
         }
       ]
     },
@@ -16432,7 +16442,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 21569
+          "source_line": 21567
         }
       ]
     },
@@ -16442,7 +16452,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 19171
+          "source_line": 19177
         }
       ]
     },
@@ -16452,7 +16462,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 9005
+          "source_line": 9008
         }
       ]
     },
@@ -16462,7 +16472,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 19545
+          "source_line": 19551
         }
       ]
     },
@@ -16472,7 +16482,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 19182
+          "source_line": 19180
         }
       ]
     },
@@ -16482,7 +16492,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 19703
+          "source_line": 19709
         }
       ]
     },
@@ -16492,7 +16502,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 19301
+          "source_line": 19299
         }
       ]
     },
@@ -16502,7 +16512,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 19825
+          "source_line": 19831
         }
       ]
     },
@@ -16512,7 +16522,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 9132
+          "source_line": 9135
         }
       ]
     },
@@ -16522,7 +16532,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 9352
+          "source_line": 9355
         }
       ]
     },
@@ -16532,7 +16542,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 9483
+          "source_line": 9486
         }
       ]
     },
@@ -16542,7 +16552,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 6672
+          "source_line": 6678
         }
       ]
     },
@@ -16552,7 +16562,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 9612
+          "source_line": 9615
         }
       ]
     },
@@ -16562,7 +16572,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 9836
+          "source_line": 9843
         }
       ]
     },
@@ -16572,7 +16582,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 31490
+          "source_line": 31520
         }
       ]
     },
@@ -16582,7 +16592,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 24555
+          "source_line": 24553
         }
       ]
     },
@@ -16602,7 +16612,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 21598
+          "source_line": 21596
         }
       ]
     },
@@ -16612,7 +16622,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 21840
+          "source_line": 21838
         }
       ]
     },
@@ -16692,7 +16702,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 22702
+          "source_line": 22711
         }
       ]
     },
@@ -16702,7 +16712,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 26843
+          "source_line": 26852
         }
       ]
     },
@@ -16712,7 +16722,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 22983
+          "source_line": 22981
         }
       ]
     },
@@ -16722,7 +16732,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 22469
+          "source_line": 22467
         }
       ]
     },
@@ -16742,7 +16752,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 23394
+          "source_line": 23392
         }
       ]
     },
@@ -16762,7 +16772,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9988
+          "source_line": 9985
         }
       ]
     },
@@ -16782,7 +16792,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 23650
+          "source_line": 23648
         }
       ]
     },
@@ -16812,7 +16822,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9497
+          "source_line": 9494
         }
       ]
     },
@@ -16842,7 +16852,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 24016
+          "source_line": 24014
         }
       ]
     },
@@ -16882,7 +16892,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 25083
+          "source_line": 25081
         }
       ]
     },
@@ -16912,7 +16922,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3245
+          "source_line": 3242
         }
       ]
     },
@@ -16922,7 +16932,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9837
+          "source_line": 9834
         }
       ]
     },
@@ -16962,7 +16972,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 26188
+          "source_line": 26186
         }
       ]
     },
@@ -16972,7 +16982,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3691
+          "source_line": 3688
         }
       ]
     },
@@ -16982,7 +16992,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3960
+          "source_line": 3957
         }
       ]
     },
@@ -16992,7 +17002,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4091
+          "source_line": 4088
         }
       ]
     },
@@ -17002,7 +17012,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9288
+          "source_line": 9285
         }
       ]
     },
@@ -17012,7 +17022,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11078
+          "source_line": 11075
         }
       ]
     },
@@ -17102,7 +17112,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 4834
+          "source_line": 4831
         }
       ]
     },
@@ -17132,7 +17142,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27018
+          "source_line": 27016
         }
       ]
     },
@@ -17142,7 +17152,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 19446
+          "source_line": 19444
         }
       ]
     },
@@ -17152,7 +17162,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27526
+          "source_line": 27524
         }
       ]
     },
@@ -17172,7 +17182,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 13239
+          "source_line": 13243
         }
       ]
     },
@@ -17182,7 +17192,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28245
+          "source_line": 28243
         }
       ]
     },
@@ -17192,7 +17202,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28495
+          "source_line": 28493
         }
       ]
     },
@@ -17242,7 +17252,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 25886
+          "source_line": 25895
         }
       ]
     },
@@ -17252,7 +17262,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10419
+          "source_line": 10416
         }
       ]
     },
@@ -17272,7 +17282,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6347
+          "source_line": 6344
         }
       ]
     },
@@ -17282,7 +17292,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6630
+          "source_line": 6627
         }
       ]
     },
@@ -17292,7 +17302,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6474
+          "source_line": 6471
         }
       ]
     },
@@ -17302,7 +17312,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 6757
+          "source_line": 6754
         }
       ]
     },
@@ -17312,7 +17322,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10784
+          "source_line": 10781
         }
       ]
     },
@@ -17322,7 +17332,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10938
+          "source_line": 10935
         }
       ]
     },
@@ -17332,7 +17342,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11297
+          "source_line": 11294
         }
       ]
     },
@@ -17342,7 +17352,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 7041
+          "source_line": 7038
         }
       ]
     },
@@ -17352,7 +17362,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11260
+          "source_line": 11257
         }
       ]
     },
@@ -17362,7 +17372,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11225
+          "source_line": 11222
         }
       ]
     },
@@ -17372,7 +17382,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 20175
+          "source_line": 20173
         }
       ]
     },
@@ -17392,7 +17402,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31520
+          "source_line": 31518
         }
       ]
     },
@@ -17412,7 +17422,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31644
+          "source_line": 31642
         }
       ]
     },
@@ -17452,7 +17462,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11487
+          "source_line": 11484
         }
       ]
     },
@@ -17462,7 +17472,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 15035
+          "source_line": 15033
         }
       ]
     },
@@ -17472,7 +17482,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40380
+          "source_line": 40378
         }
       ]
     },
@@ -17492,7 +17502,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 10140
+          "source_line": 10137
         }
       ]
     },
@@ -17502,7 +17512,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 3432
+          "source_line": 3429
         }
       ]
     },
@@ -17512,7 +17522,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35529
+          "source_line": 35527
         }
       ]
     },
@@ -17552,7 +17562,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11978
+          "source_line": 11975
         }
       ]
     },
@@ -17562,7 +17572,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 8338
+          "source_line": 8335
         }
       ]
     },
@@ -17602,7 +17612,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11851
+          "source_line": 11848
         }
       ]
     },
@@ -17612,7 +17622,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 11717
+          "source_line": 11714
         }
       ]
     },
@@ -17622,7 +17632,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 43253
+          "source_line": 43251
         }
       ]
     },
@@ -17632,7 +17642,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32811
+          "source_line": 32809
         }
       ]
     },
@@ -17642,7 +17652,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 9952
+          "source_line": 9959
         }
       ]
     },
@@ -17652,7 +17662,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 31745
+          "source_line": 31781
         }
       ]
     },
@@ -17662,7 +17672,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 12133
+          "source_line": 12130
         }
       ]
     },
@@ -17682,7 +17692,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 12276
+          "source_line": 12273
         }
       ]
     },
@@ -17692,7 +17702,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 11164
+          "source_line": 11171
         }
       ]
     },
@@ -17702,7 +17712,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 9051
+          "source_line": 9048
         }
       ]
     },
@@ -17712,7 +17722,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 22555
+          "source_line": 22559
         }
       ]
     },
@@ -17722,7 +17732,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 19560
+          "source_line": 19558
         }
       ]
     },
@@ -17732,7 +17742,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 10088
+          "source_line": 10095
         }
       ]
     },
@@ -17742,7 +17752,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 19720
+          "source_line": 19718
         }
       ]
     },
@@ -17752,7 +17762,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 22692
+          "source_line": 22696
         }
       ]
     },
@@ -17772,7 +17782,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 14642
+          "source_line": 14646
         }
       ]
     },
@@ -17792,7 +17802,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 20669
+          "source_line": 20673
         }
       ]
     },
@@ -17802,7 +17812,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42631
+          "source_line": 42629
         }
       ]
     },
@@ -17812,7 +17822,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39789
+          "source_line": 39787
         }
       ]
     },
@@ -17822,7 +17832,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 22835
+          "source_line": 22839
         }
       ]
     },
@@ -17912,7 +17922,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 19960
+          "source_line": 19966
         }
       ]
     },
@@ -17922,7 +17932,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 22959
+          "source_line": 22963
         }
       ]
     },
@@ -17932,7 +17942,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 20061
+          "source_line": 20059
         }
       ]
     },
@@ -17942,7 +17952,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/sup_int.lua",
-          "source_line": 5810
+          "source_line": 5807
         }
       ]
     },
@@ -17952,7 +17962,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 12968
+          "source_line": 12972
         }
       ]
     },
@@ -17962,7 +17972,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 10242
+          "source_line": 10249
         }
       ]
     },
@@ -17972,7 +17982,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 31615
+          "source_line": 31645
         }
       ]
     },
@@ -17982,7 +17992,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 31863
+          "source_line": 31899
         }
       ]
     },
@@ -17992,7 +18002,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 19918
+          "source_line": 19916
         }
       ]
     },
@@ -18002,7 +18012,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 20294
+          "source_line": 20292
         }
       ]
     },
@@ -18012,7 +18022,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 20437
+          "source_line": 20435
         }
       ]
     },
@@ -18022,7 +18032,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 20567
+          "source_line": 20565
         }
       ]
     },
@@ -18032,7 +18042,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 23111
+          "source_line": 23115
         }
       ]
     },
@@ -18042,7 +18052,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 20156
+          "source_line": 20162
         }
       ]
     },
@@ -18052,7 +18062,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 20287
+          "source_line": 20293
         }
       ]
     },
@@ -18062,7 +18072,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 20682
+          "source_line": 20680
         }
       ]
     },
@@ -18072,7 +18082,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 20825
+          "source_line": 20823
         }
       ]
     },
@@ -18082,7 +18092,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 10456
+          "source_line": 10463
         }
       ]
     },
@@ -18092,7 +18102,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 23383
+          "source_line": 23387
         }
       ]
     },
@@ -18102,7 +18112,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 20923
+          "source_line": 20929
         }
       ]
     },
@@ -18112,7 +18122,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 20790
+          "source_line": 20796
         }
       ]
     },
@@ -18122,7 +18132,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 21109
+          "source_line": 21115
         }
       ]
     },
@@ -18132,7 +18142,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 20678
+          "source_line": 20684
         }
       ]
     },
@@ -18142,7 +18152,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 21032
+          "source_line": 21030
         }
       ]
     },
@@ -18152,7 +18162,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39670
+          "source_line": 39668
         }
       ]
     },
@@ -18172,7 +18182,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 23517
+          "source_line": 23521
         }
       ]
     },
@@ -18192,7 +18202,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40501
+          "source_line": 40499
         }
       ]
     },
@@ -18202,7 +18212,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40169
+          "source_line": 40167
         }
       ]
     },
@@ -18212,7 +18222,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 32058
+          "source_line": 32094
         }
       ]
     },
@@ -18222,7 +18232,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 43385
+          "source_line": 43383
         }
       ]
     },
@@ -18232,7 +18242,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 23648
+          "source_line": 23652
         }
       ]
     },
@@ -18242,7 +18252,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 32290
+          "source_line": 32326
         }
       ]
     },
@@ -18252,7 +18262,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 10588
+          "source_line": 10595
         }
       ]
     },
@@ -18262,7 +18272,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 10804
+          "source_line": 10811
         }
       ]
     },
@@ -18272,7 +18282,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 32418
+          "source_line": 32454
         }
       ]
     },
@@ -18282,7 +18292,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 21159
+          "source_line": 21157
         }
       ]
     },
@@ -18292,7 +18302,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 11026
+          "source_line": 11033
         }
       ]
     },
@@ -18302,7 +18312,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_dex.lua",
-          "source_line": 11314
+          "source_line": 11321
         }
       ]
     },
@@ -18312,7 +18322,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 21240
+          "source_line": 21249
         }
       ]
     },
@@ -18322,7 +18332,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 23917
+          "source_line": 23921
         }
       ]
     },
@@ -18332,7 +18342,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_int.lua",
-          "source_line": 24044
+          "source_line": 24048
         }
       ]
     },
@@ -18372,7 +18382,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 13405
+          "source_line": 13411
         }
       ]
     },
@@ -18382,7 +18392,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 13281
+          "source_line": 13287
         }
       ]
     },
@@ -18392,7 +18402,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 21446
+          "source_line": 21455
         }
       ]
     },
@@ -18422,7 +18432,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 15539
+          "source_line": 15545
         }
       ]
     },
@@ -18432,7 +18442,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 15309
+          "source_line": 15315
         }
       ]
     },
@@ -18442,7 +18452,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 15670
+          "source_line": 15676
         }
       ]
     },
@@ -18452,7 +18462,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 16052
+          "source_line": 16050
         }
       ]
     },
@@ -18462,7 +18472,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 28605
+          "source_line": 28614
         }
       ]
     },
@@ -18482,7 +18492,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/act_str.lua",
-          "source_line": 5581
+          "source_line": 5587
         }
       ]
     },
@@ -18492,7 +18502,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 14117
+          "source_line": 14115
         }
       ]
     }

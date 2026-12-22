@@ -35,6 +35,8 @@ Linux 真实引擎回归由 `scripts/test_pob_server.py` 等测试在设置 `POB
 以上生成片段解释来源，不要求重新生成相同字节：序列化缓存可能随帧时序变化，
 精确重放应直接使用已入库的 XML/txt，并核对 `expected.json` 的 SHA256。
 
+上游 #2951（PoB v0.27.0）去掉了任务奖励配置项（以前默认计入 +20 生命和 5% 生命提高），`expected.json` 的 Life 随之从 65 改为 42，其余数值不变。
+
 `expected.json` 固定前轮真实 Linux 响应的全五项 baseline/replacement/delta、
 候选槽位及请求摘要；它不是每次运行动态生成的预期。回归对照它，
 而不是只检查 ES。Windows 按 [WINDOWS.md](WINDOWS.md) 逐项记录界面、舍入、

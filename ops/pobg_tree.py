@@ -24,6 +24,8 @@ import shutil
 from index_pob_classes import table_at
 from pob_localization import localize_line, pob_tree_version
 
+# PoB's QuestRewards.lua as of b21d413dc, for PoB checkouts after upstream #2951 removed it (data/pob/README.md).
+QUEST_REWARDS = Path(__file__).resolve().parents[1] / "data" / "pob" / "QuestRewards.lua"
 POE2DB_TREE = "https://poe2db.tw/data/passive-skill-tree/{version}/data_us.json"
 _CJK = re.compile(r"[\u3400-\u9fff]")
 
@@ -137,7 +139,10 @@ def prepare(work, engine, fetcher, passives_path):
     pob2.mkdir(parents=True, exist_ok=True)
     tree = load_tree(engine, version)
     (pob2 / f"tree_{version}.json").write_text(json.dumps(tree, ensure_ascii=False), encoding="utf-8")
-    shutil.copyfile(engine / "src" / "Data" / "QuestRewards.lua", pob2 / f"QuestRewards_{version}.lua")
+    rewards = engine / "src" / "Data" / "QuestRewards.lua"
+    if not rewards.exists():  # removed upstream in v0.27.0 (#2951); POBG still reads its act table
+        rewards = QUEST_REWARDS
+    shutil.copyfile(rewards, pob2 / f"QuestRewards_{version}.lua")
 
     db_version = poe2db_version(version)
     text = fetcher.get(POE2DB_TREE.format(version=db_version))

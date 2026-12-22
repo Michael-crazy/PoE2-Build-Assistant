@@ -4,7 +4,7 @@
   "zh_hans",
   "zh_hant"
  ],
- "pob_commit": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
+ "pob_commit": "4ca8cb203a5220c38c9be970bf7124c62391b790",
  "terms_version": "poe2db-1.0",
  "uniques": {
   "Ab Aeterno": {
@@ -32,6 +32,40 @@
    },
    "zh_hans": "无始之时",
    "zh_hant": "源於永恆"
+  },
+  "Abyssus": {
+   "lines": {
+    "# to all attributes": {
+     "zh_hans": "+# 全属性",
+     "zh_hant": "+#點全部能力值"
+    },
+    "#% increased armour": {
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    "#% increased critical hit chance": {
+     "zh_hans": "暴击率提高 #%",
+     "zh_hant": "增加#%暴擊率"
+    },
+    "every rage also grants # life gained per enemy killed": {
+     "zh_hans": "每击败一个敌人，每点怒火还会使你获得 # 点生命",
+     "zh_hant": "每1盛怒同時會賦予擊殺敵人時獲得#生命"
+    },
+    "every rage also grants # to # added physical damage to melee attacks": {
+     "zh_hans": "每点怒火还会为近战攻击附加 # 到 # 点物理伤害",
+     "zh_hant": "每1盛怒同時會賦予近戰攻擊附加#至#物理傷害"
+    },
+    "every rage also grants #% increased physical damage taken": {
+     "zh_hans": "每点怒火还会使受到的物理伤害提高 #%",
+     "zh_hant": "每點盛怒也會使你增加#%承受物理傷害"
+    },
+    "extra gore": {
+     "zh_hans": "更明显打击效果",
+     "zh_hant": "更多鮮血"
+    }
+   },
+   "zh_hans": "深渊之唤",
+   "zh_hant": "深淵之喚"
   },
   "Adonia's Ego": {
    "lines": {
@@ -75,43 +109,107 @@
    "zh_hans": "阿多尼娅的自我",
    "zh_hant": "艾多尼亞的自負"
   },
-  "Aerisvane's Wings": {
+  "Aegis Aurora": {
    "lines": {
-    "# to intelligence": {
-     "zh_hans": "+# 智慧",
-     "zh_hant": "+#點智慧"
+    "#% increased armour and energy shield": {
+     "zh_hans": "护甲与能量护盾提高 #%",
+     "zh_hant": "增加#%護甲值和能量護盾"
     },
-    "#% chance to gain onslaught for # seconds on hit": {
-     "zh_hans": "击中有 #% 的几率获得 4 秒猛攻",
-     "zh_hant": "擊中時有#%機率獲得猛攻4秒"
+    "#% to all elemental resistances": {
+     "zh_hans": "所有元素抗性 +#%",
+     "zh_hant": "+#%全元素抗性"
     },
-    "#% increased armour and evasion": {
-     "zh_hans": "护甲与闪避提高 #%",
-     "zh_hant": "增加#%護甲值和閃避"
+    "#% to maximum cold resistance": {
+     "zh_hans": "+#% 冰霜抗性上限",
+     "zh_hant": "+#%最大冰冷抗性"
     },
-    "#% increased attack speed": {
-     "zh_hans": "攻击速度提高 #%",
-     "zh_hant": "增加#%攻擊速度"
+    "grants skill: raise shield": {
+     "zh_hans": "获得技能: 架盾",
+     "zh_hant": "賦予技能: 舉盾"
     },
-    "#% increased cooldown recovery rate": {
-     "zh_hans": "冷却回复速度提高 #%",
-     "zh_hant": "增加#%冷卻時間恢復率"
-    },
-    "#% more global evasion rating and energy shield": {
-     "zh_hans": "全局闪避值与能量护盾总增 #%",
-     "zh_hant": "#%更多全域閃避值和能量護盾"
-    },
-    "deal double damage to enemies that are on full life": {
-     "zh_hans": "满血时对敌人造成双倍伤害",
-     "zh_hant": "對滿血的敵人造成2倍傷害"
-    },
-    "decimating strike": {
-     "zh_hans": "破灭打击",
-     "zh_hant": "屠戮打擊"
+    "recover energy shield equal to #% of armour over # seconds when you block": {
+     "zh_hans": "格挡时，在 4 秒内回复等同于护甲 #% 的能量护盾",
+     "zh_hant": "當你格擋時，在4秒內恢復等同於#%護甲的能量護盾"
     }
    },
-   "zh_hans": "艾瑞斯维恩之翼",
-   "zh_hant": "艾瑞斯凡恩之翼"
+   "zh_hans": "幻芒圣盾",
+   "zh_hant": "幻芒聖盾"
+  },
+  "Agnar": {
+   "lines": {
+    "#% increased immobilisation buildup": {
+     "zh_hans": "不可移动积蓄提高 #%",
+     "zh_hant": "增加#%禁錮累積"
+    },
+    "#% to critical damage bonus": {
+     "zh_hans": "+#% 暴击伤害加成",
+     "zh_hant": "+#%的暴擊傷害加成"
+    },
+    "#% to critical hit chance": {
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    "grants skill: level # fangs of agnar": {
+     "zh_hans": "获得技能: 等级 3 阿格纳之牙",
+     "zh_hant": "賦予技能: 等級 3 艾格納之牙"
+    },
+    "hits with this weapon have # to # added cold damage per player level": {
+     "zh_hans": "使用该武器击中时，每有一级玩家等级，附加 # - # 的冰霜伤害",
+     "zh_hant": "每一玩家等級，以此武器造成的擊中即擁有#至#附加冰冷傷害"
+    },
+    "hits with this weapon penetrate #% cold resistance against frozen enemies": {
+     "zh_hans": "使用该武器击中时穿透被冻结敌人 #% 的冰霜抗性",
+     "zh_hant": "以此武器對冰凍目標造成的擊中會穿透#%冰冷抗性"
+    },
+    "leeches #% of physical damage as life": {
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    },
+    "life leech recovers based on your cold damage as well as physical damage": {
+     "zh_hans": "生命偷取回复量由你的冰霜伤害和物理伤害决定",
+     "zh_hant": "生命偷取的恢復同時會基於你的冰冷和物理傷害"
+    }
+   },
+   "zh_hans": "阿格纳",
+   "zh_hant": "艾格納"
+  },
+  "Ako's Answer": {
+   "lines": {
+    "# to level of all melee skills": {
+     "zh_hans": "所有近战技能等级 +#",
+     "zh_hant": "全部近戰技能的等級+#"
+    },
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "#% increased stun buildup": {
+     "zh_hans": "晕眩积蓄值提高 #%",
+     "zh_hant": "增加#%暈眩累積"
+    },
+    "#% to block chance": {
+     "zh_hans": "格挡几率 +#%",
+     "zh_hant": "+#%至格擋率"
+    },
+    "bells you create are immune to elemental ailments": {
+     "zh_hans": "你生成的钟免疫元素异常状态",
+     "zh_hant": "你所創造的鐘免疫元素異常狀態"
+    },
+    "hits with this weapon do not count towards the number of hits bells take to destroy": {
+     "zh_hans": "使用该武器造成的击中不会计入摧毁钟所需的击中次数",
+     "zh_hant": "以此武器造成的擊中不會被記入鐘被摧毀所需的擊中次數"
+    },
+    "skills which create bells have # to limit": {
+     "zh_hans": "+# 生成钟的技能上限",
+     "zh_hant": "會創造鐘的技能擁有+#上限"
+    },
+    "strike skills which create bells are ancestrally boosted": {
+     "zh_hans": "生成钟的打击技能获得先祖加持",
+     "zh_hant": "會創造鐘的打擊技能會被先祖強化"
+    }
+   },
+   "zh_hans": "阿科的答案",
+   "zh_hant": "艾寇的答案"
   },
   "Alkem Eira": {
    "lines": {
@@ -194,6 +292,48 @@
    },
    "zh_hans": "爱神曼陀罗",
    "zh_hant": "阿莫爾．曼德拉戈拉"
+  },
+  "Ancestral Arbalest": {
+   "lines": {
+    "# to spirit": {
+     "zh_hans": "+# 精魂",
+     "zh_hant": "+#精魂"
+    },
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "#% increased reservation efficiency of totem skills": {
+     "zh_hans": "图腾技能的保留效能提高 #%",
+     "zh_hant": "增加#%圖騰技能的保留效用"
+    },
+    "#% increased totem life": {
+     "zh_hans": "图腾的生命提高 #%",
+     "zh_hant": "增加#%圖騰生命"
+    },
+    "ancestral bond": {
+     "zh_hans": "先祖魂约",
+     "zh_hant": "先祖魂約"
+    },
+    "bolts pierce # additional targets": {
+     "zh_hans": "弩箭穿透 # 个额外目标",
+     "zh_hant": "弩箭會額外穿透#名目標"
+    },
+    "hits with this weapon have # to # added physical damage per # spirit": {
+     "zh_hans": "使用该武器击中时，每有 10 点精魂，附加 # 到 # 点物理伤害",
+     "zh_hant": "以此武器造成的擊中每有10精魂，即擁有#至#附加物理傷害"
+    },
+    "place up to your totem limit when placing a ballista totem": {
+     "zh_hans": "放置弩炮图腾时，可一次放至你的图腾上限。",
+     "zh_hant": "放置砲塔圖騰時會放置至你的圖騰上限"
+    },
+    "totem art variation from ancestral commander unique [#]": {
+     "zh_hans": "totem art variation from ancestral commander unique [10]",
+     "zh_hant": "totem art variation from ancestral commander unique [10]"
+    }
+   },
+   "zh_hans": "先祖劲弩",
+   "zh_hant": "先祖鋼弩"
   },
   "Andvarius": {
    "lines": {
@@ -320,6 +460,40 @@
    },
    "zh_hans": "阿维尔之轮",
    "zh_hant": "阿瓦爾之輪"
+  },
+  "Ashcaller": {
+   "lines": {
+    "# to maximum fire infusions": {
+     "zh_hans": "火焰灌注上限 +#",
+     "zh_hant": "+#最大火焰灌注"
+    },
+    "#% more spell fire damage": {
+     "zh_hans": "法术火焰伤害总增 #%",
+     "zh_hant": "#%更多法術火焰傷害"
+    },
+    "ancestral boost has #% increased effect on your skills per summoned spirit of ngamahu": {
+     "zh_hans": "每有一个召唤出的努葛玛呼之魂，先祖加持使你的技能效果提高 #%",
+     "zh_hant": "你每有一個已召喚的拿馬乎之魂，即增加#%作用於你技能的先祖強化效果"
+    },
+    "gain #% of damage as extra fire damage": {
+     "zh_hans": "获得等同于#%伤害的额外火焰伤害",
+     "zh_hant": "獲得等同於傷害#%的額外火焰傷害"
+    },
+    "grants skill: burning effigy": {
+     "zh_hans": "获得技能: 燃烧雕塑",
+     "zh_hant": "賦予技能: 燃燒密偶"
+    },
+    "grants skill: level # spirit of ngamahu": {
+     "zh_hans": "获得技能: 等级 11 努葛玛呼之灵",
+     "zh_hant": "賦予技能: 等級 11 拿馬乎之魂"
+    },
+    "the next # fire spells you cast after gaining a fire infusion are ancestrally boosted": {
+     "zh_hans": "获得火焰灌注后，你施放的下 # 个火焰法术会获得先祖加持",
+     "zh_hant": "你在獲得火焰灌注後接下來的#次火焰法術會被先祖強化"
+    }
+   },
+   "zh_hans": "灰烬行者",
+   "zh_hant": "灰燼行者"
   },
   "Ashrend": {
    "lines": {
@@ -780,6 +954,112 @@
    },
    "zh_hans": "兽腹",
    "zh_hant": "獸腹"
+  },
+  "Belmund's Bandolier": {
+   "lines": {
+    "# to armour and evasion rating": {
+     "zh_hans": "护甲与闪避值 +#",
+     "zh_hant": "+#護甲和閃避值"
+    },
+    "# to strength and dexterity": {
+     "zh_hans": "+# 力量和敏捷",
+     "zh_hant": "+#點力量與敏捷"
+    },
+    "#% chance when you reload an empty clip for that crossbow skill to not expend ammunition for # seconds": {
+     "zh_hans": "为该战弩技能装填空弹匣时，有 #% 的几率不消耗弹药，持续 4 秒",
+     "zh_hant": "當你裝填空彈匣時，有#%機率使該十字弓技能在 4 秒內不消耗彈藥"
+    },
+    "#% increased crossbow reload speed": {
+     "zh_hans": "战弩装填速度提高 #%",
+     "zh_hant": "增加#%十字弓裝填速度"
+    },
+    "ammunition skills load #% increased number of bolts": {
+     "zh_hans": "弹药技能装填的弩箭数量提高 #%",
+     "zh_hant": "增加#%彈藥技能裝填的弩箭數量"
+    },
+    "grenade skills have # cooldown uses": {
+     "zh_hans": "榴弹技能拥有 +# 次冷却使用次数",
+     "zh_hant": "擲彈技能有+#次冷卻使用次數"
+    },
+    "has # charm slots": {
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    }
+   },
+   "zh_hans": "贝尔蒙德的弹药带",
+   "zh_hant": "貝爾蒙德的彈袋"
+  },
+  "Belmund's Bane": {
+   "lines": {
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "#% to critical hit chance": {
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    "extracting impales causes you to recover #% of extracted damage as life over # seconds": {
+     "zh_hans": "提取穿刺时，你在 4 秒内提取的伤害的 #% 将回复为生命",
+     "zh_hant": "抽取穿刺會使你在4秒內恢復等同於#%抽取傷害的生命"
+    },
+    "grants skill: level # batwing brume": {
+     "zh_hans": "获得技能: 等级 14 蝠翼迷雾",
+     "zh_hant": "賦予技能: 等級 14 蝠翼薄霧"
+    },
+    "hits with this weapon impale # times": {
+     "zh_hans": "使用此武器击中时穿刺 # 次",
+     "zh_hant": "以此MartialWeapon造成的擊中會穿刺#次"
+    },
+    "projectile attacks chain an additional time": {
+     "zh_hans": "投射物攻击额外连锁一次",
+     "zh_hant": "投射物攻擊會額外連鎖一次"
+    },
+    "projectiles from spells chain # times": {
+     "zh_hans": "法术的投射物会额外连锁 # 次",
+     "zh_hant": "來自法術的投射物額外+#連鎖"
+    },
+    "targets you have extracted impale from cannot ever recover life": {
+     "zh_hans": "被你提取穿刺的目标无法回复生命",
+     "zh_hant": "被你抽取穿刺的目標會再也無法恢復生命"
+    }
+   },
+   "zh_hans": "贝尔蒙德之厄",
+   "zh_hant": "貝爾蒙德之災"
+  },
+  "Benevolence": {
+   "lines": {
+    "#% increased magnitude of ignite inflicted with this weapon": {
+     "zh_hans": "使用该武器造成的点燃强度提高 #%",
+     "zh_hant": "增加#%以此武器施加的點燃幅度"
+    },
+    "#% to critical hit chance": {
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    "adds # to # chaos damage": {
+     "zh_hans": "该装备附加 # - # 基础混沌伤害",
+     "zh_hant": "附加#至#混沌傷害"
+    },
+    "chaos incarnate": {
+     "zh_hans": "混沌化身",
+     "zh_hant": "混沌化身"
+    },
+    "grants skill: level # tear through reality": {
+     "zh_hans": "获得技能: 等级 13 撕裂现实",
+     "zh_hant": "賦予技能: 等級 13 撕裂現實"
+    },
+    "grants skill: parry": {
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    "rallies for #% of weapon damage": {
+     "zh_hans": "获得相当于武器伤害 #% 的奋威",
+     "zh_hant": "號召#%武器傷害"
+    }
+   },
+   "zh_hans": "仁善之心",
+   "zh_hant": "仁"
   },
   "Berek's Grip": {
    "lines": {
@@ -1323,6 +1603,70 @@
    "zh_hans": "蓝焰护腕",
    "zh_hant": "藍焰護腕"
   },
+  "Bluetongue": {
+   "lines": {
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "#% increased damage while on low mana": {
+     "zh_hans": "伤害在低魔时提高 #%",
+     "zh_hant": "貧魔時增加#%傷害"
+    },
+    "#% to critical hit chance": {
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    "adds # to # physical damage": {
+     "zh_hans": "附加 # - # 物理伤害",
+     "zh_hant": "附加#至#物理傷害"
+    },
+    "bluetongue sword glows blue [#]": {
+     "zh_hans": "bluetongue sword glows blue [1]",
+     "zh_hant": "bluetongue sword glows blue [1]"
+    },
+    "grants skill: parry": {
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    "insufficient mana doesn't prevent your sword skills": {
+     "zh_hans": "魔力不足不会阻止你使用剑类技能",
+     "zh_hant": "魔力不足仍然可以使用劍技能"
+    }
+   },
+   "zh_hans": "幽蓝毒舌",
+   "zh_hant": "藍舌"
+  },
+  "Bonemeld": {
+   "lines": {
+    "# to all attributes": {
+     "zh_hans": "+# 全属性",
+     "zh_hant": "+#點全部能力值"
+    },
+    "# to armour per undead minion": {
+     "zh_hans": "每有一个亡灵召唤生物，护甲 +#",
+     "zh_hant": "每一不死召喚物+#護甲"
+    },
+    "# to level of all minion skills": {
+     "zh_hans": "所有召唤生物技能等级 +#",
+     "zh_hant": "+#全部召喚物技能等級"
+    },
+    "#% chance to block per undead minion": {
+     "zh_hans": "每有一个亡灵召唤生物，格挡几率 +#%",
+     "zh_hant": "每一不死召喚物+#%格擋機率"
+    },
+    "#% increased rarity of items found": {
+     "zh_hans": "物品稀有度提高 #%",
+     "zh_hant": "增加#%找到的物品稀有度"
+    },
+    "minions revive #% slower": {
+     "zh_hans": "召唤生物的复活速度减慢 #%",
+     "zh_hant": "召喚物的復甦速度減緩#%"
+    }
+   },
+   "zh_hans": "熔骨",
+   "zh_hant": "骨融"
+  },
   "Bones of Ullr": {
    "lines": {
     "# to maximum life": {
@@ -1714,6 +2058,36 @@
    },
    "zh_hans": "卡迪罗的赌局",
    "zh_hant": "卡迪羅的詭計"
+  },
+  "Caged Mammoth": {
+   "lines": {
+    "#% increased armour": {
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    "#% increased glory generation": {
+     "zh_hans": "荣耀产生速度提高 #%",
+     "zh_hant": "增加#%生成的榮耀"
+    },
+    "#% surpassing chance for slam skills you use yourself to cause an aftershock": {
+     "zh_hans": "你亲自使用的猛击技能有 #% 的溢出几率造成一次余震",
+     "zh_hant": "由你自身使用的重擊技能有#%滿溢機率造成餘震"
+    },
+    "adds # to # physical damage to attacks": {
+     "zh_hans": "攻击附加 # - # 物理伤害",
+     "zh_hant": "攻擊附加#至#物理傷害"
+    },
+    "aftershocks of slam skills have #% chance to create jagged ground": {
+     "zh_hans": "猛击技能的余震有 #% 的几率产生崎岖之地",
+     "zh_hant": "重擊技能的餘震有#%機率創造碎裂地面"
+    },
+    "melee skills have #% reduced detonation time": {
+     "zh_hans": "近战技能的引爆时间降低 #%",
+     "zh_hant": "減少#%近戰技能的引爆時間"
+    }
+   },
+   "zh_hans": "笼中猛犸",
+   "zh_hant": "囚籠猛獸"
   },
   "Calgyra's Arc": {
    "lines": {
@@ -2409,6 +2783,32 @@
    "zh_hans": "爆裂蔓延",
    "zh_hant": "裂紋怪客"
   },
+  "Cradle of Blood": {
+   "lines": {
+    "#% increased maximum charges": {
+     "zh_hans": "充能上限提高 #%",
+     "zh_hant": "增加#%最大充能"
+    },
+    "consumes all charges when used to grant bloodwell for # seconds": {
+     "zh_hans": "使用时消耗全部充能，获得血井，持续 # 秒",
+     "zh_hant": "使用時消耗所有充能以獲得鮮血之井，持續#秒"
+    },
+    "gains # charges when you use a skill per #% of maximum life in that skill's upfront cost": {
+     "zh_hans": "使用技能时，该技能的预支花费每占生命上限 1%，获得 # 点充能",
+     "zh_hant": "當你使用技能時，其每有1%最大生命的前期消耗，即獲得#充能"
+    },
+    "no mana recovery": {
+     "zh_hans": "无法回复魔力",
+     "zh_hant": "沒有魔力恢復"
+    },
+    "requires no charge to use": {
+     "zh_hans": "使用时无需充能",
+     "zh_hant": "不需充能即可使用"
+    }
+   },
+   "zh_hans": "血色摇篮",
+   "zh_hant": "鮮血搖籃"
+  },
   "Crest of Ardura": {
    "lines": {
     "# to intelligence": {
@@ -2599,6 +2999,36 @@
    "zh_hans": "戴瓦塔的幻风",
    "zh_hant": "德瓦塔之風"
   },
+  "Daresso's Defiance": {
+   "lines": {
+    "# to strength and dexterity": {
+     "zh_hans": "+# 力量和敏捷",
+     "zh_hant": "+#點力量與敏捷"
+    },
+    "#% increased armour and evasion": {
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    "#% of armour also applies to elemental damage per #% chance to deflect that hit": {
+     "zh_hans": "每有 5% 的几率偏转该击中，+#% 的护甲同样作用于元素伤害",
+     "zh_hant": "每有5%偏斜該擊中的機率，+#%護甲同時會套用至元素傷害"
+    },
+    "gain # daresso's dance whenever you consume a frenzy charge": {
+     "zh_hans": "每当你消耗一个狂怒球，获得 # 点德瑞索之舞",
+     "zh_hant": "當你消耗一顆狂怒球時，獲得#德瑞索之舞"
+    },
+    "generate # glory when hit by an enemy": {
+     "zh_hans": "被敌人击中时产生 # 点荣耀",
+     "zh_hant": "被一名敵人擊中時生成#榮耀"
+    },
+    "lose # daresso's dance when you take damage from a hit": {
+     "zh_hans": "受到击中的伤害时，失去 # 点德瑞索之舞",
+     "zh_hant": "當你承受擊中傷害時，失去#德瑞索之舞"
+    }
+   },
+   "zh_hans": "德瑞索的卫衣",
+   "zh_hant": "德瑞索的衛衣"
+  },
   "Darkness Enthroned": {
    "lines": {
     "#% increased effect of socketed augment items": {
@@ -2734,6 +3164,44 @@
    },
    "zh_hans": "亡者呼唤",
    "zh_hant": "亡者呼喚"
+  },
+  "Death's Hand": {
+   "lines": {
+    "#% increased spirit": {
+     "zh_hans": "该装备精魂提高 #%",
+     "zh_hant": "增加#%精魂"
+    },
+    "all damage dealt by minions contributes to freeze buildup": {
+     "zh_hans": "召唤生物造成的所有伤害都会作用于冻结积蓄值",
+     "zh_hant": "所有由召喚物造成的傷害都會貢獻至冰凍累積"
+    },
+    "gain unholy might for # seconds when your minions revive": {
+     "zh_hans": "你的召唤生物复活时，获得不洁之力，持续 # 秒",
+     "zh_hant": "當你的召喚物復甦時，獲得不潔之力，持續#秒"
+    },
+    "grants skill: heart of ice": {
+     "zh_hans": "获得技能: 冰雪之心",
+     "zh_hant": "賦予技能: 冰雪之心"
+    },
+    "grants skill: level # heart of ice": {
+     "zh_hans": "获得技能: 等级 13 冰雪之心",
+     "zh_hant": "賦予技能: 等級 13 冰雪之心"
+    },
+    "minions have #% reduced maximum life": {
+     "zh_hans": "召唤生物的生命上限降低 #%",
+     "zh_hant": "召喚物減少#%最大生命"
+    },
+    "minions revive #% faster": {
+     "zh_hans": "召唤生物的复活速度加快 #%",
+     "zh_hant": "召喚物的復甦速度加快#%"
+    },
+    "your minions gain unholy might for # seconds when they revive": {
+     "zh_hans": "你的召唤生物复活时，会获得不洁之力，持续 # 秒",
+     "zh_hant": "當你的召喚物復甦時獲得不潔之力，持續#秒"
+    }
+   },
+   "zh_hans": "死神之手",
+   "zh_hant": "死神之手"
   },
   "Death's Harp": {
    "lines": {
@@ -3269,6 +3737,44 @@
    "zh_hans": "恐惧之拳",
    "zh_hant": "驚懼之拳"
   },
+  "Dreadroar": {
+   "lines": {
+    "# to maximum life": {
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    "#% increased armour": {
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    "#% increased stun buildup": {
+     "zh_hans": "晕眩积蓄值提高 #%",
+     "zh_hant": "增加#%暈眩累積"
+    },
+    "adds # to # physical damage to attacks": {
+     "zh_hans": "攻击附加 # - # 物理伤害",
+     "zh_hant": "攻擊附加#至#物理傷害"
+    },
+    "feral": {
+     "zh_hans": "狂野",
+     "zh_hant": "蠻野"
+    },
+    "grants skill: level # maul": {
+     "zh_hans": "获得技能: 等级 11 重殴",
+     "zh_hant": "賦予技能: 等級 11 爪擊"
+    },
+    "lose all rage when you use a warcry to empower # additional attack per # rage lost": {
+     "zh_hans": "使用战吼时失去全部怒火，每失去 # 点怒火，额外强化 1 次攻击",
+     "zh_hant": "使用戰吼時失去所有盛怒，每失去 # 點盛怒便額外賦能 1 次攻擊"
+    },
+    "recover #% of maximum life per maximum rage over # seconds when you warcry while at maximum rage": {
+     "zh_hans": "处于怒火上限并使用战吼时，每有一点怒火上限，在 4 秒内回复 #% 生命上限",
+     "zh_hant": "當你於滿盛怒時戰吼時，會於4秒內根據每1最大盛怒恢復#%最大生命"
+    }
+   },
+   "zh_hans": "裂胆之吼",
+   "zh_hant": "懼吼"
+  },
   "Dream Fragments": {
    "lines": {
     "#% increased mana regeneration rate": {
@@ -3290,6 +3796,40 @@
    },
    "zh_hans": "梦语之痕",
    "zh_hant": "夢語之痕"
+  },
+  "Dreamer's Benediction": {
+   "lines": {
+    "# to evasion rating": {
+     "zh_hans": "+# 点闪避值",
+     "zh_hant": "+#閃避值"
+    },
+    "# to maximum energy shield": {
+     "zh_hans": "+# 能量护盾上限",
+     "zh_hant": "+#最大能量護盾"
+    },
+    "#% increased attribute requirements": {
+     "zh_hans": "属性需求提高 #%",
+     "zh_hant": "增加#%能力值需求"
+    },
+    "#% increased cast speed": {
+     "zh_hans": "施法速度提高 #%",
+     "zh_hant": "增加#%施法速度"
+    },
+    "#% increased mana cost efficiency of curses": {
+     "zh_hans": "诅咒的魔力消耗效能提高 #%",
+     "zh_hant": "增加#%詛咒的魔力消耗效用"
+    },
+    "curse skills have #% increased skill effect duration": {
+     "zh_hans": "诅咒技能的技能效果持续时间延长 #%",
+     "zh_hant": "增加#%詛咒技能的技能效果持續時間"
+    },
+    "grants skill: level # chayula's grasp": {
+     "zh_hans": "获得技能: 等级 13 夏乌拉之握",
+     "zh_hant": "賦予技能: 等級 13 夏烏拉之握"
+    }
+   },
+   "zh_hans": "幻梦者的赐福",
+   "zh_hant": "幻夢者之賜福"
   },
   "Drillneck": {
    "lines": {
@@ -3423,6 +3963,40 @@
    "zh_hans": "暮色守望",
    "zh_hant": "暗暮守夜"
   },
+  "Duskblight": {
+   "lines": {
+    "#% increased armour and evasion": {
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    "#% increased light radius": {
+     "zh_hans": "照亮范围提高 #%",
+     "zh_hant": "增加#%照亮範圍"
+    },
+    "#% increased movement speed": {
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    "#% of armour also applies to chaos damage": {
+     "zh_hans": "+#% 的护甲同样作用于混沌伤害",
+     "zh_hant": "+#%的護甲值也會套用至混沌傷害"
+    },
+    "#% of evasion rating also grants chaos damage reduction": {
+     "zh_hans": "闪避值的 #% 同样提供混沌伤害减免",
+     "zh_hant": "#%的閃避值同時會賦予混沌傷害減免"
+    },
+    "grants skill: impurity": {
+     "zh_hans": "获得技能：不净",
+     "zh_hant": "賦予技能：不淨"
+    },
+    "grants skill: level # impurity": {
+     "zh_hans": "获得技能: 等级 14 不净",
+     "zh_hant": "賦予技能: 等級 14 不淨"
+    }
+   },
+   "zh_hans": "幽暗凋零",
+   "zh_hant": "日落破滅"
+  },
   "Dustbloom": {
    "lines": {
     "#% increased energy shield recharge rate": {
@@ -3519,6 +4093,32 @@
    "zh_hans": "地缚杖",
    "zh_hant": "地縛者"
   },
+  "Edge of Confluence": {
+   "lines": {
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "gain sand-ingrained after inflicting a total of # wind blades": {
+     "zh_hans": "总共施加 # 层风刃后获得沙袭",
+     "zh_hant": "在施加總數為#的疾風刀刃後，獲得沙埋"
+    },
+    "hits from your sand disks inflict # wind blades": {
+     "zh_hans": "你的沙盘击中时会施加 # 层疾风刃",
+     "zh_hant": "你沙盤的擊中會施加#疾風刀刃"
+    },
+    "hits which inflict wind blades on unique targets inflict # wind blades": {
+     "zh_hans": "击中传奇目标并施加风刃时会施加 +# 层风刃",
+     "zh_hant": "會施加疾風刀刃的擊中會為傳奇目標施加+#把疾風刀刃"
+    }
+   },
+   "zh_hans": "汇流之锋",
+   "zh_hant": "匯流之刃"
+  },
   "Edyrn's Tusks": {
    "lines": {
     "# to # physical thorns damage": {
@@ -3604,6 +4204,48 @@
    },
    "zh_hans": "艾尔弗雷",
    "zh_hant": "愛勒弗"
+  },
+  "Elysium": {
+   "lines": {
+    "# to accuracy rating": {
+     "zh_hans": "+# 命中值",
+     "zh_hant": "+#命中值"
+    },
+    "#% increased area of effect": {
+     "zh_hans": "效果区域提高 #%",
+     "zh_hant": "增加#%範圍效果"
+    },
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "#% increased melee strike range with this weapon": {
+     "zh_hans": "此武器的近战打击范围提高 #%",
+     "zh_hant": "此武器增加#%近戰打擊範圍"
+    },
+    "adds # to # physical damage": {
+     "zh_hans": "附加 # - # 物理伤害",
+     "zh_hant": "附加#至#物理傷害"
+    },
+    "breaks # armour on hit": {
+     "zh_hans": "击中时粉碎敌人 # 点护甲",
+     "zh_hant": "擊中時破壞#護甲"
+    },
+    "gain sand-ingrained after using a skill from ready stance": {
+     "zh_hans": "在准备姿态下使用技能后，获得沙袭",
+     "zh_hant": "從準備姿態下使用技能後獲得沙埋"
+    },
+    "grants skill: level # siege of sands": {
+     "zh_hans": "获得技能: 等级 8 沙之围城",
+     "zh_hant": "賦予技能: 等級 8 群沙狂襲"
+    },
+    "grants skill: parry": {
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   },
+   "zh_hans": "极乐世界",
+   "zh_hant": "至福樂土"
   },
   "Empire's Grasp": {
    "lines": {
@@ -3776,6 +4418,52 @@
    },
    "zh_hans": "阿里安的拼凑",
    "zh_hant": "埃里安的鵝卵石"
+  },
+  "Ervig's Cane": {
+   "lines": {
+    "# strength requirement": {
+     "zh_hans": "+# 力量需求",
+     "zh_hant": "+#點力量需求"
+    },
+    "#% increased area of effect": {
+     "zh_hans": "效果区域提高 #%",
+     "zh_hant": "增加#%範圍效果"
+    },
+    "#% increased cast speed": {
+     "zh_hans": "施法速度提高 #%",
+     "zh_hant": "增加#%施法速度"
+    },
+    "#% increased stun buildup": {
+     "zh_hans": "晕眩积蓄值提高 #%",
+     "zh_hant": "增加#%暈眩累積"
+    },
+    "#% more spell physical damage": {
+     "zh_hans": "法术物理伤害总增 #%",
+     "zh_hant": "#%更多法術物理傷害"
+    },
+    "cannot be light stunned while channeling": {
+     "zh_hans": "吟唱时无法被轻度晕眩",
+     "zh_hant": "引導期間無法被輕微暈眩"
+    },
+    "enemies you heavy stun are permanently crushed": {
+     "zh_hans": "被你重度晕眩的敌人永久被碾压",
+     "zh_hant": "被你沉重暈眩的敵人會被永久壓碎"
+    },
+    "enemies you hinder are dazed": {
+     "zh_hans": "被你缓速的敌人陷入恍惚",
+     "zh_hant": "被你阻礙的敵人會目眩"
+    },
+    "grants skill: crushing earth": {
+     "zh_hans": "获得技能: 撕裂大地",
+     "zh_hant": "賦予技能: 破碎大地"
+    },
+    "grants skill: level # fungal terrain": {
+     "zh_hans": "获得技能: 等级 4 真菌地带",
+     "zh_hant": "賦予技能: 等級 4 真菌領域"
+    }
+   },
+   "zh_hans": "厄维格之杖",
+   "zh_hant": "厄維格之杖"
   },
   "Eshtera's Path": {
    "lines": {
@@ -4112,6 +4800,78 @@
    },
    "zh_hans": "乱羽金城",
    "zh_hant": "羽毛堡壘"
+  },
+  "Fellflight": {
+   "lines": {
+    "# to all attributes": {
+     "zh_hans": "+# 全属性",
+     "zh_hant": "+#點全部能力值"
+    },
+    "#% increased chance to shock": {
+     "zh_hans": "感电几率提高 #%",
+     "zh_hant": "增加#%感電機率"
+    },
+    "#% increased flammability magnitude": {
+     "zh_hans": "易燃强度提高 #%",
+     "zh_hant": "增加#%易燃幅度"
+    },
+    "adds # to # fire damage to attacks": {
+     "zh_hans": "攻击附加 # - # 基础火焰伤害",
+     "zh_hant": "攻擊附加#至#火焰傷害"
+    },
+    "adds # to # lightning damage to attacks": {
+     "zh_hans": "攻击附加 # - # 基础闪电伤害",
+     "zh_hant": "攻擊附加#至#閃電傷害"
+    },
+    "feral": {
+     "zh_hans": "狂野",
+     "zh_hant": "蠻野"
+    },
+    "gain # rage per second while sprinting": {
+     "zh_hans": "冲刺时每秒获得 # 点怒火",
+     "zh_hant": "衝刺期間每秒獲得#盛怒"
+    },
+    "gain a power charge every # seconds while sprinting": {
+     "zh_hans": "冲刺时每 # 秒获得一个暴击球",
+     "zh_hant": "衝刺期間每#秒獲得一顆暴擊球"
+    },
+    "grants skill: level # rend": {
+     "zh_hans": "获得技能: 等级 11 龙爪撕裂",
+     "zh_hant": "賦予技能: 等級 11 撕扯"
+    }
+   },
+   "zh_hans": "凶影掠空",
+   "zh_hant": "邪掠"
+  },
+  "Fidelio": {
+   "lines": {
+    "# to dexterity and intelligence": {
+     "zh_hans": "+# 敏捷和智慧",
+     "zh_hant": "+#點敏捷與智慧"
+    },
+    "#% increased evasion and energy shield": {
+     "zh_hans": "闪避与能量护盾提高 #%",
+     "zh_hant": "增加#%閃避和能量護盾"
+    },
+    "chance to deflect hits is lucky if stealth has broken recently": {
+     "zh_hans": "若近期打破过潜行状态，受到偏转击中的几率为幸运",
+     "zh_hant": "若你近期脫離了潛行狀態，你偏斜擊中的機率很幸運"
+    },
+    "grants skill: level # curtain call": {
+     "zh_hans": "获得技能: 等级 13 华丽谢幕",
+     "zh_hant": "賦予技能: 等級 13 終章謝幕"
+    },
+    "surprise enemies in your presence when you break stealth": {
+     "zh_hans": "打破潜行状态时，使在场的敌人惊愕",
+     "zh_hant": "當你脫離潛行時使你存在範圍內的敵人驚嚇"
+    },
+    "trigger curtain call when your marks activate": {
+     "zh_hans": "你的印记激活时，触发谢幕",
+     "zh_hant": "當你的印記啟動時觸發終章謝幕"
+    }
+   },
+   "zh_hans": "费德里奥",
+   "zh_hant": "費德里歐"
   },
   "Fireflower": {
    "lines": {
@@ -4696,6 +5456,40 @@
    "zh_hans": "聚光之石",
    "zh_hant": "巨光譜"
   },
+  "Grasp of Undeath": {
+   "lines": {
+    "# to level of all spell skills": {
+     "zh_hans": "所有法术技能等级 +#",
+     "zh_hant": "+#全部法術技能等級"
+    },
+    "#% increased cast speed": {
+     "zh_hans": "施法速度提高 #%",
+     "zh_hant": "增加#%施法速度"
+    },
+    "grants skill: level # raise husk": {
+     "zh_hans": "获得技能: 等级 7 躯壳复苏",
+     "zh_hant": "賦予技能: 等級 7 喚醒軀殼"
+    },
+    "grants skill: mana drain": {
+     "zh_hans": "获得技能: 魔力吸取",
+     "zh_hant": "賦予技能: 魔力吸取"
+    },
+    "minions have #% reduced maximum life": {
+     "zh_hans": "召唤生物的生命上限降低 #%",
+     "zh_hant": "召喚物減少#%最大生命"
+    },
+    "spells you cast remove #% of your maximum life from a nearby minion to deal #% more damage": {
+     "zh_hans": "你施放的法术会从附近的召唤生物身上移除 #% 的生命上限，使法术造成的伤害总增 #%",
+     "zh_hant": "你施放的法術會從附近一個召喚物身上移除等同於你最大生命 #% 的生命，使該法術造成 #% 更多傷害"
+    },
+    "trigger raise husk if a minion is killed this way": {
+     "zh_hans": "若以此方式击败召唤生物，触发复苏躯壳",
+     "zh_hant": "若一名召喚物以此方式被擊殺，則觸發喚醒軀殼"
+    }
+   },
+   "zh_hans": "不死之握",
+   "zh_hant": "不死之握"
+  },
   "Gravebind": {
    "lines": {
     "#% chance to gain volatility on kill": {
@@ -4771,6 +5565,44 @@
    },
    "zh_hans": "贪婪之拥",
    "zh_hant": "貪婪之擁"
+  },
+  "Greentusk": {
+   "lines": {
+    "# to dexterity": {
+     "zh_hans": "+# 敏捷",
+     "zh_hant": "+#點敏捷"
+    },
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "adds # to # physical damage": {
+     "zh_hans": "附加 # - # 物理伤害",
+     "zh_hant": "附加#至#物理傷害"
+    },
+    "all hits count as consuming the parried debuff while in your main hand": {
+     "zh_hans": "主手装备时，所有击中均视作消耗了被招架减益",
+     "zh_hant": "在主手時，所有擊中皆視為消耗受招架減益效果"
+    },
+    "engage applies parried on hit while in off-hand": {
+     "zh_hans": "副手装备时，迅猛突刺击中时会施加被招架",
+     "zh_hant": "在副手時，無畏突刺在擊中時會施加受招架"
+    },
+    "grants skill: parry": {
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    "hits do not remove the parried debuff while in your main hand": {
+     "zh_hans": "主手装备时，击中时不会移除被招架减益",
+     "zh_hant": "在主手時，擊中不會移除受招架減益效果"
+    },
+    "parried debuff lasts for an additional # second": {
+     "zh_hans": "被招架减益额外持续 +# 秒",
+     "zh_hant": "受招架減益會額外+#秒持續時間"
+    }
+   },
+   "zh_hans": "翠绿獠牙",
+   "zh_hant": "綠獠牙"
   },
   "Greymake": {
    "lines": {
@@ -4958,6 +5790,40 @@
    "zh_hans": "意念之指引之掌",
    "zh_hant": "引導之掌：靈"
   },
+  "Hand of Weeping Black": {
+   "lines": {
+    "allies in your presence deal # to # added attack physical damage": {
+     "zh_hans": "在场的友军附加 # - # 攻击物理伤害",
+     "zh_hant": "處於你存在範圍中的友方造成#至#額外攻擊物理傷害"
+    },
+    "grants skill: skeletal warrior": {
+     "zh_hans": "获得技能: 魔侍武士",
+     "zh_hant": "賦予技能: 骷髏戰士"
+    },
+    "has no spirit": {
+     "zh_hans": "没有可用精魂",
+     "zh_hant": "沒有精魂"
+    },
+    "raise zombie does not consume a corpse or power charge": {
+     "zh_hans": "魔卫复苏不会消耗灵柩或暴击球",
+     "zh_hant": "殭屍復甦不會消耗屍體或暴擊球"
+    },
+    "raised zombies are always empowered": {
+     "zh_hans": "复苏的魔卫必定被强化",
+     "zh_hant": "殭屍復甦總是會被強化"
+    },
+    "raised zombies have infinite duration": {
+     "zh_hans": "复苏的魔卫拥有无限持续时间",
+     "zh_hant": "殭屍復甦擁有無限的持續時間"
+    },
+    "take physical damage equal to #% of your maximum life plus maximum energy shield when you raise a zombie": {
+     "zh_hans": "复苏魔卫时，受到等同于你生命上限与能量护盾上限之和 #% 的物理伤害",
+     "zh_hant": "當你復甦一名殭屍時，承受等同於你#%最大生命和最大能量護盾的物理傷害"
+    }
+   },
+   "zh_hans": "漆黑鸣泣之手",
+   "zh_hant": "潸黯之手"
+  },
   "Hand of Wisdom and Action": {
    "lines": {
     "# to dexterity": {
@@ -5138,6 +6004,36 @@
    "zh_hans": "英雄的悲歌",
    "zh_hant": "英雄悲劇"
   },
+  "Hiltless": {
+   "lines": {
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "attacks that consume blood-soaked deal # to # added physical damage per # blood loss on you": {
+     "zh_hans": "你每有 10 点失血，消耗浸血的攻击附加 # 到 # 点物理伤害",
+     "zh_hant": "你每擁有10失血，會消耗血浸的攻擊即造成#至#附加物理傷害"
+    },
+    "physical damage taken this way causes blood loss": {
+     "zh_hans": "以此方式受到的物理伤害会造成失血",
+     "zh_hant": "以此方式承受的物理傷害會造成失血"
+    },
+    "take physical damage equal to #% of your maximum life when you use an attack": {
+     "zh_hans": "你使用攻击时，受到等同于你生命上限 #% 的物理伤害",
+     "zh_hant": "當你使用攻擊時，承受等同於你最大生命 #% 的物理傷害"
+    },
+    "you are blood-soaked": {
+     "zh_hans": "你处于浸血状态",
+     "zh_hant": "你被血浸"
+    }
+   },
+   "zh_hans": "无击",
+   "zh_hant": "長卷"
+  },
   "Hinekora's Sight": {
    "lines": {
     "# to accuracy rating": {
@@ -5168,6 +6064,40 @@
    "zh_hans": "辛格拉的凝视",
    "zh_hant": "悉妮蔻拉之眼"
   },
+  "Hinekora's Will": {
+   "lines": {
+    "# to all attributes": {
+     "zh_hans": "+# 全属性",
+     "zh_hant": "+#點全部能力值"
+    },
+    "# to level of all spell skills": {
+     "zh_hans": "所有法术技能等级 +#",
+     "zh_hant": "+#全部法術技能等級"
+    },
+    "#% chance for recouped life or mana to have #% increased recoup speed": {
+     "zh_hans": "有 #% 的几率使吸纳的生命或魔力的吸纳速度提高 #%",
+     "zh_hant": "#% 機率使補償的生命或魔力擁有增加 #% 補償速度"
+    },
+    "#% of damage taken recouped as life": {
+     "zh_hans": "将所受伤害的#%吸纳为生命",
+     "zh_hant": "承受的#%傷害補償為生命"
+    },
+    "#% of damage taken recouped as mana": {
+     "zh_hans": "将所受伤害的#%吸纳为魔力",
+     "zh_hant": "承受的#%傷害補償為魔力"
+    },
+    "grants skill: level # future-past": {
+     "zh_hans": "获得技能: 等级 11 未来的过去",
+     "zh_hant": "賦予技能: 等級 11 未來昔日"
+    },
+    "skills have #% chance to not expend their cooldowns when used": {
+     "zh_hans": "使用技能时有 #% 的几率不消耗冷却次数",
+     "zh_hant": "使用技能時有#%機率不消耗其冷卻時間"
+    }
+   },
+   "zh_hans": "辛格拉的旨意",
+   "zh_hant": "悉妮蔻拉之志"
+  },
   "Hoghunt": {
    "lines": {
     "# to strength": {
@@ -5194,7 +6124,7 @@
    "zh_hans": "猎猪大棒",
    "zh_hant": "獵豬"
   },
-  "Horns of Bynden": {
+  "Horns of Brynden": {
    "lines": {
     "# to armour": {
      "zh_hans": "+# 护甲",
@@ -5618,32 +6548,6 @@
    "zh_hans": "靛蓝之冠",
    "zh_hant": "地印之環"
   },
-  "Infernoclasp": {
-   "lines": {
-    "# to armour": {
-     "zh_hans": "+# 护甲",
-     "zh_hant": "+#護甲值"
-    },
-    "# to strength": {
-     "zh_hans": "+# 力量",
-     "zh_hant": "+#點力量"
-    },
-    "#% to fire resistance": {
-     "zh_hans": "火焰抗性 +#%",
-     "zh_hant": "+#%火焰抗性"
-    },
-    "#% to maximum fire resistance": {
-     "zh_hans": "+#% 火焰抗性上限",
-     "zh_hant": "+#%最大火焰抗性"
-    },
-    "has # charm slots": {
-     "zh_hans": "具有 # 个咒符位",
-     "zh_hant": "有#個護符欄位"
-    }
-   },
-   "zh_hans": "狱焰之握",
-   "zh_hant": "地獄之握"
-  },
   "Ingenuity": {
    "lines": {
     "#% increased bonuses gained from left equipped ring": {
@@ -5902,6 +6806,40 @@
    "zh_hans": "冈姆的壮志",
    "zh_hant": "岡姆的壯志"
   },
+  "Kaom's Roots": {
+   "lines": {
+    "# to maximum life": {
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    "cannot be knocked back": {
+     "zh_hans": "无法被击退",
+     "zh_hant": "不能被擊退"
+    },
+    "cannot be light stunned": {
+     "zh_hans": "无法被轻度晕眩",
+     "zh_hant": "不會被輕微暈眩"
+    },
+    "consume # crushing pressure to trigger mountain's wake every # seconds while moving": {
+     "zh_hans": "移动时每 # 秒消耗 1 层碾迫并触发山岳醒觉",
+     "zh_hant": "移動時每#秒消耗1層猛碎壓迫以觸發山巔甦醒"
+    },
+    "gain # crushing pressure every # seconds while stationary, up to a maximum of #": {
+     "zh_hans": "静止时每 # 秒获得 1 层碾迫，最多 15 层",
+     "zh_hant": "處於靜止狀態時，每#秒獲得1層猛碎壓迫，最多15層"
+    },
+    "grants skill: level # mountain's wake": {
+     "zh_hans": "获得技能: 等级 13 山岳之醒",
+     "zh_hant": "賦予技能: 等級 13 山嶺復甦"
+    },
+    "your speed is unaffected by slows": {
+     "zh_hans": "你的速度不受减速效果影响",
+     "zh_hant": "你的速度不受緩速影響"
+    }
+   },
+   "zh_hans": "冈姆的稳重之靴",
+   "zh_hant": "岡姆的穩重之靴"
+  },
   "Keelhaul": {
    "lines": {
     "#% increased mana recovery from flasks": {
@@ -6015,32 +6953,6 @@
    },
    "zh_hans": "败兴灾星",
    "zh_hant": "掃興之人"
-  },
-  "Kingsguard": {
-   "lines": {
-    "# to maximum life": {
-     "zh_hans": "+# 生命上限",
-     "zh_hant": "+#最大生命"
-    },
-    "# to maximum mana": {
-     "zh_hans": "+# 魔力上限",
-     "zh_hant": "+#最大魔力"
-    },
-    "#% reduced endurance charge duration": {
-     "zh_hans": "耐力球持续时间降低 #%",
-     "zh_hant": "減少#%耐力球持續時間"
-    },
-    "#% to all elemental resistances": {
-     "zh_hans": "所有元素抗性 +#%",
-     "zh_hant": "+#%全元素抗性"
-    },
-    "recover #% of maximum life for each endurance charge consumed": {
-     "zh_hans": "每消耗一个耐力球，回复 #% 生命",
-     "zh_hant": "每消耗一顆耐力球，恢復#%生命"
-    }
-   },
-   "zh_hans": "皇家卫甲",
-   "zh_hant": "皇家衛甲"
   },
   "Kitoko's Current": {
    "lines": {
@@ -6546,6 +7458,52 @@
    "zh_hans": "马赫索托之诈",
    "zh_hant": "瑪哈薩多的陰謀"
   },
+  "Makoto": {
+   "lines": {
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "#% increased parried debuff magnitude": {
+     "zh_hans": "被招架减益状态强度提高 #%",
+     "zh_hant": "增加#%受招架減益效果的幅度"
+    },
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "gain # entropic wasting every # seconds if you haven't perfectly timed a skill recently": {
+     "zh_hans": "若你近期未以完美时机使用技能，每 # 秒获得 1 层熵能耗散",
+     "zh_hant": "若你近期並未捕捉技能的完美時機，每#秒獲得1熵蝕"
+    },
+    "grants skill: level # perfect draw": {
+     "zh_hans": "获得技能: 等级 15 完美引弓",
+     "zh_hant": "賦予技能: 等級 15 完美拔刀"
+    },
+    "local sheath displays as if one handed [#]": {
+     "zh_hans": "local sheath displays as if one handed [1]",
+     "zh_hant": "local sheath displays as if one handed [1]"
+    },
+    "lose all entropic wasting when you perfectly time a skill": {
+     "zh_hans": "你以完美时机使用技能时，失去全部熵能耗散",
+     "zh_hant": "當你在完美時機下使用技能時，失去所有熵蝕"
+    },
+    "play makoto chaos slash effects on strikes [#]": {
+     "zh_hans": "play makoto chaos slash effects on strikes [1]",
+     "zh_hant": "play makoto chaos slash effects on strikes [1]"
+    },
+    "sword skills convert #% of physical damage to chaos damage": {
+     "zh_hans": "剑技能将 #% 的物理伤害转化为混沌伤害",
+     "zh_hant": "劍技能會將#%的物理傷害轉換為混沌傷害"
+    },
+    "take # chaos damage per second per entropic wasting while not on low life": {
+     "zh_hans": "未处于低血时，每层熵能耗散每秒受到 # 点混沌伤害",
+     "zh_hant": "當你不為貧血時，每1熵蝕會使你每秒承受#混沌傷害"
+    }
+   },
+   "zh_hans": "诚之刃",
+   "zh_hant": "誠"
+  },
   "Maligaro's Virtuosity": {
    "lines": {
     "# to dexterity": {
@@ -6923,6 +7881,44 @@
    "zh_hans": "沉默之雷",
    "zh_hant": "沉默之雷"
   },
+  "Molten Tenet": {
+   "lines": {
+    "# to armour": {
+     "zh_hans": "+# 护甲",
+     "zh_hant": "+#護甲值"
+    },
+    "# to strength": {
+     "zh_hans": "+# 力量",
+     "zh_hant": "+#點力量"
+    },
+    "#% of armour also applies to fire damage": {
+     "zh_hans": "+#% 的护甲同样作用于火焰伤害",
+     "zh_hant": "+#%的護甲值也會套用至火焰傷害"
+    },
+    "#% of fire damage prevented recouped as life": {
+     "zh_hans": "将避免的火焰伤害的 #% 吸纳为生命",
+     "zh_hant": "被避免的#%火焰傷害會補償為生命"
+    },
+    "#% to fire resistance": {
+     "zh_hans": "火焰抗性 +#%",
+     "zh_hant": "+#%火焰抗性"
+    },
+    "enemies in your presence gain #% of their physical damage as extra fire damage": {
+     "zh_hans": "在场的敌人获得等同于物理伤害 #% 的额外火焰伤害",
+     "zh_hant": "你存在範圍內的敵人擁有等同於其#%物理傷害的額外火焰傷害"
+    },
+    "gain #% of physical damage as extra fire damage": {
+     "zh_hans": "获得等同于#%物理伤害的额外火焰伤害",
+     "zh_hant": "獲得等同於#%物理傷害的額外火焰傷害"
+    },
+    "has # charm slots": {
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    }
+   },
+   "zh_hans": "熔火信条",
+   "zh_hant": "熔火信條"
+  },
   "Morior Invictus": {
    "lines": {
     "#% increased armour, evasion and energy shield": {
@@ -7173,6 +8169,48 @@
    "zh_hans": "夜临",
    "zh_hant": "夜墜"
   },
+  "Nighthowl": {
+   "lines": {
+    "# to maximum energy shield": {
+     "zh_hans": "+# 能量护盾上限",
+     "zh_hant": "+#最大能量護盾"
+    },
+    "# to maximum life": {
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    "#% increased movement speed while sprinting": {
+     "zh_hans": "奔跑时移动速度提高 #%",
+     "zh_hant": "衝刺時增加#%移動速度"
+    },
+    "#% to cold resistance": {
+     "zh_hans": "冰霜抗性 +#%",
+     "zh_hant": "+#%冰冷抗性"
+    },
+    "adds # to # cold damage to attacks": {
+     "zh_hans": "攻击附加 # - # 基础冰霜伤害",
+     "zh_hant": "攻擊附加#至#冰冷傷害"
+    },
+    "every rage also grants #% increased freeze buildup": {
+     "zh_hans": "每点怒火同样使冻结积蓄值提高 #%",
+     "zh_hant": "每一盛怒同時會增加#%冰凍累積"
+    },
+    "feral": {
+     "zh_hans": "狂野",
+     "zh_hant": "蠻野"
+    },
+    "grants skill: level # shred": {
+     "zh_hans": "获得技能: 等级 11 狼爪撕裂",
+     "zh_hant": "賦予技能: 等級 11 裂碎"
+    },
+    "hits that freeze targets always inflict bleeding": {
+     "zh_hans": "冻结目标的击中必定施加流血",
+     "zh_hant": "會冰凍目標的擊中總是會施加流血"
+    }
+   },
+   "zh_hans": "月夜长啸",
+   "zh_hant": "夜嚎"
+  },
   "Nightscale": {
    "lines": {
     "# to intelligence": {
@@ -7226,6 +8264,36 @@
    },
    "zh_hans": "夜鳞",
    "zh_hant": "夜鱗"
+  },
+  "Nightwalker": {
+   "lines": {
+    "# to evasion rating": {
+     "zh_hans": "+# 点闪避值",
+     "zh_hant": "+#閃避值"
+    },
+    "# to maximum energy shield": {
+     "zh_hans": "+# 能量护盾上限",
+     "zh_hant": "+#最大能量護盾"
+    },
+    "#% increased damage with ambushing skills": {
+     "zh_hans": "伏击技能的伤害提高 #%",
+     "zh_hant": "增加#%伏擊技能的傷害"
+    },
+    "#% increased movement speed": {
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    "#% increased movement speed while in stealth": {
+     "zh_hans": "潜行时移动速度提高 #%",
+     "zh_hant": "潛行時增加#%移動速度"
+    },
+    "grants skill: level # shadowstep": {
+     "zh_hans": "获得技能: 等级 2 暗影步",
+     "zh_hant": "賦予技能: 等級 2 潛影步伐"
+    }
+   },
+   "zh_hans": "循影步",
+   "zh_hant": "夜行者"
   },
   "Nocturne": {
    "lines": {
@@ -7459,6 +8527,44 @@
    "zh_hans": "原初之罪",
    "zh_hant": "原罪"
   },
+  "Oro's Sacrifice": {
+   "lines": {
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "adds # to # fire damage": {
+     "zh_hans": "附加 # - # 火焰伤害",
+     "zh_hant": "附加#至#火焰傷害"
+    },
+    "bejewelled": {
+     "zh_hans": "镶嵌宝石",
+     "zh_hant": "滿飾"
+    },
+    "gain # frenzy charge every # second while at maximum sacrificial flame": {
+     "zh_hans": "奉献之焰达到上限时，每 # 秒获得 1 个狂怒球",
+     "zh_hant": "處於最大獻祭之火層數時，每#秒獲得1顆狂怒球"
+    },
+    "gain #% of damage as extra fire damage per sacrificial flame": {
+     "zh_hans": "每有一层奉献之焰，获得等同于伤害 #% 的额外火焰伤害",
+     "zh_hant": "每層獻祭之火會獲得等同於#%傷害的額外火焰傷害"
+    },
+    "grants skill: level # infernal step": {
+     "zh_hans": "获得技能: 等级 13 地狱阔步",
+     "zh_hant": "賦予技能: 等級 13 煉獄步伐"
+    },
+    "hits with this weapon always ignite targets that are on full life": {
+     "zh_hans": "使用该武器击中时必定点燃满血目标",
+     "zh_hant": "以此武器造成的擊中總是會點燃滿血的目標"
+    },
+    "no physical damage": {
+     "zh_hans": "没有物理伤害",
+     "zh_hant": "無物理傷害"
+    }
+   },
+   "zh_hans": "欧罗的贡品",
+   "zh_hant": "歐羅的貢品"
+  },
   "Painter's Servant": {
    "lines": {
     "#% of elemental damage converted to cold damage": {
@@ -7508,6 +8614,24 @@
    },
    "zh_hans": "画师之侍",
    "zh_hant": "畫家的侍從"
+  },
+  "Pale Sovereign's Demand": {
+   "lines": {
+    "grants # random greater affinity": {
+     "zh_hans": "Grants (0-1) random Greater Affinity",
+     "zh_hant": "Grants (0-1) random Greater Affinity"
+    },
+    "grants a random lesser affinity": {
+     "zh_hans": "Grants a random Lesser Affinity",
+     "zh_hant": "Grants a random Lesser Affinity"
+    },
+    "grants a random moderate affinity": {
+     "zh_hans": "Grants a random Moderate Affinity",
+     "zh_hant": "Grants a random Moderate Affinity"
+    }
+   },
+   "zh_hans": "苍白王谕",
+   "zh_hant": "蒼白君主的號令"
   },
   "Palm of the Dreamer": {
    "lines": {
@@ -7572,6 +8696,40 @@
    },
    "zh_hans": "贱民之拥",
    "zh_hant": "草民之擁"
+  },
+  "Penance": {
+   "lines": {
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "#% increased projectile speed": {
+     "zh_hans": "投射物速度提高 #%",
+     "zh_hant": "增加#%投射物速度"
+    },
+    "#% reduced attack speed": {
+     "zh_hans": "攻击速度降低 #%",
+     "zh_hant": "減少#%攻擊速度"
+    },
+    "enemies killed with this weapon explode, dealing #% of their maximum life as physical damage per impale on them to targets within # metres": {
+     "zh_hans": "被此武器击败的敌人会爆炸，并且该敌人身上每有一层穿刺，对 2 米范围内的目标造成等同于其生命上限 #% 的物理伤害",
+     "zh_hant": "使用此武器擊殺的敵人會爆炸，使 2 公尺內的目標每有一層穿刺，即造成等同於其#%最大生命的物理傷害"
+    },
+    "grants skill: graven stakes": {
+     "zh_hans": "获得技能: 刻纹尖桩",
+     "zh_hant": "賦予技能: 銘文樁矢"
+    },
+    "inactive ammunition skills overload a bolt every second": {
+     "zh_hans": "未激活的弹药技能每秒超载一支弩箭",
+     "zh_hant": "未啟用的彈藥技能會每秒過載裝填一發箭矢"
+    },
+    "you can apply # maximum impales on targets": {
+     "zh_hans": "你可以对目标施加的穿刺上限 +#",
+     "zh_hant": "+#你可以在目標身上施加的最大穿刺數量"
+    }
+   },
+   "zh_hans": "悔恨",
+   "zh_hant": "贖罪"
   },
   "Perandus Seal": {
    "lines": {
@@ -7722,6 +8880,40 @@
    },
    "zh_hans": "毒疫之指",
    "zh_hant": "瘟疫之指"
+  },
+  "Pledge of Absolution": {
+   "lines": {
+    "#% increased armour and evasion": {
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    "#% increased armour break duration": {
+     "zh_hans": "护甲破损持续时间延长 #%",
+     "zh_hant": "增加#%護甲破壞持續時間"
+    },
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "break your armour equal to #% of physical damage you deal with hits": {
+     "zh_hans": "你的护甲粉碎时，粉碎量等同于你击中造成的物理伤害的 #%",
+     "zh_hant": "造成擊中時破壞你自身的護甲，效果等同於#%物理傷害"
+    },
+    "gain deflection rating equal to #% of missing armour": {
+     "zh_hans": "获得等同于 #% 损失护甲的偏转值",
+     "zh_hant": "獲得等同於#%失去護甲的偏斜值"
+    },
+    "hits against you break armour equal to #% of physical damage": {
+     "zh_hans": "对你造成的击中会粉碎护甲，粉碎量等同于物理伤害的 #%",
+     "zh_hant": "你承受的擊中會破壞等同於#%物理傷害的護甲"
+    },
+    "you have divine strikes while your armour is fully broken": {
+     "zh_hans": "你的护甲被完全粉碎时，获得至圣打击",
+     "zh_hant": "當你的護甲被完全破壞時擁有神聖打擊"
+    }
+   },
+   "zh_hans": "净罪誓约",
+   "zh_hant": "赦免宣言"
   },
   "Polcirkeln": {
    "lines": {
@@ -8143,6 +9335,40 @@
    "zh_hans": "寒锋之卫",
    "zh_hant": "寒鋒之衛"
   },
+  "Redbeak": {
+   "lines": {
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "#% increased damage while on low life": {
+     "zh_hans": "伤害在低血时提高 #%",
+     "zh_hant": "貧血狀態時增加#%傷害"
+    },
+    "#% to critical hit chance": {
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    "adds # to # physical damage": {
+     "zh_hans": "附加 # - # 物理伤害",
+     "zh_hant": "附加#至#物理傷害"
+    },
+    "grants skill: parry": {
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    "redbeak sword glows red [#]": {
+     "zh_hans": "redbeak sword glows red [1]",
+     "zh_hant": "redbeak sword glows red [1]"
+    },
+    "you count as on low life if you reached low life in the past # seconds": {
+     "zh_hans": "若你在过去 # 秒内曾达到低血，则仍被视为处于低血",
+     "zh_hant": "若你在過去#秒內達到貧血狀態，你視為處於貧血狀態"
+    }
+   },
+   "zh_hans": "赤红短刃",
+   "zh_hant": "赤紅短刃"
+  },
   "Redblade Banner": {
    "lines": {
     "# to strength": {
@@ -8249,6 +9475,40 @@
    "zh_hans": "赫耀导体",
    "zh_hant": "紅焰導體"
   },
+  "Reins of the Lord": {
+   "lines": {
+    "# to maximum life": {
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    "#% increased armour": {
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    "#% increased magnitude of bleeding you inflict": {
+     "zh_hans": "你造成的流血强度提高 #%",
+     "zh_hant": "增加#%你所施加之流血的幅度"
+    },
+    "#% of skill mana costs converted to life costs": {
+     "zh_hans": "技能的魔力消耗的 #% 转化为生命消耗",
+     "zh_hant": "#%技能魔力消耗轉換為生命消耗"
+    },
+    "#% reduced additional life loss from corrupted blood": {
+     "zh_hans": "腐化之血造成的额外生命损失降低 #%",
+     "zh_hant": "減少#%來自腐化之血的額外生命失去"
+    },
+    "losing life causes you to gain that much corrupted blood": {
+     "zh_hans": "损失生命时，你会获得等量的腐化之血",
+     "zh_hant": "失去生命會使你獲得等量的腐化之血"
+    },
+    "when corrupted blood reaches half your maximum life, remove it to gain petrified blood": {
+     "zh_hans": "当腐化之血达到你生命上限的一半时，可将其移除并获得赤血凝结",
+     "zh_hant": "當腐化之血抵達你最大生命的一半時，將其移除以獲得石化之血"
+    }
+   },
+   "zh_hans": "君王之缰",
+   "zh_hant": "君主之韁"
+  },
   "Revered Resin": {
    "lines": {
     "# to maximum life": {
@@ -8312,6 +9572,44 @@
    },
    "zh_hans": "幻梦曲",
    "zh_hant": "綺夢"
+  },
+  "Riptide": {
+   "lines": {
+    "# to dexterity": {
+     "zh_hans": "+# 敏捷",
+     "zh_hant": "+#點敏捷"
+    },
+    "#% increased freeze buildup inflicted on parried targets": {
+     "zh_hans": "对被招架目标施加的冻结积蓄提高 #%",
+     "zh_hant": "增加#%施加於被招架目標的冰凍累積"
+    },
+    "#% to critical hit chance": {
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    "adds # to # cold damage": {
+     "zh_hans": "附加 # - # 冰霜伤害",
+     "zh_hant": "附加#至#冰冷傷害"
+    },
+    "gain #% of damage as extra cold damage against frozen targets": {
+     "zh_hans": "敌人被冻结时，获得等同于伤害 #% 的额外冰霜伤害",
+     "zh_hant": "對冰凍目標獲得等同於#%傷害的額外冰冷傷害"
+    },
+    "grants skill: level # tasalio's charge": {
+     "zh_hans": "获得技能: 等级 15 塔萨里奥之冲刺",
+     "zh_hant": "賦予技能: 等級 15 塔薩里奧的衝鋒"
+    },
+    "grants skill: spear throw": {
+     "zh_hans": "获得技能: 战矛飞掷",
+     "zh_hant": "賦予技能: 長矛投擲"
+    },
+    "strikes are ancestrally boosted, no more than once every # seconds": {
+     "zh_hans": "打击获得先祖加持，每 # 秒最多获得一次",
+     "zh_hant": "打擊會受到先祖強化，每 # 秒最多一次"
+    }
+   },
+   "zh_hans": "激流猎手",
+   "zh_hant": "碎浪"
   },
   "Rise of the Phoenix": {
    "lines": {
@@ -8472,6 +9770,44 @@
    },
    "zh_hans": "瑞斯拉萨的线圈",
    "zh_hant": "瑞斯拉薩之纏"
+  },
+  "Sable Edge": {
+   "lines": {
+    "# to level of all melee skills": {
+     "zh_hans": "所有近战技能等级 +#",
+     "zh_hant": "全部近戰技能的等級+#"
+    },
+    "# to strength and dexterity": {
+     "zh_hans": "+# 力量和敏捷",
+     "zh_hant": "+#點力量與敏捷"
+    },
+    "#% increased attack speed while leeching": {
+     "zh_hans": "生命偷取时攻击速度提高 #%",
+     "zh_hant": "增加#%偷取時攻擊速度"
+    },
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "bleeding you inflict deals damage #% faster": {
+     "zh_hans": "你造成的流血伤害生效速度加快 #%",
+     "zh_hant": "你造成的流血傷害加速#%"
+    },
+    "grants skill: level # feasting blade": {
+     "zh_hans": "获得技能: 等级 15 噬血之刃",
+     "zh_hant": "賦予技能: 等級 15 狂宴之刃"
+    },
+    "leeches #% of physical damage as life": {
+     "zh_hans": "物理伤害的 #% 转化为生命偷取",
+     "zh_hant": "以#%物理傷害偷取生命"
+    },
+    "life leech effects are not removed when unreserved life is filled": {
+     "zh_hans": "未保留的生命全满时不移除生命偷取效果",
+     "zh_hant": "未保留的生命已滿時，生命偷取效果不會被移除"
+    }
+   },
+   "zh_hans": "玄锋",
+   "zh_hant": "漆黑之刃"
   },
   "Sacred Flame": {
    "lines": {
@@ -8815,6 +10151,52 @@
    "zh_hans": "禁语",
    "zh_hant": "禁語"
   },
+  "Screamcatcher": {
+   "lines": {
+    "# to intelligence": {
+     "zh_hans": "+# 智慧",
+     "zh_hant": "+#點智慧"
+    },
+    "# to level of all physical spell skills": {
+     "zh_hans": "所有物理法术技能等级 +#",
+     "zh_hant": "+#全部物理法術技能等級"
+    },
+    "#% increased pin buildup": {
+     "zh_hans": "定身积蓄值提高 #%",
+     "zh_hant": "增加#%釘身累積"
+    },
+    "#% more spell damage": {
+     "zh_hans": "法术伤害总增 #%",
+     "zh_hant": "#%更多法術傷害"
+    },
+    "deal no elemental damage": {
+     "zh_hans": "无法造成元素伤害",
+     "zh_hant": "不能造成元素傷害"
+    },
+    "debuffs you inflict have #% increased slow magnitude": {
+     "zh_hans": "你造成的减益的减速强度提高 #%",
+     "zh_hant": "你施加的減益效果增加#%緩速幅度"
+    },
+    "enemies pinned by you are pacified": {
+     "zh_hans": "被你定身的敌人获得平静",
+     "zh_hant": "被你釘身的敵人會被平靜"
+    },
+    "grants skill: level # eternal screams": {
+     "zh_hans": "获得技能: 等级 12 无尽尖啸",
+     "zh_hant": "賦予技能: 等級 12 永恆尖嘯"
+    },
+    "grants skill: unleash": {
+     "zh_hans": "获得技能: 释出",
+     "zh_hant": "賦予技能: 釋放"
+    },
+    "trigger eternal screams when you pin a target": {
+     "zh_hans": "你定身目标时，触发永恒尖啸",
+     "zh_hant": "當你釘身一名目標時觸發永恆尖嘯"
+    }
+   },
+   "zh_hans": "囚啸之杖",
+   "zh_hant": "捕嘯者"
+  },
   "Sculpted Suffering": {
    "lines": {
     "#% increased attack speed": {
@@ -8979,6 +10361,42 @@
    "zh_hans": "毒蛇的训诫",
    "zh_hant": "巨蛇教誨"
   },
+  "Seske's Spoon": {
+   "lines": {
+    "#% increased critical hit chance with ambushing skills": {
+     "zh_hans": "伏击技能的暴击率提高 #%",
+     "zh_hant": "伏擊技能增加#%暴擊率"
+    },
+    "#% to critical hit chance": {
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    "adds # to # physical damage": {
+     "zh_hans": "附加 # - # 物理伤害",
+     "zh_hant": "附加#至#物理傷害"
+    },
+    "hits daze enemies that are on full life": {
+     "zh_hans": "击中满血的敌人会使其恍惚",
+     "zh_hant": "擊中會使滿血的敵人目眩"
+    },
+    "recover # mana when you kill an enemy with a critical hit": {
+     "zh_hans": "使用暴击击败敌人时，回复 # 点魔力",
+     "zh_hant": "當你以暴擊擊殺一名敵人時，恢復#魔力"
+    }
+   },
+   "zh_hans": "塞丝克的汤匙",
+   "zh_hant": "瑟絲可的湯匙"
+  },
+  "Seven-League Step": {
+   "lines": {
+    "#% increased movement speed": {
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    }
+   },
+   "zh_hans": "神行靴",
+   "zh_hant": "盟誓之跡"
+  },
   "Shackles of the Wretched": {
    "lines": {
     "#% increased armour and energy shield": {
@@ -9067,6 +10485,44 @@
    "zh_hans": "藏锋",
    "zh_hant": "香克戈涅"
   },
+  "Shattered Moon": {
+   "lines": {
+    "#% chance to inflict bleeding on critical hit with spells": {
+     "zh_hans": "法术暴击击中时有 #% 的几率施加流血",
+     "zh_hant": "以法術暴擊時有#%機率施加流血"
+    },
+    "#% more spell cold damage": {
+     "zh_hans": "法术冰霜伤害总增 #%",
+     "zh_hant": "#%更多法術冰冷傷害"
+    },
+    "aggravate bleeding on targets you freeze": {
+     "zh_hans": "使你冻结的目标身上的流血效果变为恶性",
+     "zh_hant": "使你冰凍目標身上的流血加劇"
+    },
+    "cold damage also contributes to bleeding magnitude": {
+     "zh_hans": "冰霜伤害也作用于流血强度",
+     "zh_hant": "冰冷傷害同時會貢獻至流血幅度"
+    },
+    "grants skill: arohongui's bloodmoon": {
+     "zh_hans": "获得技能: 亚欧红古的血月",
+     "zh_hant": "賦予技能: 艾蘿紅薇的血月"
+    },
+    "grants skill: level # bloodmoon crystals": {
+     "zh_hans": "获得技能: 等级 11 血月晶体",
+     "zh_hant": "賦予技能: 等級 11 血月結晶"
+    },
+    "grants skill: shard of winter": {
+     "zh_hans": "获得技能: 凛冬碎片",
+     "zh_hant": "賦予技能: 凜冬裂片"
+    },
+    "trigger blood moon crystals on hitting a bleeding and frozen target": {
+     "zh_hans": "击中同时流血和冻结的目标时，触发血月水晶",
+     "zh_hant": "會於擊中一名流血和冰凍的目標時觸發血月結晶"
+    }
+   },
+   "zh_hans": "裂月",
+   "zh_hant": "破碎之月"
+  },
   "Shavronne's Satchel": {
    "lines": {
     "# to intelligence": {
@@ -9097,6 +10553,36 @@
    "zh_hans": "薛朗的背包",
    "zh_hant": "薛朗的背包"
   },
+  "Shiversting": {
+   "lines": {
+    "#% increased freeze buildup": {
+     "zh_hans": "冻结积蓄值提高 #%",
+     "zh_hant": "增加#%冰凍累積"
+    },
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "adds # to # cold damage": {
+     "zh_hans": "附加 # - # 冰霜伤害",
+     "zh_hant": "附加#至#冰冷傷害"
+    },
+    "cannot be frozen": {
+     "zh_hans": "无法被冻结",
+     "zh_hant": "無法被冰凍"
+    },
+    "grants skill: level # arctic cyclone": {
+     "zh_hans": "获得技能: 等级 2 极寒旋风斩",
+     "zh_hant": "賦予技能: 等級 2 極地冰旋"
+    },
+    "leeches #% of physical damage as mana": {
+     "zh_hans": "物理伤害的 #% 转化为魔力偷取",
+     "zh_hant": "以#%物理傷害偷取魔力"
+    }
+   },
+   "zh_hans": "寒光剑",
+   "zh_hant": "寒光劍"
+  },
   "Shyaba": {
    "lines": {
     "# dexterity requirement": {
@@ -9126,6 +10612,44 @@
    },
    "zh_hans": "席亚巴",
    "zh_hant": "沙阿巴"
+  },
+  "Siegebreaker": {
+   "lines": {
+    "# seconds to minion revival timer when you cast bunkerbuster": {
+     "zh_hans": "施放堡垒粉碎者时，召唤生物复活计时器 -# 秒",
+     "zh_hant": "施放掩體爆彈時-#秒復甦召喚物的倒數"
+    },
+    "# to maximum life": {
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    "# to strength": {
+     "zh_hans": "+# 力量",
+     "zh_hant": "+#點力量"
+    },
+    "#% reduced charm charges used": {
+     "zh_hans": "使用的咒符充能降低 #%",
+     "zh_hant": "減少#%護符充能使用"
+    },
+    "grants skill: level # bunkerbuster": {
+     "zh_hans": "获得技能: 等级 12 地堡克星",
+     "zh_hant": "賦予技能: 等級 12 掩體爆彈"
+    },
+    "has # charm slots": {
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    "minions have #% increased maximum life": {
+     "zh_hans": "召唤生物的生命上限提高 #%",
+     "zh_hant": "召喚物增加#%最大生命"
+    },
+    "minions regenerate #% of maximum life per second": {
+     "zh_hans": "召唤生物每秒回复 #% 生命",
+     "zh_hant": "召喚物每秒回復#%最大生命"
+    }
+   },
+   "zh_hans": "突围者",
+   "zh_hant": "突圍"
   },
   "Sierran Inheritance": {
    "lines": {
@@ -9443,6 +10967,40 @@
    "zh_hans": "蛇穴",
    "zh_hant": "蛇巢"
   },
+  "Solerai's Radiance": {
+   "lines": {
+    "# to armour": {
+     "zh_hans": "+# 护甲",
+     "zh_hant": "+#護甲值"
+    },
+    "#% increased light radius": {
+     "zh_hans": "照亮范围提高 #%",
+     "zh_hant": "增加#%照亮範圍"
+    },
+    "#% to fire resistance": {
+     "zh_hans": "火焰抗性 +#%",
+     "zh_hant": "+#%火焰抗性"
+    },
+    "grants skill: level # blazing glare": {
+     "zh_hans": "获得技能: 等级 11 炽燃怒视",
+     "zh_hant": "賦予技能: 等級 11 怒炎之視"
+    },
+    "has # charm slots": {
+     "zh_hans": "具有 # 个咒符位",
+     "zh_hant": "有#個護符欄位"
+    },
+    "ignites you inflict on blinded targets deal damage #% faster": {
+     "zh_hans": "你对被致盲的目标施加的点燃造成伤害的速度提高 #%",
+     "zh_hant": "加快#%你施加於被致盲目標上的點燃造成傷害的速度"
+    },
+    "targets blinded by you cannot inflict damaging ailments": {
+     "zh_hans": "被你致盲的目标无法施加伤害性异常状态",
+     "zh_hant": "被你致盲的目標無法施加傷害型異常狀態"
+    }
+   },
+   "zh_hans": "索瑞的辉光",
+   "zh_hant": "索拉萊的輝耀"
+  },
   "Solus Ipse": {
    "lines": {
     "# to maximum mana": {
@@ -9468,6 +11026,32 @@
    },
    "zh_hans": "形单影只",
    "zh_hant": "唯我論"
+  },
+  "Sorrowshroud": {
+   "lines": {
+    "# to dexterity": {
+     "zh_hans": "+# 敏捷",
+     "zh_hant": "+#點敏捷"
+    },
+    "#% increased critical hit chance with ambushing skills": {
+     "zh_hans": "伏击技能的暴击率提高 #%",
+     "zh_hant": "伏擊技能增加#%暴擊率"
+    },
+    "#% increased evasion and energy shield": {
+     "zh_hans": "闪避与能量护盾提高 #%",
+     "zh_hant": "增加#%閃避和能量護盾"
+    },
+    "shade duration is infinite": {
+     "zh_hans": "幽影持续时间为无限",
+     "zh_hant": "幽影擁有無限的持續時間"
+    },
+    "shades cannot be damaged by enemies while you have no equipped helmet": {
+     "zh_hans": "当你没有已装备的头盔时，幽影不会受到敌人伤害",
+     "zh_hant": "當你沒有裝備頭盔時，幽影無法受到敵人的傷害"
+    }
+   },
+   "zh_hans": "哀痛裹纱",
+   "zh_hant": "哀傷幽影"
   },
   "Soul Mantle": {
    "lines": {
@@ -9528,6 +11112,36 @@
    },
    "zh_hans": "灵魂羁绊",
    "zh_hant": "靈魂束縛"
+  },
+  "Spinehail": {
+   "lines": {
+    "#% increased reservation efficiency of minion skills": {
+     "zh_hans": "召唤生物技能的保留效能提高 #%",
+     "zh_hant": "召喚物技能增加#%保留效用"
+    },
+    "#% surpassing chance to pierce a target": {
+     "zh_hans": "穿透目标的溢出几率 +#%",
+     "zh_hant": "有+#%滿溢機率穿透一個目標"
+    },
+    "bow attacks sacrifice a random reviving minion to fire # additional arrows": {
+     "zh_hans": "弓类攻击献祭一个随机的可复活召唤生物，并额外发射 # 支箭矢",
+     "zh_hant": "弓攻擊會獻祭一名隨機的復甦召喚物以發射#枚額外箭矢"
+    },
+    "bow attacks that sacrifice a minion are pinning": {
+     "zh_hans": "献祭召唤生物的弓类攻击会定身敌人",
+     "zh_hant": "獻祭了一名召喚物的弓攻擊會施加釘身"
+    },
+    "bow attacks that sacrifice a minion gain #% of damage as extra physical damage": {
+     "zh_hans": "献祭召唤生物的弓类攻击获得等同于 #% 伤害的额外物理伤害",
+     "zh_hant": "獻祭了一名召喚物的弓攻擊會獲得等同於#%傷害的額外物理傷害"
+    },
+    "minions revive #% faster": {
+     "zh_hans": "召唤生物的复活速度加快 #%",
+     "zh_hant": "召喚物的復甦速度加快#%"
+    }
+   },
+   "zh_hans": "棘刺冰雹",
+   "zh_hant": "脊雹"
   },
   "Spire of Ire": {
    "lines": {
@@ -9666,6 +11280,36 @@
    },
    "zh_hans": "人格分裂",
    "zh_hant": "人格分裂"
+  },
+  "Stalwart Ode": {
+   "lines": {
+    "# to maximum energy shield": {
+     "zh_hans": "+# 能量护盾上限",
+     "zh_hant": "+#最大能量護盾"
+    },
+    "#% increased evasion rating": {
+     "zh_hans": "闪避值提高 #%",
+     "zh_hant": "增加#%閃避值"
+    },
+    "#% to all elemental resistances": {
+     "zh_hans": "所有元素抗性 +#%",
+     "zh_hant": "+#%全元素抗性"
+    },
+    "gain # magic barrier when you inflict parried": {
+     "zh_hans": "施加被招架时获得 1 层魔法屏障",
+     "zh_hant": "當你施加受招架時獲得1魔法護盾"
+    },
+    "grants skill: parry": {
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    },
+    "prevent #% of damage from deflected hits while you have a magic barrier": {
+     "zh_hans": "当你有魔法屏障时，抵挡 +#% 的偏转击中伤害",
+     "zh_hant": "當你擁有魔法護盾時，避免來自承受偏斜擊中的+#%傷害"
+    }
+   },
+   "zh_hans": "坚毅颂歌",
+   "zh_hant": "堅毅頌歌"
   },
   "Starkonja's Head": {
    "lines": {
@@ -10132,6 +11776,36 @@
    "zh_hans": "荒坟寄主",
    "zh_hant": "遺塚居民"
   },
+  "The Biting Gale": {
+   "lines": {
+    "# to maximum life": {
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    "#% increased armour": {
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    "#% to all elemental resistances": {
+     "zh_hans": "所有元素抗性 +#%",
+     "zh_hant": "+#%全元素抗性"
+    },
+    "#% to amount of damage prevented by deflection": {
+     "zh_hans": "偏转阻挡的伤害#%",
+     "zh_hant": "#%偏斜抵禦傷害量"
+    },
+    "deflect all hits you take while you have endurance charges": {
+     "zh_hans": "拥有耐力球时偏转所受的全部击中",
+     "zh_hant": "當你擁有耐力球時，偏斜所有你承受的擊中"
+    },
+    "lose # endurance charge when you take damage from a deflected hit": {
+     "zh_hans": "受到偏转击中伤害时失去 # 个耐力球",
+     "zh_hant": "當你承受一次偏斜的擊中時，失去#個耐力球"
+    }
+   },
+   "zh_hans": "刺骨狂风",
+   "zh_hant": "噬咬狂風"
+  },
   "The Black Cat": {
    "lines": {
     "#% increased duration": {
@@ -10336,6 +12010,32 @@
    "zh_hans": "挖掘者",
    "zh_hant": "掘地者"
   },
+  "The Celestial Brace": {
+   "lines": {
+    "#% increased armour": {
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    "#% increased block chance": {
+     "zh_hans": "格挡几率提高 #%",
+     "zh_hant": "增加#%格擋機率"
+    },
+    "adds # to # physical damage to attacks": {
+     "zh_hans": "攻击附加 # - # 物理伤害",
+     "zh_hant": "攻擊附加#至#物理傷害"
+    },
+    "gain fortified when you block a hit while your shield is raised": {
+     "zh_hans": "举起盾牌时，格挡击中会使你获得护体",
+     "zh_hant": "你舉盾期間格擋擊中時獲得護體"
+    },
+    "your armour cannot be broken": {
+     "zh_hans": "你的护甲无法被粉碎",
+     "zh_hant": "你的護甲無法被破壞"
+    }
+   },
+   "zh_hans": "天界拥怀",
+   "zh_hant": "眾星援護"
+  },
   "The Coming Calamity": {
    "lines": {
     "# to maximum life": {
@@ -10399,28 +12099,6 @@
    },
    "zh_hans": "血誓",
    "zh_hant": "血誓"
-  },
-  "The Dancing Mirage": {
-   "lines": {
-    "#% increased evasion and energy shield": {
-     "zh_hans": "闪避与能量护盾提高 #%",
-     "zh_hant": "增加#%閃避和能量護盾"
-    },
-    "#% increased evasion rating if you have been hit recently": {
-     "zh_hans": "若你近期内被击中，则闪避值提高 #%",
-     "zh_hant": "若你近期被擊中，增加#%閃避值"
-    },
-    "#% less damage taken if you have not been hit recently": {
-     "zh_hans": "若你近期内未被击中，则受到的伤害总降 #%",
-     "zh_hant": "若你近期沒有被擊中，承受#%更少傷害"
-    },
-    "#% to lightning resistance": {
-     "zh_hans": "闪电抗性 +#%",
-     "zh_hant": "+#%閃電抗性"
-    }
-   },
-   "zh_hans": "跃舞蜃影",
-   "zh_hant": "舞動幻影"
   },
   "The Dark Defiler": {
    "lines": {
@@ -10649,6 +12327,48 @@
    "zh_hans": "溃灭之阵",
    "zh_hant": "殞落之形"
   },
+  "The Flame of Hope": {
+   "lines": {
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "adds # to # fire damage": {
+     "zh_hans": "附加 # - # 火焰伤害",
+     "zh_hant": "附加#至#火焰傷害"
+    },
+    "avatar of fire": {
+     "zh_hans": "火之化身",
+     "zh_hant": "火之化身"
+    },
+    "enemies that stay within # metres for # seconds": {
+     "zh_hans": "在 2 米范围内停留 0.5 秒的其他敌人身上",
+     "zh_hant": "0.5 秒的其他敵人"
+    },
+    "grants skill: level # blazing vortex": {
+     "zh_hans": "获得技能: 等级 12 炽焰漩涡",
+     "zh_hant": "賦予技能: 等級 12 燃焰漩渦"
+    },
+    "ignites inflicted with this weapon spread to other": {
+     "zh_hans": "使用该战斗武器施加的点燃会扩散至",
+     "zh_hant": "由此武器施加的點燃會擴散至在2 公尺內停留"
+    },
+    "ignites you inflict deal damage #% faster": {
+     "zh_hans": "你造成的点燃的伤害生效速度加快 #%",
+     "zh_hant": "加快#%你造成的點燃造成傷害的速度"
+    },
+    "modifiers which make ignite deal damage faster also affect how quickly it spreads": {
+     "zh_hans": "修正点燃并使其造成伤害速度更快的词缀同样影响其扩散速度",
+     "zh_hant": "使點燃更快造成傷害的詞綴同時會影響其擴散的速度"
+    },
+    "targets can be affected by # of your poisons at the same time": {
+     "zh_hans": "目标可以同时受到你造成的 +# 个中毒效果影响",
+     "zh_hant": "目標可同時受到你的+#個中毒影響"
+    }
+   },
+   "zh_hans": "希望之火",
+   "zh_hant": "希望之火"
+  },
   "The Flesh Poppet": {
    "lines": {
     "# to all attributes": {
@@ -10704,6 +12424,36 @@
    },
    "zh_hans": "狂獠饰带",
    "zh_hant": "憤恨飾帶"
+  },
+  "The Hallowed Monarch": {
+   "lines": {
+    "# to all attributes": {
+     "zh_hans": "+# 全属性",
+     "zh_hant": "+#點全部能力值"
+    },
+    "#% increased armour and energy shield": {
+     "zh_hans": "护甲与能量护盾提高 #%",
+     "zh_hant": "增加#%護甲值和能量護盾"
+    },
+    "#% increased light radius": {
+     "zh_hans": "照亮范围提高 #%",
+     "zh_hant": "增加#%照亮範圍"
+    },
+    "#% to all elemental resistances": {
+     "zh_hans": "所有元素抗性 +#%",
+     "zh_hant": "+#%全元素抗性"
+    },
+    "grants skill: level # holyflame link": {
+     "zh_hans": "获得技能: 等级 13 圣焰羁绊",
+     "zh_hant": "賦予技能: 等級 13 連結：聖焰"
+    },
+    "on killing a rare monster, a random linked minion gains its modifiers for # seconds": {
+     "zh_hans": "击败稀有怪物时，一个随机受到羁绊的召唤生物获得其词缀，持续 # 秒",
+     "zh_hant": "擊殺一名稀有怪物時，一名隨機的已連結召喚物會獲得其詞綴，持續#秒"
+    }
+   },
+   "zh_hans": "圣洁君临",
+   "zh_hant": "受祈聖君"
   },
   "The Hammer of Faith": {
    "lines": {
@@ -10764,6 +12514,36 @@
    },
    "zh_hans": "空洞面罩",
    "zh_hant": "聖潔面具"
+  },
+  "The Honoured Dead": {
+   "lines": {
+    "# to maximum life": {
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    "#% increased armour and evasion": {
+     "zh_hans": "护甲与闪避提高 #%",
+     "zh_hant": "增加#%護甲值和閃避"
+    },
+    "#% increased movement speed": {
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    "#% to chaos resistance": {
+     "zh_hans": "混沌抗性 +#%",
+     "zh_hant": "+#%混沌抗性"
+    },
+    "critical hits break # armour": {
+     "zh_hans": "暴击击中会粉碎 # 点护甲",
+     "zh_hant": "暴擊會破壞#護甲"
+    },
+    "targets you fully armour break count as on full life": {
+     "zh_hans": "被你完全粉碎护甲的目标视作满血",
+     "zh_hant": "被你完全破壞護甲的敵人視為滿血"
+    }
+   },
+   "zh_hans": "以死为荣",
+   "zh_hant": "光榮死者"
   },
   "The Infinite Pursuit": {
    "lines": {
@@ -10916,6 +12696,90 @@
    },
    "zh_hans": "攫命",
    "zh_hant": "致命抽取"
+  },
+  "The Leviathan": {
+   "lines": {
+    "# to spirit": {
+     "zh_hans": "+# 精魂",
+     "zh_hant": "+#精魂"
+    },
+    "#% increased armour": {
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    "#% to fire and cold resistances": {
+     "zh_hans": "+#% 火焰与冰霜抗性",
+     "zh_hant": "+#%火焰與冰冷抗性"
+    },
+    "gain # leviathan scale every # seconds": {
+     "zh_hans": "每 # 秒获得 1 层利维坦之铠",
+     "zh_hant": "每#秒獲得1層利維坦鱗片"
+    },
+    "gain # leviathan scales for each endurance charge you consume": {
+     "zh_hans": "每消耗一个耐力球获得 # 层利维坦之铠",
+     "zh_hant": "每消耗一顆耐力球，獲得#層利維坦鱗片"
+    },
+    "you have no lightning resistance": {
+     "zh_hans": "你没有闪电抗性",
+     "zh_hant": "你沒有閃電抗性"
+    }
+   },
+   "zh_hans": "海怪",
+   "zh_hant": "利維坦"
+  },
+  "The Master's Reach": {
+   "lines": {
+    "# to intelligence": {
+     "zh_hans": "+# 智慧",
+     "zh_hant": "+#點智慧"
+    },
+    "# to maximum life": {
+     "zh_hans": "+# 生命上限",
+     "zh_hant": "+#最大生命"
+    },
+    "#% increased armour and energy shield": {
+     "zh_hans": "护甲与能量护盾提高 #%",
+     "zh_hant": "增加#%護甲值和能量護盾"
+    },
+    "#% increased cooldown recovery rate": {
+     "zh_hans": "冷却回复速度提高 #%",
+     "zh_hant": "增加#%冷卻時間恢復率"
+    },
+    "#% less damage taken while on low life": {
+     "zh_hans": "低血时受到的伤害总降 #%",
+     "zh_hant": "貧血時造成#%更少攻擊傷害"
+    },
+    "#% more global evasion rating and energy shield": {
+     "zh_hans": "全局闪避值与能量护盾总增 #%",
+     "zh_hant": "#%更多全域閃避值和能量護盾"
+    },
+    "#% of damage taken from enemies with an open weakness recouped as life": {
+     "zh_hans": "将所受来自带有弱点暴露敌人 #% 的伤害吸纳为生命",
+     "zh_hant": "承受來自擁有暴露破綻敵人的#%傷害會補償為生命"
+    },
+    "#% of damage taken from enemies with an open weakness recouped as life and energy shield": {
+     "zh_hans": "将所受来自带有弱点暴露敌人 #% 的伤害吸纳为生命和能量护盾",
+     "zh_hant": "承受來自擁有暴露破綻敵人的#%傷害會補償為生命和能量護盾"
+    },
+    "eat a soul when you hit an enemy with an open weakness": {
+     "zh_hans": "击中带有弱点暴露的敌人时，吞噬一个灵魂",
+     "zh_hant": "當你擊中一名擁有暴露破綻時吞噬一個靈魂"
+    },
+    "grants skill: level # untether": {
+     "zh_hans": "获得技能: 等级 15 深渊心爆",
+     "zh_hant": "賦予技能: 等級 15 解脫"
+    },
+    "reveal weaknesses against rare and unique enemies": {
+     "zh_hans": "对稀有和传奇敌人揭示弱点",
+     "zh_hant": "使稀有和傳奇敵人暴露弱點"
+    },
+    "unique reveal weakness art variation [#]": {
+     "zh_hans": "unique reveal weakness art variation [1]",
+     "zh_hant": "unique reveal weakness art variation [1]"
+    }
+   },
+   "zh_hans": "主宰之握",
+   "zh_hant": "主宰之觸"
   },
   "The Mutable Star": {
    "lines": {
@@ -11134,6 +12998,40 @@
    "source": "poe2db-page",
    "zh_hans": "征途之士"
   },
+  "The Sands of Time": {
+   "lines": {
+    "#% increased cast speed for each different non-instant spell you've cast recently": {
+     "zh_hans": "近期每施放一个不同的非瞬发法术，施法速度提高 #%",
+     "zh_hant": "你近期每施放一個不同的非瞬發法術，增加#%施法速度"
+    },
+    "#% increased mana regeneration rate per # reserved spirit": {
+     "zh_hans": "每有 10 点已保留的精魂，魔力再生速度提高 #%",
+     "zh_hant": "每10保留精魂，增加#%魔力回復率"
+    },
+    "#% increased spell damage per # unreserved spirit": {
+     "zh_hans": "每有 10 点未保留的精魂，法术伤害提高 #%",
+     "zh_hant": "每10未保留的精魂，即增加#%法術傷害"
+    },
+    "#% reduced spirit": {
+     "zh_hans": "该装备精魂降低 #%",
+     "zh_hant": "減少#%精魂"
+    },
+    "grants skill: level # suspend in time": {
+     "zh_hans": "获得技能: 等级 14 时空凝滞",
+     "zh_hant": "賦予技能: 等級 14 時禁凝滯"
+    },
+    "grants skill: transience": {
+     "zh_hans": "获得技能: 刹那",
+     "zh_hant": "賦予技能: 瞬息"
+    },
+    "trigger suspend in time on casting a spell": {
+     "zh_hans": "施放法术时，触发时空凝滞",
+     "zh_hant": "在施放法術時觸發時禁凝滯"
+    }
+   },
+   "zh_hans": "时之沙",
+   "zh_hant": "時間之砂"
+  },
   "The Searing Touch": {
    "lines": {
     "#% increased cast speed": {
@@ -11330,6 +13228,52 @@
    "zh_hans": "元素之章",
    "zh_hant": "元素之章"
   },
+  "The Thaumic Draw": {
+   "lines": {
+    "# to maximum mana": {
+     "zh_hans": "+# 魔力上限",
+     "zh_hant": "+#最大魔力"
+    },
+    "#% increased arrow speed": {
+     "zh_hans": "箭矢速度提高 #%",
+     "zh_hant": "增加#%箭矢速度"
+    },
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "#% increased mana recovery from flasks": {
+     "zh_hans": "药剂的魔力回复提高 #%",
+     "zh_hant": "增加#%藥劑的魔力恢復"
+    },
+    "benefits granted by archmage also apply to attacks": {
+     "zh_hans": "大法师提供的加成同样作用于攻击",
+     "zh_hant": "魔幻賦予的加成同時會套用至攻擊"
+    },
+    "benefits granted by mana tempest also apply to attacks": {
+     "zh_hans": "魔力风暴提供的加成同样作用于攻击",
+     "zh_hant": "魔力暴風賦予的加成同時會套用至攻擊"
+    },
+    "grants skill: level # archmage": {
+     "zh_hans": "获得技能: 等级 14 大法师",
+     "zh_hant": "賦予技能: 等級 14 大法師"
+    },
+    "grants skill: level # mana tempest": {
+     "zh_hans": "获得技能: 等级 14 魔力风暴",
+     "zh_hant": "賦予技能: 等級 14 魔力暴風"
+    },
+    "leeches #% of physical damage as mana": {
+     "zh_hans": "物理伤害的 #% 转化为魔力偷取",
+     "zh_hant": "以#%物理傷害偷取魔力"
+    },
+    "mana leech recovers based on lightning damage as well as physical damage": {
+     "zh_hans": "魔力偷取回复量由闪电伤害和物理伤害决定",
+     "zh_hant": "魔力偷取恢復同時會基於閃電和物理傷害"
+    }
+   },
+   "zh_hans": "奇术引弦",
+   "zh_hant": "奇術凝矢"
+  },
   "The Three Dragons": {
    "lines": {
     "#% increased evasion and energy shield": {
@@ -11493,6 +13437,70 @@
    },
    "zh_hans": "悲泣之壁",
    "zh_hant": "哀嚎之牆"
+  },
+  "The Wanderer": {
+   "lines": {
+    "# to ailment threshold": {
+     "zh_hans": "异常状态阈值 +#",
+     "zh_hant": "+#至元素異常狀態門檻"
+    },
+    "#% increased experience gain": {
+     "zh_hans": "获得的经验值提高 #%",
+     "zh_hant": "增加#%獲得的經驗"
+    },
+    "#% reduced experience gained per # player levels": {
+     "zh_hans": "每有 5 级玩家等级，获得的经验值降低 #%",
+     "zh_hant": "每5玩家等級，即減少#%經驗值獲取"
+    },
+    "ignore all movement penalties from armour": {
+     "zh_hans": "无视护甲所带来的移动速度降低效果",
+     "zh_hant": "無視穿著護甲所帶來的護甲移動懲罰"
+    },
+    "wayfarer": {
+     "zh_hans": "远行者",
+     "zh_hant": "旅行者"
+    },
+    "you cannot increase the rarity of items found": {
+     "zh_hans": "你无法提高物品稀有度",
+     "zh_hant": "你不能增加掉落物品稀有度"
+    }
+   },
+   "zh_hans": "游荡者",
+   "zh_hant": "漂泊旅者"
+  },
+  "The Watcher in the Dark": {
+   "lines": {
+    "# to level of all minion skills": {
+     "zh_hans": "所有召唤生物技能等级 +#",
+     "zh_hant": "+#全部召喚物技能等級"
+    },
+    "# to spirit": {
+     "zh_hans": "+# 精魂",
+     "zh_hant": "+#精魂"
+    },
+    "#% reduced cast speed": {
+     "zh_hans": "施法速度降低 #%",
+     "zh_hant": "減少#%施法速度"
+    },
+    "grants skill: abyssal pact": {
+     "zh_hans": "获得技能: 深渊契约",
+     "zh_hant": "賦予技能: 深淵冥約"
+    },
+    "grants skill: level # lightless stalker": {
+     "zh_hans": "获得技能: 等级 15 暗光潜行者",
+     "zh_hant": "賦予技能: 等級 15 黯光懼靈"
+    },
+    "minions deal #% increased damage": {
+     "zh_hans": "召唤生物的伤害提高 #%",
+     "zh_hant": "增加#%召喚物造成的傷害"
+    },
+    "minions explode on death, dealing #% of their maximum life as physical damage to enemies within # metres": {
+     "zh_hans": "召唤生物死亡时爆炸，并对 2 米范围内的敌人造成等同于生命上限 #% 的物理伤害",
+     "zh_hant": "召喚物死亡時爆炸，對2公尺內的敵人造成等同於其#%最大生命的物理傷害"
+    }
+   },
+   "zh_hans": "黑暗守望者",
+   "zh_hant": "黑暗中的看守者"
   },
   "The Whispering Ice": {
    "lines": {
@@ -11721,6 +13729,36 @@
    },
    "zh_hans": "巨人灾星甲胄",
    "zh_hant": "泰坦腐化重騎兵"
+  },
+  "Torchoak Step": {
+   "lines": {
+    "#% increased armour": {
+     "zh_hans": "护甲提高 #%",
+     "zh_hant": "增加#%護甲值"
+    },
+    "#% increased movement speed": {
+     "zh_hans": "移动速度提高 #%",
+     "zh_hant": "增加#%移動速度"
+    },
+    "#% increased totem placement speed": {
+     "zh_hans": "你的图腾放置速度提高 #%",
+     "zh_hant": "增加#%圖騰設置速度"
+    },
+    "#% to fire resistance": {
+     "zh_hans": "火焰抗性 +#%",
+     "zh_hant": "+#%火焰抗性"
+    },
+    "totems gain fire thorns damage equal to #% of their maximum life": {
+     "zh_hans": "图腾获得等同于其生命上限 #% 的火焰荆棘伤害",
+     "zh_hant": "圖騰獲得等同於其#%最大生命的火焰荊棘傷害"
+    },
+    "your totems ignite enemies within a radius of # metres as though dealing base fire damage equal to #% of their maximum life": {
+     "zh_hans": "你的图腾会点燃 2 米范围内的敌人，视作造成等同于其生命上限 #% 的基础火焰伤害",
+     "zh_hant": "你的圖騰會點燃範圍2公尺內的敵人，視同造成等同於其#%最大生命的基礎火焰傷害"
+    }
+   },
+   "zh_hans": "火柳胫甲",
+   "zh_hant": "火柳之步"
   },
   "Trampletoe": {
    "lines": {
@@ -12326,6 +14364,78 @@
    "zh_hans": "警戒凝视",
    "zh_hant": "警戒之視"
   },
+  "Vile Communion": {
+   "lines": {
+    "# to intelligence": {
+     "zh_hans": "+# 智慧",
+     "zh_hant": "+#點智慧"
+    },
+    "# to level of all chaos spell skills": {
+     "zh_hans": "所有混沌法术技能等级 +#",
+     "zh_hant": "+#全部混沌法術技能等級"
+    },
+    "consume all power charges every # seconds to cause mana flasks to gain # flask charges per power charge consumed": {
+     "zh_hans": "每 8 秒消耗所有暴击球，每消耗一个暴击球，魔力药剂获得 # 点药剂充能",
+     "zh_hant": "每8秒消耗所有暴擊球，以使所有魔力藥劑根據每一消耗的暴擊球獲得#藥劑充能"
+    },
+    "mana flasks gain # charges per second": {
+     "zh_hans": "魔力药剂每秒获得 # 次充能",
+     "zh_hant": "魔力藥劑每秒獲得#充能"
+    },
+    "that spell deals #% more chaos damage over time per flask charge removed this way": {
+     "zh_hans": "以此方式每移除一点药剂充能，该法术造成的混沌持续伤害总增 #%",
+     "zh_hant": "該法術會根據每1以此方式移除的藥劑充能，而造成#%更多混沌持續傷害"
+    },
+    "when you cast a spell, set a mana flask with greater than #% of maximum charges remaining to #%": {
+     "zh_hans": "你施放法术时，将剩余充能超过 50% 的魔力药剂的充能设为 50%",
+     "zh_hant": "當你施放法術時，將一個當前充能大於50%最大充能量的魔力藥劑充能設為50%"
+    }
+   },
+   "zh_hans": "邪血圣餐",
+   "zh_hant": "穢惡聖餐"
+  },
+  "Viper's Pledge": {
+   "lines": {
+    "#% chance to inflict bleeding on hit": {
+     "zh_hans": "击中有 #% 的几率造成流血",
+     "zh_hant": "擊中時有#%機率造成流血"
+    },
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "#% increased presence area of effect": {
+     "zh_hans": "在场范围提高 #%",
+     "zh_hant": "增加#%存在範圍的範圍效果"
+    },
+    "#% to critical hit chance": {
+     "zh_hans": "暴击几率 +#%",
+     "zh_hant": "+#%暴擊率"
+    },
+    "ambushing hits with this weapon inflict corrupted blood on": {
+     "zh_hans": "伏击使用此武器击中会在击中时",
+     "zh_hant": "以此武器造成的伏擊擊中會於擊中時施加"
+    },
+    "grants skill: level # blood sacrifice": {
+     "zh_hans": "获得技能: 等级 10 鲜血献祭",
+     "zh_hant": "賦予技能: 等級 10 鮮血獻祭"
+    },
+    "hit equal to #% of damage dealt": {
+     "zh_hans": "施加等同于所造成伤害 #% 的腐化之血",
+     "zh_hant": "等同於#%造成傷害的腐化之血"
+    },
+    "projectiles from dagger skills can chain from any number of bleeding targets": {
+     "zh_hans": "匕首技能的投射物可从任意数量的流血目标处连锁",
+     "zh_hant": "來自匕首技能的投射物可以從任意數量的流血目標連鎖"
+    },
+    "regenerate # life per second per # corrupted blood removed by your hits recently": {
+     "zh_hans": "近期你的击中每移除 10 点腐化之血，每秒回复 # 点生命",
+     "zh_hant": "你近期每以擊中移除10腐化之血，即每秒回復#生命"
+    }
+   },
+   "zh_hans": "毒蛇之誓",
+   "zh_hant": "毒蛇之誓"
+  },
   "Vis Mortis": {
    "lines": {
     "# to maximum mana": {
@@ -12435,6 +14545,32 @@
    },
    "zh_hans": "魔暴之痕",
    "zh_hant": "魔暴之痕"
+  },
+  "Vow of Naoma": {
+   "lines": {
+    "#% increased evasion and energy shield": {
+     "zh_hans": "闪避与能量护盾提高 #%",
+     "zh_hant": "增加#%閃避和能量護盾"
+    },
+    "#% increased evasion rating if you have been hit recently": {
+     "zh_hans": "若你近期内被击中，则闪避值提高 #%",
+     "zh_hant": "若你近期被擊中，增加#%閃避值"
+    },
+    "#% less damage taken if you have not been hit recently": {
+     "zh_hans": "若你近期内未被击中，则受到的伤害总降 #%",
+     "zh_hant": "若你近期沒有被擊中，承受#%更少傷害"
+    },
+    "#% to lightning resistance": {
+     "zh_hans": "闪电抗性 +#%",
+     "zh_hant": "+#%閃電抗性"
+    },
+    "grants skill: level # dancing mirages": {
+     "zh_hans": "获得技能: 等级 8 蜃景之舞",
+     "zh_hant": "賦予技能: 等級 8 舞砂影"
+    }
+   },
+   "zh_hans": "娜奥玛之誓",
+   "zh_hant": "納歐瑪之誓"
   },
   "Waistgate": {
    "lines": {
@@ -12670,6 +14806,56 @@
    "zh_hans": "乐土之窗",
    "zh_hant": "通往天堂之窗"
   },
+  "Windripper": {
+   "lines": {
+    "#% increased attack speed": {
+     "zh_hans": "攻击速度提高 #%",
+     "zh_hant": "增加#%攻擊速度"
+    },
+    "#% increased magnitude of non-damaging ailments you inflict": {
+     "zh_hans": "你造成的非伤害性异常状态强度提高 #%",
+     "zh_hant": "增加#%你所施加之非傷害型異常狀態的幅度"
+    },
+    "#% increased physical damage": {
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    "#% reduced projectile range": {
+     "zh_hans": "投射物射程降低 #%",
+     "zh_hant": "減少#%投射物範圍"
+    },
+    "#% to maximum quality": {
+     "zh_hans": "品质上限 +#%",
+     "zh_hant": "+#%最大品質"
+    },
+    "gain #% of damage as extra cold damage": {
+     "zh_hans": "获得等同于#%伤害的额外冰霜伤害",
+     "zh_hant": "獲得等同於傷害#%的額外冰冷傷害"
+    },
+    "gain #% of damage as extra lightning damage": {
+     "zh_hans": "获得等同于#%伤害的额外闪电伤害",
+     "zh_hant": "獲得等同於傷害#%的額外閃電傷害"
+    },
+    "grants skill: level # perfect squall": {
+     "zh_hans": "获得技能: 等级 14 完美风暴",
+     "zh_hant": "賦予技能: 等級 14 完美颮風"
+    },
+    "hits with this weapon penetrate infinite cold resistance of chilled monsters": {
+     "zh_hans": "使用该武器击中时无限穿透冰缓怪物的冰霜抗性",
+     "zh_hant": "以此武器所造成的擊中會穿透冰緩怪物無限的冰冷抗性"
+    },
+    "hits with this weapon penetrate infinite lightning resistance of shocked monsters": {
+     "zh_hans": "使用该武器击中时无限穿透感电怪物的闪电抗性",
+     "zh_hant": "以此武器造成的擊中會穿透感電怪物無限的閃電抗性"
+    },
+    "repeatable attacks have #% chance to repeat an additional time": {
+     "zh_hans": "可重复的攻击有 #% 的几率额外重复一次",
+     "zh_hant": "可重複攻擊有#%機率額外重複一次"
+    }
+   },
+   "zh_hans": "裂风",
+   "zh_hant": "裂風"
+  },
   "Windscream": {
    "lines": {
     "# to intelligence": {
@@ -12725,6 +14911,36 @@
    },
    "zh_hans": "凯琳飞翼",
    "zh_hant": "凱林之翼"
+  },
+  "Winter's Bite": {
+   "lines": {
+    "#% less freeze duration on enemies": {
+     "zh_hans": "敌人被冻结的持续时间总降 #%",
+     "zh_hant": "#%更少作用於敵人的冰凍持續時間"
+    },
+    "adds # to # cold damage": {
+     "zh_hans": "附加 # - # 冰霜伤害",
+     "zh_hant": "附加#至#冰冷傷害"
+    },
+    "freezes targets with opening blows": {
+     "zh_hans": "起手打击会冻结目标",
+     "zh_hant": "起手打擊目標時造成冰凍"
+    },
+    "hits with this weapon impale frozen enemies # times": {
+     "zh_hans": "使用此武器击中时会穿刺冻结的敌人 # 次",
+     "zh_hant": "以此武器所造成的擊中會穿刺冰凍敵人#次"
+    },
+    "no physical damage": {
+     "zh_hans": "没有物理伤害",
+     "zh_hant": "無物理傷害"
+    },
+    "treat cold damage as though it was physical for determining impale magnitude": {
+     "zh_hans": "计算穿刺强度时，将冰霜伤害视作物理伤害",
+     "zh_hant": "判定穿刺幅度時會將冰冷傷害視同為物理"
+    }
+   },
+   "zh_hans": "寒冬噬咬",
+   "zh_hant": "寒冬嚙蝕"
   },
   "Wondertrap": {
    "lines": {
