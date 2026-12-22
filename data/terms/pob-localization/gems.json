@@ -7,6 +7,12 @@
    "zh_hans": "恒远魔蛊",
    "zh_hant": "永久咒術"
   },
+  "Metadata/Items/Gems/SkillGemAbyssalPact": {
+   "en": "Abyssal Pact",
+   "grantedEffectId": "AbyssalPactPlayer",
+   "zh_hans": "深渊契约",
+   "zh_hant": "深淵冥約"
+  },
   "Metadata/Items/Gems/SkillGemAcrimonySupport": {
    "en": "Acrimony",
    "grantedEffectId": "SupportAcrimonyPlayer",
@@ -7464,8 +7470,13 @@
   "zh_hans",
   "zh_hant"
  ],
- "pob_commit": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
+ "pob_commit": "4ca8cb203a5220c38c9be970bf7124c62391b790",
  "skills": {
+  "AbyssalPactPlayer": {
+   "en": "Abyssal Pact",
+   "zh_hans": "深渊契约",
+   "zh_hant": "深淵冥約"
+  },
   "AcidicConcoctionPlayer": {
    "en": "Acidic Concoction",
    "zh_hans": "酸性灵药",

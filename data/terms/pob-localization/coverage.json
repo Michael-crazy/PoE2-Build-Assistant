@@ -47,7 +47,7 @@
    "poe2db-page": 49,
    "tencent-trade": 12
   },
-  "matched": 1179,
+  "matched": 1180,
   "missing": 64,
   "missing_ascendancy_or_default": 11,
   "missing_ids": [
@@ -174,10 +174,9 @@
    "Unleash",
    "Vaal Standard"
   ],
-  "pob_total": 1243,
-  "poe2db_only": 108,
+  "pob_total": 1244,
+  "poe2db_only": 107,
   "poe2db_only_names": [
-   "Abyssal Pact",
    "Adhesive Grenades III",
    "Aftershock III",
    "Ancestral Call III",
@@ -287,7 +286,7 @@
    "[DNT] Wendigo's Pareidolia"
   ],
   "skills_ambiguous": 0,
-  "skills_by_granted_effect": 1179,
+  "skills_by_granted_effect": 1180,
   "zh_hans_english_names": [],
   "zh_hans_from_zh_hant": 0
  },
@@ -1880,26 +1879,26 @@
   "line_index": {
    "ambiguous": 4,
    "keys": 579,
-   "opposite_verb": 1223,
+   "opposite_verb": 1236,
    "poe2db_tables": {
     "poe2db-tree": 1172,
-    "poe2db-uniques": 273
+    "poe2db-uniques": 423
    },
    "tencent_trade": {
-    "from_tencent_trade": 869,
-    "pob_keys_without_poe2db": 2952,
-    "skill_levels_from_gem_names": 942,
+    "from_tencent_trade": 877,
+    "pob_keys_without_poe2db": 3130,
+    "skill_levels_from_gem_names": 943,
     "trade_ambiguous": 7,
-    "trade_only_keys": 2295,
+    "trade_only_keys": 2287,
     "trade_templates": 3648
    },
-   "zh_tw_fallback": 1227
+   "zh_tw_fallback": 1220
   },
   "matched": 2648,
   "missing": 7333,
   "pob_total": 10173,
   "poe2db_only": 359,
-  "zh_hans_from_zh_hant": 1227
+  "zh_hans_from_zh_hant": 1220
  },
  "passives": {
   "ambiguous": 0,
@@ -2513,7 +2512,7 @@
   "zh_hans_from_previous_tree": 6528,
   "zh_hans_from_zh_hant": 848
  },
- "pob_commit": "2e216b11fc941eb494bbd5ac59c4d72723766a0d",
+ "pob_commit": "4ca8cb203a5220c38c9be970bf7124c62391b790",
  "terms_version": "poe2db-1.0",
  "uniques": {
   "ambiguous": 1,
@@ -2532,7 +2531,7 @@
   "fallback": {
    "poe2db-page": 6
   },
-  "matched": 425,
+  "matched": 489,
   "missing": 7,
   "missing_names": [
    "Blessed Bonds",
@@ -2543,8 +2542,8 @@
    "The Road Warrior",
    "Wylund's Stake"
   ],
-  "pob_total": 433,
-  "poe2db_only": 78,
+  "pob_total": 497,
+  "poe2db_only": 14,
   "zh_hans_english_names": [],
   "zh_hans_from_zh_hant": 2
  }

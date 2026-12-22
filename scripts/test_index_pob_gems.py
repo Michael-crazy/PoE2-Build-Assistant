@@ -133,6 +133,9 @@ class GemIndexTests(unittest.TestCase):
         self.assertIsNone(gems[1]['names'])
         self.assertEqual([u['slug'] for u in result['unjoined']], ['Stale'])
         gems, _ = build()
+        join_terms(gems, terms(dict(skill_gems=dict(Bolt=entry), support_gems=dict(Bolt=dict(entry, zh_hant='別')))))
+        self.assertEqual(gems[0]['names'], dict(zh_hans='简', zh_hant='繁'))
+        gems, _ = build()
         with self.assertRaisesRegex(ValueError, 'conflicting'):
             join_terms(gems, terms(dict(skill_gems=dict(Bolt=entry), spirit_gems=dict(Bolt=dict(entry, zh_hans='别')))))
 

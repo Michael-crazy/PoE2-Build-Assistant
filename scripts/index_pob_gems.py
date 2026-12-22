@@ -234,7 +234,9 @@ def join_terms(gems, terms_dir):
                     unjoined.append(dict(file=f'{name}.json', slug=slug, pob=ref))
                 continue
             names = dict(zh_hans=entry.get('zh_hans'), zh_hant=entry.get('zh_hant'))
-            if gem.setdefault('names', names) != names:
+            # A gem on two PoE2DB pages (Bone Shrapnel: skill and support page) can have two Traditional
+            # names; the first file in TERM_FILES order keeps its name. Simplified names must agree.
+            if gem.setdefault('names', names)['zh_hans'] != names['zh_hans']:
                 raise ValueError(f'conflicting term names for gem: {gem["id"]}')
             gem.setdefault('term_refs', []).append(dict(file=f'{name}.json', slug=slug))
     for gem in gems:
