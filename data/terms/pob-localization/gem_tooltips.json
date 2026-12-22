@@ -6,6 +6,30 @@
   "zh_hans"
  ],
  "effects": {
+  "AbyssalPactPlayer": {
+   "gem": "Metadata/Items/Gems/SkillGemAbyssalPact",
+   "page": "Abyssal_Pact",
+   "lines": {
+    "damage radius is # metres": {
+     "zh_hans": "伤害范围为 # 米"
+    },
+    "deals # to # physical damage": {
+     "zh_hans": "造成 # - # 物理伤害"
+    },
+    "sacrifices #% of a damageable minion's maximum life to deal that much physical damage": {
+     "zh_hans": "献祭可受伤的召唤生物 #% 的生命上限，造成等量的物理伤害"
+    }
+   },
+   "quality": {
+    "#% more cast speed": {
+     "zh_hans": "施法速度总增 #%"
+    }
+   },
+   "description": {
+    "en": "Sacrifice some of a damageable Minion's life to deal Physical damage in an area around it.",
+    "zh_hans": "牺牲一部分可受伤召唤生物的生命，在其附近范围内造成物理伤害。"
+   }
+  },
   "AcidicConcoctionPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemAscendancyPoisonousConcoction",
    "page": "Acidic_Concoction",
@@ -182,7 +206,11 @@
      "zh_hans": "冲击范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Fire molten Projectiles from the struck enemy, which will land nearby dealing Attack damage in an area.",
+    "zh_hans": "从被击中的敌人发射熔火投射物，落在周围并造成范围攻击伤害。"
+   }
   },
   "AncestralCryShockwavePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemAncestralCry",
@@ -376,7 +404,11 @@
      "zh_hans": "终结打击前脉冲 # 次"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Targets an area or an enemy, causing a rapid buildup of pulsing Lightning damage in an area that culminates in a powerful final Lightning strike.",
+    "zh_hans": "瞄准一个区域或敌人，在目标地点引发急速积聚的闪电脉冲伤害，最终以一道强力的终结闪电打击收尾。"
+   }
   },
   "ApocalypsePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemApocalypse",
@@ -553,7 +585,11 @@
      "zh_hans": "龙卷旋风范围为# 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Conjure a Chaos tornado that chases down and Slows enemies.",
+    "zh_hans": "召唤一个混沌龙卷风，追踪并减速敌人。"
+   }
   },
   "ArcticArmourPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemArcticArmour",
@@ -723,6 +759,10 @@
     "break #% increased armour": {
      "zh_hans": "粉碎的护甲提高 #%"
     }
+   },
+   "description": {
+    "en": "Rapidly fire bolts that Break enemy Armour. Can fire a limited number of bolts before needing to Reload.",
+    "zh_hans": "快速发射能使敌人护甲粉碎的弩箭。发射一定数量的弩箭后需要重新装填。"
    }
   },
   "ArtilleryBallistaPlayer": {
@@ -1604,6 +1644,10 @@
     "#% increased cooldown recovery rate": {
      "zh_hans": "冷却回复速度提高 #%"
     }
+   },
+   "description": {
+    "en": "While active, replaces your dodge roll with a short-cooldown Spell that allows you to tunnel through space, instantly reappearing a medium distance away.",
+    "zh_hans": "激活时，用一个冷却时间较短的法术代替你的闪避翻滚，让你穿越空间，立即出现在中等距离之外。"
    }
   },
   "BlinkReservationPlayer": {
@@ -1792,7 +1836,11 @@
      "zh_hans": "根据目标因失血获得的重度晕眩积蓄比例，伤害总增最多 #%，效果范围总增最多 #%"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "A violent explosion of blood that deals Physical Attack damage which is not based on your Weapon's damage.",
+    "zh_hans": "猛烈的赤血爆炸会造成物理攻击伤害，但此伤害不基于你的武器伤害。"
+   }
   },
   "BloodhoundsMarkPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemBloodhoundsMark",
@@ -2422,7 +2470,11 @@
      "zh_hans": "女巫蟾蜍向敌人跃击时触发该技能"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Explodes a Witchtoad to deal spell damage in an area.",
+    "zh_hans": "引爆一只女巫蟾蜍，造成范围法术伤害。"
+   }
   },
   "ChaosSpearTriggerChaosSurgePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemChaosSpearTriggerChaosSurge",
@@ -2679,7 +2731,11 @@
      "zh_hans": "最后一击肢解目标"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "This skill is used by the Sand Mirages, you cannot use it yourself.",
+    "zh_hans": "此技能由沙之幻影使用，你无法自行使用。"
+   }
   },
   "CloudOfVipersAttackPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemCloudOfVipersSupport",
@@ -3324,6 +3380,10 @@
     "# metres to impact radius": {
      "zh_hans": "冲击范围 +# 米"
     }
+   },
+   "description": {
+    "en": "Unleashes a torrent of anguish that bombard the target area, dealing damage in an area on impact. Does not use Ammunition and can be fired freely until the Requiem ends.",
+    "zh_hans": "释放一连串痛苦洪流轰炸目标区域，造成范围伤害。不会消耗弹药，在镇魂曲结束前可无限发射。"
    }
   },
   "CrushingEarthPlayer": {
@@ -3472,6 +3532,10 @@
     "#% more stun buildup": {
      "zh_hans": "晕眩积蓄总增 #%"
     }
+   },
+   "description": {
+    "en": "Deals Physical Attack damage in an area around the Cursed target that is not based on your Weapon's damage. Other targets are Knocked back and take more Stun buildup based on the Fragility they have.",
+    "zh_hans": "对被诅咒目标周围的区域造成物理攻击伤害，此伤害不基于你的武器伤害。其他目标将被击退，并根据其身上的脆弱值累积更多晕眩积蓄。"
    }
   },
   "CurtainCallPlayer": {
@@ -3622,6 +3686,10 @@
     "# metres to impact radius": {
      "zh_hans": "冲击范围为 +# 米"
     }
+   },
+   "description": {
+    "en": "Fire a Projectile at every nearby enemy that is afflicted by a Chaos damage over time Debuff. Fires multiple Projectiles at enemies afflicted by multiple Debuffs, but Projectile count cannot be otherwise modified.",
+    "zh_hans": "向周围每个受到持续混沌伤害减益状态影响的敌人发射一个投射物，对受到多个减益状态影响的敌人发射多个投射物，但投射物数量不受其他方式影响。"
    }
   },
   "DefianceBannerPlayer": {
@@ -3923,7 +3991,11 @@
      "zh_hans": "造成 # - # 混沌伤害"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Deal Chaos damage in an area around the previously Cursed enemy.",
+    "zh_hans": "在之前被诅咒的敌人周围的区域造成混沌伤害。"
+   }
   },
   "DoomBlastPlayerTwo": {
    "gem": "Metadata/Items/Gems/SkillGemImpendingDoomTwoSupport",
@@ -3936,7 +4008,11 @@
      "zh_hans": "造成 # - # 混沌伤害"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Deal Chaos damage in an area around the previously Cursed enemy.",
+    "zh_hans": "在之前被诅咒的敌人周围的区域造成混沌伤害。"
+   }
   },
   "DreadBannerPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemDreadBanner",
@@ -4600,7 +4676,11 @@
      "zh_hans": "残片持续 # 秒"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Inflicts the Engulfed in Darkness Debuff. Targets that are Engulfed in Darkness also explode if they are killed or Immobilised, or if the Debuff is Consumed. The explosion deals Attack damage, and leaves behind a Remnant that grants 3 Darkness when collected.",
+    "zh_hans": "施加被黑暗吞噬减益。目标在被吞噬期间若死亡或陷入不可移动状态，或该减益被消耗，便会引发爆炸。爆炸造成攻击伤害，并留下一个残片，拾取时获得 3 点黑暗。"
+   }
   },
   "EntanglePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemEntangle",
@@ -4673,7 +4753,11 @@
      "zh_hans": "发射 # 个投射物"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Projectiles which explode to deal Attack Cold Damage in an area after a short delay.",
+    "zh_hans": "投射物在短暂延迟后爆炸，在区域内造成攻击冰霜伤害。"
+   }
   },
   "EscapeShotPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemEscapeShot",
@@ -5035,7 +5119,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Fire a flaming bolt that explodes on impact. The explosion will cause a secondary Fire damage explosion from each Ignited target Hit, and cause any Grenades in its area of effect to also explode.",
+    "zh_hans": "发射一枚火焰弩箭，在撞击时爆炸。爆炸会使每个被其击中的点燃目标产生一次额外的火焰伤害爆炸，并引爆其效果范围内的所有榴弹。"
+   }
   },
   "ExplosiveSpearPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemExplosiveSpear",
@@ -5521,6 +5609,10 @@
     "# metres to impact radius": {
      "zh_hans": "冲击范围为 +# 米"
     }
+   },
+   "description": {
+    "en": "Fires one Projectile at each nearby Ignited enemy. Number of Projectiles fired cannot be modified.",
+    "zh_hans": "向附近每个被点燃的敌人各发射一枚投射物。发射的投射物数量无法被修改。"
    }
   },
   "FlameWallPlayer": {
@@ -5803,6 +5895,10 @@
     "fires # fragments per shot": {
      "zh_hans": "每次射击发射 # 个碎片"
     }
+   },
+   "description": {
+    "en": "Fire Piercing bolts that fragment in flight. Bolts that hit a Frozen enemy Consume the Freeze and cause an explosion of ice shards. These fragments can Merge.",
+    "zh_hans": "发射在飞行时分成碎片的穿透箭矢。箭矢击中被冻结的敌人时会消耗冻结，并产生冰霜碎片爆炸。这些碎片可以融合。"
    }
   },
   "FragmentsOfThePastFragmentPlayer": {
@@ -5829,6 +5925,10 @@
     "explosion radius is # metres": {
      "zh_hans": "爆炸范围为 # 米"
     }
+   },
+   "description": {
+    "en": "Projectiles which explode to deal Attack Cold Damage in an area after a short delay.",
+    "zh_hans": "投射物在短暂延迟后爆炸，在区域内造成攻击冰霜伤害。"
    }
   },
   "FragmentsOfThePastPlayer": {
@@ -6367,6 +6467,10 @@
     "# seconds to beyond sight duration": {
      "zh_hans": "超越视线持续 +# 秒"
     }
+   },
+   "description": {
+    "en": "Hinekora observes your Future-Past granting you the opportunity to subvert a lesser fate. After a period of Hindsight, she will grant you her Foresight, which prevents you from avoiding Hits while Dodge Rolling. When you are Hit while Dodge Rolling, Hinekora restores you to full Life immediately before taking damage from the Hit, and grants you Sight Beyond Sight, which prevents you from dying.",
+    "zh_hans": "辛格拉观察你未来的过去，给予你小幅颠覆命运的机会。经过一段事件的后见之明后，她会给予你先见之明，使你在闪避翻滚时无法避免击中。当你在闪避翻滚期间被击中时，辛格拉会在你受到击中伤害前立即将你恢复到满血，并给予你超越视线，使你不会被击败。"
    }
   },
   "GaleStrikePlayer": {
@@ -6475,7 +6579,11 @@
      "zh_hans": "将物理伤害的 #% 转化为闪电伤害"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Rapidly fire charged bolts which emit Chaining Lightning beams when they Hit enemies. Can fire a limited number of bolts before needing to Reload.",
+    "zh_hans": "快速发射充能弩箭，击中敌人时会释放可连锁的闪电光束。发射一定数量的弩箭后需要重新装填。"
+   }
   },
   "GasArrowPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemGasArrow",
@@ -6698,7 +6806,11 @@
      "zh_hans": "墙壁持续 # 秒"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Fire an icy bolt that creates two walls of Ice Crystals at the end of its flight.",
+    "zh_hans": "发射一支冰箭，在飞行结束时形成两面冰晶之墙。"
+   }
   },
   "GlacialCascadePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemGlacialCascade",
@@ -6868,7 +6980,11 @@
    "gem": "Metadata/Items/Gems/SkillGemGrimFeast",
    "page": "Grim_Feast",
    "lines": {},
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Consume stored Minion Life to Revive your Minions. Revives as many Minions as possible with total maximum Life equal to or less than the Life stored by Grim Feast, prioritising those with higher maximum Life.",
+    "zh_hans": "消耗储存的召唤生物生命以复活你的召唤生物。最多复活生命总和不超过饕餮飨宴所储存的生命的召唤生物，优先复活生命上限更高者。"
+   }
   },
   "GrimPillarsPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemGrimPillars",
@@ -7035,7 +7151,11 @@
      "zh_hans": "箭雨范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Fire all loaded bolts into the sky, causing them to rain down over the target area, starting at the centre and spreading outward.",
+    "zh_hans": "将所有装填的弩箭射向高空，洒落在目标区域，并从中心开始向外扩散。"
+   }
   },
   "HammerOfTheGodsPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemHammerOfTheGods",
@@ -7208,7 +7328,11 @@
      "zh_hans": "爆炸击中带有腐蚀的目标时会引发更多爆炸，最多 # 次"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Use this skill to make Herald of Chayula Consume Decay to cause an explosion on a living target. It will then also cause explosions on other Decayed targets Hit by the explosions caused this way.",
+    "zh_hans": "使用此技能会使夏乌拉之捷消耗腐蚀，在存活的目标身上引发爆炸。由此产生的爆炸还会在被其击中且受到腐蚀影响的其他目标身上引发爆炸。"
+   }
   },
   "HeraldOfChayulaPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemHeraldOfChayula",
@@ -7395,6 +7519,10 @@
     "#% more projectile damage after piercing an enemy": {
      "zh_hans": "投射物伤害在穿透一个敌人后总增 #%"
     }
+   },
+   "description": {
+    "en": "Fire a powerful Piercing bolt that applies Riven Armour to enemies with Fully Broken Armour, causing any Hits against those enemies to deal extra damage.",
+    "zh_hans": "发射一枚威力强大的穿透箭，对护甲完全粉碎的敌人施加撕裂护甲效果，使对这些敌人的所有击中都造成额外伤害。"
    }
   },
   "HollowFocusPlayer": {
@@ -7586,7 +7714,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Projectiles which explode to deal Attack Cold Damage in an area after a short delay.",
+    "zh_hans": "投射物在短暂延迟后爆炸，在区域内造成攻击冰霜伤害。"
+   }
   },
   "IceFragmentsPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemWolfShred",
@@ -7608,7 +7740,11 @@
      "zh_hans": "发射 # 个投射物"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Projectiles which explode to deal Attack Cold Damage in an area after a short delay.",
+    "zh_hans": "投射物在短暂延迟后爆炸，在区域内造成攻击冰霜伤害。"
+   }
   },
   "IceNovaPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemIceNova",
@@ -7697,6 +7833,10 @@
     "chills enemies as though dealing #% more damage": {
      "zh_hans": "冰缓敌人如同伤害总增 #%"
     }
+   },
+   "description": {
+    "en": "Rapidly fire icy bolts at the ground, leaving a shard of ice at the impact location that arms after a duration. After arming, the ice shards explode when enemies step on them, dealing more damage the longer they have been armed, up to a maximum. Can fire a limited number of bolts before needing to Reload.",
+    "zh_hans": "向地面快速发射冰霜弩箭，在撞击处留下一枚冰屑。冰屑经过一段时间后激活，被敌人踩到时会爆炸。冰屑激活后的时间越长，爆炸伤害总增越高，直至达到上限。发射一定数量的弩箭后需要重新装填。"
    }
   },
   "IceShotPlayer": {
@@ -7773,7 +7913,11 @@
      "zh_hans": "发射 # 个投射物"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Projectiles which explode to deal Attack Cold Damage in an area after a short delay.",
+    "zh_hans": "投射物在短暂延迟后爆炸，在区域内造成攻击冰霜伤害。"
+   }
   },
   "IceTippedArrowsPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemIceTippedArrows",
@@ -7936,6 +8080,10 @@
     "#% increased ignite duration for each fragment in a single hit": {
      "zh_hans": "单次击中每有一个碎片，使点燃持续时间延长 +#%"
     }
+   },
+   "description": {
+    "en": "Fire flaming bolts that fragment in flight, damaging and Igniting enemies on hit, and in a small cone behind their final target. These fragments can Merge.",
+    "zh_hans": "发射在飞行时分成碎片的火焰之箭，击中后对最终目标和身后一小片锥形范围内的敌人造成伤害和点燃。这些碎片可以融合。"
    }
   },
   "IncineratePlayer": {
@@ -8024,7 +8172,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "The enemy's Corpse violently explodes, dealing Fire damage in an area around it.",
+    "zh_hans": "敌人的灵柩剧烈爆炸，对周围造成火焰伤害。"
+   }
   },
   "InfernalCryPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemInfernallCry",
@@ -8393,6 +8545,10 @@
     "limit # foul eyes": {
      "zh_hans": "上限 # 只邪眼"
     }
+   },
+   "description": {
+    "en": "Summons a temporary Foul Eye Minion. The minion casts a spell that deals Physical damage.",
+    "zh_hans": "召唤一个临时的邪眼召唤生物。该召唤生物会施放造成物理伤害的法术。"
    }
   },
   "LightlessStalkerPlayer": {
@@ -8693,7 +8849,11 @@
      "zh_hans": "造成 # - # 闪电伤害"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Teleports through a target by becoming a Chaining beam that deals Lightning Spell Damage.",
+    "zh_hans": "化为一道可连锁的光束，传送穿过目标并造成闪电法术伤害。"
+   }
   },
   "LivingLightningZapSpellTwo": {
    "gem": "Metadata/Items/Gems/SkillGemLivingLightningSupportTwo",
@@ -8706,7 +8866,11 @@
      "zh_hans": "造成 # - # 闪电伤害"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Teleports through a target by becoming a Chaining beam that deals Lightning Spell Damage.",
+    "zh_hans": "化为一道可连锁的光束，传送穿过目标并造成闪电法术伤害。"
+   }
   },
   "LunarAssaultPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemLunarAssault",
@@ -10081,8 +10245,8 @@
     }
    },
    "description": {
-    "en": "The Durability of your Tempest.",
-    "zh_hans": "你的风暴当前的耐久度。"
+    "en": "Coat your weapon in frost and hurl it at the target location, enveloping it in an icy Tempest. Non-Returning Projectiles that touch the Tempest are copied and Trigger a burst of ice at the end of their flight. Slamming the Tempest Triggers bursts of ice under nearby enemies. Reusing this Skill recalls your weapon.",
+    "zh_hans": "使武器覆上冰霜并掷向目标位置，将其包裹在冰霜风暴中。未处于返回途中的投射物接触风暴时会被复制，并在飞行结束时触发冰霜爆发。对风暴施展猛击会在附近敌人脚下触发冰霜爆发。再次使用此技能可召回武器。"
    }
   },
   "MutewindTempestSnowballPlayer": {
@@ -10129,7 +10293,11 @@
      "zh_hans": "冲击范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Teleport to your thrown Shield, appearing in the air and Slamming it into the ground to deal damage in an area. Destroying an Ice Crystal with this skill skips the cooldown of Soaring Midnight.",
+    "zh_hans": "传送至你掷出的盾牌处，凌空现身并向下猛击地面，造成范围伤害。用此技能摧毁一个冰晶则重置午夜翱翔的冷却时间。"
+   }
   },
   "NightfallSoaringMidnightPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemNightfallShieldThrow",
@@ -10784,6 +10952,10 @@
     "fires # fragments per shot": {
      "zh_hans": "每次射击发射 # 个碎片"
     }
+   },
+   "description": {
+    "en": "Fire icy bolts that fragment in flight, damaging enemies on hit and in a small cone behind their final target. The icy coating on the bolts makes them extremely potent at Freezing enemies. These fragments can Merge.",
+    "zh_hans": "发射在飞行时分成碎片的冰箭，击中时对最终目标和身后锥形区域内的敌人造成伤害。箭矢表面的冰霜涂层使其在冻结敌人方面极其有效。这些碎片可以融合。"
    }
   },
   "PestilentVolleyPlayer": {
@@ -10935,7 +11107,11 @@
      "zh_hans": "具有瘟疫值的敌人被击败时触发该技能"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Triggered when an enemy Poisoned by a supported skill dies, dealing Physical damage around them based on the built-up Plague.",
+    "zh_hans": "当被辅助技能施加中毒的敌人被击败时触发，根据积蓄的灾难值，在周围造成物理伤害。"
+   }
   },
   "PlasmaBlastAmmoPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemPlasmaBlast",
@@ -10972,6 +11148,10 @@
     "#% more shock duration": {
      "zh_hans": "感电持续时间总增 #%"
     }
+   },
+   "description": {
+    "en": "Channel to charge an unstable bolt. The bolt deals devastating damage and explodes on hitting terrain, but cannot be fired at all unless fully charged. Additional Projectiles are fired in a spread, unlike other Crossbow Skills.",
+    "zh_hans": "持续吟唱，为一支不稳定的箭矢充能。箭矢会造成毁灭性的伤害，并在击中地形时发生爆炸，但只有完全充能后才可以射出。额外投射物以散射方式发射，不同于其他战弩技能。"
    }
   },
   "PoisonBurstArrowPlayer": {
@@ -11600,6 +11780,10 @@
     "# to maximum heat": {
      "zh_hans": "热度上限 +#"
     }
+   },
+   "description": {
+    "en": "Fire a stream of heated bolts. Heat builds up on your Crossbow as you fire up to a maximum. Other Skills can Consume Heat for extra benefits.",
+    "zh_hans": "发射一连串的灼热弩箭。发射时，你的战弩会积蓄热度，直至上限。其他技能可以消耗热度获得额外效果。"
    }
   },
   "RavenousSwarmPlayer": {
@@ -11633,7 +11817,11 @@
    "gem": "Metadata/Items/Gems/SkillGemBloodiedBlade",
    "page": "Bloodied_Blade",
    "lines": {},
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Channel to maintain a readied stance that causes many Sword Skills to have stronger effects. Most Skills end Ready Stance when used, but Warcries and Marks can be used while maintaining Ready Stance.",
+    "zh_hans": "持续吟唱以维持就绪姿态，使许多剑技能获得更强效果。大多数技能在使用时会结束就绪姿态，但战吼和印记可以在维持就绪姿态时使用。"
+   }
   },
   "ReapPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemReap",
@@ -12634,7 +12822,11 @@
      "zh_hans": "发射 # 个投射物"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Projectiles which explode to deal Spell Cold Damage in an area after a short delay.",
+    "zh_hans": "投射物在短暂延迟后爆炸，在区域内造成法术冰霜伤害。"
+   }
   },
   "ShardOfWinterPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemShardOfWinter",
@@ -13083,6 +13275,10 @@
     "fires # projectiles": {
      "zh_hans": "发射 +# 个投射物"
     }
+   },
+   "description": {
+    "en": "Rapidly fire charged bolts that fragment in flight, releasing damaging pulses upon Hitting an enemy affected by a Lightning Ailment. Can fire a limited number of bursts before needing to Reload. These fragments can Merge.",
+    "zh_hans": "快速发射充能弩箭，弩箭在飞行途中碎裂，击中受闪电异常状态影响的敌人时会释放造成伤害的脉冲。连射一定次数后需要重新装填。这些碎片可以融合。"
    }
   },
   "ShockchainArrowPlayer": {
@@ -13289,6 +13485,10 @@
     "#% more damage against immobilised enemies": {
      "zh_hans": "对不可移动的敌人伤害总增 +#%"
     }
+   },
+   "description": {
+    "en": "Aim skyward and fires an enemy-seeking payload which drops a bolt near every enemy in the target area. These bolts lodge in the ground and explode after a short delay.",
+    "zh_hans": "瞄准天空，发射一支索敌母箭，在目标区域内的每个敌人附近落下一支弩箭。弩箭会嵌入地面，在短暂延迟后爆炸。"
    }
   },
   "SiegeOfSandsPlayer": {
@@ -13959,6 +14159,10 @@
     "#% more ignite magnitude": {
      "zh_hans": "点燃强度总增 #%"
     }
+   },
+   "description": {
+    "en": "Deals fire damage and Covering targets in Ash in a cone-shaped area. You cannot cast this Spell yourself.",
+    "zh_hans": "在锥形区域内造成火焰伤害，并对目标施加灰烬缠身。你无法自行施放此法术。"
    }
   },
   "SpiritVesselPlayer": {
@@ -14356,6 +14560,10 @@
     "penetrates #% lightning resistance": {
      "zh_hans": "#% 闪电抗性穿透"
     }
+   },
+   "description": {
+    "en": "Aims skyward and fires charged bolts that land around the target location, dealing damage and lodging in the ground for a duration. Lightning beams and Detonator Skills will cause these bolts to explode. Can fire a limited number of bolts before needing to Reload.",
+    "zh_hans": "向空中发射充能弩箭，使其落在目标位置周围，造成伤害并在地面嵌留一段时间。闪电光束和引爆技能会使这些弩箭爆炸。发射一定数量的弩箭后需要装填。"
    }
   },
   "StormcallerArrowPlayer": {
@@ -24489,7 +24697,11 @@
      "zh_hans": "冲击范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "A column of annihilating light erupts from Cursed Ground, repeatedly damaging enemies.",
+    "zh_hans": "一道湮灭光柱从诅咒地面喷涌而出，反复对敌人造成伤害。"
+   }
   },
   "SupportTulsAvalanche": {
    "gem": "Metadata/Items/Gems/SkillGemTulsAvalancheSupport",
@@ -25595,7 +25807,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Explode, dealing Fire damage in an area.",
+    "zh_hans": "爆炸，造成范围火焰伤害。"
+   }
   },
   "TemperWeaponPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemTemperWeapon",
@@ -25781,6 +25997,10 @@
     "#% increased area of effect": {
      "zh_hans": "效果区域提高 #%"
     }
+   },
+   "description": {
+    "en": "A star falls at a targeted location, dealing area damage on impact. Larger stars leave Chilled Ground for a short duration.",
+    "zh_hans": "一颗星辰坠落在目标地点，撞击时造成范围伤害。较大的星辰会短暂留下冰缓地面。"
    }
   },
   "TheStarsAnswerPlayer": {
@@ -26123,7 +26343,11 @@
      "zh_hans": "目标承受总 # 点中毒伤害后，孢芽的伤害和范围加成达到上限"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Attach a Toxic Pustule to the enemy, which Detonates after a delay, dealing Attack damage. Damage the enemy takes from Poison while the Pustule is attached will cause it to Detonate faster and more violently.",
+    "zh_hans": "将一个剧毒芽孢附着在敌人身上，在短暂延迟后引爆，造成攻击伤害。芽孢附着期间，敌人受到的中毒伤害会使其更快、更猛烈地引爆。"
+   }
   },
   "ToxicGrenadePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemToxicGrenade",
@@ -26370,7 +26594,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Deal Physical Area Damage based off of the Broken Armour of the target which this explosion was Triggered from.",
+    "zh_hans": "根据触发该爆炸的目标的护甲粉碎效果，造成物理范围伤害。"
+   }
   },
   "TriggeredBladePillarOnHitPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemBladeEruptionSupport",
@@ -26401,7 +26629,11 @@
      "zh_hans": "在 # 米范围内电击目标"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "A blade erupts from the ground, damaging nearby enemies and persisting for a duration. Blades can be charged by Chaining Lightning beams, causing them to fire their own Chain Lightning at nearby targets.",
+    "zh_hans": "一把刀刃从地面破土而出，伤害附近的敌人并持续一段时间。刀刃可以被连锁 闪电光束充能，使它们向附近目标发射自身的连锁 闪电。"
+   }
   },
   "TriggeredBladePillarPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemBladePlunge",
@@ -26436,6 +26668,10 @@
     "# metres to eruption radius": {
      "zh_hans": "刀刃喷涌范围为 +# 米"
     }
+   },
+   "description": {
+    "en": "A blade erupts from the ground, damaging nearby enemies and persisting for a duration. Blades can be charged by Chaining Lightning beams, causing them to fire their own Chain Lightning at nearby targets.",
+    "zh_hans": "一把刀刃从地面破土而出，伤害附近的敌人并持续一段时间。刀刃可以被连锁 闪电光束充能，使它们向附近目标发射自身的连锁 闪电。"
    }
   },
   "TriggeredBladePillarPlayerHighLimit": {
@@ -26471,6 +26707,10 @@
     "# metres to eruption radius": {
      "zh_hans": "刀刃喷涌范围为 +# 米"
     }
+   },
+   "description": {
+    "en": "A blade erupts from the ground, damaging nearby enemies and persisting for a duration. Blades can be charged by Chaining Lightning beams, causing them to fire their own Chain Lightning at nearby targets.",
+    "zh_hans": "一把刀刃从地面破土而出，伤害附近的敌人并持续一段时间。刀刃可以被连锁 闪电光束充能，使它们向附近目标发射自身的连锁 闪电。"
    }
   },
   "TriggeredBloodMoonCrystalPlayer": {
@@ -26532,7 +26772,11 @@
      "zh_hans": "新星范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Consumes Life to deal Physical Attack damage that is not based on your Weapon and leave a pool of Blood Ground.",
+    "zh_hans": "消耗生命，造成物理攻击伤害（不基于你的武器伤害），并留下一片鲜血地面。"
+   }
   },
   "TriggeredBoneShrapnelPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemBoneShrapnelSupport",
@@ -26545,7 +26789,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Deal Physical Area Damage based off of the maximum Life of the Pinned target slain.",
+    "zh_hans": "根据被击败的定身目标的生命上限，造成物理范围伤害。"
+   }
   },
   "TriggeredBoneSpirePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemBoneSpireSupport",
@@ -26593,7 +26841,11 @@
      "zh_hans": "击中造成瘫痪"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Creates Hazardous Brambles on the ground that activate after a duration. Enemies which come in contact with these thorns take damage and are Maimed. A maximum of 20 Brambles are allowed at one time.",
+    "zh_hans": "在地面制造危害性的荆刺，一段时间后激活。对与其接触的敌人造成伤害和瘫痪。同一时间最多可存在 20 处荆刺。"
+   }
   },
   "TriggeredBurningRunesPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemBurningRunesSupport",
@@ -26606,7 +26858,11 @@
      "zh_hans": "点燃地面范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Create Ignited Ground Igniting Enemies based on a percentage of your Maximum Mana.",
+    "zh_hans": "产生点燃地面将敌人点燃，效果取决于你的魔力上限的一定比例。"
+   }
   },
   "TriggeredCaltropsPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemCaltropsSupport",
@@ -26631,7 +26887,11 @@
      "zh_hans": "击中造成瘫痪"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Maims and deals Attack area damage when triggered by an Enemy. Caltrops are destroyed when triggered, and a maximum of 20 Caltrops can be active at once.",
+    "zh_hans": "被敌人触发时造成瘫痪和攻击范围伤害。触发时摧毁铁蒺藜，同一时间最多只能激活 20 个铁蒺藜。"
+   }
   },
   "TriggeredCatalysingDischargeAttackPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemCatalysingElementsSupport",
@@ -26650,7 +26910,11 @@
      "zh_hans": "解放范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Triggered when supported skill is boosted by an Elemental Ground Surface to deal Attack damage which is not based on your Weapon's damage of the matching Element.",
+    "zh_hans": "当被辅助技能受到元素地面增强时触发，造成攻击伤害；该伤害不基于你武器对应元素的伤害。"
+   }
   },
   "TriggeredCatalysingDischargePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemCatalysingElementsSupport",
@@ -26759,7 +27023,11 @@
      "zh_hans": "裂缝上限 # 个"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Creates multiple Fissures when landing with Supported Skill.",
+    "zh_hans": "使被辅助技能落地时产生多道裂缝。"
+   }
   },
   "TriggeredCreepingChillPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemCreepingChillSupport",
@@ -26778,7 +27046,11 @@
      "zh_hans": "每秒范围总增 +#%，上限为 +#%"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Creates spreading Chilled Ground around Ice Crystals created by Supported Skills.",
+    "zh_hans": "在被辅助技能创造的冰晶周围，生成蔓延的冰缓地面。"
+   }
   },
   "TriggeredDeadlyCurrentAttackPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemDeadlyCurrentSupport",
@@ -26794,7 +27066,11 @@
      "zh_hans": "投射物只能与浸湿目标发生碰撞"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Sends a Chaining Lightning Projectile from the Shocked enemy towards a nearby Drenched enemy, dealing Attack damage.",
+    "zh_hans": "从处于感电状态的敌人处，向附近一名浸湿的敌人发射可连锁的闪电投射物，造成攻击伤害。"
+   }
   },
   "TriggeredDeadlyCurrentPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemDeadlyCurrentSupport",
@@ -26823,7 +27099,11 @@
      "zh_hans": "挥斩范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Creates a deadly slash towards the target, dealing Attack damage which is not based on your Weapon.",
+    "zh_hans": "向目标发起一次致命劈砍，造成攻击伤害。此伤害不基于你的武器。"
+   }
   },
   "TriggeredDecayingHexPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemDecayingHexSupport",
@@ -26836,7 +27116,11 @@
      "zh_hans": "减益每秒施加 # 点腐蚀"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Inflicts Decay on the target over time.",
+    "zh_hans": "持续对目标施加腐蚀。"
+   }
   },
   "TriggeredElementalDischargePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemElementalDischarge",
@@ -26858,7 +27142,11 @@
      "zh_hans": "只能造成与消耗的元素异常状态匹配的元素伤害\n无法造成其他伤害类型的伤害"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Triggered when supported skill Consumes Ignite, Shock, or Freeze, to deal damage of Types matching the Consumed Ailments.",
+    "zh_hans": "当被辅助技能消耗点燃、感电或冻结效果时触发，根据所消耗的异常状态造成相应类型的伤害。"
+   }
   },
   "TriggeredEmpoweredSparkPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemEmpoweredSparksSupport",
@@ -26909,7 +27197,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Spawn a verdant flower that grows and explodes for Attack damage.",
+    "zh_hans": "召唤一株翠绿的花朵，持续生长并爆炸，造成攻击伤害。"
+   }
   },
   "TriggeredExplosiveGrowthAttackPlayerTwo": {
    "gem": "Metadata/Items/Gems/SkillGemExplosiveGrowthSupportTwo",
@@ -26922,7 +27214,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Spawn a verdant flower that grows and explodes for Attack damage.",
+    "zh_hans": "召唤一株翠绿的花朵，持续生长并爆炸，造成攻击伤害。"
+   }
   },
   "TriggeredExplosiveGrowthPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemExplosiveGrowthSupport",
@@ -26938,7 +27234,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Spawn a verdant flower that grows and explodes.",
+    "zh_hans": "召唤一株翠绿的花朵，其将持续生长并爆炸。"
+   }
   },
   "TriggeredExplosiveGrowthPlayerTwo": {
    "gem": "Metadata/Items/Gems/SkillGemExplosiveGrowthSupportTwo",
@@ -27024,7 +27324,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Causes a fiery explosion in a cone behind the target, dealing Attack damage which is not based on your Weapon.",
+    "zh_hans": "在目标身后引发一道锥形火焰爆炸，造成攻击伤害。此伤害不基于你的武器。"
+   }
   },
   "TriggeredFanTheFlamesPlayerTwo": {
    "gem": "Metadata/Items/Gems/SkillGemFanTheFlamesSupportTwo",
@@ -27040,7 +27344,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Causes a fiery explosion in a cone behind the target, dealing Attack damage which is not based on your Weapon.",
+    "zh_hans": "在目标身后引发一道锥形火焰爆炸，造成攻击伤害。此伤害不基于你的武器。"
+   }
   },
   "TriggeredFanTheFlamesSpellPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemFanTheFlamesSupport",
@@ -27114,7 +27422,11 @@
      "zh_hans": "烈焰之柱范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Deal Fire Damage in an Area based on a percentage of the expected Damage of the Consumed Ignite.",
+    "zh_hans": "根据消耗的点燃效果的预期伤害，在区域内造成一定比例的火焰伤害。"
+   }
   },
   "TriggeredFracturedSelfPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemTrickstersShardSupport",
@@ -27130,7 +27442,11 @@
      "zh_hans": "分裂拟态上限 # 个"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Creates a Fractured Mimic of yourself, suspended in time at the point of casting the Triggering Spell. If you reach the Limit of Fractured Mimics, they will all finish casting their Spells and disappear.",
+    "zh_hans": "创造一个自身的破碎拟像，在施放触发类法术时将其定住。若达到破碎拟像的数量上限，它们将施放完全部法术后消失。"
+   }
   },
   "TriggeredFrostflamePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemBlueflameBracersFrostfire",
@@ -27176,7 +27492,11 @@
      "zh_hans": "发射 # 个投射物"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Deal Physical Damage in an Area based on a percentage of the expected Damage of the Bleed on the target.",
+    "zh_hans": "在区域内造成物理伤害，其数值为目标身上流血效果预期伤害的一定比例。"
+   }
   },
   "TriggeredImpalingBladePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemImpalingBladeSupport",
@@ -27229,7 +27549,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "The enemy's Corpse violently explodes, dealing Fire damage in an area around it.",
+    "zh_hans": "敌人的灵柩猛烈爆炸，对其周围区域造成火焰伤害。"
+   }
   },
   "TriggeredIntimidateShockwavePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemIntimidate",
@@ -27259,7 +27583,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Deals Lightning damage in an area.",
+    "zh_hans": "在一片区域内造成闪电伤害。"
+   }
   },
   "TriggeredLightningDetonateDeadPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemEonyrsThunderSupport",
@@ -27390,7 +27718,11 @@
      "zh_hans": "同时触发发射的旋龙，每 # 秒对同一目标最多击中一次"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Fires multiple twisters over a short time, which moves forward erratically repeatedly Hitting enemies to deal Spell damage. The twisters will deal Passing extra damage of Elements matching Elemental Ground Surfaces they pass over, or which have already boosted the Triggering storm.",
+    "zh_hans": "在短时间内连续发出多股小型龙卷风，不规则地向前移动，反复击中敌人并造成法术伤害。小型龙卷风经过元素地面，或触发它的风暴已受到相应的元素强化时，便会造成对应元素的额外伤害。"
+   }
   },
   "TriggeredManaFlareAttackPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemManaFlareSupport",
@@ -27459,6 +27791,10 @@
     "#s to manifestation duration": {
      "zh_hans": "+# 秒化形持续时间"
     }
+   },
+   "description": {
+    "en": "Summon a short-lived Verisium Manifestation that launches Projectile Attacks at enemies.",
+    "zh_hans": "召唤一个短暂的维金化形，向敌人发起投射物攻击。"
    }
   },
   "TriggeredMoltenShowerPlayer": {
@@ -27560,7 +27896,11 @@
      "zh_hans": "目标承受总 # 点中毒伤害后，孢芽的伤害和范围加成达到上限"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Attach a Toxic Pustule to the enemy, which Detonates after a delay, dealing Attack damage. Damage the enemy takes from Poison while the Pustule is attached will cause it to Detonate faster and more violently.",
+    "zh_hans": "将一个剧毒芽孢附着在敌人身上，在短暂延迟后引爆，造成攻击伤害。芽孢附着期间，敌人受到的中毒伤害会使其更快、更猛烈地引爆。"
+   }
   },
   "TriggeredQuillburstPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemQuillburstSupport",
@@ -27573,7 +27913,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Deal your Thorns Damage in an Area. Cannot Hit the target this was Triggered from.",
+    "zh_hans": "在一定范围内造成荆棘伤害，无法击中触发该效果的目标。"
+   }
   },
   "TriggeredReprievePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemReprieveSupport",
@@ -27662,7 +28006,11 @@
      "zh_hans": "感电裂隙范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Pull enemies in and pulse Lightning damage, Hindering enemies Hit. Each pulse increases in damage, with the final pulse dealing additional damage.",
+    "zh_hans": "将敌人吸入并脉冲式释放闪电伤害，对被击中的敌人施加缓速效果。每次脉冲伤害逐次增强，最终脉冲将造成额外伤害。"
+   }
   },
   "TriggeredShockingRiftPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemShockingRiftSupport",
@@ -27699,7 +28047,11 @@
      "zh_hans": "感电裂隙范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Pull enemies in and pulse Lightning damage, Hindering enemies Hit. Each pulse increases in damage, with the final pulse dealing additional damage.",
+    "zh_hans": "将敌人吸入并脉冲式释放闪电伤害，对被击中的敌人施加缓速效果。每次脉冲伤害逐次增强，最终脉冲将造成额外伤害。"
+   }
   },
   "TriggeredSkitteringStonePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemSkitteringStoneSupport",
@@ -27715,7 +28067,11 @@
      "zh_hans": "你每有 # 点力量，此技能的\n召唤生物伤害提高 #%"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Creates Skittering Stone Minions from shattered objects created by Supported Skill.",
+    "zh_hans": "从被辅助技能粉碎的物体中产生飞掠石召唤生物。"
+   }
   },
   "TriggeredSkitteringStonePlayerTwo": {
    "gem": "Metadata/Items/Gems/SkillGemSkitteringStoneSupportTwo",
@@ -27731,7 +28087,11 @@
      "zh_hans": "你每有 # 点力量，此技能的\n召唤生物伤害提高 #%"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Creates Skittering Stone Minions from shattered objects created by Supported Skill.",
+    "zh_hans": "从被辅助技能粉碎的物体中产生飞掠石召唤生物。"
+   }
   },
   "TriggeredSplinterExplosionHardyTotems": {
    "gem": "Metadata/Items/Gems/SkillGemHardyTotemsSupportThree",
@@ -27744,7 +28104,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Deals Physical Damage in an area, based on Totem Life.",
+    "zh_hans": "依据图腾生命值在区域内造成物理伤害。"
+   }
   },
   "TriggeredStaticShocksAttackPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemStaticShocksSupport",
@@ -27775,7 +28139,11 @@
      "zh_hans": "静电脉冲会对受影响目标周围 # 米范围内的敌人生效"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Attaches a Static Shock to a target that pulses Lightning Attack damage which is not based on your Weapon's damage to the attached target and nearby enemies. Targets can have a maximum of one Static Shock attached to them.",
+    "zh_hans": "将静电脉冲附着于目标，对附着目标及其周围敌人造成持续脉冲闪电攻击伤害；该伤害不基于你的武器伤害。目标身上最多只能附着 1 层静电脉冲。"
+   }
   },
   "TriggeredStaticShocksPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemStaticShocksSupport",
@@ -27819,7 +28187,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Carve off Volatile chunks of flesh that fall to the ground and Detonate after a short delay, dealing Attack damage in an area. Creates additional Flesh Chunks based on target Rarity.",
+    "zh_hans": "切下易爆的血肉块，使其落至地面并在短暂延迟后引爆，对范围内造成攻击伤害。根据目标稀有度创造额外血肉块。"
+   }
   },
   "TriggeredSupportFrozenSpiteIceFragmentPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemFrozenSpiteSupport",
@@ -27841,7 +28213,11 @@
      "zh_hans": "发射 # 个投射物"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Explodes to deal Cold Damage in an area after a short delay, based on the life of the slain frozen Enemy.",
+    "zh_hans": "短暂延迟后爆炸，依据被击败的冻结敌人的生命在区域内造成冰霜伤害。"
+   }
   },
   "TriggeredSupportGougePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemGougeSupport",
@@ -27854,7 +28230,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Carve off Volatile chunks of flesh that fall to the ground and Detonate after a short delay, dealing Attack damage in an area.",
+    "zh_hans": "切下易爆的血肉块，使其落至地面并在短暂延迟后引爆，对范围内造成攻击伤害。"
+   }
   },
   "TriggeredSupportSplinteringIceIceFragmentAttackPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemSplinteringIceSupport",
@@ -27873,7 +28253,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Projectiles which explode to deal Attack Cold Damage in an area after a short delay.",
+    "zh_hans": "投射物在短暂延迟后爆炸，在区域内造成攻击冰霜伤害。"
+   }
   },
   "TriggeredSupportSplinteringIceIceFragmentSpellPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemSplinteringIceSupport",
@@ -27951,6 +28335,10 @@
     "# to maximum number of caltrops allowed": {
      "zh_hans": "铁蒺藜的数量上限 +#"
     }
+   },
+   "description": {
+    "en": "Maims and deals Attack area damage when triggered by an Enemy. Caltrops are destroyed when triggered, and a maximum of 20 Caltrops can be active at once.",
+    "zh_hans": "被敌人触发时造成瘫痪和攻击范围伤害。触发时摧毁铁蒺藜，同一时间最多只能激活 20 个铁蒺藜。"
    }
   },
   "TriggeredViperStrikeNovaPlayer": {
@@ -27967,7 +28355,11 @@
      "zh_hans": "击中造成中毒"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Explodes in an area, applying Poison on Hit.",
+    "zh_hans": "在区域内爆炸，击中时施加中毒。"
+   }
   },
   "TriggeredVolatileShadesExplosionPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemVolatileShadesSupport",
@@ -27996,7 +28388,11 @@
      "zh_hans": "冲击范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Fire molten Projectiles from the struck target, which will land nearby dealing Attack damage in an area.",
+    "zh_hans": "从被击中的目标处发射熔火投射物，落在周围并造成范围攻击伤害。"
+   }
   },
   "TriggeredWastingHexPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemWastingHexSupport",
@@ -28009,7 +28405,11 @@
      "zh_hans": "减益持续时间为 # 秒"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Inflicts Accursed Wasting on the target, dealing Chaos Damage over time.",
+    "zh_hans": "对目标施加诅咒衰蚀，造成混沌持续伤害。"
+   }
   },
   "TriggeredWindDancerPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemWindDancer",
@@ -28051,7 +28451,11 @@
      "zh_hans": "爆炸范围为 # 米"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Destroys corpses around you, dealing Fire damage in an area around each exploding Corpse based on its maximum Life.",
+    "zh_hans": "摧毁你周围的灵柩，每具爆炸的灵柩根据其最大生命在其周围区域造成火焰伤害。"
+   }
   },
   "TrinityPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemTrinity",
@@ -28333,7 +28737,11 @@
      "zh_hans": "每个箭匣装载 +# 发弩箭"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Clear your active Bolt and Reload any ammunition.",
+    "zh_hans": "清除当前启用的弩箭，并重新装填弹药。"
+   }
   },
   "ValakosChargePlayer": {
    "gem": "Metadata/Items/Gems/SkillGemValakosCharge",
@@ -28789,7 +29197,11 @@
      "zh_hans": "向目标周围的额外 # 个敌人发射光束"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "Chaining Lightning beams Triggered by Energised Projectiles.",
+    "zh_hans": "由充能的投射物触发连锁闪电光束。"
+   }
   },
   "VoltaicMarkPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemVoltaicMark",
@@ -29550,7 +29962,11 @@
      "zh_hans": "召唤恶狼上限 # 匹"
     }
    },
-   "quality": {}
+   "quality": {},
+   "description": {
+    "en": "This skill is Triggered when Predator's Mark Activates to Summon a Wolf Minion that follows you as long as it lives.",
+    "zh_hans": "当掠食者印记激活时，此技能将被触发，召唤一只狼类召唤生物。只要该狼存活，它就会一直跟随你。"
+   }
   },
   "WolfShredPlayer": {
    "gem": "Metadata/Items/Gems/SkillGemWolfShred",
