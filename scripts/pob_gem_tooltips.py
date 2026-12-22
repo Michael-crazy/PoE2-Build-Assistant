@@ -307,6 +307,10 @@ def _resolved(table):
     return names, conflicts
 
 
+def _spaced(text):
+    return re.sub(r"\s+", " ", text or "").strip()
+
+
 def build(pob_gems, terms, fetcher, simplified=lambda text: text):
     by_game_id, by_name = gem_pages(terms)
     effects, report = {}, {"gems": len(pob_gems), "gems_with_page": 0, "pages_without_popup": [],
@@ -326,7 +330,7 @@ def build(pob_gems, terms, fetcher, simplified=lambda text: text):
             report["pages_without_popup"].append(slug)
             continue
         report["gems_with_page"] += 1
-        line_pairs, quality_pairs, description = [], [], None
+        line_pairs, quality_pairs, description, descriptions = [], [], None, {}
         for index, (a, b) in enumerate(zip(us_popups, cn_popups)):
             pairs, problems = pair_popups(a, b, simplified)
             if problems:
@@ -334,6 +338,8 @@ def build(pob_gems, terms, fetcher, simplified=lambda text: text):
             line_pairs += pairs["lines"]
             quality_pairs += pairs["quality"]
             description = description or pairs["description"]
+            if pairs["description"]:
+                descriptions.setdefault(_spaced(pairs["description"][0]), pairs["description"])
             for en, zh in pairs["tags"]:
                 _vote(tags, en, zh)
             found_labels, found_values = label_pairs(pairs["properties"])
@@ -366,10 +372,15 @@ def build(pob_gems, terms, fetcher, simplified=lambda text: text):
                     entry["quality"][joined.pop("key")] = joined
                 else:
                     report["unjoined"].setdefault(effect["id"], []).append("[quality] " + line)
-            if number == 0 and description:
-                entry["description"] = {"en": description[0], "zh_hans": description[1]}
+            # A granted effect whose English description is one of the page's (a triggered or secondary
+            # skill often repeats the gem's) gets that Chinese; the gem's first effect also takes the
+            # page's first description when PoB's wording differs.
+            same = descriptions.get(_spaced(plain(effect.get("description") or "")))
+            if same or (number == 0 and description):
+                found = same or description
+                entry["description"] = {"en": found[0], "zh_hans": found[1]}
                 totals["descriptions"] += 1
-                if plain(effect.get("description") or "") != description[0]:
+                if not same:
                     report["description_differs"].append(effect["id"])
             totals["effects"] += 1
             if effect["id"] in effects:          # the same granted effect on two gems: keep agreeing lines
