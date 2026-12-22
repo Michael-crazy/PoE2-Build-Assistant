@@ -126,6 +126,30 @@ class TreeAndSkillTests(unittest.TestCase):
         self.assertEqual(tree['quest_choice_hashes'], [7855, 61963])
         self.assertNotIn('7855', tree['skill_overrides'])
 
+    def test_chosen_options_carry_their_lines_in_english(self):
+        # 1.0: a chosen quest reward comes with its Chinese name and lines; PoB's side picks the option by the lines.
+        data = bundle()['talent_tree']['talent_tree']
+        data['skill_overrides'] = dict(data['skill_overrides'], **{
+            '7855': {'id': 'QuestFlagRewardPassiveTattoo3Used', 'isFree': True, 'name': '努葛玛呼的火焰文身',
+                     'stats': ['[Resistances|火焰抗性] +5%']},
+            '22820': {'id': 'QuestFlagRewardPassiveMedallionHyenaActive', 'isFree': True, 'name': '烈日部族遗物',
+                      'stats': ['[Charm|咒符]效果的持续时间延长 30%', '[Charm|咒符]栏 +1']}})
+        tree = w.convert_tree(data, new_report())
+        self.assertEqual(tree['skill_overrides']['7855'], {'name': '努葛玛呼的火焰文身', 'stats_en': ['+5% to Fire Resistance']})
+        self.assertEqual(tree['skill_overrides']['22820']['stats_en'], ['30% increased Charm Effect Duration', '+1 Charm Slots'])
+        self.assertEqual(tree['quest_choice_hashes'], [])
+
+    def test_jewel_radius_of_both_seasons(self):
+        # 0.x shares: PoB's radius x 1.2; 1.0 shares: x 0.84 (PoB's PassiveTreeJewelDistanceMultiplier).
+        for radius in (1200, 840):
+            report = new_report()
+            self.assertEqual(w.jewel_radius({'jewel_data': {'3': {'radius': radius}}}, 3, report, 'jewel'),
+                             {'displayMode': 0, 'name': 'Radius', 'values': [['Small', 0]]})
+            self.assertEqual(report['lines'], [])
+        report = new_report()
+        self.assertIsNone(w.jewel_radius({'jewel_data': {'3': {'radius': 999}}}, 3, report, 'jewel'))
+        self.assertEqual(report['lines'][0]['text'], '999')
+
     def test_whole_character(self):
         result = w.convert(bundle())
         character, report = result['character'], result['report']
@@ -257,7 +281,9 @@ def run_driver(bundle_path):
     with tempfile.TemporaryDirectory() as user:
         env = dict(os.environ, LUA_PATH='../runtime/lua/?.lua;../runtime/lua/?/init.lua;;', LUA_CPATH=f'{RUNTIME}/?.so;;',
                    U07_BUNDLE=str(bundle_path), U07_USER=user, POE2_ASSISTANT_PYTHON=sys.executable,
-                   POE2_ASSISTANT_BACKEND_SCRIPTS=str(ROOT / 'scripts'), POE2_ASSISTANT_LOCALE='zh-CN')
+                   POE2_ASSISTANT_BACKEND_SCRIPTS=str(ROOT / 'scripts'), POE2_ASSISTANT_LOCALE='zh-CN',
+                   # Headless PoB has no script path to find poe2-assistant/terms from.
+                   POE2_ASSISTANT_TERMS_DIR=str(ENGINE / 'poe2-assistant/terms'))
         done = subprocess.run([str(LUAJIT), str(ROOT / 'scripts/wegame_import_driver.lua')], cwd=ENGINE / 'src', env=env,
                               capture_output=True, timeout=600)
         return json.loads(done.stdout.decode('utf-8')), list(Path(user).rglob('*.json'))
@@ -375,13 +401,45 @@ class QuestNodeTests(unittest.TestCase):
 
     def test_console(self):
         lines = [line for line in self.result['console'] if '剧情奖励' in line]
-        self.assertEqual(lines, ["WeGame 导入剧情奖励：天赋树剧情节点 Uhtred's Boon、Gemrot Skull、Tattoo of Ngamahu；"
+        # Names from PoE2DB's own cn pages (PoE2DB's tree file has no quest reward nodes).
+        self.assertEqual(lines, ['WeGame 导入剧情奖励：天赋树剧情节点 乌崔德的恩典、宝石枯朽徽记、努葛玛呼的文身；'
                                  '选择奖励 1 个（WeGame 没给选项，在天赋树上选）'])
 
     def test_rewards_reach_the_calculation(self):
         mine, plain = self.result['imported']['output'], self.plain['imported']['output']
         self.assertEqual((plain['Spirit'], mine['Spirit']), (0, 40))
         self.assertEqual(self.result['imported']['allocated'], self.plain['imported']['allocated'] + 3)
+
+    def test_saved_build_reloads_the_same(self):
+        self.assertTrue(self.result['reloadOk'], self.result.get('reloadError'))
+        self.assertEqual(self.result['reloaded'], self.result['imported'])
+
+
+@unittest.skipUnless(ENGINE_READY, 'POB_ENGINE has no AssistantWeGameImport.lua, or luajit missing')
+class QuestChoiceTests(unittest.TestCase):
+    """1.0 share with the quest reward choice made: the option with the same lines is chosen on the tree."""
+
+    @classmethod
+    def setUpClass(cls):
+        def change(tree):
+            tree['hashes'] = list(tree['hashes']) + [7855]
+            tree['skill_overrides'] = dict(tree['skill_overrides'], **{'7855': {
+                'id': 'QuestFlagRewardPassiveTattoo3Used', 'isFree': True, 'name': '努葛玛呼的火焰文身',
+                'stats': ['[Resistances|火焰抗性] +5%']}})
+            tree['quest_stats'] = ['47 [BrokenFace|Broken Boss Faces]']
+        cls.result, _ = run_changed(change)
+        cls.plain, _ = run_changed(lambda tree: tree.update(quest_stats=['47 [BrokenFace|Broken Boss Faces]']))
+
+    def test_status_and_console(self):
+        self.assertTrue(self.result['ok'], self.result.get('error'))
+        self.assertIn('剧情奖励 1 个已在天赋树分配', self.result['status'])
+        self.assertNotIn('剧情选择奖励', self.result['status'])
+        self.assertIn('WeGame 导入剧情奖励：天赋树剧情节点 努葛玛呼的火焰文身', self.result['console'])
+
+    def test_option_reaches_the_calculation(self):
+        mine, plain = self.result['imported']['output'], self.plain['imported']['output']
+        self.assertEqual(mine['FireResist'] - plain['FireResist'], 5)
+        self.assertEqual(mine['Str'], plain['Str'])
 
     def test_saved_build_reloads_the_same(self):
         self.assertTrue(self.result['reloadOk'], self.result.get('reloadError'))
