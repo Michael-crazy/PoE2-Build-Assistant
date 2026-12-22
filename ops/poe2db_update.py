@@ -159,7 +159,7 @@ def main(argv=None):
         # still lacking it come from the current tables; their node pages are fetched unless --offline.
         need = ["--need", localization] if (localization / "passives.json").is_file() else []
         fetch_pages = [] if args.offline else ["--fetch"]
-        run(ROOT / "ops/poe2db_passive_pages.py", "--cache", cache, *need, *fetch_pages,
+        run(ROOT / "ops/poe2db_passive_pages.py", "--cache", cache, *need, "--pob", args.engine, *fetch_pages,
             "--out", terms / "pages/passive_pages.json", "--report", evidence / "passive_pages.json", env=env)
         done.append("passive_pages")
     if "localization" in steps:

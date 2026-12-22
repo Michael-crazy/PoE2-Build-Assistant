@@ -540,6 +540,32 @@ class TreePagesTest(unittest.TestCase):
         self.assertEqual([v["zh_hans"] for v in table.values()], ["起手重击造成的伤害提高 #%"])
 
 
+class QuestRewardPagesTest(unittest.TestCase):
+    """PoB 1.0 quest reward nodes are not on PoE2DB's tree file; their own cn pages name them and their
+    choices (keyed by the choice's effectId)."""
+
+    def test_node_and_choices_from_pages(self):
+        db = {lang: {"classes": [], "nodes": {}} for lang in ("en", "zh_hans", "zh_hant")}
+        nodes = {"7855": {"name": "Tattoo of Ngamahu", "isQuestReward": True, "isMultipleChoiceVariant": True, "stats": [],
+                          "options": {1: {"fields": {"effectId": 28411, "name": "Strength Tattoo of Ngamahu",
+                                                     "stats": {1: "+5 to Strength"}}},
+                                      2: {"fields": {"effectId": 47471, "name": "Fire Tattoo of Ngamahu",
+                                                     "stats": {1: "+5% to Fire Resistance"}}}}},
+                 "14354": {"name": "Gemrot Skull", "isQuestReward": True, "stats": ["+30 to Spirit"]}}
+        pages = {"7855": {"en": "Tattoo of Ngamahu", "zh_hans": "努葛玛呼的文身", "lines": []},
+                 "28411": {"en": "Strength Tattoo of Ngamahu", "zh_hans": "努葛玛呼的力量文身", "lines": ["+5 力量"]},
+                 "14354": {"en": "Gemrot Skull", "zh_hans": "宝石枯朽徽记", "lines": ["+30 精魂"]}}
+        table, report = loc.build_passives(nodes, {}, db, pages=pages)
+        self.assertEqual(table["nodes"]["7855"]["zh_hans"], "努葛玛呼的文身")
+        self.assertEqual((table["nodes"]["14354"]["zh_hans"], table["nodes"]["14354"]["lines"][0]["key"]),
+                         ("宝石枯朽徽记", loc.number_key("+30 to Spirit")))
+        options = table["node_options"]
+        self.assertEqual(options["hosts"]["7855"], {"1": "28411"})  # the choice without a page keeps English
+        self.assertEqual(options["options"]["28411"]["zh_hans"], "努葛玛呼的力量文身")
+        self.assertEqual(options["options"]["28411"]["lines"][0]["zh_hans"], "# 力量")
+        self.assertEqual(report["reasons"]["from_node_page"], 2)
+
+
 class NameFallbackTest(unittest.TestCase):
     def test_trade_then_poe2db_page_then_traditional(self):
         table = {"a": {"en": "Ice Fragments"}, "b": {"en": "Spark"}, "c": {"en": "Old"}, "d": {"en": "Kept", "zh_hans": "留"}}

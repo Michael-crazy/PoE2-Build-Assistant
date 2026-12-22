@@ -819,6 +819,10 @@
    "22795": {
     "Huntress": "29915"
    },
+   "22820": {
+    "1": "59392",
+    "2": "53229"
+   },
    "22821": {
     "Witch": "183"
    },
@@ -1257,6 +1261,10 @@
    "30695": {
     "Huntress": "53849"
    },
+   "30762": {
+    "1": "27836",
+    "2": "24890"
+   },
    "30808": {
     "1": "26297",
     "2": "14927",
@@ -1537,6 +1545,9 @@
     "5": "44242",
     "6": "5375"
    },
+   "3781": {
+    "4": "42427"
+   },
    "38057": {
     "Duelist": "57470"
    },
@@ -1797,6 +1808,10 @@
     "4": "46793",
     "5": "44242",
     "6": "5375"
+   },
+   "42416": {
+    "1": "59542",
+    "2": "41875"
    },
    "42500": {
     "1": "26297",
@@ -2360,8 +2375,18 @@
     "5": "44242",
     "6": "5375"
    },
+   "52395": {
+    "1": "664",
+    "2": "26283",
+    "3": "56331"
+   },
    "52442": {
     "Duelist": "59576"
+   },
+   "52660": {
+    "1": "51539",
+    "2": "1322",
+    "3": "23584"
    },
    "52980": {
     "Shadow": "23890"
@@ -2613,6 +2638,13 @@
    "5710": {
     "Warrior": "2327"
    },
+   "57141": {
+    "1": "38004",
+    "2": "18940",
+    "3": "56618",
+    "4": "58379",
+    "5": "9710"
+   },
    "57703": {
     "1": "26297",
     "2": "14927",
@@ -2785,6 +2817,11 @@
    "60230": {
     "Witch": "19602"
    },
+   "60287": {
+    "1": "32952",
+    "2": "63259",
+    "3": "37397"
+   },
    "60505": {
     "1": "26297",
     "2": "14927",
@@ -2854,6 +2891,14 @@
    },
    "61534": {
     "Warrior": "43611"
+   },
+   "61559": {
+    "1": "29191",
+    "2": "37405"
+   },
+   "61963": {
+    "1": "53541",
+    "2": "28333"
    },
    "61976": {
     "1": "26297",
@@ -2957,6 +3002,10 @@
     "5": "44242",
     "6": "5375"
    },
+   "64768": {
+    "1": "37114",
+    "2": "57480"
+   },
    "65009": {
     "1": "26297",
     "2": "14927",
@@ -3040,6 +3089,10 @@
     "5": "44242",
     "6": "5375"
    },
+   "7855": {
+    "1": "28411",
+    "2": "47471"
+   },
    "8092": {
     "Duelist": "404"
    },
@@ -3110,17 +3163,11 @@
    "10850": {
     "en": "Block and Parry Debuff Magnitude",
     "lines": [
-     {
-      "key": "#% increased block chance",
-      "zh_hans": "格挡几率提高 #%",
-      "zh_hant": "增加#%格擋機率"
-     },
-     {
-      "key": "#% increased parried debuff magnitude",
-      "zh_hans": "被招架减益状态强度提高 #%",
-      "zh_hant": "增加#%受招架減益效果的幅度"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "格挡和招架减益状态强度",
+    "zh_hans_source": "poe2db-page"
    },
    "10858": {
     "en": "Evasion and Energy Shield",
@@ -3154,17 +3201,11 @@
    "10941": {
     "en": "Entropy",
     "lines": [
-     {
-      "key": "#% increased chaos damage",
-      "zh_hans": "混沌伤害提高 #%",
-      "zh_hant": "增加#%混沌傷害"
-     },
-     {
-      "key": "#% increased skill effect duration",
-      "zh_hans": "技能效果持续时间延长 #%",
-      "zh_hant": "增加#%技能效果持續時間"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "乱世",
+    "zh_hans_source": "poe2db-page"
    },
    "10980": {
     "en": "Life on Kill",
@@ -3181,13 +3222,11 @@
    "11489": {
     "en": "Reaping",
     "lines": [
-     {
-      "key": "recover #% of maximum life on kill",
-      "zh_hans": "生命在击败敌人时恢复 #%",
-      "zh_hant": "擊殺時恢復#%生命"
-     },
+     null,
      null
-    ]
+    ],
+    "zh_hans": "收割",
+    "zh_hans_source": "poe2db-page"
    },
    "11560": {
     "en": "Block",
@@ -3205,7 +3244,9 @@
     "en": "Steward of Kulemak",
     "lines": [
      null
-    ]
+    ],
+    "zh_hans": "库勒马克的管家",
+    "zh_hans_source": "poe2db-page"
    },
    "11965": {
     "en": "Curse Area",
@@ -3255,17 +3296,26 @@
     "zh_hans": "近战伤害",
     "zh_hant": "近戰傷害"
    },
+   "1322": {
+    "en": "Venom Draught of the Veil",
+    "lines": [
+     {
+      "key": "#% increased elemental ailment threshold",
+      "zh_hans": "元素异常状态阈值提高 #%"
+     }
+    ],
+    "zh_hans": "帷幕之蛇毒饮剂",
+    "zh_hans_source": "poe2db-page"
+   },
    "13829": {
     "en": "Weak Points",
     "lines": [
      null,
      null,
-     {
-      "key": "#% increased duration of damaging ailments on enemies",
-      "zh_hans": "敌人受到伤害性异常状态的持续时间延长 #%",
-      "zh_hant": "增加#%敵人身上的傷害型異常狀態持續時間"
-     }
-    ]
+     null
+    ],
+    "zh_hans": "薄弱之处",
+    "zh_hans_source": "poe2db-page"
    },
    "14623": {
     "en": "Attack Damage",
@@ -3318,10 +3368,11 @@
     "lines": [
      {
       "key": "#% increased reservation efficiency of minion skills",
-      "zh_hans": "召唤生物技能的保留效能提高 #%",
-      "zh_hant": "召喚物技能增加#%保留效用"
+      "zh_hans": "召唤生物技能的保留效能提高 #%"
      }
-    ]
+    ],
+    "zh_hans": "召唤生物保留效能",
+    "zh_hans_source": "poe2db-page"
    },
    "15545": {
     "en": "Physical Damage",
@@ -3362,10 +3413,11 @@
     "lines": [
      {
       "key": "#% increased skill speed while shapeshifted",
-      "zh_hans": "变形时，技能速度提高 #%",
-      "zh_hant": "你變形期間，增加#%技能速度"
+      "zh_hans": "变形时，技能速度提高 #%"
      }
-    ]
+    ],
+    "zh_hans": "变形时技能速度",
+    "zh_hans_source": "poe2db-page"
    },
    "16477": {
     "en": "Sturdy Metal",
@@ -3426,17 +3478,11 @@
    "17324": {
     "en": "Power of the Dead",
     "lines": [
-     {
-      "key": "minions deal #% increased damage",
-      "zh_hans": "召唤生物的伤害提高 #%",
-      "zh_hant": "增加#%召喚物造成的傷害"
-     },
-     {
-      "key": "minions have #% increased attack and cast speed",
-      "zh_hans": "召唤生物的攻击和施法速度提高 #%",
-      "zh_hant": "召喚物增加#%攻擊和施法速度"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "亡者之力",
+    "zh_hans_source": "poe2db-page"
    },
    "17849": {
     "en": "Hard to Kill",
@@ -3526,6 +3572,17 @@
     ],
     "zh_hans": "不可移动积蓄",
     "zh_hant": "禁錮累積"
+   },
+   "18940": {
+    "en": "Shattering Concoction",
+    "lines": [
+     {
+      "key": "grants skill: shattering concoction",
+      "zh_hans": "获得技能: 碎冰灵药"
+     }
+    ],
+    "zh_hans": "碎冰灵药",
+    "zh_hans_source": "poe2db-page"
    },
    "1907": {
     "en": "Attack Damage",
@@ -3632,10 +3689,11 @@
     "lines": [
      {
       "key": "#% increased skill speed while shapeshifted",
-      "zh_hans": "变形时，技能速度提高 #%",
-      "zh_hant": "你變形期間，增加#%技能速度"
+      "zh_hans": "变形时，技能速度提高 #%"
      }
-    ]
+    ],
+    "zh_hans": "变形时技能速度",
+    "zh_hans_source": "poe2db-page"
    },
    "2327": {
     "en": "Brutal",
@@ -3658,6 +3716,17 @@
     ],
     "zh_hans": "凶残",
     "zh_hant": "殘忍"
+   },
+   "23584": {
+    "en": "Venom Draught of Clarity",
+    "lines": [
+     {
+      "key": "#% increased mana regeneration rate",
+      "zh_hans": "魔力再生率提高 #%"
+     }
+    ],
+    "zh_hans": "清晰之剧毒饮剂",
+    "zh_hans_source": "poe2db-page"
    },
    "23890": {
     "en": "Evasion and Energy Shield",
@@ -3691,17 +3760,22 @@
    "24854": {
     "en": "Melee and Projectile Damage",
     "lines": [
+     null,
+     null
+    ],
+    "zh_hans": "近战和投射物伤害",
+    "zh_hans_source": "poe2db-page"
+   },
+   "24890": {
+    "en": "Lightning Tattoo of Tawhoa",
+    "lines": [
      {
-      "key": "#% increased melee damage",
-      "zh_hans": "近战伤害提高 #%",
-      "zh_hant": "增加#%近戰傷害"
-     },
-     {
-      "key": "#% increased projectile damage",
-      "zh_hans": "投射物伤害提高 #%",
-      "zh_hant": "增加#%投射物傷害"
+      "key": "#% to lightning resistance",
+      "zh_hans": "闪电抗性 #%"
      }
-    ]
+    ],
+    "zh_hans": "塔赫亚的闪电文身",
+    "zh_hans_source": "poe2db-page"
    },
    "25740": {
     "en": "Damage",
@@ -3731,6 +3805,16 @@
     ],
     "zh_hans": "碾碎",
     "zh_hant": "砸碎"
+   },
+   "26283": {
+    "en": "Choice of Mana",
+    "lines": [
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "魔力的选择",
+    "zh_hans_source": "poe2db-page"
    },
    "26297": {
     "en": "Strength",
@@ -3807,20 +3891,55 @@
     "zh_hans": "闪避和能量护盾",
     "zh_hant": "閃避和能量護盾"
    },
+   "27836": {
+    "en": "Dexterity Tattoo of Tawhoa",
+    "lines": [
+     {
+      "key": "# to dexterity",
+      "zh_hans": "# 敏捷"
+     }
+    ],
+    "zh_hans": "塔赫亚的敏捷文身",
+    "zh_hans_source": "poe2db-page"
+   },
    "28255": {
     "en": "Melee and Projectile Damage",
     "lines": [
+     null,
+     null
+    ],
+    "zh_hans": "近战和投射物伤害",
+    "zh_hans_source": "poe2db-page"
+   },
+   "28333": {
+    "en": "Rakiata's Lesson",
+    "lines": [
      {
-      "key": "#% increased melee damage",
-      "zh_hans": "近战伤害提高 #%",
-      "zh_hant": "增加#%近戰傷害"
+      "key": "#% of armour also applies to elemental damage",
+      "zh_hans": "#% 的护甲同样作用于元素伤害"
      },
      {
-      "key": "#% increased projectile damage",
-      "zh_hans": "投射物伤害提高 #%",
-      "zh_hant": "增加#%投射物傷害"
+      "key": "gain deflection rating equal to #% of evasion rating",
+      "zh_hans": "获得相当于闪避值 #% 的偏转值"
+     },
+     {
+      "key": "#% faster start of energy shield recharge",
+      "zh_hans": "能量护盾充能时间提前 #%"
      }
-    ]
+    ],
+    "zh_hans": "拉其塔的训诫",
+    "zh_hans_source": "poe2db-page"
+   },
+   "28411": {
+    "en": "Strength Tattoo of Ngamahu",
+    "lines": [
+     {
+      "key": "# to strength",
+      "zh_hans": "# 力量"
+     }
+    ],
+    "zh_hans": "努葛玛呼的力量文身",
+    "zh_hans_source": "poe2db-page"
    },
    "2853": {
     "en": "Evasion",
@@ -3858,6 +3977,17 @@
     "zh_hans": "诅咒范围",
     "zh_hant": "詛咒範圍"
    },
+   "29191": {
+    "en": "Intelligence Tattoo of Tasalio",
+    "lines": [
+     {
+      "key": "# to intelligence",
+      "zh_hans": "# 智慧"
+     }
+    ],
+    "zh_hans": "塔萨里奥的智慧文身",
+    "zh_hans_source": "poe2db-page"
+   },
    "29472": {
     "en": "Minion Life",
     "lines": [
@@ -3885,32 +4015,20 @@
    "29915": {
     "en": "Melee and Projectile Damage",
     "lines": [
-     {
-      "key": "#% increased melee damage",
-      "zh_hans": "近战伤害提高 #%",
-      "zh_hant": "增加#%近戰傷害"
-     },
-     {
-      "key": "#% increased projectile damage",
-      "zh_hans": "投射物伤害提高 #%",
-      "zh_hant": "增加#%投射物傷害"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "近战和投射物伤害",
+    "zh_hans_source": "poe2db-page"
    },
    "30276": {
     "en": "Nimble Hands",
     "lines": [
-     {
-      "key": "#% increased skill speed",
-      "zh_hans": "技能速度提高 #%",
-      "zh_hant": "增加#%技能速度"
-     },
-     {
-      "key": "# to dexterity and intelligence",
-      "zh_hans": "# 敏捷和智慧",
-      "zh_hant": "#點敏捷與智慧"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "灵巧之手",
+    "zh_hans_source": "poe2db-page"
    },
    "30582": {
     "en": "Melee Damage",
@@ -3990,22 +4108,12 @@
    "32062": {
     "en": "Primal Instinct",
     "lines": [
-     {
-      "key": "#% increased attack speed",
-      "zh_hans": "攻击速度提高 #%",
-      "zh_hant": "增加#%攻擊速度"
-     },
-     {
-      "key": "#% increased area of effect",
-      "zh_hans": "效果区域提高 #%",
-      "zh_hant": "增加#%範圍效果"
-     },
-     {
-      "key": "# to dexterity",
-      "zh_hans": "# 敏捷",
-      "zh_hant": "#敏捷"
-     }
-    ]
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "原始本能",
+    "zh_hans_source": "poe2db-page"
    },
    "32558": {
     "en": "Attack Damage",
@@ -4017,25 +4125,26 @@
      }
     ]
    },
+   "32952": {
+    "en": "Bolstering Implants",
+    "lines": [
+     {
+      "key": "# to level of all skills with a strength requirement",
+      "zh_hans": "所有需要力量的技能等级 #"
+     }
+    ],
+    "zh_hans": "强化植入体",
+    "zh_hans_source": "poe2db-page"
+   },
    "33232": {
     "en": "Untouchable",
     "lines": [
-     {
-      "key": "#% increased armour",
-      "zh_hans": "护甲提高 #%",
-      "zh_hant": "增加#%護甲值"
-     },
-     {
-      "key": "#% increased block chance",
-      "zh_hans": "格挡几率提高 #%",
-      "zh_hant": "增加#%格擋機率"
-     },
-     {
-      "key": "# to strength and dexterity",
-      "zh_hans": "# 力量和敏捷",
-      "zh_hant": "#點力量與敏捷"
-     }
-    ]
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "不可触及",
+    "zh_hans_source": "poe2db-page"
    },
    "33727": {
     "en": "Stun Buildup",
@@ -4064,18 +4173,12 @@
    "33858": {
     "en": "Armed to the Teeth",
     "lines": [
-     {
-      "key": "#% increased melee damage",
-      "zh_hans": "近战伤害提高 #%",
-      "zh_hant": "增加#%近戰傷害"
-     },
      null,
-     {
-      "key": "#% increased area of effect while wielding a two handed melee weapon",
-      "zh_hans": "持双手近战武器时，效果区域提高 #%",
-      "zh_hant": "使用雙手近戰武器時，增加#%範圍效果"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "全副武装",
+    "zh_hans_source": "poe2db-page"
    },
    "33916": {
     "en": "Ailment Chance",
@@ -4116,22 +4219,12 @@
    "3448": {
     "en": "Shadewalk",
     "lines": [
-     {
-      "key": "#% increased movement speed",
-      "zh_hans": "移动速度提高 #%",
-      "zh_hant": "增加#%移動速度"
-     },
-     {
-      "key": "#% increased mana regeneration rate",
-      "zh_hans": "魔力再生率提高 #%",
-      "zh_hant": "增加#%魔力回復率"
-     },
-     {
-      "key": "# to dexterity and intelligence",
-      "zh_hans": "# 敏捷和智慧",
-      "zh_hant": "#點敏捷與智慧"
-     }
-    ]
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "暗影阔步",
+    "zh_hans_source": "poe2db-page"
    },
    "35114": {
     "en": "Attack Damage",
@@ -4209,18 +4302,12 @@
    "3680": {
     "en": "From the Shadows",
     "lines": [
-     {
-      "key": "#% increased damage with ambushing skills",
-      "zh_hans": "伏击技能的伤害提高 #%",
-      "zh_hant": "增加#%伏擊技能的傷害"
-     },
      null,
-     {
-      "key": "#% increased movement speed while in stealth",
-      "zh_hans": "潜行时移动速度提高 #%",
-      "zh_hant": "潛行時增加#%移動速度"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "来自暗影",
+    "zh_hans_source": "poe2db-page"
    },
    "36863": {
     "en": "Unwilling Offering",
@@ -4228,7 +4315,9 @@
      null,
      null,
      null
-    ]
+    ],
+    "zh_hans": "不甘奉献",
+    "zh_hans_source": "poe2db-page"
    },
    "36908": {
     "en": "Damage",
@@ -4242,6 +4331,17 @@
     "zh_hans": "伤害",
     "zh_hant": "傷害"
    },
+   "37114": {
+    "en": "Goddess of Justice",
+    "lines": [
+     {
+      "key": "#% increased life recovery from flasks",
+      "zh_hans": "药剂的生命回复提高 #%"
+     }
+    ],
+    "zh_hans": "正义女神",
+    "zh_hans_source": "poe2db-page"
+   },
    "3729": {
     "en": "Armour",
     "lines": [
@@ -4253,6 +4353,28 @@
     ],
     "zh_hans": "护甲",
     "zh_hant": "護甲"
+   },
+   "37397": {
+    "en": "Neurological Implants",
+    "lines": [
+     {
+      "key": "# to level of all skills with an intelligence requirement",
+      "zh_hans": "所有需要智慧的技能等级 #"
+     }
+    ],
+    "zh_hans": "神经植入体",
+    "zh_hans_source": "poe2db-page"
+   },
+   "37405": {
+    "en": "Cold Tattoo of Tasalio",
+    "lines": [
+     {
+      "key": "#% to cold resistance",
+      "zh_hans": "冰霜抗性 #%"
+     }
+    ],
+    "zh_hans": "塔萨里奥的冰霜文身",
+    "zh_hans_source": "poe2db-page"
    },
    "37441": {
     "en": "Critical Damage",
@@ -4282,6 +4404,17 @@
     ],
     "zh_hans": "法术和召唤生物伤害",
     "zh_hant": "法術及召喚物傷害"
+   },
+   "38004": {
+    "en": "Explosive Concoction",
+    "lines": [
+     {
+      "key": "grants skill: explosive concoction",
+      "zh_hans": "获得技能: 爆破灵药"
+     }
+    ],
+    "zh_hans": "爆破灵药",
+    "zh_hans_source": "poe2db-page"
    },
    "38083": {
     "en": "Skill Speed",
@@ -4344,17 +4477,11 @@
    "38496": {
     "en": "Block and Parry Debuff Magnitude",
     "lines": [
-     {
-      "key": "#% increased block chance",
-      "zh_hans": "格挡几率提高 #%",
-      "zh_hant": "增加#%格擋機率"
-     },
-     {
-      "key": "#% increased parried debuff magnitude",
-      "zh_hans": "被招架减益状态强度提高 #%",
-      "zh_hant": "增加#%受招架減益效果的幅度"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "格挡和招架减益状态强度",
+    "zh_hans_source": "poe2db-page"
    },
    "38659": {
     "en": "Mana Regeneration",
@@ -4369,8 +4496,13 @@
    "390": {
     "en": "Rupture the Flesh",
     "lines": [
-     null
-    ]
+     {
+      "key": "cursed enemies killed by you, or by allies in your presence, have a #% chance to explode, dealing a quarter of their maximum life as physical damage",
+      "zh_hans": "被你或在场的友军击败的被诅咒的敌人有 #% 的几率爆炸，造成其生命上限四分之一的物理伤害"
+     }
+    ],
+    "zh_hans": "撕裂血肉",
+    "zh_hans_source": "poe2db-page"
    },
    "39263": {
     "en": "Attack Damage",
@@ -4395,17 +4527,11 @@
    "39628": {
     "en": "Reflex Action",
     "lines": [
-     {
-      "key": "#% increased parry damage",
-      "zh_hans": "招架伤害提高 #%",
-      "zh_hant": "增加#%招架傷害"
-     },
-     {
-      "key": "#% increased evasion rating while parrying",
-      "zh_hans": "招架时闪避值提高 #%",
-      "zh_hant": "招架期間增加#%閃避值"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "条件反射",
+    "zh_hans_source": "poe2db-page"
    },
    "39740": {
     "en": "Attack Damage",
@@ -4492,8 +4618,13 @@
    "41162": {
     "en": "Umbral Well",
     "lines": [
-     null
-    ]
+     {
+      "key": "skeletal minions you would create instead grant you umbral souls for each minion you would have created",
+      "zh_hans": "你本该创造的每个魔侍召唤生物改为每个召唤生物为你提供一层幽影灵魂"
+     }
+    ],
+    "zh_hans": "幽影之井",
+    "zh_hans_source": "poe2db-page"
    },
    "41377": {
     "en": "Armour",
@@ -4519,6 +4650,25 @@
     "zh_hans": "生命恢复",
     "zh_hant": "生命回復"
    },
+   "41875": {
+    "en": "Point Blank",
+    "lines": [
+     {
+      "key": "projectiles deal #% more hit damage to targets in the first # metres of their movement, scaling down with distance travelled to reach #% after # metres",
+      "order": {
+       "zh_hans": [
+        1,
+        0,
+        3,
+        2
+       ]
+      },
+      "zh_hans": "投射物对飞行前 # 米内的目标造成的击中伤害总增 #% ，随飞行距离降低，至 # 米处为 #%"
+     }
+    ],
+    "zh_hans": "零点射击",
+    "zh_hans_source": "poe2db-page"
+   },
    "41976": {
     "en": "Life Regeneration",
     "lines": [
@@ -4531,20 +4681,25 @@
     "zh_hans": "生命恢复",
     "zh_hant": "生命回復"
    },
+   "42427": {
+    "en": "Unravelling",
+    "lines": [
+     {
+      "key": "grants unravelling",
+      "zh_hans": "获得解析"
+     }
+    ],
+    "zh_hans": "解析",
+    "zh_hans_source": "poe2db-page"
+   },
    "42895": {
     "en": "Stalk and Leap",
     "lines": [
-     {
-      "key": "#% increased melee damage if you've dealt a projectile attack hit in the past eight seconds",
-      "zh_hans": "若你在过去 8 秒内造成过投射物攻击击中，近战伤害提高 #%",
-      "zh_hant": "如果你在過去8秒內以投射物攻擊擊中，增加#%近戰傷害"
-     },
-     {
-      "key": "#% increased projectile damage if you've dealt a melee hit in the past eight seconds",
-      "zh_hans": "若你在过去 8 秒内造成过近战击中，投射物伤害提高 #%",
-      "zh_hant": "如果你在過去8秒內以近戰擊中，增加#%則投射物傷害"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "匿踪突袭",
+    "zh_hans_source": "poe2db-page"
    },
    "43611": {
     "en": "Life Regeneration",
@@ -4615,13 +4770,11 @@
     "en": "Assassinate",
     "lines": [
      null,
-     {
-      "key": "#% increased critical damage bonus",
-      "zh_hans": "暴击伤害加成提高 #%",
-      "zh_hant": "增加#%暴擊傷害加成"
-     },
+     null,
      null
-    ]
+    ],
+    "zh_hans": "暗杀",
+    "zh_hans_source": "poe2db-page"
    },
    "45174": {
     "en": "Melee Damage",
@@ -4680,6 +4833,17 @@
     ],
     "zh_hans": "伤害",
     "zh_hant": "傷害"
+   },
+   "47471": {
+    "en": "Fire Tattoo of Ngamahu",
+    "lines": [
+     {
+      "key": "#% to fire resistance",
+      "zh_hans": "火焰抗性 #%"
+     }
+    ],
+    "zh_hans": "努葛玛呼的火焰文身",
+    "zh_hans_source": "poe2db-page"
    },
    "48235": {
     "en": "Minion Life",
@@ -4742,22 +4906,12 @@
    "49869": {
     "en": "Effortless Grace",
     "lines": [
-     {
-      "key": "#% increased stun threshold",
-      "zh_hans": "晕眩阈值提高 #%",
-      "zh_hant": "增加#%暈眩門檻"
-     },
-     {
-      "key": "#% increased cost efficiency of attacks",
-      "zh_hans": "攻击的消耗效能提高 #%",
-      "zh_hant": "增加#%攻擊消耗效用"
-     },
-     {
-      "key": "#% increased evasion rating if you have hit an enemy recently",
-      "zh_hans": "若你近期内击中过敌人，则闪避值提高 #%",
-      "zh_hant": "若你近期擊中過一名敵人，增加#%閃避"
-     }
-    ]
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "天生优雅",
+    "zh_hans_source": "poe2db-page"
    },
    "50065": {
     "en": "Life Regeneration",
@@ -4837,17 +4991,22 @@
    "50882": {
     "en": "Primal Spirit",
     "lines": [
+     null,
+     null
+    ],
+    "zh_hans": "原始精神",
+    "zh_hans_source": "poe2db-page"
+   },
+   "51539": {
+    "en": "Venom Draught of Stone",
+    "lines": [
      {
-      "key": "#% increased physical damage while shapeshifted",
-      "zh_hans": "变形时，物理伤害提高 #%",
-      "zh_hant": "你變形期間，增加#%物理傷害"
-     },
-     {
-      "key": "#% increased skill speed while shapeshifted",
-      "zh_hans": "变形时，技能速度提高 #%",
-      "zh_hant": "你變形期間，增加#%技能速度"
+      "key": "#% increased stun threshold",
+      "zh_hans": "晕眩阈值提高 #%"
      }
-    ]
+    ],
+    "zh_hans": "岩石之蛇毒饮剂",
+    "zh_hans_source": "poe2db-page"
    },
    "52427": {
     "en": "Stun Threshold",
@@ -4894,17 +5053,23 @@
     "en": "Paralysed in Fear",
     "lines": [
      null,
+     null,
+     null
+    ],
+    "zh_hans": "恐惧麻痹",
+    "zh_hans_source": "poe2db-page"
+   },
+   "53229": {
+    "en": "Sun Clan Relic",
+    "lines": [
      {
-      "key": "enemies are intimidated for # seconds when you immobilise them",
-      "zh_hans": "当你对敌人施加不可移动时，敌人被威吓 # 秒",
-      "zh_hant": "當你禁錮敵人時，對其造成威嚇，持續#秒"
+      "key": "#% increased charm effect duration",
+      "zh_hans": "咒符效果的持续时间延长 #%"
      },
-     {
-      "key": "#% increased immobilisation buildup",
-      "zh_hans": "不可移动积蓄提高 #%",
-      "zh_hant": "增加#%禁錮累積"
-     }
-    ]
+     null
+    ],
+    "zh_hans": "烈日部族遗物",
+    "zh_hans_source": "poe2db-page"
    },
    "53526": {
     "en": "Spell and Attack Damage",
@@ -4923,15 +5088,27 @@
     "zh_hans": "法术和攻击伤害",
     "zh_hant": "法術和攻擊傷害"
    },
+   "53541": {
+    "en": "Kaom's Lesson",
+    "lines": [
+     {
+      "key": "#% increased armour, evasion and energy shield",
+      "zh_hans": "护甲，闪避与能量护盾提高 #%"
+     }
+    ],
+    "zh_hans": "岗姆的训诫",
+    "zh_hans_source": "poe2db-page"
+   },
    "5375": {
     "en": "Cost Efficiency",
     "lines": [
      {
       "key": "#% increased cost efficiency",
-      "zh_hans": "消耗效能提高 #%",
-      "zh_hant": "增加#%消耗效用"
+      "zh_hans": "消耗效能提高 #%"
      }
-    ]
+    ],
+    "zh_hans": "消耗效能",
+    "zh_hans_source": "poe2db-page"
    },
    "53816": {
     "en": "Skill Speed",
@@ -4965,37 +5142,21 @@
    "54594": {
     "en": "Natural Essence",
     "lines": [
-     {
-      "key": "#% increased armour",
-      "zh_hans": "护甲提高 #%",
-      "zh_hant": "增加#%護甲值"
-     },
-     {
-      "key": "#% increased maximum energy shield",
-      "zh_hans": "能量护盾上限提高 #%",
-      "zh_hant": "增加#%最大能量護盾"
-     },
-     {
-      "key": "#% increased elemental ailment threshold",
-      "zh_hans": "元素异常状态阈值提高 #%",
-      "zh_hant": "增加#%元素異常狀態門檻"
-     }
-    ]
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "自然精华",
+    "zh_hans_source": "poe2db-page"
    },
    "55535": {
     "en": "Attuned with Nature",
     "lines": [
-     {
-      "key": "#% increased stun threshold while on full life",
-      "zh_hans": "满血时晕眩阈值提高 #%",
-      "zh_hant": "滿血狀態時增加#%暈眩門檻"
-     },
-     {
-      "key": "#% increased elemental ailment threshold",
-      "zh_hans": "元素异常状态阈值提高 #%",
-      "zh_hant": "增加#%元素異常狀態門檻"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "自然协同",
+    "zh_hans_source": "poe2db-page"
    },
    "55798": {
     "en": "Stun Threshold",
@@ -5019,20 +5180,35 @@
      }
     ]
    },
+   "56331": {
+    "en": "Choice of Life",
+    "lines": [
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "生命的选择",
+    "zh_hans_source": "poe2db-page"
+   },
+   "56618": {
+    "en": "Fulminating Concoction",
+    "lines": [
+     {
+      "key": "grants skill: fulminating concoction",
+      "zh_hans": "获得技能: 雷鸣灵药"
+     }
+    ],
+    "zh_hans": "雷鸣灵药",
+    "zh_hans_source": "poe2db-page"
+   },
    "56845": {
     "en": "Harbinger of Disaster",
     "lines": [
-     {
-      "key": "#% increased damage",
-      "zh_hans": "伤害提高 #%",
-      "zh_hant": "增加#%傷害"
-     },
-     {
-      "key": "#% increased area damage",
-      "zh_hans": "范围伤害提高 #%",
-      "zh_hant": "增加#%範圍傷害"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "灾厄预兆",
+    "zh_hans_source": "poe2db-page"
    },
    "57022": {
     "en": "Intelligence",
@@ -5087,6 +5263,17 @@
     "zh_hans": "护甲和闪避",
     "zh_hant": "護甲和閃避"
    },
+   "57480": {
+    "en": "Goddess of Justice",
+    "lines": [
+     {
+      "key": "#% increased mana recovery from flasks",
+      "zh_hans": "药剂的魔力回复提高 #%"
+     }
+    ],
+    "zh_hans": "正义女神",
+    "zh_hans_source": "poe2db-page"
+   },
    "57676": {
     "en": "Armour and Evasion",
     "lines": [
@@ -5119,22 +5306,23 @@
    "5788": {
     "en": "Raw Destruction",
     "lines": [
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "纯粹破坏",
+    "zh_hans_source": "poe2db-page"
+   },
+   "58379": {
+    "en": "Acidic Concoction",
+    "lines": [
      {
-      "key": "#% increased spell damage",
-      "zh_hans": "法术伤害提高 #%",
-      "zh_hant": "增加#%法術傷害"
-     },
-     {
-      "key": "minions deal #% increased damage",
-      "zh_hans": "召唤生物的伤害提高 #%",
-      "zh_hant": "增加#%召喚物造成的傷害"
-     },
-     {
-      "key": "# to intelligence",
-      "zh_hans": "# 智慧",
-      "zh_hant": "#智慧"
+      "key": "grants skill: acidic concoction",
+      "zh_hans": "获得技能: 酸性灵药"
      }
-    ]
+    ],
+    "zh_hans": "酸性灵药",
+    "zh_hans_source": "poe2db-page"
    },
    "58391": {
     "en": "Melee Damage",
@@ -5147,6 +5335,37 @@
     ],
     "zh_hans": "近战伤害",
     "zh_hant": "近戰傷害"
+   },
+   "59392": {
+    "en": "Kabala Clan Relic",
+    "lines": [
+     null,
+     {
+      "key": "#% increased charm charges gained",
+      "zh_hans": "获得的咒符充能提高 #%"
+     }
+    ],
+    "zh_hans": "卡芭菈部族遗物",
+    "zh_hans_source": "poe2db-page"
+   },
+   "59542": {
+    "en": "Far Shot",
+    "lines": [
+     {
+      "key": "projectiles deal #% more hit damage to targets in the first # metres of their movement, scaling up with distance travelled to reach #% after # metres",
+      "order": {
+       "zh_hans": [
+        1,
+        0,
+        3,
+        2
+       ]
+      },
+      "zh_hans": "投射物对飞行前 # 米内的目标造成的击中伤害总增 #% ，随飞行距离提高，至 # 米处为 #%"
+     }
+    ],
+    "zh_hans": "狙击",
+    "zh_hans_source": "poe2db-page"
    },
    "59576": {
     "en": "Attack Speed",
@@ -5233,25 +5452,26 @@
     "zh_hans": "护甲",
     "zh_hant": "護甲"
    },
+   "63259": {
+    "en": "Motoric Implants",
+    "lines": [
+     {
+      "key": "# to level of all skills with a dexterity requirement",
+      "zh_hans": "所有需要敏捷的技能等级 #"
+     }
+    ],
+    "zh_hans": "运动植入体",
+    "zh_hans_source": "poe2db-page"
+   },
    "63630": {
     "en": "Guts and Glory",
     "lines": [
-     {
-      "key": "#% increased attack damage",
-      "zh_hans": "攻击伤害提高 #%",
-      "zh_hant": "增加#%攻擊傷害"
-     },
-     {
-      "key": "#% increased damage if you've killed recently",
-      "zh_hans": "若你近期内有击败敌人，则伤害提高 #%",
-      "zh_hant": "若你近期有擊殺，增加#%傷害"
-     },
-     {
-      "key": "# to strength and dexterity",
-      "zh_hans": "# 力量和敏捷",
-      "zh_hant": "#點力量與敏捷"
-     }
-    ]
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "虎胆龙威",
+    "zh_hans_source": "poe2db-page"
    },
    "63913": {
     "en": "Armour and Energy Shield",
@@ -5285,22 +5505,12 @@
    "64346": {
     "en": "Combatant",
     "lines": [
-     {
-      "key": "attack skills deal #% increased damage while holding a shield",
-      "zh_hans": "持盾牌时，攻击技能的伤害提高 #%",
-      "zh_hant": "持盾時，增加#%攻擊技能造成的傷害"
-     },
-     {
-      "key": "#% increased parried debuff magnitude",
-      "zh_hans": "被招架减益状态强度提高 #%",
-      "zh_hant": "增加#%受招架減益效果的幅度"
-     },
-     {
-      "key": "#% increased parried debuff duration",
-      "zh_hans": "被招架减益状态的持续时间延长 #%",
-      "zh_hant": "增加#%受招架減益效果持續時間"
-     }
-    ]
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "好斗分子",
+    "zh_hans_source": "poe2db-page"
    },
    "64393": {
     "en": "Mana Regeneration",
@@ -5325,17 +5535,11 @@
    "64801": {
     "en": "Jagged Shards",
     "lines": [
-     {
-      "key": "gain #% of damage as extra physical damage",
-      "zh_hans": "获得等同于#%伤害的额外物理伤害",
-      "zh_hant": "獲得等同於傷害#%的額外物理傷害"
-     },
-     {
-      "key": "#% increased physical damage",
-      "zh_hans": "物理伤害提高 #%",
-      "zh_hant": "增加#%物理傷害"
-     }
-    ]
+     null,
+     null
+    ],
+    "zh_hans": "锯齿碎片",
+    "zh_hans_source": "poe2db-page"
    },
    "65297": {
     "en": "Mana Regeneration",
@@ -5346,6 +5550,16 @@
       "zh_hant": "增加#%魔力回復率"
      }
     ]
+   },
+   "664": {
+    "en": "Choice of Power",
+    "lines": [
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "力量的选择",
+    "zh_hans_source": "poe2db-page"
    },
    "6751": {
     "en": "Attack Speed",
@@ -5360,47 +5574,23 @@
    "7130": {
     "en": "Bastion of the Forest",
     "lines": [
-     {
-      "key": "#% increased armour",
-      "zh_hans": "护甲提高 #%",
-      "zh_hant": "增加#%護甲值"
-     },
-     {
-      "key": "#% of armour also applies to elemental damage",
-      "zh_hans": "#% 的护甲同样作用于元素伤害",
-      "zh_hant": "#%的護甲值也會套用至元素傷害"
-     },
-     {
-      "key": "#% faster start of energy shield recharge",
-      "zh_hans": "能量护盾充能时间提前 #%",
-      "zh_hant": "能量護盾開始充能速度加快#%"
-     },
-     {
-      "key": "# to strength and intelligence",
-      "zh_hans": "# 力量和智慧",
-      "zh_hant": "#點力量與智慧"
-     }
-    ]
+     null,
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "森林壁垒",
+    "zh_hans_source": "poe2db-page"
    },
    "7197": {
     "en": "Guardian of the Wilds",
     "lines": [
-     {
-      "key": "gain #% of damage as extra damage of a random element",
-      "zh_hans": "获得等同于#%伤害的额外1个随机元素伤害",
-      "zh_hant": "獲得#%傷害的額外隨機元素傷害"
-     },
-     {
-      "key": "#% increased damage",
-      "zh_hans": "伤害提高 #%",
-      "zh_hant": "增加#%傷害"
-     },
-     {
-      "key": "# to strength and intelligence",
-      "zh_hans": "# 力量和智慧",
-      "zh_hant": "#點力量與智慧"
-     }
-    ]
+     null,
+     null,
+     null
+    ],
+    "zh_hans": "荒野守卫者",
+    "zh_hans_source": "poe2db-page"
    },
    "9": {
     "en": "Melee Damage",
@@ -5425,6 +5615,17 @@
     ],
     "zh_hans": "生命恢复",
     "zh_hant": "生命回復"
+   },
+   "9710": {
+    "en": "Bleeding Concoction",
+    "lines": [
+     {
+      "key": "grants skill: bleeding concoction",
+      "zh_hans": "获得技能: 创伤灵药"
+     }
+    ],
+    "zh_hans": "创伤灵药",
+    "zh_hans_source": "poe2db-page"
    },
    "9783": {
     "en": "Stun Buildup",
@@ -9150,6 +9351,16 @@
    "zh_hans": "光环专精",
    "zh_hant": "光環專精"
   },
+  "12795": {
+   "en": "Path of the Sorceress",
+   "kind": "ascendancy",
+   "lines": [
+    null,
+    null
+   ],
+   "zh_hans": "魔巫道途",
+   "zh_hans_source": "poe2db-page"
+  },
   "12799": {
    "en": "Reaper's Touch",
    "kind": "ascendancy",
@@ -11176,6 +11387,18 @@
    ],
    "zh_hans": "退化",
    "zh_hant": "惡化"
+  },
+  "14354": {
+   "en": "Gemrot Skull",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "# to spirit",
+     "zh_hans": "# 精魂"
+    }
+   ],
+   "zh_hans": "宝石枯朽徽记",
+   "zh_hans_source": "poe2db-page"
   },
   "14355": {
    "en": "Spell Area Damage",
@@ -15065,6 +15288,18 @@
    "lines": [],
    "zh_hans": "冰霜专精",
    "zh_hant": "冰冷專精"
+  },
+  "17386": {
+   "en": "Candlemass' Essence",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "# to maximum life",
+     "zh_hans": "# 生命上限"
+    }
+   ],
+   "zh_hans": "烛火精华",
+   "zh_hans_source": "poe2db-page"
   },
   "1739": {
    "en": "Hollow Form Technique",
@@ -21712,6 +21947,13 @@
    ],
    "zh_hans": "倒刺箭头",
    "zh_hant": "刺頭"
+  },
+  "22820": {
+   "en": "Clan Relics",
+   "kind": "small",
+   "lines": [],
+   "zh_hans": "部族遗物",
+   "zh_hans_source": "poe2db-page"
   },
   "22821": {
    "en": "Elemental Damage",
@@ -31593,6 +31835,13 @@
    "zh_hans": "偏转",
    "zh_hant": "偏斜"
   },
+  "30762": {
+   "en": "Tattoo of Tawhoa",
+   "kind": "small",
+   "lines": [],
+   "zh_hans": "塔赫亚的文身",
+   "zh_hans_source": "poe2db-page"
+  },
   "30780": {
    "en": "Ancestral Boosted Area and Damage",
    "kind": "small",
@@ -37375,6 +37624,18 @@
    ],
    "zh_hans": "夏乌拉执政官",
    "zh_hant": "夏烏拉統治者"
+  },
+  "34570": {
+   "en": "Head of the Winter Wolf",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "#% to cold resistance",
+     "zh_hans": "冰霜抗性 #%"
+    }
+   ],
+   "zh_hans": "冬狼之首",
+   "zh_hans_source": "poe2db-page"
   },
   "3458": {
    "en": "Critical Damage",
@@ -50876,6 +51137,18 @@
    "zh_hans": "属性",
    "zh_hant": "能力"
   },
+  "44745": {
+   "en": "Vorana's Boon",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "#% to all elemental resistances",
+     "zh_hans": "所有元素抗性 #%"
+    }
+   ],
+   "zh_hans": "沃拉娜的恩典",
+   "zh_hans_source": "poe2db-page"
+  },
   "44746": {
    "en": "Suppressing Fire",
    "kind": "ascendancy",
@@ -52893,6 +53166,18 @@
    ],
    "zh_hans": "晕眩和元素阈值",
    "zh_hant": "暈眩和元素異常門檻"
+  },
+  "46213": {
+   "en": "Gembloom Skull",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "# to spirit",
+     "zh_hans": "# 精魂"
+    }
+   ],
+   "zh_hans": "宝石盛放徽记",
+   "zh_hans_source": "poe2db-page"
   },
   "46224": {
    "en": "Arcane Alchemy",
@@ -55448,6 +55733,18 @@
    "zh_hans": "冰霜伤害",
    "zh_hant": "冰冷傷害"
   },
+  "48343": {
+   "en": "Mysterious Vial",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "#% increased maximum life",
+     "zh_hans": "生命上限提高 #%"
+    }
+   ],
+   "zh_hans": "神秘小瓶",
+   "zh_hans_source": "poe2db-page"
+  },
   "48387": {
    "en": "Physical Damage",
    "kind": "small",
@@ -56485,6 +56782,18 @@
    "zh_hans": "武器专精：精准",
    "zh_hant": "武器專精：精確"
   },
+  "49123": {
+   "en": "The Flame Core",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "#% to fire resistance",
+     "zh_hans": "火焰抗性 #%"
+    }
+   ],
+   "zh_hans": "烈焰之核",
+   "zh_hans_source": "poe2db-page"
+  },
   "49130": {
    "en": "Reduced Projectile Speed",
    "kind": "small",
@@ -56788,6 +57097,18 @@
    ],
    "zh_hans": "生命药剂回复",
    "zh_hant": "生命藥劑恢復"
+  },
+  "49308": {
+   "en": "Sisters of Garukhan",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "#% to lightning resistance",
+     "zh_hans": "闪电抗性 #%"
+    }
+   ],
+   "zh_hans": "格鲁坎的姐妹",
+   "zh_hans_source": "poe2db-page"
   },
   "4931": {
    "en": "Dependable Ward",
@@ -61292,6 +61613,13 @@
    "zh_hans": "生命回复",
    "zh_hant": "生命回復"
   },
+  "52660": {
+   "en": "Venom Draught",
+   "kind": "small",
+   "lines": [],
+   "zh_hans": "剧毒饮剂",
+   "zh_hans_source": "poe2db-page"
+  },
   "52669": {
    "en": "Flamekeeper",
    "kind": "notable",
@@ -65217,6 +65545,18 @@
    "zh_hans": "被包围时护甲和闪避",
    "zh_hant": "遭包圍時的護甲和閃避"
   },
+  "55625": {
+   "en": "Gemcrust Skull",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "# to spirit",
+     "zh_hans": "# 精魂"
+    }
+   ],
+   "zh_hans": "宝石外壳徽记",
+   "zh_hans_source": "poe2db-page"
+  },
   "5563": {
    "en": "Flask Recovery",
    "kind": "ascendancy",
@@ -67516,6 +67856,16 @@
    "zh_hans": "珠寶插槽",
    "zh_hant": "珠寶插槽"
   },
+  "57253": {
+   "en": "Path of the Warrior",
+   "kind": "ascendancy",
+   "lines": [
+    null,
+    null
+   ],
+   "zh_hans": "战士道途",
+   "zh_hans_source": "poe2db-page"
+  },
   "5726": {
    "en": "Elemental Mastery",
    "kind": "mastery",
@@ -68269,6 +68619,22 @@
    ],
    "zh_hans": "斧类伤害",
    "zh_hant": "斧傷害"
+  },
+  "57906": {
+   "en": "Medved's Boon",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "#% increased maximum life",
+     "zh_hans": "生命上限提高 #%"
+    },
+    {
+     "key": "#% increased maximum mana",
+     "zh_hans": "魔力上限提高 #%"
+    }
+   ],
+   "zh_hans": "梅德维德的恩典",
+   "zh_hans_source": "poe2db-page"
   },
   "57917": {
    "en": "Pin Duration",
@@ -72652,6 +73018,13 @@
    "zh_hans": "生命恢复",
    "zh_hant": "生命回復"
   },
+  "61559": {
+   "en": "Tattoo of Tasalio",
+   "kind": "small",
+   "lines": [],
+   "zh_hans": "塔萨里奥的文身",
+   "zh_hans_source": "poe2db-page"
+  },
   "61586": {
    "en": "Martial Master",
    "kind": "ascendancy",
@@ -73114,6 +73487,13 @@
    ],
    "zh_hans": "荒野之主",
    "zh_hant": "荒野領主"
+  },
+  "61963": {
+   "en": "Karui Lesson",
+   "kind": "small",
+   "lines": [],
+   "zh_hans": "卡鲁的训诫",
+   "zh_hans_source": "poe2db-page"
   },
   "61973": {
    "en": "Pitiless Killer",
@@ -76630,6 +77010,13 @@
    "zh_hans": "生命藥劑恢復",
    "zh_hant": "生命藥劑恢復"
   },
+  "64768": {
+   "en": "Goddess of Justice",
+   "kind": "small",
+   "lines": [],
+   "zh_hans": "正义女神",
+   "zh_hans_source": "poe2db-page"
+  },
   "64770": {
    "en": "Morgana, the Storm Seer",
    "kind": "notable",
@@ -79152,6 +79539,18 @@
    "zh_hans": "属性",
    "zh_hant": "能力"
   },
+  "7753": {
+   "en": "Uhtred's Boon",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "# to spirit",
+     "zh_hans": "# 精魂"
+    }
+   ],
+   "zh_hans": "乌崔德的恩典",
+   "zh_hans_source": "poe2db-page"
+  },
   "7777": {
    "en": "Breaking Point",
    "kind": "notable",
@@ -79241,6 +79640,13 @@
    ],
    "zh_hans": "传说之鹿",
    "zh_hant": "傳說公鹿"
+  },
+  "7855": {
+   "en": "Tattoo of Ngamahu",
+   "kind": "small",
+   "lines": [],
+   "zh_hans": "努葛玛呼的文身",
+   "zh_hans_source": "poe2db-page"
   },
   "7878": {
    "en": "Shield Block",
@@ -81682,6 +82088,18 @@
    ],
    "zh_hans": "愈合偏转",
    "zh_hant": "癒合偏斜"
+  },
+  "9654": {
+   "en": "Eye of Hinekora",
+   "kind": "small",
+   "lines": [
+    {
+     "key": "#% increased maximum mana",
+     "zh_hans": "魔力上限提高 #%"
+    }
+   ],
+   "zh_hans": "辛格拉之眼",
+   "zh_hans_source": "poe2db-page"
   },
   "9663": {
    "en": "Chaos Resistance",

@@ -4,7 +4,7 @@ gems           1244     1180       64          0          107
 mods          10173     2648     7333        192          359
 bases          1842     1826       16          0          380
 uniques         497      489        7          1           14
-passives       5443     5390       53          0          171
+passives       5443     5409       34          0          171
   ModItem             2672     1834      829          9
   ModJewel             398      189       50        159
   ModCorrupted         127      112       13          2
@@ -17,73 +17,72 @@ mod lines from the Tencent trade site (Simplified): 877 of 3130 PoB line keys Po
 mod lines with the opposite verb (reduced/less from increased/more and back): 1236
 passives: PoB tree 1_0 vs https://poe2db.tw/data/passive-skill-tree/1.0/data_{us,cn,tw}.json (matched = name and every stat line)
   kind          pob_total  matched  name_matched  lines_total  lines_matched
-  ascendancy          509      493           502          664            647
+  ascendancy          509      493           504          664            647
   keystone             38       37            38           94             88
   notable            1066     1052          1066         1962           1945
   jewel_socket         66       66            66            1              1
-  small              3324     3302          3305         3864           3839
+  small              3324     3321          3324         3864           3852
   mastery             434      434           434            0              0
   class_start           6        6             6            0              0
-  reasons: name_differs 4, not_in_poe2db 22, stat_lines_differ 2, zh_line_count_differs 7, zh_numbers_differ 19
+  reasons: from_node_page 21, lines_from_page_unjoined 2, name_differs 4, not_in_poe2db 1, stat_lines_differ 2, zh_line_count_differs 7, zh_numbers_differ 19
   ascendancy names: 27/27
   class names: 10/10
-  node options: 501 host nodes, 1999 slots (66 overlay-only); distinct options 116/175, names 116, lines 242/256
-    unjoined 390 Rupture the Flesh [name_not_in_poe2db, lines_unjoined]: Cursed Enemies Killed by you, or by Allies in your Presence, have a 33% chance to Explode, dealing a quarter of their maximum Life as Physical Damage
+  node options: 501 host nodes, 2028 slots (37 overlay-only); distinct options 146/204, names 183, lines 204/295
+    unjoined 664 Choice of Power [lines_unjoined]: Remnants you create have 50% increased effect / Remnants can be collected from 50% further away / All Flames of Chayula that you manifest are Purple
     unjoined 1907 Attack Damage [name_ambiguous]
-    unjoined 3448 Shadewalk [name_not_in_poe2db]
-    unjoined 3680 From the Shadows [name_not_in_poe2db, lines_unjoined]: 30% increased Evasion Rating if Stealth has broken Recently
-    unjoined 5375 Cost Efficiency [name_not_in_poe2db]
-    unjoined 5788 Raw Destruction [name_not_in_poe2db]
+    unjoined 3448 Shadewalk [lines_unjoined]: 4% increased Movement Speed / 15% increased Mana Regeneration Rate / +5 to Dexterity and Intelligence
+    unjoined 3680 From the Shadows [lines_unjoined]: 30% increased Damage with Ambushing Skills / 30% increased Evasion Rating if Stealth has broken Recently / 6% increased Movement Speed while in Stealth
+    unjoined 5788 Raw Destruction [lines_unjoined]: 16% increased Spell Damage / Minions deal 16% increased Damage / +10 to Intelligence
     unjoined 6751 Attack Speed [name_ambiguous]
-    unjoined 7130 Bastion of the Forest [name_not_in_poe2db]
-    unjoined 7197 Guardian of the Wilds [name_not_in_poe2db]
-    unjoined 10850 Block and Parry Debuff Magnitude [name_not_in_poe2db]
-    unjoined 10941 Entropy [name_not_in_poe2db]
-    unjoined 11489 Reaping [name_not_in_poe2db, lines_unjoined]: Gain 10 Life on dealing an Opening Blow
-    unjoined 11705 Steward of Kulemak [name_not_in_poe2db, lines_unjoined]: Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition
-    unjoined 13829 Weak Points [name_not_in_poe2db, lines_unjoined]: 16% increased Damage if your Hits have Extracted Impale in the past 8 seconds / 16% increased Damage if you've inflicted a Damaging Ailment in the past 8 seconds
+    unjoined 7130 Bastion of the Forest [lines_unjoined]: 15% increased Armour / +15% of Armour also applies to Elemental Damage / 10% faster start of Energy Shield Recharge / +5 to Strength and Intelligence
+    unjoined 7197 Guardian of the Wilds [lines_unjoined]: Gain 5% of Damage as Extra Damage of a random Element / 10% increased Damage / +5 to Strength and Intelligence
+    unjoined 10850 Block and Parry Debuff Magnitude [lines_unjoined]: 3% increased Block chance / 5% increased Parried Debuff Magnitude
+    unjoined 10941 Entropy [lines_unjoined]: 20% increased Chaos Damage / 18% increased Skill Effect Duration
+    unjoined 11489 Reaping [lines_unjoined]: Recover 1% of maximum Life on Kill / Gain 10 Life on dealing an Opening Blow
+    unjoined 11705 Steward of Kulemak [lines_unjoined]: Damaging Spells consume a Power Charge if able to trigger Abyssal Apparition
+    unjoined 13829 Weak Points [lines_unjoined]: 16% increased Damage if your Hits have Extracted Impale in the past 8 seconds / 16% increased Damage if you've inflicted a Damaging Ailment in the past 8 seconds / 10% increased Duration of Damaging Ailments on Enemies
     unjoined 14623 Attack Damage [name_ambiguous]
-    unjoined 15373 Minion Reservation Efficiency [name_not_in_poe2db]
     unjoined 15734 Attack Speed [name_ambiguous]
-    unjoined 16160 Skill Speed while Shapeshifted [name_not_in_poe2db]
     unjoined 17021 Attack Damage [name_ambiguous]
-    unjoined 17324 Power of the Dead [name_not_in_poe2db]
+    unjoined 17324 Power of the Dead [lines_unjoined]: Minions deal 20% increased Damage / Minions have 4% increased Attack and Cast Speed
     unjoined 19902 Attack Damage [name_ambiguous]
     unjoined 22193 Attack Damage [name_ambiguous]
-    unjoined 22652 Skill Speed while Shapeshifted [name_not_in_poe2db]
-    unjoined 24854 Melee and Projectile Damage [name_not_in_poe2db]
-    unjoined 28255 Melee and Projectile Damage [name_not_in_poe2db]
-    unjoined 29915 Melee and Projectile Damage [name_not_in_poe2db]
-    unjoined 30276 Nimble Hands [name_not_in_poe2db]
+    unjoined 24854 Melee and Projectile Damage [lines_unjoined]: 10% increased Melee Damage / 10% increased Projectile Damage
+    unjoined 26283 Choice of Mana [lines_unjoined]: Remnants you create have 50% increased effect / Remnants can be collected from 50% further away / All Flames of Chayula that you manifest are Blue
+    unjoined 28255 Melee and Projectile Damage [lines_unjoined]: 10% increased Melee Damage / 10% increased Projectile Damage
+    unjoined 29915 Melee and Projectile Damage [lines_unjoined]: 10% increased Melee Damage / 10% increased Projectile Damage
+    unjoined 30276 Nimble Hands [lines_unjoined]: 8% increased Skill Speed / +5 to Dexterity and Intelligence
     unjoined 31204 Mana Regeneration [name_ambiguous]
-    unjoined 32062 Primal Instinct [name_not_in_poe2db]
+    unjoined 32062 Primal Instinct [lines_unjoined]: 8% increased Attack Speed / 6% increased Area of Effect / +10 to Dexterity
     unjoined 32558 Attack Damage [name_ambiguous]
-    unjoined 33232 Untouchable [name_not_in_poe2db]
-    unjoined 33858 Armed to the Teeth [name_not_in_poe2db, lines_unjoined]: 15% increased Critical Hit Chance with One Handed Melee Weapons
+    unjoined 33232 Untouchable [lines_unjoined]: 15% increased Armour / 10% increased Block chance / +5 to Strength and Dexterity
+    unjoined 33858 Armed to the Teeth [lines_unjoined]: 15% increased Melee Damage / 15% increased Critical Hit Chance with One Handed Melee Weapons / 15% increased Area of Effect while wielding a Two Handed Melee Weapon
     unjoined 35114 Attack Damage [name_ambiguous]
-    unjoined 36863 Unwilling Offering [name_not_in_poe2db, lines_unjoined]: Your Offerings can target Enemies in Culling range / Your Offerings affect you instead of your Minions / Offerings created by Culling Enemies have 1% increased Effect per Power of Culled Enemy
-    unjoined 38496 Block and Parry Debuff Magnitude [name_not_in_poe2db]
+    unjoined 36863 Unwilling Offering [lines_unjoined]: Your Offerings can target Enemies in Culling range / Your Offerings affect you instead of your Minions / Offerings created by Culling Enemies have 1% increased Effect per Power of Culled Enemy
+    unjoined 38496 Block and Parry Debuff Magnitude [lines_unjoined]: 3% increased Block chance / 5% increased Parried Debuff Magnitude
     unjoined 38659 Mana Regeneration [name_ambiguous]
     unjoined 39263 Attack Damage [name_ambiguous]
     unjoined 39350 Attack Damage [name_ambiguous]
-    unjoined 39628 Reflex Action [name_not_in_poe2db]
+    unjoined 39628 Reflex Action [lines_unjoined]: 30% increased Parry Damage / 30% increased Evasion Rating while Parrying
     unjoined 39740 Attack Damage [name_ambiguous]
-    unjoined 41162 Umbral Well [name_not_in_poe2db, lines_unjoined]: Skeletal Minions you would create instead grant you Umbral Souls for each Minion you would have created
-    unjoined 42895 Stalk and Leap [name_not_in_poe2db]
-    unjoined 44961 Assassinate [name_not_in_poe2db, lines_unjoined]: 10% increased Critical Hit Chance against targets that are on Low Life / Recover 10 Mana when you Kill an Enemy with a Critical Hit
-    unjoined 49869 Effortless Grace [name_not_in_poe2db]
+    unjoined 42895 Stalk and Leap [lines_unjoined]: 30% increased Melee Damage if you've dealt a Projectile Attack Hit in the past eight seconds / 30% increased Projectile Damage if you've dealt a Melee Hit in the past eight seconds
+    unjoined 44961 Assassinate [lines_unjoined]: 10% increased Critical Hit Chance against targets that are on Low Life / 20% increased Critical Damage Bonus / Recover 10 Mana when you Kill an Enemy with a Critical Hit
+    unjoined 49869 Effortless Grace [lines_unjoined]: 20% increased Stun Threshold / 10% increased Cost Efficiency of Attacks / 20% increased Evasion Rating if you have Hit an Enemy Recently
     unjoined 50624 Attack Damage [name_ambiguous]
-    unjoined 50882 Primal Spirit [name_not_in_poe2db]
-    unjoined 53204 Paralysed in Fear [name_not_in_poe2db, lines_unjoined]: 20% increased Blind Duration
-    unjoined 54594 Natural Essence [name_not_in_poe2db]
-    unjoined 55535 Attuned with Nature [name_not_in_poe2db]
+    unjoined 50882 Primal Spirit [lines_unjoined]: 15% increased Physical Damage while Shapeshifted / 8% increased Skill Speed while Shapeshifted
+    unjoined 53204 Paralysed in Fear [lines_unjoined]: 20% increased Blind Duration / Enemies are Intimidated for 4 seconds when you Immobilise them / 20% increased Immobilisation Buildup
+    unjoined 53229 Sun Clan Relic [lines_unjoined]: +1 Charm Slot
+    unjoined 54594 Natural Essence [lines_unjoined]: 16% increased Armour / 16% increased maximum Energy Shield / 20% increased Elemental Ailment Threshold
+    unjoined 55535 Attuned with Nature [lines_unjoined]: 25% increased Stun Threshold while on Full Life / 25% increased Elemental Ailment Threshold
     unjoined 55896 Attack Damage [name_ambiguous]
-    unjoined 56845 Harbinger of Disaster [name_not_in_poe2db]
+    unjoined 56331 Choice of Life [lines_unjoined]: Remnants you create have 50% increased effect / Remnants can be collected from 50% further away / All Flames of Chayula that you manifest are Red
+    unjoined 56845 Harbinger of Disaster [lines_unjoined]: 10% increased Damage / 10% increased Area Damage
+    unjoined 59392 Kabala Clan Relic [lines_unjoined]: +1 Charm Slot
     unjoined 59576 Attack Speed [name_ambiguous]
     unjoined 59974 Attack Damage [name_ambiguous]
-    unjoined 63630 Guts and Glory [name_not_in_poe2db]
-    unjoined 64346 Combatant [name_not_in_poe2db]
+    unjoined 63630 Guts and Glory [lines_unjoined]: 15% increased Attack Damage / 10% increased Damage if you've Killed Recently / +5 to Strength and Dexterity
+    unjoined 64346 Combatant [lines_unjoined]: Attack Skills deal 20% increased Damage while holding a Shield / 15% increased Parried Debuff Magnitude / 15% increased Parried Debuff Duration
     unjoined 64393 Mana Regeneration [name_ambiguous]
     unjoined 64678 Attack Damage [name_ambiguous]
-    unjoined 64801 Jagged Shards [name_not_in_poe2db]
+    unjoined 64801 Jagged Shards [lines_unjoined]: Gain 5% of Damage as Extra Physical Damage / 20% increased Physical Damage
     unjoined 65297 Mana Regeneration [name_ambiguous]

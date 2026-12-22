@@ -4603,19 +4603,16 @@
    "zh_hant": "全部技能寶石等級+#"
   },
   "# to level of all skills with a dexterity requirement": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "全部具有敏捷要求的技能等級+#",
-   "zh_hant": "全部具有敏捷要求的技能等級+#"
+   "source": "poe2db-tree",
+   "zh_hans": "所有需要敏捷的技能等级 #"
   },
   "# to level of all skills with a strength requirement": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "所有具有力量要求的技能等級+#",
-   "zh_hant": "所有具有力量要求的技能等級+#"
+   "source": "poe2db-tree",
+   "zh_hans": "所有需要力量的技能等级 #"
   },
   "# to level of all skills with an intelligence requirement": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "全部具有智慧要求的技能等級+#",
-   "zh_hant": "全部具有智慧要求的技能等級+#"
+   "source": "poe2db-tree",
+   "zh_hans": "所有需要智慧的技能等级 #"
   },
   "# to level of all skitterbots skills": {
    "source": "tencent-trade+gem-names",
@@ -26696,6 +26693,10 @@
    "zh_hans": "被你或在场的友军击败的被诅咒的敌人有 #% 的几率爆炸，造成其生命上限四分之一的混沌伤害",
    "zh_hant": "被你或你存在範圍內的友方擊殺的受詛咒的敵人有#%機率爆炸，造成等同於其最大生命四分之一的混沌傷害"
   },
+  "cursed enemies killed by you, or by allies in your presence, have a #% chance to explode, dealing a quarter of their maximum life as physical damage": {
+   "source": "poe2db-tree",
+   "zh_hans": "被你或在场的友军击败的被诅咒的敌人有 #% 的几率爆炸，造成其生命上限四分之一的物理伤害"
+  },
   "curses have no activation delay": {
    "source": "tencent-trade",
    "zh_hans": "诅咒没有激活延迟"
@@ -30022,9 +30023,8 @@
    "zh_hant": "賦予技能: 深淵冥約"
   },
   "grants skill: acidic concoction": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "賦予技能：酸性靈藥",
-   "zh_hant": "賦予技能：酸性靈藥"
+   "source": "poe2db-tree",
+   "zh_hans": "获得技能: 酸性灵药"
   },
   "grants skill: align fate": {
    "source": "poe2db-tree",
@@ -30057,9 +30057,8 @@
    "zh_hant": "賦予技能: 刺客印記"
   },
   "grants skill: bleeding concoction": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "賦予技能：流血混合物",
-   "zh_hant": "賦予技能：流血混合物"
+   "source": "poe2db-tree",
+   "zh_hans": "获得技能: 创伤灵药"
   },
   "grants skill: blood boil": {
    "source": "poe2db-tree",
@@ -30162,9 +30161,8 @@
    "zh_hant": "賦予技能: 包覆於翠玉中"
   },
   "grants skill: explosive concoction": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "賦予技能：爆裂物",
-   "zh_hant": "賦予技能：爆裂物"
+   "source": "poe2db-tree",
+   "zh_hans": "获得技能: 爆破灵药"
   },
   "grants skill: exsanguinate": {
    "source": "poe2db-tree",
@@ -30197,9 +30195,8 @@
    "zh_hant": "賦予技能: 冰凍裂片"
   },
   "grants skill: fulminating concoction": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "賦予技能：烈性混合物",
-   "zh_hant": "賦予技能：烈性混合物"
+   "source": "poe2db-tree",
+   "zh_hans": "获得技能: 雷鸣灵药"
   },
   "grants skill: graven stakes": {
    "source": "poe2db-uniques",
@@ -30960,9 +30957,8 @@
    "zh_hant": "賦予技能: 凜冬裂片"
   },
   "grants skill: shattering concoction": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "賦予技能：粉碎混合物",
-   "zh_hant": "賦予技能：粉碎混合物"
+   "source": "poe2db-tree",
+   "zh_hans": "获得技能: 碎冰灵药"
   },
   "grants skill: sigil of power": {
    "source": "poe2db-uniques",
@@ -31140,9 +31136,8 @@
    "zh_hant": "賦予奇術活力"
   },
   "grants unravelling": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "賦予紛亂",
-   "zh_hant": "賦予紛亂"
+   "source": "poe2db-tree",
+   "zh_hans": "获得解析"
   },
   "grants up to your maximum rage on use": {
    "source": "tencent-trade",
@@ -36167,6 +36162,18 @@
    "source": "tencent-trade",
    "zh_hans": "投射物每穿透一次，造成的击中伤害提高 #%"
   },
+  "projectiles deal #% more hit damage to targets in the first # metres of their movement, scaling down with distance travelled to reach #% after # metres": {
+   "order": {
+    "zh_hans": [
+     1,
+     0,
+     3,
+     2
+    ]
+   },
+   "source": "poe2db-tree",
+   "zh_hans": "投射物对飞行前 # 米内的目标造成的击中伤害总增 #% ，随飞行距离降低，至 # 米处为 #%"
+  },
   "projectiles deal #% more hit damage to targets in the first # metres of their movement, scaling up with distance travelled to reach #% after # metres": {
    "order": {
     "zh_hans": [
@@ -36174,17 +36181,10 @@
      0,
      3,
      2
-    ],
-    "zh_hant": [
-     1,
-     0,
-     3,
-     2
     ]
    },
-   "source": "i18n-zh_TW",
-   "zh_hans": "投射物在移動前 # 公尺對目標造成 #% 更多擊中傷害，並隨著移動距離增加，在 # 公尺後達到 #%",
-   "zh_hant": "投射物在移動前 # 公尺對目標造成 #% 更多擊中傷害，並隨著移動距離增加，在 # 公尺後達到 #%"
+   "source": "poe2db-tree",
+   "zh_hans": "投射物对飞行前 # 米内的目标造成的击中伤害总增 #% ，随飞行距离提高，至 # 米处为 #%"
   },
   "projectiles deal #% reduced damage against heavy stunned enemies": {
    "source": "poe2db-tree-opposite",
@@ -37538,6 +37538,10 @@
    "source": "i18n-zh_TW",
    "zh_hans": "海妖蟲魚餌",
    "zh_hant": "海妖蟲魚餌"
+  },
+  "skeletal minions you would create instead grant you umbral souls for each minion you would have created": {
+   "source": "poe2db-tree",
+   "zh_hans": "你本该创造的每个魔侍召唤生物改为每个召唤生物为你提供一层幽影灵魂"
   },
   "skill gems have no attribute requirements": {
    "source": "tencent-trade",
