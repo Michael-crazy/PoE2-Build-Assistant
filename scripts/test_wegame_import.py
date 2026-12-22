@@ -297,8 +297,9 @@ class EngineImportTests(unittest.TestCase):
 
     def test_import_runs_without_errors(self):
         self.assertTrue(self.result['ok'], self.result.get('error'))
-        # 664 (a 0.x node in this fixture) is not in PoB's 1.0 tree; with no quest_stats it counts as a quest reward.
-        self.assertTrue(self.result['status'].endswith('3 处未转换（见控制台），剧情奖励 1 个按剧情顺序计入'), self.result['status'])
+        # 664 (a 0.x node in this fixture) is not in PoB's 1.0 tree.
+        self.assertTrue(self.result['status'].endswith('3 处未转换（见控制台），^xFF99221 个天赋点 PoB 天赋树里没有（见控制台）'),
+                        self.result['status'])
         self.assertIn('导入完成：装备 4 件，珠宝 1，宝石 5', self.result['status'])
         self.assertEqual(self.leftovers, [])
 
@@ -353,37 +354,34 @@ class UnknownTreeNodeTests(unittest.TestCase):
 
 @unittest.skipUnless(ENGINE_READY, 'POB_ENGINE has no AssistantWeGameImport.lua, or luajit missing')
 class QuestNodeTests(unittest.TestCase):
-    """1.0 share: quest_stats holds only the boss faces and each quest reward is an unknown tree hash;
-    the ones with an empty skill override are choices."""
+    """1.0 share: quest_stats holds only the boss faces and each quest reward is a tree hash, which PoB's 1.0
+    tree has as a quest reward node (upstream #2970); the ones with an empty skill override are choices."""
 
     @classmethod
     def setUpClass(cls):
         def change(tree):
-            tree['hashes'] = list(tree['hashes']) + [70001, 70002, 70003, 70004, 70005]
-            tree['skill_overrides'] = dict(tree['skill_overrides'], **{'70001': None, '70002': None})
+            # 7753 Uhtred's Boon (+10 Spirit), 14354 Gemrot Skull (+30 Spirit), 7855 Tattoo of Ngamahu (a choice)
+            tree['hashes'] = list(tree['hashes']) + [7753, 14354, 7855]
+            tree['skill_overrides'] = dict(tree['skill_overrides'], **{'7855': None})
             tree['quest_stats'] = ['47 [BrokenFace|Broken Boss Faces]']
         cls.result, cls.leftovers = run_changed(change)
         cls.plain, _ = run_changed(lambda tree: tree.update(quest_stats=['47 [BrokenFace|Broken Boss Faces]']))
 
     def test_status(self):
         self.assertTrue(self.result['ok'], self.result.get('error'))
-        # Fixed: 70003-70005 and the fixture's 0.x node 664; choices: 70001, 70002.
-        self.assertIn('剧情奖励 4 个按剧情顺序计入，^xFF99222 个剧情选择奖励请在配置页手动选', self.result['status'])
-        self.assertNotIn('天赋树里没有', self.result['status'])
+        self.assertIn('剧情奖励 3 个已在天赋树分配，^xFF99221 个剧情选择奖励请在天赋树上选', self.result['status'])
+        # 664, the fixture's 0.x node, is the only hash the tree does not have.
+        self.assertIn('^xFF99221 个天赋点 PoB 天赋树里没有', self.result['status'])
 
     def test_console(self):
         lines = [line for line in self.result['console'] if '剧情奖励' in line]
-        self.assertEqual(lines, ['WeGame 导入剧情奖励：计入 Beira、King In The Mists、Candlemass、Sisters of Garukhan Shrine；'
-                                 '选择奖励 2 个（WeGame 没给选项，配置页「任务奖励」手动选）'])
+        self.assertEqual(lines, ["WeGame 导入剧情奖励：天赋树剧情节点 Uhtred's Boon、Gemrot Skull、Tattoo of Ngamahu；"
+                                 '选择奖励 1 个（WeGame 没给选项，在天赋树上选）'])
 
     def test_rewards_reach_the_calculation(self):
-        # Against the same share with no reward hashes (664 alone = Beira): + King In The Mists 30 Spirit
-        # (PoB shows no Spirit as 1), Candlemass +20 Life, Sisters +10% Lightning.
         mine, plain = self.result['imported']['output'], self.plain['imported']['output']
-        self.assertEqual((plain['Spirit'], mine['Spirit']), (1, 30))
-        self.assertEqual(mine['LightningResist'] - plain['LightningResist'], 10)
-        self.assertGreater(mine['Life'], plain['Life'])
-        self.assertEqual(self.result['imported']['allocated'], self.plain['imported']['allocated'])
+        self.assertEqual((plain['Spirit'], mine['Spirit']), (0, 40))
+        self.assertEqual(self.result['imported']['allocated'], self.plain['imported']['allocated'] + 3)
 
     def test_saved_build_reloads_the_same(self):
         self.assertTrue(self.result['reloadOk'], self.result.get('reloadError'))

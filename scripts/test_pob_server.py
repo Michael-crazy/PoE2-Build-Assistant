@@ -261,7 +261,8 @@ class RealEngineTests(unittest.TestCase):
             result = self.ask(cmd='evaluate', item_text=JEWEL)
             [row] = result['slots']
             self.assertEqual((row['slot'], row['replaced']), ('Jewel 60735', None))
-            self.assertEqual(row['delta']['Life'], 42)
+            # +40 Life; no quest reward options since upstream #2951, so no 5% increased Life on top.
+            self.assertEqual(row['delta']['Life'], 40)
         finally:
             self.assertTrue(self.ask(cmd='load', build=str(self.build))['ok'])
 

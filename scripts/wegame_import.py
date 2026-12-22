@@ -356,9 +356,9 @@ def convert_tree(tree, report):
         "mastery_effects": tree.get("mastery_effects") or {},
         "alternate_ascendancy": tree.get("alternate_ascendancy"),
         "quest_stats": convert_quest_stats(tree.get("quest_stats"), report),
-        # 1.0 shares carry quest rewards as tree hashes PoB does not have, and the ones that are a
-        # choice (Medallion, Venom Draught, ...) come with an empty skill override. PoB's side uses
-        # this to tell fixed rewards from choices (AssistantWeGameImport.applyQuestNodes).
+        # 1.0 shares carry quest rewards as tree hashes (PoB's 1.0 tree has them as quest reward nodes),
+        # and the ones that are a choice (Tattoo of Ngamahu, ...) come with an empty skill override. PoB's
+        # side reports those as left for the user to pick (AssistantWeGameImport.applyQuestNodes).
         "quest_choice_hashes": sorted(int(k) for k, v in (tree.get("skill_overrides") or {}).items()
                                       if v is None and str(k).isdigit()),
     }
