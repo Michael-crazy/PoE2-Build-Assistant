@@ -21,6 +21,21 @@
 - 定制集中在 `AssistantTerms.lua`，上游文件只在调用点改一两行（作为 `poe2-assistant` 分支上的提交，见 [pob-branch.md](pob-branch.md)）。
 - 核对：`ops/check_pob_terms.py --pob <树> [--build BD.xml ...]` 在 HeadlessWrapper 里逐行比较中英数值（英文数词写成数字算一致），`ops/rebase_check.py` 每次都跑整树和传奇库这一项；`scripts/test_pob_terms_display.py` 核对 Lua 与 Python 的键和填值规则一致。
 
+## 游戏术语用繁体（国际服）
+
+- 选项：PoB「选项 → 游戏内助手 → 游戏术语语言」，简体（默认）或繁体。只换天赋、装备、词缀、宝石、职业和升华名；界面、计算页和配置页文字仍是简体，浮层和 MCP 不受影响。重启 PoB 后生效。
+- 保存在 `%APPDATA%\exiled-exchange-2\apt-data\pob-terms-language.txt`（`zh_hans` / `zh_hant`；测试用 `POE2_ASSISTANT_DATA_DIR` 换目录）。不放 `Settings.xml`：术语模块在 PoB 读设置之前就要用；也不写进助手的 `config.json`，因为它不是助手的设置。
+- `AssistantTerms.lua` 在 `zh-CN` 下读这个文件决定用哪一列。某条没有繁体（或来源仍是英文）时显示简体，`order` 也取对应语言的。界面回退表 `AssistantUiFallback.lua` 里也有宝石、传奇、核心天赋的简体名，繁体时先查 `gameText`；PoB 主要当状态或物品类别用的词（Shock、Freeze、Ring 等，见 `interfaceWords`）仍按界面文字显示。
+- 只有简体的词缀行（国服市集来的约 4700 条）由 `pob_localization.fill_traditional_lines` 补 `zh_hant`，来源记在 `zh_hant_source`，简体不动。顺序：
+  1. `poe2db`：编年史天赋或传奇里同一行的繁体；
+  2. `ee2`：Exiled-Exchange-2 上游的繁中词缀数据；
+  3. `names`：“配置<核心天赋>”、“+#全部<宝石>技能等級”、“賦予技能”和单独的基石名，套游戏原句式，名字用编年史繁体；
+  4. `bonded` / `opposite`：由同一行去掉“Bonded:”的、或相反动词的繁体得出；
+  5. `i18n-zh_TW`：PathOfBuilding-PoE2-i18n，只补剩下的。
+- `ee2` 和 `i18n-zh_TW` 的文字由 `ops/zh_hant_lines_prep.py` 写到 `data/terms/zh-hant-lines/candidates.json`，提交号记在文件里。国际服官方市集拒绝程序访问，所以不直接取。
+- 宝石说明的繁体来自编年史 `/tw/` 宝石页，与简体同一套对齐规则。`pob_gem_tooltips.py --traditional-only` 只更新繁体，不动现有简体。
+- 核对：`ops/check_pob_terms.py --language zh_hant`、`ops/check_pob_gem_tooltips.py --language zh_hant`。
+
 ## 已知限制
 
 - PoE2DB 是 1.0，PoB 是 0.23.1：PoB 有而 1.0 页面没有的条目（旧词缀、改名宝石、升华技能）保持英文；1.0 新增条目只计入 `poe2db_only`。
@@ -46,7 +61,7 @@
 
 ## 宝石提示正文（D02，`gem_tooltips.json`）
 
-`scripts/pob_gem_tooltips.py` 生成（`ops/poe2db_update.py` 的 `gem_tooltips` 步骤）。数据来源有两部分：一是固定 PoB 引擎里 `pob_gem_lines.lua` 导出的英文行，二是编年史宝石页 `/us|cn/<宝石>`（经 `scripts/poe2db_fetch.py` 读缓存）。格式为 `poe2-gem-tooltips/1`，只有 `zh_hans`。
+`scripts/pob_gem_tooltips.py` 生成（`ops/poe2db_update.py` 的 `gem_tooltips` 步骤）。数据来源有两部分：一是固定 PoB 引擎里 `pob_gem_lines.lua` 导出的英文行，二是编年史宝石页 `/us|cn/<宝石>`（经 `scripts/poe2db_fetch.py` 读缓存）。格式为 `poe2-gem-tooltips/1`；繁体（`/tw/` 页）是同一条目里的 `zh_hant`，标签、属性名和分段标题的繁体在顶层 `zh_hant` 下。一行两种语言都有时，`order` 写成 `{语言: [...]}`。
 
 | 键 | 内容 |
 | --- | --- |

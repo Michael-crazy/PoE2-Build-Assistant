@@ -62,6 +62,14 @@ for line in io.lines() do
 	if cmd == "open" then
 		main:OpenOptionsPopup()
 		answer(values())
+	elseif cmd == "terms" then -- [value]: choose the language of game terms -> the value shown
+		local control = controls().assistantTermsLanguage
+		if rest ~= "" then
+			control:SelByValue(rest, "value")
+		end
+		answer({ value = control:GetSelValueByKey("value") })
+	elseif cmd == "popups" then
+		answer({ count = #main.popups })
 	elseif cmd == "set" then
 		local id, json = rest:match("^(%S+) (.+)$")
 		local control = controls()["assistant_" .. id]

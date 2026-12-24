@@ -54,7 +54,7 @@ class UpdateTests(unittest.TestCase):
         self.assertIn("Body_Armours_str", calls[0])   # sub pages from poe2db_terms.SUBPAGES
         self.assertIn("Tower_Shields", calls[0])      # 1.0: the shield mods page
         self.assertNotIn("Shields_str", calls[0])
-        self.assertEqual(calls[1][-1], "gems")
+        self.assertEqual(calls[1][-3:], ("gems", "--langs", "us,cn,tw"))  # tw: the Traditional tooltips
 
 
 if __name__ == "__main__":

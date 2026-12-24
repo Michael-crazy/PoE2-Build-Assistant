@@ -5,7 +5,7 @@
       [--pobg <POBG fork checkout>] [--out-root <dir>] [--only terms,names,...]
 
 Steps (each one a script that can also be run alone):
-  fetch        scripts/poe2db_fetch.py: class pages + sub pages + Keywords (us/cn/tw), gem pages (us/cn);
+  fetch        scripts/poe2db_fetch.py: class pages + sub pages + Keywords (us/cn/tw), gem pages (us/cn/tw);
                cached pages and recorded 404s are not fetched again; 4 s between requests. --offline skips it.
                R03: --refresh-index DAYS refetches the index pages older than DAYS (new gems/items);
                --refresh-before ISO refetches the whole cache first (new season, resumable).
@@ -139,7 +139,7 @@ def main(argv=None):
         index = ["--max-age", str(args.refresh_index)] if args.refresh_index is not None else []
         gem_index = ["--index-max-age", str(args.refresh_index)] if args.refresh_index is not None else []
         run(*fetch, *index, "pages", *pages, env=env)
-        run(*fetch, "gems", *gem_index, env=env)
+        run(*fetch, "gems", *gem_index, "--langs", "us,cn,tw", env=env)
         done.append("fetch")
     if "terms" in steps:
         # A new rune's base item ID is on its own item page (1.0 pages no longer link it); fetched

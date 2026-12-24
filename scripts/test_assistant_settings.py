@@ -259,6 +259,28 @@ class AssistantOptionsTests(unittest.TestCase):
         self.assertFalse(result['betaShown'])
         self.assertFalse(result['open'])
 
+    def test_language_of_game_terms(self):
+        """PoB's own setting: kept in its own file, nothing is sent to the assistant."""
+        if "ShowRestartNote" not in (settings_engine() / "src/Modules/AssistantSettings.lua").read_text(encoding="utf-8"):
+            self.skipTest("PoB without the language of game terms")
+        self.write_config(CONFIG)
+        saved = self.data / "pob-terms-language.txt"
+        self.cmd("open")
+        self.assertEqual(self.cmd("terms")["value"], "zh_hans")
+        self.cmd("save")
+        self.assertFalse(saved.exists())
+        self.assertEqual(self.cmd("popups")["count"], 0)
+        self.cmd("open")
+        self.cmd("terms zh_hant")
+        self.cmd("cancel")
+        self.assertFalse(saved.exists())
+        self.cmd("open")
+        self.cmd("terms zh_hant")
+        self.cmd("save")
+        self.assertEqual(saved.read_text(encoding="utf-8"), "zh_hant\n")
+        self.assertFalse(self.request.exists())
+        self.assertEqual(self.cmd("popups")["count"], 1)  # "used after PoB restarts"
+
     def test_cancel_and_unchanged_save_write_nothing(self):
         self.write_config(CONFIG)
         self.cmd('open')
