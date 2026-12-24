@@ -27,12 +27,15 @@ def lua_string(text):
     return json.dumps(str(text))  # a JSON string literal is a valid Lua string literal here
 
 
-def run(pob, builds, out):
+def run(pob, builds, out, language="zh_hans"):
     pob = Path(pob).resolve()
     src = pob / "src"
     if not (src / "Modules/AssistantTerms.lua").exists():
         raise SystemExit(f"{pob} has no src/Modules/AssistantTerms.lua")
-    env = dict(os.environ, POE2_ASSISTANT_LOCALE="zh-CN",
+    data = Path(out).resolve().parent / "assistant-data"  # the choice of Options > In-game assistant
+    (data / "apt-data").mkdir(parents=True, exist_ok=True)
+    (data / "apt-data/pob-terms-language.txt").write_text(language, encoding="utf-8")
+    env = dict(os.environ, POE2_ASSISTANT_LOCALE="zh-CN", POE2_ASSISTANT_DATA_DIR=str(data),
                POE2_ASSISTANT_TERMS_DIR=str(pob / "poe2-assistant/terms"))
     prelude = ("arg = {} "
                "package.path = '../runtime/lua/?.lua;../runtime/lua/?/init.lua;' .. package.path "
@@ -65,10 +68,12 @@ def main():
     parser.add_argument("--pob", required=True, type=Path)
     parser.add_argument("--build", action="append", default=[], type=Path)
     parser.add_argument("--out", type=Path)
+    parser.add_argument("--language", choices=("zh_hans", "zh_hant"), default="zh_hans",
+                        help="language of game terms, as Options > In-game assistant sets it")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
         out = args.out or Path(tmp) / "report.json"
-        report = run(args.pob, args.build, out)
+        report = run(args.pob, args.build, out, args.language)
     for line in summary(report):
         print(line)
     for failure in report["failures"][:20]:

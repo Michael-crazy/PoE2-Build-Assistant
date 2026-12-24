@@ -431,6 +431,102 @@ def build_opposite_lines(lines, known):
     return table
 
 
+def drop_cut_traditional(lines):
+    """PoB splits some unique lines ("Ignites you inflict spread to other Enemies that" / "Stay within 1.5
+    metres ..."); PoE2DB's Traditional text breaks at another place, so a number of the next line can end up in
+    this one. Such a text is dropped where Simplified is right. Returns how many."""
+    dropped = 0
+    for key, entry in lines.items():
+        extra = Counter(_TRADE_NUMBER.findall(entry.get("zh_hant") or "")) - Counter(_TRADE_NUMBER.findall(entry.get("zh_hans") or ""))
+        extra.pop("1", None)  # "in the past second", "per Combo"
+        words = {_NUMBER_WORDS.get(w, "0" if w == "zero" else None) for w in key.split()}
+        if _genuine(entry) and any(n not in words for n in extra):
+            entry.pop("zh_hant")
+            entry.pop("zh_hant_source", None)
+            if isinstance(entry.get("order"), dict):
+                entry["order"].pop("zh_hant", None)
+            dropped += 1
+    return dropped
+
+
+ZH_HANT_NAMES = "names"  # Traditional line made from its Simplified line's known wording and a PoE2DB name
+_SKILL_LEVEL_KEY = re.compile(r"^(bonded: )?# to level of all (.+) skills$")
+_BONDED_ZH = "命定: "
+
+
+def fill_traditional_lines(lines, gems, node_names, candidates, tables=None):
+    """zh_hant for mod lines that have Simplified only (the Tencent trade site's, and those made from them).
+    In order: PoE2DB's text of the same line on a passive or unique (`tables`: {key: [entry]}), the open
+    projects' text (ops/zh_hant_lines_prep.py), 'Allocates <notable>' and
+    '# to Level of all <gem> Skills' in the game's own wording with PoE2DB's Traditional names, the line under
+    'Bonded:', and the opposite verb. Each entry gets `zh_hant_source`; the Simplified side is not touched.
+    Returns {source: count}."""
+    counts = Counter()
+
+    def put(entry, text, source, order=None):
+        entry["zh_hant"], entry["zh_hant_source"] = text, source
+        if order:
+            entry.setdefault("order", {})["zh_hant"] = order
+        counts[source] += 1
+
+    def missing():
+        return [(k, e) for k, e in sorted(lines.items()) if not _CJK.search(e.get("zh_hant") or "")]
+
+    names = defaultdict(list)
+    for gem in gems.values():
+        if gem.get("en") and _CJK.search(gem.get("zh_hant") or ""):
+            _collect(names, gem["en"].lower(), gem["zh_hant"])
+    names = _resolve(names)[0]
+    notables = defaultdict(set)
+    for en, zh in node_names:
+        if _CJK.search(zh or ""):
+            notables[en.lower()].add(zh)
+
+    def take(key, entry, found):
+        if found and found["zh_hant"].count("#") == (entry.get("zh_hans") or "").count("#"):
+            put(entry, found["zh_hant"], found["source"], (found.get("order") or {}).get("zh_hant"))
+            return True
+
+    def derive():
+        """From a line that has Traditional: the one under 'Bonded:' and the opposite verb. Twice, so
+        'Bonded: reduced' can use an opposite made in the first pass."""
+        swap = _OPPOSITE_ZH["zh_hant"]
+        for _ in range(2):
+            for key, entry in missing():
+                base = lines.get(key[8:]) if key.startswith("bonded: ") else None
+                if base and _CJK.search(base.get("zh_hant") or ""):
+                    put(entry, _BONDED_ZH + base["zh_hant"], "bonded", (base.get("order") or {}).get("zh_hant"))
+                    continue
+                words = [w for w in key.split() if w in _OPPOSITE_EN]
+                other = lines.get(" ".join(_OPPOSITE_EN.get(w, w) for w in key.split())) if len(words) == 1 else None
+                text = (other or {}).get("zh_hant") or ""
+                hits = [w for w in swap if w in text]
+                if len(hits) == 1 and text.count(hits[0]) == 1:
+                    put(entry, text.replace(hits[0], swap[hits[0]]), "opposite", (other.get("order") or {}).get("zh_hant"))
+
+    for key, entry in missing():
+        same = {json.dumps({"zh_hant": e["zh_hant"], "order": {"zh_hant": (e.get("order") or {}).get("zh_hant")}}, sort_keys=True)
+                for e in (tables or {}).get(key, []) if _CJK.search(e.get("zh_hant") or "")}
+        if len(same) == 1 and take(key, entry, {**json.loads(next(iter(same))), "source": "poe2db"}):
+            continue
+        found, skill = candidates.get(key), _SKILL_LEVEL_KEY.match(key)
+        if found and found["source"] == "ee2" and take(key, entry, found):
+            continue
+        if key.startswith("allocates ") and len(notables.get(key[10:], ())) == 1:
+            put(entry, "配置" + next(iter(notables[key[10:]])), ZH_HANT_NAMES)
+        elif len(notables.get(key, ())) == 1:  # an item that grants a keystone writes its name alone
+            put(entry, next(iter(notables[key])), ZH_HANT_NAMES)
+        elif key.startswith("grants skill: level # ") and key[22:] in names:
+            put(entry, f"賦予技能: 等級 # {names[key[22:]]}", ZH_HANT_NAMES)
+        elif skill and skill.group(2) in names:
+            put(entry, (_BONDED_ZH if skill.group(1) else "") + f"+#全部{names[skill.group(2)]}技能等級", ZH_HANT_NAMES)
+    derive()
+    for key, entry in missing():  # PathOfBuilding-PoE2-i18n's looser wording only for what is left
+        take(key, entry, candidates.get(key))
+    derive()
+    return dict(sorted(counts.items()))
+
+
 ZH_TW_SOURCE = "i18n-zh_TW"
 PAGE_SOURCE = "poe2db-page"  # ops/poe2db_passive_pages.py "items": an item's own PoE2DB cn page
 _GRANTS_EN = re.compile(r"^Grants Skill: Level # (.+)$")
@@ -1048,7 +1144,7 @@ def build_passives(pob_nodes, pob_ascendancies, db, pob_classes=None, pages=None
     return {"nodes": table, "ascendancies": ascendancies, "classes": classes, "node_options": node_options}, report
 
 
-def build(terms_dir, pob_root, pob_commit, tree_dir=None, trade=None, zh_tw=None, tree_pages=None):
+def build(terms_dir, pob_root, pob_commit, tree_dir=None, trade=None, zh_tw=None, tree_pages=None, zh_hant=None):
     tables = load_terms(terms_dir)
     mods_table = tables.pop("mods")["mods"]
     gems, gem_report = build_gems(tables, load_pob_gem_keys(pob_root))
@@ -1158,6 +1254,24 @@ def build(terms_dir, pob_root, pob_commit, tree_dir=None, trade=None, zh_tw=None
             node_names[en] = ({**found, "source": "poe2db-tree"} if found
                               else {"zh_hant": zh, "source": ZH_TW_SOURCE})
         fallback = {"source": candidates["source"], "node_names": node_names}
+    if zh_hant and Path(zh_hant).is_file():
+        candidates = json.loads(Path(zh_hant).read_text(encoding="utf-8"))["lines"]
+        nodes = [(e["en"], e["zh_hant"]) for group in ((passives or {}).get("nodes", {}), (fallback or {}).get("node_names", {}))
+                 for e in [{"en": k, **v} for k, v in group.items()] if e.get("zh_hant")]
+        poe2db_lines = defaultdict(list)
+        for unique in uniques.values():
+            for key, line in (unique.get("lines") or {}).items():
+                poe2db_lines[key].append(line)
+        for node in [*(passives or {}).get("nodes", {}).values(),
+                     *(passives or {}).get("node_options", {}).get("options", {}).values()]:
+            for line in node.get("lines") or []:
+                if isinstance(line, dict):
+                    poe2db_lines[line["key"]].append(line)
+        mod_report["line_index"]["zh_hant"] = {
+            **fill_traditional_lines(lines, gems["gems"], nodes, candidates, poe2db_lines),
+            "simplified_only": sum(not e.get("zh_hant") for e in lines.values())}
+    mod_report["line_index"]["zh_hant_cut"] = drop_cut_traditional(lines) + sum(
+        drop_cut_traditional(unique.get("lines") or {}) for unique in uniques.values())
     out = {"gems": {**meta, **gems}, "mods": {**meta, "mods": mods, "lines": lines},
            "bases": {**meta, "bases": bases}, "uniques": {**meta, "uniques": uniques}}
     coverage = {**meta, "gems": gem_report, "mods": mod_report, "bases": base_report, "uniques": unique_report}
@@ -1343,10 +1457,14 @@ def main(argv=None):
     parser.add_argument("--zh-tw", default=str(Path(__file__).resolve().parent.parent / "data" / "terms" / "zh-tw-fallback"
                                                 / "candidates.json"),
                         help="Traditional fallback (ops/zh_tw_fallback_prep.py) for names and lines still missing")
+    parser.add_argument("--zh-hant", default=str(Path(__file__).resolve().parent.parent / "data" / "terms" / "zh-hant-lines"
+                                                  / "candidates.json"),
+                        help="Traditional text (ops/zh_hant_lines_prep.py) for mod lines with Simplified only")
     args = parser.parse_args(argv)
     commit = args.pob_commit or json.loads(
         (Path(__file__).resolve().parent.parent / "sources" / "pob.json").read_text(encoding="utf-8"))["commit"]
-    out, coverage = build(args.terms, args.pob, commit, args.tree, args.trade, args.zh_tw, args.tree_pages)
+    out, coverage = build(args.terms, args.pob, commit, args.tree, args.trade, args.zh_tw, args.tree_pages,
+                          args.zh_hant)
     dest = Path(args.out)
     dest.mkdir(parents=True, exist_ok=True)
     for name, data in {**out, "coverage": coverage}.items():

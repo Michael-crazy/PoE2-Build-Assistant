@@ -27,12 +27,15 @@ NUMBER = re.compile(r"\d+(?:\.\d+)?")
 CJK = re.compile(r"[㐀-鿿]")
 
 
-def dump(pob, locale, out, level, quality):
+def dump(pob, language, out, level, quality):
     src = Path(pob).resolve() / "src"
     env = dict(os.environ, POE2_ASSISTANT_TERMS_DIR=str(Path(pob).resolve() / "poe2-assistant/terms"))
     env.pop("POE2_ASSISTANT_LOCALE", None)
-    if locale:
-        env["POE2_ASSISTANT_LOCALE"] = locale
+    if language:
+        data = Path(out).resolve().parent / "assistant-data"  # the choice of Options > In-game assistant
+        (data / "apt-data").mkdir(parents=True, exist_ok=True)
+        (data / "apt-data/pob-terms-language.txt").write_text(language, encoding="utf-8")
+        env.update(POE2_ASSISTANT_LOCALE="zh-CN", POE2_ASSISTANT_DATA_DIR=str(data))
     prelude = ("arg = {} "
                "package.path = '../runtime/lua/?.lua;../runtime/lua/?/init.lua;' .. package.path "
                f"package.cpath = {json.dumps(str(RUNTIME / '?.so'))} .. ';' .. package.cpath "
@@ -100,10 +103,11 @@ def main():
     parser.add_argument("--level", type=int, default=20)
     parser.add_argument("--quality", type=int, default=20)
     parser.add_argument("--out", type=Path)
+    parser.add_argument("--language", choices=("zh_hans", "zh_hant"), default="zh_hans", help="language of game terms")
     args = parser.parse_args()
     with tempfile.TemporaryDirectory() as tmp:
         en = dump(args.pob, None, Path(tmp) / "en.json", args.level, args.quality)
-        zh = dump(args.pob, "zh-CN", Path(tmp) / "zh.json", args.level, args.quality)
+        zh = dump(args.pob, args.language, Path(tmp) / "zh.json", args.level, args.quality)
     stats, left, failures = compare(en, zh)
     for wanted in args.gem:
         ids = [g for g in en["skills"] if g == wanted or g.endswith("/" + wanted)

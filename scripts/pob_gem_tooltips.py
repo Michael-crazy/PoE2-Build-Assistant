@@ -9,7 +9,7 @@
 1. PoB side: scripts/pob_gem_lines.lua on a clean copy of the pinned engine writes, per gem and granted
    effect, the English stat lines GemTooltip.lua shows (each statSet at the lowest level, level 20 and the
    highest level), the quality lines, the description and the statSet labels.
-2. PoE2DB side: the us and cn gem pages (`/us|cn/<Gem>`, read through scripts/poe2db_fetch.py, offline
+2. PoE2DB side: the us and cn gem pages (`/us|cn|tw/<Gem>`, read through scripts/poe2db_fetch.py, offline
    unless --fetch). Each gem popup gives tags, header properties, description, the stat lines per section
    (hidden stats skipped) and the quality lines. us and cn lines pair by section and position.
 3. Join: a gem's page is the D01 gem table entry whose `pob.gameId` is the PoB gem (else its name). A PoB
@@ -19,6 +19,8 @@
 4. Checks: coverage, unjoined lines, and a value check — the PoB lines of the gems in --build at their
    level, filled into the templates, against the numbers of the cn page's level table (0 differences
    expected).
+
+5. The same join on the tw pages gives the Traditional texts (`zh_hant`), added to the Simplified table.
 
 Output (`gem_tooltips.json`, format poe2-gem-tooltips/1): see sources/pob-localization.md.
 """
@@ -278,15 +280,15 @@ def gem_pages(terms):
 _CJK = re.compile(r"[㐀-鿿]")
 
 
-def class_tags(terms):
-    """(en, zh_hans) gem tag pairs from the D01 gem tables (PoE2DB's tag list of each gem)."""
+def class_tags(terms, lang="zh_hans"):
+    """(en, Chinese) gem tag pairs from the D01 gem tables (PoE2DB's tag list of each gem)."""
     for table in GEM_TABLES:
         path = Path(terms) / f"{table}.json"
         if not path.exists():
             continue
         for gem in json.loads(path.read_text(encoding="utf-8")).get("gems", {}).values():
             for tag in gem.get("tags") or []:
-                yield tag.get("en"), tag.get("zh_hans")
+                yield tag.get("en"), tag.get(lang)
 
 
 def _vote(table, en, zh):
@@ -311,7 +313,9 @@ def _spaced(text):
     return re.sub(r"\s+", " ", text or "").strip()
 
 
-def build(pob_gems, terms, fetcher, simplified=lambda text: text):
+def build(pob_gems, terms, fetcher, simplified=lambda text: text, page_lang="cn"):
+    """The table for one Chinese page language. page_lang "tw" gives the Traditional texts under the same
+    field names; merge_traditional puts them into the Simplified table."""
     by_game_id, by_name = gem_pages(terms)
     effects, report = {}, {"gems": len(pob_gems), "gems_with_page": 0, "pages_without_popup": [],
                            "pairing_problems": {}, "no_page": [], "unjoined": {}, "description_differs": []}
@@ -321,7 +325,7 @@ def build(pob_gems, terms, fetcher, simplified=lambda text: text):
         slug = by_game_id.get(gem.get("gameId")) or by_game_id.get(gem_id) or by_name.get(fold_name(gem.get("name") or ""))
         us = cn = None
         if slug:
-            us, cn = fetcher.page("us", slug), fetcher.page("cn", slug)
+            us, cn = fetcher.page("us", slug), fetcher.page(page_lang, slug)
         if not us or not cn:
             report["no_page"].append(gem.get("name") or gem_id)
             continue
@@ -393,7 +397,7 @@ def build(pob_gems, terms, fetcher, simplified=lambda text: text):
             entry["lines"], entry["quality"] = dict(sorted(entry["lines"].items())), dict(sorted(entry["quality"].items()))
             effects[effect["id"]] = entry
     # The popups link only some tags; the common ones (Lightning, AoE, Duration ...) come from the gem tables.
-    for en, zh in class_tags(terms):
+    for en, zh in class_tags(terms, "zh_hant" if page_lang == "tw" else "zh_hans"):
         _vote(tags, en, zh)
     tags, tag_conflicts = _resolved(tags)
     labels, label_conflicts = _resolved(labels)
@@ -406,6 +410,49 @@ def build(pob_gems, terms, fetcher, simplified=lambda text: text):
              "tags": tags, "labels": labels, "values": {k: {"zh_hans": v} for k, v in values.items()},
              "statset_labels": headers}
     return table, report
+
+
+def merge_traditional(table, hant, pob_gems):
+    """Add the Traditional table to the Simplified one: `zh_hant` next to `zh_hans` on lines, values and
+    descriptions, and the word tables under `zh_hant`. The Simplified texts stay as they are; an `order`
+    becomes {language: order} once a line has both languages. A text without Chinese is left out, and so is
+    a description of another English text than the table's and PoB's. Merging again gives the same table."""
+    counts = Counter()
+    pob_text = {e["id"]: _spaced(plain(e.get("description") or "")) for g in pob_gems.values() for e in g.get("effects") or []}
+
+    def add(target, key, entry):
+        if not _CJK.search(entry["zh_hans"]):
+            return
+        old = target.setdefault(key, {})
+        old["zh_hant"] = entry["zh_hans"]
+        order = old.pop("order", None) or {}
+        if not isinstance(order, dict):
+            order = {"zh_hans": order}
+        order = {**{k: v for k, v in order.items() if k != "zh_hant"},
+                 **({"zh_hant": entry["order"]} if entry.get("order") else {})}
+        if order:
+            old["order"] = order
+        counts["lines"] += 1
+
+    for effect_id, effect in hant["effects"].items():
+        mine = table["effects"].get(effect_id)
+        if mine is None:
+            continue
+        for kind in ("lines", "quality"):
+            for key, entry in effect[kind].items():
+                add(mine[kind], key, entry)
+            mine[kind] = dict(sorted(mine[kind].items()))
+        description = effect.get("description")
+        english = {_spaced((mine.get("description") or {}).get("en")), pob_text.get(effect_id)}
+        if description and _CJK.search(description["zh_hans"]) and _spaced(description["en"]) in english:
+            mine.setdefault("description", {"en": description["en"]})["zh_hant"] = description["zh_hans"]
+            counts["descriptions"] += 1
+    for key, entry in hant["values"].items():
+        add(table["values"], key, entry)
+    table["zh_hant"] = {name: hant[name] for name in ("tags", "labels", "statset_labels")}
+    table["languages"] = ["zh_hans", "zh_hant"]
+    counts.update({name: len(hant[name]) for name in table["zh_hant"]})
+    return dict(counts)
 
 
 # --- value check ------------------------------------------------------------------------------------
@@ -464,12 +511,13 @@ def check_values(gems, pob_gems, table, fetcher):
         for stat_set in effect.get("statSets") or []:
             for line in (stat_set.get("lines") or {}).get(str(level)) or []:
                 joined = entry["lines"].get(number_key(line))
-                if not joined or row is None:
+                if not joined or "zh_hans" not in joined or row is None:
                     continue
                 cells = [row[i] for i in columns.get(re.sub(r"\s+", "", joined["zh_hans"]), []) if i < len(row)]
                 if not cells:
                     continue
-                shown = localize_line(line, joined["zh_hans"], joined.get("order"))
+                order = joined.get("order")
+                shown = localize_line(line, joined["zh_hans"], order.get("zh_hans") if isinstance(order, dict) else order)
                 ours = [float(_bare(v)) for v in _LOCAL_VALUE.findall(shown)]
                 kinds = []
                 for cell in cells:     # several stat sets can share a column template: any one may match
@@ -493,6 +541,8 @@ def main(argv=None):
     parser.add_argument("--pob-lines", type=Path, help="PoB English line dump: reused when it exists and "
                                                        "--luajit is not given, else (re)written")
     parser.add_argument("--cache", type=Path, default=poe2db_fetch.DEFAULT_CACHE)
+    parser.add_argument("--traditional-only", action="store_true",
+                        help="keep the Simplified texts of the existing --out table, refresh only zh_hant")
     parser.add_argument("--fetch", action="store_true", help="fetch gem pages missing from the cache (4 s apart)")
     parser.add_argument("--terms", type=Path, default=ROOT / "data/terms/poe2db-1.0")
     parser.add_argument("--localization", type=Path, default=ROOT / "data/terms/pob-localization")
@@ -511,8 +561,14 @@ def main(argv=None):
     import opencc  # generation only (pip install opencc-python-reimplemented): spot Traditional text on /cn/
     t2s = opencc.OpenCC("t2s").convert
     table, report = build(pob_gems, args.terms, fetcher, t2s)
+    if args.traditional_only:  # the Simplified texts of the existing table stay as they are
+        table = json.loads(args.out.read_text(encoding="utf-8"))
+    hant, hant_report = build(pob_gems, args.terms, fetcher, page_lang="tw")
+    hant_counts = merge_traditional(table, hant, pob_gems)
     pob_commit = json.loads((ROOT / "sources/pob.json").read_text(encoding="utf-8"))["commit"]
-    table = {"format": FORMAT, "pob_commit": pob_commit, "terms_version": "poe2db-1.0",
+    if args.traditional_only:
+        pob_commit = table["pob_commit"]
+    table = {**table, "format": FORMAT, "pob_commit": pob_commit, "terms_version": "poe2db-1.0",
              **{k: v for k, v in table.items() if k != "format"}}
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(table, ensure_ascii=False, indent=1, sort_keys=False) + "\n", encoding="utf-8")
@@ -529,6 +585,9 @@ def main(argv=None):
                 "pairing_problems": len(report["pairing_problems"]),
                 "tags": len(table["tags"]), "labels": len(table["labels"]), "values": len(table["values"]),
                 "statset_labels": len(table["statset_labels"]),
+                "zh_hant": {**hant_counts, "no_page": len(hant_report["no_page"]),
+                            "pages_without_popup": len(hant_report["pages_without_popup"]),
+                            "pairing_problems": len(hant_report["pairing_problems"])},
                 "value_check": None if check is None else {"compared_values": check["compared_values"],
                                                            "differences": len(check["differences"])},
                 "value_check_all_gems_level_1_20": {"compared_values": wide["compared_values"], **Counter(

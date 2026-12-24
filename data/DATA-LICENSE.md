@@ -27,6 +27,15 @@ PoB 独有的界面文字（不在编年史里的按钮、提示、计算页说�
 
 这两个项目的仓库在 2026-11-21 核对时都**没有为译文写明单独的许可**（PoeCharm 仓库无 LICENSE 文件；PoB2-i18n 的 LICENSE.md 只有 PoB 原有的 MIT 及第三方库许可）。我们注明出处并感谢原译者；如果译者对使用方式有异议，请开 Issue，我们会替换相关条目。`overrides.json` 中经人工审核的词条注明了各自来源。
 
+## 国际服繁体词缀：`data/terms/zh-hant-lines/`
+
+编年史没有对应条目的词缀繁体取自下面两个项目，提交号记在 `candidates.json` 里，生成的显示表用 `zh_hant_source` 标明来源：
+
+- [Exiled-Exchange-2](https://github.com/Kvan7/Exiled-Exchange-2)（Kvan7，MIT 许可）的繁中词缀数据；
+- [PathOfBuilding-PoE2-i18n](https://github.com/woolkingx/PathOfBuilding-PoE2-i18n)（woolkingx）的 zh_TW 译文，说明同上。
+
+词缀原文和译文的著作权属于 Grinding Gear Games 及其代理商。
+
 ## 市集数据：`data/trade/`
 
 `stats.json`、`currency.json`、`leagues.json` 由官方市集公开的数据接口（国际服 `www.pathofexile.com/api/trade2/data/*`、国服 `poe.game.qq.com/api/trade2/data/*`，无需登录）合并生成，只含词缀条件、通货名称与赛季名，版权属于 Grinding Gear Games 与腾讯。

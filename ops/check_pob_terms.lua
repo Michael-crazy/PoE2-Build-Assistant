@@ -20,10 +20,11 @@ local function strip(text)
 	return (text:gsub("%^x%x%x%x%x%x%x", ""):gsub("%^%d", ""))
 end
 
+-- "8%-12%" is a range, not "-12".
 -- Numbers as shown: signed values and ranges, '+' dropped (a shown '+' never changes a value).
 local function shown(text)
 	local values = { }
-	for _, value in ipairs(terms.lineValues(strip(text))) do
+	for _, value in ipairs(terms.lineValues((strip(text):gsub("%%%-", "%%%% ")))) do
 		values[#values + 1] = (value:gsub("^%+", ""):gsub("%(%+", "("):gsub("%-%+", "-"))
 	end
 	table.sort(values)
@@ -61,6 +62,10 @@ local function sameNumbers(english, chinese)
 	local text = " " .. strip(chinese) .. " "
 	for _ in text:gmatch("每1[^%d%.%%]") do words[#words + 1] = "1" end
 	for _ in text:gmatch("[^%d%.]1次") do words[#words + 1] = "1" end
+	-- The same in Traditional: "過去1秒" (the past second), "每消耗1個連擊" (per Combo), "每移動1公尺".
+	for _ in text:gmatch("過去1秒") do words[#words + 1] = "1" end
+	for _ in text:gmatch("每消耗1個") do words[#words + 1] = "1" end
+	for _ in text:gmatch("每移動1公尺") do words[#words + 1] = "1" end
 	for v in (OFFICIAL_EXTRA[strip(chinese)] or ""):gmatch("%S+") do words[#words + 1] = v end
 	local pool = { }
 	for v in shown(chinese):gmatch("%S+") do pool[#pool + 1] = v end

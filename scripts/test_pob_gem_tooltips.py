@@ -156,5 +156,27 @@ class BuildTest(unittest.TestCase):
             self.assertEqual((check["compared_values"], check["differences"]), (2, []))
 
 
+class TraditionalTests(unittest.TestCase):
+    def test_merge_keeps_the_simplified_texts(self):
+        table = {"effects": {"A": {"lines": {"k # #": {"zh_hans": "甲 # #", "order": [1, 0]}, "u": {"zh_hans": "乙"}}, "quality": {},
+                                   "description": {"en": "Old text", "zh_hans": "旧"}},
+                             "B": {"lines": {}, "quality": {}}},
+                 "values": {"# sec": {"zh_hans": "# 秒"}}, "tags": {"Fire": "火焰"}, "labels": {}, "statset_labels": {}}
+        hant = {"effects": {"A": {"lines": {"k # #": {"zh_hans": "甲# #"}, "u": {"zh_hans": "Not translated"}, "n": {"zh_hans": "新"}},
+                                  "quality": {}, "description": {"en": "New text", "zh_hans": "新說明"}},
+                            "B": {"lines": {}, "quality": {}, "description": {"en": "B  text", "zh_hans": "乙說明"}}},
+                "values": {"# sec": {"zh_hans": "#秒"}}, "tags": {"Fire": "火焰"}, "labels": {}, "statset_labels": {}}
+        pob = {"g": {"effects": [{"id": "A", "description": "Other"}, {"id": "B", "description": "B text"}]}}
+        for _ in range(2):  # merging again changes nothing
+            gt.merge_traditional(table, hant, pob)
+            self.assertEqual(table["effects"]["A"]["lines"], {
+                "k # #": {"zh_hans": "甲 # #", "zh_hant": "甲# #", "order": {"zh_hans": [1, 0]}},
+                "n": {"zh_hant": "新"}, "u": {"zh_hans": "乙"}})
+            self.assertEqual(table["effects"]["A"]["description"], {"en": "Old text", "zh_hans": "旧"})
+            self.assertEqual(table["effects"]["B"]["description"], {"en": "B  text", "zh_hant": "乙說明"})
+            self.assertEqual(table["values"], {"# sec": {"zh_hans": "# 秒", "zh_hant": "#秒"}})
+            self.assertEqual((table["tags"], table["zh_hant"]["tags"]), ({"Fire": "火焰"},) * 2)
+
+
 if __name__ == "__main__":
     unittest.main()
