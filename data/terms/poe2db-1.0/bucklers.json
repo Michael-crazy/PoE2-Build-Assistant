@@ -37,9 +37,9 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 146,
+   "mismatches": 48,
    "mods": 150,
-   "socketables": 84,
+   "socketables": 97,
    "base_types": 52,
    "uniques": 9,
    "page_entries": 381,
@@ -60,8 +60,7 @@
     }
    },
    "kept_from_previous": {
-    "mods": 5,
-    "socketables": 13
+    "mods": 5
    }
   }
  },
@@ -5204,498 +5203,22 @@
   }
  },
  "socketables": {
-  "Metadata/Items/SoulCores/IdolSpecial1": {
+  "Metadata/Items/SoulCores/RuneFireLesser": {
    "name": {
-    "en": "Idol of Greust",
-    "zh_hans": "古斯特之雕像",
-    "zh_hant": "古斯特魔偶"
+    "en": "Lesser Desert Rune",
+    "zh_hans": "次级沙漠符文",
+    "zh_hant": "低階沙漠符文"
    },
    "lines": [
     {
      "en": [
-      "#% increased Damage for each type of Elemental Ailment on Enemy"
+      "+#% to Fire Resistance"
      ],
      "zh_hans": [
-      "敌人每受到一种元素异常状态影响，伤害提高 #%"
+      "火焰抗性 +#%"
      ],
      "zh_hant": [
-      "每對敵人施加一種元素異常狀態，增加#%傷害"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Gain Deflection Rating equal to #% of Evasion Rating"
-     ],
-     "zh_hans": [
-      "获得相当于闪避值 #% 的偏转值"
-     ],
-     "zh_hant": [
-      "獲得等同#%閃避值的偏斜值"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/IdolSpecial7": {
-   "name": {
-    "en": "Idol of Silk",
-    "zh_hans": "流丝之雕像",
-    "zh_hant": "斯克魔偶"
-   },
-   "lines": [
-    {
-     "en": [
-      "+#% to maximum Block chance"
-     ],
-     "zh_hans": [
-      "+#% 格挡几率上限"
-     ],
-     "zh_hant": [
-      "+#%至最大格擋機率"
-     ],
-     "ranges": [
-      [
-       3.0,
-       3.0
-      ]
-     ],
-     "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Parry Range"
-     ],
-     "zh_hans": [
-      "招架范围提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%招架距離"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Block chance while your Companion is in your Presence"
-     ],
-     "zh_hans": [
-      "你的伙伴处于你的在场范围内时，格挡几率提高 #%"
-     ],
-     "zh_hant": [
-      "當你的盟友位於你的存在範圍時增加#%格擋機率"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "companions gain onslaught when you parry [1]"
-     ],
-     "zh_hans": [
-      "companions gain onslaught when you parry [1]"
-     ],
-     "zh_hant": [
-      "companions gain onslaught when you parry [1]"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneAccuracy": {
-   "name": {
-    "en": "Vision Rune",
-    "zh_hans": "幻象符文",
-    "zh_hant": "遠見符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Life and Mana Recovery from Flasks"
-     ],
-     "zh_hans": [
-      "药剂的生命和魔力回复提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%藥劑的生命和魔力恢復"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneAccuracyGreater": {
-   "name": {
-    "en": "Greater Vision Rune",
-    "zh_hans": "高级幻象符文",
-    "zh_hant": "高階遠見符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Life and Mana Recovery from Flasks"
-     ],
-     "zh_hans": [
-      "药剂的生命和魔力回复提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%藥劑的生命和魔力恢復"
-     ],
-     "ranges": [
-      [
-       16.0,
-       16.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneAccuracyLesser": {
-   "name": {
-    "en": "Lesser Vision Rune",
-    "zh_hans": "次级幻象符文",
-    "zh_hant": "低階遠見符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Life and Mana Recovery from Flasks"
-     ],
-     "zh_hans": [
-      "药剂的生命和魔力回复提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%藥劑的生命和魔力恢復"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneAccuracyPerfect": {
-   "name": {
-    "en": "Perfect Vision Rune",
-    "zh_hans": "完美幻象符文",
-    "zh_hant": "完美遠見符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Life and Mana Recovery from Flasks"
-     ],
-     "zh_hans": [
-      "药剂的生命和魔力回复提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%藥劑的生命和魔力恢復"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneCold": {
-   "name": {
-    "en": "Glacial Rune",
-    "zh_hans": "冰川符文",
-    "zh_hant": "冰川符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+#% to Cold Resistance"
-     ],
-     "zh_hans": [
-      "冰霜抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%冰冷抗性"
-     ],
-     "ranges": [
-      [
-       14.0,
-       14.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneColdGreater": {
-   "name": {
-    "en": "Greater Glacial Rune",
-    "zh_hans": "高级冰川符文",
-    "zh_hant": "高階冰川符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+#% to Cold Resistance"
-     ],
-     "zh_hans": [
-      "冰霜抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%冰冷抗性"
-     ],
-     "ranges": [
-      [
-       18.0,
-       18.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneColdLesser": {
-   "name": {
-    "en": "Lesser Glacial Rune",
-    "zh_hans": "次级冰川符文",
-    "zh_hant": "低階冰川符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+#% to Cold Resistance"
-     ],
-     "zh_hans": [
-      "冰霜抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%冰冷抗性"
+      "+#%火焰抗性"
      ],
      "ranges": [
       [
@@ -5704,16 +5227,7 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneColdPerfect": {
-   "name": {
-    "en": "Perfect Glacial Rune",
-    "zh_hans": "完美冰川符文",
-    "zh_hant": "完美冰川符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -5738,458 +5252,6 @@
       ]
      ],
      "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+#% to Cold Resistance"
-     ],
-     "zh_hans": [
-      "冰霜抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%冰冷抗性"
-     ],
-     "ranges": [
-      [
-       22.0,
-       22.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneDexterity": {
-   "name": {
-    "en": "Adept Rune",
-    "zh_hans": "行家符文",
-    "zh_hant": "嫻熟符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       9.0,
-       9.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneDexterityGreater": {
-   "name": {
-    "en": "Greater Adept Rune",
-    "zh_hans": "高级行家符文",
-    "zh_hant": "高階嫻熟符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneDexterityLesser": {
-   "name": {
-    "en": "Lesser Adept Rune",
-    "zh_hans": "次级行家符文",
-    "zh_hant": "低階嫻熟符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneDexterityPerfect": {
-   "name": {
-    "en": "Perfect Adept Rune",
-    "zh_hans": "完美行家符文",
-    "zh_hant": "完美嫻熟符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneEnhance": {
-   "name": {
-    "en": "Iron Rune",
-    "zh_hans": "钢铁符文",
-    "zh_hant": "鍛鐵符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "护甲、闪避和能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%護甲值、閃避和能量護盾"
-     ],
-     "ranges": [
-      [
-       16.0,
-       16.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneEnhanceGreater": {
-   "name": {
-    "en": "Greater Iron Rune",
-    "zh_hans": "高级钢铁符文",
-    "zh_hant": "高階鍛鐵符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "护甲、闪避和能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%護甲值、閃避和能量護盾"
-     ],
-     "ranges": [
-      [
-       18.0,
-       18.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneEnhanceLesser": {
-   "name": {
-    "en": "Lesser Iron Rune",
-    "zh_hans": "次级钢铁符文",
-    "zh_hant": "低階鍛鐵符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "护甲、闪避和能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%護甲值、閃避和能量護盾"
-     ],
-     "ranges": [
-      [
-       14.0,
-       14.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneEnhancePerfect": {
-   "name": {
-    "en": "Perfect Iron Rune",
-    "zh_hans": "完美钢铁符文",
-    "zh_hant": "完美鍛鐵符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "护甲、闪避和能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%護甲值、閃避和能量護盾"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -6202,33 +5264,6 @@
    "lines": [
     {
      "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
       "+#% to Fire Resistance"
      ],
      "zh_hans": [
@@ -6244,16 +5279,7 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneFireGreater": {
-   "name": {
-    "en": "Greater Desert Rune",
-    "zh_hans": "高级沙漠符文",
-    "zh_hant": "高階沙漠符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -6279,8 +5305,15 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneFireGreater": {
+   "name": {
+    "en": "Greater Desert Rune",
+    "zh_hans": "高级沙漠符文",
+    "zh_hant": "高階沙漠符文"
+   },
+   "lines": [
     {
      "en": [
       "+#% to Fire Resistance"
@@ -6298,16 +5331,7 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneFireLesser": {
-   "name": {
-    "en": "Lesser Desert Rune",
-    "zh_hans": "次级沙漠符文",
-    "zh_hant": "低階沙漠符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -6332,26 +5356,6 @@
       ]
      ],
      "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+#% to Fire Resistance"
-     ],
-     "zh_hans": [
-      "火焰抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%火焰抗性"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -6362,33 +5366,6 @@
     "zh_hant": "完美沙漠符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
     {
      "en": [
       "+#% to Fire Resistance"
@@ -6406,16 +5383,7 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneIntelligence": {
-   "name": {
-    "en": "Resolve Rune",
-    "zh_hans": "坚毅符文",
-    "zh_hant": "決心符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -6441,35 +5409,33 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneColdLesser": {
+   "name": {
+    "en": "Lesser Glacial Rune",
+    "zh_hans": "次级冰川符文",
+    "zh_hant": "低階冰川符文"
+   },
+   "lines": [
     {
      "en": [
-      "+# to Intelligence"
+      "+#% to Cold Resistance"
      ],
      "zh_hans": [
-      "+# 智慧"
+      "冰霜抗性 +#%"
      ],
      "zh_hant": [
-      "+#點智慧"
+      "+#%冰冷抗性"
      ],
      "ranges": [
       [
-       9.0,
-       9.0
+       10.0,
+       10.0
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneIntelligenceGreater": {
-   "name": {
-    "en": "Greater Resolve Rune",
-    "zh_hans": "高级坚毅符文",
-    "zh_hant": "高階決心符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -6495,35 +5461,33 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneCold": {
+   "name": {
+    "en": "Glacial Rune",
+    "zh_hans": "冰川符文",
+    "zh_hant": "冰川符文"
+   },
+   "lines": [
     {
      "en": [
-      "+# to Intelligence"
+      "+#% to Cold Resistance"
      ],
      "zh_hans": [
-      "+# 智慧"
+      "冰霜抗性 +#%"
      ],
      "zh_hant": [
-      "+#點智慧"
+      "+#%冰冷抗性"
      ],
      "ranges": [
       [
-       12.0,
-       12.0
+       14.0,
+       14.0
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneIntelligenceLesser": {
-   "name": {
-    "en": "Lesser Resolve Rune",
-    "zh_hans": "次级坚毅符文",
-    "zh_hant": "低階決心符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -6549,35 +5513,33 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneColdGreater": {
+   "name": {
+    "en": "Greater Glacial Rune",
+    "zh_hans": "高级冰川符文",
+    "zh_hant": "高階冰川符文"
+   },
+   "lines": [
     {
      "en": [
-      "+# to Intelligence"
+      "+#% to Cold Resistance"
      ],
      "zh_hans": [
-      "+# 智慧"
+      "冰霜抗性 +#%"
      ],
      "zh_hant": [
-      "+#點智慧"
+      "+#%冰冷抗性"
      ],
      "ranges": [
       [
-       6.0,
-       6.0
+       18.0,
+       18.0
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneIntelligencePerfect": {
-   "name": {
-    "en": "Perfect Resolve Rune",
-    "zh_hans": "完美坚毅符文",
-    "zh_hant": "完美決心符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -6603,25 +5565,525 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneColdPerfect": {
+   "name": {
+    "en": "Perfect Glacial Rune",
+    "zh_hans": "完美冰川符文",
+    "zh_hant": "完美冰川符文"
+   },
+   "lines": [
     {
      "en": [
-      "+# to Intelligence"
+      "+#% to Cold Resistance"
      ],
      "zh_hans": [
-      "+# 智慧"
+      "冰霜抗性 +#%"
      ],
      "zh_hant": [
-      "+#點智慧"
+      "+#%冰冷抗性"
      ],
      "ranges": [
       [
-       15.0,
-       15.0
+       22.0,
+       22.0
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLightningLesser": {
+   "name": {
+    "en": "Lesser Storm Rune",
+    "zh_hans": "次级风暴符文",
+    "zh_hant": "低階暴風符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Lightning Resistance"
+     ],
+     "zh_hans": [
+      "闪电抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%閃電抗性"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLightning": {
+   "name": {
+    "en": "Storm Rune",
+    "zh_hans": "风暴符文",
+    "zh_hant": "暴風符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Lightning Resistance"
+     ],
+     "zh_hans": [
+      "闪电抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%閃電抗性"
+     ],
+     "ranges": [
+      [
+       14.0,
+       14.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLightningGreater": {
+   "name": {
+    "en": "Greater Storm Rune",
+    "zh_hans": "高级风暴符文",
+    "zh_hant": "高階暴風符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Lightning Resistance"
+     ],
+     "zh_hans": [
+      "闪电抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%閃電抗性"
+     ],
+     "ranges": [
+      [
+       18.0,
+       18.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLightningPerfect": {
+   "name": {
+    "en": "Perfect Storm Rune",
+    "zh_hans": "完美风暴符文",
+    "zh_hant": "完美暴風符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Lightning Resistance"
+     ],
+     "zh_hans": [
+      "闪电抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%閃電抗性"
+     ],
+     "ranges": [
+      [
+       22.0,
+       22.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneEnhanceLesser": {
+   "name": {
+    "en": "Lesser Iron Rune",
+    "zh_hans": "次级钢铁符文",
+    "zh_hant": "低階鍛鐵符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Armour, Evasion and Energy Shield"
+     ],
+     "zh_hans": [
+      "护甲、闪避和能量护盾提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%護甲值、閃避和能量護盾"
+     ],
+     "ranges": [
+      [
+       14.0,
+       14.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneEnhance": {
+   "name": {
+    "en": "Iron Rune",
+    "zh_hans": "钢铁符文",
+    "zh_hant": "鍛鐵符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Armour, Evasion and Energy Shield"
+     ],
+     "zh_hans": [
+      "护甲、闪避和能量护盾提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%護甲值、閃避和能量護盾"
+     ],
+     "ranges": [
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneEnhanceGreater": {
+   "name": {
+    "en": "Greater Iron Rune",
+    "zh_hans": "高级钢铁符文",
+    "zh_hant": "高階鍛鐵符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Armour, Evasion and Energy Shield"
+     ],
+     "zh_hans": [
+      "护甲、闪避和能量护盾提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%護甲值、閃避和能量護盾"
+     ],
+     "ranges": [
+      [
+       18.0,
+       18.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneEnhancePerfect": {
+   "name": {
+    "en": "Perfect Iron Rune",
+    "zh_hans": "完美钢铁符文",
+    "zh_hant": "完美鍛鐵符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Armour, Evasion and Energy Shield"
+     ],
+     "zh_hans": [
+      "护甲、闪避和能量护盾提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%護甲值、閃避和能量護盾"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLifeLesser": {
+   "name": {
+    "en": "Lesser Body Rune",
+    "zh_hans": "次级身躯符文",
+    "zh_hant": "低階肉體符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to maximum Life"
+     ],
+     "zh_hans": [
+      "+# 生命上限"
+     ],
+     "zh_hant": [
+      "+#最大生命"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -6632,33 +6094,6 @@
     "zh_hant": "肉體符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
     {
      "en": [
       "+# to maximum Life"
@@ -6676,16 +6111,7 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLifeGreater": {
-   "name": {
-    "en": "Greater Body Rune",
-    "zh_hans": "高级身躯符文",
-    "zh_hant": "高階肉體符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -6711,8 +6137,15 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLifeGreater": {
+   "name": {
+    "en": "Greater Body Rune",
+    "zh_hans": "高级身躯符文",
+    "zh_hant": "高階肉體符文"
+   },
+   "lines": [
     {
      "en": [
       "+# to maximum Life"
@@ -6730,16 +6163,7 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLifeLesser": {
-   "name": {
-    "en": "Lesser Body Rune",
-    "zh_hans": "次级身躯符文",
-    "zh_hant": "低階肉體符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -6764,26 +6188,6 @@
       ]
      ],
      "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to maximum Life"
-     ],
-     "zh_hans": [
-      "+# 生命上限"
-     ],
-     "zh_hant": [
-      "+#最大生命"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -6794,33 +6198,6 @@
     "zh_hant": "完美肉體符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
     {
      "en": [
       "+# to maximum Life"
@@ -6838,16 +6215,7 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLifeRecovery": {
-   "name": {
-    "en": "Rebirth Rune",
-    "zh_hans": "重生符文",
-    "zh_hant": "重生符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -6873,35 +6241,33 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaLesser": {
+   "name": {
+    "en": "Lesser Mind Rune",
+    "zh_hans": "次级心灵符文",
+    "zh_hant": "低階心靈符文"
+   },
+   "lines": [
     {
      "en": [
-      "Regenerate #% of maximum Life per second"
+      "+# to maximum Mana"
      ],
      "zh_hans": [
-      "生命每秒再生 #%"
+      "+# 魔力上限"
      ],
      "zh_hant": [
-      "每秒回復#%生命"
+      "+#最大魔力"
      ],
      "ranges": [
       [
-       0.4,
-       0.4
+       20.0,
+       20.0
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLifeRecoveryGreater": {
-   "name": {
-    "en": "Greater Rebirth Rune",
-    "zh_hans": "高级重生符文",
-    "zh_hant": "高階重生符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -6926,350 +6292,6 @@
       ]
      ],
      "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Regenerate #% of maximum Life per second"
-     ],
-     "zh_hans": [
-      "生命每秒再生 #%"
-     ],
-     "zh_hant": [
-      "每秒回復#%生命"
-     ],
-     "ranges": [
-      [
-       0.45,
-       0.45
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLifeRecoveryLesser": {
-   "name": {
-    "en": "Lesser Rebirth Rune",
-    "zh_hans": "次级重生符文",
-    "zh_hant": "低階重生符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Regenerate #% of maximum Life per second"
-     ],
-     "zh_hans": [
-      "生命每秒再生 #%"
-     ],
-     "zh_hant": [
-      "每秒回復#%生命"
-     ],
-     "ranges": [
-      [
-       0.35,
-       0.35
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLifeRecoveryPerfect": {
-   "name": {
-    "en": "Perfect Rebirth Rune",
-    "zh_hans": "完美重生符文",
-    "zh_hant": "完美重生符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Regenerate #% of maximum Life per second"
-     ],
-     "zh_hans": [
-      "生命每秒再生 #%"
-     ],
-     "zh_hant": [
-      "每秒回復#%生命"
-     ],
-     "ranges": [
-      [
-       0.5,
-       0.5
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightning": {
-   "name": {
-    "en": "Storm Rune",
-    "zh_hans": "风暴符文",
-    "zh_hant": "暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+#% to Lightning Resistance"
-     ],
-     "zh_hans": [
-      "闪电抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%閃電抗性"
-     ],
-     "ranges": [
-      [
-       14.0,
-       14.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightningGreater": {
-   "name": {
-    "en": "Greater Storm Rune",
-    "zh_hans": "高级风暴符文",
-    "zh_hant": "高階暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+#% to Lightning Resistance"
-     ],
-     "zh_hans": [
-      "闪电抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%閃電抗性"
-     ],
-     "ranges": [
-      [
-       18.0,
-       18.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightningLesser": {
-   "name": {
-    "en": "Lesser Storm Rune",
-    "zh_hans": "次级风暴符文",
-    "zh_hant": "低階暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+#% to Lightning Resistance"
-     ],
-     "zh_hans": [
-      "闪电抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%閃電抗性"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightningPerfect": {
-   "name": {
-    "en": "Perfect Storm Rune",
-    "zh_hans": "完美风暴符文",
-    "zh_hant": "完美暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+#% to Lightning Resistance"
-     ],
-     "zh_hans": [
-      "闪电抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%閃電抗性"
-     ],
-     "ranges": [
-      [
-       22.0,
-       22.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -7280,33 +6302,6 @@
     "zh_hant": "心靈符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
     {
      "en": [
       "+# to maximum Mana"
@@ -7324,16 +6319,7 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneManaGreater": {
-   "name": {
-    "en": "Greater Mind Rune",
-    "zh_hans": "高级心灵符文",
-    "zh_hant": "高階心靈符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -7359,8 +6345,15 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaGreater": {
+   "name": {
+    "en": "Greater Mind Rune",
+    "zh_hans": "高级心灵符文",
+    "zh_hant": "高階心靈符文"
+   },
+   "lines": [
     {
      "en": [
       "+# to maximum Mana"
@@ -7378,16 +6371,7 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneManaLesser": {
-   "name": {
-    "en": "Lesser Mind Rune",
-    "zh_hans": "次级心灵符文",
-    "zh_hant": "低階心靈符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -7412,26 +6396,6 @@
       ]
      ],
      "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -7442,33 +6406,6 @@
     "zh_hant": "完美心靈符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
     {
      "en": [
       "+# to maximum Mana"
@@ -7486,16 +6423,7 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneManaRecovery": {
-   "name": {
-    "en": "Inspiration Rune",
-    "zh_hans": "启迪符文",
-    "zh_hant": "啟發符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -7521,35 +6449,33 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLifeRecoveryLesser": {
+   "name": {
+    "en": "Lesser Rebirth Rune",
+    "zh_hans": "次级重生符文",
+    "zh_hant": "低階重生符文"
+   },
+   "lines": [
     {
      "en": [
-      "#% increased Mana Regeneration Rate"
+      "Regenerate #% of maximum Life per second"
      ],
      "zh_hans": [
-      "魔力再生率提高 #%"
+      "生命每秒再生 #%"
      ],
      "zh_hant": [
-      "增加#%魔力回復率"
+      "每秒回復#%生命"
      ],
      "ranges": [
       [
-       15.0,
-       15.0
+       0.35,
+       0.35
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneManaRecoveryGreater": {
-   "name": {
-    "en": "Greater Inspiration Rune",
-    "zh_hans": "高级启迪符文",
-    "zh_hant": "高階啟發符文"
-   },
-   "lines": [
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -7575,25 +6501,161 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLifeRecovery": {
+   "name": {
+    "en": "Rebirth Rune",
+    "zh_hans": "重生符文",
+    "zh_hant": "重生符文"
+   },
+   "lines": [
     {
      "en": [
-      "#% increased Mana Regeneration Rate"
+      "Regenerate #% of maximum Life per second"
      ],
      "zh_hans": [
-      "魔力再生率提高 #%"
+      "生命每秒再生 #%"
      ],
      "zh_hant": [
-      "增加#%魔力回復率"
+      "每秒回復#%生命"
      ],
      "ranges": [
       [
-       18.0,
-       18.0
+       0.4,
+       0.4
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLifeRecoveryGreater": {
+   "name": {
+    "en": "Greater Rebirth Rune",
+    "zh_hans": "高级重生符文",
+    "zh_hant": "高階重生符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Regenerate #% of maximum Life per second"
+     ],
+     "zh_hans": [
+      "生命每秒再生 #%"
+     ],
+     "zh_hant": [
+      "每秒回復#%生命"
+     ],
+     "ranges": [
+      [
+       0.45,
+       0.45
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLifeRecoveryPerfect": {
+   "name": {
+    "en": "Perfect Rebirth Rune",
+    "zh_hans": "完美重生符文",
+    "zh_hant": "完美重生符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Regenerate #% of maximum Life per second"
+     ],
+     "zh_hans": [
+      "生命每秒再生 #%"
+     ],
+     "zh_hant": [
+      "每秒回復#%生命"
+     ],
+     "ranges": [
+      [
+       0.5,
+       0.5
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -7604,33 +6666,6 @@
     "zh_hant": "低階啟發符文"
    },
    "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
     {
      "en": [
       "#% increased Mana Regeneration Rate"
@@ -7648,6 +6683,135 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaRecovery": {
+   "name": {
+    "en": "Inspiration Rune",
+    "zh_hans": "启迪符文",
+    "zh_hant": "啟發符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Mana Regeneration Rate"
+     ],
+     "zh_hans": [
+      "魔力再生率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%魔力回復率"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaRecoveryGreater": {
+   "name": {
+    "en": "Greater Inspiration Rune",
+    "zh_hans": "高级启迪符文",
+    "zh_hant": "高階啟發符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Mana Regeneration Rate"
+     ],
+     "zh_hans": [
+      "魔力再生率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%魔力回復率"
+     ],
+     "ranges": [
+      [
+       18.0,
+       18.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -7658,6 +6822,76 @@
     "zh_hant": "完美啟發符文"
    },
    "lines": [
+    {
+     "en": [
+      "#% increased Mana Regeneration Rate"
+     ],
+     "zh_hans": [
+      "魔力再生率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%魔力回復率"
+     ],
+     "ranges": [
+      [
+       21.0,
+       21.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStunLesser": {
+   "name": {
+    "en": "Lesser Stone Rune",
+    "zh_hans": "次级磐石符文",
+    "zh_hant": "低階岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Stun and Ailment Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩和异常状态阈值"
+     ],
+     "zh_hant": [
+      "+#暈眩和異常狀態門檻"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "socketable"
+    },
     {
      "en": [
       "+# to maximum Life",
@@ -7687,45 +6921,70 @@
    "previous": [
     {
      "en": [
-      "#% increased Mana Regeneration Rate"
+      "+# to Stun Threshold"
      ],
      "zh_hans": [
-      "魔力再生率提高 #%"
+      "+# 晕眩阈值"
      ],
      "zh_hant": [
-      "增加#%魔力回復率"
+      "暈眩門檻+#"
      ],
      "ranges": [
       [
-       21.0,
-       21.0
+       50.0,
+       50.0
       ]
      ],
      "section": "socketable"
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneOfTheAncients13": {
+  "Metadata/Items/SoulCores/RuneStun": {
    "name": {
-    "en": "Ancient Rune of Retaliation",
-    "zh_hans": "报复之远古符文",
-    "zh_hant": "遠古復仇符文"
+    "en": "Stone Rune",
+    "zh_hans": "磐石符文",
+    "zh_hant": "岩石符文"
    },
    "lines": [
     {
      "en": [
-      "+#% to maximum Block chance"
+      "+# to Stun and Ailment Threshold"
      ],
      "zh_hans": [
-      "+#% 格挡几率上限"
+      "+# 晕眩和异常状态阈值"
      ],
      "zh_hant": [
-      "+#%至最大格擋機率"
+      "+#暈眩和異常狀態門檻"
      ],
      "ranges": [
       [
-       3.0,
-       3.0
+       80.0,
+       80.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
       ]
      ],
      "section": "bonded"
@@ -7734,13 +6993,184 @@
    "previous": [
     {
      "en": [
-      "#% increased Attack Speed if you have Blocked Recently"
+      "+# to Stun Threshold"
      ],
      "zh_hans": [
-      "若你近期内有过格挡，则攻击速度提高 #%"
+      "+# 晕眩阈值"
      ],
      "zh_hant": [
-      "若你近期格擋過，增加#%攻擊速度"
+      "暈眩門檻+#"
+     ],
+     "ranges": [
+      [
+       75.0,
+       75.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStunGreater": {
+   "name": {
+    "en": "Greater Stone Rune",
+    "zh_hans": "高级磐石符文",
+    "zh_hant": "高階岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Stun and Ailment Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩和异常状态阈值"
+     ],
+     "zh_hant": [
+      "+#暈眩和異常狀態門檻"
+     ],
+     "ranges": [
+      [
+       110.0,
+       110.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Stun Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩阈值"
+     ],
+     "zh_hant": [
+      "暈眩門檻+#"
+     ],
+     "ranges": [
+      [
+       100.0,
+       100.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStunPerfect": {
+   "name": {
+    "en": "Perfect Stone Rune",
+    "zh_hans": "完美磐石符文",
+    "zh_hant": "完美岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Stun and Ailment Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩和异常状态阈值"
+     ],
+     "zh_hant": [
+      "+#暈眩和異常狀態門檻"
+     ],
+     "ranges": [
+      [
+       140.0,
+       140.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Stun Threshold"
+     ],
+     "zh_hans": [
+      "+# 晕眩阈值"
+     ],
+     "zh_hant": [
+      "暈眩門檻+#"
+     ],
+     "ranges": [
+      [
+       125.0,
+       125.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneAccuracyLesser": {
+   "name": {
+    "en": "Lesser Vision Rune",
+    "zh_hans": "次级幻象符文",
+    "zh_hant": "低階遠見符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Life and Mana Recovery from Flasks"
+     ],
+     "zh_hans": [
+      "药剂的生命和魔力回复提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%藥劑的生命和魔力恢復"
      ],
      "ranges": [
       [
@@ -7749,168 +7179,25 @@
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOfTheAncients14": {
-   "name": {
-    "en": "Rune of Vitality",
-    "zh_hans": "活力符文",
-    "zh_hant": "崇敬活力符文"
-   },
-   "lines": [
+    },
     {
      "en": [
-      "#% increased maximum Life"
+      "+# to maximum Life",
+      "+# to maximum Mana"
      ],
      "zh_hans": [
-      "生命上限提高 #%"
+      "+# 生命上限",
+      "+# 魔力上限"
      ],
      "zh_hant": [
-      "增加#%最大生命"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Recover # Life when you Block"
-     ],
-     "zh_hans": [
-      "生命在你格挡时恢复 # 点"
-     ],
-     "zh_hant": [
-      "你格擋時恢復#生命"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOfTheAncients2": {
-   "name": {
-    "en": "Ancient Rune of Dueling",
-    "zh_hans": "决斗之远古符文",
-    "zh_hant": "遠古決鬥符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Block chance"
-     ],
-     "zh_hans": [
-      "格挡几率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%格擋機率"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Parried Debuff Magnitude"
-     ],
-     "zh_hans": [
-      "被招架减益状态强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%受招架減益效果的幅度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyAegisAurora": {
-   "name": {
-    "en": "Legacy of Aegis Aurora",
-    "zh_hans": "幻芒圣盾之遗产",
-    "zh_hant": "傳承．幻芒聖盾"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Energy Shield Recharge Rate"
-     ],
-     "zh_hans": [
-      "能量护盾充能率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%能量護盾充能率"
+      "+#最大生命",
+      "+#最大魔力"
      ],
      "ranges": [
       [
        20.0,
        20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+#% Chance to Block"
-     ],
-     "zh_hans": [
-      "该装备 +#% 攻击格挡率"
-     ],
-     "zh_hant": [
-      "+#%格擋率"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyAlkemEira": {
-   "name": {
-    "en": "Legacy of Alkem Eira",
-    "zh_hans": "神谕之遗产",
-    "zh_hant": "傳承．神諭"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% of damage Blocked is Recouped as Mana"
-     ],
-     "zh_hans": [
-      "被格挡伤害的 #% 吸纳为魔力"
-     ],
-     "zh_hant": [
-      "#%的已格擋傷害補償為魔力"
-     ],
-     "ranges": [
+      ],
       [
        20.0,
        20.0
@@ -7920,312 +7207,126 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyChernobogsPillar": {
+  "Metadata/Items/SoulCores/RuneAccuracy": {
    "name": {
-    "en": "Legacy of Chernobog's Pillar",
-    "zh_hans": "五芒屏障之遗产",
-    "zh_hant": "傳承．五芒屏障"
+    "en": "Vision Rune",
+    "zh_hans": "幻象符文",
+    "zh_hant": "遠見符文"
    },
    "lines": [
     {
      "en": [
-      "+#% to Chaos Resistance"
+      "#% increased Life and Mana Recovery from Flasks"
      ],
      "zh_hans": [
-      "混沌抗性 +#%"
+      "药剂的生命和魔力回复提高 #%"
      ],
      "zh_hant": [
-      "+#%混沌抗性"
+      "增加#%藥劑的生命和魔力恢復"
      ],
      "ranges": [
       [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Gain #% of damage as Fire damage per 2% Chance to Block"
-     ],
-     "zh_hans": [
-      "每 2% 格挡几率获得相当于伤害 #% 的火焰伤害"
-     ],
-     "zh_hant": [
-      "每擁有2%格擋率，獲得等同於#%傷害的火焰傷害"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
+       12.0,
+       12.0
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyDionadair": {
-   "name": {
-    "en": "Legacy of Dionadair",
-    "zh_hans": "御身守卫之遗产",
-    "zh_hant": "傳承．捍衛者"
-   },
-   "lines": [
+    },
     {
      "en": [
-      "#% increased Stun Threshold"
+      "+# to maximum Life",
+      "+# to maximum Mana"
      ],
      "zh_hans": [
-      "晕眩阈值提高 #%"
+      "+# 生命上限",
+      "+# 魔力上限"
      ],
      "zh_hant": [
-      "增加#%暈眩門檻"
+      "+#最大生命",
+      "+#最大魔力"
      ],
      "ranges": [
       [
-       15.0,
-       15.0
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
       ]
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Stun Threshold is Doubled while Blocking"
-     ],
-     "zh_hans": [
-      "格挡时，晕眩阈值翻倍"
-     ],
-     "zh_hant": [
-      "格擋時擁有兩倍的暈眩門檻"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    }
    ]
   },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyDunkelhalt": {
+  "Metadata/Items/SoulCores/RuneAccuracyGreater": {
    "name": {
-    "en": "Legacy of Dunkelhalt",
-    "zh_hans": "黑暗止步之遗产",
-    "zh_hant": "傳承．唐克哈特"
+    "en": "Greater Vision Rune",
+    "zh_hans": "高级幻象符文",
+    "zh_hant": "高階遠見符文"
    },
    "lines": [
     {
      "en": [
-      "#% increased Parry Damage"
+      "#% increased Life and Mana Recovery from Flasks"
      ],
      "zh_hans": [
-      "招架伤害提高 #%"
+      "药剂的生命和魔力回复提高 #%"
      ],
      "zh_hant": [
-      "增加#%招架傷害"
+      "增加#%藥劑的生命和魔力恢復"
      ],
      "ranges": [
       [
-       50.0,
-       50.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Parried Debuff Magnitude"
-     ],
-     "zh_hans": [
-      "被招架减益状态强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%受招架減益效果的幅度"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
+       16.0,
+       16.0
       ]
      ],
      "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyEyesOfTheRunefather": {
-   "name": {
-    "en": "Legacy of Eyes of the Runefather",
-    "zh_hans": "符父之眼之遗产",
-    "zh_hant": "傳承．符文之父的視界"
-   },
-   "lines": [
+    },
     {
      "en": [
-      "+#% to Cold Resistance"
+      "+# to maximum Life",
+      "+# to maximum Mana"
      ],
      "zh_hans": [
-      "冰霜抗性 +#%"
+      "+# 生命上限",
+      "+# 魔力上限"
      ],
      "zh_hant": [
-      "+#%冰冷抗性"
+      "+#最大生命",
+      "+#最大魔力"
      ],
      "ranges": [
       [
-       45.0,
-       45.0
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
       ]
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Off-hand Hits inflict Runefather's Challenge"
-     ],
-     "zh_hans": [
-      "副手武器击中会施加符文先祖的挑战"
-     ],
-     "zh_hant": [
-      "副手擊中施加符文之父的挑戰"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    }
    ]
   },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyOaksworn": {
+  "Metadata/Items/SoulCores/RuneAccuracyPerfect": {
    "name": {
-    "en": "Legacy of Oaksworn",
-    "zh_hans": "橡木盟誓之遗产",
-    "zh_hant": "傳承．橡誓者"
+    "en": "Perfect Vision Rune",
+    "zh_hans": "完美幻象符文",
+    "zh_hant": "完美遠見符文"
    },
    "lines": [
     {
      "en": [
-      "# Life Regeneration per second"
+      "#% increased Life and Mana Recovery from Flasks"
      ],
      "zh_hans": [
-      "生命每秒再生 #"
+      "药剂的生命和魔力回复提高 #%"
      ],
      "zh_hant": [
-      "#每秒生命回復"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Life Regeneration rate"
-     ],
-     "zh_hans": [
-      "生命再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%生命回復率"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyRondeldeEzo": {
-   "name": {
-    "en": "Legacy of Rondel de Ezo",
-    "zh_hans": "艾佐的诗篇之遗产",
-    "zh_hant": "傳承．隆德爾．德．艾佐"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Block chance against Projectiles"
-     ],
-     "zh_hans": [
-      "对投射物的格挡几率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%投射物的格擋率"
-     ],
-     "ranges": [
-      [
-       100.0,
-       100.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Curse Enemies with Enfeeble on Block"
-     ],
-     "zh_hans": [
-      "格挡时对敌人附加衰弱诅咒"
-     ],
-     "zh_hant": [
-      "格擋時，會對敵人施加衰弱衰弱詛咒"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacySvalinn": {
-   "name": {
-    "en": "Legacy of Svalinn",
-    "zh_hans": "斯瓦林之遗产",
-    "zh_hant": "傳承．史瓦林"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "+# 符文结界上限"
-     ],
-     "zh_hant": [
-      "+#最大符文保護"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Chance to Block Damage is Lucky",
-      "You take #% of damage from Blocked Hits"
-     ],
-     "zh_hans": [
-      "格挡伤害的几率特别幸运",
-      "击中被格挡时，你承受伤害的 #%"
-     ],
-     "zh_hant": [
-      "傷害格擋率會帶來幸運",
-      "你受到來自格擋擊中的#%傷害"
+      "增加#%藥劑的生命和魔力恢復"
      ],
      "ranges": [
       [
@@ -8234,14 +7335,39 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyWulfsbane": {
+  "Metadata/Items/SoulCores/RuneStrengthLesser": {
    "name": {
-    "en": "Legacy of Wulfsbane",
-    "zh_hans": "伍夫之难之遗产",
-    "zh_hant": "傳承．狼之禍"
+    "en": "Lesser Robust Rune",
+    "zh_hans": "次级健壮符文",
+    "zh_hant": "低階堅實符文"
    },
    "lines": [
     {
@@ -8256,28 +7382,636 @@
      ],
      "ranges": [
       [
-       25.0,
-       25.0
+       6.0,
+       6.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
       ]
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStrength": {
+   "name": {
+    "en": "Robust Rune",
+    "zh_hans": "健壮符文",
+    "zh_hant": "堅實符文"
+   },
+   "lines": [
     {
      "en": [
-      "Intimidate Enemies on Block for # seconds"
+      "+# to Strength"
      ],
      "zh_hans": [
-      "格挡时威吓敌人 # 秒"
+      "+# 力量"
      ],
      "zh_hant": [
-      "格擋時威嚇敵人，持續#秒"
+      "+#點力量"
      ],
      "ranges": [
       [
-       8.0,
-       8.0
+       9.0,
+       9.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStrengthGreater": {
+   "name": {
+    "en": "Greater Robust Rune",
+    "zh_hans": "高级健壮符文",
+    "zh_hant": "高階堅實符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Strength"
+     ],
+     "zh_hans": [
+      "+# 力量"
+     ],
+     "zh_hant": [
+      "+#點力量"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStrengthPerfect": {
+   "name": {
+    "en": "Perfect Robust Rune",
+    "zh_hans": "完美健壮符文",
+    "zh_hant": "完美堅實符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Strength"
+     ],
+     "zh_hans": [
+      "+# 力量"
+     ],
+     "zh_hant": [
+      "+#點力量"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneDexterityLesser": {
+   "name": {
+    "en": "Lesser Adept Rune",
+    "zh_hans": "次级行家符文",
+    "zh_hant": "低階嫻熟符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Dexterity"
+     ],
+     "zh_hans": [
+      "+# 敏捷"
+     ],
+     "zh_hant": [
+      "+#點敏捷"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneDexterity": {
+   "name": {
+    "en": "Adept Rune",
+    "zh_hans": "行家符文",
+    "zh_hant": "嫻熟符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Dexterity"
+     ],
+     "zh_hans": [
+      "+# 敏捷"
+     ],
+     "zh_hant": [
+      "+#點敏捷"
+     ],
+     "ranges": [
+      [
+       9.0,
+       9.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneDexterityGreater": {
+   "name": {
+    "en": "Greater Adept Rune",
+    "zh_hans": "高级行家符文",
+    "zh_hant": "高階嫻熟符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Dexterity"
+     ],
+     "zh_hans": [
+      "+# 敏捷"
+     ],
+     "zh_hant": [
+      "+#點敏捷"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneDexterityPerfect": {
+   "name": {
+    "en": "Perfect Adept Rune",
+    "zh_hans": "完美行家符文",
+    "zh_hant": "完美嫻熟符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Dexterity"
+     ],
+     "zh_hans": [
+      "+# 敏捷"
+     ],
+     "zh_hant": [
+      "+#點敏捷"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneIntelligenceLesser": {
+   "name": {
+    "en": "Lesser Resolve Rune",
+    "zh_hans": "次级坚毅符文",
+    "zh_hant": "低階決心符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Intelligence"
+     ],
+     "zh_hans": [
+      "+# 智慧"
+     ],
+     "zh_hant": [
+      "+#點智慧"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneIntelligence": {
+   "name": {
+    "en": "Resolve Rune",
+    "zh_hans": "坚毅符文",
+    "zh_hant": "決心符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Intelligence"
+     ],
+     "zh_hans": [
+      "+# 智慧"
+     ],
+     "zh_hant": [
+      "+#點智慧"
+     ],
+     "ranges": [
+      [
+       9.0,
+       9.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneIntelligenceGreater": {
+   "name": {
+    "en": "Greater Resolve Rune",
+    "zh_hans": "高级坚毅符文",
+    "zh_hant": "高階決心符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Intelligence"
+     ],
+     "zh_hans": [
+      "+# 智慧"
+     ],
+     "zh_hant": [
+      "+#點智慧"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneIntelligencePerfect": {
+   "name": {
+    "en": "Perfect Resolve Rune",
+    "zh_hans": "完美坚毅符文",
+    "zh_hant": "完美決心符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Intelligence"
+     ],
+     "zh_hans": [
+      "+# 智慧"
+     ],
+     "zh_hant": [
+      "+#點智慧"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Life",
+      "+# to maximum Mana"
+     ],
+     "zh_hans": [
+      "+# 生命上限",
+      "+# 魔力上限"
+     ],
+     "zh_hant": [
+      "+#最大生命",
+      "+#最大魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RunePhysicalLesser": {
+   "name": {
+    "en": "Lesser Tempered Rune",
+    "zh_hans": "次级淬炼符文",
+    "zh_hant": "低階鍛煉符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "# to # Physical Thorns damage"
+     ],
+     "zh_hans": [
+      "# - # 物理荆棘伤害"
+     ],
+     "zh_hant": [
+      "#至#點物理荊棘傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       9.0,
+       9.0
       ]
      ],
      "section": "socketable"
@@ -8346,31 +8080,544 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/RunePhysicalLesser": {
+  "Metadata/Items/SoulCores/RuneUpgrade": {
    "name": {
-    "en": "Lesser Tempered Rune",
-    "zh_hans": "次级淬炼符文",
-    "zh_hant": "低階鍛煉符文"
+    "en": "Masterwork Rune",
+    "zh_hans": "大师符文",
+    "zh_hant": "匠鍛符文"
    },
    "lines": [
     {
      "en": [
-      "# to # Physical Thorns damage"
+      "Upgrades a socketed Rune"
      ],
      "zh_hans": [
-      "# - # 物理荆棘伤害"
+      "晋升一个镶嵌的符文"
      ],
      "zh_hant": [
-      "#至#點物理荊棘傷害"
+      "升級插槽中的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWard1Lesser": {
+   "name": {
+    "en": "Lesser Ward Rune",
+    "zh_hans": "次级结界符文",
+    "zh_hant": "低階保護符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to maximum Runic Ward"
+     ],
+     "zh_hans": [
+      "+# 符文结界上限"
+     ],
+     "zh_hant": [
+      "+#最大符文保護"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Global Armour, Evasion and Energy Shield"
+     ],
+     "zh_hans": [
+      "全局护甲，闪避与能量护盾提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%全域護甲、閃避、和能量護盾"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWard1Normal": {
+   "name": {
+    "en": "Ward Rune",
+    "zh_hans": "结界符文",
+    "zh_hant": "保護符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to maximum Runic Ward"
+     ],
+     "zh_hans": [
+      "+# 符文结界上限"
+     ],
+     "zh_hant": [
+      "+#最大符文保護"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Global Armour, Evasion and Energy Shield"
+     ],
+     "zh_hans": [
+      "全局护甲，闪避与能量护盾提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%全域護甲、閃避、和能量護盾"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWard1Greater": {
+   "name": {
+    "en": "Greater Ward Rune",
+    "zh_hans": "高级结界符文",
+    "zh_hant": "高階保護符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to maximum Runic Ward"
+     ],
+     "zh_hans": [
+      "+# 符文结界上限"
+     ],
+     "zh_hant": [
+      "+#最大符文保護"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Global Armour, Evasion and Energy Shield"
+     ],
+     "zh_hans": [
+      "全局护甲，闪避与能量护盾提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%全域護甲、閃避、和能量護盾"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWard1Perfect": {
+   "name": {
+    "en": "Perfect Ward Rune",
+    "zh_hans": "完美结界符文",
+    "zh_hant": "完美保護符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to maximum Runic Ward"
+     ],
+     "zh_hans": [
+      "+# 符文结界上限"
+     ],
+     "zh_hant": [
+      "+#最大符文保護"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Global Armour, Evasion and Energy Shield"
+     ],
+     "zh_hans": [
+      "全局护甲，闪避与能量护盾提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%全域護甲、閃避、和能量護盾"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWard2Lesser": {
+   "name": {
+    "en": "Lesser Charging Rune",
+    "zh_hans": "次级充能符文",
+    "zh_hant": "低階充能符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Runic Ward Regeneration Rate"
+     ],
+     "zh_hans": [
+      "符文结界再生率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%符文保護回復率"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Regenerate # Runic Ward per second"
+     ],
+     "zh_hans": [
+      "每秒回复 # 符文结界"
+     ],
+     "zh_hant": [
+      "每秒回復#點符文保護"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWard2Normal": {
+   "name": {
+    "en": "Charging Rune",
+    "zh_hans": "充能符文",
+    "zh_hant": "充能符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Runic Ward Regeneration Rate"
+     ],
+     "zh_hans": [
+      "符文结界再生率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%符文保護回復率"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Regenerate # Runic Ward per second"
+     ],
+     "zh_hans": [
+      "每秒回复 # 符文结界"
+     ],
+     "zh_hant": [
+      "每秒回復#點符文保護"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWard2Greater": {
+   "name": {
+    "en": "Greater Charging Rune",
+    "zh_hans": "高级充能符文",
+    "zh_hant": "高階充能符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Runic Ward Regeneration Rate"
+     ],
+     "zh_hans": [
+      "符文结界再生率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%符文保護回復率"
+     ],
+     "ranges": [
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Regenerate # Runic Ward per second"
+     ],
+     "zh_hans": [
+      "每秒回复 # 符文结界"
+     ],
+     "zh_hant": [
+      "每秒回復#點符文保護"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWard2Perfect": {
+   "name": {
+    "en": "Perfect Charging Rune",
+    "zh_hans": "完美充能符文",
+    "zh_hant": "完美充能符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Runic Ward Regeneration Rate"
+     ],
+     "zh_hans": [
+      "符文结界再生率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%符文保護回復率"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Regenerate # Runic Ward per second"
+     ],
+     "zh_hans": [
+      "每秒回复 # 符文结界"
+     ],
+     "zh_hant": [
+      "每秒回復#點符文保護"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreChaos": {
+   "name": {
+    "en": "Soul Core of Tacati",
+    "zh_hans": "塔卡提的灵核",
+    "zh_hant": "特卡蒂靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Chaos Resistance"
+     ],
+     "zh_hans": [
+      "混沌抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%混沌抗性"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreEnlighten": {
+   "name": {
+    "en": "Soul Core of Citaqualotl",
+    "zh_hans": "奇塔夸雷特的灵核",
+    "zh_hant": "希特克拉多靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to all Elemental Resistances"
+     ],
+     "zh_hans": [
+      "所有元素抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%全元素抗性"
      ],
      "ranges": [
       [
        6.0,
        6.0
-      ],
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreCrit": {
+   "name": {
+    "en": "Soul Core of Ticaba",
+    "zh_hans": "提卡巴的灵核",
+    "zh_hant": "堤卡巴靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Hits against you have #% reduced Critical Damage Bonus"
+     ],
+     "zh_hans": [
+      "对你的击中的暴击伤害加成降低 #%"
+     ],
+     "zh_hant": [
+      "對你的擊中減少#%暴擊傷害加成"
+     ],
+     "ranges": [
       [
-       9.0,
-       9.0
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreStrength": {
+   "name": {
+    "en": "Soul Core of Atmohua",
+    "zh_hans": "阿特莫瓦的灵核",
+    "zh_hant": "艾特瑪哈靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Strength"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为力量"
+     ],
+     "zh_hant": [
+      "#%需求轉換為力量"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreDexterity": {
+   "name": {
+    "en": "Soul Core of Cholotl",
+    "zh_hans": "查罗特的灵核",
+    "zh_hant": "斯拉托靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Dexterity"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为敏捷"
+     ],
+     "zh_hant": [
+      "#%需求轉換為敏捷"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreIntelligence": {
+   "name": {
+    "en": "Soul Core of Zantipi",
+    "zh_hans": "赞提佩的灵核",
+    "zh_hant": "善堤比靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Intelligence"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为智慧"
+     ],
+     "zh_hant": [
+      "#%需求轉換為智慧"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
       ]
      ],
      "section": "socketable"
@@ -8384,6 +8631,24 @@
     "zh_hant": "高階領導符文"
    },
    "lines": [
+    {
+     "en": [
+      "Minions take #% of Physical Damage as Lightning Damage"
+     ],
+     "zh_hans": [
+      "召唤生物受到物理伤害的 #% 转化为闪电伤害"
+     ],
+     "zh_hant": [
+      "召喚物受到的#%物理傷害會承受為閃電傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    },
     {
      "en": [
       "Minions have +#% to all Elemental Resistances"
@@ -8402,26 +8667,6 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Minions take #% of Physical Damage as Lightning Damage"
-     ],
-     "zh_hans": [
-      "召唤生物受到物理伤害的 #% 转化为闪电伤害"
-     ],
-     "zh_hant": [
-      "召喚物受到的#%物理傷害會承受為閃電傷害"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial2": {
@@ -8431,26 +8676,6 @@
     "zh_hant": "高階奉獻符文"
    },
    "lines": [
-    {
-     "en": [
-      "#% increased Thorns damage"
-     ],
-     "zh_hans": [
-      "荆棘伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%荊棘傷害"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
     {
      "en": [
       "# to # Lightning Thorns damage"
@@ -8472,6 +8697,24 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Thorns damage"
+     ],
+     "zh_hans": [
+      "荆棘伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%荊棘傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -8482,6 +8725,24 @@
     "zh_hant": "高階迅捷符文"
    },
    "lines": [
+    {
+     "en": [
+      "Debuffs on you expire #% faster"
+     ],
+     "zh_hans": [
+      "你身上的减益消失速度加快 #%"
+     ],
+     "zh_hant": [
+      "你身上的減益效果加快#%失效"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    },
     {
      "en": [
       "#% increased Elemental Ailment Threshold"
@@ -8500,26 +8761,6 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Debuffs on you expire #% faster"
-     ],
-     "zh_hans": [
-      "你身上的减益消失速度加快 #%"
-     ],
-     "zh_hant": [
-      "你身上的減益效果加快#%失效"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    }
    ]
   },
   "Metadata/Items/SoulCores/RuneSpecial4": {
@@ -8529,6 +8770,24 @@
     "zh_hant": "高階崇高符文"
    },
    "lines": [
+    {
+     "en": [
+      "#% reduced effect of Shock on you"
+     ],
+     "zh_hans": [
+      "你受到的感电效果降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的感電效果"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    },
     {
      "en": [
       "#% reduced Shock duration on you"
@@ -8566,926 +8825,6 @@
       ]
      ],
      "section": "bonded"
-    },
-    {
-     "en": [
-      "#% reduced effect of Shock on you"
-     ],
-     "zh_hans": [
-      "你受到的感电效果降低 #%"
-     ],
-     "zh_hant": [
-      "減少#%你身上的感電效果"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStrength": {
-   "name": {
-    "en": "Robust Rune",
-    "zh_hans": "健壮符文",
-    "zh_hant": "堅實符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       9.0,
-       9.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStrengthGreater": {
-   "name": {
-    "en": "Greater Robust Rune",
-    "zh_hans": "高级健壮符文",
-    "zh_hant": "高階堅實符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStrengthLesser": {
-   "name": {
-    "en": "Lesser Robust Rune",
-    "zh_hans": "次级健壮符文",
-    "zh_hant": "低階堅實符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStrengthPerfect": {
-   "name": {
-    "en": "Perfect Robust Rune",
-    "zh_hans": "完美健壮符文",
-    "zh_hant": "完美堅實符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStun": {
-   "name": {
-    "en": "Stone Rune",
-    "zh_hans": "磐石符文",
-    "zh_hant": "岩石符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Stun and Ailment Threshold"
-     ],
-     "zh_hans": [
-      "+# 晕眩和异常状态阈值"
-     ],
-     "zh_hant": [
-      "+#暈眩和異常狀態門檻"
-     ],
-     "ranges": [
-      [
-       80.0,
-       80.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to Stun Threshold"
-     ],
-     "zh_hans": [
-      "+# 晕眩阈值"
-     ],
-     "zh_hant": [
-      "暈眩門檻+#"
-     ],
-     "ranges": [
-      [
-       75.0,
-       75.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStunGreater": {
-   "name": {
-    "en": "Greater Stone Rune",
-    "zh_hans": "高级磐石符文",
-    "zh_hant": "高階岩石符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Stun and Ailment Threshold"
-     ],
-     "zh_hans": [
-      "+# 晕眩和异常状态阈值"
-     ],
-     "zh_hant": [
-      "+#暈眩和異常狀態門檻"
-     ],
-     "ranges": [
-      [
-       110.0,
-       110.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to Stun Threshold"
-     ],
-     "zh_hans": [
-      "+# 晕眩阈值"
-     ],
-     "zh_hant": [
-      "暈眩門檻+#"
-     ],
-     "ranges": [
-      [
-       100.0,
-       100.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStunLesser": {
-   "name": {
-    "en": "Lesser Stone Rune",
-    "zh_hans": "次级磐石符文",
-    "zh_hant": "低階岩石符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Stun and Ailment Threshold"
-     ],
-     "zh_hans": [
-      "+# 晕眩和异常状态阈值"
-     ],
-     "zh_hant": [
-      "+#暈眩和異常狀態門檻"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to Stun Threshold"
-     ],
-     "zh_hans": [
-      "+# 晕眩阈值"
-     ],
-     "zh_hant": [
-      "暈眩門檻+#"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStunPerfect": {
-   "name": {
-    "en": "Perfect Stone Rune",
-    "zh_hans": "完美磐石符文",
-    "zh_hant": "完美岩石符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to maximum Life",
-      "+# to maximum Mana"
-     ],
-     "zh_hans": [
-      "+# 生命上限",
-      "+# 魔力上限"
-     ],
-     "zh_hant": [
-      "+#最大生命",
-      "+#最大魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Stun and Ailment Threshold"
-     ],
-     "zh_hans": [
-      "+# 晕眩和异常状态阈值"
-     ],
-     "zh_hant": [
-      "+#暈眩和異常狀態門檻"
-     ],
-     "ranges": [
-      [
-       140.0,
-       140.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to Stun Threshold"
-     ],
-     "zh_hans": [
-      "+# 晕眩阈值"
-     ],
-     "zh_hant": [
-      "暈眩門檻+#"
-     ],
-     "ranges": [
-      [
-       125.0,
-       125.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneUpgrade": {
-   "name": {
-    "en": "Masterwork Rune",
-    "zh_hans": "大师符文",
-    "zh_hant": "匠鍛符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Upgrades a socketed Rune"
-     ],
-     "zh_hans": [
-      "晋升一个镶嵌的符文"
-     ],
-     "zh_hant": [
-      "升級插槽中的符文"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWard1Greater": {
-   "name": {
-    "en": "Greater Ward Rune",
-    "zh_hans": "高级结界符文",
-    "zh_hant": "高階保護符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Global Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "全局护甲，闪避与能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%全域護甲、閃避、和能量護盾"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "+# 符文结界上限"
-     ],
-     "zh_hant": [
-      "+#最大符文保護"
-     ],
-     "ranges": [
-      [
-       25.0,
-       25.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWard1Lesser": {
-   "name": {
-    "en": "Lesser Ward Rune",
-    "zh_hans": "次级结界符文",
-    "zh_hant": "低階保護符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Global Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "全局护甲，闪避与能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%全域護甲、閃避、和能量護盾"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "+# 符文结界上限"
-     ],
-     "zh_hant": [
-      "+#最大符文保護"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWard1Normal": {
-   "name": {
-    "en": "Ward Rune",
-    "zh_hans": "结界符文",
-    "zh_hant": "保護符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Global Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "全局护甲，闪避与能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%全域護甲、閃避、和能量護盾"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "+# 符文结界上限"
-     ],
-     "zh_hant": [
-      "+#最大符文保護"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWard1Perfect": {
-   "name": {
-    "en": "Perfect Ward Rune",
-    "zh_hans": "完美结界符文",
-    "zh_hant": "完美保護符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Global Armour, Evasion and Energy Shield"
-     ],
-     "zh_hans": [
-      "全局护甲，闪避与能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%全域護甲、閃避、和能量護盾"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "+# 符文结界上限"
-     ],
-     "zh_hant": [
-      "+#最大符文保護"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWard2Greater": {
-   "name": {
-    "en": "Greater Charging Rune",
-    "zh_hans": "高级充能符文",
-    "zh_hant": "高階充能符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Regenerate # Runic Ward per second"
-     ],
-     "zh_hans": [
-      "每秒回复 # 符文结界"
-     ],
-     "zh_hant": [
-      "每秒回復#點符文保護"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Runic Ward Regeneration Rate"
-     ],
-     "zh_hans": [
-      "符文结界再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%符文保護回復率"
-     ],
-     "ranges": [
-      [
-       16.0,
-       16.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWard2Lesser": {
-   "name": {
-    "en": "Lesser Charging Rune",
-    "zh_hans": "次级充能符文",
-    "zh_hant": "低階充能符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Regenerate # Runic Ward per second"
-     ],
-     "zh_hans": [
-      "每秒回复 # 符文结界"
-     ],
-     "zh_hant": [
-      "每秒回復#點符文保護"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Runic Ward Regeneration Rate"
-     ],
-     "zh_hans": [
-      "符文结界再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%符文保護回復率"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWard2Normal": {
-   "name": {
-    "en": "Charging Rune",
-    "zh_hans": "充能符文",
-    "zh_hant": "充能符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Regenerate # Runic Ward per second"
-     ],
-     "zh_hans": [
-      "每秒回复 # 符文结界"
-     ],
-     "zh_hant": [
-      "每秒回復#點符文保護"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Runic Ward Regeneration Rate"
-     ],
-     "zh_hans": [
-      "符文结界再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%符文保護回復率"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWard2Perfect": {
-   "name": {
-    "en": "Perfect Charging Rune",
-    "zh_hans": "完美充能符文",
-    "zh_hant": "完美充能符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Regenerate # Runic Ward per second"
-     ],
-     "zh_hans": [
-      "每秒回复 # 符文结界"
-     ],
-     "zh_hant": [
-      "每秒回復#點符文保護"
-     ],
-     "ranges": [
-      [
-       25.0,
-       25.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Runic Ward Regeneration Rate"
-     ],
-     "zh_hans": [
-      "符文结界再生率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%符文保護回復率"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -9496,6 +8835,24 @@
     "zh_hant": "增援保護符文"
    },
    "lines": [
+    {
+     "en": [
+      "#% increased Runic Ward"
+     ],
+     "zh_hans": [
+      "符文结界提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%符文保護"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    },
     {
      "en": [
       "Gain #% of maximum Life as Extra maximum Runic Ward"
@@ -9514,120 +8871,6 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Runic Ward"
-     ],
-     "zh_hans": [
-      "符文结界提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%符文保護"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWardSpecial10": {
-   "name": {
-    "en": "Warding Rune of Stability",
-    "zh_hans": "稳定之结界符文",
-    "zh_hant": "穩定保護符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Stun buildup while Shapeshifted"
-     ],
-     "zh_hans": [
-      "变形时，晕眩积蓄值提高 #%"
-     ],
-     "zh_hant": [
-      "你變形期間，增加#%施加暈眩累積"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Stun Threshold per 10 maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "每 10 点符文结界上限，+# 晕眩阈值"
-     ],
-     "zh_hant": [
-      "每10最大符文保護+#暈眩門檻"
-     ],
-     "ranges": [
-      [
-       4.0,
-       4.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWardSpecial15": {
-   "name": {
-    "en": "Warding Rune of Nourishment",
-    "zh_hans": "滋养之结界符文",
-    "zh_hant": "滋養保護符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Life Recovery from Flasks"
-     ],
-     "zh_hans": [
-      "药剂的生命回复提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%藥劑的生命恢復"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% Life Recovery from Flasks also applies to Runic Ward"
-     ],
-     "zh_hans": [
-      "药剂的 #% 生命回复效果也作用于符文结界"
-     ],
-     "zh_hant": [
-      "來自藥劑的#%生命回復會套用至符文保護"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    }
    ]
   },
   "Metadata/Items/SoulCores/RuneWardSpecial2": {
@@ -9637,6 +8880,24 @@
     "zh_hant": "護佑保護符文"
    },
    "lines": [
+    {
+     "en": [
+      "Every 4 seconds, gain Guard equal to #% of maximum Runic Ward for 2 seconds"
+     ],
+     "zh_hans": [
+      "每 4 秒，获得相当于符文结界上限 #% 的 防卫，持续 2 秒"
+     ],
+     "zh_hant": [
+      "每4秒獲得等同於#%最大符文保護的守護，持續2秒"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    },
     {
      "en": [
       "#% increased Guard gained"
@@ -9655,52 +8916,230 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Every 4 seconds, gain Guard equal to #% of maximum Runic Ward for 2 seconds"
-     ],
-     "zh_hans": [
-      "每 4 秒，获得相当于符文结界上限 #% 的 防卫，持续 2 秒"
-     ],
-     "zh_hant": [
-      "每4秒獲得等同於#%最大符文保護的守護，持續2秒"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    }
    ]
   },
-  "Metadata/Items/SoulCores/RuneWarpingAdditionalCraftedMod": {
+  "Metadata/Items/SoulCores/RuneWardSpecial10": {
    "name": {
-    "en": "Astrid's Creativity",
-    "zh_hans": "阿斯特丽德的创造",
-    "zh_hant": "阿斯垂德的創造"
+    "en": "Warding Rune of Stability",
+    "zh_hans": "稳定之结界符文",
+    "zh_hant": "穩定保護符文"
    },
    "lines": [
     {
      "en": [
-      "Can have # additional Crafted Modifiers"
+      "+# to Stun Threshold per 10 maximum Runic Ward"
      ],
      "zh_hans": [
-      "可以有# 个额外工艺词缀"
+      "每 10 点符文结界上限，+# 晕眩阈值"
      ],
      "zh_hant": [
-      "可以有#個額外工藝詞綴"
+      "每10最大符文保護+#暈眩門檻"
      ],
      "ranges": [
       [
-       1.0,
-       1.0
+       4.0,
+       4.0
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Stun buildup while Shapeshifted"
+     ],
+     "zh_hans": [
+      "变形时，晕眩积蓄值提高 #%"
+     ],
+     "zh_hant": [
+      "你變形期間，增加#%施加暈眩累積"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWardSpecial15": {
+   "name": {
+    "en": "Warding Rune of Nourishment",
+    "zh_hans": "滋养之结界符文",
+    "zh_hant": "滋養保護符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% Life Recovery from Flasks also applies to Runic Ward"
+     ],
+     "zh_hans": [
+      "药剂的 #% 生命回复效果也作用于符文结界"
+     ],
+     "zh_hant": [
+      "來自藥劑的#%生命回復會套用至符文保護"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Life Recovery from Flasks"
+     ],
+     "zh_hans": [
+      "药剂的生命回复提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%藥劑的生命恢復"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOfTheAncients2": {
+   "name": {
+    "en": "Ancient Rune of Dueling",
+    "zh_hans": "决斗之远古符文",
+    "zh_hant": "遠古決鬥符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Parried Debuff Magnitude"
+     ],
+     "zh_hans": [
+      "被招架减益状态强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%受招架減益效果的幅度"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Block chance"
+     ],
+     "zh_hans": [
+      "格挡几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%格擋機率"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOfTheAncients13": {
+   "name": {
+    "en": "Ancient Rune of Retaliation",
+    "zh_hans": "报复之远古符文",
+    "zh_hant": "遠古復仇符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Attack Speed if you have Blocked Recently"
+     ],
+     "zh_hans": [
+      "若你近期内有过格挡，则攻击速度提高 #%"
+     ],
+     "zh_hant": [
+      "若你近期格擋過，增加#%攻擊速度"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+#% to maximum Block chance"
+     ],
+     "zh_hans": [
+      "+#% 格挡几率上限"
+     ],
+     "zh_hant": [
+      "+#%至最大格擋機率"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOfTheAncients14": {
+   "name": {
+    "en": "Rune of Vitality",
+    "zh_hans": "活力符文",
+    "zh_hant": "崇敬活力符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Recover # Life when you Block"
+     ],
+     "zh_hans": [
+      "生命在你格挡时恢复 # 点"
+     ],
+     "zh_hant": [
+      "你格擋時恢復#生命"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased maximum Life"
+     ],
+     "zh_hans": [
+      "生命上限提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%最大生命"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -9754,6 +9193,33 @@
     }
    ]
   },
+  "Metadata/Items/SoulCores/RuneWarpingAdditionalCraftedMod": {
+   "name": {
+    "en": "Astrid's Creativity",
+    "zh_hans": "阿斯特丽德的创造",
+    "zh_hant": "阿斯垂德的創造"
+   },
+   "lines": [
+    {
+     "en": [
+      "Can have # additional Crafted Modifiers"
+     ],
+     "zh_hans": [
+      "可以有# 个额外工艺词缀"
+     ],
+     "zh_hant": [
+      "可以有#個額外工藝詞綴"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
   "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy": {
    "name": {
     "en": "Aldur's Legacy",
@@ -9791,13 +9257,116 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreChaos": {
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyDionadair": {
    "name": {
-    "en": "Soul Core of Tacati",
-    "zh_hans": "塔卡提的灵核",
-    "zh_hant": "特卡蒂靈魂核心"
+    "en": "Legacy of Dionadair",
+    "zh_hans": "御身守卫之遗产",
+    "zh_hant": "傳承．捍衛者"
    },
    "lines": [
+    {
+     "en": [
+      "Stun Threshold is Doubled while Blocking"
+     ],
+     "zh_hans": [
+      "格挡时，晕眩阈值翻倍"
+     ],
+     "zh_hant": [
+      "格擋時擁有兩倍的暈眩門檻"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Stun Threshold"
+     ],
+     "zh_hans": [
+      "晕眩阈值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%暈眩門檻"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyWulfsbane": {
+   "name": {
+    "en": "Legacy of Wulfsbane",
+    "zh_hans": "伍夫之难之遗产",
+    "zh_hant": "傳承．狼之禍"
+   },
+   "lines": [
+    {
+     "en": [
+      "Intimidate Enemies on Block for # seconds"
+     ],
+     "zh_hans": [
+      "格挡时威吓敌人 # 秒"
+     ],
+     "zh_hant": [
+      "格擋時威嚇敵人，持續#秒"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to Strength"
+     ],
+     "zh_hans": [
+      "+# 力量"
+     ],
+     "zh_hant": [
+      "+#點力量"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyChernobogsPillar": {
+   "name": {
+    "en": "Legacy of Chernobog's Pillar",
+    "zh_hans": "五芒屏障之遗产",
+    "zh_hant": "傳承．五芒屏障"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain #% of damage as Fire damage per 2% Chance to Block"
+     ],
+     "zh_hans": [
+      "每 2% 格挡几率获得相当于伤害 #% 的火焰伤害"
+     ],
+     "zh_hant": [
+      "每擁有2%格擋率，獲得等同於#%傷害的火焰傷害"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    },
     {
      "en": [
       "+#% to Chaos Resistance"
@@ -9810,30 +9379,75 @@
      ],
      "ranges": [
       [
-       13.0,
-       13.0
+       30.0,
+       30.0
       ]
      ],
-     "section": "socketable"
+     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreCrit": {
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyAlkemEira": {
    "name": {
-    "en": "Soul Core of Ticaba",
-    "zh_hans": "提卡巴的灵核",
-    "zh_hant": "堤卡巴靈魂核心"
+    "en": "Legacy of Alkem Eira",
+    "zh_hans": "神谕之遗产",
+    "zh_hant": "傳承．神諭"
    },
    "lines": [
     {
      "en": [
-      "Hits against you have #% reduced Critical Damage Bonus"
+      "#% of damage Blocked is Recouped as Mana"
      ],
      "zh_hans": [
-      "对你的击中的暴击伤害加成降低 #%"
+      "被格挡伤害的 #% 吸纳为魔力"
      ],
      "zh_hant": [
-      "對你的擊中減少#%暴擊傷害加成"
+      "#%的已格擋傷害補償為魔力"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% of damage Blocked is Recouped as Mana"
+     ],
+     "zh_hans": [
+      "被格挡伤害的 #% 吸纳为魔力"
+     ],
+     "zh_hant": [
+      "#%的已格擋傷害補償為魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyOaksworn": {
+   "name": {
+    "en": "Legacy of Oaksworn",
+    "zh_hans": "橡木盟誓之遗产",
+    "zh_hant": "傳承．橡誓者"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Life Regeneration rate"
+     ],
+     "zh_hans": [
+      "生命再生率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%生命回復率"
      ],
      "ranges": [
       [
@@ -9842,114 +9456,242 @@
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "# Life Regeneration per second"
+     ],
+     "zh_hans": [
+      "生命每秒再生 #"
+     ],
+     "zh_hant": [
+      "#每秒生命回復"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreDexterity": {
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyDunkelhalt": {
    "name": {
-    "en": "Soul Core of Cholotl",
-    "zh_hans": "查罗特的灵核",
-    "zh_hant": "斯拉托靈魂核心"
+    "en": "Legacy of Dunkelhalt",
+    "zh_hans": "黑暗止步之遗产",
+    "zh_hant": "傳承．唐克哈特"
    },
    "lines": [
     {
      "en": [
-      "Convert #% of Requirements to Dexterity"
+      "#% increased Parried Debuff Magnitude"
      ],
      "zh_hans": [
-      "需求的 #% 转化为敏捷"
+      "被招架减益状态强度提高 #%"
      ],
      "zh_hant": [
-      "#%需求轉換為敏捷"
+      "增加#%受招架減益效果的幅度"
      ],
      "ranges": [
       [
-       40.0,
-       40.0
+       50.0,
+       50.0
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Parry Damage"
+     ],
+     "zh_hans": [
+      "招架伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%招架傷害"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreEnlighten": {
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyRondeldeEzo": {
    "name": {
-    "en": "Soul Core of Citaqualotl",
-    "zh_hans": "奇塔夸雷特的灵核",
-    "zh_hant": "希特克拉多靈魂核心"
+    "en": "Legacy of Rondel de Ezo",
+    "zh_hans": "艾佐的诗篇之遗产",
+    "zh_hant": "傳承．隆德爾．德．艾佐"
    },
    "lines": [
     {
      "en": [
-      "+#% to all Elemental Resistances"
+      "Curse Enemies with Enfeeble on Block"
      ],
      "zh_hans": [
-      "所有元素抗性 +#%"
+      "格挡时对敌人附加衰弱诅咒"
      ],
      "zh_hant": [
-      "+#%全元素抗性"
+      "格擋時，會對敵人施加衰弱衰弱詛咒"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Block chance against Projectiles"
+     ],
+     "zh_hans": [
+      "对投射物的格挡几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%投射物的格擋率"
      ],
      "ranges": [
       [
-       6.0,
-       6.0
+       100.0,
+       100.0
       ]
      ],
-     "section": "socketable"
+     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreIntelligence": {
+  "Metadata/Items/SoulCores/RuneOlrothsLegacySvalinn": {
    "name": {
-    "en": "Soul Core of Zantipi",
-    "zh_hans": "赞提佩的灵核",
-    "zh_hant": "善堤比靈魂核心"
+    "en": "Legacy of Svalinn",
+    "zh_hans": "斯瓦林之遗产",
+    "zh_hant": "傳承．史瓦林"
    },
    "lines": [
     {
      "en": [
-      "Convert #% of Requirements to Intelligence"
+      "Chance to Block Damage is Lucky",
+      "You take #% of damage from Blocked Hits"
      ],
      "zh_hans": [
-      "需求的 #% 转化为智慧"
+      "格挡伤害的几率特别幸运",
+      "击中被格挡时，你承受伤害的 #%"
      ],
      "zh_hant": [
-      "#%需求轉換為智慧"
+      "傷害格擋率會帶來幸運",
+      "你受到來自格擋擊中的#%傷害"
      ],
      "ranges": [
       [
-       40.0,
-       40.0
+       20.0,
+       20.0
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to maximum Runic Ward"
+     ],
+     "zh_hans": [
+      "+# 符文结界上限"
+     ],
+     "zh_hant": [
+      "+#最大符文保護"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreStrength": {
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyEyesOfTheRunefather": {
    "name": {
-    "en": "Soul Core of Atmohua",
-    "zh_hans": "阿特莫瓦的灵核",
-    "zh_hant": "艾特瑪哈靈魂核心"
+    "en": "Legacy of Eyes of the Runefather",
+    "zh_hans": "符父之眼之遗产",
+    "zh_hant": "傳承．符文之父的視界"
    },
    "lines": [
     {
      "en": [
-      "Convert #% of Requirements to Strength"
+      "Off-hand Hits inflict Runefather's Challenge"
      ],
      "zh_hans": [
-      "需求的 #% 转化为力量"
+      "副手武器击中会施加符文先祖的挑战"
      ],
      "zh_hant": [
-      "#%需求轉換為力量"
+      "副手擊中施加符文之父的挑戰"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+#% to Cold Resistance"
+     ],
+     "zh_hans": [
+      "冰霜抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%冰冷抗性"
      ],
      "ranges": [
       [
-       40.0,
-       40.0
+       45.0,
+       45.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyAegisAurora": {
+   "name": {
+    "en": "Legacy of Aegis Aurora",
+    "zh_hans": "幻芒圣盾之遗产",
+    "zh_hant": "傳承．幻芒聖盾"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% Chance to Block"
+     ],
+     "zh_hans": [
+      "该装备 +#% 攻击格挡率"
+     ],
+     "zh_hant": [
+      "+#%格擋率"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
       ]
      ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Energy Shield Recharge Rate"
+     ],
+     "zh_hans": [
+      "能量护盾充能率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%能量護盾充能率"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -9960,6 +9702,24 @@
     "zh_hant": "公牛魔偶"
    },
    "lines": [
+    {
+     "en": [
+      "#% increased Block chance"
+     ],
+     "zh_hans": [
+      "格挡几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%格擋率"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
     {
      "en": [
       "#% chance for Damage of Enemies Hitting you to be Unlucky"
@@ -9978,17 +9738,69 @@
      ],
      "section": "bonded"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/IdolSpecial1": {
+   "name": {
+    "en": "Idol of Greust",
+    "zh_hans": "古斯特之雕像",
+    "zh_hant": "古斯特魔偶"
+   },
+   "lines": [
     {
      "en": [
-      "#% increased Block chance"
+      "Gain Deflection Rating equal to #% of Evasion Rating"
      ],
      "zh_hans": [
-      "格挡几率提高 #%"
+      "获得相当于闪避值 #% 的偏转值"
      ],
      "zh_hant": [
-      "增加#%格擋率"
+      "獲得等同#%閃避值的偏斜值"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Damage for each type of Elemental Ailment on Enemy"
+     ],
+     "zh_hans": [
+      "敌人每受到一种元素异常状态影响，伤害提高 #%"
+     ],
+     "zh_hant": [
+      "每對敵人施加一種元素異常狀態，增加#%傷害"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/IdolSpecial7": {
+   "name": {
+    "en": "Idol of Silk",
+    "zh_hans": "流丝之雕像",
+    "zh_hant": "斯克魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Block chance while your Companion is in your Presence"
+     ],
+     "zh_hans": [
+      "你的伙伴处于你的在场范围内时，格挡几率提高 #%"
+     ],
+     "zh_hant": [
+      "當你的盟友位於你的存在範圍時增加#%格擋機率"
      ],
      "ranges": [
       [
@@ -9996,6 +9808,64 @@
        15.0
       ]
      ],
+     "section": "socketable"
+    },
+    {
+     "en": [],
+     "zh_hans": [],
+     "zh_hant": [],
+     "ranges": [],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+#% to maximum Block chance"
+     ],
+     "zh_hans": [
+      "+#% 格挡几率上限"
+     ],
+     "zh_hant": [
+      "+#%至最大格擋機率"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ],
+     "section": "bonded"
+    },
+    {
+     "en": [
+      "#% increased Parry Range"
+     ],
+     "zh_hans": [
+      "招架范围提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%招架距離"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "companions gain onslaught when you parry [1]"
+     ],
+     "zh_hans": [
+      "companions gain onslaught when you parry [1]"
+     ],
+     "zh_hant": [
+      "companions gain onslaught when you parry [1]"
+     ],
+     "ranges": [],
      "section": "socketable"
     }
    ]
