@@ -179,6 +179,14 @@ class GeneratorTests(unittest.TestCase):
             self.assertEqual(sorted(p.name for p in (pobg / "data/zh_cn/items").iterdir()), ["bases.jsonl"])
             self.assertEqual(read_jsonl(pobg / "data/zh_cn/atlas/a.jsonl"), [{}])
 
+    def test_copy_out_takes_the_gem_index(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pobg, work = Path(tmp) / "pobg", Path(tmp) / "work"
+            write_jsonl(pobg / "data/pob/gems.json", [{"old": 1}])
+            write_jsonl(work / "data/pob/gems.json", [{"new": 1}])
+            self.assertEqual(pobg_data.copy_out(work, pobg), ["pob"])
+            self.assertEqual(read_jsonl(pobg / "data/pob/gems.json"), [{"new": 1}])
+
     def test_unknown_step_is_refused(self):
         with self.assertRaises(SystemExit):
             pobg_data.main(["--pobg", "/p", "--engine", "/e", "--only", "passives,nope"])

@@ -106,6 +106,14 @@ def check(root=ROOT, pobg=None, engine=None, commit=None):
     if manifest.get("pob_commit") != pob:
         problems.append(f"MCP 数据用 PoB {short(manifest.get('pob_commit'))} 生成，发版用的 PoB 是 {short(pob)}"
                         "（sources/pob-branch.json）：重新生成 data/zh_cn")
+    gems = root / "sources/pob-gems.json"
+    if gems.exists():
+        index = pobg / "data/pob/gems.json"
+        made = load_json(index)["pob"].get("commit") if index.exists() else None
+        wanted = load_json(gems)["source"]["commit"]
+        if made != wanted:
+            problems.append(f"MCP 的 PoB 宝石索引（data/pob/gems.json）来自 PoB {short(made)}，助手的索引是 {short(wanted)}"
+                            "：重新生成")
     terms = load_json(root / TERMS)
     for key in ("terms_version", "pob_tree_version"):
         if manifest.get(key) != terms.get(key):

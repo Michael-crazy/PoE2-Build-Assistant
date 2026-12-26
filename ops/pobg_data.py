@@ -42,6 +42,7 @@ STEPS = ["passives", "items", "currency", "glossary", "gems", "names", "index"]
 OVERLAY = "zh_cn"
 # The data sets this generator writes (data/zh_cn/<set>); everything else in data/zh_cn is kept.
 GENERATED = ("passive_tree", "items", "currency", "kg", "catalog", "skill_gems", "spirit_gems", "support_skill_gems")
+GEM_INDEX = Path("data/pob/gems.json")
 DELAY = "4"
 
 
@@ -124,6 +125,12 @@ def copy_out(work, pobg):
             shutil.rmtree(dest)
         shutil.copytree(source, dest)
         copied.append(name)
+    # PoB's gem index has one place for every language (src/pob_gems.py): what export_pob can put in a build.
+    index = work / GEM_INDEX
+    if index.exists():
+        (pobg / GEM_INDEX).parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(index, pobg / GEM_INDEX)
+        copied.append("pob")
     return copied
 
 
@@ -200,7 +207,7 @@ def main(argv=None):
     if "index" in steps:
         module(work, env, "src.pob_gems", "build", ROOT / "sources/pob-gems.json",
                "--pob-version", json.loads((ROOT / "sources/pob-branch.json").read_text())["head"][:8],
-               "--out", work / "data/pob/gems.json")
+               "--out", work / GEM_INDEX)
         module(work, env, "src.catalog.entity_index", "build")
         print(json.dumps(pobg_names.index(work, TERMS), ensure_ascii=False), flush=True)
         module(work, env, "src.kg.stats")

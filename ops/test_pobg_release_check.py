@@ -118,6 +118,14 @@ class ReleaseCheckTests(unittest.TestCase):
         self.repos.write(self.repos.root, "sources/pob-branch.json", json.dumps({"head": "3" * 40}))
         self.assertOneProblem("PoB 1111111111", "3333333333")
 
+    def test_old_gem_index_stops(self):
+        root, pobg = self.repos.root, self.repos.pobg
+        (root / "sources/pob-gems.json").write_text(json.dumps({"source": {"commit": "b" * 40}}), encoding="utf-8")
+        self.assertOneProblem("宝石索引")
+        (pobg / "data/pob").mkdir(parents=True)
+        (pobg / "data/pob/gems.json").write_text(json.dumps({"pob": {"commit": "b" * 40}}), encoding="utf-8")
+        self.assertEqual(self.repos.problems(), [])
+
     def test_other_terms_stop(self):
         self.repos.manifest["terms_version"] = "poe2db-0.5"
         self.repos.save()
