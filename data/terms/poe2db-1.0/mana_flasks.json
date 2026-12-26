@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Mana_Flasks",
     "file": "us/Mana_Flasks.html",
-    "fetched": "2026-12-20T11:33:45+08:00"
+    "fetched": "2026-12-26T21:43:17+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Mana_Flasks",
     "file": "cn/Mana_Flasks.html",
-    "fetched": "2026-12-20T11:33:49+08:00"
+    "fetched": "2026-12-26T21:43:21+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Mana_Flasks",
     "file": "tw/Mana_Flasks.html",
-    "fetched": "2026-12-20T11:33:54+08:00"
+    "fetched": "2026-12-26T21:43:25+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -46,7 +46,7 @@
    "pob_joined": 57,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 328,
+   "pob_only": 334,
    "poecharm": {
     "mod_lines": {
      "agree": 11,
@@ -97,13 +97,13 @@
    "previous": [
     {
      "en": [
-      "#% Chance to gain a Charge when you kill an enemy"
+      "#% Chance to gain a charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一个能量球"
+      "击败敌人时有 #% 的几率获得一点充能"
      ],
      "zh_hant": [
-      "殺死敵人時有#%機率獲得一顆充能"
+      "擊殺一名敵人時有#%機率獲得一個充能"
      ],
      "ranges": [
       [
@@ -114,13 +114,13 @@
     },
     {
      "en": [
-      "#% Chance to gain a charge when you kill an enemy"
+      "#% Chance to gain a Charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一点充能"
+      "击败敌人时有 #% 的几率获得一个能量球"
      ],
      "zh_hant": [
-      "擊殺一名敵人時有#%機率獲得一個充能"
+      "殺死敵人時有#%機率獲得一顆充能"
      ],
      "ranges": [
       [
@@ -166,13 +166,13 @@
    "previous": [
     {
      "en": [
-      "#% Chance to gain a Charge when you kill an enemy"
+      "#% Chance to gain a charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一个能量球"
+      "击败敌人时有 #% 的几率获得一点充能"
      ],
      "zh_hant": [
-      "殺死敵人時有#%機率獲得一顆充能"
+      "擊殺一名敵人時有#%機率獲得一個充能"
      ],
      "ranges": [
       [
@@ -183,13 +183,13 @@
     },
     {
      "en": [
-      "#% Chance to gain a charge when you kill an enemy"
+      "#% Chance to gain a Charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一点充能"
+      "击败敌人时有 #% 的几率获得一个能量球"
      ],
      "zh_hant": [
-      "擊殺一名敵人時有#%機率獲得一個充能"
+      "殺死敵人時有#%機率獲得一顆充能"
      ],
      "ranges": [
       [
@@ -235,13 +235,13 @@
    "previous": [
     {
      "en": [
-      "#% Chance to gain a Charge when you kill an enemy"
+      "#% Chance to gain a charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一个能量球"
+      "击败敌人时有 #% 的几率获得一点充能"
      ],
      "zh_hant": [
-      "殺死敵人時有#%機率獲得一顆充能"
+      "擊殺一名敵人時有#%機率獲得一個充能"
      ],
      "ranges": [
       [
@@ -252,13 +252,13 @@
     },
     {
      "en": [
-      "#% Chance to gain a charge when you kill an enemy"
+      "#% Chance to gain a Charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一点充能"
+      "击败敌人时有 #% 的几率获得一个能量球"
      ],
      "zh_hant": [
-      "擊殺一名敵人時有#%機率獲得一個充能"
+      "殺死敵人時有#%機率獲得一顆充能"
      ],
      "ranges": [
       [
@@ -2295,7 +2295,7 @@
      "zh_hant": "增加#%最大充能"
     },
     {
-     "en": "Requires no charge to use",
+     "en": "Requires no charge to use\nCannot be used more than once per second",
      "zh_hans": "使用时无需充能",
      "zh_hant": "不需充能即可使用"
     },
@@ -2306,6 +2306,11 @@
     }
    ],
    "previous": [
+    {
+     "en": "Requires no charge to use",
+     "zh_hans": "使用时无需充能",
+     "zh_hant": "不需充能即可使用"
+    },
     {
      "en": "Gains # Charges when you use a skill per 1% of maximum Life in that Skill's Upfront Cost",
      "zh_hans": "使用技能时，该技能的预支花费每占生命上限 1%，获得 # 个能量球",

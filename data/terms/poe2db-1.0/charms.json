@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Charms",
     "file": "us/Charms.html",
-    "fetched": "2026-12-20T11:33:58+08:00"
+    "fetched": "2026-12-26T21:40:09+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Charms",
     "file": "cn/Charms.html",
-    "fetched": "2026-12-20T11:34:02+08:00"
+    "fetched": "2026-12-26T21:40:14+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Charms",
     "file": "tw/Charms.html",
-    "fetched": "2026-12-20T11:34:07+08:00"
+    "fetched": "2026-12-26T21:40:23+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -46,7 +46,7 @@
    "pob_joined": 51,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 691,
+   "pob_only": 710,
    "poecharm": {
     "mod_lines": {
      "agree": 7,
@@ -1087,13 +1087,13 @@
    "previous": [
     {
      "en": [
-      "#% Chance to gain a Charge when you kill an enemy"
+      "#% Chance to gain a charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一个能量球"
+      "击败敌人时有 #% 的几率获得一点充能"
      ],
      "zh_hant": [
-      "殺死敵人時有#%機率獲得一顆充能"
+      "擊殺一名敵人時有#%機率獲得一個充能"
      ],
      "ranges": [
       [
@@ -1104,13 +1104,13 @@
     },
     {
      "en": [
-      "#% Chance to gain a charge when you kill an enemy"
+      "#% Chance to gain a Charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一点充能"
+      "击败敌人时有 #% 的几率获得一个能量球"
      ],
      "zh_hant": [
-      "擊殺一名敵人時有#%機率獲得一個充能"
+      "殺死敵人時有#%機率獲得一顆充能"
      ],
      "ranges": [
       [
@@ -1156,13 +1156,13 @@
    "previous": [
     {
      "en": [
-      "#% Chance to gain a Charge when you kill an enemy"
+      "#% Chance to gain a charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一个能量球"
+      "击败敌人时有 #% 的几率获得一点充能"
      ],
      "zh_hant": [
-      "殺死敵人時有#%機率獲得一顆充能"
+      "擊殺一名敵人時有#%機率獲得一個充能"
      ],
      "ranges": [
       [
@@ -1173,13 +1173,13 @@
     },
     {
      "en": [
-      "#% Chance to gain a charge when you kill an enemy"
+      "#% Chance to gain a Charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一点充能"
+      "击败敌人时有 #% 的几率获得一个能量球"
      ],
      "zh_hant": [
-      "擊殺一名敵人時有#%機率獲得一個充能"
+      "殺死敵人時有#%機率獲得一顆充能"
      ],
      "ranges": [
       [
@@ -1225,13 +1225,13 @@
    "previous": [
     {
      "en": [
-      "#% Chance to gain a Charge when you kill an enemy"
+      "#% Chance to gain a charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一个能量球"
+      "击败敌人时有 #% 的几率获得一点充能"
      ],
      "zh_hant": [
-      "殺死敵人時有#%機率獲得一顆充能"
+      "擊殺一名敵人時有#%機率獲得一個充能"
      ],
      "ranges": [
       [
@@ -1242,13 +1242,13 @@
     },
     {
      "en": [
-      "#% Chance to gain a charge when you kill an enemy"
+      "#% Chance to gain a Charge when you kill an enemy"
      ],
      "zh_hans": [
-      "击败敌人时有 #% 的几率获得一点充能"
+      "击败敌人时有 #% 的几率获得一个能量球"
      ],
      "zh_hant": [
-      "擊殺一名敵人時有#%機率獲得一個充能"
+      "殺死敵人時有#%機率獲得一顆充能"
      ],
      "ranges": [
       [
@@ -2824,14 +2824,14 @@
    ],
    "previous": [
     {
-     "en": "#% Chance to gain a Charge when you kill an enemy",
-     "zh_hans": "击败敌人时有 #% 的几率获得一个能量球",
-     "zh_hant": "殺死敵人時有#%機率獲得一顆充能"
-    },
-    {
      "en": "#% Chance to gain a charge when you kill an enemy",
      "zh_hans": "击败敌人时有 #% 的几率获得一点充能",
      "zh_hant": "擊殺一名敵人時有#%機率獲得一個充能"
+    },
+    {
+     "en": "#% Chance to gain a Charge when you kill an enemy",
+     "zh_hans": "击败敌人时有 #% 的几率获得一个能量球",
+     "zh_hant": "殺死敵人時有#%機率獲得一顆充能"
     }
    ]
   },
@@ -3068,11 +3068,6 @@
      "zh_hant": "+#最大魔力"
     },
     {
-     "en": "+#% to Cold Resistance",
-     "zh_hans": "冰霜抗性 +#%",
-     "zh_hant": "+#%冰冷抗性"
-    },
-    {
      "en": "+#% to Lightning Resistance",
      "zh_hans": "闪电抗性 +#%",
      "zh_hant": "+#%閃電抗性"
@@ -3083,11 +3078,6 @@
      "zh_hant": "#每秒生命回復"
     },
     {
-     "en": "Cannot be Chilled",
-     "zh_hans": "无法被冰缓",
-     "zh_hant": "不能被冰緩"
-    },
-    {
      "en": "Cannot be Shocked",
      "zh_hans": "无法被感电",
      "zh_hant": "不會被感電"
@@ -3096,6 +3086,18 @@
      "en": "Storm Skills have +# to Limit",
      "zh_hans": "风暴技能的上限 +#",
      "zh_hant": "技能上限+#"
+    }
+   ],
+   "previous": [
+    {
+     "en": "+#% to Cold Resistance",
+     "zh_hans": "冰霜抗性 +#%",
+     "zh_hant": "+#%冰冷抗性"
+    },
+    {
+     "en": "Cannot be Chilled",
+     "zh_hans": "无法被冰缓",
+     "zh_hant": "不能被冰緩"
     }
    ]
   },
@@ -3147,14 +3149,16 @@
      "zh_hant": "不能被冰緩"
     },
     {
-     "en": "Cannot be Shocked",
-     "zh_hans": "无法被感电",
-     "zh_hant": "不會被感電"
-    },
-    {
      "en": "Storm Skills have +# to Limit",
      "zh_hans": "风暴技能的上限 +#",
      "zh_hant": "技能上限+#"
+    }
+   ],
+   "previous": [
+    {
+     "en": "Cannot be Shocked",
+     "zh_hans": "无法被感电",
+     "zh_hant": "不會被感電"
     }
    ]
   },
@@ -4046,14 +4050,14 @@
    ],
    "previous": [
     {
-     "en": "#% Chance to gain a Charge when you kill an enemy",
-     "zh_hans": "击败敌人时有 #% 的几率获得一个能量球",
-     "zh_hant": "殺死敵人時有#%機率獲得一顆充能"
-    },
-    {
      "en": "#% Chance to gain a charge when you kill an enemy",
      "zh_hans": "击败敌人时有 #% 的几率获得一点充能",
      "zh_hant": "擊殺一名敵人時有#%機率獲得一個充能"
+    },
+    {
+     "en": "#% Chance to gain a Charge when you kill an enemy",
+     "zh_hans": "击败敌人时有 #% 的几率获得一个能量球",
+     "zh_hant": "殺死敵人時有#%機率獲得一顆充能"
     }
    ]
   },

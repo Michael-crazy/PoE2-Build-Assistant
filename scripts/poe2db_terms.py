@@ -44,7 +44,7 @@ LICENSE_NOTE = (
 GENERATION_TYPES = {"1": "Prefix", "2": "Suffix", "3": "Unique", "5": "Corrupted"}
 
 _NDASH = re.compile(r'<span class="ndash">\s*—\s*</span>')
-_VALUE_SPAN = re.compile(r"<span class='mod-value'>(.*?)</span>")
+_VALUE_SPAN = re.compile(r"""<span class=['"]mod-value['"]>(.*?)</span>""")  # double quotes since 2026-12-26
 _VALUE = re.compile(r"\((-?\d+(?:\.\d+)?)—(-?\d+(?:\.\d+)?)\)|(-?\d+(?:\.\d+)?)")
 _TAG = re.compile(r"<[^>]+>")
 _RAW_STAT = re.compile(r'(?:<br\s*/?>)?<span class="secondary">[^<>]*\[-?\d+\]</span>')  # stats without a game text

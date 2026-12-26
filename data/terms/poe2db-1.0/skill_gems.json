@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Skill_Gems",
     "file": "us/Skill_Gems.html",
-    "fetched": "2026-12-20T11:34:37+08:00"
+    "fetched": "2026-12-26T21:45:30+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Skill_Gems",
     "file": "cn/Skill_Gems.html",
-    "fetched": "2026-12-20T11:34:42+08:00"
+    "fetched": "2026-12-26T21:45:34+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Skill_Gems",
     "file": "tw/Skill_Gems.html",
-    "fetched": "2026-12-20T11:34:46+08:00"
+    "fetched": "2026-12-26T21:45:42+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -30,9 +30,9 @@
   "gem_join": "gems pair by href slug; 'pob' holds PoB Data/Gems.lua ids joined by English name",
   "summary": {
    "mismatches": 0,
-   "gems": 539,
-   "pob_joined": 519,
-   "missing_in_pob": 20,
+   "gems": 541,
+   "pob_joined": 523,
+   "missing_in_pob": 18,
    "poecharm": {
     "mod_lines": {
      "agree": 0,
@@ -42,7 +42,7 @@
     "names": {
      "agree": 310,
      "differ": 14,
-     "absent": 215
+     "absent": 217
     }
    },
    "kept_from_previous": {
@@ -56,7 +56,12 @@
    "zh_hans": "深渊契约",
    "zh_hant": "深淵冥約",
    "colour": "blue",
-   "tags": []
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemAbyssalPact",
+    "variantId": "AbyssalPact",
+    "grantedEffectId": "AbyssalPactPlayer"
+   }
   },
   "Accelerated_Growth": {
    "en": "Accelerated Growth",
@@ -3380,6 +3385,18 @@
     "grantedEffectId": "KillingPalmPlayer"
    }
   },
+  "Kinetic_Overload": {
+   "en": "Kinetic Overload",
+   "zh_hans": "动能过载",
+   "zh_hant": "動能過載",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SkillGemKineticOverload",
+    "variantId": "KineticOverload",
+    "grantedEffectId": "KineticOverloadPlayer"
+   }
+  },
   "Leap_Slam": {
    "en": "Leap Slam",
    "zh_hans": "跃击",
@@ -4289,7 +4306,12 @@
    "zh_hans": "女王冲锋",
    "zh_hant": "女王進軍",
    "colour": "",
-   "tags": []
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemAscendancyQueensProcession",
+    "variantId": "QueensProcessionReservation",
+    "grantedEffectId": "QueensProcessionReservationPlayer"
+   }
   },
   "Radiance": {
    "en": "Radiance",
@@ -5723,6 +5745,18 @@
     "gameId": "Metadata/Items/Gem/SkillGemStormcallerArrow",
     "variantId": "StormcallerArrow",
     "grantedEffectId": "StormcallerArrowPlayer"
+   }
+  },
+  "Stormhunt": {
+   "en": "Stormhunt",
+   "zh_hans": "风暴猎袭",
+   "zh_hant": "風暴狩獵",
+   "colour": "",
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gem/SkillGemStormhunt",
+    "variantId": "Stormhunt",
+    "grantedEffectId": "StormhuntPlayer"
    }
   },
   "Summon_Infernal_Hound": {

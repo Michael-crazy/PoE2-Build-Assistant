@@ -15,6 +15,10 @@ def load(side):
 
 
 class ModTextTests(unittest.TestCase):
+    def test_double_quoted_value_spans(self):  # PoE2DB pages since 2026-12-26
+        self.assertEqual(terms.parse_mod_text('<span class="mod-value">(15<span class="ndash">—</span>26)</span>% increased Armour'),
+                         (["#% increased Armour"], [[15.0, 26.0]]))
+
     def test_values_become_placeholders_with_ranges(self):
         lines, ranges = terms.parse_mod_text(
             "<span class='mod-value'>+(5<span class=\"ndash\">—</span>8)</span> to "

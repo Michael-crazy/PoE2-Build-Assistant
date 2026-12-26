@@ -6,7 +6,7 @@
    "i18n-zh_TW": 2,
    "poe2db-page": 14
   },
-  "matched": 1826,
+  "matched": 1849,
   "missing": 16,
   "missing_names": [
    "Calm Leg",
@@ -26,29 +26,29 @@
    "Sturdy Leg",
    "Surefooted Leg"
   ],
-  "pob_total": 1842,
-  "poe2db_only": 380,
+  "pob_total": 1865,
+  "poe2db_only": 384,
   "zh_hans_english_names": [],
   "zh_hans_from_zh_hant": 2
  },
  "fallback": {
   "by_source": {
-   "i18n-zh_TW": 312,
-   "poe2db-tree": 1819
+   "i18n-zh_TW": 308,
+   "poe2db-tree": 1823
   },
   "node_names": 2131,
-  "zh_hans_from_zh_hant": 312
+  "zh_hans_from_zh_hant": 308
  },
  "format": "poe2-pob-localization/1",
  "gems": {
   "ambiguous": 0,
   "ambiguous_ids": {},
   "fallback": {
-   "poe2db-page": 49,
+   "poe2db-page": 47,
    "tencent-trade": 12
   },
-  "matched": 1180,
-  "missing": 64,
+  "matched": 1184,
+  "missing": 62,
   "missing_ascendancy_or_default": 11,
   "missing_ids": [
    "Metadata/Items/Gems/SkillGemArohonguiBloodMoon",
@@ -79,7 +79,6 @@
    "Metadata/Items/Gems/SkillGemHisWinnowingFlame",
    "Metadata/Items/Gems/SkillGemIceFragments",
    "Metadata/Items/Gems/SkillGemIzarosPrototype",
-   "Metadata/Items/Gems/SkillGemKineticOverload",
    "Metadata/Items/Gems/SkillGemParryDagger",
    "Metadata/Items/Gems/SkillGemParrySword",
    "Metadata/Items/Gems/SkillGemParrySwordTwoHand",
@@ -94,7 +93,6 @@
    "Metadata/Items/Gems/SkillGemScatteringCalamity",
    "Metadata/Items/Gems/SkillGemSiegeOfTime",
    "Metadata/Items/Gems/SkillGemSoulCrystal",
-   "Metadata/Items/Gems/SkillGemStormhunt",
    "Metadata/Items/Gems/SkillGemSulphiteGrenade",
    "Metadata/Items/Gems/SkillGemSummonBeast",
    "Metadata/Items/Gems/SkillGemSummonSpectre",
@@ -153,7 +151,6 @@
    "Izaro's Prototype",
    "Kalguuran Standard",
    "Karui Standard",
-   "Kinetic Overload",
    "Lightning Bolt",
    "Mace Strike",
    "Mana Battery",
@@ -167,14 +164,13 @@
    "Spark",
    "Spear Stab",
    "Storm Caster",
-   "Stormhunt",
    "Sulphite Grenade",
    "Sword Slash",
    "Toxic Pustules",
    "Unleash",
    "Vaal Standard"
   ],
-  "pob_total": 1244,
+  "pob_total": 1246,
   "poe2db_only": 107,
   "poe2db_only_names": [
    "Adhesive Grenades III",
@@ -185,7 +181,6 @@
    "Axe Slash",
    "Bind Spectre",
    "Break Endurance",
-   "Break Posture",
    "Catharsis",
    "Chance to Freeze",
    "Claw Stab",
@@ -227,7 +222,6 @@
    "Premeditation",
    "Prolonged Duration III",
    "Punch",
-   "Queen's Procession",
    "Rally",
    "Ricochet III",
    "Rime",
@@ -235,11 +229,13 @@
    "Ruzhan's Gambit",
    "Ruzhan's Reckoning",
    "Ruzhan's Trap",
+   "Scattered Fragments",
    "See Red",
    "Soulbreaker",
    "Spreading Frost",
    "Styrn's Anthem",
    "Styrn's Anthem",
+   "Toxic Residue",
    "Tremors",
    "Tumult",
    "Unabating",
@@ -286,7 +282,7 @@
    "[DNT] Wendigo's Pareidolia"
   ],
   "skills_ambiguous": 0,
-  "skills_by_granted_effect": 1180,
+  "skills_by_granted_effect": 1184,
   "zh_hans_english_names": [],
   "zh_hans_from_zh_hant": 0
  },
@@ -461,10 +457,10 @@
    },
    "AbyssModTrapKurgalPrefixAdditionalTrapCooldown": {
     "pob": [
-     "Skills which Throw Traps have +1 Cooldown Use"
+     "Skills which Throw Traps have +1 Cooldown use"
     ],
     "poe2db": [
-     "Skills which Throw Traps have +# Cooldown Uses"
+     "Skills which Throw Traps have +# Cooldown uses"
     ]
    },
    "CorruptionAdditionalArrows1": {
@@ -1854,14 +1850,14 @@
    "ModItem": {
     "ambiguous": 9,
     "matched": 1834,
-    "missing": 829,
-    "pob_total": 2672
+    "missing": 831,
+    "pob_total": 2674
    },
    "ModItemExclusive": {
     "ambiguous": 1,
     "matched": 109,
-    "missing": 6318,
-    "pob_total": 6428
+    "missing": 6349,
+    "pob_total": 6459
    },
    "ModJewel": {
     "ambiguous": 159,
@@ -1879,36 +1875,36 @@
   "line_index": {
    "ambiguous": 4,
    "keys": 579,
-   "opposite_verb": 1236,
+   "opposite_verb": 1271,
    "poe2db_tables": {
-    "poe2db-tree": 1185,
-    "poe2db-uniques": 423
+    "poe2db-tree": 1284,
+    "poe2db-uniques": 422
    },
    "tencent_trade": {
     "from_tencent_trade": 877,
-    "pob_keys_without_poe2db": 3130,
-    "skill_levels_from_gem_names": 943,
+    "pob_keys_without_poe2db": 3155,
+    "skill_levels_from_gem_names": 947,
     "trade_ambiguous": 7,
     "trade_only_keys": 2287,
     "trade_templates": 3648
    },
    "zh_hant": {
     "bonded": 138,
-    "ee2": 2572,
+    "ee2": 2570,
     "i18n-zh_TW": 78,
-    "names": 979,
+    "names": 983,
     "opposite": 207,
-    "poe2db": 573,
-    "simplified_only": 147
+    "poe2db": 576,
+    "simplified_only": 150
    },
    "zh_hant_cut": 6,
-   "zh_tw_fallback": 1210
+   "zh_tw_fallback": 1197
   },
   "matched": 2648,
-  "missing": 7333,
-  "pob_total": 10173,
-  "poe2db_only": 359,
-  "zh_hans_from_zh_hant": 1210
+  "missing": 7366,
+  "pob_total": 10206,
+  "poe2db_only": 642,
+  "zh_hans_from_zh_hant": 1197
  },
  "passives": {
   "ambiguous": 0,
@@ -1918,11 +1914,11 @@
   },
   "by_kind": {
    "ascendancy": {
-    "lines_matched": 647,
+    "lines_matched": 654,
     "lines_total": 664,
-    "matched": 493,
-    "name_matched": 504,
-    "pob_total": 509
+    "matched": 494,
+    "name_matched": 503,
+    "pob_total": 508
    },
    "class_start": {
     "lines_matched": 0,
@@ -1939,7 +1935,7 @@
     "pob_total": 66
    },
    "keystone": {
-    "lines_matched": 88,
+    "lines_matched": 94,
     "lines_total": 94,
     "matched": 37,
     "name_matched": 38,
@@ -1948,23 +1944,23 @@
    "mastery": {
     "lines_matched": 0,
     "lines_total": 0,
-    "matched": 434,
-    "name_matched": 434,
-    "pob_total": 434
+    "matched": 436,
+    "name_matched": 436,
+    "pob_total": 436
    },
    "notable": {
-    "lines_matched": 1945,
-    "lines_total": 1962,
-    "matched": 1052,
-    "name_matched": 1066,
-    "pob_total": 1066
+    "lines_matched": 1960,
+    "lines_total": 1974,
+    "matched": 1055,
+    "name_matched": 1069,
+    "pob_total": 1069
    },
    "small": {
-    "lines_matched": 3852,
-    "lines_total": 3864,
-    "matched": 3321,
-    "name_matched": 3324,
-    "pob_total": 3324
+    "lines_matched": 3884,
+    "lines_total": 3890,
+    "matched": 3333,
+    "name_matched": 3336,
+    "pob_total": 3336
    }
   },
   "classes": {
@@ -1972,15 +1968,15 @@
    "pob_total": 10,
    "unjoined": []
   },
-  "matched": 5409,
-  "missing": 34,
+  "matched": 5427,
+  "missing": 32,
   "options": {
    "hosts": 501,
    "lines_matched": 204,
    "lines_total": 295,
-   "matched": 146,
-   "missing": 58,
-   "name_matched": 183,
+   "matched": 139,
+   "missing": 65,
+   "name_matched": 176,
    "option_slots": 2028,
    "overlay_only": 37,
    "pob_total": 204,
@@ -2064,6 +2060,13 @@
      ],
      "problems": [
       "lines_unjoined"
+     ]
+    },
+    "18313": {
+     "en": "Life Regeneration",
+     "lines": [],
+     "problems": [
+      "name_ambiguous"
      ]
     },
     "1907": {
@@ -2273,6 +2276,20 @@
       "name_ambiguous"
      ]
     },
+    "41568": {
+     "en": "Life Regeneration",
+     "lines": [],
+     "problems": [
+      "name_ambiguous"
+     ]
+    },
+    "41976": {
+     "en": "Life Regeneration",
+     "lines": [],
+     "problems": [
+      "name_ambiguous"
+     ]
+    },
     "42895": {
      "en": "Stalk and Leap",
      "lines": [
@@ -2281,6 +2298,13 @@
      ],
      "problems": [
       "lines_unjoined"
+     ]
+    },
+    "43611": {
+     "en": "Life Regeneration",
+     "lines": [],
+     "problems": [
+      "name_ambiguous"
      ]
     },
     "44961": {
@@ -2303,6 +2327,13 @@
      ],
      "problems": [
       "lines_unjoined"
+     ]
+    },
+    "50065": {
+     "en": "Life Regeneration",
+     "lines": [],
+     "problems": [
+      "name_ambiguous"
      ]
     },
     "50624": {
@@ -2389,6 +2420,13 @@
      ],
      "problems": [
       "lines_unjoined"
+     ]
+    },
+    "57726": {
+     "en": "Life Regeneration",
+     "lines": [],
+     "problems": [
+      "name_ambiguous"
      ]
     },
     "5788": {
@@ -2518,41 +2556,21 @@
      "problems": [
       "lines_unjoined"
      ]
+    },
+    "9452": {
+     "en": "Life Regeneration",
+     "lines": [],
+     "problems": [
+      "name_ambiguous"
+     ]
     }
    }
   },
-  "pob_total": 5443,
+  "pob_total": 5459,
   "pob_tree_version": "1_0",
   "poe2db_only": 171,
   "poe2db_tree": "https://poe2db.tw/data/passive-skill-tree/1.0/data_{us,cn,tw}.json",
   "reason_ids": {
-   "from_node_page": [
-    "7753",
-    "7855",
-    "9654",
-    "12795",
-    "14354",
-    "17386",
-    "22820",
-    "30762",
-    "34570",
-    "44745",
-    "46213",
-    "48343",
-    "49123",
-    "49308",
-    "52660",
-    "55625",
-    "57253",
-    "57906",
-    "61559",
-    "61963",
-    "64768"
-   ],
-   "lines_from_page_unjoined": [
-    "12795",
-    "57253"
-   ],
    "name_differs": [
     "9994",
     "23710",
@@ -2572,6 +2590,7 @@
     "32151",
     "37787",
     "38545",
+    "38570",
     "41619",
     "51546"
    ],
@@ -2584,40 +2603,33 @@
     "15606",
     "23557",
     "23935",
-    "28408",
-    "29307",
+    "29066",
     "33229",
     "37078",
     "38263",
-    "38570",
     "40578",
-    "41401",
+    "46070",
+    "49819",
     "51749",
     "55375",
-    "58932"
+    "56857"
    ]
   },
   "reasons": {
-   "from_node_page": 21,
-   "lines_from_page_unjoined": 2,
    "name_differs": 4,
    "not_in_poe2db": 1,
    "stat_lines_differ": 2,
-   "zh_line_count_differs": 7,
-   "zh_numbers_differ": 19
+   "zh_line_count_differs": 8,
+   "zh_numbers_differ": 18
   },
   "zh_hans_from_pages": {
-   "Amulets": 12,
-   "Amulets+lines": 883,
-   "Ascendancy_class": 23,
-   "Ascendancy_class+lines": 225,
-   "node-page": 177,
-   "node-page+lines": 705
+   "Amulets+lines": 5,
+   "Ascendancy_class+lines": 5
   },
-  "zh_hans_from_previous_tree": 6519,
-  "zh_hans_from_zh_hant": 848
+  "zh_hans_from_previous_tree": 0,
+  "zh_hans_from_zh_hant": 2
  },
- "pob_commit": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+ "pob_commit": "cce19dded62c037ef570ebbcb7080dc18adb83cb",
  "terms_version": "poe2db-1.0",
  "uniques": {
   "ambiguous": 1,
@@ -2648,7 +2660,7 @@
    "Wylund's Stake"
   ],
   "pob_total": 497,
-  "poe2db_only": 14,
+  "poe2db_only": 17,
   "zh_hans_english_names": [],
   "zh_hans_from_zh_hant": 2
  }

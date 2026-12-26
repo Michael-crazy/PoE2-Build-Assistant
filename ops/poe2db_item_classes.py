@@ -34,11 +34,16 @@ POB_PAGES = {
     "Quarterstaff": "Quarterstaves", "Staff: Warstaff": "Quarterstaves", "Quiver": "Quivers", "Ring": "Rings",
     "Sceptre": "Sceptres", "Shield": "Shields", "Spear": "Spears", "Staff": "Staves", "Talisman": "Talismans",
     "TrapTool": "Traps", "Two Hand Axe": "Two_Hand_Axes", "Two Hand Mace": "Two_Hand_Maces",
-    "Two Hand Sword": "Two_Hand_Swords", "Wand": "Wands",
+    "Two Hand Sword": "Two_Hand_Swords", "Wand": "Wands", "Prospero's Coin": "Coin", "Trap": "Traps",
+    # PoB 0.28.0: shields are split by class ("Shield" is still the hub page's name).
+    "Crest Shield": "Crest_Shields", "Targe": "Targes", "Tower Shield": "Tower_Shields",
     # PoB types without a class page in the cache.
     "Fishing Rod": None, "Jewel: Radius": None, "Transcendent Limb": None,
     "Transcendent Limb: Transcendent Arm": None, "Transcendent Limb: Transcendent Leg": None,
 }
+
+# A class page titled only by its id in cn and tw -> (hub page, link) whose card header has the name.
+HUB_NAMES = {"Crest_Shields": ("Shields", "Crest_Shield")}
 
 
 def title(text):
@@ -53,6 +58,10 @@ def has_cjk(text):
 def page_names(cache, page, to_simplified):
     fetcher = poe2db_fetch.Fetcher(cache, offline=True)
     us, cn, tw = (title(fetcher.page(lang, page)) for lang in ("us", "cn", "tw"))
+    if page in HUB_NAMES and not has_cjk(cn) and not has_cjk(tw):
+        hub, link = HUB_NAMES[page]
+        header = re.compile(rf'<h5 class="card-header"><a href="{link}">([^<]+)</a>')
+        cn, tw = ((header.search(fetcher.page(lang, hub) or "") or [None, None])[1] for lang in ("cn", "tw"))
     if has_cjk(cn):
         return {"en": us, "zh_hans": cn, "zh_hant": tw if has_cjk(tw) else None, "source": "cn"}
     if has_cjk(tw):

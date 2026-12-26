@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Quivers",
     "file": "us/Quivers.html",
-    "fetched": "2026-12-20T11:29:26+08:00"
+    "fetched": "2026-12-26T21:44:35+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Quivers",
     "file": "cn/Quivers.html",
-    "fetched": "2026-12-20T11:29:30+08:00"
+    "fetched": "2026-12-26T21:44:39+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Quivers",
     "file": "tw/Quivers.html",
-    "fetched": "2026-12-20T11:29:34+08:00"
+    "fetched": "2026-12-26T21:44:44+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -37,57 +37,360 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 0,
-   "mods": 133,
+   "mismatches": 15,
+   "mods": 123,
    "socketables": 0,
    "base_types": 11,
    "uniques": 11,
    "page_entries": 138,
-   "pob_joined": 133,
+   "pob_joined": 123,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 352,
+   "pob_only": 358,
    "poecharm": {
     "mod_lines": {
      "agree": 22,
      "differ": 5,
-     "absent": 3
+     "absent": 2
     },
     "names": {
      "agree": 9,
      "differ": 1,
      "absent": 12
     }
+   },
+   "kept_from_previous": {
+    "mods": 3
    }
   }
  },
  "mods": {
-  "Dexterity1": {
-   "id": "Dexterity1",
+  "AbyssModFourCatKurgalSuffixManaCostEfficiency": {
+   "id": "AbyssModFourCatKurgalSuffixManaCostEfficiency",
    "family": [
-    "Dexterity"
+    "ManaCostEfficiency"
    ],
    "generation_type": "2",
-   "level": 1,
+   "level": 65,
    "en": [
-    "+# to Dexterity"
+    "#% increased Mana Cost Efficiency"
    ],
    "ranges": [
+    [
+     6.0,
+     10.0
+    ]
+   ],
+   "zh_hans": [
+    "魔力消耗效能提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%魔力消耗效用"
+   ],
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModQuiverAmanamuPrefixProjectileDamageCloseRange": {
+   "id": "AbyssModQuiverAmanamuPrefixProjectileDamageCloseRange",
+   "family": [
+    "ProjectileDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "Projectiles deal #% increased Damage with Hits against Enemies within 2m"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "投射物对 2 米内的敌人造成的击中伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投射物對距離2公尺內的敵人造成的擊中傷害"
+   ],
+   "affix": {
+    "en": "Amanamu's",
+    "zh_hans": "阿曼娜姆的",
+    "zh_hant": "阿姆那姆的"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModQuiverAmanamuSuffixProjectileCriticalHitDamageCloseRange": {
+   "id": "AbyssModQuiverAmanamuSuffixProjectileCriticalHitDamageCloseRange",
+   "family": [
+    "CriticalStrikeMultiplier"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Projectiles have #% increased Critical Damage Bonus against Enemies within 2m"
+   ],
+   "ranges": [
+    [
+     18.0,
+     26.0
+    ]
+   ],
+   "zh_hans": [
+    "投射物对 2 米内的敌人的暴击伤害加成提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投射物對2公尺內敵人的暴擊傷害加成"
+   ],
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModQuiverKurgalPrefixProjectileDamageFar": {
+   "id": "AbyssModQuiverKurgalPrefixProjectileDamageFar",
+   "family": [
+    "ProjectileDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "Projectiles deal #% increased Damage with Hits against Enemies further than 6m"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "投射物对 6 米外的敌人造成的击中伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投射物對距離超過6公尺的敵人造成的擊中傷害"
+   ],
+   "affix": {
+    "en": "Kurgal's",
+    "zh_hans": "古加尔的",
+    "zh_hant": "柯戈的"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModQuiverKurgalSuffixProjectileCriticalHitChanceFar": {
+   "id": "AbyssModQuiverKurgalSuffixProjectileCriticalHitChanceFar",
+   "family": [
+    "CriticalStrikeChanceIncrease"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Projectiles have #% increased Critical Hit Chance against Enemies further than 6m"
+   ],
+   "ranges": [
+    [
+     18.0,
+     26.0
+    ]
+   ],
+   "zh_hans": [
+    "投射物对 6 米外的敌人的暴击几率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投射物對距離超過6公尺的敵人暴擊機率"
+   ],
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModQuiverUlamanPrefixIncreasesToProjectileSpeedApplyToDamage": {
+   "id": "AbyssModQuiverUlamanPrefixIncreasesToProjectileSpeedApplyToDamage",
+   "family": [
+    "ProjectileDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "Increases and Reductions to Projectile Speed also apply to Damage with Bows"
+   ],
+   "ranges": [],
+   "zh_hans": [
+    "投射物速度的增幅和减益也会作用于弓类伤害"
+   ],
+   "zh_hant": [
+    "投射物速度增減也會套用於弓的傷害"
+   ],
+   "affix": {
+    "en": "Ulaman's",
+    "zh_hans": "乌拉曼的",
+    "zh_hant": "烏拉曼的"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModQuiverUlamanSuffixAttackCostConvertedToLifeCost": {
+   "id": "AbyssModQuiverUlamanSuffixAttackCostConvertedToLifeCost",
+   "family": [
+    "LifeCost"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% of Skill Mana Costs Converted to Life Costs"
+   ],
+   "ranges": [
+    [
+     10.0,
+     14.0
+    ]
+   ],
+   "zh_hans": [
+    "技能的魔力消耗的 #% 转化为生命消耗"
+   ],
+   "zh_hant": [
+    "#%技能魔力消耗轉換為生命消耗"
+   ],
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModQuiverUlamanSuffixChanceForExtraProjectilesWhileMoving": {
+   "id": "AbyssModQuiverUlamanSuffixChanceForExtraProjectilesWhileMoving",
+   "family": [
+    "AdditionalProjectiles"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Projectile Attacks have a #% chance to fire two additional Projectiles while moving"
+   ],
+   "ranges": [
+    [
+     8.0,
+     12.0
+    ]
+   ],
+   "zh_hans": [
+    "移动时，投射物攻击有 #% 的几率额外发射两个投射物"
+   ],
+   "zh_hant": [
+    "移動時，投射物攻擊有#%機率發射2個額外投射物"
+   ],
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AddedColdDamage1": {
+   "id": "AddedColdDamage1",
+   "family": [
+    "ColdDamage"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "en": [
+    "Adds # to # Cold damage to Attacks"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     2.0,
+     3.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础冰霜伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#冰冷傷害"
+   ],
+   "affix": {
+    "en": "Frosted",
+    "zh_hans": "结霜的",
+    "zh_hant": "結霜的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedColdDamage2": {
+   "id": "AddedColdDamage2",
+   "family": [
+    "ColdDamage"
+   ],
+   "generation_type": "1",
+   "level": 8,
+   "en": [
+    "Adds # to # Cold damage to Attacks"
+   ],
+   "ranges": [
+    [
+     3.0,
+     4.0
+    ],
     [
      5.0,
      8.0
     ]
    ],
    "zh_hans": [
-    "+# 敏捷"
+    "攻击附加 # - # 基础冰霜伤害"
    ],
    "zh_hant": [
-    "+#點敏捷"
+    "攻擊附加#至#冰冷傷害"
    ],
    "affix": {
-    "en": "of the Mongoose",
-    "zh_hans": "猫鼬之",
-    "zh_hant": "貓鼬之"
+    "en": "Chilled",
+    "zh_hans": "冰缓的",
+    "zh_hant": "冷凍的"
    },
    "sections": [
     "normal"
@@ -95,89 +398,110 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "Dexterity2": {
-   "id": "Dexterity2",
+  "AddedColdDamage3": {
+   "id": "AddedColdDamage3",
    "family": [
-    "Dexterity"
+    "ColdDamage"
    ],
-   "generation_type": "2",
-   "level": 11,
+   "generation_type": "1",
+   "level": 16,
    "en": [
-    "+# to Dexterity"
+    "Adds # to # Cold damage to Attacks"
+   ],
+   "ranges": [
+    [
+     5.0,
+     6.0
+    ],
+    [
+     9.0,
+     11.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础冰霜伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#冰冷傷害"
+   ],
+   "affix": {
+    "en": "Icy",
+    "zh_hans": "结冰的",
+    "zh_hant": "結冰的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedColdDamage4": {
+   "id": "AddedColdDamage4",
+   "family": [
+    "ColdDamage"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "en": [
+    "Adds # to # Cold damage to Attacks"
+   ],
+   "ranges": [
+    [
+     7.0,
+     8.0
+    ],
+    [
+     12.0,
+     14.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础冰霜伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#冰冷傷害"
+   ],
+   "affix": {
+    "en": "Frigid",
+    "zh_hans": "寒风的",
+    "zh_hant": "寒風的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedColdDamage5": {
+   "id": "AddedColdDamage5",
+   "family": [
+    "ColdDamage"
+   ],
+   "generation_type": "1",
+   "level": 46,
+   "en": [
+    "Adds # to # Cold damage to Attacks"
    ],
    "ranges": [
     [
      9.0,
-     12.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 敏捷"
-   ],
-   "zh_hant": [
-    "+#點敏捷"
-   ],
-   "affix": {
-    "en": "of the Lynx",
-    "zh_hans": "山猫之",
-    "zh_hant": "山貓之"
-   },
-   "sections": [
-    "normal",
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity3": {
-   "id": "Dexterity3",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 22,
-   "en": [
-    "+# to Dexterity"
-   ],
-   "ranges": [
+     10.0
+    ],
     [
-     13.0,
-     16.0
+     15.0,
+     17.0
     ]
    ],
    "zh_hans": [
-    "+# 敏捷"
+    "攻击附加 # - # 基础冰霜伤害"
    ],
    "zh_hant": [
-    "+#點敏捷"
+    "攻擊附加#至#冰冷傷害"
    ],
    "affix": {
-    "en": "of the Fox",
-    "zh_hans": "狐狸之",
-    "zh_hant": "狐狸之"
+    "en": "Freezing",
+    "zh_hans": "冰冻的",
+    "zh_hant": "急凍的"
    },
    "sections": [
     "normal"
@@ -185,89 +509,73 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "Dexterity4": {
-   "id": "Dexterity4",
+  "AddedColdDamage6": {
+   "id": "AddedColdDamage6",
    "family": [
-    "Dexterity"
+    "ColdDamage"
    ],
-   "generation_type": "2",
-   "level": 33,
+   "generation_type": "1",
+   "level": 54,
    "en": [
-    "+# to Dexterity"
+    "Adds # to # Cold damage to Attacks"
    ],
    "ranges": [
     [
-     17.0,
-     20.0
+     11.0,
+     13.0
+    ],
+    [
+     18.0,
+     21.0
     ]
    ],
    "zh_hans": [
-    "+# 敏捷"
+    "攻击附加 # - # 基础冰霜伤害"
    ],
    "zh_hant": [
-    "+#點敏捷"
+    "攻擊附加#至#冰冷傷害"
    ],
    "affix": {
-    "en": "of the Falcon",
-    "zh_hans": "猎鹰之",
-    "zh_hant": "獵鷹之"
+    "en": "Frozen",
+    "zh_hans": "冻结的",
+    "zh_hant": "冰凍"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "Dexterity5": {
-   "id": "Dexterity5",
+  "AddedColdDamage7": {
+   "id": "AddedColdDamage7",
    "family": [
-    "Dexterity"
+    "ColdDamage"
    ],
-   "generation_type": "2",
-   "level": 44,
+   "generation_type": "1",
+   "level": 60,
    "en": [
-    "+# to Dexterity"
+    "Adds # to # Cold damage to Attacks"
    ],
    "ranges": [
     [
-     21.0,
+     14.0,
+     15.0
+    ],
+    [
+     22.0,
      24.0
     ]
    ],
    "zh_hans": [
-    "+# 敏捷"
+    "攻击附加 # - # 基础冰霜伤害"
    ],
    "zh_hant": [
-    "+#點敏捷"
+    "攻擊附加#至#冰冷傷害"
    ],
    "affix": {
-    "en": "of the Panther",
-    "zh_hans": "豹之",
-    "zh_hant": "豹之"
+    "en": "Glaciated",
+    "zh_hans": "冰河的",
+    "zh_hant": "冰河的"
    },
    "sections": [
     "normal"
@@ -275,89 +583,480 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "Dexterity6": {
-   "id": "Dexterity6",
+  "AddedColdDamage8": {
+   "id": "AddedColdDamage8",
    "family": [
-    "Dexterity"
+    "ColdDamage"
    ],
-   "generation_type": "2",
-   "level": 55,
+   "generation_type": "1",
+   "level": 65,
    "en": [
-    "+# to Dexterity"
+    "Adds # to # Cold damage to Attacks"
    ],
    "ranges": [
     [
+     16.0,
+     20.0
+    ],
+    [
      25.0,
+     31.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础冰霜伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#冰冷傷害"
+   ],
+   "affix": {
+    "en": "Polar",
+    "zh_hans": "极地的",
+    "zh_hant": "極地的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedFireDamage1": {
+   "id": "AddedFireDamage1",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "en": [
+    "Adds # to # Fire damage to Attacks"
+   ],
+   "ranges": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础火焰伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#火焰傷害"
+   ],
+   "affix": {
+    "en": "Heated",
+    "zh_hans": "加热的",
+    "zh_hant": "加熱的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedFireDamage2": {
+   "id": "AddedFireDamage2",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 8,
+   "en": [
+    "Adds # to # Fire damage to Attacks"
+   ],
+   "ranges": [
+    [
+     3.0,
+     5.0
+    ],
+    [
+     6.0,
+     9.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础火焰伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#火焰傷害"
+   ],
+   "affix": {
+    "en": "Smouldering",
+    "zh_hans": "闷烧的",
+    "zh_hant": "悶燒的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedFireDamage3": {
+   "id": "AddedFireDamage3",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 16,
+   "en": [
+    "Adds # to # Fire damage to Attacks"
+   ],
+   "ranges": [
+    [
+     6.0,
+     8.0
+    ],
+    [
+     10.0,
+     13.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础火焰伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#火焰傷害"
+   ],
+   "affix": {
+    "en": "Smoking",
+    "zh_hans": "冒烟的",
+    "zh_hant": "冒煙的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedFireDamage4": {
+   "id": "AddedFireDamage4",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "en": [
+    "Adds # to # Fire damage to Attacks"
+   ],
+   "ranges": [
+    [
+     9.0,
+     11.0
+    ],
+    [
+     14.0,
+     17.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础火焰伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#火焰傷害"
+   ],
+   "affix": {
+    "en": "Burning",
+    "zh_hans": "燃烧的",
+    "zh_hant": "燃燒的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedFireDamage5": {
+   "id": "AddedFireDamage5",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 46,
+   "en": [
+    "Adds # to # Fire damage to Attacks"
+   ],
+   "ranges": [
+    [
+     12.0,
+     13.0
+    ],
+    [
+     18.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础火焰伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#火焰傷害"
+   ],
+   "affix": {
+    "en": "Flaming",
+    "zh_hans": "烈火的",
+    "zh_hant": "火焰的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedFireDamage6": {
+   "id": "AddedFireDamage6",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 54,
+   "en": [
+    "Adds # to # Fire damage to Attacks"
+   ],
+   "ranges": [
+    [
+     11.0,
+     16.0
+    ],
+    [
+     21.0,
+     26.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础火焰伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#火焰傷害"
+   ],
+   "affix": {
+    "en": "Scorching",
+    "zh_hans": "酷热的",
+    "zh_hant": "酷熱的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedFireDamage7": {
+   "id": "AddedFireDamage7",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "en": [
+    "Adds # to # Fire damage to Attacks"
+   ],
+   "ranges": [
+    [
+     13.0,
+     19.0
+    ],
+    [
+     27.0,
+     32.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础火焰伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#火焰傷害"
+   ],
+   "affix": {
+    "en": "Incinerating",
+    "zh_hans": "焚烧的",
+    "zh_hant": "焚燒的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedFireDamage8": {
+   "id": "AddedFireDamage8",
+   "family": [
+    "FireDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "Adds # to # Fire damage to Attacks"
+   ],
+   "ranges": [
+    [
+     20.0,
+     24.0
+    ],
+    [
+     33.0,
+     36.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础火焰伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#火焰傷害"
+   ],
+   "affix": {
+    "en": "Blasting",
+    "zh_hans": "爆破的",
+    "zh_hant": "爆破的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedLightningDamage1": {
+   "id": "AddedLightningDamage1",
+   "family": [
+    "LightningDamage"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "en": [
+    "Adds # to # Lightning damage to Attacks"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     4.0,
+     6.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础闪电伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#閃電傷害"
+   ],
+   "affix": {
+    "en": "Humming",
+    "zh_hans": "低鸣的",
+    "zh_hant": "低鳴的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedLightningDamage2": {
+   "id": "AddedLightningDamage2",
+   "family": [
+    "LightningDamage"
+   ],
+   "generation_type": "1",
+   "level": 8,
+   "en": [
+    "Adds # to # Lightning damage to Attacks"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础闪电伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#閃電傷害"
+   ],
+   "affix": {
+    "en": "Buzzing",
+    "zh_hans": "嗡嗡的",
+    "zh_hant": "嗡嗡的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedLightningDamage3": {
+   "id": "AddedLightningDamage3",
+   "family": [
+    "LightningDamage"
+   ],
+   "generation_type": "1",
+   "level": 16,
+   "en": [
+    "Adds # to # Lightning damage to Attacks"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     16.0,
+     22.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础闪电伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#閃電傷害"
+   ],
+   "affix": {
+    "en": "Snapping",
+    "zh_hans": "捕捉的",
+    "zh_hant": "捕捉的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedLightningDamage4": {
+   "id": "AddedLightningDamage4",
+   "family": [
+    "LightningDamage"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "en": [
+    "Adds # to # Lightning damage to Attacks"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ],
+    [
+     23.0,
      27.0
     ]
    ],
    "zh_hans": [
-    "+# 敏捷"
+    "攻击附加 # - # 基础闪电伤害"
    ],
    "zh_hant": [
-    "+#點敏捷"
+    "攻擊附加#至#閃電傷害"
    ],
    "affix": {
-    "en": "of the Leopard",
-    "zh_hans": "花豹之",
-    "zh_hant": "花豹之"
-   },
-   "sections": [
-    "normal",
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity7": {
-   "id": "Dexterity7",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 66,
-   "en": [
-    "+# to Dexterity"
-   ],
-   "ranges": [
-    [
-     28.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 敏捷"
-   ],
-   "zh_hant": [
-    "+#點敏捷"
-   ],
-   "affix": {
-    "en": "of the Jaguar",
-    "zh_hans": "美洲豹之",
-    "zh_hant": "美洲豹之"
+    "en": "Crackling",
+    "zh_hans": "劈哩啪啦的",
+    "zh_hant": "劈哩啪啦的"
    },
    "sections": [
     "normal"
@@ -365,32 +1064,147 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "Dexterity8": {
-   "id": "Dexterity8",
+  "AddedLightningDamage5": {
+   "id": "AddedLightningDamage5",
    "family": [
-    "Dexterity"
+    "LightningDamage"
    ],
-   "generation_type": "2",
-   "level": 74,
+   "generation_type": "1",
+   "level": 46,
    "en": [
-    "+# to Dexterity"
+    "Adds # to # Lightning damage to Attacks"
    ],
    "ranges": [
     [
-     31.0,
-     33.0
+     1.0,
+     1.0
+    ],
+    [
+     28.0,
+     32.0
     ]
    ],
    "zh_hans": [
-    "+# 敏捷"
+    "攻击附加 # - # 基础闪电伤害"
    ],
    "zh_hant": [
-    "+#點敏捷"
+    "攻擊附加#至#閃電傷害"
    ],
    "affix": {
-    "en": "of the Phantom",
-    "zh_hans": "幻影之",
-    "zh_hant": "幻影之"
+    "en": "Sparking",
+    "zh_hans": "火花的",
+    "zh_hant": "火花的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedLightningDamage6": {
+   "id": "AddedLightningDamage6",
+   "family": [
+    "LightningDamage"
+   ],
+   "generation_type": "1",
+   "level": 54,
+   "en": [
+    "Adds # to # Lightning damage to Attacks"
+   ],
+   "ranges": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     33.0,
+     40.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础闪电伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#閃電傷害"
+   ],
+   "affix": {
+    "en": "Arcing",
+    "zh_hans": "电弧的",
+    "zh_hant": "電弧的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedLightningDamage7": {
+   "id": "AddedLightningDamage7",
+   "family": [
+    "LightningDamage"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "en": [
+    "Adds # to # Lightning damage to Attacks"
+   ],
+   "ranges": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     41.0,
+     47.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础闪电伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#閃電傷害"
+   ],
+   "affix": {
+    "en": "Shocking",
+    "zh_hans": "感电的",
+    "zh_hant": "電震的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AddedLightningDamage8": {
+   "id": "AddedLightningDamage8",
+   "family": [
+    "LightningDamage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "Adds # to # Lightning damage to Attacks"
+   ],
+   "ranges": [
+    [
+     1.0,
+     3.0
+    ],
+    [
+     48.0,
+     59.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击附加 # - # 基础闪电伤害"
+   ],
+   "zh_hant": [
+    "攻擊附加#至#閃電傷害"
+   ],
+   "affix": {
+    "en": "Discharging",
+    "zh_hans": "放电的",
+    "zh_hant": "放電的"
    },
    "sections": [
     "normal"
@@ -731,920 +1545,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "AddedFireDamage1": {
-   "id": "AddedFireDamage1",
+  "AdditionalArrowChanceQuiver1": {
+   "id": "AdditionalArrowChanceQuiver1",
    "family": [
-    "FireDamage"
+    "AdditionalArrows"
    ],
-   "generation_type": "1",
-   "level": 1,
-   "en": [
-    "Adds # to # Fire damage to Attacks"
-   ],
-   "ranges": [
-    [
-     1.0,
-     2.0
-    ],
-    [
-     3.0,
-     3.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础火焰伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#火焰傷害"
-   ],
-   "affix": {
-    "en": "Heated",
-    "zh_hans": "加热的",
-    "zh_hant": "加熱的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedFireDamage2": {
-   "id": "AddedFireDamage2",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 8,
-   "en": [
-    "Adds # to # Fire damage to Attacks"
-   ],
-   "ranges": [
-    [
-     3.0,
-     5.0
-    ],
-    [
-     6.0,
-     9.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础火焰伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#火焰傷害"
-   ],
-   "affix": {
-    "en": "Smouldering",
-    "zh_hans": "闷烧的",
-    "zh_hant": "悶燒的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedFireDamage3": {
-   "id": "AddedFireDamage3",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "en": [
-    "Adds # to # Fire damage to Attacks"
-   ],
-   "ranges": [
-    [
-     6.0,
-     8.0
-    ],
-    [
-     10.0,
-     13.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础火焰伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#火焰傷害"
-   ],
-   "affix": {
-    "en": "Smoking",
-    "zh_hans": "冒烟的",
-    "zh_hant": "冒煙的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedFireDamage4": {
-   "id": "AddedFireDamage4",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 33,
-   "en": [
-    "Adds # to # Fire damage to Attacks"
-   ],
-   "ranges": [
-    [
-     9.0,
-     11.0
-    ],
-    [
-     14.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础火焰伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#火焰傷害"
-   ],
-   "affix": {
-    "en": "Burning",
-    "zh_hans": "燃烧的",
-    "zh_hant": "燃燒的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedFireDamage5": {
-   "id": "AddedFireDamage5",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
+   "generation_type": "2",
    "level": 46,
    "en": [
-    "Adds # to # Fire damage to Attacks"
+    "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
    ],
    "ranges": [
-    [
-     12.0,
-     13.0
-    ],
-    [
-     18.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础火焰伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#火焰傷害"
-   ],
-   "affix": {
-    "en": "Flaming",
-    "zh_hans": "烈火的",
-    "zh_hant": "火焰的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedFireDamage6": {
-   "id": "AddedFireDamage6",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "en": [
-    "Adds # to # Fire damage to Attacks"
-   ],
-   "ranges": [
-    [
-     11.0,
-     16.0
-    ],
-    [
-     21.0,
-     26.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础火焰伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#火焰傷害"
-   ],
-   "affix": {
-    "en": "Scorching",
-    "zh_hans": "酷热的",
-    "zh_hant": "酷熱的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedFireDamage7": {
-   "id": "AddedFireDamage7",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 60,
-   "en": [
-    "Adds # to # Fire damage to Attacks"
-   ],
-   "ranges": [
-    [
-     13.0,
-     19.0
-    ],
-    [
-     27.0,
-     32.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础火焰伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#火焰傷害"
-   ],
-   "affix": {
-    "en": "Incinerating",
-    "zh_hans": "焚烧的",
-    "zh_hant": "焚燒的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedFireDamage8": {
-   "id": "AddedFireDamage8",
-   "family": [
-    "FireDamage"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "Adds # to # Fire damage to Attacks"
-   ],
-   "ranges": [
-    [
-     20.0,
-     24.0
-    ],
-    [
-     33.0,
-     36.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础火焰伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#火焰傷害"
-   ],
-   "affix": {
-    "en": "Blasting",
-    "zh_hans": "爆破的",
-    "zh_hant": "爆破的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedColdDamage1": {
-   "id": "AddedColdDamage1",
-   "family": [
-    "ColdDamage"
-   ],
-   "generation_type": "1",
-   "level": 1,
-   "en": [
-    "Adds # to # Cold damage to Attacks"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ],
-    [
-     2.0,
-     3.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础冰霜伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#冰冷傷害"
-   ],
-   "affix": {
-    "en": "Frosted",
-    "zh_hans": "结霜的",
-    "zh_hant": "結霜的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedColdDamage2": {
-   "id": "AddedColdDamage2",
-   "family": [
-    "ColdDamage"
-   ],
-   "generation_type": "1",
-   "level": 8,
-   "en": [
-    "Adds # to # Cold damage to Attacks"
-   ],
-   "ranges": [
-    [
-     3.0,
-     4.0
-    ],
-    [
-     5.0,
-     8.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础冰霜伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#冰冷傷害"
-   ],
-   "affix": {
-    "en": "Chilled",
-    "zh_hans": "冰缓的",
-    "zh_hant": "冷凍的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedColdDamage3": {
-   "id": "AddedColdDamage3",
-   "family": [
-    "ColdDamage"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "en": [
-    "Adds # to # Cold damage to Attacks"
-   ],
-   "ranges": [
-    [
-     5.0,
-     6.0
-    ],
-    [
-     9.0,
-     11.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础冰霜伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#冰冷傷害"
-   ],
-   "affix": {
-    "en": "Icy",
-    "zh_hans": "结冰的",
-    "zh_hant": "結冰的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedColdDamage4": {
-   "id": "AddedColdDamage4",
-   "family": [
-    "ColdDamage"
-   ],
-   "generation_type": "1",
-   "level": 33,
-   "en": [
-    "Adds # to # Cold damage to Attacks"
-   ],
-   "ranges": [
-    [
-     7.0,
-     8.0
-    ],
-    [
-     12.0,
-     14.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础冰霜伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#冰冷傷害"
-   ],
-   "affix": {
-    "en": "Frigid",
-    "zh_hans": "寒风的",
-    "zh_hant": "寒風的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedColdDamage5": {
-   "id": "AddedColdDamage5",
-   "family": [
-    "ColdDamage"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "en": [
-    "Adds # to # Cold damage to Attacks"
-   ],
-   "ranges": [
-    [
-     9.0,
-     10.0
-    ],
-    [
-     15.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础冰霜伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#冰冷傷害"
-   ],
-   "affix": {
-    "en": "Freezing",
-    "zh_hans": "冰冻的",
-    "zh_hant": "急凍的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedColdDamage6": {
-   "id": "AddedColdDamage6",
-   "family": [
-    "ColdDamage"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "en": [
-    "Adds # to # Cold damage to Attacks"
-   ],
-   "ranges": [
-    [
-     11.0,
-     13.0
-    ],
-    [
-     18.0,
-     21.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础冰霜伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#冰冷傷害"
-   ],
-   "affix": {
-    "en": "Frozen",
-    "zh_hans": "冻结的",
-    "zh_hant": "冰凍"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedColdDamage7": {
-   "id": "AddedColdDamage7",
-   "family": [
-    "ColdDamage"
-   ],
-   "generation_type": "1",
-   "level": 60,
-   "en": [
-    "Adds # to # Cold damage to Attacks"
-   ],
-   "ranges": [
-    [
-     14.0,
-     15.0
-    ],
-    [
-     22.0,
-     24.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础冰霜伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#冰冷傷害"
-   ],
-   "affix": {
-    "en": "Glaciated",
-    "zh_hans": "冰河的",
-    "zh_hant": "冰河的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedColdDamage8": {
-   "id": "AddedColdDamage8",
-   "family": [
-    "ColdDamage"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "Adds # to # Cold damage to Attacks"
-   ],
-   "ranges": [
-    [
-     16.0,
-     20.0
-    ],
     [
      25.0,
-     31.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础冰霜伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#冰冷傷害"
-   ],
-   "affix": {
-    "en": "Polar",
-    "zh_hans": "极地的",
-    "zh_hant": "極地的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedLightningDamage1": {
-   "id": "AddedLightningDamage1",
-   "family": [
-    "LightningDamage"
-   ],
-   "generation_type": "1",
-   "level": 1,
-   "en": [
-    "Adds # to # Lightning damage to Attacks"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ],
-    [
-     4.0,
-     6.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础闪电伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#閃電傷害"
-   ],
-   "affix": {
-    "en": "Humming",
-    "zh_hans": "低鸣的",
-    "zh_hant": "低鳴的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedLightningDamage2": {
-   "id": "AddedLightningDamage2",
-   "family": [
-    "LightningDamage"
-   ],
-   "generation_type": "1",
-   "level": 8,
-   "en": [
-    "Adds # to # Lightning damage to Attacks"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ],
-    [
-     10.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础闪电伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#閃電傷害"
-   ],
-   "affix": {
-    "en": "Buzzing",
-    "zh_hans": "嗡嗡的",
-    "zh_hant": "嗡嗡的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedLightningDamage3": {
-   "id": "AddedLightningDamage3",
-   "family": [
-    "LightningDamage"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "en": [
-    "Adds # to # Lightning damage to Attacks"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ],
-    [
-     16.0,
-     22.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础闪电伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#閃電傷害"
-   ],
-   "affix": {
-    "en": "Snapping",
-    "zh_hans": "捕捉的",
-    "zh_hant": "捕捉的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedLightningDamage4": {
-   "id": "AddedLightningDamage4",
-   "family": [
-    "LightningDamage"
-   ],
-   "generation_type": "1",
-   "level": 33,
-   "en": [
-    "Adds # to # Lightning damage to Attacks"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ],
-    [
-     23.0,
-     27.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础闪电伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#閃電傷害"
-   ],
-   "affix": {
-    "en": "Crackling",
-    "zh_hans": "劈哩啪啦的",
-    "zh_hant": "劈哩啪啦的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedLightningDamage5": {
-   "id": "AddedLightningDamage5",
-   "family": [
-    "LightningDamage"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "en": [
-    "Adds # to # Lightning damage to Attacks"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ],
-    [
-     28.0,
-     32.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础闪电伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#閃電傷害"
-   ],
-   "affix": {
-    "en": "Sparking",
-    "zh_hans": "火花的",
-    "zh_hant": "火花的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedLightningDamage6": {
-   "id": "AddedLightningDamage6",
-   "family": [
-    "LightningDamage"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "en": [
-    "Adds # to # Lightning damage to Attacks"
-   ],
-   "ranges": [
-    [
-     1.0,
-     2.0
-    ],
-    [
-     33.0,
      40.0
     ]
    ],
    "zh_hans": [
-    "攻击附加 # - # 基础闪电伤害"
+    "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
    ],
    "zh_hant": [
-    "攻擊附加#至#閃電傷害"
+    "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
    ],
    "affix": {
-    "en": "Arcing",
-    "zh_hans": "电弧的",
-    "zh_hant": "電弧的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedLightningDamage7": {
-   "id": "AddedLightningDamage7",
-   "family": [
-    "LightningDamage"
-   ],
-   "generation_type": "1",
-   "level": 60,
-   "en": [
-    "Adds # to # Lightning damage to Attacks"
-   ],
-   "ranges": [
-    [
-     1.0,
-     2.0
-    ],
-    [
-     41.0,
-     47.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础闪电伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#閃電傷害"
-   ],
-   "affix": {
-    "en": "Shocking",
-    "zh_hans": "感电的",
-    "zh_hant": "電震的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AddedLightningDamage8": {
-   "id": "AddedLightningDamage8",
-   "family": [
-    "LightningDamage"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "Adds # to # Lightning damage to Attacks"
-   ],
-   "ranges": [
-    [
-     1.0,
-     3.0
-    ],
-    [
-     48.0,
-     59.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击附加 # - # 基础闪电伤害"
-   ],
-   "zh_hant": [
-    "攻擊附加#至#閃電傷害"
-   ],
-   "affix": {
-    "en": "Discharging",
-    "zh_hans": "放电的",
-    "zh_hant": "放電的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "GlobalProjectileSkillGemLevel1": {
-   "id": "GlobalProjectileSkillGemLevel1",
-   "family": [
-    "IncreaseSocketedGemLevel"
-   ],
-   "generation_type": "2",
-   "level": 5,
-   "en": [
-    "+# to Level of all Projectile Skills"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ]
-   ],
-   "zh_hans": [
-    "所有投射物技能等级 +#"
-   ],
-   "zh_hant": [
-    "+#全部投射物技能等級"
-   ],
-   "affix": {
-    "en": "of the Archer",
-    "zh_hans": "射手之",
-    "zh_hant": "弓箭手之"
+    "en": "of Surplus",
+    "zh_hans": "盈余之",
+    "zh_hant": "剩餘之"
    },
    "sections": [
     "normal"
@@ -1654,871 +1580,387 @@
    "previous": [
     {
      "en": [
-      "+# to Level of all Projectile Skills"
+      "+#% Surpassing chance to fire an additional Arrow"
      ],
      "zh_hans": [
-      "所有投射物技能等级 +#"
+      "+#% 的溢出几率发射一支额外箭矢"
      ],
      "zh_hant": [
-      "全部投射物技能等級+#"
+      "+#%滿溢機率發射額外一枚箭矢"
      ],
      "ranges": [
       [
-       1.0,
-       1.0
+       25.0,
+       40.0
       ]
      ]
     }
    ]
   },
-  "LifeGainedFromEnemyDeath1": {
-   "id": "LifeGainedFromEnemyDeath1",
+  "AdditionalArrowChanceQuiver2": {
+   "id": "AdditionalArrowChanceQuiver2",
    "family": [
-    "LifeGainedFromEnemyDeath"
+    "AdditionalArrows"
    ],
    "generation_type": "2",
-   "level": 1,
+   "level": 80,
    "en": [
-    "Gain # Life per enemy killed"
-   ],
-   "ranges": [
-    [
-     4.0,
-     6.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点生命"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#生命"
-   ],
-   "affix": {
-    "en": "of Success",
-    "zh_hans": "成功之",
-    "zh_hant": "成功之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LifeGainedFromEnemyDeath2": {
-   "id": "LifeGainedFromEnemyDeath2",
-   "family": [
-    "LifeGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "en": [
-    "Gain # Life per enemy killed"
-   ],
-   "ranges": [
-    [
-     7.0,
-     9.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点生命"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#生命"
-   ],
-   "affix": {
-    "en": "of Victory",
-    "zh_hans": "胜利之",
-    "zh_hant": "勝利之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LifeGainedFromEnemyDeath3": {
-   "id": "LifeGainedFromEnemyDeath3",
-   "family": [
-    "LifeGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 22,
-   "en": [
-    "Gain # Life per enemy killed"
-   ],
-   "ranges": [
-    [
-     10.0,
-     18.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点生命"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#生命"
-   ],
-   "affix": {
-    "en": "of Triumph",
-    "zh_hans": "凯旋之",
-    "zh_hant": "凱旋之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LifeGainedFromEnemyDeath4": {
-   "id": "LifeGainedFromEnemyDeath4",
-   "family": [
-    "LifeGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "en": [
-    "Gain # Life per enemy killed"
-   ],
-   "ranges": [
-    [
-     19.0,
-     28.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点生命"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#生命"
-   ],
-   "affix": {
-    "en": "of Conquest",
-    "zh_hans": "征服之",
-    "zh_hant": "征服之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LifeGainedFromEnemyDeath5": {
-   "id": "LifeGainedFromEnemyDeath5",
-   "family": [
-    "LifeGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 44,
-   "en": [
-    "Gain # Life per enemy killed"
-   ],
-   "ranges": [
-    [
-     29.0,
-     40.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点生命"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#生命"
-   ],
-   "affix": {
-    "en": "of Vanquishing",
-    "zh_hans": "称霸之",
-    "zh_hant": "征服之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LifeGainedFromEnemyDeath6": {
-   "id": "LifeGainedFromEnemyDeath6",
-   "family": [
-    "LifeGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "en": [
-    "Gain # Life per enemy killed"
+    "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
    ],
    "ranges": [
     [
      41.0,
-     53.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点生命"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#生命"
-   ],
-   "affix": {
-    "en": "of Valour",
-    "zh_hans": "勇气之",
-    "zh_hant": "勇氣之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ManaGainedFromEnemyDeath1": {
-   "id": "ManaGainedFromEnemyDeath1",
-   "family": [
-    "ManaGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 1,
-   "en": [
-    "Gain # Mana per enemy killed"
-   ],
-   "ranges": [
-    [
-     2.0,
-     3.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点魔力"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#魔力"
-   ],
-   "affix": {
-    "en": "of Absorption",
-    "zh_hans": "吸收之",
-    "zh_hant": "吸收之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ManaGainedFromEnemyDeath2": {
-   "id": "ManaGainedFromEnemyDeath2",
-   "family": [
-    "ManaGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 12,
-   "en": [
-    "Gain # Mana per enemy killed"
-   ],
-   "ranges": [
-    [
-     4.0,
-     5.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点魔力"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#魔力"
-   ],
-   "affix": {
-    "en": "of Osmosis",
-    "zh_hans": "逆渗透之",
-    "zh_hant": "逆滲透之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ManaGainedFromEnemyDeath3": {
-   "id": "ManaGainedFromEnemyDeath3",
-   "family": [
-    "ManaGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 23,
-   "en": [
-    "Gain # Mana per enemy killed"
-   ],
-   "ranges": [
-    [
-     6.0,
-     9.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点魔力"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#魔力"
-   ],
-   "affix": {
-    "en": "of Infusion",
-    "zh_hans": "灌输之",
-    "zh_hant": "注入之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ManaGainedFromEnemyDeath4": {
-   "id": "ManaGainedFromEnemyDeath4",
-   "family": [
-    "ManaGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 34,
-   "en": [
-    "Gain # Mana per enemy killed"
-   ],
-   "ranges": [
-    [
-     10.0,
-     14.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点魔力"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#魔力"
-   ],
-   "affix": {
-    "en": "of Enveloping",
-    "zh_hans": "裹挟之",
-    "zh_hant": "包覆之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ManaGainedFromEnemyDeath5": {
-   "id": "ManaGainedFromEnemyDeath5",
-   "family": [
-    "ManaGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 45,
-   "en": [
-    "Gain # Mana per enemy killed"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点魔力"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#魔力"
-   ],
-   "affix": {
-    "en": "of Consumption",
-    "zh_hans": "消耗之",
-    "zh_hant": "消耗之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ManaGainedFromEnemyDeath6": {
-   "id": "ManaGainedFromEnemyDeath6",
-   "family": [
-    "ManaGainedFromEnemyDeath"
-   ],
-   "generation_type": "2",
-   "level": 56,
-   "en": [
-    "Gain # Mana per enemy killed"
-   ],
-   "ranges": [
-    [
-     21.0,
-     27.0
-    ]
-   ],
-   "zh_hans": [
-    "每击败一名敌人获得 # 点魔力"
-   ],
-   "zh_hant": [
-    "每個被擊殺的敵人，獲得#魔力"
-   ],
-   "affix": {
-    "en": "of Siphoning",
-    "zh_hans": "虹吸之",
-    "zh_hant": "虹吸之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAttackSpeed1": {
-   "id": "IncreasedAttackSpeed1",
-   "family": [
-    "IncreasedAttackSpeed"
-   ],
-   "generation_type": "2",
-   "level": 1,
-   "en": [
-    "#% increased Attack Speed"
-   ],
-   "ranges": [
-    [
-     5.0,
-     7.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击速度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%攻擊速度"
-   ],
-   "affix": {
-    "en": "of Skill",
-    "zh_hans": "技巧之",
-    "zh_hant": "技巧之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAttackSpeed2": {
-   "id": "IncreasedAttackSpeed2",
-   "family": [
-    "IncreasedAttackSpeed"
-   ],
-   "generation_type": "2",
-   "level": 22,
-   "en": [
-    "#% increased Attack Speed"
-   ],
-   "ranges": [
-    [
-     8.0,
-     10.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击速度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%攻擊速度"
-   ],
-   "affix": {
-    "en": "of Ease",
-    "zh_hans": "轻松之",
-    "zh_hant": "輕鬆之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAttackSpeed3": {
-   "id": "IncreasedAttackSpeed3",
-   "family": [
-    "IncreasedAttackSpeed"
-   ],
-   "generation_type": "2",
-   "level": 37,
-   "en": [
-    "#% increased Attack Speed"
-   ],
-   "ranges": [
-    [
-     11.0,
-     13.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击速度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%攻擊速度"
-   ],
-   "affix": {
-    "en": "of Mastery",
-    "zh_hans": "成熟之",
-    "zh_hant": "成熟之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAttackSpeed4": {
-   "id": "IncreasedAttackSpeed4",
-   "family": [
-    "IncreasedAttackSpeed"
-   ],
-   "generation_type": "2",
-   "level": 60,
-   "en": [
-    "#% increased Attack Speed"
-   ],
-   "ranges": [
-    [
-     14.0,
-     16.0
-    ]
-   ],
-   "zh_hans": [
-    "攻击速度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%攻擊速度"
-   ],
-   "affix": {
-    "en": "of Renown",
-    "zh_hans": "声望之",
-    "zh_hant": "聲望之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAccuracy1": {
-   "id": "IncreasedAccuracy1",
-   "family": [
-    "IncreasedAccuracy"
-   ],
-   "generation_type": "1",
-   "level": 1,
-   "en": [
-    "+# to Accuracy Rating"
-   ],
-   "ranges": [
-    [
-     11.0,
-     32.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 命中值"
-   ],
-   "zh_hant": [
-    "+#命中值"
-   ],
-   "affix": {
-    "en": "Precise",
-    "zh_hans": "精确的",
-    "zh_hant": "精確的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAccuracy2": {
-   "id": "IncreasedAccuracy2",
-   "family": [
-    "IncreasedAccuracy"
-   ],
-   "generation_type": "1",
-   "level": 11,
-   "en": [
-    "+# to Accuracy Rating"
-   ],
-   "ranges": [
-    [
-     33.0,
      60.0
     ]
    ],
    "zh_hans": [
-    "+# 命中值"
+    "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
    ],
    "zh_hant": [
-    "+#命中值"
+    "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
    ],
    "affix": {
-    "en": "Reliable",
-    "zh_hans": "可靠的",
-    "zh_hant": "可靠的"
+    "en": "of Splintering",
+    "zh_hans": "碎片之",
+    "zh_hant": "分裂之"
    },
    "sections": [
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "+#% Surpassing chance to fire an additional Arrow"
+     ],
+     "zh_hans": [
+      "+#% 的溢出几率发射一支额外箭矢"
+     ],
+     "zh_hant": [
+      "+#%滿溢機率發射額外一枚箭矢"
+     ],
+     "ranges": [
+      [
+       41.0,
+       60.0
+      ]
+     ]
+    }
+   ]
   },
-  "IncreasedAccuracy3": {
-   "id": "IncreasedAccuracy3",
+  "AlloyChanceToChain1": {
+   "id": "AlloyChanceToChain1",
    "family": [
-    "IncreasedAccuracy"
+    "Chain"
    ],
-   "generation_type": "1",
-   "level": 18,
+   "generation_type": "2",
+   "level": 45,
    "en": [
-    "+# to Accuracy Rating"
+    "Projectile Attacks have #% chance to Chain"
    ],
    "ranges": [
     [
-     61.0,
-     84.0
+     25.0,
+     35.0
     ]
    ],
    "zh_hans": [
-    "+# 命中值"
+    "投射物攻击有 #% 几率连锁"
    ],
    "zh_hant": [
-    "+#命中值"
+    "投射物攻擊有#%機率會連鎖"
    ],
-   "affix": {
-    "en": "Focused",
-    "zh_hans": "专注的",
-    "zh_hant": "專注的"
-   },
    "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAccuracy4": {
-   "id": "IncreasedAccuracy4",
-   "family": [
-    "IncreasedAccuracy"
-   ],
-   "generation_type": "1",
-   "level": 26,
-   "en": [
-    "+# to Accuracy Rating"
-   ],
-   "ranges": [
-    [
-     85.0,
-     123.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 命中值"
-   ],
-   "zh_hant": [
-    "+#命中值"
-   ],
-   "affix": {
-    "en": "Deliberate",
-    "zh_hans": "从容的",
-    "zh_hant": "慎重之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAccuracy5": {
-   "id": "IncreasedAccuracy5",
-   "family": [
-    "IncreasedAccuracy"
-   ],
-   "generation_type": "1",
-   "level": 36,
-   "en": [
-    "+# to Accuracy Rating"
-   ],
-   "ranges": [
-    [
-     124.0,
-     167.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 命中值"
-   ],
-   "zh_hant": [
-    "+#命中值"
-   ],
-   "affix": {
-    "en": "Consistent",
-    "zh_hans": "如一的",
-    "zh_hant": "穩定之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAccuracy6": {
-   "id": "IncreasedAccuracy6",
-   "family": [
-    "IncreasedAccuracy"
-   ],
-   "generation_type": "1",
-   "level": 48,
-   "en": [
-    "+# to Accuracy Rating"
-   ],
-   "ranges": [
-    [
-     168.0,
-     236.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 命中值"
-   ],
-   "zh_hant": [
-    "+#命中值"
-   ],
-   "affix": {
-    "en": "Steady",
-    "zh_hans": "稳健的",
-    "zh_hant": "安穩的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAccuracy7": {
-   "id": "IncreasedAccuracy7",
-   "family": [
-    "IncreasedAccuracy"
-   ],
-   "generation_type": "1",
-   "level": 58,
-   "en": [
-    "+# to Accuracy Rating"
-   ],
-   "ranges": [
-    [
-     237.0,
-     346.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 命中值"
-   ],
-   "zh_hant": [
-    "+#命中值"
-   ],
-   "affix": {
-    "en": "Hunter's",
-    "zh_hans": "狩猎者的",
-    "zh_hant": "狩獵者的"
-   },
-   "sections": [
-    "normal",
-    "essence"
+    "perfect_essence"
    ],
    "essences": [
     {
-     "en": "Greater Essence of Battle",
-     "zh_hans": "强效激战精华",
-     "zh_hant": "高階戰鬥精髓",
-     "line": {
-      "en": [
-       "+# to Accuracy Rating"
-      ],
-      "zh_hans": [
-       "+# 命中值"
-      ],
-      "zh_hant": [
-       "+#命中值"
-      ],
-      "ranges": [
-       [
-        237.0,
-        346.0
-       ]
-      ]
-     }
+     "en": "Mystic Alloy",
+     "zh_hans": "神秘合金",
+     "zh_hant": "秘能合金"
     }
    ],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Chain an additional time"
+     ],
+     "zh_hans": [
+      "#% 的几率额外连锁一次"
+     ],
+     "zh_hant": [
+      "有#%機率額外連鎖一次"
+     ],
+     "ranges": [
+      [
+       25.0,
+       35.0
+      ]
+     ]
+    }
+   ]
   },
-  "IncreasedAccuracy8": {
-   "id": "IncreasedAccuracy8",
+  "ArrowPierceChance1": {
+   "id": "ArrowPierceChance1",
    "family": [
-    "IncreasedAccuracy"
+    "ChanceToPierce"
    ],
-   "generation_type": "1",
-   "level": 67,
+   "generation_type": "2",
+   "level": 11,
    "en": [
-    "+# to Accuracy Rating"
+    "+#% Surpassing chance to Pierce a target"
    ],
    "ranges": [
     [
-     347.0,
-     450.0
+     12.0,
+     14.0
     ]
    ],
    "zh_hans": [
-    "+# 命中值"
+    "穿透目标的溢出几率 +#%"
    ],
    "zh_hant": [
-    "+#命中值"
+    "有+#%滿溢機率穿透一個目標"
    ],
    "affix": {
-    "en": "Ranger's",
-    "zh_hans": "游侠的",
-    "zh_hant": "遊俠的"
+    "en": "of Piercing",
+    "zh_hans": "刺穿之",
+    "zh_hant": "刺穿之"
    },
    "sections": [
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       12.0,
+       14.0
+      ]
+     ]
+    }
+   ]
   },
-  "IncreasedAccuracy9": {
-   "id": "IncreasedAccuracy9",
+  "ArrowPierceChance2": {
+   "id": "ArrowPierceChance2",
    "family": [
-    "IncreasedAccuracy"
+    "ChanceToPierce"
    ],
-   "generation_type": "1",
-   "level": 76,
+   "generation_type": "2",
+   "level": 26,
    "en": [
-    "+# to Accuracy Rating"
+    "+#% Surpassing chance to Pierce a target"
    ],
    "ranges": [
     [
-     451.0,
-     550.0
+     15.0,
+     17.0
     ]
    ],
    "zh_hans": [
-    "+# 命中值"
+    "穿透目标的溢出几率 +#%"
    ],
    "zh_hant": [
-    "+#命中值"
+    "有+#%滿溢機率穿透一個目標"
    ],
    "affix": {
-    "en": "Amazon's",
-    "zh_hans": "亚马逊的",
-    "zh_hant": "亞馬遜的"
+    "en": "of Drilling",
+    "zh_hans": "钻取之",
+    "zh_hant": "訓練之"
    },
    "sections": [
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       15.0,
+       17.0
+      ]
+     ]
+    }
+   ]
+  },
+  "ArrowPierceChance3": {
+   "id": "ArrowPierceChance3",
+   "family": [
+    "ChanceToPierce"
+   ],
+   "generation_type": "2",
+   "level": 44,
+   "en": [
+    "+#% Surpassing chance to Pierce a target"
+   ],
+   "ranges": [
+    [
+     18.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "穿透目标的溢出几率 +#%"
+   ],
+   "zh_hant": [
+    "有+#%滿溢機率穿透一個目標"
+   ],
+   "affix": {
+    "en": "of Puncturing",
+    "zh_hans": "穿孔之",
+    "zh_hant": "穿孔之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       18.0,
+       20.0
+      ]
+     ]
+    }
+   ]
+  },
+  "ArrowPierceChance4": {
+   "id": "ArrowPierceChance4",
+   "family": [
+    "ChanceToPierce"
+   ],
+   "generation_type": "2",
+   "level": 61,
+   "en": [
+    "+#% Surpassing chance to Pierce a target"
+   ],
+   "ranges": [
+    [
+     21.0,
+     23.0
+    ]
+   ],
+   "zh_hans": [
+    "穿透目标的溢出几率 +#%"
+   ],
+   "zh_hant": [
+    "有+#%滿溢機率穿透一個目標"
+   ],
+   "affix": {
+    "en": "of Skewering",
+    "zh_hans": "穿钩之",
+    "zh_hant": "串起之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       21.0,
+       23.0
+      ]
+     ]
+    }
+   ]
+  },
+  "ArrowPierceChance5": {
+   "id": "ArrowPierceChance5",
+   "family": [
+    "ChanceToPierce"
+   ],
+   "generation_type": "2",
+   "level": 77,
+   "en": [
+    "+#% Surpassing chance to Pierce a target"
+   ],
+   "ranges": [
+    [
+     24.0,
+     26.0
+    ]
+   ],
+   "zh_hans": [
+    "穿透目标的溢出几率 +#%"
+   ],
+   "zh_hant": [
+    "有+#%滿溢機率穿透一個目標"
+   ],
+   "affix": {
+    "en": "of Penetrating",
+    "zh_hans": "穿透之",
+    "zh_hant": "穿透之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       24.0,
+       26.0
+      ]
+     ]
+    }
+   ]
   },
   "AttackCriticalStrikeChance1": {
    "id": "AttackCriticalStrikeChance1",
@@ -3030,761 +2472,130 @@
     }
    ]
   },
-  "ArrowPierceChance1": {
-   "id": "ArrowPierceChance1",
+  "CorruptionAllDamage1": {
+   "id": "CorruptionAllDamage1",
    "family": [
-    "ChanceToPierce"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "en": [
-    "+#% Surpassing chance to Pierce a target"
-   ],
-   "ranges": [
-    [
-     12.0,
-     14.0
-    ]
-   ],
-   "zh_hans": [
-    "穿透目标的溢出几率 +#%"
-   ],
-   "zh_hant": [
-    "有+#%滿溢機率穿透一個目標"
-   ],
-   "affix": {
-    "en": "of Piercing",
-    "zh_hans": "刺穿之",
-    "zh_hant": "刺穿之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua",
-   "previous": [
-    {
-     "en": [
-      "#% chance to Pierce an Enemy"
-     ],
-     "zh_hans": [
-      "#% 的几率穿透一个敌人"
-     ],
-     "zh_hant": [
-      "有#%機率穿透一個敵人"
-     ],
-     "ranges": [
-      [
-       12.0,
-       14.0
-      ]
-     ]
-    }
-   ]
-  },
-  "ArrowPierceChance2": {
-   "id": "ArrowPierceChance2",
-   "family": [
-    "ChanceToPierce"
-   ],
-   "generation_type": "2",
-   "level": 26,
-   "en": [
-    "+#% Surpassing chance to Pierce a target"
-   ],
-   "ranges": [
-    [
-     15.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "穿透目标的溢出几率 +#%"
-   ],
-   "zh_hant": [
-    "有+#%滿溢機率穿透一個目標"
-   ],
-   "affix": {
-    "en": "of Drilling",
-    "zh_hans": "钻取之",
-    "zh_hant": "訓練之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua",
-   "previous": [
-    {
-     "en": [
-      "#% chance to Pierce an Enemy"
-     ],
-     "zh_hans": [
-      "#% 的几率穿透一个敌人"
-     ],
-     "zh_hant": [
-      "有#%機率穿透一個敵人"
-     ],
-     "ranges": [
-      [
-       15.0,
-       17.0
-      ]
-     ]
-    }
-   ]
-  },
-  "ArrowPierceChance3": {
-   "id": "ArrowPierceChance3",
-   "family": [
-    "ChanceToPierce"
-   ],
-   "generation_type": "2",
-   "level": 44,
-   "en": [
-    "+#% Surpassing chance to Pierce a target"
-   ],
-   "ranges": [
-    [
-     18.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "穿透目标的溢出几率 +#%"
-   ],
-   "zh_hant": [
-    "有+#%滿溢機率穿透一個目標"
-   ],
-   "affix": {
-    "en": "of Puncturing",
-    "zh_hans": "穿孔之",
-    "zh_hant": "穿孔之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua",
-   "previous": [
-    {
-     "en": [
-      "#% chance to Pierce an Enemy"
-     ],
-     "zh_hans": [
-      "#% 的几率穿透一个敌人"
-     ],
-     "zh_hant": [
-      "有#%機率穿透一個敵人"
-     ],
-     "ranges": [
-      [
-       18.0,
-       20.0
-      ]
-     ]
-    }
-   ]
-  },
-  "ArrowPierceChance4": {
-   "id": "ArrowPierceChance4",
-   "family": [
-    "ChanceToPierce"
-   ],
-   "generation_type": "2",
-   "level": 61,
-   "en": [
-    "+#% Surpassing chance to Pierce a target"
-   ],
-   "ranges": [
-    [
-     21.0,
-     23.0
-    ]
-   ],
-   "zh_hans": [
-    "穿透目标的溢出几率 +#%"
-   ],
-   "zh_hant": [
-    "有+#%滿溢機率穿透一個目標"
-   ],
-   "affix": {
-    "en": "of Skewering",
-    "zh_hans": "穿钩之",
-    "zh_hant": "串起之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua",
-   "previous": [
-    {
-     "en": [
-      "#% chance to Pierce an Enemy"
-     ],
-     "zh_hans": [
-      "#% 的几率穿透一个敌人"
-     ],
-     "zh_hant": [
-      "有#%機率穿透一個敵人"
-     ],
-     "ranges": [
-      [
-       21.0,
-       23.0
-      ]
-     ]
-    }
-   ]
-  },
-  "ArrowPierceChance5": {
-   "id": "ArrowPierceChance5",
-   "family": [
-    "ChanceToPierce"
-   ],
-   "generation_type": "2",
-   "level": 77,
-   "en": [
-    "+#% Surpassing chance to Pierce a target"
-   ],
-   "ranges": [
-    [
-     24.0,
-     26.0
-    ]
-   ],
-   "zh_hans": [
-    "穿透目标的溢出几率 +#%"
-   ],
-   "zh_hant": [
-    "有+#%滿溢機率穿透一個目標"
-   ],
-   "affix": {
-    "en": "of Penetrating",
-    "zh_hans": "穿透之",
-    "zh_hant": "穿透之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua",
-   "previous": [
-    {
-     "en": [
-      "#% chance to Pierce an Enemy"
-     ],
-     "zh_hans": [
-      "#% 的几率穿透一个敌人"
-     ],
-     "zh_hant": [
-      "有#%機率穿透一個敵人"
-     ],
-     "ranges": [
-      [
-       24.0,
-       26.0
-      ]
-     ]
-    }
-   ]
-  },
-  "AdditionalArrowChanceQuiver1": {
-   "id": "AdditionalArrowChanceQuiver1",
-   "family": [
-    "AdditionalArrows"
-   ],
-   "generation_type": "2",
-   "level": 46,
-   "en": [
-    "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
-   ],
-   "ranges": [
-    [
-     25.0,
-     40.0
-    ]
-   ],
-   "zh_hans": [
-    "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
-   ],
-   "zh_hant": [
-    "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
-   ],
-   "affix": {
-    "en": "of Surplus",
-    "zh_hans": "盈余之",
-    "zh_hant": "剩餘之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua",
-   "previous": [
-    {
-     "en": [
-      "+#% Surpassing chance to fire an additional Arrow"
-     ],
-     "zh_hans": [
-      "+#% 的溢出几率发射一支额外箭矢"
-     ],
-     "zh_hant": [
-      "+#%滿溢機率發射額外一枚箭矢"
-     ],
-     "ranges": [
-      [
-       25.0,
-       40.0
-      ]
-     ]
-    }
-   ]
-  },
-  "AdditionalArrowChanceQuiver2": {
-   "id": "AdditionalArrowChanceQuiver2",
-   "family": [
-    "AdditionalArrows"
-   ],
-   "generation_type": "2",
-   "level": 80,
-   "en": [
-    "Bow Attacks have +#% Surpassing chance to fire an additional Projectile"
-   ],
-   "ranges": [
-    [
-     41.0,
-     60.0
-    ]
-   ],
-   "zh_hans": [
-    "弓类攻击有 +#% 的溢出几率发射一个额外投射物"
-   ],
-   "zh_hant": [
-    "弓攻擊擁有+#%滿溢機率發射一個額外投射物"
-   ],
-   "affix": {
-    "en": "of Splintering",
-    "zh_hans": "碎片之",
-    "zh_hant": "分裂之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua",
-   "previous": [
-    {
-     "en": [
-      "+#% Surpassing chance to fire an additional Arrow"
-     ],
-     "zh_hans": [
-      "+#% 的溢出几率发射一支额外箭矢"
-     ],
-     "zh_hant": [
-      "+#%滿溢機率發射額外一枚箭矢"
-     ],
-     "ranges": [
-      [
-       41.0,
-       60.0
-      ]
-     ]
-    }
-   ]
-  },
-  "ProjectileSpeed1": {
-   "id": "ProjectileSpeed1",
-   "family": [
-    "ProjectileSpeed"
-   ],
-   "generation_type": "1",
-   "level": 14,
-   "en": [
-    "#% increased Projectile Speed"
-   ],
-   "ranges": [
-    [
-     10.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "投射物速度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%投射物速度"
-   ],
-   "affix": {
-    "en": "Darting",
-    "zh_hans": "疾速的",
-    "zh_hant": "疾速的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ProjectileSpeed2": {
-   "id": "ProjectileSpeed2",
-   "family": [
-    "ProjectileSpeed"
-   ],
-   "generation_type": "1",
-   "level": 27,
-   "en": [
-    "#% increased Projectile Speed"
-   ],
-   "ranges": [
-    [
-     18.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "投射物速度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%投射物速度"
-   ],
-   "affix": {
-    "en": "Brisk",
-    "zh_hans": "轻快的",
-    "zh_hant": "輕快的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ProjectileSpeed3": {
-   "id": "ProjectileSpeed3",
-   "family": [
-    "ProjectileSpeed"
-   ],
-   "generation_type": "1",
-   "level": 41,
-   "en": [
-    "#% increased Projectile Speed"
-   ],
-   "ranges": [
-    [
-     26.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "投射物速度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%投射物速度"
-   ],
-   "affix": {
-    "en": "Quick",
-    "zh_hans": "快速的",
-    "zh_hant": "快速的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ProjectileSpeed4": {
-   "id": "ProjectileSpeed4",
-   "family": [
-    "ProjectileSpeed"
-   ],
-   "generation_type": "1",
-   "level": 55,
-   "en": [
-    "#% increased Projectile Speed"
-   ],
-   "ranges": [
-    [
-     31.0,
-     35.0
-    ]
-   ],
-   "zh_hans": [
-    "投射物速度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%投射物速度"
-   ],
-   "affix": {
-    "en": "Rapid",
-    "zh_hans": "急速的",
-    "zh_hant": "疾速的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ProjectileSpeed5": {
-   "id": "ProjectileSpeed5",
-   "family": [
-    "ProjectileSpeed"
-   ],
-   "generation_type": "1",
-   "level": 82,
-   "en": [
-    "#% increased Projectile Speed"
-   ],
-   "ranges": [
-    [
-     36.0,
-     40.0
-    ]
-   ],
-   "zh_hans": [
-    "投射物速度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%投射物速度"
-   ],
-   "affix": {
-    "en": "Nimble",
-    "zh_hans": "灵敏的",
-    "zh_hant": "靈活的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DamageWithBows1": {
-   "id": "DamageWithBows1",
-   "family": [
-    "DamageWithWeaponTypeSkill"
-   ],
-   "generation_type": "1",
-   "level": 1,
-   "en": [
-    "#% increased Damage with Bow Skills"
-   ],
-   "ranges": [
-    [
-     11.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "弓类技能伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%弓技能的傷害"
-   ],
-   "affix": {
-    "en": "Acute",
-    "zh_hans": "敏锐的",
-    "zh_hant": "急性的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DamageWithBows2": {
-   "id": "DamageWithBows2",
-   "family": [
-    "DamageWithWeaponTypeSkill"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "en": [
-    "#% increased Damage with Bow Skills"
-   ],
-   "ranges": [
-    [
-     21.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "弓类技能伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%弓技能的傷害"
-   ],
-   "affix": {
-    "en": "Trenchant",
-    "zh_hans": "尖刻的",
-    "zh_hant": "迷幻的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DamageWithBows3": {
-   "id": "DamageWithBows3",
-   "family": [
-    "DamageWithWeaponTypeSkill"
-   ],
-   "generation_type": "1",
-   "level": 33,
-   "en": [
-    "#% increased Damage with Bow Skills"
-   ],
-   "ranges": [
-    [
-     26.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "弓类技能伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%弓技能的傷害"
-   ],
-   "affix": {
-    "en": "Perforating",
-    "zh_hans": "凿击的",
-    "zh_hant": "穿孔的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DamageWithBows4": {
-   "id": "DamageWithBows4",
-   "family": [
-    "DamageWithWeaponTypeSkill"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "en": [
-    "#% increased Damage with Bow Skills"
-   ],
-   "ranges": [
-    [
-     31.0,
-     35.0
-    ]
-   ],
-   "zh_hans": [
-    "弓类技能伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%弓技能的傷害"
-   ],
-   "affix": {
-    "en": "Incisive",
-    "zh_hans": "锋尖的",
-    "zh_hant": "尖銳的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "DamageWithBows5": {
-   "id": "DamageWithBows5",
-   "family": [
-    "DamageWithWeaponTypeSkill"
-   ],
-   "generation_type": "1",
-   "level": 60,
-   "en": [
-    "#% increased Damage with Bow Skills"
-   ],
-   "ranges": [
-    [
-     36.0,
-     40.0
-    ]
-   ],
-   "zh_hans": [
-    "弓类技能伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%弓技能的傷害"
-   ],
-   "affix": {
-    "en": "Lacerating",
-    "zh_hans": "破空的",
-    "zh_hant": "撕裂的"
-   },
-   "sections": [
-    "normal",
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Hysteria",
-     "zh_hans": "浮夸精华",
-     "zh_hant": "浮誇精髓"
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "DamageWithBows6": {
-   "id": "DamageWithBows6",
-   "family": [
-    "DamageWithWeaponTypeSkill"
-   ],
-   "generation_type": "1",
-   "level": 81,
-   "en": [
-    "#% increased Damage with Bow Skills"
-   ],
-   "ranges": [
-    [
-     41.0,
-     45.0
-    ]
-   ],
-   "zh_hans": [
-    "弓类技能伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%弓技能的傷害"
-   ],
-   "affix": {
-    "en": "Impaling",
-    "zh_hans": "穿刺的",
-    "zh_hant": "穿刺的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "CorruptionIncreasedMana1": {
-   "id": "CorruptionIncreasedMana1",
-   "family": [
-    "IncreasedMana"
+    "AllDamage"
    ],
    "generation_type": "5",
    "level": 1,
    "en": [
-    "+# to maximum Mana"
+    "#% increased Damage"
    ],
    "ranges": [
     [
      20.0,
-     25.0
+     30.0
     ]
    ],
    "zh_hans": [
-    "+# 魔力上限"
+    "伤害提高 #%"
    ],
    "zh_hant": [
-    "+#最大魔力"
+    "增加#%傷害"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionChainFromTerrain1": {
+   "id": "CorruptionChainFromTerrain1",
+   "family": [
+    "ChainFromTerrain"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "Projectiles have #% chance to Chain an additional time from terrain"
+   ],
+   "ranges": [
+    [
+     10.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "投射物击中地形时有 #% 的几率额外连锁一次"
+   ],
+   "zh_hant": [
+    "投射物有#%機率從地形額外連鎖一次"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionChanceToPierce1": {
+   "id": "CorruptionChanceToPierce1",
+   "family": [
+    "ChanceToPierce"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "+#% Surpassing chance to Pierce a target"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "穿透目标的溢出几率 +#%"
+   ],
+   "zh_hant": [
+    "有+#%滿溢機率穿透一個目標"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua",
+   "previous": [
+    {
+     "en": [
+      "#% chance to Pierce an Enemy"
+     ],
+     "zh_hans": [
+      "#% 的几率穿透一个敌人"
+     ],
+     "zh_hant": [
+      "有#%機率穿透一個敵人"
+     ],
+     "ranges": [
+      [
+       20.0,
+       30.0
+      ]
+     ]
+    }
+   ]
+  },
+  "CorruptionCriticalStrikeMultiplier1": {
+   "id": "CorruptionCriticalStrikeMultiplier1",
+   "family": [
+    "CriticalStrikeMultiplier"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "#% increased Critical Damage Bonus"
+   ],
+   "ranges": [
+    [
+     15.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "暴击伤害加成提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%暴擊傷害加成"
    ],
    "sections": [
     "corrupted"
@@ -3820,27 +2631,27 @@
    "essences": [],
    "pob_file": "ModCorrupted.lua"
   },
-  "CorruptionAllDamage1": {
-   "id": "CorruptionAllDamage1",
+  "CorruptionIncreasedMana1": {
+   "id": "CorruptionIncreasedMana1",
    "family": [
-    "AllDamage"
+    "IncreasedMana"
    ],
    "generation_type": "5",
    "level": 1,
    "en": [
-    "#% increased Damage"
+    "+# to maximum Mana"
    ],
    "ranges": [
     [
      20.0,
-     30.0
+     25.0
     ]
    ],
    "zh_hans": [
-    "伤害提高 #%"
+    "+# 魔力上限"
    ],
    "zh_hant": [
-    "增加#%傷害"
+    "+#最大魔力"
    ],
    "sections": [
     "corrupted"
@@ -3869,34 +2680,6 @@
    ],
    "zh_hant": [
     "增加#%技能速度"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionCriticalStrikeMultiplier1": {
-   "id": "CorruptionCriticalStrikeMultiplier1",
-   "family": [
-    "CriticalStrikeMultiplier"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "#% increased Critical Damage Bonus"
-   ],
-   "ranges": [
-    [
-     15.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "暴击伤害加成提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%暴擊傷害加成"
    ],
    "sections": [
     "corrupted"
@@ -3959,340 +2742,6 @@
    ],
    "essences": [],
    "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionChanceToPierce1": {
-   "id": "CorruptionChanceToPierce1",
-   "family": [
-    "ChanceToPierce"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "+#% Surpassing chance to Pierce a target"
-   ],
-   "ranges": [
-    [
-     20.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "穿透目标的溢出几率 +#%"
-   ],
-   "zh_hant": [
-    "有+#%滿溢機率穿透一個目標"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua",
-   "previous": [
-    {
-     "en": [
-      "#% chance to Pierce an Enemy"
-     ],
-     "zh_hans": [
-      "#% 的几率穿透一个敌人"
-     ],
-     "zh_hant": [
-      "有#%機率穿透一個敵人"
-     ],
-     "ranges": [
-      [
-       20.0,
-       30.0
-      ]
-     ]
-    }
-   ]
-  },
-  "CorruptionChainFromTerrain1": {
-   "id": "CorruptionChainFromTerrain1",
-   "family": [
-    "ChainFromTerrain"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "Projectiles have #% chance to Chain an additional time from terrain"
-   ],
-   "ranges": [
-    [
-     10.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "投射物击中地形时有 #% 的几率额外连锁一次"
-   ],
-   "zh_hant": [
-    "投射物有#%機率從地形額外連鎖一次"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "AbyssModQuiverAmanamuPrefixProjectileDamageCloseRange": {
-   "id": "AbyssModQuiverAmanamuPrefixProjectileDamageCloseRange",
-   "family": [
-    "ProjectileDamage"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "Projectiles deal #% increased Damage with Hits against Enemies within 2m"
-   ],
-   "ranges": [
-    [
-     20.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "投射物对 2 米内的敌人造成的击中伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%投射物對距離2公尺內的敵人造成的擊中傷害"
-   ],
-   "affix": {
-    "en": "Amanamu's",
-    "zh_hans": "阿曼娜姆的",
-    "zh_hant": "阿姆那姆的"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModQuiverKurgalPrefixProjectileDamageFar": {
-   "id": "AbyssModQuiverKurgalPrefixProjectileDamageFar",
-   "family": [
-    "ProjectileDamage"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "Projectiles deal #% increased Damage with Hits against Enemies further than 6m"
-   ],
-   "ranges": [
-    [
-     20.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "投射物对 6 米外的敌人造成的击中伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%投射物對距離超過6公尺的敵人造成的擊中傷害"
-   ],
-   "affix": {
-    "en": "Kurgal's",
-    "zh_hans": "古加尔的",
-    "zh_hant": "柯戈的"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModQuiverAmanamuSuffixProjectileCriticalHitDamageCloseRange": {
-   "id": "AbyssModQuiverAmanamuSuffixProjectileCriticalHitDamageCloseRange",
-   "family": [
-    "CriticalStrikeMultiplier"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "Projectiles have #% increased Critical Damage Bonus against Enemies within 2m"
-   ],
-   "ranges": [
-    [
-     18.0,
-     26.0
-    ]
-   ],
-   "zh_hans": [
-    "投射物对 2 米内的敌人的暴击伤害加成提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%投射物對2公尺內敵人的暴擊傷害加成"
-   ],
-   "affix": {
-    "en": "of Amanamu",
-    "zh_hans": "阿曼娜姆之",
-    "zh_hant": "阿姆那姆之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModFourCatKurgalSuffixManaCostEfficiency": {
-   "id": "AbyssModFourCatKurgalSuffixManaCostEfficiency",
-   "family": [
-    "ManaCostEfficiency"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% increased Mana Cost Efficiency"
-   ],
-   "ranges": [
-    [
-     6.0,
-     10.0
-    ]
-   ],
-   "zh_hans": [
-    "魔力消耗效能提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%魔力消耗效用"
-   ],
-   "affix": {
-    "en": "of Kurgal",
-    "zh_hans": "古加尔之",
-    "zh_hant": "柯戈之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModQuiverKurgalSuffixProjectileCriticalHitChanceFar": {
-   "id": "AbyssModQuiverKurgalSuffixProjectileCriticalHitChanceFar",
-   "family": [
-    "CriticalStrikeChanceIncrease"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "Projectiles have #% increased Critical Hit Chance against Enemies further than 6m"
-   ],
-   "ranges": [
-    [
-     18.0,
-     26.0
-    ]
-   ],
-   "zh_hans": [
-    "投射物对 6 米外的敌人的暴击几率提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%投射物對距離超過6公尺的敵人暴擊機率"
-   ],
-   "affix": {
-    "en": "of Kurgal",
-    "zh_hans": "古加尔之",
-    "zh_hant": "柯戈之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModQuiverUlamanSuffixChanceForExtraProjectilesWhileMoving": {
-   "id": "AbyssModQuiverUlamanSuffixChanceForExtraProjectilesWhileMoving",
-   "family": [
-    "AdditionalProjectiles"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "Projectile Attacks have a #% chance to fire two additional Projectiles while moving"
-   ],
-   "ranges": [
-    [
-     8.0,
-     12.0
-    ]
-   ],
-   "zh_hans": [
-    "移动时，投射物攻击有 #% 的几率额外发射两个投射物"
-   ],
-   "zh_hant": [
-    "移動時，投射物攻擊有#%機率發射2個額外投射物"
-   ],
-   "affix": {
-    "en": "of Ulaman",
-    "zh_hans": "乌拉曼之",
-    "zh_hant": "烏拉曼之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModQuiverUlamanSuffixAttackCostConvertedToLifeCost": {
-   "id": "AbyssModQuiverUlamanSuffixAttackCostConvertedToLifeCost",
-   "family": [
-    "LifeCost"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% of Skill Mana Costs Converted to Life Costs"
-   ],
-   "ranges": [
-    [
-     10.0,
-     14.0
-    ]
-   ],
-   "zh_hans": [
-    "技能的魔力消耗的 #% 转化为生命消耗"
-   ],
-   "zh_hant": [
-    "#%技能魔力消耗轉換為生命消耗"
-   ],
-   "affix": {
-    "en": "of Ulaman",
-    "zh_hans": "乌拉曼之",
-    "zh_hant": "烏拉曼之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModQuiverUlamanPrefixIncreasesToProjectileSpeedApplyToDamage": {
-   "id": "AbyssModQuiverUlamanPrefixIncreasesToProjectileSpeedApplyToDamage",
-   "family": [
-    "ProjectileDamage"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "Increases and Reductions to Projectile Speed also apply to Damage with Bows"
-   ],
-   "ranges": [],
-   "zh_hans": [
-    "投射物速度的增幅和减益也会作用于弓类伤害"
-   ],
-   "zh_hant": [
-    "投射物速度增減也會套用於弓的傷害"
-   ],
-   "affix": {
-    "en": "Ulaman's",
-    "zh_hans": "乌拉曼的",
-    "zh_hant": "烏拉曼的"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
   },
   "CorruptionUpgradeAllDamage1": {
    "id": "CorruptionUpgradeAllDamage1",
@@ -4565,256 +3014,466 @@
    "essences": [],
    "pob_file": "ModItemExclusive.lua"
   },
-  "Strength2": {
-   "id": "Strength2",
+  "DamageWithBows1": {
+   "id": "DamageWithBows1",
    "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Intelligence2": {
-   "id": "Intelligence2",
-   "family": [
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength4": {
-   "id": "Strength4",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Intelligence4": {
-   "id": "Intelligence4",
-   "family": [
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedAccuracy7": {
-   "id": "LocalIncreasedAccuracy7",
-   "family": [
-    "IncreasedAccuracy"
+    "DamageWithWeaponTypeSkill"
    ],
    "generation_type": "1",
-   "level": 58,
+   "level": 1,
+   "en": [
+    "#% increased Damage with Bow Skills"
+   ],
+   "ranges": [
+    [
+     11.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "弓类技能伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%弓技能的傷害"
+   ],
+   "affix": {
+    "en": "Acute",
+    "zh_hans": "敏锐的",
+    "zh_hant": "急性的"
+   },
    "sections": [
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Battle",
-     "zh_hans": "强效激战精华",
-     "zh_hant": "高階戰鬥精髓",
-     "line": {
-      "en": [
-       "+# to Accuracy Rating"
-      ],
-      "zh_hans": [
-       "+# 命中值"
-      ],
-      "zh_hant": [
-       "+#命中值"
-      ],
-      "ranges": [
-       [
-        237.0,
-        346.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "Strength6": {
-   "id": "Strength6",
+  "DamageWithBows2": {
+   "id": "DamageWithBows2",
    "family": [
-    "Strength"
+    "DamageWithWeaponTypeSkill"
+   ],
+   "generation_type": "1",
+   "level": 16,
+   "en": [
+    "#% increased Damage with Bow Skills"
+   ],
+   "ranges": [
+    [
+     21.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "弓类技能伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%弓技能的傷害"
+   ],
+   "affix": {
+    "en": "Trenchant",
+    "zh_hans": "尖刻的",
+    "zh_hant": "迷幻的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DamageWithBows3": {
+   "id": "DamageWithBows3",
+   "family": [
+    "DamageWithWeaponTypeSkill"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "en": [
+    "#% increased Damage with Bow Skills"
+   ],
+   "ranges": [
+    [
+     26.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "弓类技能伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%弓技能的傷害"
+   ],
+   "affix": {
+    "en": "Perforating",
+    "zh_hans": "凿击的",
+    "zh_hant": "穿孔的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DamageWithBows4": {
+   "id": "DamageWithBows4",
+   "family": [
+    "DamageWithWeaponTypeSkill"
+   ],
+   "generation_type": "1",
+   "level": 46,
+   "en": [
+    "#% increased Damage with Bow Skills"
+   ],
+   "ranges": [
+    [
+     31.0,
+     35.0
+    ]
+   ],
+   "zh_hans": [
+    "弓类技能伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%弓技能的傷害"
+   ],
+   "affix": {
+    "en": "Incisive",
+    "zh_hans": "锋尖的",
+    "zh_hant": "尖銳的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DamageWithBows5": {
+   "id": "DamageWithBows5",
+   "family": [
+    "DamageWithWeaponTypeSkill"
+   ],
+   "generation_type": "1",
+   "level": 60,
+   "en": [
+    "#% increased Damage with Bow Skills"
+   ],
+   "ranges": [
+    [
+     36.0,
+     40.0
+    ]
+   ],
+   "zh_hans": [
+    "弓类技能伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%弓技能的傷害"
+   ],
+   "affix": {
+    "en": "Lacerating",
+    "zh_hans": "破空的",
+    "zh_hant": "撕裂的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "DamageWithBows6": {
+   "id": "DamageWithBows6",
+   "family": [
+    "DamageWithWeaponTypeSkill"
+   ],
+   "generation_type": "1",
+   "level": 81,
+   "en": [
+    "#% increased Damage with Bow Skills"
+   ],
+   "ranges": [
+    [
+     41.0,
+     45.0
+    ]
+   ],
+   "zh_hans": [
+    "弓类技能伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%弓技能的傷害"
+   ],
+   "affix": {
+    "en": "Impaling",
+    "zh_hans": "穿刺的",
+    "zh_hant": "穿刺的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity1": {
+   "id": "Dexterity1",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     5.0,
+     8.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Mongoose",
+    "zh_hans": "猫鼬之",
+    "zh_hant": "貓鼬之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity2": {
+   "id": "Dexterity2",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 11,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     9.0,
+     12.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Lynx",
+    "zh_hans": "山猫之",
+    "zh_hant": "山貓之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity3": {
+   "id": "Dexterity3",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 22,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     13.0,
+     16.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Fox",
+    "zh_hans": "狐狸之",
+    "zh_hant": "狐狸之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity4": {
+   "id": "Dexterity4",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 33,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     17.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Falcon",
+    "zh_hans": "猎鹰之",
+    "zh_hant": "獵鷹之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity5": {
+   "id": "Dexterity5",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 44,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     21.0,
+     24.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Panther",
+    "zh_hans": "豹之",
+    "zh_hant": "豹之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity6": {
+   "id": "Dexterity6",
+   "family": [
+    "Dexterity"
    ],
    "generation_type": "2",
    "level": 55,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     25.0,
+     27.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Leopard",
+    "zh_hans": "花豹之",
+    "zh_hant": "花豹之"
+   },
    "sections": [
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "Intelligence6": {
-   "id": "Intelligence6",
+  "Dexterity7": {
+   "id": "Dexterity7",
    "family": [
-    "Intelligence"
+    "Dexterity"
    ],
    "generation_type": "2",
-   "level": 55,
+   "level": 66,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     28.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Jaguar",
+    "zh_hans": "美洲豹之",
+    "zh_hant": "美洲豹之"
+   },
    "sections": [
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity8": {
+   "id": "Dexterity8",
+   "family": [
+    "Dexterity"
    ],
+   "generation_type": "2",
+   "level": 74,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     31.0,
+     33.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Phantom",
+    "zh_hans": "幻影之",
+    "zh_hant": "幻影之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "EssenceAbyssPrefix": {
@@ -4879,58 +3538,1047 @@
    ],
    "pob_file": "ModItem.lua"
   },
-  "AlloyChanceToChain1": {
-   "id": "AlloyChanceToChain1",
+  "GlobalProjectileSkillGemLevel1": {
+   "id": "GlobalProjectileSkillGemLevel1",
    "family": [
-    "Chain"
+    "IncreaseSocketedGemLevel"
    ],
    "generation_type": "2",
-   "level": 45,
+   "level": 5,
    "en": [
-    "Projectile Attacks have #% chance to Chain"
+    "+# to Level of all Projectile Skills"
    ],
    "ranges": [
     [
-     25.0,
-     35.0
+     1.0,
+     1.0
     ]
    ],
    "zh_hans": [
-    "投射物攻击有 #% 几率连锁"
+    "所有投射物技能等级 +#"
    ],
    "zh_hant": [
-    "投射物攻擊有#%機率會連鎖"
+    "+#全部投射物技能等級"
    ],
+   "affix": {
+    "en": "of the Archer",
+    "zh_hans": "射手之",
+    "zh_hant": "弓箭手之"
+   },
    "sections": [
-    "perfect_essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Mystic Alloy",
-     "zh_hans": "神秘合金",
-     "zh_hant": "秘能合金"
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua",
    "previous": [
     {
      "en": [
-      "#% chance to Chain an additional time"
+      "+# to Level of all Projectile Skills"
      ],
      "zh_hans": [
-      "#% 的几率额外连锁一次"
+      "所有投射物技能等级 +#"
      ],
      "zh_hant": [
-      "有#%機率額外連鎖一次"
+      "全部投射物技能等級+#"
      ],
      "ranges": [
       [
-       25.0,
-       35.0
+       1.0,
+       1.0
       ]
      ]
     }
    ]
+  },
+  "IncreasedAccuracy1": {
+   "id": "IncreasedAccuracy1",
+   "family": [
+    "IncreasedAccuracy"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "en": [
+    "+# to Accuracy Rating"
+   ],
+   "ranges": [
+    [
+     11.0,
+     32.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 命中值"
+   ],
+   "zh_hant": [
+    "+#命中值"
+   ],
+   "affix": {
+    "en": "Precise",
+    "zh_hans": "精确的",
+    "zh_hant": "精確的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAccuracy2": {
+   "id": "IncreasedAccuracy2",
+   "family": [
+    "IncreasedAccuracy"
+   ],
+   "generation_type": "1",
+   "level": 11,
+   "en": [
+    "+# to Accuracy Rating"
+   ],
+   "ranges": [
+    [
+     33.0,
+     60.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 命中值"
+   ],
+   "zh_hant": [
+    "+#命中值"
+   ],
+   "affix": {
+    "en": "Reliable",
+    "zh_hans": "可靠的",
+    "zh_hant": "可靠的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAccuracy3": {
+   "id": "IncreasedAccuracy3",
+   "family": [
+    "IncreasedAccuracy"
+   ],
+   "generation_type": "1",
+   "level": 18,
+   "en": [
+    "+# to Accuracy Rating"
+   ],
+   "ranges": [
+    [
+     61.0,
+     84.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 命中值"
+   ],
+   "zh_hant": [
+    "+#命中值"
+   ],
+   "affix": {
+    "en": "Focused",
+    "zh_hans": "专注的",
+    "zh_hant": "專注的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAccuracy4": {
+   "id": "IncreasedAccuracy4",
+   "family": [
+    "IncreasedAccuracy"
+   ],
+   "generation_type": "1",
+   "level": 26,
+   "en": [
+    "+# to Accuracy Rating"
+   ],
+   "ranges": [
+    [
+     85.0,
+     123.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 命中值"
+   ],
+   "zh_hant": [
+    "+#命中值"
+   ],
+   "affix": {
+    "en": "Deliberate",
+    "zh_hans": "从容的",
+    "zh_hant": "慎重之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAccuracy5": {
+   "id": "IncreasedAccuracy5",
+   "family": [
+    "IncreasedAccuracy"
+   ],
+   "generation_type": "1",
+   "level": 36,
+   "en": [
+    "+# to Accuracy Rating"
+   ],
+   "ranges": [
+    [
+     124.0,
+     167.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 命中值"
+   ],
+   "zh_hant": [
+    "+#命中值"
+   ],
+   "affix": {
+    "en": "Consistent",
+    "zh_hans": "如一的",
+    "zh_hant": "穩定之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAccuracy6": {
+   "id": "IncreasedAccuracy6",
+   "family": [
+    "IncreasedAccuracy"
+   ],
+   "generation_type": "1",
+   "level": 48,
+   "en": [
+    "+# to Accuracy Rating"
+   ],
+   "ranges": [
+    [
+     168.0,
+     236.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 命中值"
+   ],
+   "zh_hant": [
+    "+#命中值"
+   ],
+   "affix": {
+    "en": "Steady",
+    "zh_hans": "稳健的",
+    "zh_hant": "安穩的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAccuracy7": {
+   "id": "IncreasedAccuracy7",
+   "family": [
+    "IncreasedAccuracy"
+   ],
+   "generation_type": "1",
+   "level": 58,
+   "en": [
+    "+# to Accuracy Rating"
+   ],
+   "ranges": [
+    [
+     237.0,
+     346.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 命中值"
+   ],
+   "zh_hant": [
+    "+#命中值"
+   ],
+   "affix": {
+    "en": "Hunter's",
+    "zh_hans": "狩猎者的",
+    "zh_hant": "狩獵者的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAccuracy8": {
+   "id": "IncreasedAccuracy8",
+   "family": [
+    "IncreasedAccuracy"
+   ],
+   "generation_type": "1",
+   "level": 67,
+   "en": [
+    "+# to Accuracy Rating"
+   ],
+   "ranges": [
+    [
+     347.0,
+     450.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 命中值"
+   ],
+   "zh_hant": [
+    "+#命中值"
+   ],
+   "affix": {
+    "en": "Ranger's",
+    "zh_hans": "游侠的",
+    "zh_hant": "遊俠的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAccuracy9": {
+   "id": "IncreasedAccuracy9",
+   "family": [
+    "IncreasedAccuracy"
+   ],
+   "generation_type": "1",
+   "level": 76,
+   "en": [
+    "+# to Accuracy Rating"
+   ],
+   "ranges": [
+    [
+     451.0,
+     550.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 命中值"
+   ],
+   "zh_hant": [
+    "+#命中值"
+   ],
+   "affix": {
+    "en": "Amazon's",
+    "zh_hans": "亚马逊的",
+    "zh_hant": "亞馬遜的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAttackSpeed1": {
+   "id": "IncreasedAttackSpeed1",
+   "family": [
+    "IncreasedAttackSpeed"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "en": [
+    "#% increased Attack Speed"
+   ],
+   "ranges": [
+    [
+     5.0,
+     7.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%攻擊速度"
+   ],
+   "affix": {
+    "en": "of Skill",
+    "zh_hans": "技巧之",
+    "zh_hant": "技巧之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAttackSpeed2": {
+   "id": "IncreasedAttackSpeed2",
+   "family": [
+    "IncreasedAttackSpeed"
+   ],
+   "generation_type": "2",
+   "level": 22,
+   "en": [
+    "#% increased Attack Speed"
+   ],
+   "ranges": [
+    [
+     8.0,
+     10.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%攻擊速度"
+   ],
+   "affix": {
+    "en": "of Ease",
+    "zh_hans": "轻松之",
+    "zh_hant": "輕鬆之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAttackSpeed3": {
+   "id": "IncreasedAttackSpeed3",
+   "family": [
+    "IncreasedAttackSpeed"
+   ],
+   "generation_type": "2",
+   "level": 37,
+   "en": [
+    "#% increased Attack Speed"
+   ],
+   "ranges": [
+    [
+     11.0,
+     13.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%攻擊速度"
+   ],
+   "affix": {
+    "en": "of Mastery",
+    "zh_hans": "成熟之",
+    "zh_hant": "成熟之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedAttackSpeed4": {
+   "id": "IncreasedAttackSpeed4",
+   "family": [
+    "IncreasedAttackSpeed"
+   ],
+   "generation_type": "2",
+   "level": 60,
+   "en": [
+    "#% increased Attack Speed"
+   ],
+   "ranges": [
+    [
+     14.0,
+     16.0
+    ]
+   ],
+   "zh_hans": [
+    "攻击速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%攻擊速度"
+   ],
+   "affix": {
+    "en": "of Renown",
+    "zh_hans": "声望之",
+    "zh_hant": "聲望之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LifeGainedFromEnemyDeath1": {
+   "id": "LifeGainedFromEnemyDeath1",
+   "family": [
+    "LifeGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "en": [
+    "Gain # Life per enemy killed"
+   ],
+   "ranges": [
+    [
+     4.0,
+     6.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点生命"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#生命"
+   ],
+   "affix": {
+    "en": "of Success",
+    "zh_hans": "成功之",
+    "zh_hant": "成功之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LifeGainedFromEnemyDeath2": {
+   "id": "LifeGainedFromEnemyDeath2",
+   "family": [
+    "LifeGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 11,
+   "en": [
+    "Gain # Life per enemy killed"
+   ],
+   "ranges": [
+    [
+     7.0,
+     9.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点生命"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#生命"
+   ],
+   "affix": {
+    "en": "of Victory",
+    "zh_hans": "胜利之",
+    "zh_hant": "勝利之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LifeGainedFromEnemyDeath3": {
+   "id": "LifeGainedFromEnemyDeath3",
+   "family": [
+    "LifeGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 22,
+   "en": [
+    "Gain # Life per enemy killed"
+   ],
+   "ranges": [
+    [
+     10.0,
+     18.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点生命"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#生命"
+   ],
+   "affix": {
+    "en": "of Triumph",
+    "zh_hans": "凯旋之",
+    "zh_hant": "凱旋之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LifeGainedFromEnemyDeath4": {
+   "id": "LifeGainedFromEnemyDeath4",
+   "family": [
+    "LifeGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 33,
+   "en": [
+    "Gain # Life per enemy killed"
+   ],
+   "ranges": [
+    [
+     19.0,
+     28.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点生命"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#生命"
+   ],
+   "affix": {
+    "en": "of Conquest",
+    "zh_hans": "征服之",
+    "zh_hant": "征服之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LifeGainedFromEnemyDeath5": {
+   "id": "LifeGainedFromEnemyDeath5",
+   "family": [
+    "LifeGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 44,
+   "en": [
+    "Gain # Life per enemy killed"
+   ],
+   "ranges": [
+    [
+     29.0,
+     40.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点生命"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#生命"
+   ],
+   "affix": {
+    "en": "of Vanquishing",
+    "zh_hans": "称霸之",
+    "zh_hant": "征服之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LifeGainedFromEnemyDeath6": {
+   "id": "LifeGainedFromEnemyDeath6",
+   "family": [
+    "LifeGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "en": [
+    "Gain # Life per enemy killed"
+   ],
+   "ranges": [
+    [
+     41.0,
+     53.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点生命"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#生命"
+   ],
+   "affix": {
+    "en": "of Valour",
+    "zh_hans": "勇气之",
+    "zh_hant": "勇氣之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaGainedFromEnemyDeath1": {
+   "id": "ManaGainedFromEnemyDeath1",
+   "family": [
+    "ManaGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "en": [
+    "Gain # Mana per enemy killed"
+   ],
+   "ranges": [
+    [
+     2.0,
+     3.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点魔力"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#魔力"
+   ],
+   "affix": {
+    "en": "of Absorption",
+    "zh_hans": "吸收之",
+    "zh_hant": "吸收之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaGainedFromEnemyDeath2": {
+   "id": "ManaGainedFromEnemyDeath2",
+   "family": [
+    "ManaGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 12,
+   "en": [
+    "Gain # Mana per enemy killed"
+   ],
+   "ranges": [
+    [
+     4.0,
+     5.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点魔力"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#魔力"
+   ],
+   "affix": {
+    "en": "of Osmosis",
+    "zh_hans": "逆渗透之",
+    "zh_hant": "逆滲透之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaGainedFromEnemyDeath3": {
+   "id": "ManaGainedFromEnemyDeath3",
+   "family": [
+    "ManaGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 23,
+   "en": [
+    "Gain # Mana per enemy killed"
+   ],
+   "ranges": [
+    [
+     6.0,
+     9.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点魔力"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#魔力"
+   ],
+   "affix": {
+    "en": "of Infusion",
+    "zh_hans": "灌输之",
+    "zh_hant": "注入之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaGainedFromEnemyDeath4": {
+   "id": "ManaGainedFromEnemyDeath4",
+   "family": [
+    "ManaGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 34,
+   "en": [
+    "Gain # Mana per enemy killed"
+   ],
+   "ranges": [
+    [
+     10.0,
+     14.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点魔力"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#魔力"
+   ],
+   "affix": {
+    "en": "of Enveloping",
+    "zh_hans": "裹挟之",
+    "zh_hant": "包覆之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaGainedFromEnemyDeath5": {
+   "id": "ManaGainedFromEnemyDeath5",
+   "family": [
+    "ManaGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 45,
+   "en": [
+    "Gain # Mana per enemy killed"
+   ],
+   "ranges": [
+    [
+     15.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点魔力"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#魔力"
+   ],
+   "affix": {
+    "en": "of Consumption",
+    "zh_hans": "消耗之",
+    "zh_hant": "消耗之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ManaGainedFromEnemyDeath6": {
+   "id": "ManaGainedFromEnemyDeath6",
+   "family": [
+    "ManaGainedFromEnemyDeath"
+   ],
+   "generation_type": "2",
+   "level": 56,
+   "en": [
+    "Gain # Mana per enemy killed"
+   ],
+   "ranges": [
+    [
+     21.0,
+     27.0
+    ]
+   ],
+   "zh_hans": [
+    "每击败一名敌人获得 # 点魔力"
+   ],
+   "zh_hant": [
+    "每個被擊殺的敵人，獲得#魔力"
+   ],
+   "affix": {
+    "en": "of Siphoning",
+    "zh_hans": "虹吸之",
+    "zh_hant": "虹吸之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ProjectileSpeed1": {
+   "id": "ProjectileSpeed1",
+   "family": [
+    "ProjectileSpeed"
+   ],
+   "generation_type": "1",
+   "level": 14,
+   "en": [
+    "#% increased Projectile Speed"
+   ],
+   "ranges": [
+    [
+     10.0,
+     17.0
+    ]
+   ],
+   "zh_hans": [
+    "投射物速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投射物速度"
+   ],
+   "affix": {
+    "en": "Darting",
+    "zh_hans": "疾速的",
+    "zh_hant": "疾速的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ProjectileSpeed2": {
+   "id": "ProjectileSpeed2",
+   "family": [
+    "ProjectileSpeed"
+   ],
+   "generation_type": "1",
+   "level": 27,
+   "en": [
+    "#% increased Projectile Speed"
+   ],
+   "ranges": [
+    [
+     18.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "投射物速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投射物速度"
+   ],
+   "affix": {
+    "en": "Brisk",
+    "zh_hans": "轻快的",
+    "zh_hant": "輕快的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ProjectileSpeed3": {
+   "id": "ProjectileSpeed3",
+   "family": [
+    "ProjectileSpeed"
+   ],
+   "generation_type": "1",
+   "level": 41,
+   "en": [
+    "#% increased Projectile Speed"
+   ],
+   "ranges": [
+    [
+     26.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "投射物速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投射物速度"
+   ],
+   "affix": {
+    "en": "Quick",
+    "zh_hans": "快速的",
+    "zh_hant": "快速的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ProjectileSpeed4": {
+   "id": "ProjectileSpeed4",
+   "family": [
+    "ProjectileSpeed"
+   ],
+   "generation_type": "1",
+   "level": 55,
+   "en": [
+    "#% increased Projectile Speed"
+   ],
+   "ranges": [
+    [
+     31.0,
+     35.0
+    ]
+   ],
+   "zh_hans": [
+    "投射物速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投射物速度"
+   ],
+   "affix": {
+    "en": "Rapid",
+    "zh_hans": "急速的",
+    "zh_hant": "疾速的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ProjectileSpeed5": {
+   "id": "ProjectileSpeed5",
+   "family": [
+    "ProjectileSpeed"
+   ],
+   "generation_type": "1",
+   "level": 82,
+   "en": [
+    "#% increased Projectile Speed"
+   ],
+   "ranges": [
+    [
+     36.0,
+     40.0
+    ]
+   ],
+   "zh_hans": [
+    "投射物速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%投射物速度"
+   ],
+   "affix": {
+    "en": "Nimble",
+    "zh_hans": "灵敏的",
+    "zh_hant": "靈活的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
   }
  },
  "socketables": {},
@@ -5368,14 +5016,14 @@
    ],
    "previous": [
     {
-     "en": "local display triggers level x toad on kill [1]",
-     "zh_hans": "local display triggers level x toad on kill [1]",
-     "zh_hant": "local display triggers level x toad on kill [1]"
-    },
-    {
      "en": "#% increased Poison Duration",
      "zh_hans": "中毒持续时间延长 #%",
      "zh_hant": "增加#%中毒持續時間"
+    },
+    {
+     "en": "local display triggers level x toad on kill [1]",
+     "zh_hans": "local display triggers level x toad on kill [1]",
+     "zh_hant": "local display triggers level x toad on kill [1]"
     }
    ]
   },
@@ -5441,11 +5089,6 @@
      "zh_hant": "召喚物的復甦速度加快#%"
     },
     {
-     "en": "#% increased Reservation Efficiency of Minion Skills",
-     "zh_hans": "召唤生物技能的保留效能提高 #%",
-     "zh_hant": "召喚物技能增加#%保留效用"
-    },
-    {
      "en": "Bow Attacks Sacrifice a random Reviving Minion to fire # additional Arrows",
      "zh_hans": "弓类攻击献祭一个随机的可复活召唤生物，并额外发射 # 支箭矢",
      "zh_hant": "弓攻擊會獻祭一名隨機的復甦召喚物以發射#枚額外箭矢"
@@ -5459,6 +5102,11 @@
      "en": "Bow Attacks that Sacrifice a Minion Gain #% of Damage as Extra Physical Damage",
      "zh_hans": "献祭召唤生物的弓类攻击获得等同于 #% 伤害的额外物理伤害",
      "zh_hant": "獻祭了一名召喚物的弓攻擊會獲得等同於#%傷害的額外物理傷害"
+    },
+    {
+     "en": "#% increased Reservation Efficiency of Minion Skills",
+     "zh_hans": "召唤生物技能的保留效能提高 #%",
+     "zh_hant": "召喚物技能增加#%保留效用"
     }
    ],
    "previous": [

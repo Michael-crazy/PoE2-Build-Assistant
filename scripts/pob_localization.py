@@ -397,7 +397,7 @@ DERIVED_SUFFIX = "-opposite"
 # ("冷却回复速度提高 #%" / "冷却回复速度降低 #%"). Only one such word on each side.
 _OPPOSITE_EN = {"increased": "reduced", "reduced": "increased", "more": "less", "less": "more"}
 _OPPOSITE_ZH = {"zh_hans": {"提高": "降低", "降低": "提高", "增加": "减少", "减少": "增加", "加快": "减慢", "减慢": "加快",
-                            "总增": "总降", "总降": "总增"},
+                            "总增": "总降", "总降": "总增", "延长": "缩短", "缩短": "延长"},
                 "zh_hant": {"提高": "降低", "降低": "提高", "增加": "減少", "減少": "增加", "加快": "減慢", "減慢": "加快",
                             "總增": "總降", "總降": "總增"}}
 
@@ -618,10 +618,112 @@ def build_classes(pob_classes, db):
     return table, {"pob_total": len(pob_classes), "matched": len(table), "unjoined": unjoined}
 
 
+_RAW_TREE_STAT = re.compile(r"[ -Z\\^-~]+ \[-?\d+\]|[a-z0-9%+]+(?:_[a-z0-9%+]+)+")  # a stat without a text: "can see monster categories [1]"
+
+
+def _drop_extra_lines(stats, count):
+    """A localized node's stats without the lines its English node lacks: raw stats, then (only while
+    there are more than `count`) the note 需要<ascendancy notable> of the nodes that notable opens.
+    PoE2DB's cn tree file has both since 2026-12-26."""
+    stats = [s for s in stats if not _RAW_TREE_STAT.fullmatch(s.strip())]
+    while len(stats) > count and stats[-1].startswith("需要"):
+        stats = stats[:-1]
+    return stats
+
+
 def load_poe2db_tree(tree_dir):
     """PoE2DB passive tree data (/data/passive-skill-tree/<ver>/data_<lang>.json) for us/cn/tw."""
-    return {lang: json.loads((Path(tree_dir) / f"data_{code}.json").read_text(encoding="utf-8"))
-            for lang, code in (("en", "us"), ("zh_hans", "cn"), ("zh_hant", "tw"))}
+    db = {lang: json.loads((Path(tree_dir) / f"data_{code}.json").read_text(encoding="utf-8"))
+          for lang, code in (("en", "us"), ("zh_hans", "cn"), ("zh_hant", "tw"))}
+    for lang in ("zh_hans", "zh_hant"):
+        for ident, node in db[lang]["nodes"].items():
+            us = db["en"]["nodes"].get(ident)
+            if us and node.get("stats") and len(node["stats"]) != len(us.get("stats", [])):
+                node["stats"] = _drop_extra_lines(node["stats"], len(us.get("stats", [])))
+    _align_cn_lines(db["en"]["nodes"], db["zh_hans"]["nodes"])
+    return db
+
+
+_STAT_KEYWORD = re.compile(r"\[([^\]|]+)(?:\|[^\]]*)?\]")
+
+
+_DAMAGE_WORDS = {"fire": "火焰", "cold": "冰霜", "lightning": "闪电", "chaos": "混沌", "physical": "物理"}
+
+
+def _stat_signature(stat):
+    """What a stat has in every language: its numbers, the ids of its [Keyword|shown text] marks and the
+    damage types it names."""
+    text = _plain(stat)
+    return (Counter(v.lstrip("+-") for v in _VALUE.findall(text)), Counter(_STAT_KEYWORD.findall(stat)),
+            Counter(en for en, zh in _DAMAGE_WORDS.items() if zh in text or re.search(rf"\b{en}\b", text, re.I)))
+
+
+def _stat_distance(a, b):
+    return sum(5 * sum(((x - y) + (y - x)).values()) if i == 0 else sum(((x - y) + (y - x)).values())
+               for i, (x, y) in enumerate(zip(a, b)))
+
+
+def _align_cn_lines(us_nodes, cn_nodes):
+    """Put the cn nodes' stats in the us order. Since 2026-12-26 the cn tree file lists a node's stats in
+    another order, so position alone would give a line its neighbour's text. One-line nodes pair up by
+    themselves; in the others a line is paired by a wording already paired elsewhere, then by its numbers
+    and keyword ids where one pairing is clearly the nearest, then as the last one left. A line that cannot
+    be told apart keeps its English text (counted as unjoined, never guessed). Returns the unpaired lines."""
+    def key(stat):
+        return number_key(_plain(stat))
+
+    def shape(stat):
+        return _VALUE.sub("#", _plain(stat)).strip()
+
+    known, todo = defaultdict(set), {}
+    for ident, us in us_nodes.items():
+        cn = cn_nodes.get(ident)
+        us_stats, cn_stats = us.get("stats") or [], (cn or {}).get("stats") or []
+        if not us_stats or len(us_stats) != len(cn_stats) or not any(map(_CJK.search, cn_stats)):
+            continue
+        if len(us_stats) == 1:
+            known[key(us_stats[0])].add(shape(cn_stats[0]))
+        else:
+            todo[ident] = ({i: None for i in range(len(us_stats))}, set(range(len(cn_stats))))
+
+    def pair(ident, i, j):
+        slots, free = todo[ident]
+        slots[i] = j
+        free.discard(j)
+        known[key(us_nodes[ident]["stats"][i])].add(shape(cn_nodes[ident]["stats"][j]))
+
+    changed = True
+    while changed:
+        changed = False
+        for ident, (slots, free) in todo.items():
+            us_stats, cn_stats = us_nodes[ident]["stats"], cn_nodes[ident]["stats"]
+            for i in [i for i, j in slots.items() if j is None]:
+                hits = [j for j in free if shape(cn_stats[j]) in known.get(key(us_stats[i]), ())
+                        and _stat_signature(cn_stats[j])[0] == _stat_signature(us_stats[i])[0]]
+                if len({cn_stats[j] for j in hits}) == 1:
+                    pair(ident, i, hits[0])
+                    changed = True
+            open_slots = [i for i, j in slots.items() if j is None]
+            if len(open_slots) == 1:
+                pair(ident, open_slots[0], next(iter(free)))
+                changed = True
+                continue
+            signs = {j: _stat_signature(cn_stats[j]) for j in free}
+            distance = {(i, j): _stat_distance(_stat_signature(us_stats[i]), signs[j]) for i in open_slots for j in free}
+            for i in open_slots:
+                j = min(free, key=lambda j: distance[i, j]) if free else None
+                if j is None or j not in free:
+                    continue
+                others = [distance[i, k] for k in signs if k != j] + [distance[k, j] for k in open_slots if k != i]
+                if distance[i, j] < min(others, default=distance[i, j] + 1):
+                    pair(ident, i, j)
+                    changed = True
+    unpaired = []
+    for ident, (slots, _free) in todo.items():
+        us_stats, cn_stats = us_nodes[ident]["stats"], cn_nodes[ident]["stats"]
+        cn_nodes[ident]["stats"] = [us_stats[i] if j is None else cn_stats[j] for i, j in sorted(slots.items())]
+        unpaired += [(ident, us_stats[i]) for i, j in slots.items() if j is None]
+    return unpaired
 
 
 def overlay_tree_pages(db, pages):
@@ -637,7 +739,10 @@ def overlay_tree_pages(db, pages):
     for ident, node in us_nodes.items():
         cn = cn_nodes.get(ident)
         name = _plain(node.get("name") or "")
-        if cn is None or not name or _CJK.search(cn.get("name") or ""):
+        if cn is None or not name:
+            continue
+        named = bool(_CJK.search(cn.get("name") or ""))
+        if named and all(_CJK.search(stat) for stat in cn.get("stats", [])):
             continue
         entry = pages.get("nodes", {}).get(str(ident))
         if not entry and node.get("ascendancyName"):
@@ -647,8 +752,12 @@ def overlay_tree_pages(db, pages):
             entry = pages.get("notables", {}).get(name)
         if not entry or entry.get("en") != name or not _CJK.search(entry.get("zh_hans") or ""):
             continue
-        new = dict(cn, name=entry["zh_hans"])
+        new = dict(cn) if named else dict(cn, name=entry["zh_hans"])
         stats = _page_stats([_plain(stat) for stat in node.get("stats", [])], entry)
+        if named and stats and len(stats) == len(cn["stats"]):  # only the lines the tree file left English
+            stats = [have if _CJK.search(have) else page for have, page in zip(cn["stats"], stats)]
+        elif named:
+            continue
         if stats:
             new["stats"] = stats
         counts[entry.get("source", "pages") + ("+lines" if stats else "")] += 1
@@ -737,7 +846,7 @@ def _zh_template(en_line, zh_line):
     return _zh_template_words(en_line, zh_line) or _zh_template_unit(en_line, zh_line, en_values)
 
 
-_PER_ONE = re.compile(r"(?<=每)1(?![\d.%])")
+_PER_ONE = re.compile(r"(?:(?<=每)|(?<=每有 )|(?<=每消耗 ))1(?![\d.%])")
 _ONE = re.compile(r"(?<![\d.+-])1(?![\d.%])")
 
 

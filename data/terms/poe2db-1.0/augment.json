@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Augment",
     "file": "us/Augment.html",
-    "fetched": "2026-12-20T11:34:24+08:00"
+    "fetched": "2026-12-26T21:38:41+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Augment",
     "file": "cn/Augment.html",
-    "fetched": "2026-12-20T11:34:29+08:00"
+    "fetched": "2026-12-26T21:38:45+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Augment",
     "file": "tw/Augment.html",
-    "fetched": "2026-12-20T11:34:33+08:00"
+    "fetched": "2026-12-26T21:38:55+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -37,10 +37,10 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 0,
+   "mismatches": 1,
    "mods": 0,
    "socketables": 0,
-   "base_types": 636,
+   "base_types": 637,
    "uniques": 6,
    "page_entries": 0,
    "poecharm": {
@@ -52,7 +52,7 @@
     "names": {
      "agree": 7,
      "differ": 2,
-     "absent": 315
+     "absent": 316
     }
    },
    "kept_from_previous": {
@@ -757,6 +757,28 @@
      "en": "Body Armours: #% increased Maximum Life for each Corrupted Item Equipped, Corrupting will always result in change",
      "zh_hans": "护甲: 每已装备一件腐化物品，生命上限提高 #%, 腐化必定会改变",
      "zh_hant": "胸甲: 每一個已裝備的已汙染物品，增加#%最大生命, 汙染的結果總會是改變"
+    }
+   ]
+  },
+  "Bat_Idol": {
+   "en": "Bat Idol",
+   "zh_hans": "蝠影雕像",
+   "zh_hant": "蝙蝠魔偶",
+   "implicits": [
+    {
+     "en": "Boots: Drop Blood Ground while moving, dealing 25% of your",
+     "zh_hans": "鞋子: 移动时留下鲜血地面，每秒造成",
+     "zh_hant": "鞋子: 移動時掉落鮮血地面，每秒造成等同於"
+    },
+    {
+     "en": "maximum Life per second as Physical Damage",
+     "zh_hans": "等同于你生命上限 25% 的物理伤害",
+     "zh_hant": "你25%最大生命的物理傷害"
+    },
+    {
+     "en": "Sceptres: Minions Leech #% of Physical Attack Damage as Life",
+     "zh_hans": "权杖: 召唤生物将物理攻击伤害的 #% 转化为生命偷取",
+     "zh_hant": "權杖: 召喚物偷取等同於#%物理攻擊傷害的生命"
     }
    ]
   },

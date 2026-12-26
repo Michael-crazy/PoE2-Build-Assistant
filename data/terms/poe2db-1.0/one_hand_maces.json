@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/One_Hand_Maces",
     "file": "us/One_Hand_Maces.html",
-    "fetched": "2026-12-20T11:30:43+08:00"
+    "fetched": "2026-12-26T21:43:55+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/One_Hand_Maces",
     "file": "cn/One_Hand_Maces.html",
-    "fetched": "2026-12-20T11:30:48+08:00"
+    "fetched": "2026-12-26T21:44:00+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/One_Hand_Maces",
     "file": "tw/One_Hand_Maces.html",
-    "fetched": "2026-12-20T11:30:52+08:00"
+    "fetched": "2026-12-26T21:44:04+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -37,30 +37,31 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 5,
-   "mods": 226,
-   "socketables": 101,
+   "mismatches": 171,
+   "mods": 208,
+   "socketables": 84,
    "base_types": 44,
-   "uniques": 11,
-   "page_entries": 429,
-   "pob_joined": 226,
+   "uniques": 12,
+   "page_entries": 463,
+   "pob_joined": 208,
    "pob_text_differs": 2,
    "missing_in_pob": 0,
-   "pob_only": 354,
+   "pob_only": 361,
    "poecharm": {
     "mod_lines": {
-     "agree": 37,
-     "differ": 18,
-     "absent": 10
+     "agree": 34,
+     "differ": 14,
+     "absent": 9
     },
     "names": {
-     "agree": 34,
+     "agree": 35,
      "differ": 2,
      "absent": 11
     }
    },
    "kept_from_previous": {
-    "mods": 15
+    "mods": 29,
+    "socketables": 27
    }
   }
  },
@@ -151,7 +152,7 @@
     "粉碎护甲，相当于造成物理伤害的 #%"
    ],
    "zh_hant": [
-    "破壞的護甲值等同於造成的#%物理傷害"
+    "破壞等同於#%造成物理傷害的護甲值"
    ],
    "affix": {
     "en": "of Amanamu",
@@ -162,7 +163,26 @@
     "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModVeiled.lua"
+   "pob_file": "ModVeiled.lua",
+   "previous": [
+    {
+     "en": [
+      "Break Armour equal to #% of Physical Damage dealt"
+     ],
+     "zh_hans": [
+      "粉碎护甲，相当于造成物理伤害的 #%"
+     ],
+     "zh_hant": [
+      "破壞的護甲值等同於造成的#%物理傷害"
+     ],
+     "ranges": [
+      [
+       2.0,
+       4.0
+      ]
+     ]
+    }
+   ]
   },
   "AbyssMod1HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks": {
    "id": "AbyssMod1HMaceAmanamuSuffixChanceSlamSkillsCauseAftershocks",
@@ -1186,6 +1206,90 @@
    ],
    "essences": [],
    "pob_file": "ModItem.lua"
+  },
+  "ConquerorsGrantsSpendEnduranceChargeToTriggerCraterOnSlamLanding1": {
+   "id": "ConquerorsGrantsSpendEnduranceChargeToTriggerCraterOnSlamLanding1",
+   "family": [
+    "GrantedSkill"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Spend an Endurance Charge if able when you Slam to Trigger Crater"
+   ],
+   "ranges": [],
+   "zh_hans": [
+    "如果可能，猛击时消耗一个耐力球，并触发陨坑"
+   ],
+   "zh_hant": [
+    "重擊一名敵人時若允許，則消耗一顆耐力球並觸發隕坑衝擊"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "鮮血之"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "ConquerorsGrantsTriggerSkitteringStoneOnSlam1": {
+   "id": "ConquerorsGrantsTriggerSkitteringStoneOnSlam1",
+   "family": [
+    "GrantedSkill"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Trigger Skittering Stone on Slam"
+   ],
+   "ranges": [],
+   "zh_hans": [
+    "猛击时触发飞掠石"
+   ],
+   "zh_hant": [
+    "重擊會觸發飛掠之石"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "鮮血之"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "ConquerorsMeleeStrikesSplash1": {
+   "id": "ConquerorsMeleeStrikesSplash1",
+   "family": [
+    "MeleeSplash"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Strikes deal Splash Damage"
+   ],
+   "ranges": [],
+   "zh_hans": [
+    "打击造成溅射伤害"
+   ],
+   "zh_hant": [
+    "打擊造成擴散傷害"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "鮮血之"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
   },
   "CorruptionLocalAddedChaosDamage1": {
    "id": "CorruptionLocalAddedChaosDamage1",
@@ -2244,114 +2348,6 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "Dexterity2": {
-   "id": "Dexterity2",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity4": {
-   "id": "Dexterity4",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity6": {
-   "id": "Dexterity6",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
   "EssenceAbyssPrefix": {
    "id": "EssenceAbyssPrefix",
    "family": [
@@ -2909,150 +2905,6 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedAccuracy7": {
-   "id": "IncreasedAccuracy7",
-   "family": [
-    "IncreasedAccuracy"
-   ],
-   "generation_type": "1",
-   "level": 58,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Battle",
-     "zh_hans": "强效激战精华",
-     "zh_hant": "高階戰鬥精髓",
-     "line": {
-      "en": [
-       "+# to Accuracy Rating"
-      ],
-      "zh_hans": [
-       "+# 命中值"
-      ],
-      "zh_hant": [
-       "+#命中值"
-      ],
-      "ranges": [
-       [
-        237.0,
-        346.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Intelligence2": {
-   "id": "Intelligence2",
-   "family": [
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Intelligence4": {
-   "id": "Intelligence4",
-   "family": [
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Intelligence6": {
-   "id": "Intelligence6",
-   "family": [
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
    "pob_file": "ModItem.lua"
   },
   "LifeGainPerTargetLocal1": {
@@ -3689,37 +3541,9 @@
     "zh_hant": "冷凍的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Ice",
-     "zh_hans": "次级冰霜精华",
-     "zh_hant": "低階寒冰精髓",
-     "line": {
-      "en": [
-       "Adds # to # Cold Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 冰霜伤害"
-      ],
-      "zh_hant": [
-       "附加#至#冰冷傷害"
-      ],
-      "ranges": [
-       [
-        3.0,
-        5.0
-       ],
-       [
-        6.0,
-        9.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedColdDamage3": {
@@ -3828,37 +3652,9 @@
     "zh_hant": "急凍的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Ice",
-     "zh_hans": "冰霜精华",
-     "zh_hant": "寒冰精髓",
-     "line": {
-      "en": [
-       "Adds # to # Cold Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 冰霜伤害"
-      ],
-      "zh_hant": [
-       "附加#至#冰冷傷害"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ],
-       [
-        26.0,
-        32.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedColdDamage6": {
@@ -3930,37 +3726,9 @@
     "zh_hant": "冰河的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Ice",
-     "zh_hans": "强效冰霜精华",
-     "zh_hant": "高階寒冰精髓",
-     "line": {
-      "en": [
-       "Adds # to # Cold Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 冰霜伤害"
-      ],
-      "zh_hant": [
-       "附加#至#冰冷傷害"
-      ],
-      "ranges": [
-       [
-        31.0,
-        38.0
-       ],
-       [
-        47.0,
-        59.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedColdDamage8": {
@@ -4143,37 +3911,9 @@
     "zh_hant": "悶燒的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Flames",
-     "zh_hans": "次级烈焰精华",
-     "zh_hant": "低階烈焰精髓",
-     "line": {
-      "en": [
-       "Adds # to # Fire Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 火焰伤害"
-      ],
-      "zh_hant": [
-       "附加#至#火焰傷害"
-      ],
-      "ranges": [
-       [
-        4.0,
-        6.0
-       ],
-       [
-        7.0,
-        10.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedFireDamage3": {
@@ -4282,37 +4022,9 @@
     "zh_hant": "火焰的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Flames",
-     "zh_hans": "烈焰精华",
-     "zh_hant": "烈焰精髓",
-     "line": {
-      "en": [
-       "Adds # to # Fire Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 火焰伤害"
-      ],
-      "zh_hant": [
-       "附加#至#火焰傷害"
-      ],
-      "ranges": [
-       [
-        20.0,
-        24.0
-       ],
-       [
-        32.0,
-        37.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedFireDamage6": {
@@ -4384,37 +4096,9 @@
     "zh_hant": "焚燒的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Flames",
-     "zh_hans": "强效烈焰精华",
-     "zh_hant": "高階烈焰精髓",
-     "line": {
-      "en": [
-       "Adds # to # Fire Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 火焰伤害"
-      ],
-      "zh_hant": [
-       "附加#至#火焰傷害"
-      ],
-      "ranges": [
-       [
-        35.0,
-        44.0
-       ],
-       [
-        56.0,
-        71.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedFireDamage8": {
@@ -4597,37 +4281,9 @@
     "zh_hant": "嗡嗡的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Electricity",
-     "zh_hans": "次级电光精华",
-     "zh_hant": "低階電能精髓",
-     "line": {
-      "en": [
-       "Adds # to # Lightning Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 闪电伤害"
-      ],
-      "zh_hant": [
-       "附加#至#閃電傷害"
-      ],
-      "ranges": [
-       [
-        1.0,
-        1.0
-       ],
-       [
-        13.0,
-        19.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedLightningDamage3": {
@@ -4736,37 +4392,9 @@
     "zh_hant": "火花的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Electricity",
-     "zh_hans": "电光精华",
-     "zh_hant": "電能精髓",
-     "line": {
-      "en": [
-       "Adds # to # Lightning Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 闪电伤害"
-      ],
-      "zh_hant": [
-       "附加#至#閃電傷害"
-      ],
-      "ranges": [
-       [
-        1.0,
-        3.0
-       ],
-       [
-        55.0,
-        60.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedLightningDamage6": {
@@ -4838,37 +4466,9 @@
     "zh_hant": "電震的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Electricity",
-     "zh_hans": "强效电光精华",
-     "zh_hant": "高階電能精髓",
-     "line": {
-      "en": [
-       "Adds # to # Lightning Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 闪电伤害"
-      ],
-      "zh_hant": [
-       "附加#至#閃電傷害"
-      ],
-      "ranges": [
-       [
-        1.0,
-        6.0
-       ],
-       [
-        85.0,
-        107.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedLightningDamage8": {
@@ -5014,37 +4614,9 @@
     "zh_hant": "磨光的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Abrasion",
-     "zh_hans": "次级磨蚀精华",
-     "zh_hant": "低階磨礪精髓",
-     "line": {
-      "en": [
-       "Adds # to # Physical Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 物理伤害"
-      ],
-      "zh_hant": [
-       "附加#至#物理傷害"
-      ],
-      "ranges": [
-       [
-        4.0,
-        6.0
-       ],
-       [
-        7.0,
-        11.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedPhysicalDamage3": {
@@ -5153,37 +4725,9 @@
     "zh_hant": "熠熠的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Abrasion",
-     "zh_hans": "磨蚀精华",
-     "zh_hant": "磨礪精髓",
-     "line": {
-      "en": [
-       "Adds # to # Physical Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 物理伤害"
-      ],
-      "zh_hant": [
-       "附加#至#物理傷害"
-      ],
-      "ranges": [
-       [
-        10.0,
-        15.0
-       ],
-       [
-        18.0,
-        26.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedPhysicalDamage6": {
@@ -5255,37 +4799,9 @@
     "zh_hant": "鋒利的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Abrasion",
-     "zh_hans": "强效磨蚀精华",
-     "zh_hant": "高階磨礪精髓",
-     "line": {
-      "en": [
-       "Adds # to # Physical Damage"
-      ],
-      "zh_hans": [
-       "附加 # - # 物理伤害"
-      ],
-      "zh_hant": [
-       "附加#至#物理傷害"
-      ],
-      "ranges": [
-       [
-        16.0,
-        24.0
-       ],
-       [
-        28.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalAddedPhysicalDamage8": {
@@ -5924,33 +5440,9 @@
     "zh_hant": "專注的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Battle",
-     "zh_hans": "次级激战精华",
-     "zh_hant": "低階戰鬥精髓",
-     "line": {
-      "en": [
-       "+# to Accuracy Rating"
-      ],
-      "zh_hans": [
-       "+# 命中值"
-      ],
-      "zh_hant": [
-       "+#命中值"
-      ],
-      "ranges": [
-       [
-        61.0,
-        84.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedAccuracy4": {
@@ -6014,33 +5506,9 @@
     "zh_hant": "穩定之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Battle",
-     "zh_hans": "激战精华",
-     "zh_hant": "戰鬥精髓",
-     "line": {
-      "en": [
-       "+# to Accuracy Rating"
-      ],
-      "zh_hans": [
-       "+# 命中值"
-      ],
-      "zh_hant": [
-       "+#命中值"
-      ],
-      "ranges": [
-       [
-        124.0,
-        167.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedAccuracy6": {
@@ -6104,33 +5572,9 @@
     "zh_hant": "狩獵者的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Battle",
-     "zh_hans": "强效激战精华",
-     "zh_hant": "高階戰鬥精髓",
-     "line": {
-      "en": [
-       "+# to Accuracy Rating"
-      ],
-      "zh_hans": [
-       "+# 命中值"
-      ],
-      "zh_hant": [
-       "+#命中值"
-      ],
-      "ranges": [
-       [
-        237.0,
-        346.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedAccuracy8": {
@@ -6293,33 +5737,9 @@
     "zh_hant": "成熟之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Haste",
-     "zh_hans": "次级急速精华",
-     "zh_hant": "低階迅捷精髓",
-     "line": {
-      "en": [
-       "#% increased Attack Speed"
-      ],
-      "zh_hans": [
-       "攻击速度提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%攻擊速度"
-      ],
-      "ranges": [
-       [
-        11.0,
-        13.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedAttackSpeed4": {
@@ -6383,33 +5803,9 @@
     "zh_hant": "讚賞之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Haste",
-     "zh_hans": "急速精华",
-     "zh_hant": "迅捷精髓",
-     "line": {
-      "en": [
-       "#% increased Attack Speed"
-      ],
-      "zh_hans": [
-       "攻击速度提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%攻擊速度"
-      ],
-      "ranges": [
-       [
-        17.0,
-        19.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedAttackSpeed6": {
@@ -6473,33 +5869,9 @@
     "zh_hant": "惡名之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Haste",
-     "zh_hans": "强效急速精华",
-     "zh_hant": "高階迅捷精髓",
-     "line": {
-      "en": [
-       "#% increased Attack Speed"
-      ],
-      "zh_hans": [
-       "攻击速度提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%攻擊速度"
-      ],
-      "ranges": [
-       [
-        23.0,
-        25.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedAttackSpeed8": {
@@ -6596,33 +5968,9 @@
     "zh_hant": "浩劫之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Seeking",
-     "zh_hans": "次级寻觅精华",
-     "zh_hant": "低階探尋精髓",
-     "line": {
-      "en": [
-       "#% increased Critical Hit Chance"
-      ],
-      "zh_hans": [
-       "暴击率提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%暴擊率"
-      ],
-      "ranges": [
-       [
-        17.0,
-        26.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedCriticalStrikeChance3": {
@@ -6653,33 +6001,9 @@
     "zh_hant": "災害之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Seeking",
-     "zh_hans": "寻觅精华",
-     "zh_hant": "探尋精髓",
-     "line": {
-      "en": [
-       "#% increased Critical Hit Chance"
-      ],
-      "zh_hans": [
-       "暴击率提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%暴擊率"
-      ],
-      "ranges": [
-       [
-        27.0,
-        36.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedCriticalStrikeChance4": {
@@ -6710,33 +6034,9 @@
     "zh_hant": "血禍之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Seeking",
-     "zh_hans": "强效寻觅精华",
-     "zh_hant": "高階探尋精髓",
-     "line": {
-      "en": [
-       "#% increased Critical Hit Chance"
-      ],
-      "zh_hans": [
-       "暴击率提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%暴擊率"
-      ],
-      "ranges": [
-       [
-        37.0,
-        46.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedCriticalStrikeChance5": {
@@ -8197,33 +7497,9 @@
     "zh_hant": "摔角手之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Strength3": {
@@ -8287,33 +7563,9 @@
     "zh_hant": "獅子之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Strength5": {
@@ -8377,33 +7629,9 @@
     "zh_hant": "巨人之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Strength7": {
@@ -9101,35 +8329,1051 @@
   }
  },
  "socketables": {
-  "Metadata/Items/SoulCores/RuneFireLesser": {
+  "Metadata/Items/SoulCores/IdolCorrupted1": {
    "name": {
-    "en": "Lesser Desert Rune",
-    "zh_hans": "次级沙漠符文",
-    "zh_hant": "低階沙漠符文"
+    "en": "Idol of the Sycophant",
+    "zh_hans": "谄媚者之雕像",
+    "zh_hant": "奉承魔偶"
    },
    "lines": [
     {
      "en": [
-      "Adds # to # Fire Damage"
+      "Gain #% of Damage as Extra Chaos Damage",
+      "#% to Chaos Resistance"
      ],
      "zh_hans": [
-      "附加 # - # 火焰伤害"
+      "获得等同于#%伤害的额外混沌伤害",
+      "混沌抗性 #%"
      ],
      "zh_hant": [
-      "附加#至#火焰傷害"
+      "獲得等同於傷害#%的額外混沌傷害",
+      "#%混沌抗性"
      ],
      "ranges": [
       [
-       4.0,
-       4.0
+       20.0,
+       20.0
       ],
+      [
+       -20.0,
+       -20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/IdolCorrupted2": {
+   "name": {
+    "en": "Idol of the Martyr",
+    "zh_hans": "殉道者之雕像",
+    "zh_hant": "烈士魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "Invocated skills have #% increased Maximum Energy",
+      "Meta Skills have #% reduced Reservation Efficiency"
+     ],
+     "zh_hans": [
+      "祈唤技能的能量上限提高 #%",
+      "非凡技能的保留效能降低 #%"
+     ],
+     "zh_hant": [
+      "增加#%祈願技能的最大能量",
+      "主要技能減少#%保留效用"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/IdolCorrupted3": {
+   "name": {
+    "en": "Idol of the Pharisee",
+    "zh_hans": "法利赛之雕像",
+    "zh_hant": "偽善魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% reduced Mana Cost Efficiency",
+      "#% increased Skill Speed while on Low Mana"
+     ],
+     "zh_hans": [
+      "魔力消耗效能降低 #%",
+      "处于低魔时，技能速度提高 #%"
+     ],
+     "zh_hant": [
+      "減少#%魔力消耗效用",
+      "貧魔時增加#%技能速度"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ],
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneAccuracy": {
+   "name": {
+    "en": "Vision Rune",
+    "zh_hans": "幻象符文",
+    "zh_hant": "遠見符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Attacks have +#% to Critical Hit Chance"
+     ],
+     "zh_hans": [
+      "攻击的暴击率 +#%"
+     ],
+     "zh_hant": [
+      "+#%攻擊的暴擊機率"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Accuracy Rating"
+     ],
+     "zh_hans": [
+      "+# 命中值"
+     ],
+     "zh_hant": [
+      "+#命中值"
+     ],
+     "ranges": [
+      [
+       90.0,
+       90.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneAccuracyGreater": {
+   "name": {
+    "en": "Greater Vision Rune",
+    "zh_hans": "高级幻象符文",
+    "zh_hant": "高階遠見符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Attacks have +#% to Critical Hit Chance"
+     ],
+     "zh_hans": [
+      "攻击的暴击率 +#%"
+     ],
+     "zh_hant": [
+      "+#%攻擊的暴擊機率"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Accuracy Rating"
+     ],
+     "zh_hans": [
+      "+# 命中值"
+     ],
+     "zh_hant": [
+      "+#命中值"
+     ],
+     "ranges": [
+      [
+       120.0,
+       120.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneAccuracyLesser": {
+   "name": {
+    "en": "Lesser Vision Rune",
+    "zh_hans": "次级幻象符文",
+    "zh_hant": "低階遠見符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Attacks have +#% to Critical Hit Chance"
+     ],
+     "zh_hans": [
+      "攻击的暴击率 +#%"
+     ],
+     "zh_hant": [
+      "+#%攻擊的暴擊機率"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Accuracy Rating"
+     ],
+     "zh_hans": [
+      "+# 命中值"
+     ],
+     "zh_hant": [
+      "+#命中值"
+     ],
+     "ranges": [
+      [
+       60.0,
+       60.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneAccuracyPerfect": {
+   "name": {
+    "en": "Perfect Vision Rune",
+    "zh_hans": "完美幻象符文",
+    "zh_hant": "完美遠見符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Attacks have +#% to Critical Hit Chance"
+     ],
+     "zh_hans": [
+      "攻击的暴击率 +#%"
+     ],
+     "zh_hant": [
+      "+#%攻擊的暴擊機率"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Accuracy Rating"
+     ],
+     "zh_hans": [
+      "+# 命中值"
+     ],
+     "zh_hant": [
+      "+#命中值"
+     ],
+     "ranges": [
+      [
+       150.0,
+       150.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneCold": {
+   "name": {
+    "en": "Glacial Rune",
+    "zh_hans": "冰川符文",
+    "zh_hant": "冰川符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Freeze Buildup"
+     ],
+     "zh_hans": [
+      "冻结积蓄值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%冰凍累積"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Cold Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 冰霜伤害"
+     ],
+     "zh_hant": [
+      "附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneColdGreater": {
+   "name": {
+    "en": "Greater Glacial Rune",
+    "zh_hans": "高级冰川符文",
+    "zh_hant": "高階冰川符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Freeze Buildup"
+     ],
+     "zh_hans": [
+      "冻结积蓄值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%冰凍累積"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Cold Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 冰霜伤害"
+     ],
+     "zh_hant": [
+      "附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       9.0,
+       9.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneColdLesser": {
+   "name": {
+    "en": "Lesser Glacial Rune",
+    "zh_hans": "次级冰川符文",
+    "zh_hant": "低階冰川符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Freeze Buildup"
+     ],
+     "zh_hans": [
+      "冻结积蓄值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%冰凍累積"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Cold Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 冰霜伤害"
+     ],
+     "zh_hant": [
+      "附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ],
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneColdPerfect": {
+   "name": {
+    "en": "Perfect Glacial Rune",
+    "zh_hans": "完美冰川符文",
+    "zh_hant": "完美冰川符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Freeze Buildup"
+     ],
+     "zh_hans": [
+      "冻结积蓄值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%冰凍累積"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Cold Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 冰霜伤害"
+     ],
+     "zh_hant": [
+      "附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       16.0,
+       16.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneConvertChaos": {
+   "name": {
+    "en": "Betrayal of Aldur",
+    "zh_hans": "奥杜尔之背叛",
+    "zh_hant": "阿德爾的背叛"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Chaos Damage"
+     ],
+     "zh_hans": [
+      "混沌伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%混沌傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneConvertCold": {
+   "name": {
+    "en": "Breath of Aldur",
+    "zh_hans": "奥杜尔之呼吸",
+    "zh_hant": "阿德爾的吐息"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Cold Damage"
+     ],
+     "zh_hans": [
+      "冰霜伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%冰冷傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneConvertFire": {
+   "name": {
+    "en": "Passion of Aldur",
+    "zh_hans": "奥杜尔之热情",
+    "zh_hant": "阿德爾的熱情"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Fire Damage"
+     ],
+     "zh_hans": [
+      "火焰伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%火焰傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneConvertLightning": {
+   "name": {
+    "en": "Ire of Aldur",
+    "zh_hans": "奥杜尔之忿怒",
+    "zh_hant": "阿德爾的聖怒"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Lightning Damage"
+     ],
+     "zh_hans": [
+      "闪电伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%閃電傷害"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneDexterity": {
+   "name": {
+    "en": "Adept Rune",
+    "zh_hans": "行家符文",
+    "zh_hant": "嫻熟符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Lightning damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础闪电伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Dexterity"
+     ],
+     "zh_hans": [
+      "+# 敏捷"
+     ],
+     "zh_hant": [
+      "+#點敏捷"
+     ],
+     "ranges": [
+      [
+       9.0,
+       9.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneDexterityGreater": {
+   "name": {
+    "en": "Greater Adept Rune",
+    "zh_hans": "高级行家符文",
+    "zh_hant": "高階嫻熟符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Lightning damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础闪电伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Dexterity"
+     ],
+     "zh_hans": [
+      "+# 敏捷"
+     ],
+     "zh_hant": [
+      "+#點敏捷"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneDexterityLesser": {
+   "name": {
+    "en": "Lesser Adept Rune",
+    "zh_hans": "次级行家符文",
+    "zh_hant": "低階嫻熟符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Lightning damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础闪电伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Dexterity"
+     ],
+     "zh_hans": [
+      "+# 敏捷"
+     ],
+     "zh_hant": [
+      "+#點敏捷"
+     ],
+     "ranges": [
       [
        6.0,
        6.0
       ]
      ],
      "section": "socketable"
-    },
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneDexterityPerfect": {
+   "name": {
+    "en": "Perfect Adept Rune",
+    "zh_hans": "完美行家符文",
+    "zh_hant": "完美嫻熟符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Lightning damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础闪电伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ],
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Dexterity"
+     ],
+     "zh_hans": [
+      "+# 敏捷"
+     ],
+     "zh_hant": [
+      "+#點敏捷"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneEnhance": {
+   "name": {
+    "en": "Iron Rune",
+    "zh_hans": "钢铁符文",
+    "zh_hant": "鍛鐵符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased effect of Fully Broken Armour"
+     ],
+     "zh_hans": [
+      "护甲完全破损效果提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%完全破甲的效果"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Physical Damage"
+     ],
+     "zh_hans": [
+      "物理伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%物理傷害"
+     ],
+     "ranges": [
+      [
+       16.0,
+       16.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneEnhanceGreater": {
+   "name": {
+    "en": "Greater Iron Rune",
+    "zh_hans": "高级钢铁符文",
+    "zh_hant": "高階鍛鐵符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased effect of Fully Broken Armour"
+     ],
+     "zh_hans": [
+      "护甲完全破损效果提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%完全破甲的效果"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Physical Damage"
+     ],
+     "zh_hans": [
+      "物理伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%物理傷害"
+     ],
+     "ranges": [
+      [
+       18.0,
+       18.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneEnhanceLesser": {
+   "name": {
+    "en": "Lesser Iron Rune",
+    "zh_hans": "次级钢铁符文",
+    "zh_hant": "低階鍛鐵符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased effect of Fully Broken Armour"
+     ],
+     "zh_hans": [
+      "护甲完全破损效果提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%完全破甲的效果"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Physical Damage"
+     ],
+     "zh_hans": [
+      "物理伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%物理傷害"
+     ],
+     "ranges": [
+      [
+       14.0,
+       14.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneEnhancePerfect": {
+   "name": {
+    "en": "Perfect Iron Rune",
+    "zh_hans": "完美钢铁符文",
+    "zh_hant": "完美鍛鐵符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased effect of Fully Broken Armour"
+     ],
+     "zh_hans": [
+      "护甲完全破损效果提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%完全破甲的效果"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Physical Damage"
+     ],
+     "zh_hans": [
+      "物理伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%物理傷害"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneFire": {
+   "name": {
+    "en": "Desert Rune",
+    "zh_hans": "沙漠符文",
+    "zh_hant": "沙漠符文"
+   },
+   "lines": [
     {
      "en": [
       "#% increased Ignite Magnitude"
@@ -9148,15 +9392,8 @@
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneFire": {
-   "name": {
-    "en": "Desert Rune",
-    "zh_hans": "沙漠符文",
-    "zh_hant": "沙漠符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
       "Adds # to # Fire Damage"
@@ -9178,7 +9415,16 @@
       ]
      ],
      "section": "socketable"
-    },
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneFireGreater": {
+   "name": {
+    "en": "Greater Desert Rune",
+    "zh_hans": "高级沙漠符文",
+    "zh_hant": "高階沙漠符文"
+   },
+   "lines": [
     {
      "en": [
       "#% increased Ignite Magnitude"
@@ -9197,15 +9443,8 @@
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneFireGreater": {
-   "name": {
-    "en": "Greater Desert Rune",
-    "zh_hans": "高级沙漠符文",
-    "zh_hant": "高階沙漠符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
       "Adds # to # Fire Damage"
@@ -9227,7 +9466,16 @@
       ]
      ],
      "section": "socketable"
-    },
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneFireLesser": {
+   "name": {
+    "en": "Lesser Desert Rune",
+    "zh_hans": "次级沙漠符文",
+    "zh_hant": "低階沙漠符文"
+   },
+   "lines": [
     {
      "en": [
       "#% increased Ignite Magnitude"
@@ -9246,6 +9494,30 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Fire Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 火焰伤害"
+     ],
+     "zh_hant": [
+      "附加#至#火焰傷害"
+     ],
+     "ranges": [
+      [
+       4.0,
+       4.0
+      ],
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneFirePerfect": {
@@ -9255,6 +9527,26 @@
     "zh_hant": "完美沙漠符文"
    },
    "lines": [
+    {
+     "en": [
+      "#% increased Ignite Magnitude"
+     ],
+     "zh_hans": [
+      "点燃强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%點燃幅度"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "Adds # to # Fire Damage"
@@ -9276,92 +9568,28 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Ignite Magnitude"
-     ],
-     "zh_hans": [
-      "点燃强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%點燃幅度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneColdLesser": {
+  "Metadata/Items/SoulCores/RuneIntelligence": {
    "name": {
-    "en": "Lesser Glacial Rune",
-    "zh_hans": "次级冰川符文",
-    "zh_hant": "低階冰川符文"
+    "en": "Resolve Rune",
+    "zh_hans": "坚毅符文",
+    "zh_hant": "決心符文"
    },
    "lines": [
     {
      "en": [
-      "Adds # to # Cold Damage"
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Cold damage to Attacks"
      ],
      "zh_hans": [
-      "附加 # - # 冰霜伤害"
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础冰霜伤害"
      ],
      "zh_hant": [
-      "附加#至#冰冷傷害"
-     ],
-     "ranges": [
-      [
-       3.0,
-       3.0
-      ],
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Freeze Buildup"
-     ],
-     "zh_hans": [
-      "冻结积蓄值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%冰凍累積"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneCold": {
-   "name": {
-    "en": "Glacial Rune",
-    "zh_hans": "冰川符文",
-    "zh_hant": "冰川符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Adds # to # Cold Damage"
-     ],
-     "zh_hans": [
-      "附加 # - # 冰霜伤害"
-     ],
-     "zh_hant": [
-      "附加#至#冰冷傷害"
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#冰冷傷害"
      ],
      "ranges": [
       [
@@ -9371,546 +9599,223 @@
       [
        10.0,
        10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Freeze Buildup"
-     ],
-     "zh_hans": [
-      "冻结积蓄值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%冰凍累積"
-     ],
-     "ranges": [
+      ],
       [
-       30.0,
-       30.0
+       5.0,
+       5.0
+      ],
+      [
+       8.0,
+       8.0
       ]
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneColdGreater": {
-   "name": {
-    "en": "Greater Glacial Rune",
-    "zh_hans": "高级冰川符文",
-    "zh_hant": "高階冰川符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
-      "Adds # to # Cold Damage"
+      "+# to Intelligence"
      ],
      "zh_hans": [
-      "附加 # - # 冰霜伤害"
+      "+# 智慧"
      ],
      "zh_hant": [
-      "附加#至#冰冷傷害"
+      "+#點智慧"
      ],
      "ranges": [
       [
        9.0,
        9.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneIntelligenceGreater": {
+   "name": {
+    "en": "Greater Resolve Rune",
+    "zh_hans": "高级坚毅符文",
+    "zh_hant": "高階決心符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Cold damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础冰霜伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
       ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       5.0,
+       5.0
+      ],
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Intelligence"
+     ],
+     "zh_hans": [
+      "+# 智慧"
+     ],
+     "zh_hant": [
+      "+#點智慧"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneIntelligenceLesser": {
+   "name": {
+    "en": "Lesser Resolve Rune",
+    "zh_hans": "次级坚毅符文",
+    "zh_hant": "低階決心符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Cold damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础冰霜伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       5.0,
+       5.0
+      ],
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Intelligence"
+     ],
+     "zh_hans": [
+      "+# 智慧"
+     ],
+     "zh_hant": [
+      "+#點智慧"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneIntelligencePerfect": {
+   "name": {
+    "en": "Perfect Resolve Rune",
+    "zh_hans": "完美坚毅符文",
+    "zh_hant": "完美決心符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Cold damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础冰霜伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       5.0,
+       5.0
+      ],
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Intelligence"
+     ],
+     "zh_hans": [
+      "+# 智慧"
+     ],
+     "zh_hant": [
+      "+#點智慧"
+     ],
+     "ranges": [
       [
        15.0,
        15.0
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Freeze Buildup"
-     ],
-     "zh_hans": [
-      "冻结积蓄值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%冰凍累積"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneColdPerfect": {
-   "name": {
-    "en": "Perfect Glacial Rune",
-    "zh_hans": "完美冰川符文",
-    "zh_hant": "完美冰川符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Adds # to # Cold Damage"
-     ],
-     "zh_hans": [
-      "附加 # - # 冰霜伤害"
-     ],
-     "zh_hant": [
-      "附加#至#冰冷傷害"
-     ],
-     "ranges": [
-      [
-       16.0,
-       16.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Freeze Buildup"
-     ],
-     "zh_hans": [
-      "冻结积蓄值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%冰凍累積"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightningLesser": {
-   "name": {
-    "en": "Lesser Storm Rune",
-    "zh_hans": "次级风暴符文",
-    "zh_hant": "低階暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Adds # to # Lightning Damage"
-     ],
-     "zh_hans": [
-      "附加 # - # 闪电伤害"
-     ],
-     "zh_hant": [
-      "附加#至#閃電傷害"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ],
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Magnitude of Shock you inflict"
-     ],
-     "zh_hans": [
-      "你造成的感电强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%你所施加之感電的幅度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightning": {
-   "name": {
-    "en": "Storm Rune",
-    "zh_hans": "风暴符文",
-    "zh_hant": "暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Adds # to # Lightning Damage"
-     ],
-     "zh_hans": [
-      "附加 # - # 闪电伤害"
-     ],
-     "zh_hant": [
-      "附加#至#閃電傷害"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Magnitude of Shock you inflict"
-     ],
-     "zh_hans": [
-      "你造成的感电强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%你所施加之感電的幅度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightningGreater": {
-   "name": {
-    "en": "Greater Storm Rune",
-    "zh_hans": "高级风暴符文",
-    "zh_hant": "高階暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Adds # to # Lightning Damage"
-     ],
-     "zh_hans": [
-      "附加 # - # 闪电伤害"
-     ],
-     "zh_hant": [
-      "附加#至#閃電傷害"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ],
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Magnitude of Shock you inflict"
-     ],
-     "zh_hans": [
-      "你造成的感电强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%你所施加之感電的幅度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLightningPerfect": {
-   "name": {
-    "en": "Perfect Storm Rune",
-    "zh_hans": "完美风暴符文",
-    "zh_hant": "完美暴風符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Adds # to # Lightning Damage"
-     ],
-     "zh_hans": [
-      "附加 # - # 闪电伤害"
-     ],
-     "zh_hant": [
-      "附加#至#閃電傷害"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ],
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Magnitude of Shock you inflict"
-     ],
-     "zh_hans": [
-      "你造成的感电强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%你所施加之感電的幅度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneEnhanceLesser": {
-   "name": {
-    "en": "Lesser Iron Rune",
-    "zh_hans": "次级钢铁符文",
-    "zh_hant": "低階鍛鐵符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Physical Damage"
-     ],
-     "zh_hans": [
-      "物理伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%物理傷害"
-     ],
-     "ranges": [
-      [
-       14.0,
-       14.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased effect of Fully Broken Armour"
-     ],
-     "zh_hans": [
-      "护甲完全破损效果提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%完全破甲的效果"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneEnhance": {
-   "name": {
-    "en": "Iron Rune",
-    "zh_hans": "钢铁符文",
-    "zh_hant": "鍛鐵符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Physical Damage"
-     ],
-     "zh_hans": [
-      "物理伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%物理傷害"
-     ],
-     "ranges": [
-      [
-       16.0,
-       16.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased effect of Fully Broken Armour"
-     ],
-     "zh_hans": [
-      "护甲完全破损效果提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%完全破甲的效果"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneEnhanceGreater": {
-   "name": {
-    "en": "Greater Iron Rune",
-    "zh_hans": "高级钢铁符文",
-    "zh_hant": "高階鍛鐵符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Physical Damage"
-     ],
-     "zh_hans": [
-      "物理伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%物理傷害"
-     ],
-     "ranges": [
-      [
-       18.0,
-       18.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased effect of Fully Broken Armour"
-     ],
-     "zh_hans": [
-      "护甲完全破损效果提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%完全破甲的效果"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneEnhancePerfect": {
-   "name": {
-    "en": "Perfect Iron Rune",
-    "zh_hans": "完美钢铁符文",
-    "zh_hant": "完美鍛鐵符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Physical Damage"
-     ],
-     "zh_hans": [
-      "物理伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%物理傷害"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased effect of Fully Broken Armour"
-     ],
-     "zh_hans": [
-      "护甲完全破损效果提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%完全破甲的效果"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLifeLesser": {
-   "name": {
-    "en": "Lesser Body Rune",
-    "zh_hans": "次级身躯符文",
-    "zh_hant": "低階肉體符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Leeches #% of Physical Damage as Life"
-     ],
-     "zh_hans": [
-      "物理伤害的 #% 转化为生命偷取"
-     ],
-     "zh_hant": [
-      "以#%物理傷害偷取生命"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased maximum Life"
-     ],
-     "zh_hans": [
-      "生命上限提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%最大生命"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
@@ -9923,24 +9828,6 @@
    "lines": [
     {
      "en": [
-      "Leeches #% of Physical Damage as Life"
-     ],
-     "zh_hans": [
-      "物理伤害的 #% 转化为生命偷取"
-     ],
-     "zh_hant": [
-      "以#%物理傷害偷取生命"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
       "#% increased maximum Life"
      ],
      "zh_hans": [
@@ -9956,6 +9843,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Leeches #% of Physical Damage as Life"
+     ],
+     "zh_hans": [
+      "物理伤害的 #% 转化为生命偷取"
+     ],
+     "zh_hant": [
+      "以#%物理傷害偷取生命"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -9968,6 +9875,26 @@
    "lines": [
     {
      "en": [
+      "#% increased maximum Life"
+     ],
+     "zh_hans": [
+      "生命上限提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%最大生命"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
       "Leeches #% of Physical Damage as Life"
      ],
      "zh_hans": [
@@ -9983,7 +9910,16 @@
       ]
      ],
      "section": "socketable"
-    },
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLifeLesser": {
+   "name": {
+    "en": "Lesser Body Rune",
+    "zh_hans": "次级身躯符文",
+    "zh_hant": "低階肉體符文"
+   },
+   "lines": [
     {
      "en": [
       "#% increased maximum Life"
@@ -10001,6 +9937,26 @@
       ]
      ],
      "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Leeches #% of Physical Damage as Life"
+     ],
+     "zh_hans": [
+      "物理伤害的 #% 转化为生命偷取"
+     ],
+     "zh_hant": [
+      "以#%物理傷害偷取生命"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
     }
    ]
   },
@@ -10013,24 +9969,6 @@
    "lines": [
     {
      "en": [
-      "Leeches #% of Physical Damage as Life"
-     ],
-     "zh_hans": [
-      "物理伤害的 #% 转化为生命偷取"
-     ],
-     "zh_hant": [
-      "以#%物理傷害偷取生命"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
       "#% increased maximum Life"
      ],
      "zh_hans": [
@@ -10047,159 +9985,17 @@
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneManaLesser": {
-   "name": {
-    "en": "Lesser Mind Rune",
-    "zh_hans": "次级心灵符文",
-    "zh_hant": "低階心靈符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
-      "Leeches #% of Physical Damage as Mana"
+      "Leeches #% of Physical Damage as Life"
      ],
      "zh_hans": [
-      "物理伤害的 #% 转化为魔力偷取"
+      "物理伤害的 #% 转化为生命偷取"
      ],
      "zh_hant": [
-      "以#%物理傷害偷取魔力"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased maximum Mana"
-     ],
-     "zh_hans": [
-      "魔力上限提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%最大魔力"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneMana": {
-   "name": {
-    "en": "Mind Rune",
-    "zh_hans": "心灵符文",
-    "zh_hant": "心靈符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Leeches #% of Physical Damage as Mana"
-     ],
-     "zh_hans": [
-      "物理伤害的 #% 转化为魔力偷取"
-     ],
-     "zh_hant": [
-      "以#%物理傷害偷取魔力"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased maximum Mana"
-     ],
-     "zh_hans": [
-      "魔力上限提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%最大魔力"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneManaGreater": {
-   "name": {
-    "en": "Greater Mind Rune",
-    "zh_hans": "高级心灵符文",
-    "zh_hant": "高階心靈符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Leeches #% of Physical Damage as Mana"
-     ],
-     "zh_hans": [
-      "物理伤害的 #% 转化为魔力偷取"
-     ],
-     "zh_hant": [
-      "以#%物理傷害偷取魔力"
-     ],
-     "ranges": [
-      [
-       7.0,
-       7.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased maximum Mana"
-     ],
-     "zh_hans": [
-      "魔力上限提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%最大魔力"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneManaPerfect": {
-   "name": {
-    "en": "Perfect Mind Rune",
-    "zh_hans": "完美心灵符文",
-    "zh_hant": "完美心靈符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Leeches #% of Physical Damage as Mana"
-     ],
-     "zh_hans": [
-      "物理伤害的 #% 转化为魔力偷取"
-     ],
-     "zh_hant": [
-      "以#%物理傷害偷取魔力"
+      "以#%物理傷害偷取生命"
      ],
      "ranges": [
       [
@@ -10208,52 +10004,16 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased maximum Mana"
-     ],
-     "zh_hans": [
-      "魔力上限提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%最大魔力"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneLifeRecoveryLesser": {
+  "Metadata/Items/SoulCores/RuneLifeRecovery": {
    "name": {
-    "en": "Lesser Rebirth Rune",
-    "zh_hans": "次级重生符文",
-    "zh_hant": "低階重生符文"
+    "en": "Rebirth Rune",
+    "zh_hans": "重生符文",
+    "zh_hant": "重生符文"
    },
    "lines": [
-    {
-     "en": [
-      "Gain # Life per enemy killed"
-     ],
-     "zh_hans": [
-      "每击败一名敌人获得 # 点生命"
-     ],
-     "zh_hant": [
-      "每個被擊殺的敵人，獲得#生命"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
     {
      "en": [
       "Regenerate #% of maximum Life per second"
@@ -10272,15 +10032,8 @@
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLifeRecovery": {
-   "name": {
-    "en": "Rebirth Rune",
-    "zh_hans": "重生符文",
-    "zh_hant": "重生符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
       "Gain # Life per enemy killed"
@@ -10298,7 +10051,16 @@
       ]
      ],
      "section": "socketable"
-    },
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLifeRecoveryGreater": {
+   "name": {
+    "en": "Greater Rebirth Rune",
+    "zh_hans": "高级重生符文",
+    "zh_hant": "高階重生符文"
+   },
+   "lines": [
     {
      "en": [
       "Regenerate #% of maximum Life per second"
@@ -10317,15 +10079,8 @@
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneLifeRecoveryGreater": {
-   "name": {
-    "en": "Greater Rebirth Rune",
-    "zh_hans": "高级重生符文",
-    "zh_hant": "高階重生符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
       "Gain # Life per enemy killed"
@@ -10343,7 +10098,16 @@
       ]
      ],
      "section": "socketable"
-    },
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLifeRecoveryLesser": {
+   "name": {
+    "en": "Lesser Rebirth Rune",
+    "zh_hans": "次级重生符文",
+    "zh_hant": "低階重生符文"
+   },
+   "lines": [
     {
      "en": [
       "Regenerate #% of maximum Life per second"
@@ -10362,6 +10126,26 @@
      ],
      "section": "bonded"
     }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain # Life per enemy killed"
+     ],
+     "zh_hans": [
+      "每击败一名敌人获得 # 点生命"
+     ],
+     "zh_hant": [
+      "每個被擊殺的敵人，獲得#生命"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    }
    ]
   },
   "Metadata/Items/SoulCores/RuneLifeRecoveryPerfect": {
@@ -10371,6 +10155,26 @@
     "zh_hant": "完美重生符文"
    },
    "lines": [
+    {
+     "en": [
+      "Regenerate #% of maximum Life per second"
+     ],
+     "zh_hans": [
+      "生命每秒再生 #%"
+     ],
+     "zh_hant": [
+      "每秒回復#%生命"
+     ],
+     "ranges": [
+      [
+       0.4,
+       0.4
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
     {
      "en": [
       "Gain # Life per enemy killed"
@@ -10388,788 +10192,14 @@
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "Regenerate #% of maximum Life per second"
-     ],
-     "zh_hans": [
-      "生命每秒再生 #%"
-     ],
-     "zh_hant": [
-      "每秒回復#%生命"
-     ],
-     "ranges": [
-      [
-       0.4,
-       0.4
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneManaRecoveryLesser": {
+  "Metadata/Items/SoulCores/RuneLightning": {
    "name": {
-    "en": "Lesser Inspiration Rune",
-    "zh_hans": "次级启迪符文",
-    "zh_hant": "低階啟發符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain # Mana per enemy killed"
-     ],
-     "zh_hans": [
-      "每击败一名敌人获得 # 点魔力"
-     ],
-     "zh_hant": [
-      "每個被擊殺的敵人，獲得#魔力"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% of Skill Mana Costs Converted to Life Costs"
-     ],
-     "zh_hans": [
-      "技能的魔力消耗的 #% 转化为生命消耗"
-     ],
-     "zh_hant": [
-      "#%技能魔力消耗轉換為生命消耗"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneManaRecovery": {
-   "name": {
-    "en": "Inspiration Rune",
-    "zh_hans": "启迪符文",
-    "zh_hant": "啟發符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain # Mana per enemy killed"
-     ],
-     "zh_hans": [
-      "每击败一名敌人获得 # 点魔力"
-     ],
-     "zh_hant": [
-      "每個被擊殺的敵人，獲得#魔力"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% of Skill Mana Costs Converted to Life Costs"
-     ],
-     "zh_hans": [
-      "技能的魔力消耗的 #% 转化为生命消耗"
-     ],
-     "zh_hant": [
-      "#%技能魔力消耗轉換為生命消耗"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneManaRecoveryGreater": {
-   "name": {
-    "en": "Greater Inspiration Rune",
-    "zh_hans": "高级启迪符文",
-    "zh_hant": "高階啟發符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain # Mana per enemy killed"
-     ],
-     "zh_hans": [
-      "每击败一名敌人获得 # 点魔力"
-     ],
-     "zh_hant": [
-      "每個被擊殺的敵人，獲得#魔力"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% of Skill Mana Costs Converted to Life Costs"
-     ],
-     "zh_hans": [
-      "技能的魔力消耗的 #% 转化为生命消耗"
-     ],
-     "zh_hant": [
-      "#%技能魔力消耗轉換為生命消耗"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneManaRecoveryPerfect": {
-   "name": {
-    "en": "Perfect Inspiration Rune",
-    "zh_hans": "完美启迪符文",
-    "zh_hant": "完美啟發符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain # Mana per enemy killed"
-     ],
-     "zh_hans": [
-      "每击败一名敌人获得 # 点魔力"
-     ],
-     "zh_hant": [
-      "每個被擊殺的敵人，獲得#魔力"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% of Skill Mana Costs Converted to Life Costs"
-     ],
-     "zh_hans": [
-      "技能的魔力消耗的 #% 转化为生命消耗"
-     ],
-     "zh_hant": [
-      "#%技能魔力消耗轉換為生命消耗"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStunLesser": {
-   "name": {
-    "en": "Lesser Stone Rune",
-    "zh_hans": "次级磐石符文",
-    "zh_hant": "低階岩石符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Causes #% increased Stun Buildup"
-     ],
-     "zh_hans": [
-      "造成的晕眩积蓄值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%暈眩累積"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Damage against Immobilised Enemies"
-     ],
-     "zh_hans": [
-      "对不可移动敌人的伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%對受禁錮敵人的傷害"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStun": {
-   "name": {
-    "en": "Stone Rune",
-    "zh_hans": "磐石符文",
-    "zh_hant": "岩石符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Causes #% increased Stun Buildup"
-     ],
-     "zh_hans": [
-      "造成的晕眩积蓄值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%暈眩累積"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Damage against Immobilised Enemies"
-     ],
-     "zh_hans": [
-      "对不可移动敌人的伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%對受禁錮敵人的傷害"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStunGreater": {
-   "name": {
-    "en": "Greater Stone Rune",
-    "zh_hans": "高级磐石符文",
-    "zh_hant": "高階岩石符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Causes #% increased Stun Buildup"
-     ],
-     "zh_hans": [
-      "造成的晕眩积蓄值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%暈眩累積"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Damage against Immobilised Enemies"
-     ],
-     "zh_hans": [
-      "对不可移动敌人的伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%對受禁錮敵人的傷害"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStunPerfect": {
-   "name": {
-    "en": "Perfect Stone Rune",
-    "zh_hans": "完美磐石符文",
-    "zh_hant": "完美岩石符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Causes #% increased Stun Buildup"
-     ],
-     "zh_hans": [
-      "造成的晕眩积蓄值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%暈眩累積"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Damage against Immobilised Enemies"
-     ],
-     "zh_hans": [
-      "对不可移动敌人的伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%對受禁錮敵人的傷害"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneAccuracyLesser": {
-   "name": {
-    "en": "Lesser Vision Rune",
-    "zh_hans": "次级幻象符文",
-    "zh_hant": "低階遠見符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Accuracy Rating"
-     ],
-     "zh_hans": [
-      "+# 命中值"
-     ],
-     "zh_hant": [
-      "+#命中值"
-     ],
-     "ranges": [
-      [
-       60.0,
-       60.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Attacks have +#% to Critical Hit Chance"
-     ],
-     "zh_hans": [
-      "攻击的暴击率 +#%"
-     ],
-     "zh_hant": [
-      "+#%攻擊的暴擊機率"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneAccuracy": {
-   "name": {
-    "en": "Vision Rune",
-    "zh_hans": "幻象符文",
-    "zh_hant": "遠見符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Accuracy Rating"
-     ],
-     "zh_hans": [
-      "+# 命中值"
-     ],
-     "zh_hant": [
-      "+#命中值"
-     ],
-     "ranges": [
-      [
-       90.0,
-       90.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Attacks have +#% to Critical Hit Chance"
-     ],
-     "zh_hans": [
-      "攻击的暴击率 +#%"
-     ],
-     "zh_hant": [
-      "+#%攻擊的暴擊機率"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneAccuracyGreater": {
-   "name": {
-    "en": "Greater Vision Rune",
-    "zh_hans": "高级幻象符文",
-    "zh_hant": "高階遠見符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Accuracy Rating"
-     ],
-     "zh_hans": [
-      "+# 命中值"
-     ],
-     "zh_hant": [
-      "+#命中值"
-     ],
-     "ranges": [
-      [
-       120.0,
-       120.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Attacks have +#% to Critical Hit Chance"
-     ],
-     "zh_hans": [
-      "攻击的暴击率 +#%"
-     ],
-     "zh_hant": [
-      "+#%攻擊的暴擊機率"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneAccuracyPerfect": {
-   "name": {
-    "en": "Perfect Vision Rune",
-    "zh_hans": "完美幻象符文",
-    "zh_hant": "完美遠見符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Accuracy Rating"
-     ],
-     "zh_hans": [
-      "+# 命中值"
-     ],
-     "zh_hant": [
-      "+#命中值"
-     ],
-     "ranges": [
-      [
-       150.0,
-       150.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Attacks have +#% to Critical Hit Chance"
-     ],
-     "zh_hans": [
-      "攻击的暴击率 +#%"
-     ],
-     "zh_hant": [
-      "+#%攻擊的暴擊機率"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreVision": {
-   "name": {
-    "en": "Soul Core of Vizoma",
-    "zh_hans": "维佐马的灵核",
-    "zh_hant": "威索瑪靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Accuracy Rating"
-     ],
-     "zh_hans": [
-      "+# 命中值"
-     ],
-     "zh_hant": [
-      "+#命中值"
-     ],
-     "ranges": [
-      [
-       150.0,
-       150.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreChaos": {
-   "name": {
-    "en": "Soul Core of Tacati",
-    "zh_hans": "塔卡提的灵核",
-    "zh_hant": "特卡蒂靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Magnitude of Poison you inflict"
-     ],
-     "zh_hans": [
-      "你造成的中毒强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%你所施加之中毒的幅度"
-     ],
-     "ranges": [
-      [
-       25.0,
-       25.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreBleed": {
-   "name": {
-    "en": "Soul Core of Opiloti",
-    "zh_hans": "欧佩罗蒂的灵核",
-    "zh_hant": "歐派理堤靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Magnitude of Bleeding you inflict"
-     ],
-     "zh_hans": [
-      "你造成的流血强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%你所施加之流血的幅度"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreMaxLife": {
-   "name": {
-    "en": "Soul Core of Jiquani",
-    "zh_hans": "佳华尼的灵核",
-    "zh_hant": "吉卡尼靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Recover #% of maximum Life on Kill"
-     ],
-     "zh_hans": [
-      "生命在击败敌人时恢复 #%"
-     ],
-     "zh_hant": [
-      "擊殺時恢復#%生命"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreMaxMana": {
-   "name": {
-    "en": "Soul Core of Zalatl",
-    "zh_hans": "扎拉迪的灵核",
-    "zh_hant": "札爾特靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Recover #% of maximum Mana on Kill"
-     ],
-     "zh_hans": [
-      "魔力在击败敌人时恢复 #%"
-     ],
-     "zh_hant": [
-      "擊殺時恢復#%魔力"
-     ],
-     "ranges": [
-      [
-       4.0,
-       4.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreEnlighten": {
-   "name": {
-    "en": "Soul Core of Citaqualotl",
-    "zh_hans": "奇塔夸雷特的灵核",
-    "zh_hant": "希特克拉多靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Elemental Damage with Attacks"
-     ],
-     "zh_hans": [
-      "攻击技能的元素伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%攻擊元素傷害"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreIgnite": {
-   "name": {
-    "en": "Soul Core of Puhuarte",
-    "zh_hans": "普华特的灵核",
-    "zh_hant": "普希瓦爾靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Ignite Magnitude"
-     ],
-     "zh_hans": [
-      "点燃强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%點燃幅度"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreFreeze": {
-   "name": {
-    "en": "Soul Core of Tzamoto",
-    "zh_hans": "提扎墨脱的灵核",
-    "zh_hant": "薩摩特靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Freeze Buildup"
-     ],
-     "zh_hans": [
-      "冻结积蓄值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%冰凍累積"
-     ],
-     "ranges": [
-      [
-       60.0,
-       60.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreShock": {
-   "name": {
-    "en": "Soul Core of Xopec",
-    "zh_hans": "肖佩克的灵核",
-    "zh_hant": "柔派克靈魂核心"
+    "en": "Storm Rune",
+    "zh_hans": "风暴符文",
+    "zh_hant": "暴風符文"
    },
    "lines": [
     {
@@ -11184,32 +10214,730 @@
      ],
      "ranges": [
       [
-       25.0,
-       25.0
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Lightning Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 闪电伤害"
+     ],
+     "zh_hant": [
+      "附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       20.0,
+       20.0
       ]
      ],
      "section": "socketable"
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreLight": {
+  "Metadata/Items/SoulCores/RuneLightningGreater": {
    "name": {
-    "en": "Soul Core of Azcapa",
-    "zh_hans": "阿兹卡帕的灵核",
-    "zh_hant": "艾斯卡巴靈魂核心"
+    "en": "Greater Storm Rune",
+    "zh_hans": "高级风暴符文",
+    "zh_hant": "高階暴風符文"
    },
    "lines": [
     {
      "en": [
-      "+# to Spirit"
+      "#% increased Magnitude of Shock you inflict"
      ],
      "zh_hans": [
-      "+# 精魂"
+      "你造成的感电强度提高 #%"
      ],
      "zh_hant": [
-      "+#精魂"
+      "增加#%你所施加之感電的幅度"
      ],
      "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Lightning Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 闪电伤害"
+     ],
+     "zh_hant": [
+      "附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLightningLesser": {
+   "name": {
+    "en": "Lesser Storm Rune",
+    "zh_hans": "次级风暴符文",
+    "zh_hant": "低階暴風符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Magnitude of Shock you inflict"
+     ],
+     "zh_hans": [
+      "你造成的感电强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%你所施加之感電的幅度"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Lightning Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 闪电伤害"
+     ],
+     "zh_hant": [
+      "附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneLightningPerfect": {
+   "name": {
+    "en": "Perfect Storm Rune",
+    "zh_hans": "完美风暴符文",
+    "zh_hant": "完美暴風符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Magnitude of Shock you inflict"
+     ],
+     "zh_hans": [
+      "你造成的感电强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%你所施加之感電的幅度"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Lightning Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 闪电伤害"
+     ],
+     "zh_hant": [
+      "附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneMana": {
+   "name": {
+    "en": "Mind Rune",
+    "zh_hans": "心灵符文",
+    "zh_hant": "心靈符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased maximum Mana"
+     ],
+     "zh_hans": [
+      "魔力上限提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%最大魔力"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Leeches #% of Physical Damage as Mana"
+     ],
+     "zh_hans": [
+      "物理伤害的 #% 转化为魔力偷取"
+     ],
+     "zh_hant": [
+      "以#%物理傷害偷取魔力"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaGreater": {
+   "name": {
+    "en": "Greater Mind Rune",
+    "zh_hans": "高级心灵符文",
+    "zh_hant": "高階心靈符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased maximum Mana"
+     ],
+     "zh_hans": [
+      "魔力上限提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%最大魔力"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Leeches #% of Physical Damage as Mana"
+     ],
+     "zh_hans": [
+      "物理伤害的 #% 转化为魔力偷取"
+     ],
+     "zh_hant": [
+      "以#%物理傷害偷取魔力"
+     ],
+     "ranges": [
+      [
+       7.0,
+       7.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaLesser": {
+   "name": {
+    "en": "Lesser Mind Rune",
+    "zh_hans": "次级心灵符文",
+    "zh_hant": "低階心靈符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased maximum Mana"
+     ],
+     "zh_hans": [
+      "魔力上限提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%最大魔力"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Leeches #% of Physical Damage as Mana"
+     ],
+     "zh_hans": [
+      "物理伤害的 #% 转化为魔力偷取"
+     ],
+     "zh_hant": [
+      "以#%物理傷害偷取魔力"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaPerfect": {
+   "name": {
+    "en": "Perfect Mind Rune",
+    "zh_hans": "完美心灵符文",
+    "zh_hant": "完美心靈符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased maximum Mana"
+     ],
+     "zh_hans": [
+      "魔力上限提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%最大魔力"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Leeches #% of Physical Damage as Mana"
+     ],
+     "zh_hans": [
+      "物理伤害的 #% 转化为魔力偷取"
+     ],
+     "zh_hant": [
+      "以#%物理傷害偷取魔力"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaRecovery": {
+   "name": {
+    "en": "Inspiration Rune",
+    "zh_hans": "启迪符文",
+    "zh_hant": "啟發符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% of Skill Mana Costs Converted to Life Costs"
+     ],
+     "zh_hans": [
+      "技能的魔力消耗的 #% 转化为生命消耗"
+     ],
+     "zh_hant": [
+      "#%技能魔力消耗轉換為生命消耗"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain # Mana per enemy killed"
+     ],
+     "zh_hans": [
+      "每击败一名敌人获得 # 点魔力"
+     ],
+     "zh_hant": [
+      "每個被擊殺的敵人，獲得#魔力"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaRecoveryGreater": {
+   "name": {
+    "en": "Greater Inspiration Rune",
+    "zh_hans": "高级启迪符文",
+    "zh_hant": "高階啟發符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% of Skill Mana Costs Converted to Life Costs"
+     ],
+     "zh_hans": [
+      "技能的魔力消耗的 #% 转化为生命消耗"
+     ],
+     "zh_hant": [
+      "#%技能魔力消耗轉換為生命消耗"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain # Mana per enemy killed"
+     ],
+     "zh_hans": [
+      "每击败一名敌人获得 # 点魔力"
+     ],
+     "zh_hant": [
+      "每個被擊殺的敵人，獲得#魔力"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaRecoveryLesser": {
+   "name": {
+    "en": "Lesser Inspiration Rune",
+    "zh_hans": "次级启迪符文",
+    "zh_hant": "低階啟發符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% of Skill Mana Costs Converted to Life Costs"
+     ],
+     "zh_hans": [
+      "技能的魔力消耗的 #% 转化为生命消耗"
+     ],
+     "zh_hant": [
+      "#%技能魔力消耗轉換為生命消耗"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain # Mana per enemy killed"
+     ],
+     "zh_hans": [
+      "每击败一名敌人获得 # 点魔力"
+     ],
+     "zh_hant": [
+      "每個被擊殺的敵人，獲得#魔力"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneManaRecoveryPerfect": {
+   "name": {
+    "en": "Perfect Inspiration Rune",
+    "zh_hans": "完美启迪符文",
+    "zh_hant": "完美啟發符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% of Skill Mana Costs Converted to Life Costs"
+     ],
+     "zh_hans": [
+      "技能的魔力消耗的 #% 转化为生命消耗"
+     ],
+     "zh_hant": [
+      "#%技能魔力消耗轉換為生命消耗"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain # Mana per enemy killed"
+     ],
+     "zh_hans": [
+      "每击败一名敌人获得 # 点魔力"
+     ],
+     "zh_hant": [
+      "每個被擊殺的敵人，獲得#魔力"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOfTheAncients14": {
+   "name": {
+    "en": "Rune of Vitality",
+    "zh_hans": "活力符文",
+    "zh_hant": "崇敬活力符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased amount of Life Leeched"
+     ],
+     "zh_hans": [
+      "生命偷取量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%生命偷取量"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOfTheAncients16": {
+   "name": {
+    "en": "Rune of Liberation",
+    "zh_hans": "解放符文",
+    "zh_hant": "崇敬解放符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Charms gain # charges per Second"
+     ],
+     "zh_hans": [
+      "咒符每秒获得 # 次充能"
+     ],
+     "zh_hant": [
+      "護符每秒獲得#充能"
+     ],
+     "ranges": [
+      [
+       0.25,
+       0.25
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOfTheAncients17": {
+   "name": {
+    "en": "Rune of Culmination",
+    "zh_hans": "巅峰符文",
+    "zh_hant": "崇敬終點符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Bleeding Duration"
+     ],
+     "zh_hans": [
+      "流血持续时间提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%流血持續時間"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Bleeding Duration"
+     ],
+     "zh_hans": [
+      "流血持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%流血持續時間"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    },
+    {
+     "en": [
+      "Rolls only the minimum or maximum Damage value for Physical Damage"
+     ],
+     "zh_hans": [
+      "物理伤害只会选取下限或上限的伤害值"
+     ],
+     "zh_hant": [
+      "物理傷害只會骰出最低或最高傷害數值"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOfTheAncients25": {
+   "name": {
+    "en": "Rune of Vital Flame",
+    "zh_hans": "命焰符文",
+    "zh_hant": "崇敬生命火焰符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Ignite Magnitude"
+     ],
+     "zh_hans": [
+      "点燃强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%點燃幅度"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Fire Damage",
+      "#% of Skill Mana Costs Converted to Life Costs"
+     ],
+     "zh_hans": [
+      "附加 # - # 火焰伤害",
+      "技能的魔力消耗的 #% 转化为生命消耗"
+     ],
+     "zh_hant": [
+      "附加#至#火焰傷害",
+      "#%技能魔力消耗轉換為生命消耗"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ],
+      [
+       16.0,
+       16.0
+      ],
       [
        15.0,
        15.0
@@ -11219,38 +10947,201 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreElemental": {
+  "Metadata/Items/SoulCores/RuneOfTheAncients4": {
    "name": {
-    "en": "Soul Core of Topotante",
-    "zh_hans": "托钵塔特的灵核",
-    "zh_hant": "塔普塔特靈魂核心"
+    "en": "Ancient Rune of Shattering",
+    "zh_hans": "碎离之远古符文",
+    "zh_hant": "遠古粉碎符文"
    },
    "lines": [
     {
      "en": [
-      "Attacks with this Weapon Penetrate #% Elemental Resistances"
+      "Break #% increased Armour"
      ],
      "zh_hans": [
-      "该武器的攻击穿透 #% 的元素抗性"
+      "粉碎的护甲提高 #%"
      ],
      "zh_hant": [
-      "此武器的攻擊穿透#%的元素抗性"
+      "增加#%護甲值破壞"
      ],
      "ranges": [
       [
-       25.0,
-       25.0
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased effect of Fully Broken Armour"
+     ],
+     "zh_hans": [
+      "护甲完全破损效果提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%完全破甲的效果"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
       ]
      ],
      "section": "socketable"
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreSpeed": {
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyBrynhandsMark": {
    "name": {
-    "en": "Soul Core of Quipolatl",
-    "zh_hans": "奎波拉特尔的灵核",
-    "zh_hant": "克特帕托靈魂核心"
+    "en": "Legacy of Brynhand's Mark",
+    "zh_hans": "布琳翰德印记之遗产",
+    "zh_hant": "傳承．布林漢的印記"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 基础物理伤害"
+     ],
+     "zh_hant": [
+      "附加#至#物理傷害"
+     ],
+     "ranges": [
+      [
+       14.0,
+       14.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Causes Double Stun Buildup"
+     ],
+     "zh_hans": [
+      "造成的晕眩积蓄值翻倍"
+     ],
+     "zh_hant": [
+      "造成雙倍暈眩累積"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyMjölner": {
+   "name": {
+    "en": "Legacy of Mjölner",
+    "zh_hans": "沉默之雷之遗产",
+    "zh_hant": "傳承．沉默之雷"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Level of all Lightning Skills"
+     ],
+     "zh_hans": [
+      "所有闪电技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部閃電技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# Intelligence Requirement",
+      "+# to Level of all Lightning Skills"
+     ],
+     "zh_hans": [
+      "+# 智慧需求",
+      "所有闪电技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#點智慧需求",
+      "+#全部閃電技能等級"
+     ],
+     "ranges": [
+      [
+       200.0,
+       200.0
+      ],
+      [
+       3.0,
+       3.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# Intelligence Requirement",
+      "+# to Level of all Lightning Skills"
+     ],
+     "zh_hans": [
+      "+# 智慧需求",
+      "所有闪电技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#點智慧需求",
+      "全部閃電技能等級+#"
+     ],
+     "ranges": [
+      [
+       200.0,
+       200.0
+      ],
+      [
+       3.0,
+       3.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to Level of all Lightning Skills"
+     ],
+     "zh_hans": [
+      "所有闪电技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部閃電技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyOlrovasara": {
+   "name": {
+    "en": "Legacy of Olrovasara",
+    "zh_hans": "欧罗瓦萨拉之遗产",
+    "zh_hant": "傳承．歐洛瓦沙拉"
    },
    "lines": [
     {
@@ -11265,156 +11156,30 @@
      ],
      "ranges": [
       [
-       5.0,
-       5.0
+       15.0,
+       15.0
       ]
      ],
-     "section": "socketable"
+     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreCrit": {
+  "Metadata/Items/SoulCores/RuneOlrothsLegacySerlesGrit": {
    "name": {
-    "en": "Soul Core of Ticaba",
-    "zh_hans": "提卡巴的灵核",
-    "zh_hant": "堤卡巴靈魂核心"
+    "en": "Legacy of Serle's Grit",
+    "zh_hans": "瑟尔的坚毅之遗产",
+    "zh_hant": "傳承．瑟雷之握"
    },
    "lines": [
     {
      "en": [
-      "+#% to Critical Damage Bonus"
+      "Skills which Empower an Attack have #% chance to not count that Attack"
      ],
      "zh_hans": [
-      "+#% 暴击伤害加成"
+      "强化攻击的技能有 #% 的几率不计算该次攻击"
      ],
      "zh_hant": [
-      "+#%的暴擊傷害加成"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreStrength": {
-   "name": {
-    "en": "Soul Core of Atmohua",
-    "zh_hans": "阿特莫瓦的灵核",
-    "zh_hant": "艾特瑪哈靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Convert #% of Requirements to Strength"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为力量"
-     ],
-     "zh_hant": [
-      "#%需求轉換為力量"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreDexterity": {
-   "name": {
-    "en": "Soul Core of Cholotl",
-    "zh_hans": "查罗特的灵核",
-    "zh_hant": "斯拉托靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Convert #% of Requirements to Dexterity"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为敏捷"
-     ],
-     "zh_hant": [
-      "#%需求轉換為敏捷"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreIntelligence": {
-   "name": {
-    "en": "Soul Core of Zantipi",
-    "zh_hans": "赞提佩的灵核",
-    "zh_hant": "善堤比靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Convert #% of Requirements to Intelligence"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为智慧"
-     ],
-     "zh_hant": [
-      "#%需求轉換為智慧"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial1": {
-   "name": {
-    "en": "Greater Rune of Leadership",
-    "zh_hans": "高级领袖符文",
-    "zh_hant": "高階領導符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
-     ],
-     "zh_hans": [
-      "召唤生物获得相当于物理伤害 #% 的额外闪电伤害"
-     ],
-     "zh_hant": [
-      "召喚物獲得等同於其物理傷害#%的額外閃電傷害"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Minions deal #% increased Damage"
-     ],
-     "zh_hans": [
-      "召唤生物的伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%召喚物造成的傷害"
+      "賦能攻擊的技能有#%機率不計該次攻擊"
      ],
      "ranges": [
       [
@@ -11428,148 +11193,31 @@
    "previous": [
     {
      "en": [
-      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
+      "Maximum Quality is #%"
      ],
      "zh_hans": [
-      "召唤生物获得等同于其 #% 物理伤害的额外闪电伤害"
+      "品质上限为 #%"
      ],
      "zh_hant": [
-      "召喚物獲得等同於其物理傷害#%的額外閃電傷害"
+      "最大品質為#%"
      ],
      "ranges": [
       [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial2": {
-   "name": {
-    "en": "Greater Rune of Tithing",
-    "zh_hans": "高级奉纳符文",
-    "zh_hant": "高階奉獻符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Meta Skills gain #% increased Energy"
-     ],
-     "zh_hans": [
-      "非凡技能获得的能量提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%主要技能獲得能量"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
+       40.0,
+       40.0
       ]
      ],
      "section": "socketable"
     },
     {
      "en": [
-      "Invocated Spells have #% chance to consume half as much Energy"
+      "Skills which Empower an Attack have #% chance to not count that Attack"
      ],
      "zh_hans": [
-      "祈唤法术有 #% 的几率消耗一半能量"
+      "强化攻击的技能有 #% 的几率不计算该次攻击"
      ],
      "zh_hant": [
-      "祈願法術有#%機率消耗一半的能量"
-     ],
-     "ranges": [
-      [
-       25.0,
-       25.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial3": {
-   "name": {
-    "en": "Greater Rune of Alacrity",
-    "zh_hans": "高级迅捷符文",
-    "zh_hant": "高階迅捷符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Skill Speed"
-     ],
-     "zh_hans": [
-      "技能速度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%技能速度"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Reservation Efficiency of Herald Skills"
-     ],
-     "zh_hans": [
-      "捷技能的保留效能提高 #%"
-     ],
-     "zh_hant": [
-      "捷光環技能增加#%保留效用"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial4": {
-   "name": {
-    "en": "Greater Rune of Nobility",
-    "zh_hans": "高级尊贵符文",
-    "zh_hant": "高階崇高符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Attacks with this Weapon have #% chance to inflict Exposure"
-     ],
-     "zh_hans": [
-      "使用该武器攻击时有 #% 的几率造成曝露"
-     ],
-     "zh_hant": [
-      "此武器的攻擊有#%機率造成曝曬"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Exposure Effect"
-     ],
-     "zh_hans": [
-      "曝露效果提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%曝曬效果"
+      "強化攻擊的技能有#%機率不計該次攻擊"
      ],
      "ranges": [
       [
@@ -11581,754 +11229,63 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneStrengthLesser": {
+  "Metadata/Items/SoulCores/RuneOlrothsLegacyTrenchtimbre": {
    "name": {
-    "en": "Lesser Robust Rune",
-    "zh_hans": "次级健壮符文",
-    "zh_hant": "低階堅實符文"
+    "en": "Legacy of Trenchtimbre",
+    "zh_hans": "战壕砥柱之遗产",
+    "zh_hant": "傳承．壕溝之音"
    },
    "lines": [
     {
      "en": [
-      "+# to Strength"
+      "+# to Level of all Minion Skills"
      ],
      "zh_hans": [
-      "+# 力量"
+      "所有召唤生物技能等级 +#"
      ],
      "zh_hant": [
-      "+#點力量"
+      "+#全部召喚物技能等級"
      ],
      "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Fire damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础火焰伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#火焰傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStrength": {
-   "name": {
-    "en": "Robust Rune",
-    "zh_hans": "健壮符文",
-    "zh_hant": "堅實符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       9.0,
-       9.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Fire damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础火焰伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#火焰傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStrengthGreater": {
-   "name": {
-    "en": "Greater Robust Rune",
-    "zh_hans": "高级健壮符文",
-    "zh_hant": "高階堅實符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Fire damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础火焰伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#火焰傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneStrengthPerfect": {
-   "name": {
-    "en": "Perfect Robust Rune",
-    "zh_hans": "完美健壮符文",
-    "zh_hant": "完美堅實符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Strength"
-     ],
-     "zh_hans": [
-      "+# 力量"
-     ],
-     "zh_hant": [
-      "+#點力量"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Fire damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础火焰伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#火焰傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneDexterityLesser": {
-   "name": {
-    "en": "Lesser Adept Rune",
-    "zh_hans": "次级行家符文",
-    "zh_hant": "低階嫻熟符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Lightning damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础闪电伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#閃電傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
       [
        1.0,
        1.0
-      ],
-      [
-       16.0,
-       16.0
       ]
      ],
      "section": "bonded"
     }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneDexterity": {
-   "name": {
-    "en": "Adept Rune",
-    "zh_hans": "行家符文",
-    "zh_hant": "嫻熟符文"
-   },
-   "lines": [
+   ],
+   "previous": [
     {
      "en": [
-      "+# to Dexterity"
+      "Increases and Reductions to Minion Attack Speed also affect you"
      ],
      "zh_hans": [
-      "+# 敏捷"
+      "你能获得召唤生物攻击速度的增强与减弱效果"
      ],
      "zh_hant": [
-      "+#點敏捷"
+      "召喚物攻擊速度增減也會影響你"
      ],
-     "ranges": [
-      [
-       9.0,
-       9.0
-      ]
-     ],
+     "ranges": [],
      "section": "socketable"
     },
     {
      "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Lightning damage to Attacks"
+      "+# to Level of all Minion Skills"
      ],
      "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础闪电伤害"
+      "所有召唤生物技能等级 +#"
      ],
      "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#閃電傷害"
+      "全部召喚物技能等級+#"
      ],
      "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
       [
        1.0,
        1.0
-      ],
-      [
-       16.0,
-       16.0
       ]
      ],
      "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneDexterityGreater": {
-   "name": {
-    "en": "Greater Adept Rune",
-    "zh_hans": "高级行家符文",
-    "zh_hant": "高階嫻熟符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Lightning damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础闪电伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#閃電傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
-      [
-       1.0,
-       1.0
-      ],
-      [
-       16.0,
-       16.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneDexterityPerfect": {
-   "name": {
-    "en": "Perfect Adept Rune",
-    "zh_hans": "完美行家符文",
-    "zh_hant": "完美嫻熟符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Dexterity"
-     ],
-     "zh_hans": [
-      "+# 敏捷"
-     ],
-     "zh_hant": [
-      "+#點敏捷"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Lightning damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础闪电伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#閃電傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
-      [
-       1.0,
-       1.0
-      ],
-      [
-       16.0,
-       16.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneIntelligenceLesser": {
-   "name": {
-    "en": "Lesser Resolve Rune",
-    "zh_hans": "次级坚毅符文",
-    "zh_hant": "低階決心符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Intelligence"
-     ],
-     "zh_hans": [
-      "+# 智慧"
-     ],
-     "zh_hant": [
-      "+#點智慧"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Cold damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础冰霜伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#冰冷傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
-      [
-       5.0,
-       5.0
-      ],
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneIntelligence": {
-   "name": {
-    "en": "Resolve Rune",
-    "zh_hans": "坚毅符文",
-    "zh_hant": "決心符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Intelligence"
-     ],
-     "zh_hans": [
-      "+# 智慧"
-     ],
-     "zh_hant": [
-      "+#點智慧"
-     ],
-     "ranges": [
-      [
-       9.0,
-       9.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Cold damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础冰霜伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#冰冷傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
-      [
-       5.0,
-       5.0
-      ],
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneIntelligenceGreater": {
-   "name": {
-    "en": "Greater Resolve Rune",
-    "zh_hans": "高级坚毅符文",
-    "zh_hant": "高階決心符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Intelligence"
-     ],
-     "zh_hans": [
-      "+# 智慧"
-     ],
-     "zh_hant": [
-      "+#點智慧"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Cold damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础冰霜伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#冰冷傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
-      [
-       5.0,
-       5.0
-      ],
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneIntelligencePerfect": {
-   "name": {
-    "en": "Perfect Resolve Rune",
-    "zh_hans": "完美坚毅符文",
-    "zh_hant": "完美決心符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# to Intelligence"
-     ],
-     "zh_hans": [
-      "+# 智慧"
-     ],
-     "zh_hant": [
-      "+#點智慧"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage to Attacks",
-      "Adds # to # Cold damage to Attacks"
-     ],
-     "zh_hans": [
-      "攻击附加 # - # 物理伤害",
-      "攻击附加 # - # 基础冰霜伤害"
-     ],
-     "zh_hant": [
-      "攻擊附加#至#物理傷害",
-      "攻擊附加#至#冰冷傷害"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ],
-      [
-       10.0,
-       10.0
-      ],
-      [
-       5.0,
-       5.0
-      ],
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RunePhysicalLesser": {
-   "name": {
-    "en": "Lesser Tempered Rune",
-    "zh_hans": "次级淬炼符文",
-    "zh_hant": "低階鍛煉符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Adds # to # Physical Damage"
-     ],
-     "zh_hans": [
-      "附加 # - # 物理伤害"
-     ],
-     "zh_hant": [
-      "附加#至#物理傷害"
-     ],
-     "ranges": [
-      [
-       3.0,
-       3.0
-      ],
-      [
-       4.0,
-       4.0
-      ]
-     ],
-     "section": "socketable"
     }
    ]
   },
@@ -12394,6 +11351,461 @@
     }
    ]
   },
+  "Metadata/Items/SoulCores/RunePhysicalLesser": {
+   "name": {
+    "en": "Lesser Tempered Rune",
+    "zh_hans": "次级淬炼符文",
+    "zh_hant": "低階鍛煉符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage"
+     ],
+     "zh_hans": [
+      "附加 # - # 物理伤害"
+     ],
+     "zh_hant": [
+      "附加#至#物理傷害"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ],
+      [
+       4.0,
+       4.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial1": {
+   "name": {
+    "en": "Greater Rune of Leadership",
+    "zh_hans": "高级领袖符文",
+    "zh_hant": "高階領導符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Minions deal #% increased Damage"
+     ],
+     "zh_hans": [
+      "召唤生物的伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%召喚物造成的傷害"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "召唤生物获得相当于物理伤害 #% 的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "召喚物獲得等同於其物理傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Minions Gain #% of their Physical Damage as Extra Lightning Damage"
+     ],
+     "zh_hans": [
+      "召唤生物获得等同于其 #% 物理伤害的额外闪电伤害"
+     ],
+     "zh_hant": [
+      "召喚物獲得等同於其物理傷害#%的額外閃電傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial13": {
+   "name": {
+    "en": "Farrul's Rune of the Hunt",
+    "zh_hans": "法瑞尔的狩猎符文",
+    "zh_hant": "費爾羅的狩獵符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "+#全部攻擊技能等級"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Attack Damage against Rare or Unique Enemies"
+     ],
+     "zh_hans": [
+      "对稀有或传奇敌人的攻击伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%對稀有或傳奇敵人的攻擊傷害"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+# to Level of all Attack Skills"
+     ],
+     "zh_hans": [
+      "所有攻击技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部攻擊技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial2": {
+   "name": {
+    "en": "Greater Rune of Tithing",
+    "zh_hans": "高级奉纳符文",
+    "zh_hant": "高階奉獻符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Invocated Spells have #% chance to consume half as much Energy"
+     ],
+     "zh_hans": [
+      "祈唤法术有 #% 的几率消耗一半能量"
+     ],
+     "zh_hant": [
+      "祈願法術有#%機率消耗一半的能量"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Meta Skills gain #% increased Energy"
+     ],
+     "zh_hans": [
+      "非凡技能获得的能量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%主要技能獲得能量"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial21": {
+   "name": {
+    "en": "Thane Myrk's Rune of Summer",
+    "zh_hans": "默克领主的仲夏符文",
+    "zh_hant": "爵士邁爾克的盛夏符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Maximum Fire Resistance"
+     ],
+     "zh_hans": [
+      "+#% 火焰抗性上限"
+     ],
+     "zh_hant": [
+      "+#%最大火焰抗性"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Fire Damage to Attacks against Ignited Enemies"
+     ],
+     "zh_hans": [
+      "攻击点燃目标时附加 # - # 基础火焰伤害"
+     ],
+     "zh_hant": [
+      "對點燃敵人的攻擊附加#至#火焰傷害"
+     ],
+     "ranges": [
+      [
+       23.0,
+       23.0
+      ],
+      [
+       34.0,
+       34.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial22": {
+   "name": {
+    "en": "Lady Hestra's Rune of Winter",
+    "zh_hans": "赫丝特拉女士的寒冬符文",
+    "zh_hant": "赫絲緹菈女士的寒冬符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Maximum Cold Resistance"
+     ],
+     "zh_hans": [
+      "+#% 冰霜抗性上限"
+     ],
+     "zh_hant": [
+      "+#%最大冰冷抗性"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Cold Damage against Chilled Enemies"
+     ],
+     "zh_hans": [
+      "对冰缓敌人附加 # - # 基础冰霜伤害"
+     ],
+     "zh_hant": [
+      "對冰緩敵人附加#至#冰冷傷害"
+     ],
+     "ranges": [
+      [
+       19.0,
+       19.0
+      ],
+      [
+       28.0,
+       28.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial23": {
+   "name": {
+    "en": "Thane Leld's Rune of Spring",
+    "zh_hans": "雷尔德领主的春光符文",
+    "zh_hant": "爵士勒爾德的暖春符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Maximum Lightning Resistance"
+     ],
+     "zh_hans": [
+      "+#%闪电抗性上限"
+     ],
+     "zh_hant": [
+      "+#%最大閃電抗性"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Adds # to # Lightning Damage against Shocked Enemies"
+     ],
+     "zh_hans": [
+      "对被感电敌人附加 # - # 基础闪电伤害"
+     ],
+     "zh_hant": [
+      "對感電的敵人附加#至#閃電傷害"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       60.0,
+       60.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial3": {
+   "name": {
+    "en": "Greater Rune of Alacrity",
+    "zh_hans": "高级迅捷符文",
+    "zh_hant": "高階迅捷符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Reservation Efficiency of Herald Skills"
+     ],
+     "zh_hans": [
+      "捷技能的保留效能提高 #%"
+     ],
+     "zh_hant": [
+      "捷光環技能增加#%保留效用"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% increased Skill Speed"
+     ],
+     "zh_hans": [
+      "技能速度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%技能速度"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial4": {
+   "name": {
+    "en": "Greater Rune of Nobility",
+    "zh_hans": "高级尊贵符文",
+    "zh_hant": "高階崇高符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Exposure Effect"
+     ],
+     "zh_hans": [
+      "曝露效果提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%曝曬效果"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Attacks with this Weapon have #% chance to inflict Exposure"
+     ],
+     "zh_hans": [
+      "使用该武器攻击时有 #% 的几率造成曝露"
+     ],
+     "zh_hant": [
+      "此武器的攻擊有#%機率造成曝曬"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
   "Metadata/Items/SoulCores/RuneSpecial6": {
    "name": {
     "en": "Saqawal's Rune of the Sky",
@@ -12401,24 +11813,6 @@
     "zh_hant": "斯卡沃的天空符文"
    },
    "lines": [
-    {
-     "en": [
-      "Gain #% of Damage as Extra Damage of all Elements"
-     ],
-     "zh_hans": [
-      "获得相当于伤害 #% 的所有元素额外伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於#%傷害的全元素額外傷害"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "socketable"
-    },
     {
      "en": [
       "#% chance to gain an additional random Charge when you gain a Charge"
@@ -12439,6 +11833,24 @@
     }
    ],
    "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of all Elements"
+     ],
+     "zh_hans": [
+      "获得相当于伤害 #% 的所有元素额外伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%傷害的全元素額外傷害"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    },
     {
      "en": [
       "Gain #% of Damage as Extra Damage of all Elements"
@@ -12468,24 +11880,6 @@
    "lines": [
     {
      "en": [
-      "Gain #% of Damage as Extra Chaos Damage"
-     ],
-     "zh_hans": [
-      "获得相当于伤害 #% 的额外混沌伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於傷害#%的額外混沌傷害"
-     ],
-     "ranges": [
-      [
-       13.0,
-       13.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
       "Gain #% of Damage as Extra Physical Damage"
      ],
      "zh_hans": [
@@ -12506,24 +11900,6 @@
    "previous": [
     {
      "en": [
-      "Gain #% of Damage as Extra Chaos Damage"
-     ],
-     "zh_hans": [
-      "获得等同于#%伤害的额外混沌伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於傷害#%的額外混沌傷害"
-     ],
-     "ranges": [
-      [
-       13.0,
-       13.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
       "Gain #% of Damage as Extra Physical Damage"
      ],
      "zh_hans": [
@@ -12539,48 +11915,81 @@
       ]
      ],
      "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial13": {
-   "name": {
-    "en": "Farrul's Rune of the Hunt",
-    "zh_hans": "法瑞尔的狩猎符文",
-    "zh_hant": "費爾羅的狩獵符文"
-   },
-   "lines": [
+    },
     {
      "en": [
-      "#% increased Attack Damage against Rare or Unique Enemies"
+      "Gain #% of Damage as Extra Chaos Damage"
      ],
      "zh_hans": [
-      "对稀有或传奇敌人的攻击伤害提高 #%"
+      "获得相当于伤害 #% 的额外混沌伤害"
      ],
      "zh_hant": [
-      "增加#%對稀有或傳奇敵人的攻擊傷害"
+      "獲得等同於傷害#%的額外混沌傷害"
      ],
      "ranges": [
       [
-       50.0,
-       50.0
+       13.0,
+       13.0
       ]
      ],
      "section": "socketable"
     },
     {
      "en": [
-      "+# to Level of all Attack Skills"
+      "Gain #% of Damage as Extra Chaos Damage"
      ],
      "zh_hans": [
-      "所有攻击技能等级 +#"
+      "获得等同于#%伤害的额外混沌伤害"
      ],
      "zh_hant": [
-      "+#全部攻擊技能等級"
+      "獲得等同於傷害#%的額外混沌傷害"
      ],
      "ranges": [
       [
-       1.0,
-       1.0
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStrength": {
+   "name": {
+    "en": "Robust Rune",
+    "zh_hans": "健壮符文",
+    "zh_hant": "堅實符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Fire damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础火焰伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#火焰傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
       ]
      ],
      "section": "bonded"
@@ -12589,13 +11998,577 @@
    "previous": [
     {
      "en": [
-      "+# to Level of all Attack Skills"
+      "+# to Strength"
      ],
      "zh_hans": [
-      "所有攻击技能等级 +#"
+      "+# 力量"
      ],
      "zh_hant": [
-      "全部攻擊技能等級+#"
+      "+#點力量"
+     ],
+     "ranges": [
+      [
+       9.0,
+       9.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStrengthGreater": {
+   "name": {
+    "en": "Greater Robust Rune",
+    "zh_hans": "高级健壮符文",
+    "zh_hant": "高階堅實符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Fire damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础火焰伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#火焰傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Strength"
+     ],
+     "zh_hans": [
+      "+# 力量"
+     ],
+     "zh_hant": [
+      "+#點力量"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStrengthLesser": {
+   "name": {
+    "en": "Lesser Robust Rune",
+    "zh_hans": "次级健壮符文",
+    "zh_hant": "低階堅實符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Fire damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础火焰伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#火焰傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Strength"
+     ],
+     "zh_hans": [
+      "+# 力量"
+     ],
+     "zh_hant": [
+      "+#點力量"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStrengthPerfect": {
+   "name": {
+    "en": "Perfect Robust Rune",
+    "zh_hans": "完美健壮符文",
+    "zh_hant": "完美堅實符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Adds # to # Physical Damage to Attacks",
+      "Adds # to # Fire damage to Attacks"
+     ],
+     "zh_hans": [
+      "攻击附加 # - # 物理伤害",
+      "攻击附加 # - # 基础火焰伤害"
+     ],
+     "zh_hant": [
+      "攻擊附加#至#物理傷害",
+      "攻擊附加#至#火焰傷害"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       6.0,
+       6.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Strength"
+     ],
+     "zh_hans": [
+      "+# 力量"
+     ],
+     "zh_hant": [
+      "+#點力量"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStun": {
+   "name": {
+    "en": "Stone Rune",
+    "zh_hans": "磐石符文",
+    "zh_hant": "岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Damage against Immobilised Enemies"
+     ],
+     "zh_hans": [
+      "对不可移动敌人的伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%對受禁錮敵人的傷害"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Causes #% increased Stun Buildup"
+     ],
+     "zh_hans": [
+      "造成的晕眩积蓄值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%暈眩累積"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStunGreater": {
+   "name": {
+    "en": "Greater Stone Rune",
+    "zh_hans": "高级磐石符文",
+    "zh_hant": "高階岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Damage against Immobilised Enemies"
+     ],
+     "zh_hans": [
+      "对不可移动敌人的伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%對受禁錮敵人的傷害"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Causes #% increased Stun Buildup"
+     ],
+     "zh_hans": [
+      "造成的晕眩积蓄值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%暈眩累積"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStunLesser": {
+   "name": {
+    "en": "Lesser Stone Rune",
+    "zh_hans": "次级磐石符文",
+    "zh_hant": "低階岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Damage against Immobilised Enemies"
+     ],
+     "zh_hans": [
+      "对不可移动敌人的伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%對受禁錮敵人的傷害"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Causes #% increased Stun Buildup"
+     ],
+     "zh_hans": [
+      "造成的晕眩积蓄值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%暈眩累積"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneStunPerfect": {
+   "name": {
+    "en": "Perfect Stone Rune",
+    "zh_hans": "完美磐石符文",
+    "zh_hant": "完美岩石符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Damage against Immobilised Enemies"
+     ],
+     "zh_hans": [
+      "对不可移动敌人的伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%對受禁錮敵人的傷害"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Causes #% increased Stun Buildup"
+     ],
+     "zh_hans": [
+      "造成的晕眩积蓄值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%暈眩累積"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneUpgrade": {
+   "name": {
+    "en": "Masterwork Rune",
+    "zh_hans": "大师符文",
+    "zh_hant": "匠鍛符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Upgrades a socketed Rune"
+     ],
+     "zh_hans": [
+      "晋升一个镶嵌的符文"
+     ],
+     "zh_hant": [
+      "升級插槽中的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWardSpecial16": {
+   "name": {
+    "en": "Warding Rune of Annihilation",
+    "zh_hans": "湮灭之结界符文",
+    "zh_hant": "殲滅保護符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% reduced Runic Ward Cost Efficiency"
+     ],
+     "zh_hans": [
+      "符文结界消耗效能降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%符文保護效用"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Attacks spend #% of your maximum Runic Ward if possible to gain that much added Physical damage"
+     ],
+     "zh_hans": [
+      "攻击消耗你符文结界上限的 #%，并获得等量的附加物理伤害"
+     ],
+     "zh_hant": [
+      "若允許，攻擊會消耗#%你的最大符文保護以獲得同等數值的附加物理傷害"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWardSpecial18": {
+   "name": {
+    "en": "Warding Rune of Armature",
+    "zh_hans": "电枢之结界符文",
+    "zh_hant": "鎧甲保護符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Attack Speed while missing Runic Ward"
+     ],
+     "zh_hans": [
+      "损失符文结界时攻击速度提高 #%"
+     ],
+     "zh_hant": [
+      "當擁有失去的符文保護時增加#%攻擊速度"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain maximum Runic Ward equal to #% of this Weapon's maximum damage"
+     ],
+     "zh_hans": [
+      "获得等同于该武器伤害上限 #% 的符文结界上限"
+     ],
+     "zh_hant": [
+      "獲得等同於此武器最大傷害#%的最大符文保護"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWardSpecial3": {
+   "name": {
+    "en": "Warding Rune of Disintegration",
+    "zh_hans": "瓦解之结界符文",
+    "zh_hant": "崩解保護符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Break #% increased Armour"
+     ],
+     "zh_hans": [
+      "粉碎的护甲提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%護甲值破壞"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Attacks Break Armour equal to #% of maximum Runic Ward"
+     ],
+     "zh_hans": [
+      "攻击粉碎护甲，相当于符文结界上限的 #%"
+     ],
+     "zh_hant": [
+      "攻擊會破壞等同於#%最大符文保護的護甲"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWarpingAdditionalCraftedMod": {
+   "name": {
+    "en": "Astrid's Creativity",
+    "zh_hans": "阿斯特丽德的创造",
+    "zh_hant": "阿斯垂德的創造"
+   },
+   "lines": [
+    {
+     "en": [
+      "Can have # additional Crafted Modifiers"
+     ],
+     "zh_hans": [
+      "可以有# 个额外工艺词缀"
+     ],
+     "zh_hant": [
+      "可以有#個額外工藝詞綴"
      ],
      "ranges": [
       [
@@ -12603,302 +12576,469 @@
        1.0
       ]
      ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial21": {
-   "name": {
-    "en": "Thane Myrk's Rune of Summer",
-    "zh_hans": "默克领主的仲夏符文",
-    "zh_hant": "爵士邁爾克的盛夏符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Adds # to # Fire Damage to Attacks against Ignited Enemies"
-     ],
-     "zh_hans": [
-      "攻击点燃目标时附加 # - # 基础火焰伤害"
-     ],
-     "zh_hant": [
-      "對點燃敵人的攻擊附加#至#火焰傷害"
-     ],
-     "ranges": [
-      [
-       23.0,
-       23.0
-      ],
-      [
-       34.0,
-       34.0
-      ]
-     ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "+#% to Maximum Fire Resistance"
-     ],
-     "zh_hans": [
-      "+#% 火焰抗性上限"
-     ],
-     "zh_hant": [
-      "+#%最大火焰抗性"
-     ],
-     "ranges": [
-      [
-       2.0,
-       2.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneSpecial22": {
+  "Metadata/Items/SoulCores/RuneWarpingAdditionalSuffix": {
    "name": {
-    "en": "Lady Hestra's Rune of Winter",
-    "zh_hans": "赫丝特拉女士的寒冬符文",
-    "zh_hant": "赫絲緹菈女士的寒冬符文"
+    "en": "Serle's Triumph",
+    "zh_hans": "瑟尔的凯旋",
+    "zh_hant": "瑟雷的凱旋"
    },
    "lines": [
     {
      "en": [
-      "Adds # to # Cold Damage against Chilled Enemies"
+      "+# Suffix Modifier allowed"
      ],
      "zh_hans": [
-      "对冰缓敌人附加 # - # 基础冰霜伤害"
+      "允许的后缀 +#"
      ],
      "zh_hant": [
-      "對冰緩敵人附加#至#冰冷傷害"
-     ],
-     "ranges": [
-      [
-       19.0,
-       19.0
-      ],
-      [
-       28.0,
-       28.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+#% to Maximum Cold Resistance"
-     ],
-     "zh_hans": [
-      "+#% 冰霜抗性上限"
-     ],
-     "zh_hant": [
-      "+#%最大冰冷抗性"
-     ],
-     "ranges": [
-      [
-       2.0,
-       2.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial23": {
-   "name": {
-    "en": "Thane Leld's Rune of Spring",
-    "zh_hans": "雷尔德领主的春光符文",
-    "zh_hant": "爵士勒爾德的暖春符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Adds # to # Lightning Damage against Shocked Enemies"
-     ],
-     "zh_hans": [
-      "对被感电敌人附加 # - # 基础闪电伤害"
-     ],
-     "zh_hant": [
-      "對感電的敵人附加#至#閃電傷害"
+      "允許+#條後綴"
      ],
      "ranges": [
       [
        1.0,
        1.0
-      ],
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# Suffix Modifier allowed",
+      "local maximum mods allowed + [1]"
+     ],
+     "zh_hans": [
+      "允许的后缀 +#",
+      "local maximum mods allowed + [1]"
+     ],
+     "zh_hant": [
+      "允許後綴+#",
+      "local maximum mods allowed + [1]"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWarpingDestructionInfluence": {
+   "name": {
+    "en": "Thrud's Might",
+    "zh_hans": "斯鲁德的神力",
+    "zh_hant": "索魯德的強權"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to all Elemental Resistances"
+     ],
+     "zh_hans": [
+      "所有元素抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%全元素抗性"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy": {
+   "name": {
+    "en": "Aldur's Legacy",
+    "zh_hans": "奥杜尔的遗产",
+    "zh_hant": "阿德爾的傳承"
+   },
+   "lines": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
+      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
+     ],
+     "zh_hans": [
+      "当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
+     ],
+     "zh_hant": [
+      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreBleed": {
+   "name": {
+    "en": "Soul Core of Opiloti",
+    "zh_hans": "欧佩罗蒂的灵核",
+    "zh_hant": "歐派理堤靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Magnitude of Bleeding you inflict"
+     ],
+     "zh_hans": [
+      "你造成的流血强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%你所施加之流血的幅度"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreChaos": {
+   "name": {
+    "en": "Soul Core of Tacati",
+    "zh_hans": "塔卡提的灵核",
+    "zh_hant": "特卡蒂靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Magnitude of Poison you inflict"
+     ],
+     "zh_hans": [
+      "你造成的中毒强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%你所施加之中毒的幅度"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreCrit": {
+   "name": {
+    "en": "Soul Core of Ticaba",
+    "zh_hans": "提卡巴的灵核",
+    "zh_hant": "堤卡巴靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Critical Damage Bonus"
+     ],
+     "zh_hans": [
+      "+#% 暴击伤害加成"
+     ],
+     "zh_hant": [
+      "+#%的暴擊傷害加成"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreDexterity": {
+   "name": {
+    "en": "Soul Core of Cholotl",
+    "zh_hans": "查罗特的灵核",
+    "zh_hant": "斯拉托靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Dexterity"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为敏捷"
+     ],
+     "zh_hant": [
+      "#%需求轉換為敏捷"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreElemental": {
+   "name": {
+    "en": "Soul Core of Topotante",
+    "zh_hans": "托钵塔特的灵核",
+    "zh_hant": "塔普塔特靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Attacks with this Weapon Penetrate #% Elemental Resistances"
+     ],
+     "zh_hans": [
+      "该武器的攻击穿透 #% 的元素抗性"
+     ],
+     "zh_hant": [
+      "此武器的攻擊穿透#%的元素抗性"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreEnlighten": {
+   "name": {
+    "en": "Soul Core of Citaqualotl",
+    "zh_hans": "奇塔夸雷特的灵核",
+    "zh_hant": "希特克拉多靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Elemental Damage with Attacks"
+     ],
+     "zh_hans": [
+      "攻击技能的元素伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%攻擊元素傷害"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreFreeze": {
+   "name": {
+    "en": "Soul Core of Tzamoto",
+    "zh_hans": "提扎墨脱的灵核",
+    "zh_hant": "薩摩特靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Freeze Buildup"
+     ],
+     "zh_hans": [
+      "冻结积蓄值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%冰凍累積"
+     ],
+     "ranges": [
       [
        60.0,
        60.0
       ]
      ],
      "section": "socketable"
-    },
-    {
-     "en": [
-      "+#% to Maximum Lightning Resistance"
-     ],
-     "zh_hans": [
-      "+#%闪电抗性上限"
-     ],
-     "zh_hant": [
-      "+#%最大閃電抗性"
-     ],
-     "ranges": [
-      [
-       2.0,
-       2.0
-      ]
-     ],
-     "section": "bonded"
     }
    ]
   },
-  "Metadata/Items/SoulCores/TalismanSpecial2": {
+  "Metadata/Items/SoulCores/SoulCoreIgnite": {
    "name": {
-    "en": "Idol of Thruldana",
-    "zh_hans": "舒尔达纳之雕像",
-    "zh_hant": "特盧達納魔偶"
+    "en": "Soul Core of Puhuarte",
+    "zh_hans": "普华特的灵核",
+    "zh_hant": "普希瓦爾靈魂核心"
    },
    "lines": [
     {
      "en": [
-      "Poisons you inflict deal Damage #% slower",
-      "Targets can be affected by +# of your Poisons at the same time"
+      "#% increased Ignite Magnitude"
      ],
      "zh_hans": [
-      "你施加的中毒造成的伤害速度减慢 #%",
-      "目标可以同时受到你造成的 +# 个中毒效果影响"
+      "点燃强度提高 #%"
      ],
      "zh_hant": [
-      "你造成的中毒傷害減慢#%",
-      "目標可同時受到你的+#個中毒影響"
+      "增加#%點燃幅度"
      ],
      "ranges": [
       [
-       10.0,
-       10.0
-      ],
-      [
-       1.0,
-       1.0
+       40.0,
+       40.0
       ]
      ],
      "section": "socketable"
-    },
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreIntelligence": {
+   "name": {
+    "en": "Soul Core of Zantipi",
+    "zh_hans": "赞提佩的灵核",
+    "zh_hant": "善堤比靈魂核心"
+   },
+   "lines": [
     {
      "en": [
-      "Gain #% of Physical Damage as extra Chaos Damage"
+      "Convert #% of Requirements to Intelligence"
      ],
      "zh_hans": [
-      "获得等同于#%物理伤害的额外混沌伤害"
+      "需求的 #% 转化为智慧"
      ],
      "zh_hant": [
-      "獲得等同於#%物理傷害的額外混沌傷害"
+      "#%需求轉換為智慧"
      ],
      "ranges": [
       [
-       13.0,
-       13.0
+       40.0,
+       40.0
       ]
      ],
-     "section": "bonded"
+     "section": "socketable"
     }
-   ],
-   "previous": [
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreLight": {
+   "name": {
+    "en": "Soul Core of Azcapa",
+    "zh_hans": "阿兹卡帕的灵核",
+    "zh_hant": "艾斯卡巴靈魂核心"
+   },
+   "lines": [
     {
      "en": [
-      "#% reduced Poison Duration",
-      "Targets can be affected by +# of your Poisons at the same time"
+      "+# to Spirit"
      ],
      "zh_hans": [
-      "中毒持续时间降低 #%",
-      "目标可以同时受到你造成的 +# 个中毒效果影响"
+      "+# 精魂"
      ],
      "zh_hant": [
-      "減少#%中毒持續時間",
-      "目標可同時受到你的+#個中毒影響"
+      "+#精魂"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreMaxLife": {
+   "name": {
+    "en": "Soul Core of Jiquani",
+    "zh_hans": "佳华尼的灵核",
+    "zh_hant": "吉卡尼靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Recover #% of maximum Life on Kill"
+     ],
+     "zh_hans": [
+      "生命在击败敌人时恢复 #%"
+     ],
+     "zh_hant": [
+      "擊殺時恢復#%生命"
+     ],
+     "ranges": [
+      [
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreMaxMana": {
+   "name": {
+    "en": "Soul Core of Zalatl",
+    "zh_hans": "扎拉迪的灵核",
+    "zh_hant": "札爾特靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Recover #% of maximum Mana on Kill"
+     ],
+     "zh_hans": [
+      "魔力在击败敌人时恢复 #%"
+     ],
+     "zh_hant": [
+      "擊殺時恢復#%魔力"
+     ],
+     "ranges": [
+      [
+       4.0,
+       4.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreShock": {
+   "name": {
+    "en": "Soul Core of Xopec",
+    "zh_hans": "肖佩克的灵核",
+    "zh_hant": "柔派克靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Magnitude of Shock you inflict"
+     ],
+     "zh_hans": [
+      "你造成的感电强度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%你所施加之感電的幅度"
      ],
      "ranges": [
       [
        25.0,
        25.0
-      ],
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Gain #% of Physical Damage as extra Chaos Damage"
-     ],
-     "zh_hans": [
-      "获得额外混沌伤害，其数值等同于物理伤害的 #%"
-     ],
-     "zh_hant": [
-      "獲得等同於#%物理傷害的額外混沌傷害"
-     ],
-     "ranges": [
-      [
-       13.0,
-       13.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreSpecial8": {
-   "name": {
-    "en": "Opiloti's Soul Core of Assault",
-    "zh_hans": "欧佩罗蒂的突袭灵核",
-    "zh_hant": "歐派理堤的攻擊靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
-     ],
-     "zh_hans": [
-      "获得狂怒球时有 #% 的几率额外获得一个狂怒球"
-     ],
-     "zh_hant": [
-      "當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreSpecial9": {
-   "name": {
-    "en": "Guatelitzi's Soul Core of Endurance",
-    "zh_hans": "瓜铁雷兹的耐力灵核",
-    "zh_hant": "瓜特利斯的的耐久靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% chance when you gain an Endurance Charge to gain an additional Endurance Charge"
-     ],
-     "zh_hans": [
-      "获得耐力球时有 #% 的几率额外获得一个耐力球"
-     ],
-     "zh_hant": [
-      "當你獲得一顆耐力球時，有#%機率獲得一顆額外的耐力球"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
       ]
      ],
      "section": "socketable"
@@ -12963,197 +13103,22 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneUpgrade": {
+  "Metadata/Items/SoulCores/SoulCoreSpecial8": {
    "name": {
-    "en": "Masterwork Rune",
-    "zh_hans": "大师符文",
-    "zh_hant": "匠鍛符文"
+    "en": "Opiloti's Soul Core of Assault",
+    "zh_hans": "欧佩罗蒂的突袭灵核",
+    "zh_hant": "歐派理堤的攻擊靈魂核心"
    },
    "lines": [
     {
      "en": [
-      "Upgrades a socketed Rune"
+      "#% chance when you gain a Frenzy Charge to gain an additional Frenzy Charge"
      ],
      "zh_hans": [
-      "晋升一个镶嵌的符文"
+      "获得狂怒球时有 #% 的几率额外获得一个狂怒球"
      ],
      "zh_hant": [
-      "升級插槽中的符文"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWardSpecial3": {
-   "name": {
-    "en": "Warding Rune of Disintegration",
-    "zh_hans": "瓦解之结界符文",
-    "zh_hant": "崩解保護符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Attacks Break Armour equal to #% of maximum Runic Ward"
-     ],
-     "zh_hans": [
-      "攻击粉碎护甲，相当于符文结界上限的 #%"
-     ],
-     "zh_hant": [
-      "攻擊會破壞等同於#%最大符文保護的護甲"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Break #% increased Armour"
-     ],
-     "zh_hans": [
-      "粉碎的护甲提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%護甲值破壞"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWardSpecial16": {
-   "name": {
-    "en": "Warding Rune of Annihilation",
-    "zh_hans": "湮灭之结界符文",
-    "zh_hant": "殲滅保護符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Attacks spend #% of your maximum Runic Ward if possible to gain that much added Physical damage"
-     ],
-     "zh_hans": [
-      "攻击消耗你符文结界上限的 #%，并获得等量的附加物理伤害"
-     ],
-     "zh_hant": [
-      "若允許，攻擊會消耗#%你的最大符文保護以獲得同等數值的附加物理傷害"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% reduced Runic Ward Cost Efficiency"
-     ],
-     "zh_hans": [
-      "符文结界消耗效能降低 #%"
-     ],
-     "zh_hant": [
-      "減少#%符文保護效用"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWardSpecial18": {
-   "name": {
-    "en": "Warding Rune of Armature",
-    "zh_hans": "电枢之结界符文",
-    "zh_hant": "鎧甲保護符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain maximum Runic Ward equal to #% of this Weapon's maximum damage"
-     ],
-     "zh_hans": [
-      "获得等同于该武器伤害上限 #% 的符文结界上限"
-     ],
-     "zh_hant": [
-      "獲得等同於此武器最大傷害#%的最大符文保護"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Attack Speed while missing Runic Ward"
-     ],
-     "zh_hans": [
-      "损失符文结界时攻击速度提高 #%"
-     ],
-     "zh_hant": [
-      "當擁有失去的符文保護時增加#%攻擊速度"
-     ],
-     "ranges": [
-      [
-       5.0,
-       5.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOfTheAncients4": {
-   "name": {
-    "en": "Ancient Rune of Shattering",
-    "zh_hans": "碎离之远古符文",
-    "zh_hant": "遠古粉碎符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased effect of Fully Broken Armour"
-     ],
-     "zh_hans": [
-      "护甲完全破损效果提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%完全破甲的效果"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Break #% increased Armour"
-     ],
-     "zh_hans": [
-      "粉碎的护甲提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%護甲值破壞"
+      "當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球"
      ],
      "ranges": [
       [
@@ -13161,511 +13126,42 @@
        50.0
       ]
      ],
-     "section": "bonded"
+     "section": "socketable"
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneOfTheAncients17": {
+  "Metadata/Items/SoulCores/SoulCoreSpecial9": {
    "name": {
-    "en": "Rune of Culmination",
-    "zh_hans": "巅峰符文",
-    "zh_hant": "崇敬終點符文"
+    "en": "Guatelitzi's Soul Core of Endurance",
+    "zh_hans": "瓜铁雷兹的耐力灵核",
+    "zh_hant": "瓜特利斯的的耐久靈魂核心"
    },
    "lines": [
     {
      "en": [
-      "Rolls only the minimum or maximum Damage value for Physical Damage"
+      "#% chance when you gain an Endurance Charge to gain an additional Endurance Charge"
      ],
      "zh_hans": [
-      "物理伤害只会选取下限或上限的伤害值"
+      "获得耐力球时有 #% 的几率额外获得一个耐力球"
      ],
      "zh_hant": [
-      "物理傷害只會骰出最低或最高傷害數值"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Bleeding Duration"
-     ],
-     "zh_hans": [
-      "流血持续时间提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%流血持續時間"
+      "當你獲得一顆耐力球時，有#%機率獲得一顆額外的耐力球"
      ],
      "ranges": [
       [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% increased Bleeding Duration"
-     ],
-     "zh_hans": [
-      "流血持续时间延长 #%"
-     ],
-     "zh_hant": [
-      "增加#%流血持續時間"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOfTheAncients25": {
-   "name": {
-    "en": "Rune of Vital Flame",
-    "zh_hans": "命焰符文",
-    "zh_hant": "崇敬生命火焰符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Adds # to # Fire Damage",
-      "#% of Skill Mana Costs Converted to Life Costs"
-     ],
-     "zh_hans": [
-      "附加 # - # 火焰伤害",
-      "技能的魔力消耗的 #% 转化为生命消耗"
-     ],
-     "zh_hant": [
-      "附加#至#火焰傷害",
-      "#%技能魔力消耗轉換為生命消耗"
-     ],
-     "ranges": [
-      [
-       13.0,
-       13.0
-      ],
-      [
-       16.0,
-       16.0
-      ],
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Ignite Magnitude"
-     ],
-     "zh_hans": [
-      "点燃强度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%點燃幅度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWarpingAdditionalSuffix": {
-   "name": {
-    "en": "Serle's Triumph",
-    "zh_hans": "瑟尔的凯旋",
-    "zh_hant": "瑟雷的凱旋"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# Suffix Modifier allowed"
-     ],
-     "zh_hans": [
-      "允许的后缀 +#"
-     ],
-     "zh_hant": [
-      "允許+#條後綴"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# Suffix Modifier allowed",
-      "local maximum mods allowed + [1]"
-     ],
-     "zh_hans": [
-      "允许的后缀 +#",
-      "local maximum mods allowed + [1]"
-     ],
-     "zh_hant": [
-      "允許後綴+#",
-      "local maximum mods allowed + [1]"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
+       50.0,
+       50.0
       ]
      ],
      "section": "socketable"
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneWarpingAdditionalCraftedMod": {
+  "Metadata/Items/SoulCores/SoulCoreSpeed": {
    "name": {
-    "en": "Astrid's Creativity",
-    "zh_hans": "阿斯特丽德的创造",
-    "zh_hant": "阿斯垂德的創造"
-   },
-   "lines": [
-    {
-     "en": [
-      "Can have # additional Crafted Modifiers"
-     ],
-     "zh_hans": [
-      "可以有# 个额外工艺词缀"
-     ],
-     "zh_hant": [
-      "可以有#個額外工藝詞綴"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneWarpingOlrothsLegacy": {
-   "name": {
-    "en": "Aldur's Legacy",
-    "zh_hans": "奥杜尔的遗产",
-    "zh_hant": "阿德爾的傳承"
-   },
-   "lines": [
-    {
-     "en": [
-      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
-     ],
-     "zh_hans": [
-      "当镶嵌在传奇的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
-     ],
-     "zh_hant": [
-      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "When socketed into a Unique Kalguuran or Ezomyte item, destroys the item to create a Rune imbued with that item's power"
-     ],
-     "zh_hans": [
-      "当镶嵌在稀有的卡古兰或艾兹麦物品上时，摧毁该物品以创造一个灌注其力量的符文"
-     ],
-     "zh_hant": [
-      "當鑲嵌至一件傳奇卡爾葛或艾茲麥物品時，摧毀該物品並創造一枚灌注該物品能力的符文"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyBrynhandsMark": {
-   "name": {
-    "en": "Legacy of Brynhand's Mark",
-    "zh_hans": "布琳翰德印记之遗产",
-    "zh_hant": "傳承．布林漢的印記"
-   },
-   "lines": [
-    {
-     "en": [
-      "Causes Double Stun Buildup"
-     ],
-     "zh_hans": [
-      "造成的晕眩积蓄值翻倍"
-     ],
-     "zh_hant": [
-      "造成雙倍暈眩累積"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Adds # to # Physical Damage"
-     ],
-     "zh_hans": [
-      "附加 # - # 基础物理伤害"
-     ],
-     "zh_hant": [
-      "附加#至#物理傷害"
-     ],
-     "ranges": [
-      [
-       14.0,
-       14.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyTrenchtimbre": {
-   "name": {
-    "en": "Legacy of Trenchtimbre",
-    "zh_hans": "战壕砥柱之遗产",
-    "zh_hant": "傳承．壕溝之音"
-   },
-   "lines": [
-    {
-     "en": [
-      "Increases and Reductions to Minion Attack Speed also affect you"
-     ],
-     "zh_hans": [
-      "你能获得召唤生物攻击速度的增强与减弱效果"
-     ],
-     "zh_hant": [
-      "召喚物攻擊速度增減也會影響你"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to Level of all Minion Skills"
-     ],
-     "zh_hans": [
-      "所有召唤生物技能等级 +#"
-     ],
-     "zh_hant": [
-      "+#全部召喚物技能等級"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Level of all Minion Skills"
-     ],
-     "zh_hans": [
-      "所有召唤生物技能等级 +#"
-     ],
-     "zh_hant": [
-      "全部召喚物技能等級+#"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyMjölner": {
-   "name": {
-    "en": "Legacy of Mjölner",
-    "zh_hans": "沉默之雷之遗产",
-    "zh_hant": "傳承．沉默之雷"
-   },
-   "lines": [
-    {
-     "en": [
-      "+# Intelligence Requirement",
-      "+# to Level of all Lightning Skills"
-     ],
-     "zh_hans": [
-      "+# 智慧需求",
-      "所有闪电技能等级 +#"
-     ],
-     "zh_hant": [
-      "+#點智慧需求",
-      "+#全部閃電技能等級"
-     ],
-     "ranges": [
-      [
-       200.0,
-       200.0
-      ],
-      [
-       3.0,
-       3.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to Level of all Lightning Skills"
-     ],
-     "zh_hans": [
-      "所有闪电技能等级 +#"
-     ],
-     "zh_hant": [
-      "+#全部閃電技能等級"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# Intelligence Requirement",
-      "+# to Level of all Lightning Skills"
-     ],
-     "zh_hans": [
-      "+# 智慧需求",
-      "所有闪电技能等级 +#"
-     ],
-     "zh_hant": [
-      "+#點智慧需求",
-      "全部閃電技能等級+#"
-     ],
-     "ranges": [
-      [
-       200.0,
-       200.0
-      ],
-      [
-       3.0,
-       3.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+# to Level of all Lightning Skills"
-     ],
-     "zh_hans": [
-      "所有闪电技能等级 +#"
-     ],
-     "zh_hant": [
-      "全部閃電技能等級+#"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacySerlesGrit": {
-   "name": {
-    "en": "Legacy of Serle's Grit",
-    "zh_hans": "瑟尔的坚毅之遗产",
-    "zh_hant": "傳承．瑟雷之握"
-   },
-   "lines": [
-    {
-     "en": [
-      "Maximum Quality is #%"
-     ],
-     "zh_hans": [
-      "品质上限为 #%"
-     ],
-     "zh_hant": [
-      "最大品質為#%"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Skills which Empower an Attack have #% chance to not count that Attack"
-     ],
-     "zh_hans": [
-      "强化攻击的技能有 #% 的几率不计算该次攻击"
-     ],
-     "zh_hant": [
-      "賦能攻擊的技能有#%機率不計該次攻擊"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Skills which Empower an Attack have #% chance to not count that Attack"
-     ],
-     "zh_hans": [
-      "强化攻击的技能有 #% 的几率不计算该次攻击"
-     ],
-     "zh_hant": [
-      "強化攻擊的技能有#%機率不計該次攻擊"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneOlrothsLegacyOlrovasara": {
-   "name": {
-    "en": "Legacy of Olrovasara",
-    "zh_hans": "欧罗瓦萨拉之遗产",
-    "zh_hant": "傳承．歐洛瓦沙拉"
+    "en": "Soul Core of Quipolatl",
+    "zh_hans": "奎波拉特尔的灵核",
+    "zh_hant": "克特帕托靈魂核心"
    },
    "lines": [
     {
@@ -13680,8 +13176,159 @@
      ],
      "ranges": [
       [
-       15.0,
-       15.0
+       5.0,
+       5.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreStrength": {
+   "name": {
+    "en": "Soul Core of Atmohua",
+    "zh_hans": "阿特莫瓦的灵核",
+    "zh_hant": "艾特瑪哈靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Strength"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为力量"
+     ],
+     "zh_hant": [
+      "#%需求轉換為力量"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreVision": {
+   "name": {
+    "en": "Soul Core of Vizoma",
+    "zh_hans": "维佐马的灵核",
+    "zh_hant": "威索瑪靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "+# to Accuracy Rating"
+     ],
+     "zh_hans": [
+      "+# 命中值"
+     ],
+     "zh_hant": [
+      "+#命中值"
+     ],
+     "ranges": [
+      [
+       150.0,
+       150.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/TalismanSpecial2": {
+   "name": {
+    "en": "Idol of Thruldana",
+    "zh_hans": "舒尔达纳之雕像",
+    "zh_hant": "特盧達納魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain #% of Physical Damage as extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%物理伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%物理傷害的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Poisons you inflict deal Damage #% slower",
+      "Targets can be affected by +# of your Poisons at the same time"
+     ],
+     "zh_hans": [
+      "你施加的中毒造成的伤害速度减慢 #%",
+      "目标可以同时受到你造成的 +# 个中毒效果影响"
+     ],
+     "zh_hant": [
+      "你造成的中毒傷害減慢#%",
+      "目標可同時受到你的+#個中毒影響"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% reduced Poison Duration",
+      "Targets can be affected by +# of your Poisons at the same time"
+     ],
+     "zh_hans": [
+      "中毒持续时间降低 #%",
+      "目标可以同时受到你造成的 +# 个中毒效果影响"
+     ],
+     "zh_hant": [
+      "減少#%中毒持續時間",
+      "目標可同時受到你的+#個中毒影響"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ],
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Physical Damage as extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得额外混沌伤害，其数值等同于物理伤害的 #%"
+     ],
+     "zh_hant": [
+      "獲得等同於#%物理傷害的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
       ]
      ],
      "section": "bonded"
@@ -14377,6 +14024,65 @@
      "en": "Culling Strike against Frozen Enemies",
      "zh_hans": "对冻结的敌人具有终结效果",
      "zh_hant": "撲殺被冰凍的敵人"
+    }
+   ]
+  },
+  "Goldshaper": {
+   "en": "Goldshaper",
+   "zh_hans": "塑金者",
+   "zh_hant": "塑金者",
+   "base": {
+    "en": "Construct Hammer",
+    "zh_hans": "施工锤",
+    "zh_hant": "建造錘"
+   },
+   "implicits": [
+    {
+     "en": "#% chance for Slam Skills to create Jagged Ground",
+     "zh_hans": "猛击技能有 #% 的几率生成崎岖之地",
+     "zh_hant": "重擊技能有#%機率創造碎裂地面"
+    }
+   ],
+   "explicits": [
+    {
+     "en": "#% increased Physical Damage",
+     "zh_hans": "物理伤害提高 #%",
+     "zh_hant": "增加#%物理傷害"
+    },
+    {
+     "en": "Attacks Gain #% of Damage as Extra Physical Damage",
+     "zh_hans": "攻击获得等同于#%伤害的额外物理伤害",
+     "zh_hant": "攻擊獲得等同於#%傷害的額外物理傷害"
+    },
+    {
+     "en": "Attacks Gain #% of Damage as Extra Fire Damage",
+     "zh_hans": "攻击获得等同于#%伤害的额外火焰伤害",
+     "zh_hant": "攻擊獲得等同於傷害#%的額外火焰傷害"
+    },
+    {
+     "en": "+# to Armour",
+     "zh_hans": "+# 护甲",
+     "zh_hant": "+#護甲值"
+    },
+    {
+     "en": "+#% to Fire Resistance",
+     "zh_hans": "火焰抗性 +#%",
+     "zh_hant": "+#%火焰抗性"
+    },
+    {
+     "en": "Causes #% increased Stun Buildup",
+     "zh_hans": "造成的晕眩积蓄值提高 #%",
+     "zh_hant": "增加#%暈眩累積"
+    },
+    {
+     "en": "Inflicts Molten Gold on Hit if you have Heavy Stunned a target in the past 10 seconds",
+     "zh_hans": "若你在过去 10 秒内重度晕眩目标，击中时施加熔金",
+     "zh_hant": "若你在過去10秒內對一名目標造成沉重暈眩，擊中時施加熔金"
+    },
+    {
+     "en": "You are Unaffected by Ignite",
+     "zh_hans": "不受点燃影响",
+     "zh_hant": "你不受點燃影響"
     }
    ]
   },
