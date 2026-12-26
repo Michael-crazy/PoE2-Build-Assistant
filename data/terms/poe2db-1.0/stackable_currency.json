@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Stackable_Currency",
     "file": "us/Stackable_Currency.html",
-    "fetched": "2026-12-20T11:42:45+08:00"
+    "fetched": "2026-12-26T21:46:12+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Stackable_Currency",
     "file": "cn/Stackable_Currency.html",
-    "fetched": "2026-12-20T11:42:49+08:00"
+    "fetched": "2026-12-26T21:46:17+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Stackable_Currency",
     "file": "tw/Stackable_Currency.html",
-    "fetched": "2026-12-20T11:42:54+08:00"
+    "fetched": "2026-12-26T21:46:21+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -30,9 +30,12 @@
   "currency_join": "currencies pair by href slug; 'trade_id' is the short id used in '~b/o' / '~price' notes, written by hand for common currencies",
   "summary": {
    "mismatches": 0,
-   "currencies": 276,
+   "currencies": 277,
    "trade_ids": 37,
-   "poecharm": {}
+   "poecharm": {},
+   "kept_from_previous": {
+    "currencies": 1
+   }
   }
  },
  "currencies": {
@@ -190,6 +193,11 @@
    "en": "Blazing Flux",
    "zh_hans": "炽焰溶剂",
    "zh_hant": "烈火熔劑"
+  },
+  "Bloodbound_Essence": {
+   "en": "Bloodbound Essence",
+   "zh_hans": "血誓精华",
+   "zh_hant": "血縛精髓"
   },
   "Bloodstone_of_Sevira": {
    "en": "Bloodstone of Sevira",
@@ -453,6 +461,11 @@
    "en": "Essence of the Mind",
    "zh_hans": "心灵精华",
    "zh_hant": "心智精髓"
+  },
+  "Essence_of_the_Sanguar": {
+   "en": "Essence of the Sanguar",
+   "zh_hans": "血兽精华",
+   "zh_hant": "桑古爾精髓"
   },
   "Eternal_Gold": {
    "en": "Eternal Gold",
@@ -1188,17 +1201,32 @@
   "Sanguar_Oil": {
    "en": "Sanguar Oil",
    "zh_hans": "血兽油脂",
-   "zh_hant": "腥紅銀錠"
+   "zh_hant": "腥紅潤油",
+   "previous_names": {
+    "zh_hant": [
+     "腥紅銀錠"
+    ]
+   }
   },
   "Sanguar_Resin": {
    "en": "Sanguar Resin",
    "zh_hans": "血兽树脂",
-   "zh_hant": "腥紅銅錠"
+   "zh_hant": "腥紅樹脂",
+   "previous_names": {
+    "zh_hant": [
+     "腥紅銅錠"
+    ]
+   }
   },
   "Sanguar_Thread": {
    "en": "Sanguar Thread",
    "zh_hans": "血兽丝线",
-   "zh_hant": "腥紅皮革"
+   "zh_hant": "腥紅絲綢",
+   "previous_names": {
+    "zh_hant": [
+     "腥紅皮革"
+    ]
+   }
   },
   "Sanguine_Iron": {
    "en": "Sanguine Iron",

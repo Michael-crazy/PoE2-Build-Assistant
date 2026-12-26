@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Foci",
     "file": "us/Foci.html",
-    "fetched": "2026-12-20T11:29:13+08:00"
+    "fetched": "2026-12-26T21:41:40+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Foci",
     "file": "cn/Foci.html",
-    "fetched": "2026-12-20T11:29:17+08:00"
+    "fetched": "2026-12-26T21:41:44+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Foci",
     "file": "tw/Foci.html",
-    "fetched": "2026-12-20T11:29:21+08:00"
+    "fetched": "2026-12-26T21:41:48+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -37,21 +37,21 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 1,
-   "mods": 162,
+   "mismatches": 58,
+   "mods": 136,
    "socketables": 82,
    "base_types": 52,
    "uniques": 8,
-   "page_entries": 342,
-   "pob_joined": 162,
+   "page_entries": 345,
+   "pob_joined": 136,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 353,
+   "pob_only": 359,
    "poecharm": {
     "mod_lines": {
      "agree": 27,
-     "differ": 8,
-     "absent": 4
+     "differ": 7,
+     "absent": 3
     },
     "names": {
      "agree": 8,
@@ -60,7 +60,7 @@
     }
    },
    "kept_from_previous": {
-    "mods": 39,
+    "mods": 46,
     "base_types": 2
    }
   }
@@ -1143,33 +1143,9 @@
     "zh_hant": "失落之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Ruin",
-     "zh_hans": "次级摧灭精华",
-     "zh_hant": "低階毀滅精髓",
-     "line": {
-      "en": [
-       "+#% to Chaos Resistance"
-      ],
-      "zh_hans": [
-       "混沌抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%混沌抗性"
-      ],
-      "ranges": [
-       [
-        4.0,
-        7.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "ChaosResist2": {
@@ -1200,33 +1176,9 @@
     "zh_hant": "放逐之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Ruin",
-     "zh_hans": "摧灭精华",
-     "zh_hant": "毀滅精髓",
-     "line": {
-      "en": [
-       "+#% to Chaos Resistance"
-      ],
-      "zh_hans": [
-       "混沌抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%混沌抗性"
-      ],
-      "ranges": [
-       [
-        8.0,
-        11.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "ChaosResist3": {
@@ -1290,33 +1242,9 @@
     "zh_hant": "出境之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Ruin",
-     "zh_hans": "强效摧灭精华",
-     "zh_hant": "高階毀滅精髓",
-     "line": {
-      "en": [
-       "+#% to Chaos Resistance"
-      ],
-      "zh_hans": [
-       "混沌抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%混沌抗性"
-      ],
-      "ranges": [
-       [
-        16.0,
-        19.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "ChaosResist5": {
@@ -1644,33 +1572,9 @@
     "zh_hant": "企鵝之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Thawing",
-     "zh_hans": "次级熔解精华",
-     "zh_hant": "低階解凍精髓",
-     "line": {
-      "en": [
-       "+#% to Cold Resistance"
-      ],
-      "zh_hans": [
-       "冰霜抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%冰冷抗性"
-      ],
-      "ranges": [
-       [
-        11.0,
-        15.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "ColdResist3": {
@@ -1734,33 +1638,9 @@
     "zh_hant": "雪人之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Thawing",
-     "zh_hans": "熔解精华",
-     "zh_hant": "解凍精髓",
-     "line": {
-      "en": [
-       "+#% to Cold Resistance"
-      ],
-      "zh_hans": [
-       "冰霜抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%冰冷抗性"
-      ],
-      "ranges": [
-       [
-        21.0,
-        25.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "ColdResist5": {
@@ -1824,33 +1704,9 @@
     "zh_hant": "北極熊之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Thawing",
-     "zh_hans": "强效熔解精华",
-     "zh_hant": "高階解凍精髓",
-     "line": {
-      "en": [
-       "+#% to Cold Resistance"
-      ],
-      "zh_hans": [
-       "冰霜抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%冰冷抗性"
-      ],
-      "ranges": [
-       [
-        31.0,
-        35.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "ColdResist7": {
@@ -1918,6 +1774,105 @@
    ],
    "essences": [],
    "pob_file": "ModItem.lua"
+  },
+  "ConquerorsShieldFociAdditionalTotem1": {
+   "id": "ConquerorsShieldFociAdditionalTotem1",
+   "family": [
+    "AdditionalTotems"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "+# to maximum number of Summoned Totems"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 召唤图腾数量上限"
+   ],
+   "zh_hant": [
+    "+#召喚圖騰最大數量"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "of Blood"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "ConquerorsShieldFociCooldownRecovery1": {
+   "id": "ConquerorsShieldFociCooldownRecovery1",
+   "family": [
+    "CooldownRecovery"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% increased Cooldown Recovery Rate"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "冷却回复速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%冷卻時間恢復率"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "of Blood"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "ConquerorsShieldFociReducedCritDamageTaken1": {
+   "id": "ConquerorsShieldFociReducedCritDamageTaken1",
+   "family": [
+    "EnemyCriticalMultiplier"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Hits against you have #% reduced Critical Damage Bonus"
+   ],
+   "ranges": [
+    [
+     75.0,
+     100.0
+    ]
+   ],
+   "zh_hans": [
+    "对你的击中的暴击伤害加成降低 #%"
+   ],
+   "zh_hant": [
+    "對你的擊中減少#%暴擊傷害加成"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "of Blood"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
   },
   "CorruptionIncreasedMana1": {
    "id": "CorruptionIncreasedMana1",
@@ -2143,114 +2098,6 @@
    "essences": [],
    "pob_file": "ModItemExclusive.lua"
   },
-  "Dexterity2": {
-   "id": "Dexterity2",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity4": {
-   "id": "Dexterity4",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity6": {
-   "id": "Dexterity6",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
   "EnergyShieldRechargeRate4": {
    "id": "EnergyShieldRechargeRate4",
    "family": [
@@ -2312,16 +2159,9 @@
     "zh_hant": "熱情之"
    },
    "sections": [
-    "normal",
-    "perfect_essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Hysteria",
-     "zh_hans": "浮夸精华",
-     "zh_hant": "浮誇精髓"
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "EnergyShieldRechargeRate6": {
@@ -2712,33 +2552,9 @@
     "zh_hant": "火蜥蜴之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Insulation",
-     "zh_hans": "次级绝缘精华",
-     "zh_hant": "低階隔絕精髓",
-     "line": {
-      "en": [
-       "+#% to Fire Resistance"
-      ],
-      "zh_hans": [
-       "火焰抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%火焰抗性"
-      ],
-      "ranges": [
-       [
-        11.0,
-        15.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "FireResist3": {
@@ -2802,33 +2618,9 @@
     "zh_hant": "窯爐之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Insulation",
-     "zh_hans": "绝缘精华",
-     "zh_hant": "隔絕精髓",
-     "line": {
-      "en": [
-       "+#% to Fire Resistance"
-      ],
-      "zh_hans": [
-       "火焰抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%火焰抗性"
-      ],
-      "ranges": [
-       [
-        21.0,
-        25.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "FireResist5": {
@@ -2892,33 +2684,9 @@
     "zh_hant": "火山之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Insulation",
-     "zh_hans": "强效绝缘精华",
-     "zh_hant": "高階隔絕精髓",
-     "line": {
-      "en": [
-       "+#% to Fire Resistance"
-      ],
-      "zh_hans": [
-       "火焰抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%火焰抗性"
-      ],
-      "ranges": [
-       [
-        31.0,
-        35.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "FireResist7": {
@@ -3081,33 +2849,9 @@
     "zh_hant": "靈活應變之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Alacrity",
-     "zh_hans": "次级迅捷精华",
-     "zh_hant": "低階輕快精髓",
-     "line": {
-      "en": [
-       "#% increased Cast Speed"
-      ],
-      "zh_hans": [
-       "施法速度提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%施法速度"
-      ],
-      "ranges": [
-       [
-        13.0,
-        15.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "IncreasedCastSpeed3": {
@@ -3138,33 +2882,9 @@
     "zh_hant": "有經驗之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Alacrity",
-     "zh_hans": "迅捷精华",
-     "zh_hant": "輕快精髓",
-     "line": {
-      "en": [
-       "#% increased Cast Speed"
-      ],
-      "zh_hans": [
-       "施法速度提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%施法速度"
-      ],
-      "ranges": [
-       [
-        16.0,
-        18.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "IncreasedCastSpeed4": {
@@ -3228,33 +2948,9 @@
     "zh_hant": "戲法之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Alacrity",
-     "zh_hans": "强效迅捷精华",
-     "zh_hant": "高階輕快精髓",
-     "line": {
-      "en": [
-       "#% increased Cast Speed"
-      ],
-      "zh_hans": [
-       "施法速度提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%施法速度"
-      ],
-      "ranges": [
-       [
-        22.0,
-        24.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "IncreasedCastSpeed6": {
@@ -3288,40 +2984,6 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "IncreasedLife3": {
-   "id": "IncreasedLife3",
-   "family": [
-    "IncreasedLife"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "en": [
-    "+# to maximum Life"
-   ],
-   "ranges": [
-    [
-     30.0,
-     39.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 生命上限"
-   ],
-   "zh_hant": [
-    "+#最大生命"
-   ],
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Body",
-     "zh_hans": "次级身躯精华",
-     "zh_hant": "低階肉體精髓"
-    }
-   ],
    "pob_file": "ModItem.lua"
   },
   "IncreasedMana1": {
@@ -3748,33 +3410,9 @@
     "zh_hant": "學徒之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Intelligence3": {
@@ -3838,33 +3476,9 @@
     "zh_hant": "預言之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Intelligence5": {
@@ -3928,33 +3542,9 @@
     "zh_hant": "聖人之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Intelligence7": {
@@ -4282,33 +3872,9 @@
     "zh_hant": "冰雹之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Grounding",
-     "zh_hans": "次级接地精华",
-     "zh_hant": "低階接地精髓",
-     "line": {
-      "en": [
-       "+#% to Lightning Resistance"
-      ],
-      "zh_hans": [
-       "闪电抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%閃電抗性"
-      ],
-      "ranges": [
-       [
-        11.0,
-        15.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LightningResist3": {
@@ -4372,33 +3938,9 @@
     "zh_hant": "積雨雲之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Grounding",
-     "zh_hans": "接地精华",
-     "zh_hant": "接地精髓",
-     "line": {
-      "en": [
-       "+#% to Lightning Resistance"
-      ],
-      "zh_hans": [
-       "闪电抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%閃電抗性"
-      ],
-      "ranges": [
-       [
-        21.0,
-        25.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LightningResist5": {
@@ -4462,33 +4004,9 @@
     "zh_hant": "颱風之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Grounding",
-     "zh_hans": "强效接地精华",
-     "zh_hant": "高階接地精髓",
-     "line": {
-      "en": [
-       "+#% to Lightning Resistance"
-      ],
-      "zh_hans": [
-       "闪电抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%閃電抗性"
-      ],
-      "ranges": [
-       [
-        31.0,
-        35.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LightningResist7": {
@@ -4555,222 +4073,6 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEnergyShield2": {
-   "id": "LocalIncreasedArmourAndEnergyShield2",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEnergyShield4": {
-   "id": "LocalIncreasedArmourAndEnergyShield4",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEnergyShield5": {
-   "id": "LocalIncreasedArmourAndEnergyShield5",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEvasion2": {
-   "id": "LocalIncreasedArmourAndEvasion2",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEvasion4": {
-   "id": "LocalIncreasedArmourAndEvasion4",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEvasion5": {
-   "id": "LocalIncreasedArmourAndEvasion5",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedEnergyShield1": {
@@ -5404,33 +4706,9 @@
     "zh_hant": "意志堅強的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedEnergyShieldPercent3": {
@@ -5494,33 +4772,9 @@
     "zh_hant": "無懼的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedEnergyShieldPercent5": {
@@ -5551,33 +4805,9 @@
     "zh_hant": "無畏的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedEnergyShieldPercent6": {
@@ -5644,330 +4874,6 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEvasionAndEnergyShield2": {
-   "id": "LocalIncreasedEvasionAndEnergyShield2",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEvasionAndEnergyShield4": {
-   "id": "LocalIncreasedEvasionAndEnergyShield4",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEvasionAndEnergyShield5_": {
-   "id": "LocalIncreasedEvasionAndEnergyShield5_",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEvasionRatingPercent2": {
-   "id": "LocalIncreasedEvasionRatingPercent2",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEvasionRatingPercent4": {
-   "id": "LocalIncreasedEvasionRatingPercent4",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEvasionRatingPercent5": {
-   "id": "LocalIncreasedEvasionRatingPercent5",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedPhysicalDamageReductionRatingPercent2": {
-   "id": "LocalIncreasedPhysicalDamageReductionRatingPercent2",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedPhysicalDamageReductionRatingPercent4": {
-   "id": "LocalIncreasedPhysicalDamageReductionRatingPercent4",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedPhysicalDamageReductionRatingPercent5": {
-   "id": "LocalIncreasedPhysicalDamageReductionRatingPercent5",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
    "pob_file": "ModItem.lua"
   },
   "ManaRegeneration1": {
@@ -6229,33 +5135,9 @@
     "zh_hant": "嫻熟的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Sorcery",
-     "zh_hans": "次级魔法精华",
-     "zh_hant": "低階巫術精髓",
-     "line": {
-      "en": [
-       "#% more Spell Damage"
-      ],
-      "zh_hans": [
-       "法术伤害总增 #%"
-      ],
-      "zh_hant": [
-       "#%更多法術傷害"
-      ],
-      "ranges": [
-       [
-        13.0,
-        15.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "MoreSpellDamageOnFocus3": {
@@ -6286,33 +5168,9 @@
     "zh_hant": "學者的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Sorcery",
-     "zh_hans": "魔法精华",
-     "zh_hant": "巫術精髓",
-     "line": {
-      "en": [
-       "#% more Spell Damage"
-      ],
-      "zh_hans": [
-       "法术伤害总增 #%"
-      ],
-      "zh_hant": [
-       "#%更多法術傷害"
-      ],
-      "ranges": [
-       [
-        16.0,
-        17.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "MoreSpellDamageOnFocus4": {
@@ -6343,33 +5201,9 @@
     "zh_hant": "教授的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Sorcery",
-     "zh_hans": "强效魔法精华",
-     "zh_hant": "高階巫術精髓",
-     "line": {
-      "en": [
-       "#% more Spell Damage"
-      ],
-      "zh_hans": [
-       "法术伤害总增 #%"
-      ],
-      "zh_hant": [
-       "#%更多法術傷害"
-      ],
-      "ranges": [
-       [
-        18.0,
-        19.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "MoreSpellDamageOnFocus5": {
@@ -6829,33 +5663,9 @@
     "zh_hant": "浩劫之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Seeking",
-     "zh_hans": "次级寻觅精华",
-     "zh_hant": "低階探尋精髓",
-     "line": {
-      "en": [
-       "#% increased Critical Hit Chance for Spells"
-      ],
-      "zh_hans": [
-       "法术暴击率提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%法術暴擊率"
-      ],
-      "ranges": [
-       [
-        34.0,
-        39.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "SpellCriticalStrikeChance3": {
@@ -6886,33 +5696,9 @@
     "zh_hant": "災害之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Seeking",
-     "zh_hans": "寻觅精华",
-     "zh_hant": "探尋精髓",
-     "line": {
-      "en": [
-       "#% increased Critical Hit Chance for Spells"
-      ],
-      "zh_hans": [
-       "法术暴击率提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%法術暴擊率"
-      ],
-      "ranges": [
-       [
-        40.0,
-        46.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "SpellCriticalStrikeChance4": {
@@ -6943,33 +5729,9 @@
     "zh_hant": "血禍之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Seeking",
-     "zh_hans": "强效寻觅精华",
-     "zh_hant": "高階探尋精髓",
-     "line": {
-      "en": [
-       "#% increased Critical Hit Chance for Spells"
-      ],
-      "zh_hans": [
-       "法术暴击率提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%法術暴擊率"
-      ],
-      "ranges": [
-       [
-        47.0,
-        53.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "SpellCriticalStrikeChance5": {
@@ -7433,114 +6195,6 @@
        [
         75.0,
         89.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength2": {
-   "id": "Strength2",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength4": {
-   "id": "Strength4",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength6": {
-   "id": "Strength6",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
        ]
       ]
      }
@@ -9710,345 +8364,6 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreChaos": {
-   "name": {
-    "en": "Soul Core of Tacati",
-    "zh_hans": "塔卡提的灵核",
-    "zh_hant": "特卡蒂靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "+#% to Chaos Resistance"
-     ],
-     "zh_hans": [
-      "混沌抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%混沌抗性"
-     ],
-     "ranges": [
-      [
-       13.0,
-       13.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreEnlighten": {
-   "name": {
-    "en": "Soul Core of Citaqualotl",
-    "zh_hans": "奇塔夸雷特的灵核",
-    "zh_hant": "希特克拉多靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "+#% to all Elemental Resistances"
-     ],
-     "zh_hans": [
-      "所有元素抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%全元素抗性"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreStrength": {
-   "name": {
-    "en": "Soul Core of Atmohua",
-    "zh_hans": "阿特莫瓦的灵核",
-    "zh_hant": "艾特瑪哈靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Convert #% of Requirements to Strength"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为力量"
-     ],
-     "zh_hant": [
-      "#%需求轉換為力量"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreDexterity": {
-   "name": {
-    "en": "Soul Core of Cholotl",
-    "zh_hans": "查罗特的灵核",
-    "zh_hant": "斯拉托靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Convert #% of Requirements to Dexterity"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为敏捷"
-     ],
-     "zh_hant": [
-      "#%需求轉換為敏捷"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreIntelligence": {
-   "name": {
-    "en": "Soul Core of Zantipi",
-    "zh_hans": "赞提佩的灵核",
-    "zh_hant": "善堤比靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Convert #% of Requirements to Intelligence"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为智慧"
-     ],
-     "zh_hant": [
-      "#%需求轉換為智慧"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial1": {
-   "name": {
-    "en": "Greater Rune of Leadership",
-    "zh_hans": "高级领袖符文",
-    "zh_hant": "高階領導符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Minions take #% of Physical Damage as Lightning Damage"
-     ],
-     "zh_hans": [
-      "召唤生物受到物理伤害的 #% 转化为闪电伤害"
-     ],
-     "zh_hant": [
-      "召喚物受到的#%物理傷害會承受為閃電傷害"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Minions have +#% to all Elemental Resistances"
-     ],
-     "zh_hans": [
-      "召唤生物有 +#% 元素抗性"
-     ],
-     "zh_hant": [
-      "召喚物+#%全部元素抗性"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial2": {
-   "name": {
-    "en": "Greater Rune of Tithing",
-    "zh_hans": "高级奉纳符文",
-    "zh_hant": "高階奉獻符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "# to # Lightning Thorns damage"
-     ],
-     "zh_hans": [
-      "# - # 闪电荆棘伤害"
-     ],
-     "zh_hant": [
-      "#至#點閃電荊棘傷害"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ],
-      [
-       100.0,
-       100.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Thorns damage"
-     ],
-     "zh_hans": [
-      "荆棘伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%荊棘傷害"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial3": {
-   "name": {
-    "en": "Greater Rune of Alacrity",
-    "zh_hans": "高级迅捷符文",
-    "zh_hant": "高階迅捷符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Debuffs on you expire #% faster"
-     ],
-     "zh_hans": [
-      "你身上的减益消失速度加快 #%"
-     ],
-     "zh_hant": [
-      "你身上的減益效果加快#%失效"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Elemental Ailment Threshold"
-     ],
-     "zh_hans": [
-      "元素异常状态阈值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%元素異常狀態門檻"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial4": {
-   "name": {
-    "en": "Greater Rune of Nobility",
-    "zh_hans": "高级尊贵符文",
-    "zh_hant": "高階崇高符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% reduced effect of Shock on you"
-     ],
-     "zh_hans": [
-      "你受到的感电效果降低 #%"
-     ],
-     "zh_hant": [
-      "減少#%你身上的感電效果"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% reduced Shock duration on you"
-     ],
-     "zh_hans": [
-      "你被感电的持续时间降低 #%"
-     ],
-     "zh_hant": [
-      "減少#%你身上的感電持續時間"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% reduced Shock duration on you"
-     ],
-     "zh_hans": [
-      "你被感电的持续时间缩短 #%"
-     ],
-     "zh_hant": [
-      "減少#%你身上的感電持續時間"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
   "Metadata/Items/SoulCores/RuneStrengthLesser": {
    "name": {
     "en": "Lesser Robust Rune",
@@ -10766,78 +9081,6 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/TalismanOwl": {
-   "name": {
-    "en": "Owl Idol",
-    "zh_hans": "猫头鹰雕像",
-    "zh_hant": "夜梟魔偶"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Cooldown Recovery Rate"
-     ],
-     "zh_hans": [
-      "冷却回复速度提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%冷卻時間恢復率"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased effect of Archon Buffs on you"
-     ],
-     "zh_hans": [
-      "你身上的执政官增益效果提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%你的統治者增益效果"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreSpecial4": {
-   "name": {
-    "en": "Atmohua's Soul Core of Retreat",
-    "zh_hans": "阿特莫瓦的退却灵核",
-    "zh_hant": "艾特瑪哈的撤退靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Energy Shield from Equipped Body Armour"
-     ],
-     "zh_hans": [
-      "装备身体护甲的能量护盾提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%已裝備身體護甲的能量護盾"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
   "Metadata/Items/SoulCores/RuneUpgrade": {
    "name": {
     "en": "Masterwork Rune",
@@ -11220,6 +9463,372 @@
     }
    ]
   },
+  "Metadata/Items/SoulCores/SoulCoreChaos": {
+   "name": {
+    "en": "Soul Core of Tacati",
+    "zh_hans": "塔卡提的灵核",
+    "zh_hant": "特卡蒂靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Chaos Resistance"
+     ],
+     "zh_hans": [
+      "混沌抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%混沌抗性"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreEnlighten": {
+   "name": {
+    "en": "Soul Core of Citaqualotl",
+    "zh_hans": "奇塔夸雷特的灵核",
+    "zh_hant": "希特克拉多靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to all Elemental Resistances"
+     ],
+     "zh_hans": [
+      "所有元素抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%全元素抗性"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreStrength": {
+   "name": {
+    "en": "Soul Core of Atmohua",
+    "zh_hans": "阿特莫瓦的灵核",
+    "zh_hant": "艾特瑪哈靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Strength"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为力量"
+     ],
+     "zh_hant": [
+      "#%需求轉換為力量"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreDexterity": {
+   "name": {
+    "en": "Soul Core of Cholotl",
+    "zh_hans": "查罗特的灵核",
+    "zh_hant": "斯拉托靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Dexterity"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为敏捷"
+     ],
+     "zh_hant": [
+      "#%需求轉換為敏捷"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreIntelligence": {
+   "name": {
+    "en": "Soul Core of Zantipi",
+    "zh_hans": "赞提佩的灵核",
+    "zh_hant": "善堤比靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Intelligence"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为智慧"
+     ],
+     "zh_hant": [
+      "#%需求轉換為智慧"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreSpecial4": {
+   "name": {
+    "en": "Atmohua's Soul Core of Retreat",
+    "zh_hans": "阿特莫瓦的退却灵核",
+    "zh_hant": "艾特瑪哈的撤退靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Energy Shield from Equipped Body Armour"
+     ],
+     "zh_hans": [
+      "装备身体护甲的能量护盾提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%已裝備身體護甲的能量護盾"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial1": {
+   "name": {
+    "en": "Greater Rune of Leadership",
+    "zh_hans": "高级领袖符文",
+    "zh_hant": "高階領導符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Minions take #% of Physical Damage as Lightning Damage"
+     ],
+     "zh_hans": [
+      "召唤生物受到物理伤害的 #% 转化为闪电伤害"
+     ],
+     "zh_hant": [
+      "召喚物受到的#%物理傷害會承受為閃電傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Minions have +#% to all Elemental Resistances"
+     ],
+     "zh_hans": [
+      "召唤生物有 +#% 元素抗性"
+     ],
+     "zh_hant": [
+      "召喚物+#%全部元素抗性"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial2": {
+   "name": {
+    "en": "Greater Rune of Tithing",
+    "zh_hans": "高级奉纳符文",
+    "zh_hant": "高階奉獻符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "# to # Lightning Thorns damage"
+     ],
+     "zh_hans": [
+      "# - # 闪电荆棘伤害"
+     ],
+     "zh_hant": [
+      "#至#點閃電荊棘傷害"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       100.0,
+       100.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Thorns damage"
+     ],
+     "zh_hans": [
+      "荆棘伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%荊棘傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial3": {
+   "name": {
+    "en": "Greater Rune of Alacrity",
+    "zh_hans": "高级迅捷符文",
+    "zh_hant": "高階迅捷符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Debuffs on you expire #% faster"
+     ],
+     "zh_hans": [
+      "你身上的减益消失速度加快 #%"
+     ],
+     "zh_hant": [
+      "你身上的減益效果加快#%失效"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Elemental Ailment Threshold"
+     ],
+     "zh_hans": [
+      "元素异常状态阈值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%元素異常狀態門檻"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial4": {
+   "name": {
+    "en": "Greater Rune of Nobility",
+    "zh_hans": "高级尊贵符文",
+    "zh_hant": "高階崇高符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% reduced effect of Shock on you"
+     ],
+     "zh_hans": [
+      "你受到的感电效果降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的感電效果"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% reduced Shock duration on you"
+     ],
+     "zh_hans": [
+      "你被感电的持续时间降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的感電持續時間"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% reduced Shock duration on you"
+     ],
+     "zh_hans": [
+      "你被感电的持续时间缩短 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的感電持續時間"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
   "Metadata/Items/SoulCores/RuneWardSpecial1": {
    "name": {
     "en": "Warding Rune of Reinforcement",
@@ -11511,6 +10120,51 @@
      ],
      "ranges": [],
      "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/TalismanOwl": {
+   "name": {
+    "en": "Owl Idol",
+    "zh_hans": "猫头鹰雕像",
+    "zh_hant": "夜梟魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Cooldown Recovery Rate"
+     ],
+     "zh_hans": [
+      "冷却回复速度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%冷卻時間恢復率"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased effect of Archon Buffs on you"
+     ],
+     "zh_hans": [
+      "你身上的执政官增益效果提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%你的統治者增益效果"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   }

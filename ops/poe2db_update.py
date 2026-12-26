@@ -17,6 +17,7 @@ Steps (each one a script that can also be run alone):
   localization scripts/pob_localization.py -> data/terms/pob-localization/ (PoB's display tables)
                lines PoE2DB lacks come from the Tencent trade site (data/trade/stats.json, Simplified),
                then Traditional from data/terms/zh-tw-fallback (ops/zh_tw_fallback_prep.py, by hand)
+               and ops/poe2db_keyword_popups.py -> keywords.json (PoB's keyword popups, Keywords pages)
   gem_tooltips scripts/pob_gem_tooltips.py -> data/terms/pob-localization/gem_tooltips.json (needs --luajit)
   pob          with --pob-tree: copy the PoB display tables to <tree>/poe2-assistant/terms (source.json
                hashes rewritten) and regenerate src/Modules/AssistantUiFallback.lua (ops/pob_ui_fallback.py)
@@ -54,7 +55,7 @@ CLASSES = [
 ]
 EXTRA_PAGES = ["Keywords"]
 STEPS = ["fetch", "terms", "names", "passive_pages", "localization", "gem_tooltips", "pob", "pobg", "consistency"]
-POB_TERMS = ("bases.json", "fallback.json", "gems.json", "gem_tooltips.json", "mods.json", "passives.json", "uniques.json")
+POB_TERMS = ("bases.json", "fallback.json", "gems.json", "gem_tooltips.json", "keywords.json", "mods.json", "passives.json", "uniques.json")
 
 
 def run(*args, env=None):
@@ -165,6 +166,9 @@ def main(argv=None):
     if "localization" in steps:
         run(ROOT / "scripts/pob_localization.py", "--terms", terms, "--pob", args.engine, "--out", localization,
             "--tree", args.cache / "tree", "--tree-pages", terms / "pages/passive_pages.json", env=env)
+        if (args.engine / "src/Data/KeywordPopups.lua").is_file():  # PoB 0.28.0 and later
+            run(ROOT / "ops/poe2db_keyword_popups.py", "--pob", args.engine, "--cache", cache,
+                "--out", localization / "keywords.json", "--report", evidence / "keyword_popups.json", env=env)
         done.append("localization")
     if "gem_tooltips" in steps and args.luajit:
         run(ROOT / "scripts/pob_gem_tooltips.py", "--cache", cache, "--engine", args.engine, "--luajit", args.luajit,

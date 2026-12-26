@@ -15,6 +15,16 @@ def load(side):
 
 
 class ModTextTests(unittest.TestCase):
+    def test_split_socketable_lists_are_one_section(self):  # PoE2DB pages since 1.0.1
+        data = {"normal": [{"str": "a"}], "Rune": [{"type": "socketable", "str": "b"}], "Idol": [],
+                "SoulCore": [{"type": "socketable", "str": "c"}], "bonded": [{"type": "bonded", "str": "d"}]}
+        self.assertEqual({k: [e["str"] for e in v] for k, v in terms.mod_sections(data)},
+                         {"normal": ["a"], "socketable": ["b", "c"], "bonded": ["d"]})
+
+    def test_double_quoted_value_spans(self):  # PoE2DB pages since 2026-12-26
+        self.assertEqual(terms.parse_mod_text('<span class="mod-value">(15<span class="ndash">—</span>26)</span>% increased Armour'),
+                         (["#% increased Armour"], [[15.0, 26.0]]))
+
     def test_values_become_placeholders_with_ranges(self):
         lines, ranges = terms.parse_mod_text(
             "<span class='mod-value'>+(5<span class=\"ndash\">—</span>8)</span> to "

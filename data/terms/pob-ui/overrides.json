@@ -338,7 +338,25 @@
   "Exalted Orb Equivalent": "等值崇高石",
   "Keep": "保留",
   "Query Options": "查找选项",
-  "(missing)": "（缺少）"
+  "(missing)": "（缺少）",
+  "Enemy Accuracy": "敌人命中值",
+  "Enemy Hit": "敌人击中",
+  "Unrecognised jewel socket index in imported item: %s": "导入的物品中有无法识别的珠宝插槽序号：%s",
+  "This node is a quest flag node and may have special allocation requirements in game.": "这是剧情任务天赋点，在游戏中可能有特殊的点亮条件。",
+  "Min Runic Ward:": "最低符文结界：",
+  "Minimum Runic Ward on the item, including local modifiers and maximum quality.": "物品的最低符文结界，包含本地词缀和最高品质。",
+  "# of Poisons converted:": "转化的中毒数量：",
+  "Flask charges consumed for Bloodwell:": "血泉消耗的药剂充能：",
+  "Bloodwell grants 1% of Damage as Extra Physical Damage per 10 Flask charges consumed.\nIf not specified, the Flask is assumed to be used at maximum charges.": "每消耗 10 点药剂充能，血泉使你获得等同于 1% 伤害的额外物理伤害。\n不填写时，按药剂充能全满时使用计算。",
+  "Number of regular Poisons converted to Necrotic Poison by Acidic Concoction.\nIf you hit multiple enemies, use the highest number converted on a single enemy.\nThis increases the Gas Cloud's damage and area of effect.": "酸性灵药将普通中毒转化为腐化中毒的数量。\n击中多个敌人时，填写单个敌人身上转化最多的数量。\n数量越多，毒气云的伤害和影响范围越大。",
+  "Parried enemies cannot Evade Attacks and take 50% more Attack Damage.": "被招架的敌人无法闪避攻击，且承受的攻击伤害总增 50%。",
+  "This applies -30% Cold Resistance to the enemy.": "对敌人施加 -30% ^x3F6DB3冰霜抗性^7。",
+  "This applies -30% Lightning Resistance to the enemy.": "对敌人施加 -30% ^xADAA47闪电抗性^7。",
+  "This applies -30% Fire Resistance to the enemy.": "对敌人施加 -30% ^xB97123火焰抗性^7。",
+  "Used a Glory Skill in the past 20s?": "过去 20 秒内是否使用过荣耀技能？",
+  "Bloodwell": "血泉",
+  "Abyssal Wasting": "深渊耗散",
+  "You will automatically be considered to have used a Skill that Requires Glory in the past 20 seconds\nif your main skill requires Glory or your Banner is planted,\nbut you can use this option to force it if necessary.": "主要技能需要荣耀，或已插下旗帜时，会自动视为过去 20 秒内使用过需要荣耀的技能。\n有需要时，可以用此选项强制启用。"
  },
  "formats": [
   [
@@ -644,6 +662,42 @@
   [
    "%.0f to %.0f ^8(Capped ailment DPS Range)",
    "{0} 至 {1} ^8(封顶异常 DPS 范围)"
+  ],
+  [
+   "Enemy Accuracy: %d",
+   "敌人命中值：{0}"
+  ],
+  [
+   "Def. Chance: %d%%",
+   "偏转率：{0}%"
+  ],
+  [
+   "%+g (from other modifiers)",
+   "{0}（来自其他词缀）"
+  ],
+  [
+   "Pinned enemies cannot move, be moved or Evade. They are Light Stunned when they become Pinned.\nPin lasts %g seconds on enemies by default.",
+   "被定身的敌人无法移动、无法被移动，也无法闪避。被定身时会受到轻度晕眩。\n定身默认对敌人持续 {0} 秒。"
+  ],
+  [
+   "%g (base from Life before Chaos Inoculation)",
+   "{0}（基础值来自异灵之体生效前的生命）"
+  ],
+  [
+   "%g (base from Life)",
+   "{0}（基础值来自生命）"
+  ],
+  [
+   "= %g (Chaos Inoculation)",
+   "= {0}（异灵之体）"
+  ],
+  [
+   "+ %d (%g%% of %g Mana, rounded down)",
+   "+ {0}（{2} 魔力的 {1}%，向下取整）"
+  ],
+  [
+   "+ %d (%g%% of %g Energy Shield, rounded down)",
+   "+ {0}（{2} 能量护盾的 {1}%，向下取整）"
   ]
  ],
  "patterns": [],
@@ -727,6 +781,10 @@
   [
    "^(.-)  %(Unused%)$",
    "%1  (未使用)"
+  ],
+  [
+   "^DR: (%d+)%%$",
+   "伤害减免：%1%%"
   ]
  ],
  "subTypes": {

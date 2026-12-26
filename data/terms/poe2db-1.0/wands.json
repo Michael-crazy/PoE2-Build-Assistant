@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Wands",
     "file": "us/Wands.html",
-    "fetched": "2026-12-20T11:30:04+08:00"
+    "fetched": "2026-12-26T21:48:05+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Wands",
     "file": "cn/Wands.html",
-    "fetched": "2026-12-20T11:30:09+08:00"
+    "fetched": "2026-12-26T21:48:09+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Wands",
     "file": "tw/Wands.html",
-    "fetched": "2026-12-20T11:30:13+08:00"
+    "fetched": "2026-12-26T21:48:21+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -37,19 +37,19 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 4,
-   "mods": 222,
+   "mismatches": 32,
+   "mods": 207,
    "socketables": 100,
    "base_types": 19,
    "uniques": 11,
-   "page_entries": 415,
-   "pob_joined": 222,
+   "page_entries": 416,
+   "pob_joined": 207,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 354,
+   "pob_only": 360,
    "poecharm": {
     "mod_lines": {
-     "agree": 48,
+     "agree": 45,
      "differ": 10,
      "absent": 6
     },
@@ -60,7 +60,7 @@
     }
    },
    "kept_from_previous": {
-    "mods": 88
+    "mods": 100
    }
   }
  },
@@ -1639,6 +1639,90 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
+  "ConquerorsCasterPhysicalSpellsInflictBleed1": {
+   "id": "ConquerorsCasterPhysicalSpellsInflictBleed1",
+   "family": [
+    "PhysicalSpellsInflictBleed"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Physical Spell Hits inflict Bleeding"
+   ],
+   "ranges": [],
+   "zh_hans": [
+    "物理法术击中施加流血"
+   ],
+   "zh_hant": [
+    "物理法術會於擊中時施加流血"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "鮮血之"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "ConquerorsGrantsTriggerAcceleratedGrowthOnDrench1": {
+   "id": "ConquerorsGrantsTriggerAcceleratedGrowthOnDrench1",
+   "family": [
+    "GrantedSkill"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Trigger Accelerated Growth when you Drench an enemy"
+   ],
+   "ranges": [],
+   "zh_hans": [
+    "浸湿一个敌人时，触发迅猛绽放"
+   ],
+   "zh_hant": [
+    "當你使一名敵人濕透時，觸發飛速生長"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "鮮血之"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "ConquerorsGrantsTriggerElementalDischargeOnConsumeIgnite1": {
+   "id": "ConquerorsGrantsTriggerElementalDischargeOnConsumeIgnite1",
+   "family": [
+    "GrantedSkill"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Trigger Elemental Discharge when you Consume Ignite"
+   ],
+   "ranges": [],
+   "zh_hans": [
+    "消耗点燃时触发元素解放"
+   ],
+   "zh_hant": [
+    "消耗點燃時，觸發元素解放"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "鮮血之"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
   "CorruptionFreezeDamageIncrease1": {
    "id": "CorruptionFreezeDamageIncrease1",
    "family": [
@@ -3040,114 +3124,6 @@
     "destruction"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity2": {
-   "id": "Dexterity2",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity4": {
-   "id": "Dexterity4",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity6": {
-   "id": "Dexterity6",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
    "pob_file": "ModItem.lua"
   },
   "EssenceAbyssPrefix": {
@@ -5751,33 +5727,9 @@
     "zh_hant": "靈活應變之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Alacrity",
-     "zh_hans": "次级迅捷精华",
-     "zh_hant": "低階輕快精髓",
-     "line": {
-      "en": [
-       "#% increased Cast Speed"
-      ],
-      "zh_hans": [
-       "施法速度提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%施法速度"
-      ],
-      "ranges": [
-       [
-        13.0,
-        15.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "IncreasedCastSpeed3": {
@@ -5808,33 +5760,9 @@
     "zh_hant": "有經驗之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Alacrity",
-     "zh_hans": "迅捷精华",
-     "zh_hant": "輕快精髓",
-     "line": {
-      "en": [
-       "#% increased Cast Speed"
-      ],
-      "zh_hans": [
-       "施法速度提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%施法速度"
-      ],
-      "ranges": [
-       [
-        16.0,
-        18.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "IncreasedCastSpeed4": {
@@ -5898,33 +5826,9 @@
     "zh_hant": "戲法之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Alacrity",
-     "zh_hans": "强效迅捷精华",
-     "zh_hant": "高階輕快精髓",
-     "line": {
-      "en": [
-       "#% increased Cast Speed"
-      ],
-      "zh_hans": [
-       "施法速度提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%施法速度"
-      ],
-      "ranges": [
-       [
-        22.0,
-        24.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "IncreasedCastSpeed6": {
@@ -6417,33 +6321,9 @@
     "zh_hant": "學徒之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Intelligence3": {
@@ -6507,33 +6387,9 @@
     "zh_hant": "預言之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Intelligence5": {
@@ -6597,33 +6453,9 @@
     "zh_hant": "聖人之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Intelligence7": {
@@ -8209,33 +8041,9 @@
     "zh_hant": "嫻熟的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Sorcery",
-     "zh_hans": "次级魔法精华",
-     "zh_hant": "低階巫術精髓",
-     "line": {
-      "en": [
-       "#% more Spell Damage"
-      ],
-      "zh_hans": [
-       "法术伤害总增 #%"
-      ],
-      "zh_hant": [
-       "#%更多法術傷害"
-      ],
-      "ranges": [
-       [
-        24.0,
-        26.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "MoreSpellDamageOnWeapon3": {
@@ -8299,33 +8107,9 @@
     "zh_hant": "教授的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Sorcery",
-     "zh_hans": "魔法精华",
-     "zh_hant": "巫術精髓",
-     "line": {
-      "en": [
-       "#% more Spell Damage"
-      ],
-      "zh_hans": [
-       "法术伤害总增 #%"
-      ],
-      "zh_hant": [
-       "#%更多法術傷害"
-      ],
-      "ranges": [
-       [
-        32.0,
-        36.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "MoreSpellDamageOnWeapon5": {
@@ -8389,33 +8173,9 @@
     "zh_hant": "魔咒師的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Sorcery",
-     "zh_hans": "强效魔法精华",
-     "zh_hant": "高階巫術精髓",
-     "line": {
-      "en": [
-       "#% more Spell Damage"
-      ],
-      "zh_hans": [
-       "法术伤害总增 #%"
-      ],
-      "zh_hant": [
-       "#%更多法術傷害"
-      ],
-      "ranges": [
-       [
-        42.0,
-        46.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "MoreSpellDamageOnWeapon7": {
@@ -9205,33 +8965,9 @@
     "zh_hant": "浩劫之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Seeking",
-     "zh_hans": "次级寻觅精华",
-     "zh_hant": "低階探尋精髓",
-     "line": {
-      "en": [
-       "#% increased Critical Hit Chance for Spells"
-      ],
-      "zh_hans": [
-       "法术暴击率提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%法術暴擊率"
-      ],
-      "ranges": [
-       [
-        34.0,
-        39.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "SpellCriticalStrikeChance3": {
@@ -9262,33 +8998,9 @@
     "zh_hant": "災害之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Seeking",
-     "zh_hans": "寻觅精华",
-     "zh_hant": "探尋精髓",
-     "line": {
-      "en": [
-       "#% increased Critical Hit Chance for Spells"
-      ],
-      "zh_hans": [
-       "法术暴击率提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%法術暴擊率"
-      ],
-      "ranges": [
-       [
-        40.0,
-        46.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "SpellCriticalStrikeChance4": {
@@ -9319,33 +9031,9 @@
     "zh_hant": "血禍之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Seeking",
-     "zh_hans": "强效寻觅精华",
-     "zh_hant": "高階探尋精髓",
-     "line": {
-      "en": [
-       "#% increased Critical Hit Chance for Spells"
-      ],
-      "zh_hans": [
-       "法术暴击率提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%法術暴擊率"
-      ],
-      "ranges": [
-       [
-        47.0,
-        53.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "SpellCriticalStrikeChance5": {
@@ -11162,114 +10850,6 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength2": {
-   "id": "Strength2",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength4": {
-   "id": "Strength4",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength6": {
-   "id": "Strength6",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
    "pob_file": "ModItem.lua"
   },
   "WitherEffect1": {
@@ -13540,33 +13120,6 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreVision": {
-   "name": {
-    "en": "Soul Core of Vizoma",
-    "zh_hans": "维佐马的灵核",
-    "zh_hant": "威索瑪靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Critical Hit Chance for Spells"
-     ],
-     "zh_hans": [
-      "法术暴击率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%法術暴擊率"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
   "Metadata/Items/SoulCores/RuneStrengthLesser": {
    "name": {
     "en": "Lesser Robust Rune",
@@ -14107,496 +13660,49 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneSpecial5": {
+  "Metadata/Items/SoulCores/RuneUpgrade": {
    "name": {
-    "en": "Hedgewitch Assandra's Rune of Wisdom",
-    "zh_hans": "女巫阿桑德拉的智慧符文",
-    "zh_hant": "流浪女巫艾珊德菈的智慧符文"
+    "en": "Masterwork Rune",
+    "zh_hans": "大师符文",
+    "zh_hant": "匠鍛符文"
    },
    "lines": [
     {
      "en": [
-      "+# to Level of all Spell Skills"
+      "Upgrades a socketed Rune"
      ],
      "zh_hans": [
-      "所有法术技能等级 +#"
+      "晋升一个镶嵌的符文"
      ],
      "zh_hant": [
-      "+#全部法術技能等級"
+      "升級插槽中的符文"
      ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Archon recovery period expires #% faster"
-     ],
-     "zh_hans": [
-      "执政官间隔期的消减速度加快 #%"
-     ],
-     "zh_hant": [
-      "統治者增益效果恢復期加快#%"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "+# to Level of all Spell Skills"
-     ],
-     "zh_hans": [
-      "所有法术技能等级 +#"
-     ],
-     "zh_hant": [
-      "全部法術技能等級+#"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
+     "ranges": [],
      "section": "socketable"
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneSpecial6": {
+  "Metadata/Items/SoulCores/SoulCoreVision": {
    "name": {
-    "en": "Saqawal's Rune of the Sky",
-    "zh_hans": "萨奇沃的苍空符文",
-    "zh_hant": "斯卡沃的天空符文"
+    "en": "Soul Core of Vizoma",
+    "zh_hans": "维佐马的灵核",
+    "zh_hant": "威索瑪靈魂核心"
    },
    "lines": [
     {
      "en": [
-      "Gain #% of Damage as Extra Damage of all Elements"
+      "#% increased Critical Hit Chance for Spells"
      ],
      "zh_hans": [
-      "获得相当于伤害 #% 的所有元素额外伤害"
+      "法术暴击率提高 #%"
      ],
      "zh_hant": [
-      "獲得等同於#%傷害的全元素額外傷害"
-     ],
-     "ranges": [
-      [
-       7.0,
-       7.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Gain #% of Damage as Extra Damage of all Elements"
-     ],
-     "zh_hans": [
-      "获得等同于#%伤害的额外所有元素伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於#%傷害的全元素額外傷害"
-     ],
-     "ranges": [
-      [
-       7.0,
-       7.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial7": {
-   "name": {
-    "en": "Fenumus' Rune of Agony",
-    "zh_hans": "费努姆斯的痛苦符文",
-    "zh_hant": "菲恩絲的苦痛符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain #% of Damage as Extra Chaos Damage"
-     ],
-     "zh_hans": [
-      "获得相当于伤害 #% 的额外混沌伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於傷害#%的額外混沌傷害"
-     ],
-     "ranges": [
-      [
-       13.0,
-       13.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Gain #% of Damage as Extra Physical Damage"
-     ],
-     "zh_hans": [
-      "获得相当于伤害 #% 的额外物理伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於傷害#%的額外物理傷害"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "Gain #% of Damage as Extra Chaos Damage"
-     ],
-     "zh_hans": [
-      "获得等同于#%伤害的额外混沌伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於傷害#%的額外混沌傷害"
-     ],
-     "ranges": [
-      [
-       13.0,
-       13.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Gain #% of Damage as Extra Physical Damage"
-     ],
-     "zh_hans": [
-      "获得等同于#%伤害的额外物理伤害"
-     ],
-     "zh_hant": [
-      "獲得等同於傷害#%的額外物理傷害"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial19": {
-   "name": {
-    "en": "Thane Girt's Rune of Wildness",
-    "zh_hans": "吉尔特领主的荒野符文",
-    "zh_hant": "爵士格特的野性符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% chance for Spell Skills to fire 2 additional Projectiles"
-     ],
-     "zh_hans": [
-      "法术技能有 #% 的几率发射 2 个额外投射物"
-     ],
-     "zh_hant": [
-      "法術技能有#%機率發射額外2個投射物"
-     ],
-     "ranges": [
-      [
-       25.0,
-       25.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Every Rage also grants #% increased Spell Damage"
-     ],
-     "zh_hans": [
-      "每一点怒火还会使法术伤害提高 #%"
-     ],
-     "zh_hant": [
-      "每1盛怒同時增加#%法術傷害"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/IdolCorrupted1": {
-   "name": {
-    "en": "Idol of the Sycophant",
-    "zh_hans": "谄媚者之雕像",
-    "zh_hant": "奉承魔偶"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain #% of Damage as Extra Damage of a random Element",
-      "#% to all Elemental Resistances"
-     ],
-     "zh_hans": [
-      "获得等同于#%伤害的额外1个随机元素伤害",
-      "所有元素抗性 #%"
-     ],
-     "zh_hant": [
-      "獲得#%傷害的額外隨機元素傷害",
-      "#%全元素抗性"
+      "增加#%法術暴擊率"
      ],
      "ranges": [
       [
        20.0,
        20.0
-      ],
-      [
-       -20.0,
-       -20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Gain #% of Damage as Extra Chaos Damage",
-      "#% to Chaos Resistance"
-     ],
-     "zh_hans": [
-      "获得等同于#%伤害的额外混沌伤害",
-      "混沌抗性 #%"
-     ],
-     "zh_hant": [
-      "獲得等同於傷害#%的額外混沌傷害",
-      "#%混沌抗性"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ],
-      [
-       -20.0,
-       -20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% to all Elemental Resistances",
-      "Gain #% of Damage as Extra Damage of a random Element"
-     ],
-     "zh_hans": [
-      "所有元素抗性 #%",
-      "获得等同 #% 伤害的 1 个随机元素伤害"
-     ],
-     "zh_hant": [
-      "#%全元素抗性",
-      "獲得#%傷害的額外隨機元素傷害"
-     ],
-     "ranges": [
-      [
-       -20.0,
-       -20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% to Chaos Resistance",
-      "Gain #% of Damage as Extra Chaos Damage"
-     ],
-     "zh_hans": [
-      "混沌抗性 #%",
-      "获得相当于伤害 #% 的额外混沌伤害"
-     ],
-     "zh_hant": [
-      "#%混沌抗性",
-      "獲得等同於傷害#%的額外混沌傷害"
-     ],
-     "ranges": [
-      [
-       -20.0,
-       -20.0
-      ],
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/IdolCorrupted2": {
-   "name": {
-    "en": "Idol of the Martyr",
-    "zh_hans": "殉道者之雕像",
-    "zh_hant": "烈士魔偶"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% reduced Spirit",
-      "Meta Skills gain #% increased Energy"
-     ],
-     "zh_hans": [
-      "精魂降低 #%",
-      "非凡技能获得的能量提高 #%"
-     ],
-     "zh_hant": [
-      "減少#%精魂",
-      "增加#%主要技能獲得能量"
-     ],
-     "ranges": [
-      [
-       25.0,
-       25.0
-      ],
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Invocated skills have #% increased Maximum Energy",
-      "Meta Skills have #% reduced Reservation Efficiency"
-     ],
-     "zh_hans": [
-      "祈唤技能的能量上限提高 #%",
-      "非凡技能的保留效能降低 #%"
-     ],
-     "zh_hant": [
-      "增加#%祈願技能的最大能量",
-      "主要技能減少#%保留效用"
-     ],
-     "ranges": [
-      [
-       25.0,
-       25.0
-      ],
-      [
-       25.0,
-       25.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/IdolCorrupted3": {
-   "name": {
-    "en": "Idol of the Pharisee",
-    "zh_hans": "法利赛之雕像",
-    "zh_hant": "偽善魔偶"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain #% of Damage as Extra Physical Damage per ten percent missing Mana",
-      "#% reduced maximum Mana"
-     ],
-     "zh_hans": [
-      "每损失百分之十的魔力，获得等同于#%伤害的额外物理伤害",
-      "魔力上限降低 #%"
-     ],
-     "zh_hant": [
-      "每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害",
-      "減少#%最大魔力"
-     ],
-     "ranges": [
-      [
-       2.0,
-       2.0
-      ],
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% reduced Mana Cost Efficiency",
-      "#% increased Skill Speed while on Low Mana"
-     ],
-     "zh_hans": [
-      "魔力消耗效能降低 #%",
-      "处于低魔时，技能速度提高 #%"
-     ],
-     "zh_hant": [
-      "減少#%魔力消耗效用",
-      "貧魔時增加#%技能速度"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ],
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% reduced maximum Mana",
-      "Gain #% of Damage as Extra Physical Damage per ten percent missing Mana"
-     ],
-     "zh_hans": [
-      "魔力上限降低 #%",
-      "每损失百分之十的魔力，获得等同于伤害 #% 的额外物理伤害"
-     ],
-     "zh_hant": [
-      "減少#%最大魔力",
-      "每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ],
-      [
-       2.0,
-       2.0
       ]
      ],
      "section": "socketable"
@@ -15142,25 +14248,243 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/RuneUpgrade": {
+  "Metadata/Items/SoulCores/RuneSpecial5": {
    "name": {
-    "en": "Masterwork Rune",
-    "zh_hans": "大师符文",
-    "zh_hant": "匠鍛符文"
+    "en": "Hedgewitch Assandra's Rune of Wisdom",
+    "zh_hans": "女巫阿桑德拉的智慧符文",
+    "zh_hant": "流浪女巫艾珊德菈的智慧符文"
    },
    "lines": [
     {
      "en": [
-      "Upgrades a socketed Rune"
+      "+# to Level of all Spell Skills"
      ],
      "zh_hans": [
-      "晋升一个镶嵌的符文"
+      "所有法术技能等级 +#"
      ],
      "zh_hant": [
-      "升級插槽中的符文"
+      "+#全部法術技能等級"
      ],
-     "ranges": [],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
      "section": "socketable"
+    },
+    {
+     "en": [
+      "Archon recovery period expires #% faster"
+     ],
+     "zh_hans": [
+      "执政官间隔期的消减速度加快 #%"
+     ],
+     "zh_hant": [
+      "統治者增益效果恢復期加快#%"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "+# to Level of all Spell Skills"
+     ],
+     "zh_hans": [
+      "所有法术技能等级 +#"
+     ],
+     "zh_hant": [
+      "全部法術技能等級+#"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial6": {
+   "name": {
+    "en": "Saqawal's Rune of the Sky",
+    "zh_hans": "萨奇沃的苍空符文",
+    "zh_hant": "斯卡沃的天空符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of all Elements"
+     ],
+     "zh_hans": [
+      "获得相当于伤害 #% 的所有元素额外伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%傷害的全元素額外傷害"
+     ],
+     "ranges": [
+      [
+       7.0,
+       7.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of all Elements"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外所有元素伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於#%傷害的全元素額外傷害"
+     ],
+     "ranges": [
+      [
+       7.0,
+       7.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial7": {
+   "name": {
+    "en": "Fenumus' Rune of Agony",
+    "zh_hans": "费努姆斯的痛苦符文",
+    "zh_hant": "菲恩絲的苦痛符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得相当于伤害 #% 的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得相当于伤害 #% 的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外物理伤害"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial19": {
+   "name": {
+    "en": "Thane Girt's Rune of Wildness",
+    "zh_hans": "吉尔特领主的荒野符文",
+    "zh_hant": "爵士格特的野性符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% chance for Spell Skills to fire 2 additional Projectiles"
+     ],
+     "zh_hans": [
+      "法术技能有 #% 的几率发射 2 个额外投射物"
+     ],
+     "zh_hant": [
+      "法術技能有#%機率發射額外2個投射物"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Every Rage also grants #% increased Spell Damage"
+     ],
+     "zh_hans": [
+      "每一点怒火还会使法术伤害提高 #%"
+     ],
+     "zh_hant": [
+      "每1盛怒同時增加#%法術傷害"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "section": "bonded"
     }
    ]
   },
@@ -16280,6 +15604,262 @@
      "section": "bonded"
     }
    ]
+  },
+  "Metadata/Items/SoulCores/IdolCorrupted1": {
+   "name": {
+    "en": "Idol of the Sycophant",
+    "zh_hans": "谄媚者之雕像",
+    "zh_hant": "奉承魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Damage of a random Element",
+      "#% to all Elemental Resistances"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外1个随机元素伤害",
+      "所有元素抗性 #%"
+     ],
+     "zh_hant": [
+      "獲得#%傷害的額外隨機元素傷害",
+      "#%全元素抗性"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       -20.0,
+       -20.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Gain #% of Damage as Extra Chaos Damage",
+      "#% to Chaos Resistance"
+     ],
+     "zh_hans": [
+      "获得等同于#%伤害的额外混沌伤害",
+      "混沌抗性 #%"
+     ],
+     "zh_hant": [
+      "獲得等同於傷害#%的額外混沌傷害",
+      "#%混沌抗性"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ],
+      [
+       -20.0,
+       -20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% to all Elemental Resistances",
+      "Gain #% of Damage as Extra Damage of a random Element"
+     ],
+     "zh_hans": [
+      "所有元素抗性 #%",
+      "获得等同 #% 伤害的 1 个随机元素伤害"
+     ],
+     "zh_hant": [
+      "#%全元素抗性",
+      "獲得#%傷害的額外隨機元素傷害"
+     ],
+     "ranges": [
+      [
+       -20.0,
+       -20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% to Chaos Resistance",
+      "Gain #% of Damage as Extra Chaos Damage"
+     ],
+     "zh_hans": [
+      "混沌抗性 #%",
+      "获得相当于伤害 #% 的额外混沌伤害"
+     ],
+     "zh_hant": [
+      "#%混沌抗性",
+      "獲得等同於傷害#%的額外混沌傷害"
+     ],
+     "ranges": [
+      [
+       -20.0,
+       -20.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/IdolCorrupted2": {
+   "name": {
+    "en": "Idol of the Martyr",
+    "zh_hans": "殉道者之雕像",
+    "zh_hant": "烈士魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% reduced Spirit",
+      "Meta Skills gain #% increased Energy"
+     ],
+     "zh_hans": [
+      "精魂降低 #%",
+      "非凡技能获得的能量提高 #%"
+     ],
+     "zh_hant": [
+      "減少#%精魂",
+      "增加#%主要技能獲得能量"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ],
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Invocated skills have #% increased Maximum Energy",
+      "Meta Skills have #% reduced Reservation Efficiency"
+     ],
+     "zh_hans": [
+      "祈唤技能的能量上限提高 #%",
+      "非凡技能的保留效能降低 #%"
+     ],
+     "zh_hant": [
+      "增加#%祈願技能的最大能量",
+      "主要技能減少#%保留效用"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/IdolCorrupted3": {
+   "name": {
+    "en": "Idol of the Pharisee",
+    "zh_hans": "法利赛之雕像",
+    "zh_hant": "偽善魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain #% of Damage as Extra Physical Damage per ten percent missing Mana",
+      "#% reduced maximum Mana"
+     ],
+     "zh_hans": [
+      "每损失百分之十的魔力，获得等同于#%伤害的额外物理伤害",
+      "魔力上限降低 #%"
+     ],
+     "zh_hant": [
+      "每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害",
+      "減少#%最大魔力"
+     ],
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ],
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% reduced Mana Cost Efficiency",
+      "#% increased Skill Speed while on Low Mana"
+     ],
+     "zh_hans": [
+      "魔力消耗效能降低 #%",
+      "处于低魔时，技能速度提高 #%"
+     ],
+     "zh_hant": [
+      "減少#%魔力消耗效用",
+      "貧魔時增加#%技能速度"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ],
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% reduced maximum Mana",
+      "Gain #% of Damage as Extra Physical Damage per ten percent missing Mana"
+     ],
+     "zh_hans": [
+      "魔力上限降低 #%",
+      "每损失百分之十的魔力，获得等同于伤害 #% 的额外物理伤害"
+     ],
+     "zh_hant": [
+      "減少#%最大魔力",
+      "每失去十分之一魔力，即獲得等同於#%傷害的額外物理傷害"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ],
+      [
+       2.0,
+       2.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
   }
  },
  "base_types": {
@@ -16893,11 +16473,6 @@
    ],
    "previous": [
     {
-     "en": "#% increased Spell Damage",
-     "zh_hans": "法术伤害提高 #%",
-     "zh_hant": "增加#%法術傷害"
-    },
-    {
      "en": "Spell Hits Gain #% of Damage as Extra Chaos Damage per Curse on target",
      "zh_hans": "目标身上每有一层诅咒，使用法术击中时，获得等同于#%伤害的额外混沌伤害",
      "zh_hant": "目標每受一個詛咒影響，法術擊中即獲得#%傷害的額外混沌傷害"
@@ -16906,6 +16481,11 @@
      "en": "Spell Hits Gain #% of Damage as Extra Physical Damage per Curse on target",
      "zh_hans": "目标身上每有一层诅咒，使用法术击中时，获得等同于#%伤害的额外物理伤害",
      "zh_hant": "目標每受一個詛咒影響，法術擊中即獲得#%傷害的額外物理傷害"
+    },
+    {
+     "en": "#% increased Spell Damage",
+     "zh_hans": "法术伤害提高 #%",
+     "zh_hant": "增加#%法術傷害"
     }
    ]
   },

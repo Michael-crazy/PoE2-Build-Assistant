@@ -159,7 +159,7 @@ def template_rules(en, zh):
             "plainFormats": [(lua_pattern(plain_en), replacement(COLOUR.sub("", zh), count))]}, None
 
 
-ARMOUR_TYPES = ("Body Armour", "Boots", "Gloves", "Helmet", "Shield", "Buckler")
+ARMOUR_TYPES = ("Body Armour", "Boots", "Gloves", "Helmet", "Shield", "Buckler", "Targe", "Tower Shield", "Crest Shield")
 
 
 def terms_match(entry, zh):

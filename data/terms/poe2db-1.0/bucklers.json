@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Bucklers",
     "file": "us/Bucklers.html",
-    "fetched": "2026-12-20T11:29:00+08:00"
+    "fetched": "2026-12-26T21:39:54+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Bucklers",
     "file": "cn/Bucklers.html",
-    "fetched": "2026-12-20T11:29:04+08:00"
+    "fetched": "2026-12-26T21:39:59+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Bucklers",
     "file": "tw/Bucklers.html",
-    "fetched": "2026-12-20T11:29:08+08:00"
+    "fetched": "2026-12-26T21:40:03+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -37,1155 +37,650 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 0,
-   "mods": 172,
+   "mismatches": 48,
+   "mods": 150,
    "socketables": 97,
-   "base_types": 51,
+   "base_types": 52,
    "uniques": 9,
-   "page_entries": 377,
-   "pob_joined": 172,
+   "page_entries": 381,
+   "pob_joined": 150,
    "pob_text_differs": 0,
    "missing_in_pob": 0,
-   "pob_only": 352,
+   "pob_only": 358,
    "poecharm": {
     "mod_lines": {
-     "agree": 30,
+     "agree": 32,
      "differ": 5,
-     "absent": 2
+     "absent": 0
     },
     "names": {
      "agree": 9,
      "differ": 0,
-     "absent": 49
+     "absent": 50
     }
+   },
+   "kept_from_previous": {
+    "mods": 5
    }
   }
  },
  "mods": {
-  "Dexterity1": {
-   "id": "Dexterity1",
+  "AbyssModArmourJewelleryAmanamuSuffixFireChaosResistance": {
+   "id": "AbyssModArmourJewelleryAmanamuSuffixFireChaosResistance",
    "family": [
-    "Dexterity"
+    "FireAndChaosDamageResistance"
    ],
    "generation_type": "2",
-   "level": 1,
+   "level": 65,
    "en": [
-    "+# to Dexterity"
-   ],
-   "ranges": [
-    [
-     5.0,
-     8.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 敏捷"
-   ],
-   "zh_hant": [
-    "+#點敏捷"
-   ],
-   "affix": {
-    "en": "of the Mongoose",
-    "zh_hans": "猫鼬之",
-    "zh_hant": "貓鼬之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity2": {
-   "id": "Dexterity2",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "en": [
-    "+# to Dexterity"
-   ],
-   "ranges": [
-    [
-     9.0,
-     12.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 敏捷"
-   ],
-   "zh_hant": [
-    "+#點敏捷"
-   ],
-   "affix": {
-    "en": "of the Lynx",
-    "zh_hans": "山猫之",
-    "zh_hant": "山貓之"
-   },
-   "sections": [
-    "normal",
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity3": {
-   "id": "Dexterity3",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 22,
-   "en": [
-    "+# to Dexterity"
+    "+#% to Fire and Chaos Resistances"
    ],
    "ranges": [
     [
      13.0,
-     16.0
+     17.0
     ]
    ],
    "zh_hans": [
-    "+# 敏捷"
+    "+#% 火焰与混沌抗性"
    ],
    "zh_hant": [
-    "+#點敏捷"
+    "+#%火焰和混沌抗性"
    ],
    "affix": {
-    "en": "of the Fox",
-    "zh_hans": "狐狸之",
-    "zh_hant": "狐狸之"
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
    },
    "sections": [
-    "normal"
+    "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModVeiled.lua"
   },
-  "Dexterity4": {
-   "id": "Dexterity4",
+  "AbyssModArmourJewelleryAmanamuSuffixStrengthAndIntelligence": {
+   "id": "AbyssModArmourJewelleryAmanamuSuffixStrengthAndIntelligence",
    "family": [
-    "Dexterity"
+    "Strength",
+    "Intelligence"
    ],
    "generation_type": "2",
-   "level": 33,
+   "level": 65,
    "en": [
-    "+# to Dexterity"
+    "+# to Strength and Intelligence"
    ],
    "ranges": [
     [
-     17.0,
+     9.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 力量和智慧"
+   ],
+   "zh_hant": [
+    "+#點力量與智慧"
+   ],
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModArmourJewelleryKurgalSuffixColdChaosResistance": {
+   "id": "AbyssModArmourJewelleryKurgalSuffixColdChaosResistance",
+   "family": [
+    "ColdAndChaosDamageResistance"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "+#% to Cold and Chaos Resistances"
+   ],
+   "ranges": [
+    [
+     13.0,
+     17.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 冰霜与混沌抗性"
+   ],
+   "zh_hant": [
+    "+#%冰冷和混沌抗性"
+   ],
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence": {
+   "id": "AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
+   "family": [
+    "Dexterity",
+    "Intelligence"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "+# to Dexterity and Intelligence"
+   ],
+   "ranges": [
+    [
+     9.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷和智慧"
+   ],
+   "zh_hant": [
+    "+#點敏捷與智慧"
+   ],
+   "affix": {
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance": {
+   "id": "AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
+   "family": [
+    "LightningAndChaosDamageResistance"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "+#% to Lightning and Chaos Resistances"
+   ],
+   "ranges": [
+    [
+     13.0,
+     17.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 闪电与混沌抗性"
+   ],
+   "zh_hant": [
+    "+#%閃電和混沌抗性"
+   ],
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModArmourJewelleryUlamanSuffixStrengthAndDexterity": {
+   "id": "AbyssModArmourJewelleryUlamanSuffixStrengthAndDexterity",
+   "family": [
+    "Strength",
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "+# to Strength and Dexterity"
+   ],
+   "ranges": [
+    [
+     9.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 力量和敏捷"
+   ],
+   "zh_hant": [
+    "+#點力量與敏捷"
+   ],
+   "affix": {
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModBodyShieldAmanamuSuffixReducedCursedEffectSelf": {
+   "id": "AbyssModBodyShieldAmanamuSuffixReducedCursedEffectSelf",
+   "family": [
+    "ReducedCurseEffect"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% reduced effect of Curses on you"
+   ],
+   "ranges": [
+    [
+     35.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "你受到的诅咒效果降低 #%"
+   ],
+   "zh_hant": [
+    "減少#%你身上的詛咒效果"
+   ],
+   "affix": {
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
+   },
+   "sections": [
+    "desecrated"
+   ],
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
+  },
+  "AbyssModBodyShieldKurgalSuffixManaRecoup": {
+   "id": "AbyssModBodyShieldKurgalSuffixManaRecoup",
+   "family": [
+    "PercentDamageGoesToMana"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% of Damage taken Recouped as Mana"
+   ],
+   "ranges": [
+    [
+     10.0,
      20.0
     ]
    ],
    "zh_hans": [
-    "+# 敏捷"
+    "将所受伤害的#%吸纳为魔力"
    ],
    "zh_hant": [
-    "+#點敏捷"
+    "承受的#%傷害補償為魔力"
    ],
    "affix": {
-    "en": "of the Falcon",
-    "zh_hans": "猎鹰之",
-    "zh_hant": "獵鷹之"
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
    },
    "sections": [
-    "normal",
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity5": {
-   "id": "Dexterity5",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 44,
-   "en": [
-    "+# to Dexterity"
-   ],
-   "ranges": [
-    [
-     21.0,
-     24.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 敏捷"
-   ],
-   "zh_hant": [
-    "+#點敏捷"
-   ],
-   "affix": {
-    "en": "of the Panther",
-    "zh_hans": "豹之",
-    "zh_hant": "豹之"
-   },
-   "sections": [
-    "normal"
+    "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModVeiled.lua"
   },
-  "Dexterity6": {
-   "id": "Dexterity6",
+  "AbyssModBodyShieldUlamanSuffixHitsAgainstYouReducedCriticalDamage": {
+   "id": "AbyssModBodyShieldUlamanSuffixHitsAgainstYouReducedCriticalDamage",
    "family": [
-    "Dexterity"
+    "ChanceToTakeCriticalStrike"
    ],
    "generation_type": "2",
-   "level": 55,
+   "level": 65,
    "en": [
-    "+# to Dexterity"
+    "Hits have #% reduced Critical Hit Chance against you"
    ],
    "ranges": [
     [
      25.0,
-     27.0
+     17.0
     ]
    ],
    "zh_hans": [
-    "+# 敏捷"
+    "击中对你的暴击几率降低 #%"
    ],
    "zh_hant": [
-    "+#點敏捷"
+    "對你的擊中減少#%暴擊率"
    ],
    "affix": {
-    "en": "of the Leopard",
-    "zh_hans": "花豹之",
-    "zh_hant": "花豹之"
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "desecrated"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
+   "essences": [],
+   "pob_file": "ModVeiled.lua"
   },
-  "Dexterity7": {
-   "id": "Dexterity7",
+  "AbyssModShieldAmanamuSuffixAllMaximumResistances": {
+   "id": "AbyssModShieldAmanamuSuffixAllMaximumResistances",
    "family": [
-    "Dexterity"
+    "MaximumResistances"
    ],
    "generation_type": "2",
-   "level": 66,
+   "level": 65,
    "en": [
-    "+# to Dexterity"
+    "+#% to all maximum Resistances"
    ],
    "ranges": [
     [
-     28.0,
-     30.0
+     1.0,
+     1.0
     ]
    ],
    "zh_hans": [
-    "+# 敏捷"
+    "+#% 全部抗性上限"
    ],
    "zh_hant": [
-    "+#點敏捷"
+    "+#%最大全部抗性"
    ],
    "affix": {
-    "en": "of the Jaguar",
-    "zh_hans": "美洲豹之",
-    "zh_hant": "美洲豹之"
+    "en": "of Amanamu",
+    "zh_hans": "阿曼娜姆之",
+    "zh_hant": "阿姆那姆之"
    },
    "sections": [
-    "normal"
+    "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModVeiled.lua"
   },
-  "Dexterity8": {
-   "id": "Dexterity8",
+  "AbyssModShieldKurgalSuffixFlatManaGainedOnBlock": {
+   "id": "AbyssModShieldKurgalSuffixFlatManaGainedOnBlock",
    "family": [
-    "Dexterity"
+    "GainManaOnBlock"
    ],
    "generation_type": "2",
-   "level": 74,
+   "level": 65,
    "en": [
-    "+# to Dexterity"
-   ],
-   "ranges": [
-    [
-     31.0,
-     33.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 敏捷"
-   ],
-   "zh_hant": [
-    "+#點敏捷"
-   ],
-   "affix": {
-    "en": "of the Phantom",
-    "zh_hans": "幻影之",
-    "zh_hant": "幻影之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "FireResist1": {
-   "id": "FireResist1",
-   "family": [
-    "FireResistance"
-   ],
-   "generation_type": "2",
-   "level": 1,
-   "en": [
-    "+#% to Fire Resistance"
+    "# Mana gained when you Block"
    ],
    "ranges": [
     [
      6.0,
-     10.0
+     12.0
     ]
    ],
    "zh_hans": [
-    "火焰抗性 +#%"
+    "在你格挡时获得 # 魔力"
    ],
    "zh_hant": [
-    "+#%火焰抗性"
+    "你格擋時獲得#魔力"
    ],
    "affix": {
-    "en": "of the Whelpling",
-    "zh_hans": "幼龙之",
-    "zh_hant": "幼龍之"
+    "en": "of Kurgal",
+    "zh_hans": "古加尔之",
+    "zh_hant": "柯戈之"
    },
    "sections": [
-    "normal"
+    "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModVeiled.lua"
   },
-  "FireResist2": {
-   "id": "FireResist2",
+  "AbyssModShieldUlamanSuffixMaximumBlockChance": {
+   "id": "AbyssModShieldUlamanSuffixMaximumBlockChance",
    "family": [
-    "FireResistance"
+    "MaximumBlockChance"
    ],
    "generation_type": "2",
-   "level": 12,
+   "level": 65,
    "en": [
-    "+#% to Fire Resistance"
+    "+#% to maximum Block chance"
    ],
    "ranges": [
     [
-     11.0,
-     15.0
+     1.0,
+     2.0
     ]
    ],
    "zh_hans": [
-    "火焰抗性 +#%"
+    "+#% 格挡几率上限"
    ],
    "zh_hant": [
-    "+#%火焰抗性"
+    "+#%至最大格擋機率"
    ],
    "affix": {
-    "en": "of the Salamander",
-    "zh_hans": "火蜥蜴之",
-    "zh_hant": "火蜥蜴之"
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
    },
    "sections": [
-    "normal",
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Insulation",
-     "zh_hans": "次级绝缘精华",
-     "zh_hant": "低階隔絕精髓",
-     "line": {
-      "en": [
-       "+#% to Fire Resistance"
-      ],
-      "zh_hans": [
-       "火焰抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%火焰抗性"
-      ],
-      "ranges": [
-       [
-        11.0,
-        15.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "FireResist3": {
-   "id": "FireResist3",
-   "family": [
-    "FireResistance"
-   ],
-   "generation_type": "2",
-   "level": 24,
-   "en": [
-    "+#% to Fire Resistance"
-   ],
-   "ranges": [
-    [
-     16.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "火焰抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%火焰抗性"
-   ],
-   "affix": {
-    "en": "of the Drake",
-    "zh_hans": "火龙之",
-    "zh_hant": "火龍之"
-   },
-   "sections": [
-    "normal"
+    "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModVeiled.lua"
   },
-  "FireResist4": {
-   "id": "FireResist4",
+  "AbyssModShieldUlamanSuffixParryDebuffDuration": {
+   "id": "AbyssModShieldUlamanSuffixParryDebuffDuration",
    "family": [
-    "FireResistance"
+    "ParriedDebuff"
    ],
    "generation_type": "2",
-   "level": 36,
+   "level": 65,
    "en": [
-    "+#% to Fire Resistance"
+    "#% increased Parried Debuff Duration"
    ],
    "ranges": [
     [
-     21.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "火焰抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%火焰抗性"
-   ],
-   "affix": {
-    "en": "of the Kiln",
-    "zh_hans": "窑炉之",
-    "zh_hant": "窯爐之"
-   },
-   "sections": [
-    "normal",
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Insulation",
-     "zh_hans": "绝缘精华",
-     "zh_hant": "隔絕精髓",
-     "line": {
-      "en": [
-       "+#% to Fire Resistance"
-      ],
-      "zh_hans": [
-       "火焰抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%火焰抗性"
-      ],
-      "ranges": [
-       [
-        21.0,
-        25.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "FireResist5": {
-   "id": "FireResist5",
-   "family": [
-    "FireResistance"
-   ],
-   "generation_type": "2",
-   "level": 48,
-   "en": [
-    "+#% to Fire Resistance"
-   ],
-   "ranges": [
-    [
-     26.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "火焰抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%火焰抗性"
-   ],
-   "affix": {
-    "en": "of the Furnace",
-    "zh_hans": "炉火之",
-    "zh_hant": "爐火之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "FireResist6": {
-   "id": "FireResist6",
-   "family": [
-    "FireResistance"
-   ],
-   "generation_type": "2",
-   "level": 60,
-   "en": [
-    "+#% to Fire Resistance"
-   ],
-   "ranges": [
-    [
-     31.0,
+     25.0,
      35.0
     ]
    ],
    "zh_hans": [
-    "火焰抗性 +#%"
+    "被招架减益状态的持续时间提高 #%"
    ],
    "zh_hant": [
-    "+#%火焰抗性"
+    "增加#%受招架減益效果持續時間"
    ],
    "affix": {
-    "en": "of the Volcano",
-    "zh_hans": "火山之",
-    "zh_hant": "火山之"
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "desecrated"
    ],
-   "essences": [
+   "essences": [],
+   "pob_file": "ModVeiled.lua",
+   "previous": [
     {
-     "en": "Greater Essence of Insulation",
-     "zh_hans": "强效绝缘精华",
-     "zh_hant": "高階隔絕精髓",
-     "line": {
-      "en": [
-       "+#% to Fire Resistance"
-      ],
-      "zh_hans": [
-       "火焰抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%火焰抗性"
-      ],
-      "ranges": [
-       [
-        31.0,
-        35.0
-       ]
+     "en": [
+      "#% increased Parried Debuff Duration"
+     ],
+     "zh_hans": [
+      "被招架减益状态的持续时间延长 #%"
+     ],
+     "zh_hant": [
+      "增加#%受招架減益效果持續時間"
+     ],
+     "ranges": [
+      [
+       25.0,
+       35.0
       ]
-     }
+     ]
     }
-   ],
-   "pob_file": "ModItem.lua"
+   ]
   },
-  "FireResist7": {
-   "id": "FireResist7",
+  "AbyssModShieldUlamanSuffixParryDebuffMagnitude": {
+   "id": "AbyssModShieldUlamanSuffixParryDebuffMagnitude",
    "family": [
-    "FireResistance"
+    "ParriedDebuff"
    ],
    "generation_type": "2",
-   "level": 71,
+   "level": 65,
    "en": [
-    "+#% to Fire Resistance"
+    "#% increased Parried Debuff Magnitude"
    ],
    "ranges": [
     [
-     36.0,
-     40.0
-    ]
-   ],
-   "zh_hans": [
-    "火焰抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%火焰抗性"
-   ],
-   "affix": {
-    "en": "of Magma",
-    "zh_hans": "岩浆之",
-    "zh_hant": "熔岩屏障之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "FireResist8": {
-   "id": "FireResist8",
-   "family": [
-    "FireResistance"
-   ],
-   "generation_type": "2",
-   "level": 82,
-   "en": [
-    "+#% to Fire Resistance"
-   ],
-   "ranges": [
-    [
-     41.0,
-     45.0
-    ]
-   ],
-   "zh_hans": [
-    "火焰抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%火焰抗性"
-   ],
-   "affix": {
-    "en": "of Tzteosh",
-    "zh_hans": "提耶须之",
-    "zh_hant": "提耶須之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ColdResist1": {
-   "id": "ColdResist1",
-   "family": [
-    "ColdResistance"
-   ],
-   "generation_type": "2",
-   "level": 1,
-   "en": [
-    "+#% to Cold Resistance"
-   ],
-   "ranges": [
-    [
-     6.0,
-     10.0
-    ]
-   ],
-   "zh_hans": [
-    "冰霜抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%冰冷抗性"
-   ],
-   "affix": {
-    "en": "of the Seal",
-    "zh_hans": "海豹之",
-    "zh_hant": "海豹之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ColdResist2": {
-   "id": "ColdResist2",
-   "family": [
-    "ColdResistance"
-   ],
-   "generation_type": "2",
-   "level": 14,
-   "en": [
-    "+#% to Cold Resistance"
-   ],
-   "ranges": [
-    [
-     11.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "冰霜抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%冰冷抗性"
-   ],
-   "affix": {
-    "en": "of the Penguin",
-    "zh_hans": "企鹅之",
-    "zh_hant": "企鵝之"
-   },
-   "sections": [
-    "normal",
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Thawing",
-     "zh_hans": "次级熔解精华",
-     "zh_hant": "低階解凍精髓",
-     "line": {
-      "en": [
-       "+#% to Cold Resistance"
-      ],
-      "zh_hans": [
-       "冰霜抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%冰冷抗性"
-      ],
-      "ranges": [
-       [
-        11.0,
-        15.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "ColdResist3": {
-   "id": "ColdResist3",
-   "family": [
-    "ColdResistance"
-   ],
-   "generation_type": "2",
-   "level": 26,
-   "en": [
-    "+#% to Cold Resistance"
-   ],
-   "ranges": [
-    [
-     16.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "冰霜抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%冰冷抗性"
-   ],
-   "affix": {
-    "en": "of the Narwhal",
-    "zh_hans": "独角鲸之",
-    "zh_hant": "獨角鯨之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ColdResist4": {
-   "id": "ColdResist4",
-   "family": [
-    "ColdResistance"
-   ],
-   "generation_type": "2",
-   "level": 38,
-   "en": [
-    "+#% to Cold Resistance"
-   ],
-   "ranges": [
-    [
-     21.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "冰霜抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%冰冷抗性"
-   ],
-   "affix": {
-    "en": "of the Yeti",
-    "zh_hans": "雪人之",
-    "zh_hant": "雪人之"
-   },
-   "sections": [
-    "normal",
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Thawing",
-     "zh_hans": "熔解精华",
-     "zh_hant": "解凍精髓",
-     "line": {
-      "en": [
-       "+#% to Cold Resistance"
-      ],
-      "zh_hans": [
-       "冰霜抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%冰冷抗性"
-      ],
-      "ranges": [
-       [
-        21.0,
-        25.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "ColdResist5": {
-   "id": "ColdResist5",
-   "family": [
-    "ColdResistance"
-   ],
-   "generation_type": "2",
-   "level": 50,
-   "en": [
-    "+#% to Cold Resistance"
-   ],
-   "ranges": [
-    [
-     26.0,
+     20.0,
      30.0
     ]
    ],
    "zh_hans": [
-    "冰霜抗性 +#%"
+    "被招架减益状态强度提高 #%"
    ],
    "zh_hant": [
-    "+#%冰冷抗性"
+    "增加#%受招架減益效果的幅度"
    ],
    "affix": {
-    "en": "of the Walrus",
-    "zh_hans": "海象之",
-    "zh_hant": "海象之"
+    "en": "of Ulaman",
+    "zh_hans": "乌拉曼之",
+    "zh_hant": "烏拉曼之"
    },
    "sections": [
-    "normal"
+    "desecrated"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
+   "pob_file": "ModVeiled.lua"
   },
-  "ColdResist6": {
-   "id": "ColdResist6",
+  "AlloyLocalWardIncreasePercent1": {
+   "id": "AlloyLocalWardIncreasePercent1",
    "family": [
-    "ColdResistance"
+    "LocalRunicWardPercent"
    ],
-   "generation_type": "2",
-   "level": 60,
+   "generation_type": "1",
+   "level": 25,
    "en": [
-    "+#% to Cold Resistance"
+    "#% increased Runic Ward"
    ],
    "ranges": [
     [
-     31.0,
-     35.0
+     24.0,
+     30.0
     ]
    ],
    "zh_hans": [
-    "冰霜抗性 +#%"
+    "符文结界提高 #%"
    ],
    "zh_hant": [
-    "+#%冰冷抗性"
+    "增加#%符文保護"
    ],
-   "affix": {
-    "en": "of the Polar Bear",
-    "zh_hans": "北极熊之",
-    "zh_hant": "北極熊之"
-   },
    "sections": [
-    "normal",
-    "essence"
+    "perfect_essence"
    ],
    "essences": [
     {
-     "en": "Greater Essence of Thawing",
-     "zh_hans": "强效熔解精华",
-     "zh_hant": "高階解凍精髓",
-     "line": {
-      "en": [
-       "+#% to Cold Resistance"
-      ],
-      "zh_hans": [
-       "冰霜抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%冰冷抗性"
-      ],
-      "ranges": [
-       [
-        31.0,
-        35.0
-       ]
-      ]
-     }
+     "en": "Sovereign Alloy",
+     "zh_hans": "君王合金",
+     "zh_hant": "君主合金"
     }
    ],
    "pob_file": "ModItem.lua"
   },
-  "ColdResist7": {
-   "id": "ColdResist7",
+  "AlloyRunicWardOnBlock1": {
+   "id": "AlloyRunicWardOnBlock1",
    "family": [
-    "ColdResistance"
-   ],
-   "generation_type": "2",
-   "level": 71,
-   "en": [
-    "+#% to Cold Resistance"
-   ],
-   "ranges": [
-    [
-     36.0,
-     40.0
-    ]
-   ],
-   "zh_hans": [
-    "冰霜抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%冰冷抗性"
-   ],
-   "affix": {
-    "en": "of the Ice",
-    "zh_hans": "寒冰之",
-    "zh_hant": "冰之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "ColdResist8": {
-   "id": "ColdResist8",
-   "family": [
-    "ColdResistance"
-   ],
-   "generation_type": "2",
-   "level": 82,
-   "en": [
-    "+#% to Cold Resistance"
-   ],
-   "ranges": [
-    [
-     41.0,
-     45.0
-    ]
-   ],
-   "zh_hans": [
-    "冰霜抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%冰冷抗性"
-   ],
-   "affix": {
-    "en": "of Haast",
-    "zh_hans": "哈斯特之",
-    "zh_hant": "哈斯特之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LightningResist1": {
-   "id": "LightningResist1",
-   "family": [
-    "LightningResistance"
-   ],
-   "generation_type": "2",
-   "level": 1,
-   "en": [
-    "+#% to Lightning Resistance"
-   ],
-   "ranges": [
-    [
-     6.0,
-     10.0
-    ]
-   ],
-   "zh_hans": [
-    "闪电抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%閃電抗性"
-   ],
-   "affix": {
-    "en": "of the Cloud",
-    "zh_hans": "云朵之",
-    "zh_hant": "雲朵之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LightningResist2": {
-   "id": "LightningResist2",
-   "family": [
-    "LightningResistance"
+    "GainFlatLifeOnBlock"
    ],
    "generation_type": "2",
    "level": 13,
    "en": [
-    "+#% to Lightning Resistance"
+    "Recover # Runic Ward when you Block"
    ],
    "ranges": [
     [
-     11.0,
+     10.0,
      15.0
     ]
    ],
    "zh_hans": [
-    "闪电抗性 +#%"
+    "格挡时回复 # 层符文结界"
    ],
    "zh_hant": [
-    "+#%閃電抗性"
+    "你格擋時恢復#點符文保護"
    ],
-   "affix": {
-    "en": "of the Squall",
-    "zh_hans": "冰雹之",
-    "zh_hant": "冰雹之"
-   },
    "sections": [
-    "normal",
-    "essence"
+    "perfect_essence"
    ],
    "essences": [
     {
-     "en": "Lesser Essence of Grounding",
-     "zh_hans": "次级接地精华",
-     "zh_hant": "低階接地精髓",
-     "line": {
-      "en": [
-       "+#% to Lightning Resistance"
-      ],
-      "zh_hans": [
-       "闪电抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%閃電抗性"
-      ],
-      "ranges": [
-       [
-        11.0,
-        15.0
-       ]
-      ]
-     }
+     "en": "Protective Alloy",
+     "zh_hans": "防护合金",
+     "zh_hant": "防護合金"
     }
    ],
    "pob_file": "ModItem.lua"
   },
-  "LightningResist3": {
-   "id": "LightningResist3",
+  "AlloyTotemPlacementSpeed1": {
+   "id": "AlloyTotemPlacementSpeed1",
    "family": [
-    "LightningResistance"
+    "SummonTotemCastSpeed"
    ],
    "generation_type": "2",
-   "level": 25,
+   "level": 45,
    "en": [
-    "+#% to Lightning Resistance"
+    "#% increased Totem Placement speed"
    ],
    "ranges": [
     [
-     16.0,
-     20.0
+     30.0,
+     49.0
     ]
    ],
    "zh_hans": [
-    "闪电抗性 +#%"
+    "你的图腾放置速度提高 #%"
    ],
    "zh_hant": [
-    "+#%閃電抗性"
+    "增加#%圖騰設置速度"
+   ],
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Swift Alloy",
+     "zh_hans": "迅捷合金",
+     "zh_hant": "迅捷合金"
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "AttackerTakesDamage1": {
+   "id": "AttackerTakesDamage1",
+   "family": [
+    "Thorns"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "en": [
+    "# to # Physical Thorns damage"
+   ],
+   "ranges": [
+    [
+     1.0,
+     2.0
+    ],
+    [
+     3.0,
+     4.0
+    ]
+   ],
+   "zh_hans": [
+    "# - # 物理荆棘伤害"
+   ],
+   "zh_hant": [
+    "#至#點物理荊棘傷害"
    ],
    "affix": {
-    "en": "of the Storm",
-    "zh_hans": "暴风之",
-    "zh_hant": "暴風之"
+    "en": "Thorny",
+    "zh_hans": "多刺的",
+    "zh_hant": "多刺的"
    },
    "sections": [
     "normal"
@@ -1193,89 +688,36 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LightningResist4": {
-   "id": "LightningResist4",
+  "AttackerTakesDamage2": {
+   "id": "AttackerTakesDamage2",
    "family": [
-    "LightningResistance"
+    "Thorns"
    ],
-   "generation_type": "2",
-   "level": 37,
+   "generation_type": "1",
+   "level": 10,
    "en": [
-    "+#% to Lightning Resistance"
+    "# to # Physical Thorns damage"
    ],
    "ranges": [
     [
-     21.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "闪电抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%閃電抗性"
-   ],
-   "affix": {
-    "en": "of the Thunderhead",
-    "zh_hans": "积雨云之",
-    "zh_hant": "積雨雲之"
-   },
-   "sections": [
-    "normal",
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Grounding",
-     "zh_hans": "接地精华",
-     "zh_hant": "接地精髓",
-     "line": {
-      "en": [
-       "+#% to Lightning Resistance"
-      ],
-      "zh_hans": [
-       "闪电抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%閃電抗性"
-      ],
-      "ranges": [
-       [
-        21.0,
-        25.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LightningResist5": {
-   "id": "LightningResist5",
-   "family": [
-    "LightningResistance"
-   ],
-   "generation_type": "2",
-   "level": 49,
-   "en": [
-    "+#% to Lightning Resistance"
-   ],
-   "ranges": [
+     5.0,
+     7.0
+    ],
     [
-     26.0,
-     30.0
+     7.0,
+     10.0
     ]
    ],
    "zh_hans": [
-    "闪电抗性 +#%"
+    "# - # 物理荆棘伤害"
    ],
    "zh_hant": [
-    "+#%閃電抗性"
+    "#至#點物理荊棘傷害"
    ],
    "affix": {
-    "en": "of the Tempest",
-    "zh_hans": "暴风雨之",
-    "zh_hant": "暴風雨之"
+    "en": "Spiny",
+    "zh_hans": "带刺的",
+    "zh_hant": "帶刺的"
    },
    "sections": [
     "normal"
@@ -1283,89 +725,73 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LightningResist6": {
-   "id": "LightningResist6",
+  "AttackerTakesDamage3": {
+   "id": "AttackerTakesDamage3",
    "family": [
-    "LightningResistance"
+    "Thorns"
    ],
-   "generation_type": "2",
-   "level": 60,
+   "generation_type": "1",
+   "level": 19,
    "en": [
-    "+#% to Lightning Resistance"
+    "# to # Physical Thorns damage"
    ],
    "ranges": [
     [
-     31.0,
+     11.0,
+     16.0
+    ],
+    [
+     17.0,
+     23.0
+    ]
+   ],
+   "zh_hans": [
+    "# - # 物理荆棘伤害"
+   ],
+   "zh_hant": [
+    "#至#點物理荊棘傷害"
+   ],
+   "affix": {
+    "en": "Barbed",
+    "zh_hans": "尖刺的",
+    "zh_hant": "尖刺的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AttackerTakesDamage4": {
+   "id": "AttackerTakesDamage4",
+   "family": [
+    "Thorns"
+   ],
+   "generation_type": "1",
+   "level": 38,
+   "en": [
+    "# to # Physical Thorns damage"
+   ],
+   "ranges": [
+    [
+     24.0,
      35.0
-    ]
-   ],
-   "zh_hans": [
-    "闪电抗性 +#%"
-   ],
-   "zh_hant": [
-    "+#%閃電抗性"
-   ],
-   "affix": {
-    "en": "of the Maelstrom",
-    "zh_hans": "台风之",
-    "zh_hant": "颱風之"
-   },
-   "sections": [
-    "normal",
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Grounding",
-     "zh_hans": "强效接地精华",
-     "zh_hant": "高階接地精髓",
-     "line": {
-      "en": [
-       "+#% to Lightning Resistance"
-      ],
-      "zh_hans": [
-       "闪电抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%閃電抗性"
-      ],
-      "ranges": [
-       [
-        31.0,
-        35.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LightningResist7": {
-   "id": "LightningResist7",
-   "family": [
-    "LightningResistance"
-   ],
-   "generation_type": "2",
-   "level": 71,
-   "en": [
-    "+#% to Lightning Resistance"
-   ],
-   "ranges": [
+    ],
     [
      36.0,
-     40.0
+     53.0
     ]
    ],
    "zh_hans": [
-    "闪电抗性 +#%"
+    "# - # 物理荆棘伤害"
    ],
    "zh_hant": [
-    "+#%閃電抗性"
+    "#至#點物理荊棘傷害"
    ],
    "affix": {
-    "en": "of the Lightning",
-    "zh_hans": "电之",
-    "zh_hant": "電之"
+    "en": "Pointed",
+    "zh_hans": "凸缘的",
+    "zh_hant": "尖銳的"
    },
    "sections": [
     "normal"
@@ -1373,32 +799,110 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LightningResist8": {
-   "id": "LightningResist8",
+  "AttackerTakesDamage5": {
+   "id": "AttackerTakesDamage5",
    "family": [
-    "LightningResistance"
+    "Thorns"
    ],
-   "generation_type": "2",
-   "level": 82,
+   "generation_type": "1",
+   "level": 48,
    "en": [
-    "+#% to Lightning Resistance"
+    "# to # Physical Thorns damage"
    ],
    "ranges": [
     [
-     41.0,
-     45.0
+     40.0,
+     60.0
+    ],
+    [
+     61.0,
+     92.0
     ]
    ],
    "zh_hans": [
-    "闪电抗性 +#%"
+    "# - # 物理荆棘伤害"
    ],
    "zh_hant": [
-    "+#%閃電抗性"
+    "#至#點物理荊棘傷害"
    ],
    "affix": {
-    "en": "of Ephij",
-    "zh_hans": "艾菲吉之",
-    "zh_hant": "艾菲吉之"
+    "en": "Spiked",
+    "zh_hans": "尖刺的",
+    "zh_hant": "尖刺"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AttackerTakesDamage6": {
+   "id": "AttackerTakesDamage6",
+   "family": [
+    "Thorns"
+   ],
+   "generation_type": "1",
+   "level": 63,
+   "en": [
+    "# to # Physical Thorns damage"
+   ],
+   "ranges": [
+    [
+     64.0,
+     97.0
+    ],
+    [
+     98.0,
+     145.0
+    ]
+   ],
+   "zh_hans": [
+    "# - # 物理荆棘伤害"
+   ],
+   "zh_hant": [
+    "#至#點物理荊棘傷害"
+   ],
+   "affix": {
+    "en": "Edged",
+    "zh_hans": "刀锋的",
+    "zh_hant": "尖刃"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "AttackerTakesDamage7": {
+   "id": "AttackerTakesDamage7",
+   "family": [
+    "Thorns"
+   ],
+   "generation_type": "1",
+   "level": 74,
+   "en": [
+    "# to # Physical Thorns damage"
+   ],
+   "ranges": [
+    [
+     101.0,
+     151.0
+    ],
+    [
+     152.0,
+     220.0
+    ]
+   ],
+   "zh_hans": [
+    "# - # 物理荆棘伤害"
+   ],
+   "zh_hant": [
+    "#至#點物理荊棘傷害"
+   ],
+   "affix": {
+    "en": "Jagged",
+    "zh_hans": "锯齿的",
+    "zh_hant": "鋸齒的"
    },
    "sections": [
     "normal"
@@ -1434,33 +938,9 @@
     "zh_hant": "失落之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Ruin",
-     "zh_hans": "次级摧灭精华",
-     "zh_hant": "低階毀滅精髓",
-     "line": {
-      "en": [
-       "+#% to Chaos Resistance"
-      ],
-      "zh_hans": [
-       "混沌抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%混沌抗性"
-      ],
-      "ranges": [
-       [
-        4.0,
-        7.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "ChaosResist2": {
@@ -1491,33 +971,9 @@
     "zh_hant": "放逐之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Ruin",
-     "zh_hans": "摧灭精华",
-     "zh_hant": "毀滅精髓",
-     "line": {
-      "en": [
-       "+#% to Chaos Resistance"
-      ],
-      "zh_hans": [
-       "混沌抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%混沌抗性"
-      ],
-      "ranges": [
-       [
-        8.0,
-        11.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "ChaosResist3": {
@@ -1581,33 +1037,9 @@
     "zh_hant": "出境之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Ruin",
-     "zh_hans": "强效摧灭精华",
-     "zh_hant": "高階毀滅精髓",
-     "line": {
-      "en": [
-       "+#% to Chaos Resistance"
-      ],
-      "zh_hans": [
-       "混沌抗性 +#%"
-      ],
-      "zh_hant": [
-       "+#%混沌抗性"
-      ],
-      "ranges": [
-       [
-        16.0,
-        19.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "ChaosResist5": {
@@ -1676,6 +1108,1582 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
+  "ColdResist1": {
+   "id": "ColdResist1",
+   "family": [
+    "ColdResistance"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "en": [
+    "+#% to Cold Resistance"
+   ],
+   "ranges": [
+    [
+     6.0,
+     10.0
+    ]
+   ],
+   "zh_hans": [
+    "冰霜抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%冰冷抗性"
+   ],
+   "affix": {
+    "en": "of the Seal",
+    "zh_hans": "海豹之",
+    "zh_hant": "海豹之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ColdResist2": {
+   "id": "ColdResist2",
+   "family": [
+    "ColdResistance"
+   ],
+   "generation_type": "2",
+   "level": 14,
+   "en": [
+    "+#% to Cold Resistance"
+   ],
+   "ranges": [
+    [
+     11.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "冰霜抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%冰冷抗性"
+   ],
+   "affix": {
+    "en": "of the Penguin",
+    "zh_hans": "企鹅之",
+    "zh_hant": "企鵝之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ColdResist3": {
+   "id": "ColdResist3",
+   "family": [
+    "ColdResistance"
+   ],
+   "generation_type": "2",
+   "level": 26,
+   "en": [
+    "+#% to Cold Resistance"
+   ],
+   "ranges": [
+    [
+     16.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "冰霜抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%冰冷抗性"
+   ],
+   "affix": {
+    "en": "of the Narwhal",
+    "zh_hans": "独角鲸之",
+    "zh_hant": "獨角鯨之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ColdResist4": {
+   "id": "ColdResist4",
+   "family": [
+    "ColdResistance"
+   ],
+   "generation_type": "2",
+   "level": 38,
+   "en": [
+    "+#% to Cold Resistance"
+   ],
+   "ranges": [
+    [
+     21.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "冰霜抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%冰冷抗性"
+   ],
+   "affix": {
+    "en": "of the Yeti",
+    "zh_hans": "雪人之",
+    "zh_hant": "雪人之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ColdResist5": {
+   "id": "ColdResist5",
+   "family": [
+    "ColdResistance"
+   ],
+   "generation_type": "2",
+   "level": 50,
+   "en": [
+    "+#% to Cold Resistance"
+   ],
+   "ranges": [
+    [
+     26.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "冰霜抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%冰冷抗性"
+   ],
+   "affix": {
+    "en": "of the Walrus",
+    "zh_hans": "海象之",
+    "zh_hant": "海象之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ColdResist6": {
+   "id": "ColdResist6",
+   "family": [
+    "ColdResistance"
+   ],
+   "generation_type": "2",
+   "level": 60,
+   "en": [
+    "+#% to Cold Resistance"
+   ],
+   "ranges": [
+    [
+     31.0,
+     35.0
+    ]
+   ],
+   "zh_hans": [
+    "冰霜抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%冰冷抗性"
+   ],
+   "affix": {
+    "en": "of the Polar Bear",
+    "zh_hans": "北极熊之",
+    "zh_hant": "北極熊之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ColdResist7": {
+   "id": "ColdResist7",
+   "family": [
+    "ColdResistance"
+   ],
+   "generation_type": "2",
+   "level": 71,
+   "en": [
+    "+#% to Cold Resistance"
+   ],
+   "ranges": [
+    [
+     36.0,
+     40.0
+    ]
+   ],
+   "zh_hans": [
+    "冰霜抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%冰冷抗性"
+   ],
+   "affix": {
+    "en": "of the Ice",
+    "zh_hans": "寒冰之",
+    "zh_hant": "冰之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ColdResist8": {
+   "id": "ColdResist8",
+   "family": [
+    "ColdResistance"
+   ],
+   "generation_type": "2",
+   "level": 82,
+   "en": [
+    "+#% to Cold Resistance"
+   ],
+   "ranges": [
+    [
+     41.0,
+     45.0
+    ]
+   ],
+   "zh_hans": [
+    "冰霜抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%冰冷抗性"
+   ],
+   "affix": {
+    "en": "of Haast",
+    "zh_hans": "哈斯特之",
+    "zh_hant": "哈斯特之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "ConquerorsShieldFociAdditionalTotem1": {
+   "id": "ConquerorsShieldFociAdditionalTotem1",
+   "family": [
+    "AdditionalTotems"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "+# to maximum number of Summoned Totems"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 召唤图腾数量上限"
+   ],
+   "zh_hant": [
+    "+#召喚圖騰最大數量"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "of Blood"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "ConquerorsShieldFociCooldownRecovery1": {
+   "id": "ConquerorsShieldFociCooldownRecovery1",
+   "family": [
+    "CooldownRecovery"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% increased Cooldown Recovery Rate"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "冷却回复速度提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%冷卻時間恢復率"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "of Blood"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "ConquerorsShieldFociReducedCritDamageTaken1": {
+   "id": "ConquerorsShieldFociReducedCritDamageTaken1",
+   "family": [
+    "EnemyCriticalMultiplier"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Hits against you have #% reduced Critical Damage Bonus"
+   ],
+   "ranges": [
+    [
+     75.0,
+     100.0
+    ]
+   ],
+   "zh_hans": [
+    "对你的击中的暴击伤害加成降低 #%"
+   ],
+   "zh_hant": [
+    "對你的擊中減少#%暴擊傷害加成"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "of Blood"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "ConquerorsShieldMaxBlock1": {
+   "id": "ConquerorsShieldMaxBlock1",
+   "family": [
+    "MaximumBlockChance"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "+#% to maximum Block chance"
+   ],
+   "ranges": [
+    [
+     2.0,
+     4.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 格挡几率上限"
+   ],
+   "zh_hant": [
+    "+#%至最大格擋機率"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "of Blood"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "CorruptionGainLifeOnBlock1": {
+   "id": "CorruptionGainLifeOnBlock1",
+   "family": [
+    "GainLifeOnBlock"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "# Life gained when you Block"
+   ],
+   "ranges": [
+    [
+     20.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "在你格挡时获得 # 生命"
+   ],
+   "zh_hant": [
+    "你格擋時獲得#生命"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionGainManaOnBlock1": {
+   "id": "CorruptionGainManaOnBlock1",
+   "family": [
+    "GainManaOnBlock"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "# Mana gained when you Block"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "在你格挡时获得 # 魔力"
+   ],
+   "zh_hant": [
+    "你格擋時獲得#魔力"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionLocalBlockChance1": {
+   "id": "CorruptionLocalBlockChance1",
+   "family": [
+    "IncreasedShieldBlockPercentage"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "#% increased Block chance"
+   ],
+   "ranges": [
+    [
+     10.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "格挡几率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%格擋率"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionLocalIncreasedEvasionRatingPercent1": {
+   "id": "CorruptionLocalIncreasedEvasionRatingPercent1",
+   "family": [
+    "DefencesPercent"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "#% increased Evasion Rating"
+   ],
+   "ranges": [
+    [
+     15.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "闪避值提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%閃避值"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionMaximumBlockChance1": {
+   "id": "CorruptionMaximumBlockChance1",
+   "family": [
+    "MaximumBlockChance"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "+#% to maximum Block chance"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 格挡几率上限"
+   ],
+   "zh_hant": [
+    "+#%至最大格擋機率"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionReducedLocalAttributeRequirements1": {
+   "id": "CorruptionReducedLocalAttributeRequirements1",
+   "family": [
+    "LocalAttributeRequirements"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "#% reduced Attribute Requirements"
+   ],
+   "ranges": [
+    [
+     20.0,
+     10.0
+    ]
+   ],
+   "zh_hans": [
+    "属性需求降低 #%"
+   ],
+   "zh_hant": [
+    "減少#%能力值需求"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionThornsDamageIncrease1": {
+   "id": "CorruptionThornsDamageIncrease1",
+   "family": [
+    "Thorns"
+   ],
+   "generation_type": "5",
+   "level": 1,
+   "en": [
+    "#% increased Thorns damage"
+   ],
+   "ranges": [
+    [
+     40.0,
+     50.0
+    ]
+   ],
+   "zh_hans": [
+    "荆棘伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%荊棘傷害"
+   ],
+   "sections": [
+    "corrupted"
+   ],
+   "essences": [],
+   "pob_file": "ModCorrupted.lua"
+  },
+  "CorruptionUpgradeGainLifeOnBlock1": {
+   "id": "CorruptionUpgradeGainLifeOnBlock1",
+   "family": [
+    "GainLifeOnBlock"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "# Life gained when you Block"
+   ],
+   "ranges": [
+    [
+     40.0,
+     55.0
+    ]
+   ],
+   "zh_hans": [
+    "在你格挡时获得 # 生命"
+   ],
+   "zh_hant": [
+    "你格擋時獲得#生命"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeGainManaOnBlock1": {
+   "id": "CorruptionUpgradeGainManaOnBlock1",
+   "family": [
+    "GainManaOnBlock"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "# Mana gained when you Block"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "在你格挡时获得 # 魔力"
+   ],
+   "zh_hant": [
+    "你格擋時獲得#魔力"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeLocalBlockChance1": {
+   "id": "CorruptionUpgradeLocalBlockChance1",
+   "family": [
+    "IncreasedShieldBlockPercentage"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "#% increased Block chance"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "格挡几率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%格擋率"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeLocalIncreasedEvasionRatingPercent1": {
+   "id": "CorruptionUpgradeLocalIncreasedEvasionRatingPercent1",
+   "family": [
+    "DefencesPercent"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "#% increased Evasion Rating"
+   ],
+   "ranges": [
+    [
+     40.0,
+     60.0
+    ]
+   ],
+   "zh_hans": [
+    "闪避值提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%閃避值"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeMaximumBlockChance1": {
+   "id": "CorruptionUpgradeMaximumBlockChance1",
+   "family": [
+    "MaximumBlockChance"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "+#% to maximum Block chance"
+   ],
+   "ranges": [
+    [
+     4.0,
+     5.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 格挡几率上限"
+   ],
+   "zh_hant": [
+    "+#%至最大格擋機率"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeReducedLocalAttributeRequirements1": {
+   "id": "CorruptionUpgradeReducedLocalAttributeRequirements1",
+   "family": [
+    "LocalAttributeRequirements"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "#% reduced Attribute Requirements"
+   ],
+   "ranges": [
+    [
+     50.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "属性需求降低 #%"
+   ],
+   "zh_hant": [
+    "減少#%能力值需求"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "CorruptionUpgradeThornsDamageIncrease1": {
+   "id": "CorruptionUpgradeThornsDamageIncrease1",
+   "family": [
+    "Thorns"
+   ],
+   "generation_type": "3",
+   "level": 1,
+   "en": [
+    "#% increased Thorns damage"
+   ],
+   "ranges": [
+    [
+     100.0,
+     150.0
+    ]
+   ],
+   "zh_hans": [
+    "荆棘伤害提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%荊棘傷害"
+   ],
+   "sections": [
+    "corruption_upgrade"
+   ],
+   "essences": [],
+   "pob_file": "ModItemExclusive.lua"
+  },
+  "Dexterity1": {
+   "id": "Dexterity1",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     5.0,
+     8.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Mongoose",
+    "zh_hans": "猫鼬之",
+    "zh_hant": "貓鼬之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity2": {
+   "id": "Dexterity2",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 11,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     9.0,
+     12.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Lynx",
+    "zh_hans": "山猫之",
+    "zh_hant": "山貓之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity3": {
+   "id": "Dexterity3",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 22,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     13.0,
+     16.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Fox",
+    "zh_hans": "狐狸之",
+    "zh_hant": "狐狸之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity4": {
+   "id": "Dexterity4",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 33,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     17.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Falcon",
+    "zh_hans": "猎鹰之",
+    "zh_hant": "獵鷹之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity5": {
+   "id": "Dexterity5",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 44,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     21.0,
+     24.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Panther",
+    "zh_hans": "豹之",
+    "zh_hant": "豹之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity6": {
+   "id": "Dexterity6",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 55,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     25.0,
+     27.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Leopard",
+    "zh_hans": "花豹之",
+    "zh_hant": "花豹之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity7": {
+   "id": "Dexterity7",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 66,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     28.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Jaguar",
+    "zh_hans": "美洲豹之",
+    "zh_hant": "美洲豹之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "Dexterity8": {
+   "id": "Dexterity8",
+   "family": [
+    "Dexterity"
+   ],
+   "generation_type": "2",
+   "level": 74,
+   "en": [
+    "+# to Dexterity"
+   ],
+   "ranges": [
+    [
+     31.0,
+     33.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 敏捷"
+   ],
+   "zh_hant": [
+    "+#點敏捷"
+   ],
+   "affix": {
+    "en": "of the Phantom",
+    "zh_hans": "幻影之",
+    "zh_hant": "幻影之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "EssenceAbyssPrefix": {
+   "id": "EssenceAbyssPrefix",
+   "family": [
+    "EssenceAbyss"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Essence of the Abyss",
+     "zh_hans": "深渊精华",
+     "zh_hant": "深淵精髓",
+     "line": {
+      "en": [
+       "Mark of the Abyssal Lord"
+      ],
+      "zh_hans": [
+       "深渊领主的印记"
+      ],
+      "zh_hant": [
+       "深淵領主印記"
+      ],
+      "ranges": []
+     }
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "EssenceAbyssSuffix": {
+   "id": "EssenceAbyssSuffix",
+   "family": [
+    "EssenceAbyss"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "sections": [
+    "perfect_essence"
+   ],
+   "essences": [
+    {
+     "en": "Essence of the Abyss",
+     "zh_hans": "深渊精华",
+     "zh_hant": "深淵精髓",
+     "line": {
+      "en": [
+       "Mark of the Abyssal Lord"
+      ],
+      "zh_hans": [
+       "深渊领主的印记"
+      ],
+      "zh_hant": [
+       "深淵領主印記"
+      ],
+      "ranges": []
+     }
+    }
+   ],
+   "pob_file": "ModItem.lua"
+  },
+  "EvasionGrantsDeflection1": {
+   "id": "EvasionGrantsDeflection1",
+   "family": [
+    "EvasionAppliesToDeflection"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "en": [
+    "Gain Deflection Rating equal to #% of Evasion Rating"
+   ],
+   "ranges": [
+    [
+     8.0,
+     11.0
+    ]
+   ],
+   "zh_hans": [
+    "获得相当于闪避值 #% 的偏转值"
+   ],
+   "zh_hant": [
+    "獲得等同#%閃避值的偏斜值"
+   ],
+   "affix": {
+    "en": "of Deflecting",
+    "zh_hans": "偏移之",
+    "zh_hant": "偏斜之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "EvasionGrantsDeflection2": {
+   "id": "EvasionGrantsDeflection2",
+   "family": [
+    "EvasionAppliesToDeflection"
+   ],
+   "generation_type": "2",
+   "level": 16,
+   "en": [
+    "Gain Deflection Rating equal to #% of Evasion Rating"
+   ],
+   "ranges": [
+    [
+     12.0,
+     14.0
+    ]
+   ],
+   "zh_hans": [
+    "获得相当于闪避值 #% 的偏转值"
+   ],
+   "zh_hant": [
+    "獲得等同#%閃避值的偏斜值"
+   ],
+   "affix": {
+    "en": "of Bending",
+    "zh_hans": "扭曲之",
+    "zh_hant": "彎折之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "EvasionGrantsDeflection3": {
+   "id": "EvasionGrantsDeflection3",
+   "family": [
+    "EvasionAppliesToDeflection"
+   ],
+   "generation_type": "2",
+   "level": 36,
+   "en": [
+    "Gain Deflection Rating equal to #% of Evasion Rating"
+   ],
+   "ranges": [
+    [
+     15.0,
+     17.0
+    ]
+   ],
+   "zh_hans": [
+    "获得相当于闪避值 #% 的偏转值"
+   ],
+   "zh_hant": [
+    "獲得等同#%閃避值的偏斜值"
+   ],
+   "affix": {
+    "en": "of Curvation",
+    "zh_hans": "曲变之",
+    "zh_hant": "彎曲之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "EvasionGrantsDeflection4": {
+   "id": "EvasionGrantsDeflection4",
+   "family": [
+    "EvasionAppliesToDeflection"
+   ],
+   "generation_type": "2",
+   "level": 48,
+   "en": [
+    "Gain Deflection Rating equal to #% of Evasion Rating"
+   ],
+   "ranges": [
+    [
+     18.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "获得相当于闪避值 #% 的偏转值"
+   ],
+   "zh_hant": [
+    "獲得等同#%閃避值的偏斜值"
+   ],
+   "affix": {
+    "en": "of Diversion",
+    "zh_hans": "转移之",
+    "zh_hant": "繞行之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "EvasionGrantsDeflection5": {
+   "id": "EvasionGrantsDeflection5",
+   "family": [
+    "EvasionAppliesToDeflection"
+   ],
+   "generation_type": "2",
+   "level": 66,
+   "en": [
+    "Gain Deflection Rating equal to #% of Evasion Rating"
+   ],
+   "ranges": [
+    [
+     21.0,
+     23.0
+    ]
+   ],
+   "zh_hans": [
+    "获得相当于闪避值 #% 的偏转值"
+   ],
+   "zh_hant": [
+    "獲得等同#%閃避值的偏斜值"
+   ],
+   "affix": {
+    "en": "of Flexure",
+    "zh_hans": "挠曲之",
+    "zh_hant": "屈曲之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "EvasionGrantsDeflection6": {
+   "id": "EvasionGrantsDeflection6",
+   "family": [
+    "EvasionAppliesToDeflection"
+   ],
+   "generation_type": "2",
+   "level": 81,
+   "en": [
+    "Gain Deflection Rating equal to #% of Evasion Rating"
+   ],
+   "ranges": [
+    [
+     24.0,
+     26.0
+    ]
+   ],
+   "zh_hans": [
+    "获得相当于闪避值 #% 的偏转值"
+   ],
+   "zh_hant": [
+    "獲得等同#%閃避值的偏斜值"
+   ],
+   "affix": {
+    "en": "of Warping",
+    "zh_hans": "弯曲之",
+    "zh_hant": "扭曲之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "FireResist1": {
+   "id": "FireResist1",
+   "family": [
+    "FireResistance"
+   ],
+   "generation_type": "2",
+   "level": 1,
+   "en": [
+    "+#% to Fire Resistance"
+   ],
+   "ranges": [
+    [
+     6.0,
+     10.0
+    ]
+   ],
+   "zh_hans": [
+    "火焰抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%火焰抗性"
+   ],
+   "affix": {
+    "en": "of the Whelpling",
+    "zh_hans": "幼龙之",
+    "zh_hant": "幼龍之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "FireResist2": {
+   "id": "FireResist2",
+   "family": [
+    "FireResistance"
+   ],
+   "generation_type": "2",
+   "level": 12,
+   "en": [
+    "+#% to Fire Resistance"
+   ],
+   "ranges": [
+    [
+     11.0,
+     15.0
+    ]
+   ],
+   "zh_hans": [
+    "火焰抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%火焰抗性"
+   ],
+   "affix": {
+    "en": "of the Salamander",
+    "zh_hans": "火蜥蜴之",
+    "zh_hant": "火蜥蜴之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "FireResist3": {
+   "id": "FireResist3",
+   "family": [
+    "FireResistance"
+   ],
+   "generation_type": "2",
+   "level": 24,
+   "en": [
+    "+#% to Fire Resistance"
+   ],
+   "ranges": [
+    [
+     16.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "火焰抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%火焰抗性"
+   ],
+   "affix": {
+    "en": "of the Drake",
+    "zh_hans": "火龙之",
+    "zh_hant": "火龍之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "FireResist4": {
+   "id": "FireResist4",
+   "family": [
+    "FireResistance"
+   ],
+   "generation_type": "2",
+   "level": 36,
+   "en": [
+    "+#% to Fire Resistance"
+   ],
+   "ranges": [
+    [
+     21.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "火焰抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%火焰抗性"
+   ],
+   "affix": {
+    "en": "of the Kiln",
+    "zh_hans": "窑炉之",
+    "zh_hant": "窯爐之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "FireResist5": {
+   "id": "FireResist5",
+   "family": [
+    "FireResistance"
+   ],
+   "generation_type": "2",
+   "level": 48,
+   "en": [
+    "+#% to Fire Resistance"
+   ],
+   "ranges": [
+    [
+     26.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "火焰抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%火焰抗性"
+   ],
+   "affix": {
+    "en": "of the Furnace",
+    "zh_hans": "炉火之",
+    "zh_hant": "爐火之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "FireResist6": {
+   "id": "FireResist6",
+   "family": [
+    "FireResistance"
+   ],
+   "generation_type": "2",
+   "level": 60,
+   "en": [
+    "+#% to Fire Resistance"
+   ],
+   "ranges": [
+    [
+     31.0,
+     35.0
+    ]
+   ],
+   "zh_hans": [
+    "火焰抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%火焰抗性"
+   ],
+   "affix": {
+    "en": "of the Volcano",
+    "zh_hans": "火山之",
+    "zh_hant": "火山之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "FireResist7": {
+   "id": "FireResist7",
+   "family": [
+    "FireResistance"
+   ],
+   "generation_type": "2",
+   "level": 71,
+   "en": [
+    "+#% to Fire Resistance"
+   ],
+   "ranges": [
+    [
+     36.0,
+     40.0
+    ]
+   ],
+   "zh_hans": [
+    "火焰抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%火焰抗性"
+   ],
+   "affix": {
+    "en": "of Magma",
+    "zh_hans": "岩浆之",
+    "zh_hant": "熔岩屏障之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "FireResist8": {
+   "id": "FireResist8",
+   "family": [
+    "FireResistance"
+   ],
+   "generation_type": "2",
+   "level": 82,
+   "en": [
+    "+#% to Fire Resistance"
+   ],
+   "ranges": [
+    [
+     41.0,
+     45.0
+    ]
+   ],
+   "zh_hans": [
+    "火焰抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%火焰抗性"
+   ],
+   "affix": {
+    "en": "of Tzteosh",
+    "zh_hans": "提耶须之",
+    "zh_hant": "提耶須之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
   "IncreasedLife1": {
    "id": "IncreasedLife1",
    "family": [
@@ -1702,6 +2710,72 @@
     "en": "Hale",
     "zh_hans": "健壮的",
     "zh_hant": "健壯之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedLife10": {
+   "id": "IncreasedLife10",
+   "family": [
+    "IncreasedLife"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "+# to maximum Life"
+   ],
+   "ranges": [
+    [
+     160.0,
+     179.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 生命上限"
+   ],
+   "zh_hant": [
+    "+#最大生命"
+   ],
+   "affix": {
+    "en": "Fecund",
+    "zh_hans": "丰饶的",
+    "zh_hant": "豐饒的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "IncreasedLife11": {
+   "id": "IncreasedLife11",
+   "family": [
+    "IncreasedLife"
+   ],
+   "generation_type": "1",
+   "level": 70,
+   "en": [
+    "+# to maximum Life"
+   ],
+   "ranges": [
+    [
+     180.0,
+     199.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 生命上限"
+   ],
+   "zh_hant": [
+    "+#最大生命"
+   ],
+   "affix": {
+    "en": "Vigorous",
+    "zh_hans": "蓬勃的",
+    "zh_hant": "蓬勃的"
    },
    "sections": [
     "normal"
@@ -1770,33 +2844,9 @@
     "zh_hant": "樂觀的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Body",
-     "zh_hans": "次级身躯精华",
-     "zh_hant": "低階肉體精髓",
-     "line": {
-      "en": [
-       "+# to maximum Life"
-      ],
-      "zh_hans": [
-       "+# 生命上限"
-      ],
-      "zh_hant": [
-       "+#最大生命"
-      ],
-      "ranges": [
-       [
-        30.0,
-        39.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "IncreasedLife4": {
@@ -1926,33 +2976,9 @@
     "zh_hant": "豐腴的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of the Body",
-     "zh_hans": "身躯精华",
-     "zh_hant": "肉體精髓",
-     "line": {
-      "en": [
-       "+# to maximum Life"
-      ],
-      "zh_hans": [
-       "+# 生命上限"
-      ],
-      "zh_hant": [
-       "+#最大生命"
-      ],
-      "ranges": [
-       [
-        100.0,
-        119.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "IncreasedLife8": {
@@ -1983,33 +3009,9 @@
     "zh_hant": "陽剛的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Body",
-     "zh_hans": "强效身躯精华",
-     "zh_hant": "高階肉體精髓",
-     "line": {
-      "en": [
-       "+# to maximum Life"
-      ],
-      "zh_hans": [
-       "+# 生命上限"
-      ],
-      "zh_hant": [
-       "+#最大生命"
-      ],
-      "ranges": [
-       [
-        120.0,
-        139.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "IncreasedLife9": {
@@ -2045,32 +3047,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "IncreasedLife10": {
-   "id": "IncreasedLife10",
+  "LightningResist1": {
+   "id": "LightningResist1",
    "family": [
-    "IncreasedLife"
+    "LightningResistance"
    ],
-   "generation_type": "1",
-   "level": 65,
+   "generation_type": "2",
+   "level": 1,
    "en": [
-    "+# to maximum Life"
+    "+#% to Lightning Resistance"
    ],
    "ranges": [
     [
-     160.0,
-     179.0
+     6.0,
+     10.0
     ]
    ],
    "zh_hans": [
-    "+# 生命上限"
+    "闪电抗性 +#%"
    ],
    "zh_hant": [
-    "+#最大生命"
+    "+#%閃電抗性"
    ],
    "affix": {
-    "en": "Fecund",
-    "zh_hans": "丰饶的",
-    "zh_hant": "豐饒的"
+    "en": "of the Cloud",
+    "zh_hans": "云朵之",
+    "zh_hant": "雲朵之"
    },
    "sections": [
     "normal"
@@ -2078,32 +3080,569 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "IncreasedLife11": {
-   "id": "IncreasedLife11",
+  "LightningResist2": {
+   "id": "LightningResist2",
    "family": [
-    "IncreasedLife"
+    "LightningResistance"
    ],
-   "generation_type": "1",
-   "level": 70,
+   "generation_type": "2",
+   "level": 13,
    "en": [
-    "+# to maximum Life"
+    "+#% to Lightning Resistance"
    ],
    "ranges": [
     [
-     180.0,
-     199.0
+     11.0,
+     15.0
     ]
    ],
    "zh_hans": [
-    "+# 生命上限"
+    "闪电抗性 +#%"
    ],
    "zh_hant": [
-    "+#最大生命"
+    "+#%閃電抗性"
    ],
    "affix": {
-    "en": "Vigorous",
-    "zh_hans": "蓬勃的",
-    "zh_hant": "蓬勃的"
+    "en": "of the Squall",
+    "zh_hans": "冰雹之",
+    "zh_hant": "冰雹之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LightningResist3": {
+   "id": "LightningResist3",
+   "family": [
+    "LightningResistance"
+   ],
+   "generation_type": "2",
+   "level": 25,
+   "en": [
+    "+#% to Lightning Resistance"
+   ],
+   "ranges": [
+    [
+     16.0,
+     20.0
+    ]
+   ],
+   "zh_hans": [
+    "闪电抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%閃電抗性"
+   ],
+   "affix": {
+    "en": "of the Storm",
+    "zh_hans": "暴风之",
+    "zh_hant": "暴風之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LightningResist4": {
+   "id": "LightningResist4",
+   "family": [
+    "LightningResistance"
+   ],
+   "generation_type": "2",
+   "level": 37,
+   "en": [
+    "+#% to Lightning Resistance"
+   ],
+   "ranges": [
+    [
+     21.0,
+     25.0
+    ]
+   ],
+   "zh_hans": [
+    "闪电抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%閃電抗性"
+   ],
+   "affix": {
+    "en": "of the Thunderhead",
+    "zh_hans": "积雨云之",
+    "zh_hant": "積雨雲之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LightningResist5": {
+   "id": "LightningResist5",
+   "family": [
+    "LightningResistance"
+   ],
+   "generation_type": "2",
+   "level": 49,
+   "en": [
+    "+#% to Lightning Resistance"
+   ],
+   "ranges": [
+    [
+     26.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "闪电抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%閃電抗性"
+   ],
+   "affix": {
+    "en": "of the Tempest",
+    "zh_hans": "暴风雨之",
+    "zh_hant": "暴風雨之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LightningResist6": {
+   "id": "LightningResist6",
+   "family": [
+    "LightningResistance"
+   ],
+   "generation_type": "2",
+   "level": 60,
+   "en": [
+    "+#% to Lightning Resistance"
+   ],
+   "ranges": [
+    [
+     31.0,
+     35.0
+    ]
+   ],
+   "zh_hans": [
+    "闪电抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%閃電抗性"
+   ],
+   "affix": {
+    "en": "of the Maelstrom",
+    "zh_hans": "台风之",
+    "zh_hant": "颱風之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LightningResist7": {
+   "id": "LightningResist7",
+   "family": [
+    "LightningResistance"
+   ],
+   "generation_type": "2",
+   "level": 71,
+   "en": [
+    "+#% to Lightning Resistance"
+   ],
+   "ranges": [
+    [
+     36.0,
+     40.0
+    ]
+   ],
+   "zh_hans": [
+    "闪电抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%閃電抗性"
+   ],
+   "affix": {
+    "en": "of the Lightning",
+    "zh_hans": "电之",
+    "zh_hant": "電之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LightningResist8": {
+   "id": "LightningResist8",
+   "family": [
+    "LightningResistance"
+   ],
+   "generation_type": "2",
+   "level": 82,
+   "en": [
+    "+#% to Lightning Resistance"
+   ],
+   "ranges": [
+    [
+     41.0,
+     45.0
+    ]
+   ],
+   "zh_hans": [
+    "闪电抗性 +#%"
+   ],
+   "zh_hant": [
+    "+#%閃電抗性"
+   ],
+   "affix": {
+    "en": "of Ephij",
+    "zh_hans": "艾菲吉之",
+    "zh_hant": "艾菲吉之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalBlockChance1": {
+   "id": "LocalBlockChance1",
+   "family": [
+    "IncreasedShieldBlockPercentage"
+   ],
+   "generation_type": "1",
+   "level": 1,
+   "en": [
+    "#% increased Block chance"
+   ],
+   "ranges": [
+    [
+     15.0,
+     19.0
+    ]
+   ],
+   "zh_hans": [
+    "格挡几率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%格擋率"
+   ],
+   "affix": {
+    "en": "Steadfast",
+    "zh_hans": "坚韧的",
+    "zh_hant": "堅韌的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalBlockChance2": {
+   "id": "LocalBlockChance2",
+   "family": [
+    "IncreasedShieldBlockPercentage"
+   ],
+   "generation_type": "1",
+   "level": 33,
+   "en": [
+    "#% increased Block chance"
+   ],
+   "ranges": [
+    [
+     20.0,
+     24.0
+    ]
+   ],
+   "zh_hans": [
+    "格挡几率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%格擋率"
+   ],
+   "affix": {
+    "en": "Unrelenting",
+    "zh_hans": "不屈的",
+    "zh_hant": "不屈不撓的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalBlockChance3": {
+   "id": "LocalBlockChance3",
+   "family": [
+    "IncreasedShieldBlockPercentage"
+   ],
+   "generation_type": "1",
+   "level": 65,
+   "en": [
+    "#% increased Block chance"
+   ],
+   "ranges": [
+    [
+     25.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "格挡几率提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%格擋率"
+   ],
+   "affix": {
+    "en": "Adamant",
+    "zh_hans": "金刚的",
+    "zh_hant": "堅決的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalEvasionAndStunThreshold1": {
+   "id": "LocalEvasionAndStunThreshold1",
+   "family": [
+    "DefencesPercentAndStunThreshold"
+   ],
+   "generation_type": "1",
+   "level": 10,
+   "en": [
+    "#% increased Evasion Rating",
+    "+# to Stun Threshold"
+   ],
+   "ranges": [
+    [
+     6.0,
+     13.0
+    ],
+    [
+     8.0,
+     13.0
+    ]
+   ],
+   "zh_hans": [
+    "闪避值提高 #%",
+    "+# 晕眩阈值"
+   ],
+   "zh_hant": [
+    "增加#%閃避值",
+    "暈眩門檻+#"
+   ],
+   "affix": {
+    "en": "Mosquito's",
+    "zh_hans": "蚊子的",
+    "zh_hant": "蚊子的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalEvasionAndStunThreshold2": {
+   "id": "LocalEvasionAndStunThreshold2",
+   "family": [
+    "DefencesPercentAndStunThreshold"
+   ],
+   "generation_type": "1",
+   "level": 19,
+   "en": [
+    "#% increased Evasion Rating",
+    "+# to Stun Threshold"
+   ],
+   "ranges": [
+    [
+     14.0,
+     20.0
+    ],
+    [
+     14.0,
+     24.0
+    ]
+   ],
+   "zh_hans": [
+    "闪避值提高 #%",
+    "+# 晕眩阈值"
+   ],
+   "zh_hant": [
+    "增加#%閃避值",
+    "暈眩門檻+#"
+   ],
+   "affix": {
+    "en": "Moth's",
+    "zh_hans": "飞蛾的",
+    "zh_hant": "飛蛾的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalEvasionAndStunThreshold3": {
+   "id": "LocalEvasionAndStunThreshold3",
+   "family": [
+    "DefencesPercentAndStunThreshold"
+   ],
+   "generation_type": "1",
+   "level": 38,
+   "en": [
+    "#% increased Evasion Rating",
+    "+# to Stun Threshold"
+   ],
+   "ranges": [
+    [
+     21.0,
+     26.0
+    ],
+    [
+     25.0,
+     40.0
+    ]
+   ],
+   "zh_hans": [
+    "闪避值提高 #%",
+    "+# 晕眩阈值"
+   ],
+   "zh_hant": [
+    "增加#%閃避值",
+    "暈眩門檻+#"
+   ],
+   "affix": {
+    "en": "Butterfly's",
+    "zh_hans": "蝴蝶的",
+    "zh_hant": "蝴蝶的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalEvasionAndStunThreshold4": {
+   "id": "LocalEvasionAndStunThreshold4",
+   "family": [
+    "DefencesPercentAndStunThreshold"
+   ],
+   "generation_type": "1",
+   "level": 48,
+   "en": [
+    "#% increased Evasion Rating",
+    "+# to Stun Threshold"
+   ],
+   "ranges": [
+    [
+     27.0,
+     32.0
+    ],
+    [
+     41.0,
+     63.0
+    ]
+   ],
+   "zh_hans": [
+    "闪避值提高 #%",
+    "+# 晕眩阈值"
+   ],
+   "zh_hant": [
+    "增加#%閃避值",
+    "暈眩門檻+#"
+   ],
+   "affix": {
+    "en": "Wasp's",
+    "zh_hans": "黄蜂的",
+    "zh_hant": "黃蜂的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalEvasionAndStunThreshold5": {
+   "id": "LocalEvasionAndStunThreshold5",
+   "family": [
+    "DefencesPercentAndStunThreshold"
+   ],
+   "generation_type": "1",
+   "level": 63,
+   "en": [
+    "#% increased Evasion Rating",
+    "+# to Stun Threshold"
+   ],
+   "ranges": [
+    [
+     33.0,
+     38.0
+    ],
+    [
+     64.0,
+     94.0
+    ]
+   ],
+   "zh_hans": [
+    "闪避值提高 #%",
+    "+# 晕眩阈值"
+   ],
+   "zh_hant": [
+    "增加#%閃避值",
+    "暈眩門檻+#"
+   ],
+   "affix": {
+    "en": "Dragonfly's",
+    "zh_hans": "蜻蜓的",
+    "zh_hant": "蜻蜓的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalEvasionAndStunThreshold6": {
+   "id": "LocalEvasionAndStunThreshold6",
+   "family": [
+    "DefencesPercentAndStunThreshold"
+   ],
+   "generation_type": "1",
+   "level": 74,
+   "en": [
+    "#% increased Evasion Rating",
+    "+# to Stun Threshold"
+   ],
+   "ranges": [
+    [
+     39.0,
+     42.0
+    ],
+    [
+     95.0,
+     136.0
+    ]
+   ],
+   "zh_hans": [
+    "闪避值提高 #%",
+    "+# 晕眩阈值"
+   ],
+   "zh_hant": [
+    "增加#%閃避值",
+    "暈眩門檻+#"
+   ],
+   "affix": {
+    "en": "Hummingbird's",
+    "zh_hans": "蜂鸟的",
+    "zh_hant": "蜂鳥的"
    },
    "sections": [
     "normal"
@@ -2137,6 +3676,39 @@
     "en": "Agile",
     "zh_hans": "敏捷的",
     "zh_hant": "敏捷的"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "LocalIncreasedEvasionRating10": {
+   "id": "LocalIncreasedEvasionRating10",
+   "family": [
+    "BaseLocalDefences"
+   ],
+   "generation_type": "1",
+   "level": 75,
+   "en": [
+    "+# to Evasion Rating"
+   ],
+   "ranges": [
+    [
+     235.0,
+     261.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 点闪避值"
+   ],
+   "zh_hant": [
+    "+#閃避值"
+   ],
+   "affix": {
+    "en": "Lissome",
+    "zh_hans": "柔软的",
+    "zh_hant": "柔軟的"
    },
    "sections": [
     "normal"
@@ -2408,39 +3980,6 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalIncreasedEvasionRating10": {
-   "id": "LocalIncreasedEvasionRating10",
-   "family": [
-    "BaseLocalDefences"
-   ],
-   "generation_type": "1",
-   "level": 75,
-   "en": [
-    "+# to Evasion Rating"
-   ],
-   "ranges": [
-    [
-     235.0,
-     261.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 点闪避值"
-   ],
-   "zh_hant": [
-    "+#閃避值"
-   ],
-   "affix": {
-    "en": "Lissome",
-    "zh_hans": "柔软的",
-    "zh_hant": "柔軟的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
   "LocalIncreasedEvasionRatingPercent1": {
    "id": "LocalIncreasedEvasionRatingPercent1",
    "family": [
@@ -2502,33 +4041,9 @@
     "zh_hant": "鬼魂的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedEvasionRatingPercent3": {
@@ -2592,33 +4107,9 @@
     "zh_hant": "幽靈的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedEvasionRatingPercent5": {
@@ -2649,33 +4140,9 @@
     "zh_hant": "幻象的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "LocalIncreasedEvasionRatingPercent6": {
@@ -2777,39 +4244,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalEvasionAndStunThreshold1": {
-   "id": "LocalEvasionAndStunThreshold1",
+  "MaximumChaosResist1": {
+   "id": "MaximumChaosResist1",
    "family": [
-    "DefencesPercentAndStunThreshold"
+    "MaximumChaosResistance"
    ],
-   "generation_type": "1",
-   "level": 10,
+   "generation_type": "2",
+   "level": 68,
    "en": [
-    "#% increased Evasion Rating",
-    "+# to Stun Threshold"
+    "+#% to Maximum Chaos Resistance"
    ],
    "ranges": [
     [
-     6.0,
-     13.0
-    ],
-    [
-     8.0,
-     13.0
+     1.0,
+     1.0
     ]
    ],
    "zh_hans": [
-    "闪避值提高 #%",
-    "+# 晕眩阈值"
+    "+#% 混沌抗性上限"
    ],
    "zh_hant": [
-    "增加#%閃避值",
-    "暈眩門檻+#"
+    "+#%最大混沌抗性"
    ],
    "affix": {
-    "en": "Mosquito's",
-    "zh_hans": "蚊子的",
-    "zh_hant": "蚊子的"
+    "en": "of Regularity",
+    "zh_hans": "极宝之",
+    "zh_hant": "規律性之"
    },
    "sections": [
     "normal"
@@ -2817,39 +4277,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalEvasionAndStunThreshold2": {
-   "id": "LocalEvasionAndStunThreshold2",
+  "MaximumChaosResist2_": {
+   "id": "MaximumChaosResist2_",
    "family": [
-    "DefencesPercentAndStunThreshold"
+    "MaximumChaosResistance"
    ],
-   "generation_type": "1",
-   "level": 19,
+   "generation_type": "2",
+   "level": 75,
    "en": [
-    "#% increased Evasion Rating",
-    "+# to Stun Threshold"
+    "+#% to Maximum Chaos Resistance"
    ],
    "ranges": [
     [
-     14.0,
-     20.0
-    ],
-    [
-     14.0,
-     24.0
+     2.0,
+     2.0
     ]
    ],
    "zh_hans": [
-    "闪避值提高 #%",
-    "+# 晕眩阈值"
+    "+#% 混沌抗性上限"
    ],
    "zh_hant": [
-    "增加#%閃避值",
-    "暈眩門檻+#"
+    "+#%最大混沌抗性"
    ],
    "affix": {
-    "en": "Moth's",
-    "zh_hans": "飞蛾的",
-    "zh_hant": "飛蛾的"
+    "en": "of Concord",
+    "zh_hans": "规整之",
+    "zh_hant": "康科德之"
    },
    "sections": [
     "normal"
@@ -2857,39 +4310,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalEvasionAndStunThreshold3": {
-   "id": "LocalEvasionAndStunThreshold3",
+  "MaximumChaosResist3": {
+   "id": "MaximumChaosResist3",
    "family": [
-    "DefencesPercentAndStunThreshold"
+    "MaximumChaosResistance"
    ],
-   "generation_type": "1",
-   "level": 38,
+   "generation_type": "2",
+   "level": 81,
    "en": [
-    "#% increased Evasion Rating",
-    "+# to Stun Threshold"
+    "+#% to Maximum Chaos Resistance"
    ],
    "ranges": [
     [
-     21.0,
-     26.0
-    ],
-    [
-     25.0,
-     40.0
+     3.0,
+     3.0
     ]
    ],
    "zh_hans": [
-    "闪避值提高 #%",
-    "+# 晕眩阈值"
+    "+#% 混沌抗性上限"
    ],
    "zh_hant": [
-    "增加#%閃避值",
-    "暈眩門檻+#"
+    "+#%最大混沌抗性"
    ],
    "affix": {
-    "en": "Butterfly's",
-    "zh_hans": "蝴蝶的",
-    "zh_hant": "蝴蝶的"
+    "en": "of Harmony",
+    "zh_hans": "和谐之",
+    "zh_hant": "和諧之"
    },
    "sections": [
     "normal"
@@ -2897,39 +4343,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalEvasionAndStunThreshold4": {
-   "id": "LocalEvasionAndStunThreshold4",
+  "MaximumColdResist1": {
+   "id": "MaximumColdResist1",
    "family": [
-    "DefencesPercentAndStunThreshold"
+    "MaximumColdResist"
    ],
-   "generation_type": "1",
-   "level": 48,
+   "generation_type": "2",
+   "level": 68,
    "en": [
-    "#% increased Evasion Rating",
-    "+# to Stun Threshold"
+    "+#% to Maximum Cold Resistance"
    ],
    "ranges": [
     [
-     27.0,
-     32.0
-    ],
-    [
-     41.0,
-     63.0
+     1.0,
+     1.0
     ]
    ],
    "zh_hans": [
-    "闪避值提高 #%",
-    "+# 晕眩阈值"
+    "+#% 冰霜抗性上限"
    ],
    "zh_hant": [
-    "增加#%閃避值",
-    "暈眩門檻+#"
+    "+#%最大冰冷抗性"
    ],
    "affix": {
-    "en": "Wasp's",
-    "zh_hans": "黄蜂的",
-    "zh_hant": "黃蜂的"
+    "en": "of Furs",
+    "zh_hans": "皮草之",
+    "zh_hant": "皮草之"
    },
    "sections": [
     "normal"
@@ -2937,39 +4376,32 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalEvasionAndStunThreshold5": {
-   "id": "LocalEvasionAndStunThreshold5",
+  "MaximumColdResist2": {
+   "id": "MaximumColdResist2",
    "family": [
-    "DefencesPercentAndStunThreshold"
+    "MaximumColdResist"
    ],
-   "generation_type": "1",
-   "level": 63,
+   "generation_type": "2",
+   "level": 75,
    "en": [
-    "#% increased Evasion Rating",
-    "+# to Stun Threshold"
+    "+#% to Maximum Cold Resistance"
    ],
    "ranges": [
     [
-     33.0,
-     38.0
-    ],
-    [
-     64.0,
-     94.0
+     2.0,
+     2.0
     ]
    ],
    "zh_hans": [
-    "闪避值提高 #%",
-    "+# 晕眩阈值"
+    "+#% 冰霜抗性上限"
    ],
    "zh_hant": [
-    "增加#%閃避值",
-    "暈眩門檻+#"
+    "+#%最大冰冷抗性"
    ],
    "affix": {
-    "en": "Dragonfly's",
-    "zh_hans": "蜻蜓的",
-    "zh_hant": "蜻蜓的"
+    "en": "of the Tundra",
+    "zh_hans": "苔原之",
+    "zh_hant": "苔原之"
    },
    "sections": [
     "normal"
@@ -2977,39 +4409,296 @@
    "essences": [],
    "pob_file": "ModItem.lua"
   },
-  "LocalEvasionAndStunThreshold6": {
-   "id": "LocalEvasionAndStunThreshold6",
+  "MaximumColdResist3": {
+   "id": "MaximumColdResist3",
    "family": [
-    "DefencesPercentAndStunThreshold"
+    "MaximumColdResist"
    ],
-   "generation_type": "1",
-   "level": 74,
+   "generation_type": "2",
+   "level": 81,
    "en": [
-    "#% increased Evasion Rating",
-    "+# to Stun Threshold"
+    "+#% to Maximum Cold Resistance"
    ],
    "ranges": [
     [
-     39.0,
-     42.0
-    ],
-    [
-     95.0,
-     136.0
+     3.0,
+     3.0
     ]
    ],
    "zh_hans": [
-    "闪避值提高 #%",
-    "+# 晕眩阈值"
+    "+#% 冰霜抗性上限"
    ],
    "zh_hant": [
-    "增加#%閃避值",
-    "暈眩門檻+#"
+    "+#%最大冰冷抗性"
    ],
    "affix": {
-    "en": "Hummingbird's",
-    "zh_hans": "蜂鸟的",
-    "zh_hant": "蜂鳥的"
+    "en": "of the Mammoth",
+    "zh_hans": "猛犸之",
+    "zh_hant": "猛獁象之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MaximumElementalResistance1": {
+   "id": "MaximumElementalResistance1",
+   "family": [
+    "MaximumResistances"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "en": [
+    "+#% to all Maximum Elemental Resistances"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 元素抗性上限"
+   ],
+   "zh_hant": [
+    "+#%最大全元素抗性"
+   ],
+   "affix": {
+    "en": "of the Deathless",
+    "zh_hans": "不死之",
+    "zh_hant": "永恆之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MaximumElementalResistance2": {
+   "id": "MaximumElementalResistance2",
+   "family": [
+    "MaximumResistances"
+   ],
+   "generation_type": "2",
+   "level": 81,
+   "en": [
+    "+#% to all Maximum Elemental Resistances"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 元素抗性上限"
+   ],
+   "zh_hant": [
+    "+#%最大全元素抗性"
+   ],
+   "affix": {
+    "en": "of the Everlasting",
+    "zh_hans": "恒久之",
+    "zh_hant": "永恆之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MaximumFireResist1": {
+   "id": "MaximumFireResist1",
+   "family": [
+    "MaximumFireResist"
+   ],
+   "generation_type": "2",
+   "level": 68,
+   "en": [
+    "+#% to Maximum Fire Resistance"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 火焰抗性上限"
+   ],
+   "zh_hant": [
+    "+#%最大火焰抗性"
+   ],
+   "affix": {
+    "en": "of the Bushfire",
+    "zh_hans": "树火之",
+    "zh_hant": "叢林大火之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MaximumFireResist2_": {
+   "id": "MaximumFireResist2_",
+   "family": [
+    "MaximumFireResist"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "en": [
+    "+#% to Maximum Fire Resistance"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 火焰抗性上限"
+   ],
+   "zh_hant": [
+    "+#%最大火焰抗性"
+   ],
+   "affix": {
+    "en": "of the Molten Core",
+    "zh_hans": "熔火核心之",
+    "zh_hant": "熔火之心之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MaximumFireResist3": {
+   "id": "MaximumFireResist3",
+   "family": [
+    "MaximumFireResist"
+   ],
+   "generation_type": "2",
+   "level": 81,
+   "en": [
+    "+#% to Maximum Fire Resistance"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "zh_hans": [
+    "+#% 火焰抗性上限"
+   ],
+   "zh_hant": [
+    "+#%最大火焰抗性"
+   ],
+   "affix": {
+    "en": "of the Solar Storm",
+    "zh_hans": "太阳风暴之",
+    "zh_hant": "太陽風暴之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MaximumLightningResist1": {
+   "id": "MaximumLightningResist1",
+   "family": [
+    "MaximumLightningResistance"
+   ],
+   "generation_type": "2",
+   "level": 68,
+   "en": [
+    "+#% to Maximum Lightning Resistance"
+   ],
+   "ranges": [
+    [
+     1.0,
+     1.0
+    ]
+   ],
+   "zh_hans": [
+    "+#%闪电抗性上限"
+   ],
+   "zh_hant": [
+    "+#%最大閃電抗性"
+   ],
+   "affix": {
+    "en": "of Impedance",
+    "zh_hans": "抗阻之",
+    "zh_hant": "阻抗之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MaximumLightningResist2___": {
+   "id": "MaximumLightningResist2___",
+   "family": [
+    "MaximumLightningResistance"
+   ],
+   "generation_type": "2",
+   "level": 75,
+   "en": [
+    "+#% to Maximum Lightning Resistance"
+   ],
+   "ranges": [
+    [
+     2.0,
+     2.0
+    ]
+   ],
+   "zh_hans": [
+    "+#%闪电抗性上限"
+   ],
+   "zh_hant": [
+    "+#%最大閃電抗性"
+   ],
+   "affix": {
+    "en": "of Shockproofing",
+    "zh_hans": "电证之",
+    "zh_hant": "防震之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "MaximumLightningResist3": {
+   "id": "MaximumLightningResist3",
+   "family": [
+    "MaximumLightningResistance"
+   ],
+   "generation_type": "2",
+   "level": 81,
+   "en": [
+    "+#% to Maximum Lightning Resistance"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "zh_hans": [
+    "+#%闪电抗性上限"
+   ],
+   "zh_hant": [
+    "+#%最大閃電抗性"
+   ],
+   "affix": {
+    "en": "of the Lightning Rod",
+    "zh_hans": "电棒之",
+    "zh_hant": "避雷針之"
    },
    "sections": [
     "normal"
@@ -3208,6 +4897,39 @@
     "en": "of Thick Skin",
     "zh_hans": "厚皮之",
     "zh_hant": "厚皮之"
+   },
+   "sections": [
+    "normal"
+   ],
+   "essences": [],
+   "pob_file": "ModItem.lua"
+  },
+  "StunThreshold10": {
+   "id": "StunThreshold10",
+   "family": [
+    "StunThreshold"
+   ],
+   "generation_type": "2",
+   "level": 72,
+   "en": [
+    "+# to Stun Threshold"
+   ],
+   "ranges": [
+    [
+     254.0,
+     304.0
+    ]
+   ],
+   "zh_hans": [
+    "+# 晕眩阈值"
+   ],
+   "zh_hant": [
+    "暈眩門檻+#"
+   ],
+   "affix": {
+    "en": "of Obsidian Skin",
+    "zh_hans": "黑曜皮之",
+    "zh_hant": "曜膚之"
    },
    "sections": [
     "normal"
@@ -3477,2860 +5199,6 @@
     "normal"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "StunThreshold10": {
-   "id": "StunThreshold10",
-   "family": [
-    "StunThreshold"
-   ],
-   "generation_type": "2",
-   "level": 72,
-   "en": [
-    "+# to Stun Threshold"
-   ],
-   "ranges": [
-    [
-     254.0,
-     304.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 晕眩阈值"
-   ],
-   "zh_hant": [
-    "暈眩門檻+#"
-   ],
-   "affix": {
-    "en": "of Obsidian Skin",
-    "zh_hans": "黑曜皮之",
-    "zh_hant": "曜膚之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AttackerTakesDamage1": {
-   "id": "AttackerTakesDamage1",
-   "family": [
-    "Thorns"
-   ],
-   "generation_type": "1",
-   "level": 1,
-   "en": [
-    "# to # Physical Thorns damage"
-   ],
-   "ranges": [
-    [
-     1.0,
-     2.0
-    ],
-    [
-     3.0,
-     4.0
-    ]
-   ],
-   "zh_hans": [
-    "# - # 物理荆棘伤害"
-   ],
-   "zh_hant": [
-    "#至#點物理荊棘傷害"
-   ],
-   "affix": {
-    "en": "Thorny",
-    "zh_hans": "多刺的",
-    "zh_hant": "多刺的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AttackerTakesDamage2": {
-   "id": "AttackerTakesDamage2",
-   "family": [
-    "Thorns"
-   ],
-   "generation_type": "1",
-   "level": 10,
-   "en": [
-    "# to # Physical Thorns damage"
-   ],
-   "ranges": [
-    [
-     5.0,
-     7.0
-    ],
-    [
-     7.0,
-     10.0
-    ]
-   ],
-   "zh_hans": [
-    "# - # 物理荆棘伤害"
-   ],
-   "zh_hant": [
-    "#至#點物理荊棘傷害"
-   ],
-   "affix": {
-    "en": "Spiny",
-    "zh_hans": "带刺的",
-    "zh_hant": "帶刺的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AttackerTakesDamage3": {
-   "id": "AttackerTakesDamage3",
-   "family": [
-    "Thorns"
-   ],
-   "generation_type": "1",
-   "level": 19,
-   "en": [
-    "# to # Physical Thorns damage"
-   ],
-   "ranges": [
-    [
-     11.0,
-     16.0
-    ],
-    [
-     17.0,
-     23.0
-    ]
-   ],
-   "zh_hans": [
-    "# - # 物理荆棘伤害"
-   ],
-   "zh_hant": [
-    "#至#點物理荊棘傷害"
-   ],
-   "affix": {
-    "en": "Barbed",
-    "zh_hans": "尖刺的",
-    "zh_hant": "尖刺的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AttackerTakesDamage4": {
-   "id": "AttackerTakesDamage4",
-   "family": [
-    "Thorns"
-   ],
-   "generation_type": "1",
-   "level": 38,
-   "en": [
-    "# to # Physical Thorns damage"
-   ],
-   "ranges": [
-    [
-     24.0,
-     35.0
-    ],
-    [
-     36.0,
-     53.0
-    ]
-   ],
-   "zh_hans": [
-    "# - # 物理荆棘伤害"
-   ],
-   "zh_hant": [
-    "#至#點物理荊棘傷害"
-   ],
-   "affix": {
-    "en": "Pointed",
-    "zh_hans": "凸缘的",
-    "zh_hant": "尖銳的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AttackerTakesDamage5": {
-   "id": "AttackerTakesDamage5",
-   "family": [
-    "Thorns"
-   ],
-   "generation_type": "1",
-   "level": 48,
-   "en": [
-    "# to # Physical Thorns damage"
-   ],
-   "ranges": [
-    [
-     40.0,
-     60.0
-    ],
-    [
-     61.0,
-     92.0
-    ]
-   ],
-   "zh_hans": [
-    "# - # 物理荆棘伤害"
-   ],
-   "zh_hant": [
-    "#至#點物理荊棘傷害"
-   ],
-   "affix": {
-    "en": "Spiked",
-    "zh_hans": "尖刺的",
-    "zh_hant": "尖刺"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AttackerTakesDamage6": {
-   "id": "AttackerTakesDamage6",
-   "family": [
-    "Thorns"
-   ],
-   "generation_type": "1",
-   "level": 63,
-   "en": [
-    "# to # Physical Thorns damage"
-   ],
-   "ranges": [
-    [
-     64.0,
-     97.0
-    ],
-    [
-     98.0,
-     145.0
-    ]
-   ],
-   "zh_hans": [
-    "# - # 物理荆棘伤害"
-   ],
-   "zh_hant": [
-    "#至#點物理荊棘傷害"
-   ],
-   "affix": {
-    "en": "Edged",
-    "zh_hans": "刀锋的",
-    "zh_hant": "尖刃"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "AttackerTakesDamage7": {
-   "id": "AttackerTakesDamage7",
-   "family": [
-    "Thorns"
-   ],
-   "generation_type": "1",
-   "level": 74,
-   "en": [
-    "# to # Physical Thorns damage"
-   ],
-   "ranges": [
-    [
-     101.0,
-     151.0
-    ],
-    [
-     152.0,
-     220.0
-    ]
-   ],
-   "zh_hans": [
-    "# - # 物理荆棘伤害"
-   ],
-   "zh_hant": [
-    "#至#點物理荊棘傷害"
-   ],
-   "affix": {
-    "en": "Jagged",
-    "zh_hans": "锯齿的",
-    "zh_hant": "鋸齒的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalBlockChance1": {
-   "id": "LocalBlockChance1",
-   "family": [
-    "IncreasedShieldBlockPercentage"
-   ],
-   "generation_type": "1",
-   "level": 1,
-   "en": [
-    "#% increased Block chance"
-   ],
-   "ranges": [
-    [
-     15.0,
-     19.0
-    ]
-   ],
-   "zh_hans": [
-    "格挡几率提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%格擋率"
-   ],
-   "affix": {
-    "en": "Steadfast",
-    "zh_hans": "坚韧的",
-    "zh_hant": "堅韌的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalBlockChance2": {
-   "id": "LocalBlockChance2",
-   "family": [
-    "IncreasedShieldBlockPercentage"
-   ],
-   "generation_type": "1",
-   "level": 33,
-   "en": [
-    "#% increased Block chance"
-   ],
-   "ranges": [
-    [
-     20.0,
-     24.0
-    ]
-   ],
-   "zh_hans": [
-    "格挡几率提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%格擋率"
-   ],
-   "affix": {
-    "en": "Unrelenting",
-    "zh_hans": "不屈的",
-    "zh_hant": "不屈不撓的"
-   },
-   "sections": [
-    "normal",
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Hysteria",
-     "zh_hans": "浮夸精华",
-     "zh_hant": "浮誇精髓"
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalBlockChance3": {
-   "id": "LocalBlockChance3",
-   "family": [
-    "IncreasedShieldBlockPercentage"
-   ],
-   "generation_type": "1",
-   "level": 65,
-   "en": [
-    "#% increased Block chance"
-   ],
-   "ranges": [
-    [
-     25.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "格挡几率提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%格擋率"
-   ],
-   "affix": {
-    "en": "Adamant",
-    "zh_hans": "金刚的",
-    "zh_hant": "堅決的"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumFireResist1": {
-   "id": "MaximumFireResist1",
-   "family": [
-    "MaximumFireResist"
-   ],
-   "generation_type": "2",
-   "level": 68,
-   "en": [
-    "+#% to Maximum Fire Resistance"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 火焰抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大火焰抗性"
-   ],
-   "affix": {
-    "en": "of the Bushfire",
-    "zh_hans": "树火之",
-    "zh_hant": "叢林大火之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumFireResist2_": {
-   "id": "MaximumFireResist2_",
-   "family": [
-    "MaximumFireResist"
-   ],
-   "generation_type": "2",
-   "level": 75,
-   "en": [
-    "+#% to Maximum Fire Resistance"
-   ],
-   "ranges": [
-    [
-     2.0,
-     2.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 火焰抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大火焰抗性"
-   ],
-   "affix": {
-    "en": "of the Molten Core",
-    "zh_hans": "熔火核心之",
-    "zh_hant": "熔火之心之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumFireResist3": {
-   "id": "MaximumFireResist3",
-   "family": [
-    "MaximumFireResist"
-   ],
-   "generation_type": "2",
-   "level": 81,
-   "en": [
-    "+#% to Maximum Fire Resistance"
-   ],
-   "ranges": [
-    [
-     3.0,
-     3.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 火焰抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大火焰抗性"
-   ],
-   "affix": {
-    "en": "of the Solar Storm",
-    "zh_hans": "太阳风暴之",
-    "zh_hant": "太陽風暴之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumColdResist1": {
-   "id": "MaximumColdResist1",
-   "family": [
-    "MaximumColdResist"
-   ],
-   "generation_type": "2",
-   "level": 68,
-   "en": [
-    "+#% to Maximum Cold Resistance"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 冰霜抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大冰冷抗性"
-   ],
-   "affix": {
-    "en": "of Furs",
-    "zh_hans": "皮草之",
-    "zh_hant": "皮草之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumColdResist2": {
-   "id": "MaximumColdResist2",
-   "family": [
-    "MaximumColdResist"
-   ],
-   "generation_type": "2",
-   "level": 75,
-   "en": [
-    "+#% to Maximum Cold Resistance"
-   ],
-   "ranges": [
-    [
-     2.0,
-     2.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 冰霜抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大冰冷抗性"
-   ],
-   "affix": {
-    "en": "of the Tundra",
-    "zh_hans": "苔原之",
-    "zh_hant": "苔原之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumColdResist3": {
-   "id": "MaximumColdResist3",
-   "family": [
-    "MaximumColdResist"
-   ],
-   "generation_type": "2",
-   "level": 81,
-   "en": [
-    "+#% to Maximum Cold Resistance"
-   ],
-   "ranges": [
-    [
-     3.0,
-     3.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 冰霜抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大冰冷抗性"
-   ],
-   "affix": {
-    "en": "of the Mammoth",
-    "zh_hans": "猛犸之",
-    "zh_hant": "猛獁象之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumLightningResist1": {
-   "id": "MaximumLightningResist1",
-   "family": [
-    "MaximumLightningResistance"
-   ],
-   "generation_type": "2",
-   "level": 68,
-   "en": [
-    "+#% to Maximum Lightning Resistance"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ]
-   ],
-   "zh_hans": [
-    "+#%闪电抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大閃電抗性"
-   ],
-   "affix": {
-    "en": "of Impedance",
-    "zh_hans": "抗阻之",
-    "zh_hant": "阻抗之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumLightningResist2___": {
-   "id": "MaximumLightningResist2___",
-   "family": [
-    "MaximumLightningResistance"
-   ],
-   "generation_type": "2",
-   "level": 75,
-   "en": [
-    "+#% to Maximum Lightning Resistance"
-   ],
-   "ranges": [
-    [
-     2.0,
-     2.0
-    ]
-   ],
-   "zh_hans": [
-    "+#%闪电抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大閃電抗性"
-   ],
-   "affix": {
-    "en": "of Shockproofing",
-    "zh_hans": "电证之",
-    "zh_hant": "防震之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumLightningResist3": {
-   "id": "MaximumLightningResist3",
-   "family": [
-    "MaximumLightningResistance"
-   ],
-   "generation_type": "2",
-   "level": 81,
-   "en": [
-    "+#% to Maximum Lightning Resistance"
-   ],
-   "ranges": [
-    [
-     3.0,
-     3.0
-    ]
-   ],
-   "zh_hans": [
-    "+#%闪电抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大閃電抗性"
-   ],
-   "affix": {
-    "en": "of the Lightning Rod",
-    "zh_hans": "电棒之",
-    "zh_hant": "避雷針之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumChaosResist1": {
-   "id": "MaximumChaosResist1",
-   "family": [
-    "MaximumChaosResistance"
-   ],
-   "generation_type": "2",
-   "level": 68,
-   "en": [
-    "+#% to Maximum Chaos Resistance"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 混沌抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大混沌抗性"
-   ],
-   "affix": {
-    "en": "of Regularity",
-    "zh_hans": "极宝之",
-    "zh_hant": "規律性之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumChaosResist2_": {
-   "id": "MaximumChaosResist2_",
-   "family": [
-    "MaximumChaosResistance"
-   ],
-   "generation_type": "2",
-   "level": 75,
-   "en": [
-    "+#% to Maximum Chaos Resistance"
-   ],
-   "ranges": [
-    [
-     2.0,
-     2.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 混沌抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大混沌抗性"
-   ],
-   "affix": {
-    "en": "of Concord",
-    "zh_hans": "规整之",
-    "zh_hant": "康科德之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumChaosResist3": {
-   "id": "MaximumChaosResist3",
-   "family": [
-    "MaximumChaosResistance"
-   ],
-   "generation_type": "2",
-   "level": 81,
-   "en": [
-    "+#% to Maximum Chaos Resistance"
-   ],
-   "ranges": [
-    [
-     3.0,
-     3.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 混沌抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大混沌抗性"
-   ],
-   "affix": {
-    "en": "of Harmony",
-    "zh_hans": "和谐之",
-    "zh_hant": "和諧之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumElementalResistance1": {
-   "id": "MaximumElementalResistance1",
-   "family": [
-    "MaximumResistances"
-   ],
-   "generation_type": "2",
-   "level": 75,
-   "en": [
-    "+#% to all Maximum Elemental Resistances"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 元素抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大全元素抗性"
-   ],
-   "affix": {
-    "en": "of the Deathless",
-    "zh_hans": "不死之",
-    "zh_hant": "永恆之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "MaximumElementalResistance2": {
-   "id": "MaximumElementalResistance2",
-   "family": [
-    "MaximumResistances"
-   ],
-   "generation_type": "2",
-   "level": 81,
-   "en": [
-    "+#% to all Maximum Elemental Resistances"
-   ],
-   "ranges": [
-    [
-     2.0,
-     2.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 元素抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大全元素抗性"
-   ],
-   "affix": {
-    "en": "of the Everlasting",
-    "zh_hans": "恒久之",
-    "zh_hant": "永恆之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "EvasionGrantsDeflection1": {
-   "id": "EvasionGrantsDeflection1",
-   "family": [
-    "EvasionAppliesToDeflection"
-   ],
-   "generation_type": "2",
-   "level": 1,
-   "en": [
-    "Gain Deflection Rating equal to #% of Evasion Rating"
-   ],
-   "ranges": [
-    [
-     8.0,
-     11.0
-    ]
-   ],
-   "zh_hans": [
-    "获得相当于闪避值 #% 的偏转值"
-   ],
-   "zh_hant": [
-    "獲得等同#%閃避值的偏斜值"
-   ],
-   "affix": {
-    "en": "of Deflecting",
-    "zh_hans": "偏移之",
-    "zh_hant": "偏斜之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "EvasionGrantsDeflection2": {
-   "id": "EvasionGrantsDeflection2",
-   "family": [
-    "EvasionAppliesToDeflection"
-   ],
-   "generation_type": "2",
-   "level": 16,
-   "en": [
-    "Gain Deflection Rating equal to #% of Evasion Rating"
-   ],
-   "ranges": [
-    [
-     12.0,
-     14.0
-    ]
-   ],
-   "zh_hans": [
-    "获得相当于闪避值 #% 的偏转值"
-   ],
-   "zh_hant": [
-    "獲得等同#%閃避值的偏斜值"
-   ],
-   "affix": {
-    "en": "of Bending",
-    "zh_hans": "扭曲之",
-    "zh_hant": "彎折之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "EvasionGrantsDeflection3": {
-   "id": "EvasionGrantsDeflection3",
-   "family": [
-    "EvasionAppliesToDeflection"
-   ],
-   "generation_type": "2",
-   "level": 36,
-   "en": [
-    "Gain Deflection Rating equal to #% of Evasion Rating"
-   ],
-   "ranges": [
-    [
-     15.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "获得相当于闪避值 #% 的偏转值"
-   ],
-   "zh_hant": [
-    "獲得等同#%閃避值的偏斜值"
-   ],
-   "affix": {
-    "en": "of Curvation",
-    "zh_hans": "曲变之",
-    "zh_hant": "彎曲之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "EvasionGrantsDeflection4": {
-   "id": "EvasionGrantsDeflection4",
-   "family": [
-    "EvasionAppliesToDeflection"
-   ],
-   "generation_type": "2",
-   "level": 48,
-   "en": [
-    "Gain Deflection Rating equal to #% of Evasion Rating"
-   ],
-   "ranges": [
-    [
-     18.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "获得相当于闪避值 #% 的偏转值"
-   ],
-   "zh_hant": [
-    "獲得等同#%閃避值的偏斜值"
-   ],
-   "affix": {
-    "en": "of Diversion",
-    "zh_hans": "转移之",
-    "zh_hant": "繞行之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "EvasionGrantsDeflection5": {
-   "id": "EvasionGrantsDeflection5",
-   "family": [
-    "EvasionAppliesToDeflection"
-   ],
-   "generation_type": "2",
-   "level": 66,
-   "en": [
-    "Gain Deflection Rating equal to #% of Evasion Rating"
-   ],
-   "ranges": [
-    [
-     21.0,
-     23.0
-    ]
-   ],
-   "zh_hans": [
-    "获得相当于闪避值 #% 的偏转值"
-   ],
-   "zh_hant": [
-    "獲得等同#%閃避值的偏斜值"
-   ],
-   "affix": {
-    "en": "of Flexure",
-    "zh_hans": "挠曲之",
-    "zh_hant": "屈曲之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "EvasionGrantsDeflection6": {
-   "id": "EvasionGrantsDeflection6",
-   "family": [
-    "EvasionAppliesToDeflection"
-   ],
-   "generation_type": "2",
-   "level": 81,
-   "en": [
-    "Gain Deflection Rating equal to #% of Evasion Rating"
-   ],
-   "ranges": [
-    [
-     24.0,
-     26.0
-    ]
-   ],
-   "zh_hans": [
-    "获得相当于闪避值 #% 的偏转值"
-   ],
-   "zh_hant": [
-    "獲得等同#%閃避值的偏斜值"
-   ],
-   "affix": {
-    "en": "of Warping",
-    "zh_hans": "弯曲之",
-    "zh_hant": "扭曲之"
-   },
-   "sections": [
-    "normal"
-   ],
-   "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "CorruptionLocalIncreasedEvasionRatingPercent1": {
-   "id": "CorruptionLocalIncreasedEvasionRatingPercent1",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "#% increased Evasion Rating"
-   ],
-   "ranges": [
-    [
-     15.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "闪避值提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%閃避值"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionReducedLocalAttributeRequirements1": {
-   "id": "CorruptionReducedLocalAttributeRequirements1",
-   "family": [
-    "LocalAttributeRequirements"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "#% reduced Attribute Requirements"
-   ],
-   "ranges": [
-    [
-     20.0,
-     10.0
-    ]
-   ],
-   "zh_hans": [
-    "属性需求降低 #%"
-   ],
-   "zh_hant": [
-    "減少#%能力值需求"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionThornsDamageIncrease1": {
-   "id": "CorruptionThornsDamageIncrease1",
-   "family": [
-    "Thorns"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "#% increased Thorns damage"
-   ],
-   "ranges": [
-    [
-     40.0,
-     50.0
-    ]
-   ],
-   "zh_hans": [
-    "荆棘伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%荊棘傷害"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionLocalBlockChance1": {
-   "id": "CorruptionLocalBlockChance1",
-   "family": [
-    "IncreasedShieldBlockPercentage"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "#% increased Block chance"
-   ],
-   "ranges": [
-    [
-     10.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "格挡几率提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%格擋率"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionMaximumBlockChance1": {
-   "id": "CorruptionMaximumBlockChance1",
-   "family": [
-    "MaximumBlockChance"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "+#% to maximum Block chance"
-   ],
-   "ranges": [
-    [
-     3.0,
-     3.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 格挡几率上限"
-   ],
-   "zh_hant": [
-    "+#%至最大格擋機率"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionGainLifeOnBlock1": {
-   "id": "CorruptionGainLifeOnBlock1",
-   "family": [
-    "GainLifeOnBlock"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "# Life gained when you Block"
-   ],
-   "ranges": [
-    [
-     20.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "在你格挡时获得 # 生命"
-   ],
-   "zh_hant": [
-    "你格擋時獲得#生命"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "CorruptionGainManaOnBlock1": {
-   "id": "CorruptionGainManaOnBlock1",
-   "family": [
-    "GainManaOnBlock"
-   ],
-   "generation_type": "5",
-   "level": 1,
-   "en": [
-    "# Mana gained when you Block"
-   ],
-   "ranges": [
-    [
-     10.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "在你格挡时获得 # 魔力"
-   ],
-   "zh_hant": [
-    "你格擋時獲得#魔力"
-   ],
-   "sections": [
-    "corrupted"
-   ],
-   "essences": [],
-   "pob_file": "ModCorrupted.lua"
-  },
-  "AbyssModShieldAmanamuSuffixAllMaximumResistances": {
-   "id": "AbyssModShieldAmanamuSuffixAllMaximumResistances",
-   "family": [
-    "MaximumResistances"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "+#% to all maximum Resistances"
-   ],
-   "ranges": [
-    [
-     1.0,
-     1.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 全部抗性上限"
-   ],
-   "zh_hant": [
-    "+#%最大全部抗性"
-   ],
-   "affix": {
-    "en": "of Amanamu",
-    "zh_hans": "阿曼娜姆之",
-    "zh_hant": "阿姆那姆之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModArmourJewelleryAmanamuSuffixFireChaosResistance": {
-   "id": "AbyssModArmourJewelleryAmanamuSuffixFireChaosResistance",
-   "family": [
-    "FireAndChaosDamageResistance"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "+#% to Fire and Chaos Resistances"
-   ],
-   "ranges": [
-    [
-     13.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 火焰与混沌抗性"
-   ],
-   "zh_hant": [
-    "+#%火焰和混沌抗性"
-   ],
-   "affix": {
-    "en": "of Amanamu",
-    "zh_hans": "阿曼娜姆之",
-    "zh_hant": "阿姆那姆之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModBodyShieldAmanamuSuffixReducedCursedEffectSelf": {
-   "id": "AbyssModBodyShieldAmanamuSuffixReducedCursedEffectSelf",
-   "family": [
-    "ReducedCurseEffect"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% reduced effect of Curses on you"
-   ],
-   "ranges": [
-    [
-     35.0,
-     25.0
-    ]
-   ],
-   "zh_hans": [
-    "你受到的诅咒效果降低 #%"
-   ],
-   "zh_hant": [
-    "減少#%你身上的詛咒效果"
-   ],
-   "affix": {
-    "en": "of Amanamu",
-    "zh_hans": "阿曼娜姆之",
-    "zh_hant": "阿姆那姆之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModArmourJewelleryAmanamuSuffixStrengthAndIntelligence": {
-   "id": "AbyssModArmourJewelleryAmanamuSuffixStrengthAndIntelligence",
-   "family": [
-    "Strength",
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "+# to Strength and Intelligence"
-   ],
-   "ranges": [
-    [
-     9.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 力量和智慧"
-   ],
-   "zh_hant": [
-    "+#點力量與智慧"
-   ],
-   "affix": {
-    "en": "of Amanamu",
-    "zh_hans": "阿曼娜姆之",
-    "zh_hant": "阿姆那姆之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModArmourJewelleryKurgalSuffixColdChaosResistance": {
-   "id": "AbyssModArmourJewelleryKurgalSuffixColdChaosResistance",
-   "family": [
-    "ColdAndChaosDamageResistance"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "+#% to Cold and Chaos Resistances"
-   ],
-   "ranges": [
-    [
-     13.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 冰霜与混沌抗性"
-   ],
-   "zh_hant": [
-    "+#%冰冷和混沌抗性"
-   ],
-   "affix": {
-    "en": "of Kurgal",
-    "zh_hans": "古加尔之",
-    "zh_hant": "柯戈之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence": {
-   "id": "AbyssModArmourJewelleryKurgalSuffixDexterityAndIntelligence",
-   "family": [
-    "Dexterity",
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "+# to Dexterity and Intelligence"
-   ],
-   "ranges": [
-    [
-     9.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 敏捷和智慧"
-   ],
-   "zh_hant": [
-    "+#點敏捷與智慧"
-   ],
-   "affix": {
-    "en": "of Kurgal",
-    "zh_hans": "古加尔之",
-    "zh_hant": "柯戈之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModShieldKurgalSuffixFlatManaGainedOnBlock": {
-   "id": "AbyssModShieldKurgalSuffixFlatManaGainedOnBlock",
-   "family": [
-    "GainManaOnBlock"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "# Mana gained when you Block"
-   ],
-   "ranges": [
-    [
-     6.0,
-     12.0
-    ]
-   ],
-   "zh_hans": [
-    "在你格挡时获得 # 魔力"
-   ],
-   "zh_hant": [
-    "你格擋時獲得#魔力"
-   ],
-   "affix": {
-    "en": "of Kurgal",
-    "zh_hans": "古加尔之",
-    "zh_hant": "柯戈之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModBodyShieldKurgalSuffixManaRecoup": {
-   "id": "AbyssModBodyShieldKurgalSuffixManaRecoup",
-   "family": [
-    "PercentDamageGoesToMana"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% of Damage taken Recouped as Mana"
-   ],
-   "ranges": [
-    [
-     10.0,
-     20.0
-    ]
-   ],
-   "zh_hans": [
-    "将所受伤害的#%吸纳为魔力"
-   ],
-   "zh_hant": [
-    "承受的#%傷害補償為魔力"
-   ],
-   "affix": {
-    "en": "of Kurgal",
-    "zh_hans": "古加尔之",
-    "zh_hant": "柯戈之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance": {
-   "id": "AbyssModArmourJewelleryUlamanSuffixLightningChaosResistance",
-   "family": [
-    "LightningAndChaosDamageResistance"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "+#% to Lightning and Chaos Resistances"
-   ],
-   "ranges": [
-    [
-     13.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 闪电与混沌抗性"
-   ],
-   "zh_hant": [
-    "+#%閃電和混沌抗性"
-   ],
-   "affix": {
-    "en": "of Ulaman",
-    "zh_hans": "乌拉曼之",
-    "zh_hant": "烏拉曼之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModShieldUlamanSuffixParryDebuffDuration": {
-   "id": "AbyssModShieldUlamanSuffixParryDebuffDuration",
-   "family": [
-    "ParriedDebuff"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% increased Parried Debuff Duration"
-   ],
-   "ranges": [
-    [
-     25.0,
-     35.0
-    ]
-   ],
-   "zh_hans": [
-    "被招架减益状态的持续时间提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%受招架減益效果持續時間"
-   ],
-   "affix": {
-    "en": "of Ulaman",
-    "zh_hans": "乌拉曼之",
-    "zh_hant": "烏拉曼之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua",
-   "previous": [
-    {
-     "en": [
-      "#% increased Parried Debuff Duration"
-     ],
-     "zh_hans": [
-      "被招架减益状态的持续时间延长 #%"
-     ],
-     "zh_hant": [
-      "增加#%受招架減益效果持續時間"
-     ],
-     "ranges": [
-      [
-       25.0,
-       35.0
-      ]
-     ]
-    }
-   ]
-  },
-  "AbyssModShieldUlamanSuffixParryDebuffMagnitude": {
-   "id": "AbyssModShieldUlamanSuffixParryDebuffMagnitude",
-   "family": [
-    "ParriedDebuff"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "#% increased Parried Debuff Magnitude"
-   ],
-   "ranges": [
-    [
-     20.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "被招架减益状态强度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%受招架減益效果的幅度"
-   ],
-   "affix": {
-    "en": "of Ulaman",
-    "zh_hans": "乌拉曼之",
-    "zh_hant": "烏拉曼之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModShieldUlamanSuffixMaximumBlockChance": {
-   "id": "AbyssModShieldUlamanSuffixMaximumBlockChance",
-   "family": [
-    "MaximumBlockChance"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "+#% to maximum Block chance"
-   ],
-   "ranges": [
-    [
-     1.0,
-     2.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 格挡几率上限"
-   ],
-   "zh_hant": [
-    "+#%至最大格擋機率"
-   ],
-   "affix": {
-    "en": "of Ulaman",
-    "zh_hans": "乌拉曼之",
-    "zh_hant": "烏拉曼之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModBodyShieldUlamanSuffixHitsAgainstYouReducedCriticalDamage": {
-   "id": "AbyssModBodyShieldUlamanSuffixHitsAgainstYouReducedCriticalDamage",
-   "family": [
-    "ChanceToTakeCriticalStrike"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "Hits have #% reduced Critical Hit Chance against you"
-   ],
-   "ranges": [
-    [
-     25.0,
-     17.0
-    ]
-   ],
-   "zh_hans": [
-    "击中对你的暴击几率降低 #%"
-   ],
-   "zh_hant": [
-    "對你的擊中減少#%暴擊率"
-   ],
-   "affix": {
-    "en": "of Ulaman",
-    "zh_hans": "乌拉曼之",
-    "zh_hant": "烏拉曼之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "AbyssModArmourJewelleryUlamanSuffixStrengthAndDexterity": {
-   "id": "AbyssModArmourJewelleryUlamanSuffixStrengthAndDexterity",
-   "family": [
-    "Strength",
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 65,
-   "en": [
-    "+# to Strength and Dexterity"
-   ],
-   "ranges": [
-    [
-     9.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "+# 力量和敏捷"
-   ],
-   "zh_hant": [
-    "+#點力量與敏捷"
-   ],
-   "affix": {
-    "en": "of Ulaman",
-    "zh_hans": "乌拉曼之",
-    "zh_hant": "烏拉曼之"
-   },
-   "sections": [
-    "desecrated"
-   ],
-   "essences": [],
-   "pob_file": "ModVeiled.lua"
-  },
-  "CorruptionUpgradeGainLifeOnBlock1": {
-   "id": "CorruptionUpgradeGainLifeOnBlock1",
-   "family": [
-    "GainLifeOnBlock"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "# Life gained when you Block"
-   ],
-   "ranges": [
-    [
-     40.0,
-     55.0
-    ]
-   ],
-   "zh_hans": [
-    "在你格挡时获得 # 生命"
-   ],
-   "zh_hant": [
-    "你格擋時獲得#生命"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeGainManaOnBlock1": {
-   "id": "CorruptionUpgradeGainManaOnBlock1",
-   "family": [
-    "GainManaOnBlock"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "# Mana gained when you Block"
-   ],
-   "ranges": [
-    [
-     20.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "在你格挡时获得 # 魔力"
-   ],
-   "zh_hant": [
-    "你格擋時獲得#魔力"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeLocalBlockChance1": {
-   "id": "CorruptionUpgradeLocalBlockChance1",
-   "family": [
-    "IncreasedShieldBlockPercentage"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "#% increased Block chance"
-   ],
-   "ranges": [
-    [
-     20.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "格挡几率提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%格擋率"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeLocalIncreasedEvasionRatingPercent1": {
-   "id": "CorruptionUpgradeLocalIncreasedEvasionRatingPercent1",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "#% increased Evasion Rating"
-   ],
-   "ranges": [
-    [
-     40.0,
-     60.0
-    ]
-   ],
-   "zh_hans": [
-    "闪避值提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%閃避值"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeMaximumBlockChance1": {
-   "id": "CorruptionUpgradeMaximumBlockChance1",
-   "family": [
-    "MaximumBlockChance"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "+#% to maximum Block chance"
-   ],
-   "ranges": [
-    [
-     4.0,
-     5.0
-    ]
-   ],
-   "zh_hans": [
-    "+#% 格挡几率上限"
-   ],
-   "zh_hant": [
-    "+#%至最大格擋機率"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeReducedLocalAttributeRequirements1": {
-   "id": "CorruptionUpgradeReducedLocalAttributeRequirements1",
-   "family": [
-    "LocalAttributeRequirements"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "#% reduced Attribute Requirements"
-   ],
-   "ranges": [
-    [
-     50.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "属性需求降低 #%"
-   ],
-   "zh_hant": [
-    "減少#%能力值需求"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "CorruptionUpgradeThornsDamageIncrease1": {
-   "id": "CorruptionUpgradeThornsDamageIncrease1",
-   "family": [
-    "Thorns"
-   ],
-   "generation_type": "3",
-   "level": 1,
-   "en": [
-    "#% increased Thorns damage"
-   ],
-   "ranges": [
-    [
-     100.0,
-     150.0
-    ]
-   ],
-   "zh_hans": [
-    "荆棘伤害提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%荊棘傷害"
-   ],
-   "sections": [
-    "corruption_upgrade"
-   ],
-   "essences": [],
-   "pob_file": "ModItemExclusive.lua"
-  },
-  "LocalIncreasedPhysicalDamageReductionRatingPercent2": {
-   "id": "LocalIncreasedPhysicalDamageReductionRatingPercent2",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEnergyShieldPercent2": {
-   "id": "LocalIncreasedEnergyShieldPercent2",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEvasion2": {
-   "id": "LocalIncreasedArmourAndEvasion2",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEnergyShield2": {
-   "id": "LocalIncreasedArmourAndEnergyShield2",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEvasionAndEnergyShield2": {
-   "id": "LocalIncreasedEvasionAndEnergyShield2",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 16,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Enhancement",
-     "zh_hans": "次级强化精华",
-     "zh_hant": "低階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        27.0,
-        42.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength2": {
-   "id": "Strength2",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Intelligence2": {
-   "id": "Intelligence2",
-   "family": [
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedPhysicalDamageReductionRatingPercent4": {
-   "id": "LocalIncreasedPhysicalDamageReductionRatingPercent4",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEnergyShieldPercent4": {
-   "id": "LocalIncreasedEnergyShieldPercent4",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEvasion4": {
-   "id": "LocalIncreasedArmourAndEvasion4",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEnergyShield4": {
-   "id": "LocalIncreasedArmourAndEnergyShield4",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEvasionAndEnergyShield4": {
-   "id": "LocalIncreasedEvasionAndEnergyShield4",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 46,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of Enhancement",
-     "zh_hans": "强化精华",
-     "zh_hant": "強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        56.0,
-        67.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength4": {
-   "id": "Strength4",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Intelligence4": {
-   "id": "Intelligence4",
-   "family": [
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedPhysicalDamageReductionRatingPercent5": {
-   "id": "LocalIncreasedPhysicalDamageReductionRatingPercent5",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEnergyShieldPercent5": {
-   "id": "LocalIncreasedEnergyShieldPercent5",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEvasion5": {
-   "id": "LocalIncreasedArmourAndEvasion5",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedArmourAndEnergyShield5": {
-   "id": "LocalIncreasedArmourAndEnergyShield5",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "LocalIncreasedEvasionAndEnergyShield5_": {
-   "id": "LocalIncreasedEvasionAndEnergyShield5_",
-   "family": [
-    "DefencesPercent"
-   ],
-   "generation_type": "1",
-   "level": 54,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of Enhancement",
-     "zh_hans": "强效强化精华",
-     "zh_hant": "高階強化精髓",
-     "line": {
-      "en": [
-       "#% increased Armour, Evasion and Energy Shield"
-      ],
-      "zh_hans": [
-       "护甲，闪避与能量护盾提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%護甲、閃避與能量護盾"
-      ],
-      "ranges": [
-       [
-        68.0,
-        79.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Strength6": {
-   "id": "Strength6",
-   "family": [
-    "Strength"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Intelligence6": {
-   "id": "Intelligence6",
-   "family": [
-    "Intelligence"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "EssenceAbyssPrefix": {
-   "id": "EssenceAbyssPrefix",
-   "family": [
-    "EssenceAbyss"
-   ],
-   "generation_type": "1",
-   "level": 1,
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Abyss",
-     "zh_hans": "深渊精华",
-     "zh_hant": "深淵精髓",
-     "line": {
-      "en": [
-       "Mark of the Abyssal Lord"
-      ],
-      "zh_hans": [
-       "深渊领主的印记"
-      ],
-      "zh_hant": [
-       "深淵領主印記"
-      ],
-      "ranges": []
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "EssenceAbyssSuffix": {
-   "id": "EssenceAbyssSuffix",
-   "family": [
-    "EssenceAbyss"
-   ],
-   "generation_type": "2",
-   "level": 1,
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Abyss",
-     "zh_hans": "深渊精华",
-     "zh_hant": "深淵精髓",
-     "line": {
-      "en": [
-       "Mark of the Abyssal Lord"
-      ],
-      "zh_hans": [
-       "深渊领主的印记"
-      ],
-      "zh_hant": [
-       "深淵領主印記"
-      ],
-      "ranges": []
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "AlloyRunicWardOnBlock1": {
-   "id": "AlloyRunicWardOnBlock1",
-   "family": [
-    "GainFlatLifeOnBlock"
-   ],
-   "generation_type": "2",
-   "level": 13,
-   "en": [
-    "Recover # Runic Ward when you Block"
-   ],
-   "ranges": [
-    [
-     10.0,
-     15.0
-    ]
-   ],
-   "zh_hans": [
-    "格挡时回复 # 层符文结界"
-   ],
-   "zh_hant": [
-    "你格擋時恢復#點符文保護"
-   ],
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Protective Alloy",
-     "zh_hans": "防护合金",
-     "zh_hant": "防護合金"
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "AlloyTotemPlacementSpeed1": {
-   "id": "AlloyTotemPlacementSpeed1",
-   "family": [
-    "SummonTotemCastSpeed"
-   ],
-   "generation_type": "2",
-   "level": 45,
-   "en": [
-    "#% increased Totem Placement speed"
-   ],
-   "ranges": [
-    [
-     30.0,
-     49.0
-    ]
-   ],
-   "zh_hans": [
-    "你的图腾放置速度提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%圖騰設置速度"
-   ],
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Swift Alloy",
-     "zh_hans": "迅捷合金",
-     "zh_hant": "迅捷合金"
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "AlloyLocalWardIncreasePercent1": {
-   "id": "AlloyLocalWardIncreasePercent1",
-   "family": [
-    "LocalRunicWardPercent"
-   ],
-   "generation_type": "1",
-   "level": 25,
-   "en": [
-    "#% increased Runic Ward"
-   ],
-   "ranges": [
-    [
-     24.0,
-     30.0
-    ]
-   ],
-   "zh_hans": [
-    "符文结界提高 #%"
-   ],
-   "zh_hant": [
-    "增加#%符文保護"
-   ],
-   "sections": [
-    "perfect_essence"
-   ],
-   "essences": [
-    {
-     "en": "Sovereign Alloy",
-     "zh_hans": "君王合金",
-     "zh_hant": "君主合金"
-    }
-   ],
    "pob_file": "ModItem.lua"
   }
  },
@@ -8495,372 +7363,6 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/SoulCoreChaos": {
-   "name": {
-    "en": "Soul Core of Tacati",
-    "zh_hans": "塔卡提的灵核",
-    "zh_hant": "特卡蒂靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "+#% to Chaos Resistance"
-     ],
-     "zh_hans": [
-      "混沌抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%混沌抗性"
-     ],
-     "ranges": [
-      [
-       13.0,
-       13.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreEnlighten": {
-   "name": {
-    "en": "Soul Core of Citaqualotl",
-    "zh_hans": "奇塔夸雷特的灵核",
-    "zh_hant": "希特克拉多靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "+#% to all Elemental Resistances"
-     ],
-     "zh_hans": [
-      "所有元素抗性 +#%"
-     ],
-     "zh_hant": [
-      "+#%全元素抗性"
-     ],
-     "ranges": [
-      [
-       6.0,
-       6.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreCrit": {
-   "name": {
-    "en": "Soul Core of Ticaba",
-    "zh_hans": "提卡巴的灵核",
-    "zh_hant": "堤卡巴靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Hits against you have #% reduced Critical Damage Bonus"
-     ],
-     "zh_hans": [
-      "对你的击中的暴击伤害加成降低 #%"
-     ],
-     "zh_hant": [
-      "對你的擊中減少#%暴擊傷害加成"
-     ],
-     "ranges": [
-      [
-       50.0,
-       50.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreStrength": {
-   "name": {
-    "en": "Soul Core of Atmohua",
-    "zh_hans": "阿特莫瓦的灵核",
-    "zh_hant": "艾特瑪哈靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Convert #% of Requirements to Strength"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为力量"
-     ],
-     "zh_hant": [
-      "#%需求轉換為力量"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreDexterity": {
-   "name": {
-    "en": "Soul Core of Cholotl",
-    "zh_hans": "查罗特的灵核",
-    "zh_hant": "斯拉托靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Convert #% of Requirements to Dexterity"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为敏捷"
-     ],
-     "zh_hant": [
-      "#%需求轉換為敏捷"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/SoulCoreIntelligence": {
-   "name": {
-    "en": "Soul Core of Zantipi",
-    "zh_hans": "赞提佩的灵核",
-    "zh_hant": "善堤比靈魂核心"
-   },
-   "lines": [
-    {
-     "en": [
-      "Convert #% of Requirements to Intelligence"
-     ],
-     "zh_hans": [
-      "需求的 #% 转化为智慧"
-     ],
-     "zh_hant": [
-      "#%需求轉換為智慧"
-     ],
-     "ranges": [
-      [
-       40.0,
-       40.0
-      ]
-     ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial1": {
-   "name": {
-    "en": "Greater Rune of Leadership",
-    "zh_hans": "高级领袖符文",
-    "zh_hant": "高階領導符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Minions take #% of Physical Damage as Lightning Damage"
-     ],
-     "zh_hans": [
-      "召唤生物受到物理伤害的 #% 转化为闪电伤害"
-     ],
-     "zh_hant": [
-      "召喚物受到的#%物理傷害會承受為閃電傷害"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "Minions have +#% to all Elemental Resistances"
-     ],
-     "zh_hans": [
-      "召唤生物有 +#% 元素抗性"
-     ],
-     "zh_hant": [
-      "召喚物+#%全部元素抗性"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial2": {
-   "name": {
-    "en": "Greater Rune of Tithing",
-    "zh_hans": "高级奉纳符文",
-    "zh_hant": "高階奉獻符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "# to # Lightning Thorns damage"
-     ],
-     "zh_hans": [
-      "# - # 闪电荆棘伤害"
-     ],
-     "zh_hant": [
-      "#至#點閃電荊棘傷害"
-     ],
-     "ranges": [
-      [
-       1.0,
-       1.0
-      ],
-      [
-       100.0,
-       100.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Thorns damage"
-     ],
-     "zh_hans": [
-      "荆棘伤害提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%荊棘傷害"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial3": {
-   "name": {
-    "en": "Greater Rune of Alacrity",
-    "zh_hans": "高级迅捷符文",
-    "zh_hant": "高階迅捷符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Debuffs on you expire #% faster"
-     ],
-     "zh_hans": [
-      "你身上的减益消失速度加快 #%"
-     ],
-     "zh_hant": [
-      "你身上的減益效果加快#%失效"
-     ],
-     "ranges": [
-      [
-       8.0,
-       8.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Elemental Ailment Threshold"
-     ],
-     "zh_hans": [
-      "元素异常状态阈值提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%元素異常狀態門檻"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneSpecial4": {
-   "name": {
-    "en": "Greater Rune of Nobility",
-    "zh_hans": "高级尊贵符文",
-    "zh_hant": "高階崇高符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% reduced effect of Shock on you"
-     ],
-     "zh_hans": [
-      "你受到的感电效果降低 #%"
-     ],
-     "zh_hant": [
-      "減少#%你身上的感電效果"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% reduced Shock duration on you"
-     ],
-     "zh_hans": [
-      "你被感电的持续时间降低 #%"
-     ],
-     "zh_hant": [
-      "減少#%你身上的感電持續時間"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "#% reduced Shock duration on you"
-     ],
-     "zh_hans": [
-      "你被感电的持续时间缩短 #%"
-     ],
-     "zh_hant": [
-      "減少#%你身上的感電持續時間"
-     ],
-     "ranges": [
-      [
-       10.0,
-       10.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
   "Metadata/Items/SoulCores/RuneStrengthLesser": {
    "name": {
     "en": "Lesser Robust Rune",
@@ -9578,181 +8080,6 @@
     }
    ]
   },
-  "Metadata/Items/SoulCores/TalismanOx": {
-   "name": {
-    "en": "Ox Idol",
-    "zh_hans": "公牛雕像",
-    "zh_hant": "公牛魔偶"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Block chance"
-     ],
-     "zh_hans": [
-      "格挡几率提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%格擋率"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% chance for Damage of Enemies Hitting you to be Unlucky"
-     ],
-     "zh_hans": [
-      "敌人击中你的伤害有 #% 的几率不幸"
-     ],
-     "zh_hant": [
-      "敵人擊中你的傷害有#%機率視為[UnLucky|帶來厄運]"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/IdolSpecial1": {
-   "name": {
-    "en": "Idol of Greust",
-    "zh_hans": "古斯特之雕像",
-    "zh_hant": "古斯特魔偶"
-   },
-   "lines": [
-    {
-     "en": [
-      "Gain Deflection Rating equal to #% of Evasion Rating"
-     ],
-     "zh_hans": [
-      "获得相当于闪避值 #% 的偏转值"
-     ],
-     "zh_hant": [
-      "獲得等同#%閃避值的偏斜值"
-     ],
-     "ranges": [
-      [
-       20.0,
-       20.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "#% increased Damage for each type of Elemental Ailment on Enemy"
-     ],
-     "zh_hans": [
-      "敌人每受到一种元素异常状态影响，伤害提高 #%"
-     ],
-     "zh_hant": [
-      "每對敵人施加一種元素異常狀態，增加#%傷害"
-     ],
-     "ranges": [
-      [
-       12.0,
-       12.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/IdolSpecial7": {
-   "name": {
-    "en": "Idol of Silk",
-    "zh_hans": "流丝之雕像",
-    "zh_hant": "斯克魔偶"
-   },
-   "lines": [
-    {
-     "en": [
-      "#% increased Block chance while your Companion is in your Presence"
-     ],
-     "zh_hans": [
-      "你的伙伴处于你的在场范围内时，格挡几率提高 #%"
-     ],
-     "zh_hant": [
-      "當你的盟友位於你的存在範圍時增加#%格擋機率"
-     ],
-     "ranges": [
-      [
-       15.0,
-       15.0
-      ]
-     ],
-     "section": "socketable"
-    },
-    {
-     "en": [],
-     "zh_hans": [],
-     "zh_hant": [],
-     "ranges": [],
-     "section": "socketable"
-    },
-    {
-     "en": [
-      "+#% to maximum Block chance"
-     ],
-     "zh_hans": [
-      "+#% 格挡几率上限"
-     ],
-     "zh_hant": [
-      "+#%至最大格擋機率"
-     ],
-     "ranges": [
-      [
-       3.0,
-       3.0
-      ]
-     ],
-     "section": "bonded"
-    },
-    {
-     "en": [
-      "#% increased Parry Range"
-     ],
-     "zh_hans": [
-      "招架范围提高 #%"
-     ],
-     "zh_hant": [
-      "增加#%招架距離"
-     ],
-     "ranges": [
-      [
-       30.0,
-       30.0
-      ]
-     ],
-     "section": "bonded"
-    }
-   ],
-   "previous": [
-    {
-     "en": [
-      "companions gain onslaught when you parry [1]"
-     ],
-     "zh_hans": [
-      "companions gain onslaught when you parry [1]"
-     ],
-     "zh_hant": [
-      "companions gain onslaught when you parry [1]"
-     ],
-     "ranges": [],
-     "section": "socketable"
-    }
-   ]
-  },
   "Metadata/Items/SoulCores/RuneUpgrade": {
    "name": {
     "en": "Masterwork Rune",
@@ -10129,6 +8456,372 @@
       [
        25.0,
        25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreChaos": {
+   "name": {
+    "en": "Soul Core of Tacati",
+    "zh_hans": "塔卡提的灵核",
+    "zh_hant": "特卡蒂靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to Chaos Resistance"
+     ],
+     "zh_hans": [
+      "混沌抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%混沌抗性"
+     ],
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreEnlighten": {
+   "name": {
+    "en": "Soul Core of Citaqualotl",
+    "zh_hans": "奇塔夸雷特的灵核",
+    "zh_hant": "希特克拉多靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "+#% to all Elemental Resistances"
+     ],
+     "zh_hans": [
+      "所有元素抗性 +#%"
+     ],
+     "zh_hant": [
+      "+#%全元素抗性"
+     ],
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreCrit": {
+   "name": {
+    "en": "Soul Core of Ticaba",
+    "zh_hans": "提卡巴的灵核",
+    "zh_hant": "堤卡巴靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Hits against you have #% reduced Critical Damage Bonus"
+     ],
+     "zh_hans": [
+      "对你的击中的暴击伤害加成降低 #%"
+     ],
+     "zh_hant": [
+      "對你的擊中減少#%暴擊傷害加成"
+     ],
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreStrength": {
+   "name": {
+    "en": "Soul Core of Atmohua",
+    "zh_hans": "阿特莫瓦的灵核",
+    "zh_hant": "艾特瑪哈靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Strength"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为力量"
+     ],
+     "zh_hant": [
+      "#%需求轉換為力量"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreDexterity": {
+   "name": {
+    "en": "Soul Core of Cholotl",
+    "zh_hans": "查罗特的灵核",
+    "zh_hant": "斯拉托靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Dexterity"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为敏捷"
+     ],
+     "zh_hant": [
+      "#%需求轉換為敏捷"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/SoulCoreIntelligence": {
+   "name": {
+    "en": "Soul Core of Zantipi",
+    "zh_hans": "赞提佩的灵核",
+    "zh_hant": "善堤比靈魂核心"
+   },
+   "lines": [
+    {
+     "en": [
+      "Convert #% of Requirements to Intelligence"
+     ],
+     "zh_hans": [
+      "需求的 #% 转化为智慧"
+     ],
+     "zh_hant": [
+      "#%需求轉換為智慧"
+     ],
+     "ranges": [
+      [
+       40.0,
+       40.0
+      ]
+     ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial1": {
+   "name": {
+    "en": "Greater Rune of Leadership",
+    "zh_hans": "高级领袖符文",
+    "zh_hant": "高階領導符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Minions take #% of Physical Damage as Lightning Damage"
+     ],
+     "zh_hans": [
+      "召唤生物受到物理伤害的 #% 转化为闪电伤害"
+     ],
+     "zh_hant": [
+      "召喚物受到的#%物理傷害會承受為閃電傷害"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Minions have +#% to all Elemental Resistances"
+     ],
+     "zh_hans": [
+      "召唤生物有 +#% 元素抗性"
+     ],
+     "zh_hant": [
+      "召喚物+#%全部元素抗性"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial2": {
+   "name": {
+    "en": "Greater Rune of Tithing",
+    "zh_hans": "高级奉纳符文",
+    "zh_hant": "高階奉獻符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "# to # Lightning Thorns damage"
+     ],
+     "zh_hans": [
+      "# - # 闪电荆棘伤害"
+     ],
+     "zh_hant": [
+      "#至#點閃電荊棘傷害"
+     ],
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       100.0,
+       100.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Thorns damage"
+     ],
+     "zh_hans": [
+      "荆棘伤害提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%荊棘傷害"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial3": {
+   "name": {
+    "en": "Greater Rune of Alacrity",
+    "zh_hans": "高级迅捷符文",
+    "zh_hant": "高階迅捷符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Debuffs on you expire #% faster"
+     ],
+     "zh_hans": [
+      "你身上的减益消失速度加快 #%"
+     ],
+     "zh_hant": [
+      "你身上的減益效果加快#%失效"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Elemental Ailment Threshold"
+     ],
+     "zh_hans": [
+      "元素异常状态阈值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%元素異常狀態門檻"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneSpecial4": {
+   "name": {
+    "en": "Greater Rune of Nobility",
+    "zh_hans": "高级尊贵符文",
+    "zh_hant": "高階崇高符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% reduced effect of Shock on you"
+     ],
+     "zh_hans": [
+      "你受到的感电效果降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的感電效果"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% reduced Shock duration on you"
+     ],
+     "zh_hans": [
+      "你被感电的持续时间降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的感電持續時間"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "#% reduced Shock duration on you"
+     ],
+     "zh_hans": [
+      "你被感电的持续时间缩短 #%"
+     ],
+     "zh_hant": [
+      "減少#%你身上的感電持續時間"
+     ],
+     "ranges": [
+      [
+       10.0,
+       10.0
       ]
      ],
      "section": "bonded"
@@ -11001,6 +9694,181 @@
      "section": "bonded"
     }
    ]
+  },
+  "Metadata/Items/SoulCores/TalismanOx": {
+   "name": {
+    "en": "Ox Idol",
+    "zh_hans": "公牛雕像",
+    "zh_hant": "公牛魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Block chance"
+     ],
+     "zh_hans": [
+      "格挡几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%格擋率"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% chance for Damage of Enemies Hitting you to be Unlucky"
+     ],
+     "zh_hans": [
+      "敌人击中你的伤害有 #% 的几率不幸"
+     ],
+     "zh_hant": [
+      "敵人擊中你的傷害有#%機率視為[UnLucky|帶來厄運]"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/IdolSpecial1": {
+   "name": {
+    "en": "Idol of Greust",
+    "zh_hans": "古斯特之雕像",
+    "zh_hant": "古斯特魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "Gain Deflection Rating equal to #% of Evasion Rating"
+     ],
+     "zh_hans": [
+      "获得相当于闪避值 #% 的偏转值"
+     ],
+     "zh_hant": [
+      "獲得等同#%閃避值的偏斜值"
+     ],
+     "ranges": [
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "#% increased Damage for each type of Elemental Ailment on Enemy"
+     ],
+     "zh_hans": [
+      "敌人每受到一种元素异常状态影响，伤害提高 #%"
+     ],
+     "zh_hant": [
+      "每對敵人施加一種元素異常狀態，增加#%傷害"
+     ],
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/IdolSpecial7": {
+   "name": {
+    "en": "Idol of Silk",
+    "zh_hans": "流丝之雕像",
+    "zh_hant": "斯克魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "#% increased Block chance while your Companion is in your Presence"
+     ],
+     "zh_hans": [
+      "你的伙伴处于你的在场范围内时，格挡几率提高 #%"
+     ],
+     "zh_hant": [
+      "當你的盟友位於你的存在範圍時增加#%格擋機率"
+     ],
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [],
+     "zh_hans": [],
+     "zh_hant": [],
+     "ranges": [],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "+#% to maximum Block chance"
+     ],
+     "zh_hans": [
+      "+#% 格挡几率上限"
+     ],
+     "zh_hant": [
+      "+#%至最大格擋機率"
+     ],
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ],
+     "section": "bonded"
+    },
+    {
+     "en": [
+      "#% increased Parry Range"
+     ],
+     "zh_hans": [
+      "招架范围提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%招架距離"
+     ],
+     "ranges": [
+      [
+       30.0,
+       30.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ],
+   "previous": [
+    {
+     "en": [
+      "companions gain onslaught when you parry [1]"
+     ],
+     "zh_hans": [
+      "companions gain onslaught when you parry [1]"
+     ],
+     "zh_hant": [
+      "companions gain onslaught when you parry [1]"
+     ],
+     "ranges": [],
+     "section": "socketable"
+    }
+   ]
   }
  },
  "base_types": {
@@ -11508,6 +10376,18 @@
     }
    ]
   },
+  "Runemastered_Laminate_Buckler": {
+   "en": "Runemastered Laminate Buckler",
+   "zh_hans": "符文师匠合板轻盾",
+   "zh_hant": "符煉層壓輕盾",
+   "implicits": [
+    {
+     "en": "Grants Skill: Parry",
+     "zh_hans": "获得技能: 招架",
+     "zh_hant": "賦予技能: 招架"
+    }
+   ]
+  },
   "Runemastered_Leather_Buckler": {
    "en": "Runemastered Leather Buckler",
    "zh_hans": "符文师匠皮制轻盾",
@@ -11707,14 +10587,14 @@
    ],
    "previous": [
     {
-     "en": "parry skill art variation from item [1]",
-     "zh_hans": "parry skill art variation from item [1]",
-     "zh_hant": "parry skill art variation from item [1]"
-    },
-    {
      "en": "#% increased Parried Debuff Duration",
      "zh_hans": "被招架减益状态的持续时间延长 #%",
      "zh_hant": "增加#%受招架減益效果持續時間"
+    },
+    {
+     "en": "parry skill art variation from item [1]",
+     "zh_hans": "parry skill art variation from item [1]",
+     "zh_hant": "parry skill art variation from item [1]"
     }
    ]
   },
@@ -11851,14 +10731,14 @@
    ],
    "previous": [
     {
-     "en": "parry skill art variation from item [2]",
-     "zh_hans": "parry skill art variation from item [2]",
-     "zh_hant": "parry skill art variation from item [2]"
-    },
-    {
      "en": "#% increased Parried Debuff Duration",
      "zh_hans": "被招架减益状态的持续时间延长 #%",
      "zh_hant": "增加#%受招架減益效果持續時間"
+    },
+    {
+     "en": "parry skill art variation from item [2]",
+     "zh_hans": "parry skill art variation from item [2]",
+     "zh_hant": "parry skill art variation from item [2]"
     }
    ]
   },

@@ -396,6 +396,11 @@
    "zh_hans": "基础能量护盾充能延迟 # 秒",
    "zh_hant": "基礎能量護盾回復延遲#秒"
   },
+  "# second to energy shield recharge delay when you enter stealth": {
+   "source": "poe2db-tree",
+   "zh_hans": "进入潜行状态后，# 秒能量护盾充能延迟",
+   "zh_hant": "進入潛行時#秒能量護盾充能延遲"
+  },
   "# second to summon skeleton cooldown": {
    "source": "i18n-zh_TW",
    "zh_hans": "召喚骷髏冷卻時間 +# 秒",
@@ -1618,6 +1623,12 @@
    "zh_hant": "+#全部裂痕領主的裂隙技能等級",
    "zh_hant_source": "names"
   },
+  "# to level of all break posture skills": {
+   "source": "tencent-trade+gem-names",
+   "zh_hans": "所有摧垮架势技能等级 +#",
+   "zh_hant": "+#全部破壞姿態技能等級",
+   "zh_hant_source": "names"
+  },
   "# to level of all breaking pin skills": {
    "source": "tencent-trade+gem-names",
    "zh_hans": "所有破坏定身技能等级 +#",
@@ -2241,7 +2252,7 @@
   "# to level of all corrosion skills": {
    "source": "tencent-trade+gem-names",
    "zh_hans": "所有腐蚀技能等级 +#",
-   "zh_hant": "+#全部衰敗技能等級",
+   "zh_hant": "+#全部腐蝕技能等級",
    "zh_hant_source": "names"
   },
   "# to level of all corrupted skill gems": {
@@ -3346,7 +3357,7 @@
    "source": "tencent-trade",
    "zh_hans": "所有火焰技能等级 +#",
    "zh_hant": "所有火焰技能的等級+#",
-   "zh_hant_source": "poe2db"
+   "zh_hant_source": "ee2"
   },
   "# to level of all fire spell on hit skills": {
    "source": "tencent-trade+gem-names",
@@ -3904,13 +3915,13 @@
   },
   "# to level of all harmonic remnants i skills": {
    "source": "tencent-trade+gem-names",
-   "zh_hans": "所有和谐残迹 I技能等级 +#",
+   "zh_hans": "所有和谐残片 I技能等级 +#",
    "zh_hant": "+#全部和諧痕跡 I技能等級",
    "zh_hant_source": "names"
   },
   "# to level of all harmonic remnants ii skills": {
    "source": "tencent-trade+gem-names",
-   "zh_hans": "所有和谐残迹 II技能等级 +#",
+   "zh_hans": "所有和谐残片 II技能等级 +#",
    "zh_hant": "+#全部和諧痕跡 II技能等級",
    "zh_hant_source": "names"
   },
@@ -4459,6 +4470,12 @@
    "zh_hans": "所有终结掌技能等级 +#",
    "zh_hant": "全部摧命之掌技能+#等級",
    "zh_hant_source": "ee2"
+  },
+  "# to level of all kinetic overload skills": {
+   "source": "tencent-trade+gem-names",
+   "zh_hans": "所有动能过载技能等级 +#",
+   "zh_hant": "+#全部動能過載技能等級",
+   "zh_hant_source": "names"
   },
   "# to level of all knockback skills": {
    "source": "tencent-trade+gem-names",
@@ -5688,6 +5705,12 @@
    "zh_hant": "+#全部細杖打擊技能等級",
    "zh_hant_source": "names"
   },
+  "# to level of all queen's procession skills": {
+   "source": "tencent-trade+gem-names",
+   "zh_hans": "所有女王冲锋技能等级 +#",
+   "zh_hant": "+#全部女王進軍技能等級",
+   "zh_hant_source": "names"
+  },
   "# to level of all quench skills": {
    "source": "tencent-trade+gem-names",
    "zh_hans": "所有淬灭技能等级 +#",
@@ -6515,13 +6538,13 @@
   "# to level of all short fuse i skills": {
    "source": "tencent-trade+gem-names",
    "zh_hans": "所有短暂引信 I技能等级 +#",
-   "zh_hant": "+#全部易怒 I技能等級",
+   "zh_hant": "+#全部短引線 I技能等級",
    "zh_hant_source": "names"
   },
   "# to level of all short fuse ii skills": {
    "source": "tencent-trade+gem-names",
    "zh_hans": "所有短暂引信 II技能等级 +#",
-   "zh_hant": "+#全部易怒 II技能等級",
+   "zh_hant": "+#全部短引線 II技能等級",
    "zh_hant_source": "names"
   },
   "# to level of all shrapnel trap skills": {
@@ -6664,7 +6687,7 @@
   },
   "# to level of all skills": {
    "zh_hans": "所有技能等级 +#",
-   "zh_hant": "全部技能寶石等級+#"
+   "zh_hant": "全部技能等級+#"
   },
   "# to level of all skills with a dexterity requirement": {
    "source": "poe2db-tree",
@@ -7028,6 +7051,12 @@
    "source": "tencent-trade+gem-names",
    "zh_hans": "所有风暴之炎技能等级 +#",
    "zh_hant": "+#全部烈風暴技能等級",
+   "zh_hant_source": "names"
+  },
+  "# to level of all stormhunt skills": {
+   "source": "tencent-trade+gem-names",
+   "zh_hans": "所有风暴猎袭技能等级 +#",
+   "zh_hant": "+#全部風暴狩獵技能等級",
    "zh_hant_source": "names"
   },
   "# to level of all streamlined rounds skills": {
@@ -8285,6 +8314,11 @@
    "zh_hant": "每個鑲嵌的插槽使最大魔力+#",
    "zh_hant_source": "ee2"
   },
+  "# to maximum nightguard per level": {
+   "source": "poe2db-tree",
+   "zh_hans": "每级使夜卫上限 #",
+   "zh_hant": "每等級#最大夜禦"
+  },
   "# to maximum number of elemental infusions": {
    "zh_hans": "元素灌注数量上限 +#",
    "zh_hant": "+#最大元素灌注數量"
@@ -8347,7 +8381,7 @@
   },
   "# to maximum rage while shapeshifted": {
    "source": "poe2db-tree",
-   "zh_hans": "变形时，怒火上限 #%",
+   "zh_hans": "变形时，怒火上限 #",
    "zh_hant": "你變形期間，#最大盛怒"
   },
   "# to maximum rage while wielding an axe": {
@@ -8921,7 +8955,7 @@
   "#% chance that if you would gain power charges, you instead gain up to": {
    "source": "poe2db-tree",
    "zh_hans": "当你可能获得暴击球时，有 #%",
-   "zh_hant": "若你會獲得暴擊球，有#%的機率改為獲得"
+   "zh_hant": "若你會獲得暴擊球，有#%"
   },
   "#% chance that if you would gain rage on hit, you instead gain up to your maximum rage": {
    "source": "tencent-trade",
@@ -9004,9 +9038,9 @@
    "zh_hant": "每個影響你的傳令技能增益，規避晕眩機率提高 #%"
   },
   "#% chance to avoid being stunned while channelling": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "引導施放時，#%機率避免被暈眩",
-   "zh_hant": "引導施放時，#%機率避免被暈眩"
+   "source": "poe2db-tree",
+   "zh_hans": "引导时有 #% 几率避免被晕眩",
+   "zh_hant": "引導施放時，有#%機率避免被暈眩"
   },
   "#% chance to avoid chaos damage from hits": {
    "source": "tencent-trade",
@@ -10697,6 +10731,17 @@
    "zh_hans": "致盲效果提高 #%",
    "zh_hant": "增加#%致盲效果"
   },
+  "#% increased blind effect per darkness spent in the last # seconds up to #%": {
+   "order": {
+    "zh_hans": [
+     1,
+     0,
+     2
+    ]
+   },
+   "source": "poe2db-tree",
+   "zh_hans": "过去 # 秒内每消耗一点黑暗，致盲效果提高 #%，最多提高 #%"
+  },
   "#% increased block chance": {
    "zh_hans": "格挡几率提高 #%",
    "zh_hant": "增加#%格擋率"
@@ -10870,9 +10915,9 @@
    "zh_hant": "每個暴擊球增加#%施放速度"
   },
   "#% increased cast speed per spell echoed recently, up to #%": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "你近期每回聲過一種法術，施放速度提高 #%，最多 #%",
-   "zh_hant": "你近期每回聲過一種法術，施放速度提高 #%，最多 #%"
+   "source": "poe2db-tree",
+   "zh_hans": "近期法术每回响一次，施法速度提高 #%，最多提高 #%",
+   "zh_hant": "近期每迴響一個法術，即增加#%施法速度，最多#%"
   },
   "#% increased cast speed when on full life": {
    "zh_hans": "满血时施法速度提高 #%",
@@ -11056,6 +11101,17 @@
    "source": "poe2db-tree",
    "zh_hans": "每有 #% 混沌抗性上限，混沌持续伤害提高 #%",
    "zh_hant": "每#%超過上限的混沌抗性都會增加#%混沌持續傷害"
+  },
+  "#% increased chaos damage per darkness spent in the last # seconds up to #%": {
+   "order": {
+    "zh_hans": [
+     1,
+     0,
+     2
+    ]
+   },
+   "source": "poe2db-tree",
+   "zh_hans": "过去 # 秒内每消耗一点黑暗，混沌伤害提高 #%，最多提高 #%"
   },
   "#% increased chaos damage while affected by herald of agony": {
    "source": "i18n-zh_TW",
@@ -11283,6 +11339,21 @@
    "zh_hans": "暴击伤害加成提高 #%",
    "zh_hant": "增加#%暴擊傷害加成"
   },
+  "#% increased critical damage bonus after # metres": {
+   "order": {
+    "zh_hans": [
+     1,
+     0
+    ],
+    "zh_hant": [
+     1,
+     0
+    ]
+   },
+   "source": "poe2db-tree",
+   "zh_hans": "飞行 # 米后最多提高 #% 暴击伤害加成",
+   "zh_hant": "會於移動#公尺後達到上限，增加#%暴擊傷害加成"
+  },
   "#% increased critical damage bonus against bleeding enemies": {
    "source": "poe2db-tree",
    "zh_hans": "对流血敌人的暴击伤害加成提高 #%",
@@ -11343,10 +11414,16 @@
      1,
      0,
      2
+    ],
+    "zh_hant": [
+     1,
+     0,
+     2
     ]
    },
    "source": "poe2db-tree",
-   "zh_hans": "过去 # 秒内每有一个敌人被定身，暴击伤害加成提高 #%，最多提高 #%"
+   "zh_hans": "过去 # 秒内每有一个敌人被定身，暴击伤害加成提高 #%，最多提高 #%",
+   "zh_hant": "你在過去#秒內每釘身一名敵人，即增加#%暴擊傷害加成，至多#%"
   },
   "#% increased critical damage bonus if you haven't dealt a critical hit recently": {
    "source": "poe2db-tree",
@@ -11449,6 +11526,11 @@
   "#% increased critical damage bonus with spears": {
    "zh_hans": "战矛的暴击伤害加成提高 #%",
    "zh_hant": "增加#%使用長矛時暴擊傷害加成"
+  },
+  "#% increased critical damage bonus with traps": {
+   "source": "poe2db-tree",
+   "zh_hans": "陷阱的暴击伤害加成提高 #%",
+   "zh_hant": "增加#%陷阱的暴擊傷害加成"
   },
   "#% increased critical hit chance": {
    "zh_hans": "暴击率提高 #%",
@@ -11870,8 +11952,8 @@
    "zh_hant": "若你近期有擊殺，增加#%傷害"
   },
   "#% increased damage if you've triggered a skill recently": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "若你近期曾經觸發一個技能，增加#%傷害",
+   "source": "poe2db-tree",
+   "zh_hans": "若你近期内触发过技能，伤害提高 #%",
    "zh_hant": "若你近期曾經觸發一個技能，增加#%傷害"
   },
   "#% increased damage if you've used a life flask in the past # seconds": {
@@ -12242,8 +12324,8 @@
    "zh_hant": "增加#%劍的傷害"
   },
   "#% increased damage with two handed melee weapons": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "增加#%雙手近戰武器傷害",
+   "source": "poe2db-tree",
+   "zh_hans": "双手近战武器造成的伤害提高 #%",
    "zh_hant": "增加#%雙手近戰武器傷害"
   },
   "#% increased damage with two handed weapons": {
@@ -12377,8 +12459,8 @@
    "zh_hant": "對帶有曝曬的敵人施加的異常狀態增加#%持續時間"
   },
   "#% increased duration of ailments on beasts": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "增加#%野獸身上的異常狀態持續時間",
+   "source": "poe2db-tree",
+   "zh_hans": "你对野兽造成的异常状态持续时间延长 #%",
    "zh_hant": "增加#%野獸身上的異常狀態持續時間"
   },
   "#% increased duration of ailments on enemies": {
@@ -12403,6 +12485,11 @@
    "zh_hant": "增加#%你身上的流血持續時間",
    "zh_hant_source": "ee2"
   },
+  "#% increased duration of chill inflicted on you while you have a totem": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "当你有图腾存在时，施加于你的冰缓持续时间延长 #%",
+   "zh_hant": "當你擁有圖騰時，增加#%施加於你的持續時間"
+  },
   "#% increased duration of curses on you": {
    "source": "tencent-trade",
    "zh_hans": "受到诅咒的持续时间提高 #%",
@@ -12418,7 +12505,7 @@
   "#% increased duration of each puppet master stack": {
    "source": "poe2db-tree",
    "zh_hans": "每层傀儡大师的持续时间延长 #%",
-   "zh_hant": "增加#%每個傀儡大師層數的持續時間"
+   "zh_hant": "增加#%每層傀儡大師的持續時間"
   },
   "#% increased duration of elemental ailments on enemies": {
    "source": "tencent-trade",
@@ -12429,6 +12516,11 @@
   "#% increased duration of ignite, shock and chill on enemies": {
    "zh_hans": "敌人受到的点燃、感电和冰缓持续时间提高 #%",
    "zh_hant": "增加#%敵人身上的點燃、感電和冰緩持續時間"
+  },
+  "#% increased duration of ignites inflicted on you while you have a totem": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "当你有图腾存在时，施加于你的点燃持续时间延长 #%",
+   "zh_hant": "當你有圖騰時，增加#%施加於你的點燃持續時間"
   },
   "#% increased duration of lightning ailments": {
    "source": "i18n-zh_TW",
@@ -12445,6 +12537,11 @@
    "zh_hans": "若你近期消耗过狂怒球，则造成的中毒持续时间提高 #%",
    "zh_hant": "當你近期有消耗狂怒球，你造成的中毒增加#%持續時間",
    "zh_hant_source": "ee2"
+  },
+  "#% increased duration of shock inflicted on you while you have a totem": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "当你有图腾存在时，施加于你的感电持续时间延长 #%",
+   "zh_hant": "當你有圖騰時，增加#%施加於你的感電持續時間"
   },
   "#% increased effect of arcane surge on you": {
    "zh_hans": "你受到的秘术增强效果提高 #%",
@@ -12725,8 +12822,8 @@
    "zh_hant": "增加#%攻擊元素傷害"
   },
   "#% increased elemental infusion duration": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "增加#%元素灌注持續時間",
+   "source": "poe2db-tree",
+   "zh_hans": "元素灌注持续时间延长 #%",
    "zh_hant": "增加#%元素灌注持續時間"
   },
   "#% increased endurance charge duration": {
@@ -13224,6 +13321,11 @@
    "zh_hans": "冻结阈值提高 #%",
    "zh_hant": "增加#%冰凍門檻"
   },
+  "#% increased frenzy charge duration": {
+   "source": "poe2db-tree",
+   "zh_hans": "狂怒球持续时间延长 #%",
+   "zh_hant": "增加#%狂怒球持續時間"
+  },
   "#% increased global armour, evasion and energy shield": {
    "zh_hans": "全局护甲，闪避与能量护盾提高 #%",
    "zh_hant": "增加#%全域護甲、閃避、和能量護盾"
@@ -13330,8 +13432,8 @@
    "zh_hant": "增加#%危險的傷害"
   },
   "#% increased hazard duration": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "增加#%危險持續時間",
+   "source": "poe2db-tree",
+   "zh_hans": "危害持续时间延长 #%",
    "zh_hant": "增加#%危險持續時間"
   },
   "#% increased hazard immobilisation buildup": {
@@ -13345,7 +13447,7 @@
   },
   "#% increased hinder duration": {
    "source": "poe2db-tree",
-   "zh_hans": "缓速持续时间提高 #%",
+   "zh_hans": "缓速持续时间延长 #%",
    "zh_hant": "增加#%阻礙持續時間"
   },
   "#% increased honour restored": {
@@ -13721,6 +13823,11 @@
    "zh_hans": "你造成的流血强度提高 #%",
    "zh_hant": "增加#%你所施加之流血的幅度"
   },
+  "#% increased magnitude of bleeding you inflict if you have consumed bleeding recently": {
+   "source": "poe2db-tree",
+   "zh_hans": "若你近期内消耗过流血，你施加的流血强度提高 #%",
+   "zh_hant": "若你近期消耗了流血，即增加#%你施加的流血幅度"
+  },
   "#% increased magnitude of bleeding you inflict with critical hits": {
    "source": "poe2db-tree",
    "zh_hans": "你的暴击造成的流血强度提高 #%",
@@ -14002,6 +14109,11 @@
    "source": "poe2db-tree",
    "zh_hans": "过去 # 秒内每触发一个危害，魔力再生速度提高 #%，最高 #%"
   },
+  "#% increased mana regeneration rate while in stealth": {
+   "source": "poe2db-tree",
+   "zh_hans": "潜行时魔力再生速度提高 #%",
+   "zh_hant": "潛行時增加#%魔力回復率"
+  },
   "#% increased mana regeneration rate while moving": {
    "source": "tencent-trade",
    "zh_hans": "当移动时，魔力回复速度提高 #%",
@@ -14010,12 +14122,12 @@
   },
   "#% increased mana regeneration rate while not on low mana": {
    "source": "poe2db-tree",
-   "zh_hans": "未低魔时魔力回复速度提高 #%",
+   "zh_hans": "未低魔时魔力再生速度提高 #%",
    "zh_hant": "非處於貧魔狀態時，增加#%魔力回復率"
   },
   "#% increased mana regeneration rate while on full life": {
    "source": "poe2db-tree",
-   "zh_hans": "满魔时魔力再生率提高 #%",
+   "zh_hans": "满血时魔力再生率提高 #%",
    "zh_hant": "滿血時，增加#%魔力回復率"
   },
   "#% increased mana regeneration rate while shapeshifted": {
@@ -14424,11 +14536,21 @@
    "zh_hans": "移动时使用火焰技能的移动速度惩罚提高 #%",
    "zh_hant": "增加#%移動使用火焰技能時的移動速度懲罰"
   },
+  "#% increased movement speed penalty from using lightning skills while moving": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "移动时使用闪电技能的移动速度惩罚提高 #%",
+   "zh_hant": "增加#%移動時使用閃電技能的移動速度懲罰"
+  },
   "#% increased movement speed penalty from using skills while moving": {
    "source": "tencent-trade",
    "zh_hans": "移动时使用技能的移动速度惩罚提高 #%",
    "zh_hant": "增加#%在移動時使用技能的移動速度懲罰",
    "zh_hant_source": "poe2db"
+  },
+  "#% increased movement speed penalty while blocking": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "格挡时移动速度惩罚提高 #%",
+   "zh_hant": "主動格擋時，增加#%移動速度懲罰"
   },
   "#% increased movement speed penalty while readied": {
    "source": "poe2db-opposite",
@@ -14461,7 +14583,7 @@
   "#% increased movement speed per frenzy charge": {
    "source": "tencent-trade",
    "zh_hans": "每个狂怒球可使移动速度提高 #%",
-   "zh_hant": "增加#%每有一顆狂怒球，移動速度",
+   "zh_hant": "每有一顆狂怒球，增加#%移動速度",
    "zh_hant_source": "poe2db"
   },
   "#% increased movement speed per power charge": {
@@ -15633,6 +15755,11 @@
    "zh_hans": "陷阱伤害提高 #%",
    "zh_hant": "增加#%陷阱傷害"
   },
+  "#% increased trap detonation time": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "陷阱引爆时间提高 #%",
+   "zh_hant": "增加#%陷阱的引爆時間"
+  },
   "#% increased trap throwing speed": {
    "source": "i18n-zh_TW",
    "zh_hans": "增加#%陷阱投擲速度",
@@ -15735,6 +15862,11 @@
    "source": "poe2db-tree",
    "zh_hans": "属性总降 #%",
    "zh_hant": "減少#%能力值"
+  },
+  "#% less bonuses gained from equipped wand": {
+   "source": "poe2db-tree",
+   "zh_hans": "已装备法杖获得的加成总降 #%",
+   "zh_hant": "#%更少來自裝備法杖的加成"
   },
   "#% less curse magnitudes": {
    "source": "tencent-trade-opposite",
@@ -16406,7 +16538,7 @@
   "#% of cold damage taken as fire damage": {
    "source": "poe2db-tree",
    "zh_hans": "受到的冰霜伤害的 #% 转为火焰伤害",
-   "zh_hant": "所承受冰冷傷害的#%視為火焰傷害"
+   "zh_hant": "#%的冰冷傷害承受為火焰傷害"
   },
   "#% of cold damage taken recouped as life": {
    "zh_hans": "将承受的冰霜伤害的 #% 吸纳为生命",
@@ -16466,7 +16598,7 @@
    "source": "tencent-trade",
    "zh_hans": "受到伤害的 #% 穿透能量护盾",
    "zh_hant": "#%的承受傷害會穿透能量護盾",
-   "zh_hant_source": "ee2"
+   "zh_hant_source": "poe2db"
   },
   "#% of damage taken during effect recouped as life": {
    "source": "tencent-trade",
@@ -16477,7 +16609,7 @@
   "#% of damage taken from deflected hits recouped as life": {
    "source": "tencent-trade",
    "zh_hans": "偏转击中造成伤害的 #% 吸纳为生命",
-   "zh_hant": "承受來自偏斜擊中的傷害時，受到傷害的#%補償為生命",
+   "zh_hant": "承受來自偏斜擊中的傷害時，會將承受的#%傷害補償為生命",
    "zh_hant_source": "poe2db"
   },
   "#% of damage taken from enemies with an open weakness recouped as life": {
@@ -16504,7 +16636,7 @@
   "#% of damage taken recouped as life while channelling": {
    "source": "poe2db-tree",
    "zh_hans": "吟唱时，将所受伤害的 #% 吸纳为生命",
-   "zh_hant": "引導時所受傷害的#%補償為生命"
+   "zh_hant": "引導時#%的承受傷害補償為生命"
   },
   "#% of damage taken recouped as life, mana and energy shield": {
    "source": "tencent-trade",
@@ -16654,7 +16786,7 @@
   "#% of life loss from hits is prevented, then that much life is lost over # seconds instead": {
    "source": "poe2db-tree",
    "zh_hans": "受到击中的生命损失的 #% 被阻挡，并在 # 秒内逐渐丧失等量的生命",
-   "zh_hant": "避免承受擊中傷害的#%生命損失，改為在#秒內逐漸被扣除"
+   "zh_hant": "避免#%承受擊中傷害的生命損失，改為在#秒內逐漸被扣除"
   },
   "#% of life recovery from flasks also applies to mana": {
    "source": "poe2db-tree",
@@ -16794,6 +16926,11 @@
    "zh_hans": "敵人每點強度使你防止的物理傷害中，有 #% 補償為能量護盾",
    "zh_hant": "敵人每點強度使你防止的物理傷害中，有 #% 補償為能量護盾"
   },
+  "#% of physical damage prevented recouped as energy shield per monster power": {
+   "source": "poe2db-tree",
+   "zh_hans": "每点敌人威力值使被阻挡的物理伤害的 #% 吸纳为能量护盾",
+   "zh_hant": "每1敵人強度使#%減免的物理傷害補償為能量護盾"
+  },
   "#% of physical damage prevented recouped as life": {
    "source": "tencent-trade",
    "zh_hans": "阻挡的物理伤害的 #% 吸纳为生命",
@@ -16868,7 +17005,7 @@
    "source": "tencent-trade",
    "zh_hans": "法术伤害的 #% 转化为生命偷取",
    "zh_hant": "#%的法術傷害偷取為生命",
-   "zh_hant_source": "ee2"
+   "zh_hant_source": "poe2db"
   },
   "#% of spell mana cost converted to life cost": {
    "zh_hans": "法术魔力消耗的 #% 转化为生命消耗",
@@ -16887,7 +17024,7 @@
   "#% of thorns damage leeched as life": {
    "source": "tencent-trade",
    "zh_hans": "荆棘伤害的 #% 转化为生命偷取",
-   "zh_hant": "荊棘傷害的#%轉化為生命偷取",
+   "zh_hant": "#%的荊棘傷害偷取為生命",
    "zh_hant_source": "poe2db"
   },
   "#% of volatility physical damage taken as cold damage": {
@@ -16904,8 +17041,7 @@
   },
   "#% of your current energy shield is added to your armour for": {
    "source": "poe2db-tree",
-   "zh_hans": "你当前能量护盾的 #% 会计入你的护甲，用于",
-   "zh_hant": "當你判定來自護甲的物理傷害減免時將你當前能量護盾的#%"
+   "zh_hans": "你当前能量护盾的 #% 会计入你的护甲，用于"
   },
   "#% reduced accuracy rating": {
    "source": "poe2db-tree",
@@ -17788,7 +17924,7 @@
    "zh_hant": "減少#%在型態之間變形所獲得的加成"
   },
   "#% reduced cast speed": {
-   "source": "poe2db-tree",
+   "source": "poe2db-uniques",
    "zh_hans": "施法速度降低 #%",
    "zh_hant": "減少#%施法速度"
   },
@@ -18029,6 +18165,11 @@
    "zh_hans": "咒符效果的持续时间缩短 #%",
    "zh_hant": "減少#%護符效果持續時間"
   },
+  "#% reduced chill and freeze duration on enemies": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "对敌人的冰缓和冻结持续时间缩短 #%",
+   "zh_hant": "減少#%敵人身上的冰緩和冰凍持續時間"
+  },
   "#% reduced chill duration on enemies": {
    "source": "poe2db-opposite",
    "zh_hans": "敌人被冰缓的持续时间降低 #%",
@@ -18131,6 +18272,21 @@
    "source": "poe2db-opposite",
    "zh_hans": "暴击伤害加成降低 #%",
    "zh_hant": "減少#%暴擊傷害加成"
+  },
+  "#% reduced critical damage bonus after # metres": {
+   "order": {
+    "zh_hans": [
+     1,
+     0
+    ],
+    "zh_hant": [
+     1,
+     0
+    ]
+   },
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "飞行 # 米后最多降低 #% 暴击伤害加成",
+   "zh_hant": "會於移動#公尺後達到上限，減少#%暴擊傷害加成"
   },
   "#% reduced critical damage bonus against bleeding enemies": {
    "source": "poe2db-tree-opposite",
@@ -18244,6 +18400,11 @@
    "source": "poe2db-opposite",
    "zh_hans": "战矛的暴击伤害加成降低 #%",
    "zh_hant": "減少#%使用長矛時暴擊傷害加成"
+  },
+  "#% reduced critical damage bonus with traps": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "陷阱的暴击伤害加成降低 #%",
+   "zh_hant": "減少#%陷阱的暴擊傷害加成"
   },
   "#% reduced critical hit chance": {
    "source": "poe2db-tree",
@@ -18440,6 +18601,11 @@
    "source": "poe2db-tree-opposite",
    "zh_hans": "若你近期内有击败敌人，则伤害降低 #%",
    "zh_hant": "若你近期有擊殺，減少#%傷害"
+  },
+  "#% reduced damage if you've triggered a skill recently": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "若你近期内触发过技能，伤害降低 #%",
+   "zh_hant": "若你近期曾經觸發一個技能，減少#%傷害"
   },
   "#% reduced damage if you've used a life flask in the past # seconds": {
    "order": {
@@ -18756,6 +18922,11 @@
    "zh_hans": "剑类伤害降低 #%",
    "zh_hant": "減少#%劍的傷害"
   },
+  "#% reduced damage with two handed melee weapons": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "双手近战武器造成的伤害降低 #%",
+   "zh_hant": "減少#%雙手近戰武器傷害"
+  },
   "#% reduced damage with two handed weapons": {
    "source": "poe2db-tree-opposite",
    "zh_hans": "双手武器的攻击伤害降低 #%",
@@ -18770,6 +18941,11 @@
    "source": "poe2db-opposite",
    "zh_hans": "战吼的伤害降低 #%",
    "zh_hant": "減少#%戰吼傷害"
+  },
+  "#% reduced daze duration": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "恍惚持续时间缩短 #%",
+   "zh_hant": "減少#%目眩持續時間"
   },
   "#% reduced decay inflicted": {
    "source": "poe2db-opposite",
@@ -18824,8 +19000,8 @@
    "zh_hant": "減少#%敏捷"
   },
   "#% reduced duration": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "減少#%持續時間",
+   "source": "poe2db-opposite",
+   "zh_hans": "持续时间缩短 #%",
    "zh_hant": "減少#%持續時間"
   },
   "#% reduced duration (charm)": {
@@ -18836,6 +19012,16 @@
    "source": "tencent-trade-opposite",
    "zh_hans": "持续时间降低 #% (药剂)"
   },
+  "#% reduced duration of ailments against enemies with exposure": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "你对受到曝露敌人施加的异常状态持续时间缩短 #%",
+   "zh_hant": "對帶有曝曬的敵人施加的異常狀態減少#%持續時間"
+  },
+  "#% reduced duration of ailments on beasts": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "你对野兽造成的异常状态持续时间缩短 #%",
+   "zh_hant": "減少#%野獸身上的異常狀態持續時間"
+  },
   "#% reduced duration of ailments on enemies": {
    "source": "i18n-zh_TW",
    "zh_hans": "減少#%敵人身上的異常狀態持續時間",
@@ -18844,6 +19030,11 @@
   "#% reduced duration of ailments on you": {
    "zh_hans": "你处于异常状态的时间降低#%",
    "zh_hant": "減少#%你身上的異常狀態持續時間"
+  },
+  "#% reduced duration of ailments you inflict against cursed enemies": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "你对诅咒敌人施加的异常状态持续时间缩短 #%",
+   "zh_hant": "你對受詛咒敵人施加的異常狀態減少#%持續時間"
   },
   "#% reduced duration of bleeding on you": {
    "zh_hans": "受到流血的持续时间缩短 #%",
@@ -18865,6 +19056,11 @@
    "zh_hant": "減少#%敵人身上的傷害型異常狀態持續時間",
    "zh_hant_source": "ee2"
   },
+  "#% reduced duration of each puppet master stack": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "每层傀儡大师的持续时间缩短 #%",
+   "zh_hant": "減少#%每層傀儡大師的持續時間"
+  },
   "#% reduced duration of elemental ailments on enemies": {
    "source": "tencent-trade-opposite",
    "zh_hans": "敌人受到的元素异常状态时间降低 #%",
@@ -18880,6 +19076,11 @@
    "source": "poe2db-tree",
    "zh_hans": "当你有图腾存在时，施加于你的点燃持续时间缩短 #%",
    "zh_hant": "當你有圖騰時，減少#%施加於你的點燃持續時間"
+  },
+  "#% reduced duration of poisons you inflict against slowed enemies": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "你对被减速的敌人造成的中毒持续时间缩短 #%",
+   "zh_hant": "你造成的中毒對被緩速的敵人減少#%持續時間"
   },
   "#% reduced duration of poisons you inflict when you've consumed a frenzy charge recently": {
    "source": "tencent-trade-opposite",
@@ -19103,6 +19304,11 @@
    "source": "poe2db-opposite",
    "zh_hans": "攻击技能的元素伤害降低 #%",
    "zh_hant": "減少#%攻擊元素傷害"
+  },
+  "#% reduced elemental infusion duration": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "元素灌注持续时间缩短 #%",
+   "zh_hant": "減少#%元素灌注持續時間"
   },
   "#% reduced endurance charge duration": {
    "source": "tencent-trade-opposite",
@@ -19536,8 +19742,8 @@
    "zh_hant": "減少#%冰凍門檻"
   },
   "#% reduced frenzy charge duration": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "減少#%狂怒球持續時間",
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "狂怒球持续时间缩短 #%",
    "zh_hant": "減少#%狂怒球持續時間"
   },
   "#% reduced global armour, evasion and energy shield": {
@@ -19622,6 +19828,11 @@
    "zh_hans": "危害伤害降低 #%",
    "zh_hant": "減少#%危險的傷害"
   },
+  "#% reduced hazard duration": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "危害持续时间缩短 #%",
+   "zh_hant": "減少#%危險持續時間"
+  },
   "#% reduced hazard immobilisation buildup": {
    "source": "poe2db-opposite",
    "zh_hans": "危害的不可移动积蓄降低 #%",
@@ -19629,7 +19840,7 @@
   },
   "#% reduced hinder duration": {
    "source": "poe2db-tree-opposite",
-   "zh_hans": "缓速持续时间降低 #%",
+   "zh_hans": "缓速持续时间缩短 #%",
    "zh_hant": "減少#%阻礙持續時間"
   },
   "#% reduced honour restored": {
@@ -19709,6 +19920,11 @@
    "source": "poe2db-uniques",
    "zh_hans": "智慧降低 #%",
    "zh_hant": "減少#%智慧"
+  },
+  "#% reduced jagged ground duration": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "崎岖之地的持续时间缩短 #%",
+   "zh_hant": "減少#%碎裂地面持續時間"
   },
   "#% reduced knockback distance": {
    "source": "poe2db-opposite",
@@ -19962,6 +20178,11 @@
    "source": "poe2db-opposite",
    "zh_hans": "你造成的流血强度降低 #%",
    "zh_hant": "減少#%你所施加之流血的幅度"
+  },
+  "#% reduced magnitude of bleeding you inflict if you have consumed bleeding recently": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "若你近期内消耗过流血，你施加的流血强度降低 #%",
+   "zh_hant": "若你近期消耗了流血，即減少#%你施加的流血幅度"
   },
   "#% reduced magnitude of bleeding you inflict with critical hits": {
    "source": "poe2db-tree-opposite",
@@ -20261,6 +20482,11 @@
    "source": "poe2db-tree-opposite",
    "zh_hans": "过去 # 秒内每触发一个危害，魔力再生速度降低 #%，最高 #%"
   },
+  "#% reduced mana regeneration rate while in stealth": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "潜行时魔力再生速度降低 #%",
+   "zh_hant": "潛行時減少#%魔力回復率"
+  },
   "#% reduced mana regeneration rate while moving": {
    "source": "tencent-trade-opposite",
    "zh_hans": "当移动时，魔力回复速度降低 #%",
@@ -20269,12 +20495,12 @@
   },
   "#% reduced mana regeneration rate while not on low mana": {
    "source": "poe2db-tree-opposite",
-   "zh_hans": "未低魔时魔力回复速度降低 #%",
+   "zh_hans": "未低魔时魔力再生速度降低 #%",
    "zh_hant": "非處於貧魔狀態時，減少#%魔力回復率"
   },
   "#% reduced mana regeneration rate while on full life": {
    "source": "poe2db-tree-opposite",
-   "zh_hans": "满魔时魔力再生率降低 #%",
+   "zh_hans": "满血时魔力再生率降低 #%",
    "zh_hant": "滿血時，減少#%魔力回復率"
   },
   "#% reduced mana regeneration rate while shapeshifted": {
@@ -20554,6 +20780,11 @@
    "zh_hans": "移动时使用火焰技能的移动速度惩罚降低 #%",
    "zh_hant": "減少#%移動使用火焰技能時的移動速度懲罰"
   },
+  "#% reduced movement speed penalty from using lightning skills while moving": {
+   "source": "poe2db-tree",
+   "zh_hans": "移动时使用闪电技能的移动速度惩罚降低 #%",
+   "zh_hant": "減少#%移動時使用閃電技能的移動速度懲罰"
+  },
   "#% reduced movement speed penalty from using skills while moving": {
    "zh_hans": "移动时使用技能的移动速度惩罚降低 #%",
    "zh_hant": "減少#%在移動時使用技能的移動速度懲罰"
@@ -20562,6 +20793,11 @@
    "source": "i18n-zh_TW",
    "zh_hans": "主動格擋時，移動速度懲罰降低 #%",
    "zh_hant": "主動格擋時，移動速度懲罰降低 #%"
+  },
+  "#% reduced movement speed penalty while blocking": {
+   "source": "poe2db-tree",
+   "zh_hans": "格挡时移动速度惩罚降低 #%",
+   "zh_hant": "主動格擋時，減少#%移動速度懲罰"
   },
   "#% reduced movement speed penalty while readied": {
    "zh_hans": "移动时使用预备姿态的移动速度惩罚降低 #%",
@@ -20588,7 +20824,7 @@
   "#% reduced movement speed per frenzy charge": {
    "source": "tencent-trade-opposite",
    "zh_hans": "每个狂怒球可使移动速度降低 #%",
-   "zh_hant": "減少#%每有一顆狂怒球，移動速度",
+   "zh_hant": "每有一顆狂怒球，減少#%移動速度",
    "zh_hant_source": "opposite"
   },
   "#% reduced movement speed when on full life": {
@@ -20754,6 +20990,11 @@
    "source": "poe2db-tree",
    "zh_hans": "中毒持续时间缩短 #%",
    "zh_hant": "減少#%中毒持續時間"
+  },
+  "#% reduced poison duration for each poison you have inflicted recently, up to a maximum of #%": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "近期内你施加的每层中毒效果都使中毒持续时间缩短 #%，上限为 #%",
+   "zh_hant": "你近期每造成一個中毒，減少#%中毒持續時間，最高#%"
   },
   "#% reduced poison duration on you": {
    "zh_hans": "你受到的中毒持续时间缩短 #%",
@@ -21054,13 +21295,23 @@
   },
   "#% reduced skill effect duration": {
    "source": "poe2db-tree",
-   "zh_hans": "技能效果持续时间降低 #%",
+   "zh_hans": "技能效果持续时间缩短 #%",
    "zh_hant": "減少#%技能效果持續時間"
   },
   "#% reduced skill effect duration for grenade skills": {
    "source": "poe2db-opposite",
    "zh_hans": "榴弹技能的技能效果持续时间降低 #%",
    "zh_hant": "減少#%擲彈技能的持續時間"
+  },
+  "#% reduced skill effect duration for plant skills": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "植物技能的效果持续时间缩短 #%",
+   "zh_hant": "減少#%植物技能的持續時間"
+  },
+  "#% reduced skill effect duration per enemy you've frozen in the past # seconds, up to #%": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "过去 # 秒内每冻结一个敌人，技能效果持续时间缩短 #%，最高 #%",
+   "zh_hant": "你在過去#秒內每冰凍一名敵人，即減少#%技能效果持續時間，至多#%"
   },
   "#% reduced skill effect duration with plant skills": {
    "source": "tencent-trade-opposite",
@@ -21561,6 +21812,11 @@
    "zh_hans": "陷阱伤害降低 #%",
    "zh_hant": "減少#%陷阱傷害"
   },
+  "#% reduced trap detonation time": {
+   "source": "poe2db-tree",
+   "zh_hans": "陷阱引爆时间降低 #%",
+   "zh_hant": "減少#%陷阱的引爆時間"
+  },
   "#% reduced trap duration": {
    "source": "i18n-zh_TW",
    "zh_hans": "減少#%陷阱持續時間",
@@ -21580,6 +21836,11 @@
    "source": "poe2db-opposite",
    "zh_hans": "战吼冷却回复速度降低 #%",
    "zh_hant": "減少#%戰吼冷卻時間恢復率"
+  },
+  "#% reduced warcry duration": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "战吼持续时间缩短 #%",
+   "zh_hant": "減少#%戰吼持續時間"
   },
   "#% reduced warcry speed": {
    "source": "poe2db-opposite",
@@ -21636,6 +21897,11 @@
   "#% surpassing chance for mace slam skills you use yourself to cause an aftershock": {
    "zh_hans": "你亲自使用的锤类猛击技能有 #% 的溢出几率造成一次余震",
    "zh_hant": "由你自身使用的錘重擊技能有#%滿溢機率造成餘震"
+  },
+  "#% surpassing chance for shapeshift slam skills you use yourself to cause an aftershock": {
+   "source": "poe2db-tree",
+   "zh_hans": "你亲自使用的变形猛击技能有 #% 的溢出几率造成一次余震",
+   "zh_hant": "由你自身使用的變形重擊技能有#%滿溢機率造成餘震"
   },
   "#% surpassing chance for slam skills to cause an aftershock": {
    "source": "poe2db-tree",
@@ -22327,8 +22593,8 @@
    "zh_hant": "行動速度不能被調整至低於基礎值"
   },
   "adapt to the highest elemental damage type of each hit you take": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "根據承受的每一擊中適應最高的元素傷害種類",
+   "source": "poe2db-tree",
+   "zh_hans": "每次受到击中时，你会适应击中伤害最高的元素伤害类型 1 次",
    "zh_hant": "根據承受的每一擊中適應最高的元素傷害種類"
   },
   "adaptations have a duration of # seconds": {
@@ -28360,7 +28626,8 @@
   },
   "ambushing hits inflict poison": {
    "source": "poe2db-uniques",
-   "zh_hans": "伏击击中会使目标中毒"
+   "zh_hans": "伏击击中会使目标中毒",
+   "zh_hant": "伏擊擊中會施加中毒"
   },
   "ambushing hits with this weapon inflict corrupted blood on": {
    "source": "poe2db-uniques",
@@ -28427,6 +28694,11 @@
    "source": "i18n-zh_TW",
    "zh_hans": "當你舉起盾牌時，對你前方#公尺內的敵人施加虛弱",
    "zh_hant": "當你舉起盾牌時，對你前方#公尺內的敵人施加虛弱"
+  },
+  "apply to amount of mana recovered by flasks": {
+   "source": "poe2db-tree",
+   "zh_hans": "作用于使用药剂回复魔力的数值",
+   "zh_hant": "套用至藥劑的魔力恢復量"
   },
   "apply to energy shield recharge rate": {
    "source": "poe2db-uniques",
@@ -28646,6 +28918,11 @@
    "zh_hant": "箭矢會分裂",
    "zh_hant_source": "poe2db"
   },
+  "arrows gain critical damage bonus as they travel farther, up to": {
+   "source": "poe2db-tree",
+   "zh_hans": "箭矢飞行距离越远，获得的暴击伤害加成越高，",
+   "zh_hant": "箭矢在移動時會逐漸獲得暴擊傷害加成，"
+  },
   "arrows gain critical hit chance as they travel farther, up to": {
    "source": "i18n-zh_TW",
    "zh_hans": "箭矢飛行距離越遠，暴擊機率越高，最多",
@@ -28842,7 +29119,7 @@
    "zh_hant_source": "poe2db"
   },
   "attacks gain added physical damage equal to #% of their life cost": {
-   "source": "poe2db-uniques",
+   "source": "poe2db-tree",
    "zh_hans": "攻击获得等同于生命消耗 #% 的附加物理伤害",
    "zh_hant": "攻擊獲得等同於#%其生命消耗的附加物理傷害"
   },
@@ -29158,6 +29435,11 @@
    "zh_hans": "基礎最大黑暗值為 #",
    "zh_hant": "基礎最大黑暗值為 #"
   },
+  "base maximum nightguard is #": {
+   "source": "poe2db-tree",
+   "zh_hans": "基础夜卫上限为 #",
+   "zh_hant": "基礎最大夜禦為#"
+  },
   "base unarmed physical damage replaced with damage based on their skill level": {
    "source": "poe2db-tree",
    "zh_hans": "基础徒手物理伤害改为根据技能等级计算伤害",
@@ -29358,6 +29640,11 @@
    "zh_hant": "祭血術",
    "zh_hant_source": "poe2db"
   },
+  "blue: chill": {
+   "source": "poe2db-tree",
+   "zh_hans": "蓝色：冰缓",
+   "zh_hant": "藍色： 冰緩"
+  },
   "blue: skills have #% less cost": {
    "source": "poe2db-tree",
    "zh_hans": "蓝色：技能消耗总降 #%",
@@ -29401,7 +29688,7 @@
   "body armour grants #% of physical damage from hits taken as fire damage": {
    "source": "poe2db-tree",
    "zh_hans": "胸甲使受到的击中物理伤害的 #% 转化为火焰伤害",
-   "zh_hant": "身體護甲賦予將所承受擊中物理傷害的#%視為火焰傷害"
+   "zh_hant": "胸甲賦予將所承受#%的擊中物理傷害視為火焰傷害"
   },
   "body armour grants #% reduced glory generation": {
    "source": "poe2db-tree-opposite",
@@ -31699,11 +31986,11 @@
   "break armour equal to #% of hit damage dealt": {
    "source": "poe2db-tree",
    "zh_hans": "粉碎护甲，相当于造成击中伤害的 #%",
-   "zh_hant": "破壞的護甲值等同於造成的#%擊中傷害"
+   "zh_hant": "破壞等同於#%造成擊中傷害的護甲值"
   },
   "break armour equal to #% of physical damage dealt": {
    "zh_hans": "粉碎护甲，相当于造成物理伤害的 #%",
-   "zh_hant": "破壞的護甲值等同於造成的#%物理傷害"
+   "zh_hant": "破壞等同於#%造成物理傷害的護甲值"
   },
   "break armour on critical hit with spells equal to #% of physical damage dealt": {
    "zh_hans": "法术暴击会粉碎护甲，相当于造成物理伤害的 #%",
@@ -31729,6 +32016,11 @@
    "zh_hans": "此武器粉碎相当于击中伤害 #% 的护甲",
    "zh_hant": "以此武器擊中時，造成等同於#%傷害的破壞護甲",
    "zh_hant_source": "poe2db"
+  },
+  "brinerot arc chains an additional time": {
+   "source": "poe2db-tree",
+   "zh_hans": "布琳洛特电弧额外连锁 1 次",
+   "zh_hant": "布琳洛特電弧會額外連鎖一次"
   },
   "buffs on you expire #% slower": {
    "source": "poe2db-tree",
@@ -31796,7 +32088,7 @@
    "source": "tencent-trade",
    "zh_hans": "可以从战士的起点配置天赋技能",
    "zh_hant": "可以從戰士的起點配置天賦",
-   "zh_hant_source": "ee2"
+   "zh_hant_source": "poe2db"
   },
   "can allocate passives from the sorceress's starting point": {
    "source": "i18n-zh_TW",
@@ -31821,7 +32113,7 @@
   },
   "can attack as though using a quarterstaff while both of your hand slots are empty": {
    "source": "poe2db-tree",
-   "zh_hans": "当你的手部栏位为空时，可视为使用节杖攻击",
+   "zh_hans": "当你的武器栏位为空时，可视为使用节杖攻击",
    "zh_hant": "當你的雙手欄位為空時，可視同使用長杖進行攻擊"
   },
   "can be modified while corrupted": {
@@ -32483,15 +32775,15 @@
    "zh_hans": "选择一种文化，学习并解锁天赋加成",
    "zh_hant": "選擇一個文明以向其學習，並解鎖天賦加成"
   },
-  "chosen skill has #% increased runic ward cost efficiency and no reservation": {
+  "chosen skill has #% increased runic ward cost efficiency and no base reservation": {
    "source": "poe2db-tree",
-   "zh_hans": "所选技能的符文结界消耗效能提高 #%，且无保留",
-   "zh_hant": "選中的技能會增加#%符文保護消耗效用，且沒有保留"
+   "zh_hans": "所选技能的符文结界消耗效能提高 #%，且无基础保留",
+   "zh_hant": "選中的技能會增加#%符文保護消耗效用，且沒有基礎保留"
   },
-  "chosen skill has #% reduced runic ward cost efficiency and no reservation": {
+  "chosen skill has #% reduced runic ward cost efficiency and no base reservation": {
    "source": "poe2db-tree-opposite",
-   "zh_hans": "所选技能的符文结界消耗效能降低 #%，且无保留",
-   "zh_hant": "選中的技能會減少#%符文保護消耗效用，且沒有保留"
+   "zh_hans": "所选技能的符文结界消耗效能降低 #%，且无基础保留",
+   "zh_hant": "選中的技能會減少#%符文保護消耗效用，且沒有基礎保留"
   },
   "cold and fire damage in radius are transformed to apply to lightning damage": {
    "zh_hans": "增减转换成闪电伤害",
@@ -32507,7 +32799,7 @@
    "zh_hant": "冰冷傷害同時會貢獻至流血幅度"
   },
   "cold damage from hits also contributes to flammability and ignite magnitudes": {
-   "source": "poe2db-uniques",
+   "source": "poe2db-tree",
    "zh_hans": "击中造成的冰霜伤害也会作用于易燃和点燃强度",
    "zh_hant": "擊中造成的冰冷傷害也會貢獻至易燃和點燃幅度"
   },
@@ -32744,11 +33036,13 @@
   },
   "conduit of the stormy seas also triggers brinerot arc when you use a strike within its radius": {
    "source": "poe2db-tree",
-   "zh_hans": "在怒海导体的范围内使用打击时，怒海导体还会触发布琳洛特电弧。"
+   "zh_hans": "在怒海导体的范围内使用打击时，怒海导体还会触发布琳洛特电弧。",
+   "zh_hant": "怒海導引會在你於其範圍內使用打擊時觸發布琳洛特電弧"
   },
   "conduit of the stormy seas creates two conduits": {
    "source": "poe2db-tree",
-   "zh_hans": "风暴之海通道会生成两个通道"
+   "zh_hans": "风暴之海通道会生成两个通道",
+   "zh_hant": "怒海導引會創造兩個導引"
   },
   "conquered attribute passive skills also grant # to all attributes": {
    "source": "tencent-trade",
@@ -32951,6 +33245,11 @@
    "zh_hans": "每 # 秒消耗一个在场的灵柩",
    "zh_hant": "每#秒消耗你存在範圍的一具屍體"
   },
+  "consume all rage when shapeshifting to human form to recover #% of maximum life per rage consumed": {
+   "source": "poe2db-tree",
+   "zh_hans": "变形为人类时消耗所有怒火，每消耗 1 点怒火恢复生命上限的 #%",
+   "zh_hant": "變形回人類型態時會消耗所有盛怒並根據每1消耗的盛怒恢復#%最大生命"
+  },
   "consumes all charges when used to grant bloodwell for # seconds": {
    "source": "poe2db-uniques",
    "zh_hans": "使用时消耗全部充能，获得血井，持续 # 秒",
@@ -33122,6 +33421,14 @@
    "source": "i18n-zh_TW",
    "zh_hans": "被擊中時使敵人餘燼纏身",
    "zh_hant": "被擊中時使敵人餘燼纏身"
+  },
+  "create # tempests with #% less durability": {
+   "source": "poe2db-tree",
+   "zh_hans": "创造 # 个耐久度总降 #% 的风暴"
+  },
+  "create # tempests with #% more durability": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "创造 # 个耐久度总增 #% 的风暴"
   },
   "create a fragment of divinity in your presence every # seconds": {
    "source": "tencent-trade",
@@ -33373,6 +33680,11 @@
    "zh_hant": "減少#%詛咒技能的施法速度",
    "zh_hant_source": "ee2"
   },
+  "curse skills have #% reduced skill effect duration": {
+   "source": "poe2db-uniques-opposite",
+   "zh_hans": "诅咒技能的技能效果持续时间缩短 #%",
+   "zh_hant": "減少#%詛咒技能的技能效果持續時間"
+  },
   "cursed enemies killed by you, or by allies in your presence, have a #% chance to explode, dealing a quarter of their maximum life as chaos damage": {
    "source": "poe2db-tree",
    "zh_hans": "被你或在场的友军击败的被诅咒的敌人有 #% 的几率爆炸，造成其生命上限四分之一的混沌伤害",
@@ -33493,7 +33805,7 @@
     ]
    },
    "source": "poe2db-tree",
-   "zh_hans": "过去 # 秒内每使用一一次需要荣耀的技能时，伤害穿透 #% 的元素抗性",
+   "zh_hans": "过去 # 秒内每使用一次需要荣耀的技能时，伤害穿透 #% 的元素抗性",
    "zh_hant": "你過去#秒內每使用一次需要榮耀的技能，傷害即穿透#%元素抗性"
   },
   "damage penetrates #% fire resistance": {
@@ -33602,6 +33914,17 @@
    "source": "poe2db-tree",
    "zh_hans": "造成的伤害总增 #%",
    "zh_hant": "造成#%更多傷害"
+  },
+  "deal #% more damage for # seconds when you are hit by an enemy when on low life": {
+   "order": {
+    "zh_hant": [
+     1,
+     0
+    ]
+   },
+   "source": "poe2db-tree",
+   "zh_hans": "处于低血状态时，受到敌人击中后，造成的伤害总增 #%，持续#秒",
+   "zh_hant": "當你處於貧血時被敵人擊中，在 # 秒內造成 #%更多傷害"
   },
   "deal #% of overkill damage to enemies within # metres of the enemy killed": {
    "order": {
@@ -33958,8 +34281,7 @@
   },
   "determining your physical damage reduction from armour": {
    "source": "poe2db-tree",
-   "zh_hans": "计算护甲提供的物理伤害减免",
-   "zh_hant": "加入護甲值進行計算"
+   "zh_hans": "计算护甲提供的物理伤害减免"
   },
   "detonator skills have #% increased area of effect": {
    "source": "poe2db-tree",
@@ -34176,8 +34498,8 @@
    "zh_hant": "元素統治者在你處於高煉獄之炎狀態時不會結束"
   },
   "elemental damage also contributes to bleeding magnitude": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "元素傷害也會貢獻至流血幅度",
+   "source": "poe2db-tree",
+   "zh_hans": "元素伤害也作用于流血强度",
    "zh_hant": "元素傷害也會貢獻至流血幅度"
   },
   "elemental damage from hits contributes to flammability, ignite, and chill magnitudes, freeze buildup, and shock chance": {
@@ -34241,6 +34563,11 @@
    "zh_hans": "强化一张地图中的地图首领剩余次数：#",
    "zh_hant": "強化帶有頭目的地圖剩餘#次使用",
    "zh_hant_source": "ee2"
+  },
+  "enables a set of passives associated with the selected skill": {
+   "source": "poe2db-tree",
+   "zh_hans": "启用一组与所选技能相关的天赋",
+   "zh_hant": "會啟用和該選擇技能關聯的一系列天賦"
   },
   "enemies affected by at least # poisons": {
    "source": "i18n-zh_TW",
@@ -34576,6 +34903,11 @@
    "source": "poe2db-uniques",
    "zh_hans": "被你定身的敌人获得平静",
    "zh_hant": "被你釘身的敵人會被平靜"
+  },
+  "enemies pinned by you cannot deal critical hits": {
+   "source": "poe2db-tree",
+   "zh_hans": "被定身的敌人无法造成暴击",
+   "zh_hant": "被你釘身的敵人無法造成暴擊"
   },
   "enemies pinned by you deal #% increased damage": {
    "source": "poe2db-tree-opposite",
@@ -35334,12 +35666,17 @@
   "expend all vivid wisps to trigger vivid stampede when you attack": {
    "source": "poe2db-tree",
    "zh_hans": "攻击时，消耗所有的活性鬼灵以触发雄鹿践踏",
-   "zh_hant": "攻擊時消耗所有靈現靈火以觸發靈現奔竄"
+   "zh_hant": "當你攻擊時，消耗所有靈現妖精以觸發靈現奔竄"
   },
   "expend ammunition if you've reloaded recently": {
    "source": "poe2db-tree",
    "zh_hans": " 几率不消耗弹药",
    "zh_hant": "機率不會消耗彈藥"
+  },
+  "exposure you inflict does not expire on enemies affected by an elemental ailment": {
+   "source": "poe2db-tree",
+   "zh_hans": "你施加在受到元素异常状态影响的敌人身上的曝露不会消减",
+   "zh_hant": "你施加在已受元素異常狀態影響敵人的曝曬不會消逝"
   },
   "exposure you inflict lowers resistances by an additional #%": {
    "source": "poe2db-tree",
@@ -35350,6 +35687,11 @@
    "source": "i18n-zh_TW",
    "zh_hans": "你施加的曝曬使受影響抗性額外降低 #%",
    "zh_hant": "你施加的曝曬使受影響抗性額外降低 #%"
+  },
+  "extra blood": {
+   "source": "poe2db-uniques",
+   "zh_hans": "额外鲜血",
+   "zh_hant": "額外鮮血"
   },
   "extra gore": {
    "source": "poe2db-uniques",
@@ -35441,6 +35783,26 @@
    "source": "poe2db-tree",
    "zh_hans": "火焰法术将 #% 的火焰伤害转化为混沌伤害",
    "zh_hant": "火焰法術將#%的火焰傷害轉換為混沌傷害"
+  },
+  "first trap: #% chance for damage with hits to be lucky": {
+   "source": "poe2db-tree",
+   "zh_hans": "第一个陷阱：击中伤害有 #% 的几率为幸运",
+   "zh_hant": "第一個陷阱：#%機率使擊中傷害很幸運"
+  },
+  "first trap: #% increased damage": {
+   "source": "poe2db-tree",
+   "zh_hans": "第一个陷阱：伤害提高 #%",
+   "zh_hant": "第一個陷阱：增加#%傷害"
+  },
+  "first trap: #% reduced damage": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "第一个陷阱：伤害降低 #%",
+   "zh_hant": "第一個陷阱：減少#%傷害"
+  },
+  "first trap: #% surpassing chance to rearm": {
+   "source": "poe2db-tree",
+   "zh_hans": "第一个陷阱：重新武装的溢出几率 #%",
+   "zh_hant": "第一個陷阱：#%滿溢機率再次武裝"
   },
   "fissure skills have # to limit": {
    "source": "poe2db-tree",
@@ -35543,6 +35905,16 @@
    "zh_hans": "碎片技能的伤害降低 #%",
    "zh_hant": "減少#%碎片技能的傷害"
   },
+  "fragment skills fire # additional projectiles": {
+   "source": "poe2db-tree",
+   "zh_hans": "碎片技能额外发射 # 个投射物",
+   "zh_hant": "碎片技能會發射#個額外投射物"
+  },
+  "fragment skills fire # additional projectiles if no fragments have been triggered recently": {
+   "source": "poe2db-tree",
+   "zh_hans": "若近期没有被触发的碎片，碎片技能额外发射 # 个投射物",
+   "zh_hant": "若近期沒有觸發任何碎片，碎片技能會發射#個額外投射物"
+  },
   "fragment skills have #% increased area of effect": {
    "source": "poe2db-tree",
    "zh_hans": "碎片技能的效果区域提高 #%",
@@ -35605,6 +35977,11 @@
    "zh_hant_source": "i18n-zh_TW"
   },
   "freezes targets with opening blows": {
+   "source": "poe2db-uniques",
+   "zh_hans": "起手打击会冻结目标",
+   "zh_hant": "起手打擊目標時造成冰凍"
+  },
+  "freezes targets with opening blows, no more than once per enemy": {
    "source": "poe2db-uniques",
    "zh_hans": "起手打击会冻结目标",
    "zh_hant": "起手打擊目標時造成冰凍"
@@ -35746,6 +36123,11 @@
    "zh_hans": "使用技能时，每消耗一个连击，获得 # 层 防卫，持续 # 秒",
    "zh_hant": "使用技能時每消耗一個連擊可獲得#守護，持續#秒",
    "zh_hant_source": "ee2"
+  },
+  "gain # killstreak per power of slain enemies": {
+   "source": "poe2db-tree",
+   "zh_hans": "被你击败的敌人每有 1 点威力，你就获得 # 点连杀。",
+   "zh_hant": "每1擊殺敵人的強度都會獲得#連殺"
   },
   "gain # leviathan scales for each endurance charge you consume": {
    "source": "poe2db-uniques",
@@ -36162,7 +36544,7 @@
   },
   "gain #% of damage as extra damage of a random element while shapeshifted": {
    "source": "poe2db-tree",
-   "zh_hans": "变形时，获得 #% 的伤害作为额外随机元素伤害",
+   "zh_hans": "变形时，获得等同于#%伤害的额外随机元素伤害",
    "zh_hant": "變形時獲得#%傷害的額外隨機元素傷害"
   },
   "gain #% of damage as extra damage of all elements": {
@@ -36207,7 +36589,7 @@
   },
   "gain #% of damage as extra fire damage while on ignited ground": {
    "source": "poe2db-tree",
-   "zh_hans": "在点燃地面上时获得额外火焰伤害，相当于伤害的 #%",
+   "zh_hans": "在点燃地面上时获得等同于#%伤害的额外火焰伤害",
    "zh_hant": "當你站在點燃地面，獲得等同於傷害#%的額外火焰傷害"
   },
   "gain #% of damage as extra fire damage while shapeshifted": {
@@ -36378,9 +36760,9 @@
    "zh_hant_source": "poe2db"
   },
   "gain #% of physical damage as extra chaos damage": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "獲得物理傷害的#%作為額外混沌傷害",
-   "zh_hant": "獲得物理傷害的#%作為額外混沌傷害"
+   "source": "poe2db-tree",
+   "zh_hans": "获得等同于#%物理伤害的额外混沌伤害",
+   "zh_hant": "獲得等同於#%物理傷害的額外混沌傷害"
   },
   "gain #% of physical damage as extra chaos damage while at maximum power charges": {
    "source": "i18n-zh_TW",
@@ -36418,7 +36800,7 @@
   },
   "gain #% of physical damage as extra lightning damage": {
    "source": "poe2db-tree",
-   "zh_hans": "获得额外闪电伤害， 其数值等同于物理伤害的 #%",
+   "zh_hans": "获得等同于#%物理伤害的额外闪电伤害",
    "zh_hant": "獲得等同於#%物理傷害的額外閃電傷害"
   },
   "gain #% of physical damage as extra lightning damage against chilled enemies": {
@@ -36492,6 +36874,11 @@
    "source": "poe2db-tree",
    "zh_hans": "每秒获得一层青玉护身",
    "zh_hant": "每秒獲得一層翠玉"
+  },
+  "gain a vivid wisp for every # metres you move, up to a maximum of #": {
+   "source": "poe2db-tree",
+   "zh_hans": "每移动 # 米，获得一个活性鬼灵，上限为 # 个",
+   "zh_hant": "你每移動#公尺，即獲得一個靈現妖精，至多#"
   },
   "gain a vivid wisp when vivid stampede ends": {
    "source": "poe2db-tree",
@@ -36570,6 +36957,11 @@
    "source": "poe2db-uniques",
    "zh_hans": "获得一个能量球时，获得一个额外能量球",
    "zh_hant": "當你獲得一顆能量球時，獲得一顆額外的能量球"
+  },
+  "gain an additional weapon set": {
+   "source": "poe2db-tree",
+   "zh_hans": "获得一个额外的武器组",
+   "zh_hant": "獲得 1 組額外的武器套裝"
   },
   "gain an endurance charge when you heavy stun a rare or unique enemy": {
    "source": "poe2db-tree",
@@ -36736,6 +37128,11 @@
    "zh_hans": "你的能量護盾充能開始時，會獲得冰冷統治者",
    "zh_hant": "你的能量護盾充能開始時，會獲得冰冷統治者"
   },
+  "gain immunity to an elemental ailment if you have more socketed support gems of one colour than any other:": {
+   "source": "poe2db-tree",
+   "zh_hans": "若你镶嵌的辅助宝石中某种颜色数量多于其他颜色，则获得对应元素异常状态免疫：",
+   "zh_hant": "若你鑲嵌的輔助寶石其中之一的顏色大於剩餘兩者，免疫對應的元素傷害："
+  },
   "gain infernal flame instead of spending mana for skill costs": {
    "source": "i18n-zh_TW",
    "zh_hans": "使用技能時消耗煉獄之炎而不是魔力",
@@ -36795,6 +37192,11 @@
    "zh_hans": "印记激活时获得猛攻，持续 # 秒",
    "zh_hant": "當你的印記觸發時，獲得持續#秒的猛攻",
    "zh_hant_source": "ee2"
+  },
+  "gain onslaught when you use a flask": {
+   "source": "poe2db-tree",
+   "zh_hans": "使用药剂时获得猛攻",
+   "zh_hant": "當你使用藥劑時獲得猛攻"
   },
   "gain overencumbrance for # seconds when you dodge roll": {
    "source": "tencent-trade",
@@ -37158,22 +37560,22 @@
   },
   "grants skill: align fate": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 命运同调",
+   "zh_hans": " 获得技能: 命运同调",
    "zh_hant": "賦予技能: 命運同調"
   },
   "grants skill: ancestral spirits": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 先祖之灵",
+   "zh_hans": " 获得技能: 先祖之灵",
    "zh_hant": "賦予技能: 先祖之魂"
   },
   "grants skill: apocalypse": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 天灾",
+   "zh_hans": " 获得技能: 天灾",
    "zh_hant": "賦予技能: 壞滅災變"
   },
   "grants skill: archon of chayula": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 夏乌拉执政官",
+   "zh_hans": " 获得技能: 夏乌拉执政官",
    "zh_hant": "賦予技能: 夏烏拉統治者"
   },
   "grants skill: arohongui's bloodmoon": {
@@ -37183,7 +37585,7 @@
   },
   "grants skill: assassin's mark": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 暗影印记",
+   "zh_hans": " 获得技能: 暗影印记",
    "zh_hant": "賦予技能: 刺客印記"
   },
   "grants skill: bleeding concoction": {
@@ -37194,17 +37596,17 @@
   },
   "grants skill: blood boil": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 血沸",
+   "zh_hans": " 获得技能: 血沸",
    "zh_hant": "賦予技能: 鮮血沸騰"
   },
   "grants skill: blood reservoir": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 鲜血容器",
+   "zh_hans": " 获得技能: 鲜血容器",
    "zh_hant": "賦予技能: 蓄血儲備"
   },
   "grants skill: bloodstalker": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 猎血潜行",
+   "zh_hans": " 获得技能: 猎血潜行",
    "zh_hant": "賦予技能: 嗜血潛獵"
   },
   "grants skill: bone blast": {
@@ -37219,7 +37621,7 @@
   },
   "grants skill: called shots": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 言出箭随",
+   "zh_hans": " 获得技能: 言出箭随",
    "zh_hant": "賦予技能: 預告射擊"
   },
   "grants skill: chaos bolt": {
@@ -37239,7 +37641,7 @@
   },
   "grants skill: dart traps": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 飞镖陷阱",
+   "zh_hans": " 获得技能: 飞镖陷阱",
    "zh_hant": "賦予技能: 飛鏢陷阱"
   },
   "grants skill: decompose": {
@@ -37249,12 +37651,12 @@
   },
   "grants skill: demon form": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 走火入魔",
+   "zh_hans": " 获得技能: 走火入魔",
    "zh_hant": "賦予技能: 惡魔變身"
   },
   "grants skill: demon magus": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 恶魔术士",
+   "zh_hans": " 获得技能: 恶魔术士",
    "zh_hant": "賦予技能: 惡魔瑪格思"
   },
   "grants skill: discipline": {
@@ -37264,22 +37666,22 @@
   },
   "grants skill: dominate": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 支配",
+   "zh_hans": " 获得技能: 支配",
    "zh_hant": "賦予技能: 支配"
   },
   "grants skill: dreamer's path": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 幻梦者之途",
+   "zh_hans": " 获得技能: 幻梦者之途",
    "zh_hant": "賦予技能: 幻夢者之徑"
   },
   "grants skill: elemental expression": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 元素表现",
+   "zh_hans": " 获得技能: 元素表现",
    "zh_hant": "賦予技能: 元素表現"
   },
   "grants skill: elemental storm": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 元素风暴",
+   "zh_hans": " 获得技能: 元素风暴",
    "zh_hant": "賦予技能: 元素風暴"
   },
   "grants skill: elemental surge": {
@@ -37289,7 +37691,7 @@
   },
   "grants skill: encase in jade": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 青玉囚笼",
+   "zh_hans": " 获得技能: 青玉囚笼",
    "zh_hant": "賦予技能: 包覆於翠玉中"
   },
   "grants skill: explosive concoction": {
@@ -37300,7 +37702,7 @@
   },
   "grants skill: exsanguinate": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 赤炼魔光",
+   "zh_hans": " 获得技能: 赤炼魔光",
    "zh_hant": "賦予技能: 抽血"
   },
   "grants skill: feast of flesh": {
@@ -37310,7 +37712,7 @@
   },
   "grants skill: fire spell on hit": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 击中时火焰法术",
+   "zh_hans": " 获得技能: 击中时火焰法术",
    "zh_hant": "賦予技能: 擊中時火焰法術"
   },
   "grants skill: fire spell on melee hit": {
@@ -37346,27 +37748,27 @@
   },
   "grants skill: herald of chayula": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 夏乌拉之捷",
+   "zh_hans": " 获得技能: 夏乌拉之捷",
    "zh_hant": "賦予技能: 夏烏拉之捷"
   },
   "grants skill: hollow focus": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 虚空钟灵",
+   "zh_hans": " 获得技能: 虚空钟灵",
    "zh_hant": "賦予技能: 空無專注"
   },
   "grants skill: hollow form": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 虚空魅影",
+   "zh_hans": " 获得技能: 虚空魅影",
    "zh_hant": "賦予技能: 空無型態"
   },
   "grants skill: hollow resonance": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 虚空和鸣",
+   "zh_hans": " 获得技能: 虚空和鸣",
    "zh_hant": "賦予技能: 空無共鳴"
   },
   "grants skill: honourbound blade": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 荣誉之刃",
+   "zh_hans": " 获得技能: 荣誉之刃",
    "zh_hant": "賦予技能: 榮耀之劍"
   },
   "grants skill: impurity": {
@@ -37376,7 +37778,7 @@
   },
   "grants skill: inevitable agony": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 命定苦痛",
+   "zh_hans": " 获得技能: 命定苦痛",
    "zh_hant": "賦予技能: 命定苦痛"
   },
   "grants skill: infuse weapon": {
@@ -37386,27 +37788,27 @@
   },
   "grants skill: into the breach": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 投身裂隙",
+   "zh_hans": " 获得技能: 投身裂隙",
    "zh_hant": "賦予技能: 遁入裂痕"
   },
   "grants skill: into the shadows": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 遁入暗影",
+   "zh_hans": " 获得技能: 遁入暗影",
    "zh_hant": "賦予技能: 步入陰影"
   },
   "grants skill: keeper of the flame": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 守焰者",
+   "zh_hans": " 获得技能: 守焰者",
    "zh_hant": "賦予技能: 黯焰看守者"
   },
   "grants skill: kelari's deception": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 凯拉里之诡计",
+   "zh_hans": " 获得技能: 凯拉里之诡计",
    "zh_hant": "賦予技能: 克拉里的欺瞞"
   },
   "grants skill: kelari's judgement": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 凯拉里之审判",
+   "zh_hans": " 获得技能: 凯拉里之审判",
    "zh_hant": "賦予技能: 克拉里的審判"
   },
   "grants skill: kelari's judgment": {
@@ -37416,12 +37818,12 @@
   },
   "grants skill: kelari's malediction": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 凯拉里之诅咒",
+   "zh_hans": " 获得技能: 凯拉里之诅咒",
    "zh_hant": "賦予技能: 克拉里的惡言"
   },
   "grants skill: kelari, the tainted sands": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 凯拉里，污秽沙暴",
+   "zh_hans": " 获得技能: 凯拉里，污秽沙暴",
    "zh_hant": "賦予技能: 黯染飛砂．克拉里"
   },
   "grants skill: level # alchemist's boon": {
@@ -38184,7 +38586,7 @@
   },
   "grants skill: liberator's chariot": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 解放者战车",
+   "zh_hans": " 获得技能: 解放者战车",
    "zh_hant": "賦予技能: 解放者戰車"
   },
   "grants skill: life remnants": {
@@ -38209,17 +38611,17 @@
   },
   "grants skill: manifest weapon": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 显化武器",
+   "zh_hans": " 获得技能: 显化武器",
    "zh_hant": "賦予技能: 幻化武器"
   },
   "grants skill: meditate": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 凝神思",
+   "zh_hans": " 获得技能: 凝神思",
    "zh_hant": "賦予技能: 冥想"
   },
   "grants skill: mirage deadeye": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 蜃影神射",
+   "zh_hans": " 获得技能: 蜃影神射",
    "zh_hant": "賦予技能: 幻影銳眼"
   },
   "grants skill: mirror of refraction": {
@@ -38229,27 +38631,27 @@
   },
   "grants skill: moment of vulnerability": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 脆弱瞬间",
+   "zh_hans": " 获得技能: 脆弱瞬间",
    "zh_hant": "賦予技能: 可趁之刻"
   },
   "grants skill: navira's fracturing": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 纳薇拉之裂",
+   "zh_hans": " 获得技能: 纳薇拉之裂",
    "zh_hant": "賦予技能: 納維拉的封凍"
   },
   "grants skill: navira's oasis": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 纳薇拉之绿洲",
+   "zh_hans": " 获得技能: 纳薇拉之绿洲",
    "zh_hant": "賦予技能: 納維拉的綠洲"
   },
   "grants skill: navira's well": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 纳薇拉之井",
+   "zh_hans": " 获得技能: 纳薇拉之井",
    "zh_hant": "賦予技能: 納維拉的水井"
   },
   "grants skill: navira, the last mirage": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 纳薇拉，终末幻影",
+   "zh_hans": " 获得技能: 纳薇拉，终末幻影",
    "zh_hant": "賦予技能: 最終幻象．納維拉"
   },
   "grants skill: parry": {
@@ -38289,12 +38691,12 @@
   },
   "grants skill: pyromantic pact": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 纵火之契",
+   "zh_hans": " 获得技能: 纵火之契",
    "zh_hant": "賦予技能: 火占誓約"
   },
   "grants skill: queen's procession": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 女王冲锋",
+   "zh_hans": " 获得技能: 女王冲锋",
    "zh_hant": "賦予技能: 女王進軍"
   },
   "grants skill: raise shield": {
@@ -38304,22 +38706,22 @@
   },
   "grants skill: ritual sacrifice": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 秘法奉献",
+   "zh_hans": " 获得技能: 秘法奉献",
    "zh_hant": "賦予技能: 儀式獻祭"
   },
   "grants skill: ruzhan's fury": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 鲁詹之怒火",
+   "zh_hans": " 获得技能: 鲁詹之怒火",
    "zh_hant": "賦予技能: 魯兹安的怒火"
   },
   "grants skill: ruzhan's gambit": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 鲁詹之布局",
+   "zh_hans": " 获得技能: 鲁詹之布局",
    "zh_hant": "賦予技能: 魯兹安的豪賭"
   },
   "grants skill: ruzhan's reckoning": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 鲁詹之清算",
+   "zh_hans": " 获得技能: 鲁詹之清算",
    "zh_hant": "賦予技能: 魯兹安的清算"
   },
   "grants skill: ruzhan's trap": {
@@ -38329,12 +38731,12 @@
   },
   "grants skill: ruzhan, the blazing sword": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 鲁詹，炽焰之剑",
+   "zh_hans": " 获得技能: 鲁詹，炽焰之剑",
    "zh_hant": "賦予技能: 赤炎利劍．魯兹安"
   },
   "grants skill: scapegoat": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 替罪羔羊",
+   "zh_hans": " 获得技能: 替罪羔羊",
    "zh_hant": "賦予技能: 替死鬼"
   },
   "grants skill: shard of winter": {
@@ -38365,7 +38767,7 @@
   },
   "grants skill: sorcery ward": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 元素结界",
+   "zh_hans": " 获得技能: 元素结界",
    "zh_hant": "賦予技能: 巫術護盾"
   },
   "grants skill: spear throw": {
@@ -38385,37 +38787,37 @@
   },
   "grants skill: summon infernal hound": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 召唤炽焰猎犬",
+   "zh_hans": " 获得技能: 召唤炽焰猎犬",
    "zh_hant": "賦予技能: 召喚獄炎獵犬"
   },
   "grants skill: summon squire": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 召唤侍从",
+   "zh_hans": " 获得技能: 召唤侍从",
    "zh_hant": "賦予技能: 召喚侍從"
   },
   "grants skill: supporting fire": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 支援火力",
+   "zh_hans": " 获得技能: 支援火力",
    "zh_hant": "賦予技能: 支援火力"
   },
   "grants skill: temper weapon": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 淬炼武器",
+   "zh_hans": " 获得技能: 淬炼武器",
    "zh_hant": "賦予技能: 鍛鍊武器"
   },
   "grants skill: temporal rift": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 时空裂隙",
+   "zh_hans": " 获得技能: 时空裂隙",
    "zh_hant": "賦予技能: 時空裂隙"
   },
   "grants skill: time freeze": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 时间冻结",
+   "zh_hans": " 获得技能: 时间冻结",
    "zh_hant": "賦予技能: 時間凍結"
   },
   "grants skill: time snap": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 时间捕捉",
+   "zh_hans": " 获得技能: 时间捕捉",
    "zh_hant": "賦予技能: 時間短縮"
   },
   "grants skill: transience": {
@@ -38425,7 +38827,7 @@
   },
   "grants skill: unbound avatar": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 不羁化身",
+   "zh_hans": " 获得技能: 不羁化身",
    "zh_hant": "賦予技能: 無縛化身"
   },
   "grants skill: unleash": {
@@ -38435,17 +38837,17 @@
   },
   "grants skill: virtuous barrier": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 美德壁垒",
+   "zh_hans": " 获得技能: 美德壁垒",
    "zh_hant": "賦予技能: 高尚禦盾"
   },
   "grants skill: vivid stampede": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 雄鹿践踏",
+   "zh_hans": " 获得技能: 雄鹿践踏",
    "zh_hant": "賦予技能: 靈現奔竄"
   },
   "grants skill: void illusion": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 虚空幻影",
+   "zh_hans": " 获得技能: 虚空幻影",
    "zh_hant": "賦予技能: 虛空幻象"
   },
   "grants skill: volatile dead": {
@@ -38455,7 +38857,7 @@
   },
   "grants skill: wild protector": {
    "source": "poe2db-tree",
-   "zh_hans": "获得技能: 野性守护",
+   "zh_hans": " 获得技能: 野性守护",
    "zh_hant": "賦予技能: 荒野守護"
   },
   "grants summon greater harbinger of brutality skill": {
@@ -38545,6 +38947,11 @@
    "zh_hans": "绿色：移动中使用技能的移动速度惩罚总降 #%",
    "zh_hant": "綠色：移動時使用技能會有#%更少移動速度懲罰"
   },
+  "green: shock": {
+   "source": "poe2db-tree",
+   "zh_hans": "绿色：感电",
+   "zh_hant": "綠色： 感電"
+  },
   "grenade skills fire # additional projectiles": {
    "zh_hans": "榴弹技能发射 # 个额外投射物",
    "zh_hant": "擲彈技能發射額外#個投射物"
@@ -38563,6 +38970,11 @@
   "grenade skills have # cooldown uses": {
    "zh_hans": "榴弹技能拥有 +# 次冷却使用次数",
    "zh_hant": "擲彈技能有+#次冷卻使用次數"
+  },
+  "grenade skills require consuming # mana flask charges": {
+   "source": "poe2db-tree",
+   "zh_hans": "榴弹技能需要消耗 # 点魔力药剂充能",
+   "zh_hant": "擲彈技能會需求#魔力藥劑充能"
   },
   "grenades have #% chance to activate a second time": {
    "zh_hans": "榴弹有 #% 的几率再次激活",
@@ -39354,6 +39766,11 @@
    "zh_hant": "當你處於冰緩狀態時，對你的擊中暴擊機率增加#%",
    "zh_hant_source": "ee2"
   },
+  "hits against you have #% more critical damage bonus": {
+   "source": "poe2db-tree",
+   "zh_hans": "对你造成的击中暴击伤害加成总增 #%",
+   "zh_hant": "對你的擊中有 #% 更多暴擊傷害加成"
+  },
   "hits against you have #% reduced critical damage bonus": {
    "zh_hans": "对你的击中的暴击伤害加成降低 #%",
    "zh_hant": "對你的擊中減少#%暴擊傷害加成"
@@ -39415,6 +39832,11 @@
    "zh_hans": "主手装备时，击中时不会移除被招架减益",
    "zh_hant": "在主手時，擊中不會移除受招架減益效果"
   },
+  "hits from your sand disks inflict # wind blade": {
+   "source": "poe2db-tree",
+   "zh_hans": "你的沙盘击中时会施加 # 层疾风刃",
+   "zh_hant": "你沙盤的擊中會施加#疾風刀刃"
+  },
   "hits from your sand disks inflict # wind blades": {
    "source": "poe2db-uniques",
    "zh_hans": "你的沙盘击中时会施加 # 层疾风刃",
@@ -39461,6 +39883,11 @@
    "zh_hans": "击中忽略被定身敌人怪物的物理减伤",
    "zh_hant": "擊中會無視被釘身敵方怪物的物理傷害減免"
   },
+  "hits taken while sprinting only cause #% heavy stun buildup": {
+   "source": "poe2db-tree",
+   "zh_hans": "冲刺时受到的击中只会造成 #% 的重度晕眩积蓄值",
+   "zh_hant": "於衝刺期間承受的擊中僅會造成 #% 沉重暈眩累積"
+  },
   "hits that deal cold damage remove cold exposure and inflict fire exposure": {
    "source": "i18n-zh_TW",
    "zh_hans": "造成冰冷傷害的擊中會移除冰冷曝曬並施加火焰曝曬",
@@ -39505,6 +39932,11 @@
    "source": "poe2db-uniques",
    "zh_hans": "击中传奇目标并施加风刃时会施加 +# 层风刃",
    "zh_hant": "會施加疾風刀刃的擊中會為傳奇目標施加+#把疾風刀刃"
+  },
+  "hits with empowered attacks impale": {
+   "source": "poe2db-tree",
+   "zh_hans": "强化攻击击中时施加 1 次穿刺",
+   "zh_hant": "賦能攻擊的擊中會穿刺"
   },
   "hits with this weapon always ignite targets that are on full life": {
    "source": "poe2db-uniques",
@@ -39683,6 +40115,11 @@
    "zh_hant": "如果你會獲得一顆耐力球，改為由你存在中的友方獲得該能量球",
    "zh_hant_source": "i18n-zh_TW"
   },
+  "if you would lose energy shield or life from taking damage, reserve that much nightguard instead if able": {
+   "source": "poe2db-tree",
+   "zh_hans": "若你会因受到伤害而损失能量护盾或生命，如果可能，则改为保留等量的夜卫",
+   "zh_hant": "若你因承受傷害而即將失去能量護盾或生命，則改為在允許時保留等量的夜衛"
+  },
   "ignite inflicted with fire spells deals chaos damage instead of fire damage": {
    "source": "poe2db-tree",
    "zh_hans": "火焰法术施加的点燃造成混沌伤害而非火焰伤害",
@@ -39725,7 +40162,7 @@
    "zh_hant": "加快#%你施加於被致盲目標上的點燃造成傷害的速度"
   },
   "ignites you inflict spread to other enemies that": {
-   "source": "poe2db-uniques",
+   "source": "poe2db-tree",
    "zh_hans": "你施加的点燃会扩散至"
   },
   "ignites you inflict spread to other enemies that stay within # metres for # second": {
@@ -39791,7 +40228,7 @@
    "zh_hant": "若你插槽中的藍色輔助寶石數量最多，免疫冰緩"
   },
   "immune to corrupted blood": {
-   "source": "i18n-zh_TW",
+   "source": "poe2db-tree",
    "zh_hans": "免疫腐化之血",
    "zh_hant": "免疫腐化之血"
   },
@@ -40025,9 +40462,9 @@
    "zh_hant": "對流血幅度的增減同時套用至鮮血地面的持續傷害"
   },
   "increases and reductions to mana regeneration rate also": {
-   "source": "poe2db-uniques",
-   "zh_hans": "魔力再生率的增幅与减益也作用于",
-   "zh_hant": "魔力回復率增減也會"
+   "source": "poe2db-tree",
+   "zh_hans": "魔力回复速度的提高和降低同样",
+   "zh_hant": "對魔力回復的增減同時"
   },
   "increases and reductions to mana regeneration rate also apply to energy shield recharge rate": {
    "source": "tencent-trade",
@@ -40375,7 +40812,7 @@
   },
   "invocation skills instead trigger spells every # seconds": {
    "source": "poe2db-tree",
-   "zh_hans": "祈求技能改为每 # 秒触发法术",
+   "zh_hans": "咒祈技能改为每 # 秒触发法术",
    "zh_hant": "祈願技能改為每#秒觸發法術"
   },
   "invocation spells have #% increased critical damage bonus": {
@@ -40721,7 +41158,7 @@
    "zh_hant": "生命偷取會依據你的元素傷害以及物理傷害進行恢復"
   },
   "life leech recovers based on your fire damage as well as physical damage": {
-   "source": "poe2db-uniques",
+   "source": "poe2db-tree",
    "zh_hans": "生命偷取回复量由你的火焰伤害和物理伤害决定",
    "zh_hant": "偷取恢復量會基於你的火焰和物理傷害"
   },
@@ -41087,6 +41524,11 @@
    "zh_hans": "魔力消耗翻倍",
    "zh_hant": "魔力消耗加倍"
   },
+  "mana flask effects are not removed when unreserved mana is filled if used while on low mana": {
+   "source": "poe2db-tree",
+   "zh_hans": "若在低魔时使用，未保留的魔力全满时不移除魔力药剂效果",
+   "zh_hant": "若在貧魔狀態下使用，魔力藥劑的效果不會於未保留的魔力被填滿時移除"
+  },
   "mana flasks also recover life": {
    "source": "poe2db-tree",
    "zh_hans": "魔力药剂也会回复生命",
@@ -41095,6 +41537,21 @@
   "mana flasks gain # charges per second": {
    "zh_hans": "魔力药剂每秒获得 # 次充能",
    "zh_hant": "魔力藥劑每秒獲得#充能"
+  },
+  "mana flasks gain # charges per second while they have less than # charges": {
+   "order": {
+    "zh_hans": [
+     1,
+     0
+    ],
+    "zh_hant": [
+     1,
+     0
+    ]
+   },
+   "source": "poe2db-tree",
+   "zh_hans": "魔力药剂在充能少于 # 时，每秒获得 # 点充能",
+   "zh_hant": "若魔力藥劑擁有少於#個充能，則每秒獲得#充能"
   },
   "mana flasks used while on low mana apply recovery instantly": {
    "source": "tencent-trade",
@@ -41728,9 +42185,14 @@
    "zh_hans": "召唤生物造成的物理伤害降低 #%",
    "zh_hant": "召喚物減少#%造成的物理傷害"
   },
+  "minions gain #% increased movement speed if they have dealt a critical hit recently": {
+   "source": "poe2db-tree",
+   "zh_hans": "若召唤生物近期内造成暴击，其移动速度提高 #%",
+   "zh_hant": "若召喚物近期造成暴擊，其增加#%移動速度"
+  },
   "minions gain #% of elemental damage as extra chaos damage": {
    "source": "poe2db-tree",
-   "zh_hans": "召唤生物获得额外混沌伤害，其数值等同于元素伤害的 #%",
+   "zh_hans": "召唤生物获得等同于#%元素伤害的额外混沌伤害",
    "zh_hant": "召喚物獲得#%元素傷害的額外混沌傷害"
   },
   "minions gain #% of physical damage as chaos damage": {
@@ -41749,6 +42211,11 @@
    "zh_hans": "召唤生物获得相当于物理伤害 #% 的额外闪电伤害",
    "zh_hant": "召喚物獲得等同於其物理傷害#%的額外閃電傷害",
    "zh_hant_source": "ee2"
+  },
+  "minions gain #% reduced movement speed if they have dealt a critical hit recently": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "若召唤生物近期内造成暴击，其移动速度降低 #%",
+   "zh_hant": "若召喚物近期造成暴擊，其減少#%移動速度"
   },
   "minions have # to accuracy rating": {
    "source": "i18n-zh_TW",
@@ -41987,7 +42454,7 @@
   "minions recoup #% of damage taken as life": {
    "source": "poe2db-tree",
    "zh_hans": "召唤生物所受伤害的 #% 吸纳为生命",
-   "zh_hant": "召喚物將承受傷害的#%補償為生命"
+   "zh_hant": "召喚物會將#%的承受傷害補償為生命"
   },
   "minions recover #% of their maximum life when they block": {
    "source": "i18n-zh_TW",
@@ -42081,6 +42548,11 @@
    "zh_hans": "招架时，晕眩积蓄的修正改为作用于冻结积蓄",
    "zh_hant": "招架的暈眩累積加成改為套用至冰凍累積",
    "zh_hant_source": "poe2db"
+  },
+  "modifiers which add a percentage of maximum energy shield to your stun or ailment threshold add a percentage of maximum mana to your stun or ailment threshold instead": {
+   "source": "poe2db-tree",
+   "zh_hans": "为你的晕眩或异常状态阈值添加能量护盾上限百分比的词缀，改为添加魔力上限百分比",
+   "zh_hant": "會施加一定比例能量護盾至你的暈眩或異常狀態門檻的詞綴，會改為施加一定比例的最大魔力至你的暈眩或異常狀態門檻"
   },
   "modifiers which make ignite deal damage faster also affect how quickly it spreads": {
    "source": "poe2db-uniques",
@@ -42421,6 +42893,11 @@
    "zh_hans": "位移技能不能造成物理傷害",
    "zh_hant": "位移技能不能造成物理傷害"
   },
+  "movement speed bonus from sprinting is halved": {
+   "source": "poe2db-tree",
+   "zh_hans": "冲刺提供的移动速度加成减半",
+   "zh_hant": "來自衝刺的移動速度加成減半"
+  },
   "movement speed cannot be modified to below base value": {
    "source": "i18n-zh_TW",
    "zh_hans": "你的移動速度加成不會讓你降至基礎速度以下",
@@ -42519,6 +42996,11 @@
    "source": "poe2db-tree",
    "zh_hans": "无法造成暴击",
    "zh_hant": "無法造成暴擊"
+  },
+  "nightguard reservation lasts for # seconds": {
+   "source": "poe2db-tree",
+   "zh_hans": "夜卫保留持续 # 秒",
+   "zh_hant": "夜禦保留持續#秒"
   },
   "no charge requirement for placing totems": {
    "source": "poe2db-tree",
@@ -42744,10 +43226,20 @@
    "zh_hans": "魔力藥劑的非立即性恢復也會套用於生命",
    "zh_hant": "魔力藥劑的非立即性恢復也會套用於生命"
   },
-  "non-keystone passive skills in medium radius of allocated keystone passive skills can be allocated without being connected to your tree": {
+  "non-instant skills with cooldowns have # cooldown use": {
    "source": "poe2db-tree",
-   "zh_hans": "已配置的钥石天赋的中等范围内的非钥石天赋无需连接到你的天赋树即可配置",
+   "zh_hans": "非立即生效的冷却技能的冷却使用次数 #",
+   "zh_hant": "有冷卻時間的非立即技能有#次冷卻使用次數"
+  },
+  "non-keystone passive skills in medium radius of allocated keystone passive skills can be allocated without being connected to your tree": {
+   "source": "i18n-zh_TW",
+   "zh_hans": "天賦樹中在已配置的關鍵天賦中型範圍內未連結的非關鍵天賦仍然可以配置",
    "zh_hant": "天賦樹中在已配置的關鍵天賦中型範圍內未連結的非關鍵天賦仍然可以配置"
+  },
+  "non-keystone passive skills in very large radius of allocated keystone passive skills can be allocated without being connected to your tree": {
+   "source": "poe2db-tree",
+   "zh_hans": "位于已配置的基石天赋极大范围内的非基石天赋，无需与天赋树相连即可配置",
+   "zh_hant": "天賦樹中在已配置的關鍵天賦非常大型範圍內未連結的非關鍵天賦仍然可以配置"
   },
   "non-minion skills have #% less reservation efficiency": {
    "source": "poe2db-tree",
@@ -42756,7 +43248,8 @@
   },
   "non-necrotic poison you inflict has #% chance to be re-inflicted as necrotic poison after expiring, with an unscalable duration of # seconds": {
    "source": "poe2db-tree",
-   "zh_hans": "你施加的非腐化中毒在失效后有 #% 的几率重新施加为腐化中毒，持续 # 秒且不可增幅"
+   "zh_hans": "你施加的非腐化中毒在失效后有 #% 的几率重新施加为腐化中毒，持续 # 秒且不可增幅",
+   "zh_hant": "你所施加的非壞死中毒有#%機率於消逝後被再次以壞死劇毒的方式重新施加，其擁有無法被加成的 # 秒持續時間"
   },
   "non-persistent area fire skills are detonators": {
    "source": "poe2db-tree",
@@ -43879,7 +44372,7 @@
   },
   "offering skills have #% reduced duration": {
    "source": "poe2db-tree",
-   "zh_hans": "奉献技能的持续时间降低 #%",
+   "zh_hans": "奉献技能的持续时间缩短 #%",
    "zh_hant": "奉獻技能減少#%持續時間"
   },
   "offerings cannot be damaged if they have been created recently": {
@@ -44023,22 +44516,22 @@
   },
   "opening blows deal #% increased damage": {
    "source": "poe2db-tree",
-   "zh_hans": "起手重击造成的伤害提高 #%",
+   "zh_hans": "起手打击造成的伤害提高 #%",
    "zh_hant": "增加#%起手打擊傷害"
   },
   "opening blows deal #% reduced damage": {
    "source": "poe2db-tree-opposite",
-   "zh_hans": "起手重击造成的伤害降低 #%",
+   "zh_hans": "起手打击造成的伤害降低 #%",
    "zh_hant": "減少#%起手打擊傷害"
   },
   "opening blows have #% increased critical damage bonus": {
    "source": "poe2db-tree",
-   "zh_hans": "起手重击的暴击伤害加成提高 #%",
+   "zh_hans": "起手打击的暴击伤害加成提高 #%",
    "zh_hant": "增加#%起手打擊的暴擊傷害加成"
   },
   "opening blows have #% reduced critical damage bonus": {
    "source": "poe2db-tree-opposite",
-   "zh_hans": "起手重击的暴击伤害加成降低 #%",
+   "zh_hans": "起手打击的暴击伤害加成降低 #%",
    "zh_hant": "減少#%起手打擊的暴擊傷害加成"
   },
   "orb skills have # to limit": {
@@ -45087,7 +45580,7 @@
   "rallies for #% of weapon damage": {
    "source": "poe2db-uniques",
    "zh_hans": "获得相当于武器伤害 #% 的奋威",
-   "zh_hant": "號召#%武器傷害"
+   "zh_hant": "集結#%武器傷害"
   },
   "rampage": {
    "source": "i18n-zh_TW",
@@ -45342,6 +45835,11 @@
    "source": "tencent-trade",
    "zh_hans": "魔力在击败敌人时恢复 #% (珠宝)"
   },
+  "recover #% of maximum mana on kill against enemies affected by necrotic poison": {
+   "source": "poe2db-tree",
+   "zh_hans": "击败受腐化毒素影响的敌人时，回复 #% 魔力上限",
+   "zh_hant": "擊殺被壞死劇毒影響的敵人時，恢復#%最大魔力"
+  },
   "recover #% of maximum mana when a charm is used": {
    "source": "tencent-trade",
    "zh_hans": "使用咒符时回复 #% 魔力",
@@ -45433,6 +45931,11 @@
    "source": "poe2db-tree",
    "zh_hans": "红色：对你的击中没有暴击伤害加成",
    "zh_hant": "紅色：對你的擊中傷害無暴擊傷害加成"
+  },
+  "red: ignite": {
+   "source": "poe2db-tree",
+   "zh_hans": "红色：点燃",
+   "zh_hant": "紅色：點燃"
   },
   "reflects # physical damage to attackers on block": {
    "source": "i18n-zh_TW",
@@ -45802,6 +46305,11 @@
    "zh_hans": "你创造的残片在被收集 # 秒后重新出现一次",
    "zh_hant": "你創造的痕跡在撿拾後#秒會再出現一次"
   },
+  "remove a curse after channelling for # seconds": {
+   "source": "poe2db-tree",
+   "zh_hans": "持续吟唱 #秒则最多移除 1 个诅咒",
+   "zh_hant": "引導#秒後移除1個詛咒"
+  },
   "remove a curse on you when you use a mana flask": {
    "source": "poe2db-tree",
    "zh_hans": "使用魔力药剂时也会移除 1 个诅咒",
@@ -45858,6 +46366,11 @@
    "source": "poe2db-tree",
    "zh_hans": "使用战吼时移除点燃",
    "zh_hant": "你戰吼時會移除點燃"
+  },
+  "remove poison on you when you use a life flask": {
+   "source": "poe2db-tree",
+   "zh_hans": "使用生命药剂时移除中毒",
+   "zh_hant": "當你使用魔力藥劑時移除中毒"
   },
   "remove shock on you when you use a mana flask": {
    "source": "poe2db-tree",
@@ -45923,6 +46436,11 @@
    "zh_hans": "若你在场时没有敌人，使用该弓造成的可重复攻击会重复 +# 次",
    "zh_hant": "若你的存在範圍內沒有敵人，以此弓造成的可重複攻擊會重複+#次"
   },
+  "repeatable spells have #% chance to repeat an additional time": {
+   "source": "poe2db-tree",
+   "zh_hans": "可重复的法术有 #% 的几率重复",
+   "zh_hant": "可重複的法術有#%機率重複"
+  },
   "require # additional enemies to be surrounded": {
    "source": "tencent-trade",
    "zh_hans": "被包围需要的敌人增加 # 名",
@@ -45935,6 +46453,11 @@
    "zh_hant": "視為被包圍的敵人需求數量減少#個"
   },
   "requires no charge to use": {
+   "source": "poe2db-uniques",
+   "zh_hans": "使用时无需充能",
+   "zh_hant": "不需充能即可使用"
+  },
+  "requires no charge to use cannot be used more than once per second": {
    "source": "poe2db-uniques",
    "zh_hans": "使用时无需充能",
    "zh_hant": "不需充能即可使用"
@@ -46142,6 +46665,11 @@
    "zh_hans": "你献祭 #% 的魔力并使其偷取等量的魔力",
    "zh_hant": "你獻祭#%的魔力，而隊伍成員會偷取該魔力"
   },
+  "sacrifice #% of maximum energy shield when you cast a spell": {
+   "source": "poe2db-tree",
+   "zh_hans": "你施放法术时，献祭能量护盾上限的 #%",
+   "zh_hant": "當你施放法術時，犧牲#%最大能量護盾"
+  },
   "sacrifice #% of maximum life to gain half that much runic ward when you attack": {
    "source": "poe2db-uniques",
    "zh_hans": "你攻击时，献祭 #% 生命上限以获得等同于其一半的符文结界",
@@ -46272,10 +46800,40 @@
    "zh_hans": "封印技能获得封印的频率降低 #%",
    "zh_hant": "減少#%被封印的技能獲取封印的頻率"
   },
+  "second trap: #% chance for damage with hits to be lucky": {
+   "source": "poe2db-tree",
+   "zh_hans": "第二个陷阱：击中伤害有 #% 的几率为幸运",
+   "zh_hant": "第二個陷阱：#%機率使擊中傷害很幸運"
+  },
+  "second trap: #% increased immobilisation buildup": {
+   "source": "poe2db-tree",
+   "zh_hans": "第二个陷阱：不可移动积蓄值提高 #%",
+   "zh_hant": "第二個陷阱：增加#%禁錮累積"
+  },
+  "second trap: #% reduced immobilisation buildup": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "第二个陷阱：不可移动积蓄值降低 #%",
+   "zh_hant": "第二個陷阱：減少#%禁錮累積"
+  },
+  "second trap: #% surpassing chance to rearm": {
+   "source": "poe2db-tree",
+   "zh_hans": "第二个陷阱：重新武装的溢出几率 #%",
+   "zh_hant": "第二個陷阱：#%滿溢機率再次武裝"
+  },
+  "select # free weapon mastery for each weapon set": {
+   "source": "poe2db-tree",
+   "zh_hans": "每个武器组可免费选择 # 项武器专精",
+   "zh_hant": "每組武器套裝能選擇 # 個免費的武器精通"
+  },
   "select a clever trick learned in your youth": {
    "source": "poe2db-tree",
    "zh_hans": "选择一个你年少时习得的巧妙技巧",
    "zh_hant": "選擇一個在年少時習得的伎倆"
+  },
+  "select a skill learned from your time with a warband": {
+   "source": "poe2db-tree",
+   "zh_hans": "选择一个你在战团期间习得的技能",
+   "zh_hant": "選擇一項你過往自軍團習得的技能"
   },
   "select a warband to reveal new passive skills": {
    "source": "poe2db-tree",
@@ -46308,12 +46866,12 @@
   },
   "shapeshift skills have #% increased skill effect duration": {
    "source": "poe2db-tree",
-   "zh_hans": "变形技能的技能效果持续时间提高 #%",
+   "zh_hans": "变形技能的技能效果持续时间延长 #%",
    "zh_hant": "變形技能增加#%技能持續時間"
   },
   "shapeshift skills have #% reduced skill effect duration": {
    "source": "poe2db-tree-opposite",
-   "zh_hans": "变形技能的技能效果持续时间降低 #%",
+   "zh_hans": "变形技能的技能效果持续时间缩短 #%",
    "zh_hant": "變形技能減少#%技能持續時間"
   },
   "share charges with allies in your presence": {
@@ -46413,7 +46971,7 @@
   "skills deal #% increased damage per connected red support gem": {
    "source": "poe2db-tree",
    "zh_hans": "技能每连接一个红色辅助宝石使其造成的伤害提高 #%",
-   "zh_hant": "增加#%每個連接的紅色輔助寶石使技能傷害"
+   "zh_hant": "每個連接的紅色輔助寶石都會增加#%技能傷害"
   },
   "skills deal #% more damage for each warcry empowering them": {
    "source": "i18n-zh_TW",
@@ -46428,7 +46986,7 @@
   "skills deal #% reduced damage per connected red support gem": {
    "source": "poe2db-tree-opposite",
    "zh_hans": "技能每连接一个红色辅助宝石使其造成的伤害降低 #%",
-   "zh_hant": "減少#%每個連接的紅色輔助寶石使技能傷害"
+   "zh_hant": "每個連接的紅色輔助寶石都會減少#%技能傷害"
   },
   "skills detonated by detonators deal #% more damage": {
    "source": "poe2db-tree",
@@ -46590,12 +47148,12 @@
   "skills have #% increased critical hit chance per connected blue support gem": {
    "source": "poe2db-tree",
    "zh_hans": "技能每连接一个蓝色辅助宝石使其的暴击率提高 #%",
-   "zh_hant": "增加#%每個連接的藍色輔助寶石使技能暴擊率"
+   "zh_hant": "每個連接的藍色輔助寶石都會增加#%技能暴擊率"
   },
   "skills have #% increased skill speed per connected green support gem": {
    "source": "poe2db-tree",
    "zh_hans": "技能每连接一个绿色辅助宝石使其的技能速度提高 #%",
-   "zh_hant": "增加#%每個連接的綠色輔助寶石使技能技能速度"
+   "zh_hant": "每個連接的綠色輔助寶石都會增加#%技能速度"
   },
   "skills have #% longer perfect timing window during effect": {
    "source": "tencent-trade",
@@ -46606,12 +47164,12 @@
   "skills have #% reduced critical hit chance per connected blue support gem": {
    "source": "poe2db-tree-opposite",
    "zh_hans": "技能每连接一个蓝色辅助宝石使其的暴击率降低 #%",
-   "zh_hant": "減少#%每個連接的藍色輔助寶石使技能暴擊率"
+   "zh_hant": "每個連接的藍色輔助寶石都會減少#%技能暴擊率"
   },
   "skills have #% reduced skill speed per connected green support gem": {
    "source": "poe2db-tree-opposite",
    "zh_hans": "技能每连接一个绿色辅助宝石使其的技能速度降低 #%",
-   "zh_hant": "減少#%每個連接的綠色輔助寶石使技能技能速度"
+   "zh_hant": "每個連接的綠色輔助寶石都會減少#%技能速度"
   },
   "skills have a #% chance to not consume glory": {
    "source": "tencent-trade",
@@ -46741,6 +47299,11 @@
    "zh_hans": "产生裂缝的技能持续时间延长 #%",
    "zh_hant": "增加#%會創造裂隙技能的持續時間"
   },
+  "skills which create fissures have #% reduced duration": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "产生裂缝的技能持续时间缩短 #%",
+   "zh_hant": "減少#%會創造裂隙技能的持續時間"
+  },
   "skills which create fissures have a #% chance to create an additional fissure": {
    "zh_hans": "生成裂缝的技能有 #% 几率生成一道额外裂缝",
    "zh_hant": "創造裂縫的技能有#%機率創造額外一道裂縫"
@@ -46811,6 +47374,11 @@
    "source": "poe2db-tree-opposite",
    "zh_hans": "你亲自使用的猛击技能使余震的效果范围降低 #%",
    "zh_hant": "你所使用的重擊技能減少#%餘震範圍效果"
+  },
+  "slams have #% chance to cause an additional aftershock": {
+   "source": "poe2db-tree",
+   "zh_hans": "猛击有 #% 的几率额外造成一次余震",
+   "zh_hant": "重擊擁有#%機率造成額外一次餘震"
   },
   "slaying rare monsters in map pauses the delirium mirror timer for # second": {
    "source": "tencent-trade",
@@ -47978,9 +48546,9 @@
    "zh_hant": "法術的投射物以環狀射出"
   },
   "spells for which this sacrifice was fully made deal #% more damage": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "完整進行此獻祭的法術造成 #% 更多傷害",
-   "zh_hant": "完整進行此獻祭的法術造成 #% 更多傷害"
+   "source": "poe2db-tree",
+   "zh_hans": "完全献祭后，该法术造成的伤害总增 #%",
+   "zh_hant": "犧牲完成後該法術造成#%更多傷害"
   },
   "spells gain #% of damage as extra chaos damage": {
    "zh_hans": "法术获得 #% 的伤害作为额外混沌伤害",
@@ -48046,6 +48614,10 @@
    "source": "poe2db-tree",
    "zh_hans": "雄鹿每跃击一次，感电强度总增 #%",
    "zh_hant": "公鹿每次躍擊擁有#%更多感電幅度"
+  },
+  "stay within # metres for # seconds": {
+   "source": "poe2db-tree",
+   "zh_hans": "在 # 米范围内停留 # 秒的其他敌人身上"
   },
   "steal power, frenzy, and endurance charges on hit": {
    "source": "i18n-zh_TW",
@@ -48381,6 +48953,11 @@
    "zh_hans": "被投射物摧毁的风暴会释放一次雪球新星",
    "zh_hant": "被投射物破壞的風暴會在其範圍內的敵人腳下觸發冰霜重擊"
   },
+  "tempests no longer copy projectiles": {
+   "source": "poe2db-tree",
+   "zh_hans": "风暴无法复制投射物",
+   "zh_hant": "風暴無法複製投射物"
+  },
   "temporal chains has no reservation if cast as an aura": {
    "source": "i18n-zh_TW",
    "zh_hans": "若時空鎖鏈以光環施放沒有保留",
@@ -48476,6 +49053,26 @@
    "source": "i18n-zh_TW",
    "zh_hans": "你可以放置的旗幟數量沒有上限",
    "zh_hant": "你可以放置的旗幟數量沒有上限"
+  },
+  "third trap: #% chance for damage with hits to be lucky": {
+   "source": "poe2db-tree",
+   "zh_hans": "第三个陷阱：击中伤害有 #% 的几率为幸运",
+   "zh_hant": "第三個陷阱：#%機率使擊中傷害很幸運"
+  },
+  "third trap: #% increased magnitude of non-damaging ailments": {
+   "source": "poe2db-tree",
+   "zh_hans": "第三个陷阱：非伤害性异常状态强度提高 #%",
+   "zh_hant": "第三個陷阱：增加#%非傷害型異常狀態的幅度"
+  },
+  "third trap: #% reduced magnitude of non-damaging ailments": {
+   "source": "poe2db-tree-opposite",
+   "zh_hans": "第三个陷阱：非伤害性异常状态强度降低 #%",
+   "zh_hant": "第三個陷阱：減少#%非傷害型異常狀態的幅度"
+  },
+  "third trap: #% surpassing chance to rearm": {
+   "source": "poe2db-tree",
+   "zh_hans": "第三个陷阱：重新武装的溢出几率 #%",
+   "zh_hant": "第三個陷阱：#%滿溢機率再次武裝"
   },
   "this flask cannot be used but applies its effect constantly": {
    "source": "tencent-trade",
@@ -48695,6 +49292,16 @@
    "zh_hans": "陷阱有 #% 溢出几率重新武装",
    "zh_hant": "陷阱有#%滿溢機率會於觸發後再次武裝"
   },
+  "traps triggered by breaking stealth gain bonuses based on order triggered:": {
+   "source": "poe2db-tree",
+   "zh_hans": "因打破潜行状态而触发的陷阱会根据触发顺序获得加成：",
+   "zh_hant": "由脫離潛行所觸發的的陷阱會根據其觸發的順序獲得加成："
+  },
+  "traps triggered by breaking stealth grant bonuses to the skills they trigger based on order triggered:": {
+   "source": "poe2db-tree",
+   "zh_hans": "因打破潜行状态而触发的陷阱会根据触发顺序为其触发的技能提供加成：",
+   "zh_hant": "由脫離潛行所觸發的的陷阱會根據其觸發的順序使其觸發的技能獲得加成："
+  },
   "treat cold damage as though it was physical for determining impale magnitude": {
    "source": "poe2db-uniques",
    "zh_hans": "计算穿刺强度时，将冰霜伤害视作物理伤害",
@@ -48894,6 +49501,11 @@
    "zh_hans": "亡灵召唤生物无法被击败",
    "zh_hant": "不死召喚物無法被擊殺"
   },
+  "unique bosses drop prospero's coins when slain": {
+   "source": "poe2db-tree",
+   "zh_hans": "传奇首领被击败时掉落普洛斯彼罗的硬币",
+   "zh_hant": "傳奇頭目會於被擊殺時掉落普洛斯彼羅之幣"
+  },
   "unique monsters have # additional rare modifier": {
    "source": "tencent-trade",
    "zh_hans": "传奇怪物额外具有 # 个词缀",
@@ -48907,18 +49519,23 @@
   },
   "unique tamed beasts have #% increased movement speed": {
    "source": "poe2db-tree",
-   "zh_hans": "传奇驯服野兽的增加移动速度 #%",
+   "zh_hans": "传奇驯服野兽的移动速度提高 #%",
    "zh_hant": "增加#%傳奇被馴服野獸的移動速度"
   },
   "unique tamed beasts have #% reduced movement speed": {
    "source": "poe2db-tree-opposite",
-   "zh_hans": "传奇驯服野兽的减少移动速度 #%",
+   "zh_hans": "传奇驯服野兽的移动速度降低 #%",
    "zh_hant": "減少#%傳奇被馴服野獸的移動速度"
   },
   "unlimited number of summoned totems": {
    "source": "i18n-zh_TW",
    "zh_hans": "移除最大召喚 圖騰上限",
    "zh_hant": "移除最大召喚 圖騰上限"
+  },
+  "unlocks: soul contracts": {
+   "source": "poe2db-tree",
+   "zh_hans": "解锁：灵魂契约",
+   "zh_hant": "解鎖：靈魂契約"
   },
   "unstable breaches in map have #% increased chance to contain vruun, marshal of xesht": {
    "source": "tencent-trade",
@@ -49295,6 +49912,11 @@
    "zh_hant": "當你產生耐力能量球時，改由位於你存在範圍內的友軍產生該能量球",
    "zh_hant_source": "i18n-zh_TW"
   },
+  "when you have both champion of sarn and champion of theopolis become a master of the arena for # seconds instead": {
+   "source": "poe2db-tree",
+   "zh_hans": "同时拥有萨恩冠军和费欧普罗斯冠军时，改为成为决战宗师，持续 # 秒",
+   "zh_hant": "當你同時為薩恩之冠和費歐普羅斯之冠時，改為成為競技場主宰，持續#秒"
+  },
   "when you kill a rare monster, you gain its modifiers for # seconds": {
    "source": "tencent-trade",
    "zh_hans": "当你击败稀有怪物时，获得它的词缀，持续 # 秒",
@@ -49451,6 +50073,11 @@
    "zh_hans": "被你点燃的敌人身上的死亡凋零不会消减",
    "zh_hant": "被你點燃的敵人身上的凋零不會失效",
    "zh_hant_source": "poe2db"
+  },
+  "withered you inflict also increases chaos hit damage taken": {
+   "source": "poe2db-tree",
+   "zh_hans": "你施加的死亡凋零也会提高承受的混沌击中伤害",
+   "zh_hant": "你所施加的凋零同時會增加承受的擊中混沌傷害"
   },
   "withered you inflict also increases fire damage taken": {
    "source": "tencent-trade",
@@ -49611,6 +50238,16 @@
    "zh_hans": "持魔符时，你可以装备一把非传奇权杖",
    "zh_hant": "你可以於裝備魔符時同時裝一把非傳奇的權杖"
   },
+  "you can equip a wand while wielding a bow": {
+   "source": "poe2db-tree",
+   "zh_hans": "持有弓类时可装备法杖",
+   "zh_hant": "你可以在裝備一把弓時裝備一根法杖"
+  },
+  "you can equip up to # prospero's coins": {
+   "source": "poe2db-tree",
+   "zh_hans": "你最多可装备 # 枚普洛斯彼罗的硬币",
+   "zh_hant": "你可以裝備至多#枚普洛斯彼羅之幣"
+  },
   "you can have any number of companions of different types": {
    "source": "tencent-trade",
    "zh_hans": "你可以拥有任意数量的不同类型的伙伴",
@@ -49680,6 +50317,11 @@
    "source": "i18n-zh_TW",
    "zh_hans": "對於不同技能，每一種輔助寶石你都可額外使用一次",
    "zh_hant": "對於不同技能，每一種輔助寶石你都可額外使用一次"
+  },
+  "you can use grenade skills with any main hand martial weapon": {
+   "source": "poe2db-tree",
+   "zh_hans": "你可以用任意主手战斗武器使用榴弹技能",
+   "zh_hant": "你可以透過任意武器使用擲彈技能"
   },
   "you can use two copies of the same support gem in different skills": {
    "source": "i18n-zh_TW",
@@ -49845,6 +50487,11 @@
    "zh_hant": "當你處於最大生命的#%或更低時，視為貧魔狀態",
    "zh_hant_source": "poe2db"
   },
+  "you deal no damage over time": {
+   "source": "poe2db-tree",
+   "zh_hans": "你无法造成持续伤害",
+   "zh_hant": "你無法造成持續傷害"
+  },
   "you discovered maligaro's workshop and stole the black venom, granting:": {
    "source": "poe2db-tree",
    "zh_hans": "你发现了马雷格罗工坊并偷走了灾厄毒液，获得：",
@@ -49942,6 +50589,10 @@
    "zh_hans": "你没有闪电抗性",
    "zh_hant": "你沒有閃電抗性"
   },
+  "you have no mana": {
+   "source": "poe2db-tree",
+   "zh_hans": "你不具有魔力"
+  },
   "you have no mana regeneration": {
    "source": "poe2db-uniques",
    "zh_hans": "无法回复魔力",
@@ -50026,6 +50677,16 @@
    "zh_hant": "你補償#%你的奉獻召喚物所承受的傷害為生命",
    "zh_hant_source": "i18n-zh_TW"
   },
+  "you recoup #% of damage taken by your shades as life": {
+   "source": "poe2db-tree",
+   "zh_hans": "你会将你的幽影所受伤害的 #% 吸纳为生命",
+   "zh_hant": "你會補償等同於#%由你幽影承受的傷害為生命"
+  },
+  "you secretly entered the lord's labyrinth, taking its defences for your own:": {
+   "source": "poe2db-tree",
+   "zh_hans": "你偷偷潜入领主迷宫，并夺取了其防御为己所用：",
+   "zh_hant": "你秘密進入了帝王的迷宮，將其中的防禦工事佔為己用："
+  },
   "you shapeshift to an animal form": {
    "source": "i18n-zh_TW",
    "zh_hans": "你變形為動物形態",
@@ -50103,6 +50764,11 @@
    "source": "poe2db-tree",
    "zh_hans": "你的冰缓可以使目标减速，上限为 #%",
    "zh_hant": "你的冰緩最多可以緩速目標#%"
+  },
+  "your companions use your life flasks when reaching low life": {
+   "source": "poe2db-tree",
+   "zh_hans": "你的伙伴在低血时会使用你的生命药剂",
+   "zh_hant": "你的盟友在達到貧血時會使用你的生命藥劑"
   },
   "your critical damage bonus is #%": {
    "source": "tencent-trade",
@@ -50267,7 +50933,7 @@
   "your maximum number of power charges": {
    "source": "poe2db-tree",
    "zh_hans": " 的几率直接获得达到数量上限的暴击球",
-   "zh_hant": "最大數量的暴擊球"
+   "zh_hant": "的機率改為獲得最大數量的暴擊球"
   },
   "your maximum resistances are #%": {
    "source": "tencent-trade",
@@ -50293,6 +50959,11 @@
    "source": "poe2db-tree",
    "zh_hans": "你的熔岩裂隙每 # 秒产生一次余震",
    "zh_hant": "你的熔岩裂縫每#秒會造成一次餘震"
+  },
+  "your next strike skill is vampirically boosted after using a life flask": {
+   "source": "poe2db-tree",
+   "zh_hans": "使用一个生命药剂后，你的下一次打击技能获得血灵加持",
+   "zh_hant": "在使用生命藥劑後，你的下一次打擊會受到吸血強化"
   },
   "your other modifiers to rarity of items found do not apply": {
    "source": "poe2db-uniques",
@@ -50350,6 +51021,11 @@
    "source": "poe2db-tree",
    "zh_hans": "若你的图腾近期内被召唤，则其无法死亡",
    "zh_hant": "你近期召喚的圖騰無法死亡"
+  },
+  "your totems grant onslaught to allies in their presence if they have been summoned for # seconds": {
+   "source": "poe2db-tree",
+   "zh_hans": "若你的图腾已被召唤 # 秒，则会使在场的友军获得猛攻",
+   "zh_hant": "若你的圖騰已被召喚超過#秒，其會賦予其存在範圍內的友方猛攻"
   },
   "your warcries cause your molten fissures to aftershock": {
    "source": "poe2db-tree",
@@ -50467,7 +51143,7 @@
     {
      "key": "break armour equal to #% of physical damage dealt",
      "zh_hans": "粉碎护甲，相当于造成物理伤害的 #%",
-     "zh_hant": "破壞的護甲值等同於造成的#%物理傷害"
+     "zh_hant": "破壞等同於#%造成物理傷害的護甲值"
     }
    ]
   },
@@ -50767,7 +51443,7 @@
     {
      "key": "break armour equal to #% of physical damage dealt",
      "zh_hans": "粉碎护甲，相当于造成物理伤害的 #%",
-     "zh_hant": "破壞的護甲值等同於造成的#%物理傷害"
+     "zh_hant": "破壞等同於#%造成物理傷害的護甲值"
     }
    ]
   },
@@ -51267,7 +51943,7 @@
     {
      "key": "# to level of all skills",
      "zh_hans": "所有技能等级 +#",
-     "zh_hant": "全部技能寶石等級+#"
+     "zh_hant": "全部技能等級+#"
     }
    ]
   },
@@ -59702,7 +60378,7 @@
     {
      "key": "# to level of all skills",
      "zh_hans": "所有技能等级 +#",
-     "zh_hant": "全部技能寶石等級+#"
+     "zh_hant": "全部技能等級+#"
     }
    ]
   },
@@ -60812,7 +61488,7 @@
     {
      "key": "# to level of all skills",
      "zh_hans": "所有技能等级 +#",
-     "zh_hant": "全部技能寶石等級+#"
+     "zh_hant": "全部技能等級+#"
     }
    ]
   },
@@ -90167,6 +90843,6 @@
    ]
   }
  },
- "pob_commit": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+ "pob_commit": "cce19dded62c037ef570ebbcb7080dc18adb83cb",
  "terms_version": "poe2db-1.0"
 }

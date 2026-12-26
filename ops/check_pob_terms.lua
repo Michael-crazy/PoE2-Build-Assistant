@@ -62,6 +62,10 @@ local function sameNumbers(english, chinese)
 	local text = " " .. strip(chinese) .. " "
 	for _ in text:gmatch("每1[^%d%.%%]") do words[#words + 1] = "1" end
 	for _ in text:gmatch("[^%d%.]1次") do words[#words + 1] = "1" end
+	-- The same with spaces (2026-12-26 cn tree): "每消耗 1 点怒火" (per Rage consumed), "适应 ... 1 次".
+	for _ in text:gmatch("每消耗 1 ") do words[#words + 1] = "1" end
+	for _ in text:gmatch("每有 1 ") do words[#words + 1] = "1" end
+	for _ in text:gmatch("[^%d%.] 1 次") do words[#words + 1] = "1" end
 	-- The same in Traditional: "過去1秒" (the past second), "每消耗1個連擊" (per Combo), "每移動1公尺".
 	for _ in text:gmatch("過去1秒") do words[#words + 1] = "1" end
 	for _ in text:gmatch("每消耗1個") do words[#words + 1] = "1" end

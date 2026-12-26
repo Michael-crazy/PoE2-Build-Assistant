@@ -1731,7 +1731,7 @@
    "en": "Corrosion",
    "grantedEffectId": "SupportCorrosionPlayer",
    "zh_hans": "腐蚀",
-   "zh_hant": "衰敗"
+   "zh_hant": "腐蝕"
   },
   "Metadata/Items/Gems/SkillGemCorruptingCrySupport": {
    "en": "Corrupting Cry I",
@@ -1960,6 +1960,12 @@
    "grantedEffectId": "SupportDazePlayer",
    "zh_hans": "恍惚",
    "zh_hant": "目眩"
+  },
+  "Metadata/Items/Gems/SkillGemDazedBreakSupport": {
+   "en": "Break Posture",
+   "grantedEffectId": "SupportDazedBreakPlayer",
+   "zh_hans": "摧垮架势",
+   "zh_hant": "破壞姿態"
   },
   "Metadata/Items/Gems/SkillGemDeadRinger": {
    "en": "Dead Ringer",
@@ -2919,13 +2925,13 @@
   "Metadata/Items/Gems/SkillGemFleetingRemnantsSupport": {
    "en": "Harmonic Remnants I",
    "grantedEffectId": "SupportFleetingRemnantsPlayer",
-   "zh_hans": "和谐残迹 I",
+   "zh_hans": "和谐残片 I",
    "zh_hant": "和諧痕跡 I"
   },
   "Metadata/Items/Gems/SkillGemFleetingRemnantsSupportTwo": {
    "en": "Harmonic Remnants II",
    "grantedEffectId": "SupportFleetingRemnantsPlayerTwo",
-   "zh_hans": "和谐残迹 II",
+   "zh_hans": "和谐残片 II",
    "zh_hant": "和諧痕跡 II"
   },
   "Metadata/Items/Gems/SkillGemFlickerStrike": {
@@ -3905,8 +3911,8 @@
   "Metadata/Items/Gems/SkillGemKineticOverload": {
    "en": "Kinetic Overload",
    "grantedEffectId": "KineticOverloadPlayer",
-   "source": "poe2db-page",
-   "zh_hans": "动能过载"
+   "zh_hans": "动能过载",
+   "zh_hant": "動能過載"
   },
   "Metadata/Items/Gems/SkillGemKnockbackSupport": {
    "en": "Knockback",
@@ -5179,6 +5185,12 @@
    "zh_hans": "纵火之契",
    "zh_hant": "火占誓約"
   },
+  "Metadata/Items/Gems/SkillGemQueensProcessionReservation": {
+   "en": "Queen's Procession",
+   "grantedEffectId": "QueensProcessionReservationPlayer",
+   "zh_hans": "女王冲锋",
+   "zh_hant": "女王進軍"
+  },
   "Metadata/Items/Gems/SkillGemQuenchSupport": {
    "en": "Quench",
    "grantedEffectId": "SupportQuenchPlayer",
@@ -5930,13 +5942,13 @@
    "en": "Short Fuse I",
    "grantedEffectId": "SupportShortFusePlayer",
    "zh_hans": "短暂引信 I",
-   "zh_hant": "易怒 I"
+   "zh_hant": "短引線 I"
   },
   "Metadata/Items/Gems/SkillGemShortFuseSupportTwo": {
    "en": "Short Fuse II",
    "grantedEffectId": "SupportShortFusePlayerTwo",
    "zh_hans": "短暂引信 II",
-   "zh_hant": "易怒 II"
+   "zh_hant": "短引線 II"
   },
   "Metadata/Items/Gems/SkillGemShrapnelTrap": {
    "en": "Shrapnel Trap",
@@ -6380,8 +6392,8 @@
   "Metadata/Items/Gems/SkillGemStormhunt": {
    "en": "Stormhunt",
    "grantedEffectId": "StormhuntPlayer",
-   "source": "poe2db-page",
-   "zh_hans": "风暴猎袭"
+   "zh_hans": "风暴猎袭",
+   "zh_hant": "風暴狩獵"
   },
   "Metadata/Items/Gems/SkillGemStreamlinedRoundsSupport": {
    "en": "Streamlined Rounds",
@@ -7470,7 +7482,7 @@
   "zh_hans",
   "zh_hant"
  ],
- "pob_commit": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+ "pob_commit": "cce19dded62c037ef570ebbcb7080dc18adb83cb",
  "skills": {
   "AbyssalPactPlayer": {
    "en": "Abyssal Pact",
@@ -8808,7 +8820,8 @@
   },
   "KineticOverloadPlayer": {
    "en": "Kinetic Overload",
-   "zh_hans": "动能过载"
+   "zh_hans": "动能过载",
+   "zh_hant": "動能過載"
   },
   "LeapSlamPlayer": {
    "en": "Leap Slam",
@@ -9339,6 +9352,11 @@
    "zh_hans": "纵火之契",
    "zh_hant": "火占誓約"
   },
+  "QueensProcessionReservationPlayer": {
+   "en": "Queen's Procession",
+   "zh_hans": "女王冲锋",
+   "zh_hant": "女王進軍"
+  },
   "RadiancePlayer": {
    "en": "Radiance",
    "zh_hans": "阳炎辐照",
@@ -9837,7 +9855,8 @@
   },
   "StormhuntPlayer": {
    "en": "Stormhunt",
-   "zh_hans": "风暴猎袭"
+   "zh_hans": "风暴猎袭",
+   "zh_hant": "風暴狩獵"
   },
   "SulphiteGrenadePlayer": {
    "en": "Sulphite Grenade",
@@ -10701,7 +10720,7 @@
   "SupportCorrosionPlayer": {
    "en": "Corrosion",
    "zh_hans": "腐蚀",
-   "zh_hant": "衰敗"
+   "zh_hant": "腐蝕"
   },
   "SupportCorruptingCryPlayer": {
    "en": "Corrupting Cry I",
@@ -10817,6 +10836,11 @@
    "en": "Daze",
    "zh_hans": "恍惚",
    "zh_hant": "目眩"
+  },
+  "SupportDazedBreakPlayer": {
+   "en": "Break Posture",
+   "zh_hans": "摧垮架势",
+   "zh_hant": "破壞姿態"
   },
   "SupportDeadlyCurrentPlayer": {
    "en": "Coursing Current",
@@ -11285,12 +11309,12 @@
   },
   "SupportFleetingRemnantsPlayer": {
    "en": "Harmonic Remnants I",
-   "zh_hans": "和谐残迹 I",
+   "zh_hans": "和谐残片 I",
    "zh_hant": "和諧痕跡 I"
   },
   "SupportFleetingRemnantsPlayerTwo": {
    "en": "Harmonic Remnants II",
-   "zh_hans": "和谐残迹 II",
+   "zh_hans": "和谐残片 II",
    "zh_hant": "和諧痕跡 II"
   },
   "SupportFlukePlayer": {
@@ -12641,12 +12665,12 @@
   "SupportShortFusePlayer": {
    "en": "Short Fuse I",
    "zh_hans": "短暂引信 I",
-   "zh_hant": "易怒 I"
+   "zh_hant": "短引線 I"
   },
   "SupportShortFusePlayerTwo": {
    "en": "Short Fuse II",
    "zh_hans": "短暂引信 II",
-   "zh_hant": "易怒 II"
+   "zh_hant": "短引線 II"
   },
   "SupportSittingDuckPlayer": {
    "en": "Sitting Duck",

@@ -44,7 +44,7 @@ LICENSE_NOTE = (
 GENERATION_TYPES = {"1": "Prefix", "2": "Suffix", "3": "Unique", "5": "Corrupted"}
 
 _NDASH = re.compile(r'<span class="ndash">\s*—\s*</span>')
-_VALUE_SPAN = re.compile(r"<span class='mod-value'>(.*?)</span>")
+_VALUE_SPAN = re.compile(r"""<span class=['"]mod-value['"]>(.*?)</span>""")  # double quotes since 2026-12-26
 _VALUE = re.compile(r"\((-?\d+(?:\.\d+)?)—(-?\d+(?:\.\d+)?)\)|(-?\d+(?:\.\d+)?)")
 _TAG = re.compile(r"<[^>]+>")
 _RAW_STAT = re.compile(r'(?:<br\s*/?>)?<span class="secondary">[^<>]*\[-?\d+\]</span>')  # stats without a game text
@@ -123,7 +123,15 @@ def page_base(pages, slug):
 
 
 def mod_sections(data):
-    return [(k, v) for k, v in data.items() if isinstance(v, list) and v and isinstance(v[0], dict)]
+    """[(section, entries)] of a page's mod table. Since 1.0.1 the runes, soul cores, idols ... have a list
+    each (Rune, UniqueRune, SoulCore, Idol, AbyssalEye ...); they are one section, "socketable", by the
+    type their entries give, as on the earlier pages."""
+    sections = {}
+    for key, entries in data.items():
+        if isinstance(entries, list) and entries and isinstance(entries[0], dict):
+            section = "socketable" if entries[0].get("type") == "socketable" else key
+            sections.setdefault(section, []).extend(entries)
+    return list(sections.items())
 
 
 def mod_id(entry):

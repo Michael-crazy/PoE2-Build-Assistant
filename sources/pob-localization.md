@@ -46,6 +46,7 @@
 
 - 来源：编年史天赋树页 `https://poe2db.tw/cn/passive-skill-tree/` 由 `passive-skill-tree.<hash>.js` 加载 `/data/passive-skill-tree/4.5/data_{us,cn,tw}.json?8`（整棵树一个文件，含 `nodes`（键为节点 skill ID，含 name、stats、isNotable/isKeystone/isJewelSocket/isMastery/ascendancyName）和 `classes[].ascendancies[]`）。三语共 3 个请求，缓存在 Linux `~/.local/state/poe2-assistant/poe2db-cache/tree/`，URL 记在 `manifest.json`。
 - 1.0 赛季：编年史 `/data/passive-skill-tree/1.0/data_cn.json` 与 `data_us.json` 逐字节相同（没有中文），`data_tw.json` 是繁体。简体改从编年史自己的简中页面取，由 `ops/poe2db_passive_pages.py` 生成 `data/terms/poe2db-1.0/pages/passive_pages.json`（格式 `poe2db-passive-pages/1`，`metadata.sources` 记页面和抓取时间）：`/us|cn/Amulets` 的涂油列表（约 950 个天赋，名称和属性行，按位置和页名配对，`notables[英文名]`）；`/us|cn/Ascendancy_class`（升华天赋，`ascendancies["升华名/英文名"]`）；还缺简体的天赋名逐个抓 `/cn/<英文名>`（页名去撇号、空格换下划线，同名有宝石或物品时带结尾下划线），页面每个节点带 `PassiveSkillsHash`（即节点 skill ID），`nodes[skill ID]`；多行节点再抓 `/us/<页名>` 取英文行，用来按 `number_key` 对回树里的行序。`pob_localization.py --tree-pages` 只把它盖在编年史 cn 树文件仍是英文的节点上，页面英文名必须等于树上英文名；树上一条属性折成多行的、或英文行对不上的，那一行保持英文（再由繁体回填）。上一赛季的简体树（`tree/previous/`，4.5）照旧作为后备。
+- 2026-12-26 起 `data_cn.json` 有简体了，但和 `data_us.json` 不能按位置对应：每个节点的属性行顺序不同，还多出没有文字的内部属性（`can see monster categories [1]`）和“需要无踪之道”这类说明行。`load_poe2db_tree` 先去掉多余的行，再按数值、`[关键词|文字]` 标记和别处已确认的译文配对；分不清的行留英文，再由上面的节点页补。
 - 宝石、底子、传奇：编年史物品类别页没有条目（`coverage.json` 的 `missing_names`）或只有繁体（`zh_hans_english_names`）的，由同一脚本抓该物品自己的 `/cn|us/<英文名>` 页，取页面首个弹窗的名字，英文名和种类（宝石/底子/传奇）都对上才记入 `passive_pages.json` 的 `items`；生成时排在国服市集技能名之后、繁体之前，来源记 `poe2db-page`。
 - 天赋简体覆盖后，传奇和天赋共有、词缀表没有模板的物品行（`mods.lines`，来源 `poe2db-tree` / `poe2db-uniques`）和回退表 `fallback.node_names`（来源 `poe2db-tree`）也优先用这些简体，只在没有简体时才用繁体（`i18n-zh_TW`）。
 - 生成：`pob_localization.py --tree <缓存目录>`；PoB 端读 `GameVersions.lua` 的 latestTreeVersion（0_5）对应的 `TreeData/0_5/tree.lua`（PassiveTree.lua 实际加载的文件），用 `index_pob_classes.table_at` 解析。
@@ -58,6 +59,10 @@
 
 ### 显示层
 天赋悬浮提示和搜索按节点当前状态查：`passives.nodes[id]` 的英文名等于节点当前 `dn` 时用它；否则在 `node_options.hosts[id]` 的备选里找英文名相同的（职业/升华变体、属性三选一替换后 `dn` 变了，id 仍是宿主号）；升华起点用 `ascendancies`。属性行按 `number_key` 在该条目的 `lines` 里找模板（珠宝合并后的行、数值被放大后的行也能对上），找不到时用全树同键且译法唯一的模板，但 PoB 折行的行（本行或下一行小写开头）只用节点自己的表。节点计算、分配、存档不变。
+
+## 关键词说明（`keywords.json`）
+
+PoB 0.28.0 起，按住 Alt 把鼠标移到天赋提示里带下划线的词上，会弹出关键词说明（`src/Data/KeywordPopups.lua`）。`ops/poe2db_keyword_popups.py` 从编年史 `/us|cn|tw/Keywords` 取中文：英文说明和 PoB 相同、数字一致才用，否则说明保持英文、只译名称。`words` 是关键词在说明和天赋行里的其他说法，用来画下划线。PoB 端是 `AssistantTerms.lua` 的 `keywordPopup` / `keywordWords`。
 
 ## 宝石提示正文（D02，`gem_tooltips.json`）
 

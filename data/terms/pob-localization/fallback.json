@@ -251,7 +251,7 @@
   },
   "Ailment Threshold and Slow Effect on You": {
    "source": "poe2db-tree",
-   "zh_hans": "异常状态阈值和受到的减速效果",
+   "zh_hans": "异常状态阈值和你受到的减速效果",
    "zh_hant": "異常狀態門檻和你身上的緩速效果"
   },
   "Ailment Threshold from Energy Shield": {
@@ -510,7 +510,7 @@
   },
   "Area Damage and Armour Break": {
    "source": "poe2db-tree",
-   "zh_hans": "范围伤害和护甲破损",
+   "zh_hans": "范围伤害和护甲粉碎",
    "zh_hant": "範圍傷害和護甲破壞"
   },
   "Area Damage and Companion Area of Effect": {
@@ -559,28 +559,27 @@
    "zh_hant": "護甲值套用於閃電傷害擊中"
   },
   "Armour Break": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "護甲破壞",
+   "source": "poe2db-tree",
+   "zh_hans": "护甲粉碎",
    "zh_hant": "護甲破壞"
   },
   "Armour Break Duration": {
    "source": "poe2db-tree",
-   "zh_hans": "护甲破损持续时间",
+   "zh_hans": "护甲粉碎持续时间",
    "zh_hant": "護甲破壞持續時間"
   },
   "Armour Break Effect": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "護甲破壞效果",
-   "zh_hant": "護甲破壞效果"
+   "source": "poe2db-tree",
+   "zh_hans": "护甲粉碎效果"
   },
   "Armour Break and Armour": {
    "source": "poe2db-tree",
-   "zh_hans": "护甲破损与护甲",
+   "zh_hans": "护甲粉碎与护甲",
    "zh_hant": "護甲破壞和護甲"
   },
   "Armour Break and Physical Damage": {
    "source": "poe2db-tree",
-   "zh_hans": "护甲破损与物理伤害",
+   "zh_hans": "护甲粉碎与物理伤害",
    "zh_hant": "護甲破壞和物理傷害"
   },
   "Armour Mastery": {
@@ -638,7 +637,7 @@
   },
   "Armour and Slow Effect on You": {
    "source": "poe2db-tree",
-   "zh_hans": "护甲和受到的减速效果",
+   "zh_hans": "护甲和你受到的减速效果",
    "zh_hant": "護甲和身上的緩速效果"
   },
   "Armour applies to Elemental Damage and Deflection": {
@@ -1852,7 +1851,7 @@
   },
   "Channelling Life Recoup": {
    "source": "poe2db-tree",
-   "zh_hans": "持续吟唱生命回收",
+   "zh_hans": "持续吟唱生命吸纳",
    "zh_hant": "引導時生命補償"
   },
   "Channelling Mastery": {
@@ -2682,7 +2681,7 @@
   },
   "Damage vs Armour Broken Enemies": {
    "source": "poe2db-tree",
-   "zh_hans": "对护甲破损敌人的伤害",
+   "zh_hans": "对护甲粉碎敌人的伤害",
    "zh_hant": "對破甲敵人的傷害"
   },
   "Damage vs Blinded": {
@@ -2871,8 +2870,8 @@
    "zh_hant": "全域防禦"
   },
   "Defences and Companion Life": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "防禦和盟友生命",
+   "source": "poe2db-tree",
+   "zh_hans": "防御和伙伴生命",
    "zh_hant": "防禦和盟友生命"
   },
   "Defender's Resolve": {
@@ -3729,12 +3728,12 @@
   },
   "Essence of the Mountain": {
    "source": "poe2db-tree",
-   "zh_hans": "群山的精华",
+   "zh_hans": "群山精华",
    "zh_hant": "山地精華"
   },
   "Essence of the Storm": {
    "source": "poe2db-tree",
-   "zh_hans": "风暴的精华",
+   "zh_hans": "风暴精华",
    "zh_hant": "暴風精髓"
   },
   "Eternal Life": {
@@ -4583,9 +4582,8 @@
    "zh_hant": "榮耀期盼"
   },
   "Glory Generation": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "產生榮耀",
-   "zh_hant": "產生榮耀"
+   "source": "poe2db-tree",
+   "zh_hans": "荣耀生成"
   },
   "Glory Generation and Attack Damage": {
    "source": "poe2db-tree",
@@ -5780,13 +5778,12 @@
    "zh_hant": "生命專精"
   },
   "Life Recoup": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "生命補償",
-   "zh_hant": "生命補償"
+   "source": "poe2db-tree",
+   "zh_hans": "生命吸纳"
   },
   "Life Recoup Speed": {
    "source": "poe2db-tree",
-   "zh_hans": "生命回收速度",
+   "zh_hans": "生命吸纳速度",
    "zh_hant": "生命補償速度"
   },
   "Life Recovery Rate": {
@@ -5860,8 +5857,8 @@
    "zh_hant": "死而復生"
   },
   "Life on Kill": {
-   "source": "i18n-zh_TW",
-   "zh_hans": "擊殺時回復生命",
+   "source": "poe2db-tree",
+   "zh_hans": "击杀回复生命",
    "zh_hant": "擊殺時回復生命"
   },
   "Lifelong Friend": {
@@ -6203,7 +6200,7 @@
   },
   "Mana on Kill": {
    "source": "poe2db-tree",
-   "zh_hans": "击败获得魔力",
+   "zh_hans": "击杀回复魔力",
    "zh_hant": "擊殺時回復魔力"
   },
   "Manifold Method": {
@@ -6242,8 +6239,8 @@
    "zh_hant": "印記效果和致盲機率"
   },
   "Mark Mastery": {
-   "source": "poe2db-tree",
-   "zh_hans": "咒印专精",
+   "source": "i18n-zh_TW",
+   "zh_hans": "印記專精",
    "zh_hant": "印記專精"
   },
   "Mark Use Speed": {
@@ -6942,7 +6939,7 @@
   },
   "Overwhelm": {
    "source": "poe2db-tree",
-   "zh_hans": "镇压",
+   "zh_hans": "压制",
    "zh_hant": "鎮壓"
   },
   "Overwhelming Strike": {
@@ -7070,11 +7067,13 @@
   },
   "Path of the Sorceress": {
    "source": "poe2db-tree",
-   "zh_hans": "魔巫道途"
+   "zh_hans": "魔巫道途",
+   "zh_hant": "女術者之道"
   },
   "Path of the Warrior": {
    "source": "poe2db-tree",
-   "zh_hans": "战士道途"
+   "zh_hans": "战士道途",
+   "zh_hant": "戰士之道"
   },
   "Pathfinder": {
    "source": "poe2db-tree",
@@ -7153,7 +7152,7 @@
   },
   "Physical Damage and Life Recoup": {
    "source": "poe2db-tree",
-   "zh_hans": "物理伤害和生命回收",
+   "zh_hans": "物理伤害和生命吸纳",
    "zh_hant": "物理傷害和生命補償"
   },
   "Physical Damage and Reduced Duration": {
@@ -7266,7 +7265,8 @@
   },
   "Poison Damage": {
    "source": "poe2db-tree",
-   "zh_hans": "中毒伤害"
+   "zh_hans": "中毒伤害",
+   "zh_hant": "中毒傷害"
   },
   "Poison Duration": {
    "source": "poe2db-tree",
@@ -8356,8 +8356,8 @@
    "zh_hant": "風暴雕塑者"
   },
   "Shaper of Winter": {
-   "source": "poe2db-tree",
-   "zh_hans": "寒冬塑形",
+   "source": "i18n-zh_TW",
+   "zh_hans": "寒冬雕塑者",
    "zh_hant": "寒冬雕塑者"
   },
   "Shapeshifted Accuracy Rating": {
@@ -8757,11 +8757,11 @@
   },
   "Slow Effect on You": {
    "source": "poe2db-tree",
-   "zh_hans": "受到的减速效果"
+   "zh_hans": "你受到的减速效果"
   },
   "Slow Effect on You and Attack Speed": {
    "source": "poe2db-tree",
-   "zh_hans": "受到的减速效果和攻击速度",
+   "zh_hans": "你受到的减速效果和攻击速度",
    "zh_hant": "你身上的緩速效果和攻擊速度"
   },
   "Slow Effect on You and Debuff Expiry Rate": {
@@ -9419,7 +9419,7 @@
   },
   "Surpassing Projectile Chance": {
    "source": "poe2db-tree",
-   "zh_hans": "额外投射物几率",
+   "zh_hans": "投射物溢出几率",
    "zh_hant": "滿溢投射物機率"
   },
   "Surprising Strength": {
@@ -10192,7 +10192,7 @@
   },
   "Vaal Pact": {
    "source": "poe2db-tree",
-   "zh_hans": "瓦尔契约",
+   "zh_hans": "瓦尔冥约",
    "zh_hant": "瓦爾冥約"
   },
   "Vale Dweller": {
@@ -10592,7 +10592,7 @@
   },
   "Zealot's Oath": {
    "source": "poe2db-tree",
-   "zh_hans": "狂热者誓言",
+   "zh_hans": "狂热誓言",
    "zh_hant": "狂熱者的誓言"
   },
   "Zealous Inquisition": {
@@ -10606,7 +10606,7 @@
    "zh_hant": "區域控制"
   }
  },
- "pob_commit": "4ca8cb203a5220c38c9be970bf7124c62391b790",
+ "pob_commit": "cce19dded62c037ef570ebbcb7080dc18adb83cb",
  "source": {
   "commit": "0073e310999e22c13eb2cb8f62e1b358b1ec8c72",
   "files": [

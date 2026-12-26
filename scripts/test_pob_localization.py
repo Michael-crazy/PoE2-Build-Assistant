@@ -581,5 +581,35 @@ class NameFallbackTest(unittest.TestCase):
         self.assertEqual(counts, {"tencent-trade": 1, "i18n-zh_TW": 1})
 
 
+class TreeExtraLinesTest(unittest.TestCase):
+    """PoE2DB's cn tree file (2026-12-26) lists raw stats and a "needs <notable>" note among a node's stats."""
+
+    def test_raw_stats_and_note_are_dropped(self):
+        drop = loc._drop_extra_lines
+        self.assertEqual(drop(["移动速度提高 3%", "需要无踪之道"], 1), ["移动速度提高 3%"])
+        self.assertEqual(drop(["对[Undead|亡灵]敌人的伤害提高 30%", "can see monster categories [1]"], 1),
+                         ["对[Undead|亡灵]敌人的伤害提高 30%"])
+        self.assertEqual(drop([" 获得技能: 虚空和鸣", "carried_spectral_bell"], 1), [" 获得技能: 虚空和鸣"])
+        self.assertEqual(drop(["赋予[A|奇术活力]", "gain random charge every X ms from total [5000]"], 1), ["赋予[A|奇术活力]"])
+
+    def test_lines_in_another_order_are_paired_by_content(self):
+        us = {"1": {"stats": ["10% increased [Spell] Damage", "+10 to [Strength]"]},
+              "2": {"stats": ["15% increased Alpha", "15% increased Beta"]},
+              "3": {"stats": ["20% increased Beta"]},
+              "4": {"stats": ["5% increased Gamma", "5% increased Delta"]}}
+        cn = {"1": {"stats": ["+10 [Strength|力量]", "[Spell|法术]伤害提高 10%"]},
+              "2": {"stats": ["乙提高 15%", "甲提高 15%"]},
+              "3": {"stats": ["乙提高 20%"]},
+              "4": {"stats": ["丙提高 5%", "丁提高 5%"]}}
+        unpaired = loc._align_cn_lines(us, cn)
+        self.assertEqual(cn["1"]["stats"], ["[Spell|法术]伤害提高 10%", "+10 [Strength|力量]"])
+        self.assertEqual(cn["2"]["stats"], ["甲提高 15%", "乙提高 15%"])
+        self.assertEqual(cn["4"]["stats"], us["4"]["stats"])  # cannot be told apart: stays English
+        self.assertEqual(len(unpaired), 2)
+
+    def test_a_real_line_stays(self):
+        self.assertEqual(loc._drop_extra_lines(["甲 [Hit|击中]", "需要两把武器"], 2), ["甲 [Hit|击中]", "需要两把武器"])
+
+
 if __name__ == "__main__":
     unittest.main()

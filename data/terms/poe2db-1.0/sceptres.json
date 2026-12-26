@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Sceptres",
     "file": "us/Sceptres.html",
-    "fetched": "2026-12-20T11:30:56+08:00"
+    "fetched": "2026-12-26T21:45:01+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Sceptres",
     "file": "cn/Sceptres.html",
-    "fetched": "2026-12-20T11:31:00+08:00"
+    "fetched": "2026-12-26T21:45:06+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Sceptres",
     "file": "tw/Sceptres.html",
-    "fetched": "2026-12-20T11:31:05+08:00"
+    "fetched": "2026-12-26T21:45:10+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -37,21 +37,21 @@
    "5": "Corrupted"
   },
   "summary": {
-   "mismatches": 0,
-   "mods": 183,
-   "socketables": 76,
+   "mismatches": 23,
+   "mods": 173,
+   "socketables": 77,
    "base_types": 16,
    "uniques": 11,
-   "page_entries": 314,
-   "pob_joined": 182,
+   "page_entries": 320,
+   "pob_joined": 173,
    "pob_text_differs": 0,
-   "missing_in_pob": 1,
-   "pob_only": 352,
+   "missing_in_pob": 0,
+   "pob_only": 358,
    "poecharm": {
     "mod_lines": {
-     "agree": 24,
-     "differ": 8,
-     "absent": 5
+     "agree": 23,
+     "differ": 7,
+     "absent": 2
     },
     "names": {
      "agree": 8,
@@ -60,7 +60,7 @@
     }
    },
    "kept_from_previous": {
-    "mods": 4,
+    "mods": 13,
     "base_types": 1
    }
   }
@@ -306,6 +306,72 @@
      ]
     }
    ]
+  },
+  "ConquerorsSceptreAlliesGainRage1": {
+   "id": "ConquerorsSceptreAlliesGainRage1",
+   "family": [
+    "RageOnHit"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "Allies in your Presence Regenerate # Rage per second if you have gained Rage Recently"
+   ],
+   "ranges": [
+    [
+     3.0,
+     3.0
+    ]
+   ],
+   "zh_hans": [
+    "当你在场时，若你近期有获得怒火，则友军每秒再生 # 点怒火"
+   ],
+   "zh_hant": [
+    "如果你近期獲得盛怒，你存在中的友方每秒獲得#盛怒"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "鮮血之"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
+  },
+  "ConquerorsSceptrePuppetMasterEffect1": {
+   "id": "ConquerorsSceptrePuppetMasterEffect1",
+   "family": [
+    "PuppeteerEffect"
+   ],
+   "generation_type": "2",
+   "level": 65,
+   "en": [
+    "#% increased Effect of Puppet Master"
+   ],
+   "ranges": [
+    [
+     20.0,
+     30.0
+    ]
+   ],
+   "zh_hans": [
+    "傀儡大师的效果提高 #%"
+   ],
+   "zh_hant": [
+    "增加#%傀儡大師的效果"
+   ],
+   "affix": {
+    "en": "of Blood",
+    "zh_hans": "鲜血之",
+    "zh_hant": "鮮血之"
+   },
+   "sections": [
+    "bloodmark"
+   ],
+   "essences": [],
+   "pob_file": "ModBloodmarked.lua"
   },
   "CorruptionAlliesInPresenceAllDamage1": {
    "id": "CorruptionAlliesInPresenceAllDamage1",
@@ -938,114 +1004,6 @@
     "destruction"
    ],
    "essences": [],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity2": {
-   "id": "Dexterity2",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 11,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity4": {
-   "id": "Dexterity4",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 33,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
-   "pob_file": "ModItem.lua"
-  },
-  "Dexterity6": {
-   "id": "Dexterity6",
-   "family": [
-    "Dexterity"
-   ],
-   "generation_type": "2",
-   "level": 55,
-   "sections": [
-    "essence"
-   ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
    "pob_file": "ModItem.lua"
   },
   "EssenceAbyssPrefix": {
@@ -1832,33 +1790,9 @@
     "zh_hant": "學徒之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Intelligence3": {
@@ -1922,33 +1856,9 @@
     "zh_hant": "預言之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Intelligence5": {
@@ -2012,33 +1922,9 @@
     "zh_hant": "聖人之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Intelligence7": {
@@ -4560,33 +4446,9 @@
     "zh_hant": "躁動"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of Command",
-     "zh_hans": "次级命令精华",
-     "zh_hant": "低階命令精髓",
-     "line": {
-      "en": [
-       "Allies in your Presence deal #% increased Damage"
-      ],
-      "zh_hans": [
-       "在场的友军造成的伤害提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%處於你存在範圍中的友方所造成的傷害"
-      ],
-      "ranges": [
-       [
-        35.0,
-        44.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "NearbyAlliesAllDamage3": {
@@ -4650,33 +4512,9 @@
     "zh_hant": "挑釁"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of Command",
-     "zh_hans": "命令精华",
-     "zh_hant": "命令精髓",
-     "line": {
-      "en": [
-       "Allies in your Presence deal #% increased Damage"
-      ],
-      "zh_hans": [
-       "在场的友军造成的伤害提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%處於你存在範圍中的友方所造成的傷害"
-      ],
-      "ranges": [
-       [
-        55.0,
-        64.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "NearbyAlliesAllDamage5": {
@@ -4740,33 +4578,9 @@
     "zh_hant": "激勵人的"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of Command",
-     "zh_hans": "强效命令精华",
-     "zh_hant": "高階命令精髓",
-     "line": {
-      "en": [
-       "Allies in your Presence deal #% increased Damage"
-      ],
-      "zh_hans": [
-       "在场的友军造成的伤害提高 #%"
-      ],
-      "zh_hant": [
-       "增加#%處於你存在範圍中的友方所造成的傷害"
-      ],
-      "ranges": [
-       [
-        75.0,
-        89.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "NearbyAlliesAllDamage7": {
@@ -6381,33 +6195,9 @@
     "zh_hant": "摔角手之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Lesser Essence of the Infinite",
-     "zh_hans": "次级永恒精华",
-     "zh_hant": "低階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        9.0,
-        12.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Strength3": {
@@ -6471,33 +6261,9 @@
     "zh_hant": "獅子之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Essence of the Infinite",
-     "zh_hans": "永恒精华",
-     "zh_hant": "無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        17.0,
-        20.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Strength5": {
@@ -6561,33 +6327,9 @@
     "zh_hant": "巨人之"
    },
    "sections": [
-    "normal",
-    "essence"
+    "normal"
    ],
-   "essences": [
-    {
-     "en": "Greater Essence of the Infinite",
-     "zh_hans": "强效永恒精华",
-     "zh_hant": "高階無限精髓",
-     "line": {
-      "en": [
-       "+# to Strength, Dexterity or Intelligence"
-      ],
-      "zh_hans": [
-       "力量、敏捷或智慧 +#"
-      ],
-      "zh_hant": [
-       "+#力量、敏捷或智慧"
-      ],
-      "ranges": [
-       [
-        25.0,
-        27.0
-       ]
-      ]
-     }
-    }
-   ],
+   "essences": [],
    "pob_file": "ModItem.lua"
   },
   "Strength7": {
@@ -6978,6 +6720,28 @@
        15.0
       ]
      ],
+     "section": "socketable"
+    }
+   ]
+  },
+  "Metadata/Items/SoulCores/RuneUpgrade": {
+   "name": {
+    "en": "Masterwork Rune",
+    "zh_hans": "大师符文",
+    "zh_hant": "匠鍛符文"
+   },
+   "lines": [
+    {
+     "en": [
+      "Upgrades a socketed Rune"
+     ],
+     "zh_hans": [
+      "晋升一个镶嵌的符文"
+     ],
+     "zh_hant": [
+      "升級插槽中的符文"
+     ],
+     "ranges": [],
      "section": "socketable"
     }
    ]
@@ -8633,6 +8397,54 @@
     }
    ]
   },
+  "Metadata/Items/SoulCores/IdolBat": {
+   "name": {
+    "en": "Bat Idol",
+    "zh_hans": "蝠影雕像",
+    "zh_hant": "蝙蝠魔偶"
+   },
+   "lines": [
+    {
+     "en": [
+      "Minions Leech #% of Physical Attack Damage as Life"
+     ],
+     "zh_hans": [
+      "召唤生物将物理攻击伤害的 #% 转化为生命偷取"
+     ],
+     "zh_hant": [
+      "召喚物偷取等同於#%物理攻擊傷害的生命"
+     ],
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ]
+     ],
+     "section": "socketable"
+    },
+    {
+     "en": [
+      "Minions Leeching Life from their Hits also causes",
+      "you to Leech #% of that much Life"
+     ],
+     "zh_hans": [
+      "召唤生物通过击中偷取生命时，",
+      "你也会偷取相当于其偷取量 #% 的生命"
+     ],
+     "zh_hant": [
+      "召喚物擊中所偷取的生命量同時",
+      "會使你偷取等同於#%該數值的生命"
+     ],
+     "ranges": [
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "section": "bonded"
+    }
+   ]
+  },
   "Metadata/Items/SoulCores/SoulCoreSpecial15": {
    "name": {
     "en": "Xipocado's Soul Core of Dominion",
@@ -9087,28 +8899,6 @@
        1.0
       ]
      ],
-     "section": "socketable"
-    }
-   ]
-  },
-  "Metadata/Items/SoulCores/RuneUpgrade": {
-   "name": {
-    "en": "Masterwork Rune",
-    "zh_hans": "大师符文",
-    "zh_hant": "匠鍛符文"
-   },
-   "lines": [
-    {
-     "en": [
-      "Upgrades a socketed Rune"
-     ],
-     "zh_hans": [
-      "晋升一个镶嵌的符文"
-     ],
-     "zh_hant": [
-      "升級插槽中的符文"
-     ],
-     "ranges": [],
      "section": "socketable"
     }
    ]
@@ -10552,14 +10342,14 @@
    ],
    "previous": [
     {
-     "en": "#% reduced Skill Effect Duration",
-     "zh_hans": "技能效果持续时间降低 #%",
-     "zh_hant": "減少#%技能效果持續時間"
-    },
-    {
      "en": "Gain #% of Damage as Extra Chaos Damage",
      "zh_hans": "获得等同于#%伤害的额外混沌伤害",
      "zh_hant": "獲得等同於傷害#%的額外混沌傷害"
+    },
+    {
+     "en": "#% reduced Skill Effect Duration",
+     "zh_hans": "技能效果持续时间降低 #%",
+     "zh_hant": "減少#%技能效果持續時間"
     }
    ]
   },

@@ -7,17 +7,17 @@
    {
     "url": "https://poe2db.tw/us/Support_Gems",
     "file": "us/Support_Gems.html",
-    "fetched": "2026-12-20T11:34:51+08:00"
+    "fetched": "2026-12-26T21:46:39+08:00"
    },
    {
     "url": "https://poe2db.tw/cn/Support_Gems",
     "file": "cn/Support_Gems.html",
-    "fetched": "2026-12-20T11:34:55+08:00"
+    "fetched": "2026-12-26T21:46:44+08:00"
    },
    {
     "url": "https://poe2db.tw/tw/Support_Gems",
     "file": "tw/Support_Gems.html",
-    "fetched": "2026-12-20T11:35:00+08:00"
+    "fetched": "2026-12-26T21:46:48+08:00"
    }
   ],
   "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
@@ -30,9 +30,9 @@
   "gem_join": "gems pair by href slug; 'pob' holds PoB Data/Gems.lua ids joined by English name",
   "summary": {
    "mismatches": 0,
-   "gems": 727,
-   "pob_joined": 657,
-   "missing_in_pob": 70,
+   "gems": 729,
+   "pob_joined": 658,
+   "missing_in_pob": 71,
    "poecharm": {
     "mod_lines": {
      "agree": 0,
@@ -40,9 +40,9 @@
      "absent": 0
     },
     "names": {
-     "agree": 463,
-     "differ": 17,
-     "absent": 247
+     "agree": 461,
+     "differ": 19,
+     "absent": 249
     }
    },
    "kept_from_previous": {
@@ -1240,7 +1240,12 @@
    "zh_hans": "摧垮架势",
    "zh_hant": "破壞姿態",
    "colour": "green",
-   "tags": []
+   "tags": [],
+   "pob": {
+    "gameId": "Metadata/Items/Gems/SupportGemBreakPosture",
+    "variantId": "DazedBreakSupport",
+    "grantedEffectId": "SupportDazedBreakPlayer"
+   }
   },
   "Breaking_Pin": {
    "en": "Breaking Pin",
@@ -2104,13 +2109,18 @@
   "Corrosion": {
    "en": "Corrosion",
    "zh_hans": "腐蚀",
-   "zh_hant": "衰敗",
+   "zh_hant": "腐蝕",
    "colour": "green",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gems/SupportGemCorrosion",
     "variantId": "Corrosion",
     "grantedEffectId": "SupportCorrosionPlayer"
+   },
+   "previous_names": {
+    "zh_hant": [
+     "衰敗"
+    ]
    }
   },
   "Corrupting_Cry_I": {
@@ -2529,7 +2539,7 @@
    "tags": [],
    "description": {
     "zh_hans": [
-     "[DNT] Supports Skills which can generate Charges. Generating a Frenzy Charge with Supported Skills will Empower your next Attack to Trigger Buried Blades."
+     "辅助可生成能量球的技能。使用被辅助技能生成狂怒球时，获得一个增益状态，使你的下一次攻击触发[Buried Blade|埋藏之刃]。"
     ],
     "zh_hant": [
      "[DNT] Supports Skills which can generate Charges. Generating a Frenzy Charge with Supported Skills will Empower your next Attack to Trigger Buried Blades."
@@ -4529,7 +4539,7 @@
   },
   "Harmonic_Remnants_I": {
    "en": "Harmonic Remnants I",
-   "zh_hans": "和谐残迹 I",
+   "zh_hans": "和谐残片 I",
    "zh_hant": "和諧痕跡 I",
    "colour": "blue",
    "tags": [],
@@ -4537,11 +4547,16 @@
     "gameId": "Metadata/Items/Gem/SupportGemDissipate",
     "variantId": "FleetingRemnantsSupport",
     "grantedEffectId": "SupportFleetingRemnantsPlayer"
+   },
+   "previous_names": {
+    "zh_hans": [
+     "和谐残迹 I"
+    ]
    }
   },
   "Harmonic_Remnants_II": {
    "en": "Harmonic Remnants II",
-   "zh_hans": "和谐残迹 II",
+   "zh_hans": "和谐残片 II",
    "zh_hant": "和諧痕跡 II",
    "colour": "blue",
    "tags": [],
@@ -4549,6 +4564,11 @@
     "gameId": "Metadata/Items/Gem/SupportGemDissipateTwo",
     "variantId": "FleetingRemnantsSupportTwo",
     "grantedEffectId": "SupportFleetingRemnantsPlayerTwo"
+   },
+   "previous_names": {
+    "zh_hans": [
+     "和谐残迹 II"
+    ]
    }
   },
   "Hayoxis_Fulmination": {
@@ -7654,6 +7674,13 @@
     "grantedEffectId": "SupportSandstormPlayer"
    }
   },
+  "Scattered_Fragments": {
+   "en": "Scattered Fragments",
+   "zh_hans": "碎片横飞",
+   "zh_hant": "零星碎片",
+   "colour": "green",
+   "tags": []
+  },
   "Scouring_Flame": {
    "en": "Scouring Flame",
    "zh_hans": "涤罪之火",
@@ -7915,25 +7942,35 @@
   "Short_Fuse_I": {
    "en": "Short Fuse I",
    "zh_hans": "短暂引信 I",
-   "zh_hant": "易怒 I",
+   "zh_hant": "短引線 I",
    "colour": "red",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SupportGemExpedite",
     "variantId": "ShortFuseSupport",
     "grantedEffectId": "SupportShortFusePlayer"
+   },
+   "previous_names": {
+    "zh_hant": [
+     "易怒 I"
+    ]
    }
   },
   "Short_Fuse_II": {
    "en": "Short Fuse II",
    "zh_hans": "短暂引信 II",
-   "zh_hant": "易怒 II",
+   "zh_hant": "短引線 II",
    "colour": "red",
    "tags": [],
    "pob": {
     "gameId": "Metadata/Items/Gem/SupportGemExpediteTwo",
     "variantId": "ShortFuseSupportTwo",
     "grantedEffectId": "SupportShortFusePlayerTwo"
+   },
+   "previous_names": {
+    "zh_hant": [
+     "易怒 II"
+    ]
    }
   },
   "Silas_Hunger": {
@@ -8625,6 +8662,13 @@
     "variantId": "TirelessSupport",
     "grantedEffectId": "SupportTirelessPlayer"
    }
+  },
+  "Toxic_Residue": {
+   "en": "Toxic Residue",
+   "zh_hans": "余毒",
+   "zh_hant": "毒性殘留",
+   "colour": "green",
+   "tags": []
   },
   "Tremors": {
    "en": "Tremors",
