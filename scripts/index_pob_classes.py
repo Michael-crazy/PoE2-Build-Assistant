@@ -113,7 +113,7 @@ def parse_classes(text, path):
     matches = list(re.finditer(r'^\tclasses=(\{)', text, re.M))
     if len(matches) != 1:
         raise ValueError(f'expected one root classes table: {path}')
-    nodes = table_at(text, matches[0].start(1), path)['fields']
+    nodes = table_at(text, matches[0].start(1), path, escaped_strings=True)['fields']
     rows, ids = [], set()
     for index, node in nodes.items():
         fields = node['fields']

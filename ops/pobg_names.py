@@ -10,6 +10,9 @@ assistant's name wins, so the MCP answers with the words the assistant and its P
 - entity index (lookup_entity) after it is built: gems by slug (data/terms/poe2db-1.0/*_gems.json),
   every other kind from its record, aliases rebuilt with the new name
 
+keywords(): glossary slugs of passives and gems from POBG's own data/. PoE2DB 1.0 links a term only by an
+opaque hover address (some 9000 of them), and a slug is the same in every language.
+
 glossary(): the Simplified glossary from the /us/ and /cn/ Keywords pages (POBG's src.zh_cn.overlay
 glossary), read through the shared page cache.
 """
@@ -64,6 +67,33 @@ def apply(work, terms):
     report["bases"] = _rename(data / "items/bases.jsonl", bases, "name")
     report["currency"] = _rename(data / "currency/currency.jsonl", currency, "slug")
     return {"names": {k: dict(zip(("records", "assistant_names", "changed"), v)) for k, v in report.items()}}
+
+
+TAG_FILES = ("skill_gems/Skill_Gems_Listing.jsonl", "spirit_gems/Spirit_Gems_Listing.jsonl",
+             "support_skill_gems/Support_Gems_Listing.jsonl")
+KEYWORD_FILES = {"passive_tree/passive_nodes.jsonl": "id", "skill_gems/Skill_Gems_Detail.jsonl": "slug",
+                 "spirit_gems/Spirit_Gems_Detail.jsonl": "slug", "support_skill_gems/Support_Gems_Detail.jsonl": "slug"}
+
+
+def keywords(work, pobg):
+    """Put the keyword and gem tag slugs of POBG's data/ on the same record (same key and English name) of the work
+    copy, before those its page linked itself; returns {file: [records with keywords, without a source]}."""
+    report = {}
+    for rel, key in [*KEYWORD_FILES.items(), *((rel, "slug") for rel in TAG_FILES)]:
+        path, source = Path(work) / "data" / rel, Path(pobg) / "data" / rel
+        if not (path.exists() and source.exists()):
+            continue
+        known = {(r.get(key), r.get("name")): r for r in _read(source)}
+        records, without = _read(path), 0
+        for record in records:
+            found = known.get((record.get(key), record.get("name")))
+            without += found is None
+            for field in ("keyword_slugs", "tag_slugs"):
+                if field in record:
+                    record[field] = list(dict.fromkeys(((found or {}).get(field) or []) + (record[field] or [])))
+        _write(path, records)
+        report[rel] = [sum(1 for r in records if r.get("keyword_slugs") or r.get("tag_slugs")), without]
+    return report
 
 
 def index(work, terms):

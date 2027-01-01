@@ -356,7 +356,33 @@
   "Used a Glory Skill in the past 20s?": "过去 20 秒内是否使用过荣耀技能？",
   "Bloodwell": "血泉",
   "Abyssal Wasting": "深渊耗散",
-  "You will automatically be considered to have used a Skill that Requires Glory in the past 20 seconds\nif your main skill requires Glory or your Banner is planted,\nbut you can use this option to force it if necessary.": "主要技能需要荣耀，或已插下旗帜时，会自动视为过去 20 秒内使用过需要荣耀的技能。\n有需要时，可以用此选项强制启用。"
+  "You will automatically be considered to have used a Skill that Requires Glory in the past 20 seconds\nif your main skill requires Glory or your Banner is planted,\nbut you can use this option to force it if necessary.": "主要技能需要荣耀，或已插下旗帜时，会自动视为过去 20 秒内使用过需要荣耀的技能。\n有需要时，可以用此选项强制启用。",
+  "Heroic Tragedy": "英雄的悲歌",
+  "Undying Hate": "不朽之恨",
+  "Vorana (Black Scythe Training)": "沃拉娜（黑镰的训练）",
+  "Medved (Circular Teachings)": "梅德维德（循证的训诫）",
+  "Olroth (Knightly Tenets)": "欧罗什（骑士信条）",
+  "Amanamu (Sacrifice of Flesh)": "阿曼娜姆（血肉牺牲）",
+  "Kulemak (Sacrifice of Loyalty)": "库勒马克（忠诚牺牲）",
+  "Kurgal (Sacrifice of Mind)": "古加尔（心智牺牲）",
+  "Tecrod (Sacrifice of Blood)": "特克罗（鲜血牺牲）",
+  "Ulaman (Sacrifice of Sight)": "乌拉曼（视觉牺牲）",
+  "Exalted, Chaos, or Divine": "崇高石、混沌石或神圣石",
+  "Exalted or Divine Orbs": "崇高石或神圣石",
+  "The trade site will filter out listings with other currencies,\nif anything other than \"Exalted Orb Equivalent\" is chosen.": "选择“等值崇高石”以外的选项时，\n交易网站会滤掉用其他通货标价的物品。",
+  "Satiated": "酒足饭饱",
+  "Covered in Ash": "灰烬缠身",
+  "Lunaris Boost": "月影加持",
+  "Satiated Stacks:": "酒足饭饱层数：",
+  "Satiated is a Buff that stacks up to 10 times, lasts 8 seconds and grants:\nGain 2% of Damage as Extra Physical Damage\n1% increased maximum Life": "酒足饭饱是一种增益状态，最多叠加 10 层，持续 8 秒，并提供以下效果：\n获得等同于伤害 2% 的额外物理伤害\n最大生命值提高 1%",
+  "# of Enemies Frozen in past 8s:": "过去 8 秒内冻结的敌人数：",
+  "# of Sacrificial Flames:": "奉献之焰层数：",
+  "Infernal Step grants a Sacrificial Flame each time it is used.": "每次使用地狱阔步会获得一层奉献之焰。",
+  "10 units equals 1 metre": "10 单位等于 1 米",
+  "Minion Attacks incur the same penalty.": "召唤生物的攻击也有同样的惩罚。",
+  "In addition to allowing any 'while you have Onslaught' modifiers to apply,": "除了让“有猛攻时”类词缀生效，",
+  "In addition to allowing any 'while your minions have Onslaught' modifiers to apply,": "除了让“召唤生物有猛攻时”类词缀生效，",
+  "this will enable the Onslaught buff itself.": "还会启用猛攻增益本身。"
  },
  "formats": [
   [
@@ -698,6 +724,18 @@
   [
    "+ %d (%g%% of %g Energy Shield, rounded down)",
    "+ {0}（{2} 能量护盾的 {1}%，向下取整）"
+  ],
+  [
+   "You will automatically be considered to be on Low Mana if you have at least %d%% mana reserved,",
+   "至少保留 {0}% 魔力时，会自动视为处于低魔状态，"
+  ],
+  [
+   "x %s (magnitude from non-crits)",
+   "x {0}（非暴击的强度）"
+  ],
+  [
+   "x %s (magnitude from crits)",
+   "x {0}（暴击的强度）"
   ]
  ],
  "patterns": [],
@@ -785,6 +823,10 @@
   [
    "^DR: (%d+)%%$",
    "伤害减免：%1%%"
+  ],
+  [
+   "^= x ([%d%.]+) %(average per %a+ inflicted%)$",
+   "= x %1（每次施加的平均值）"
   ]
  ],
  "subTypes": {

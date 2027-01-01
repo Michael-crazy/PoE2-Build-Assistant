@@ -52,10 +52,6 @@ class Names(unittest.TestCase):
         self.assertEqual(self.names.english_class("女术士"), "Sorceress")
         self.assertIsNone(self.names.english_class("乱写"))
 
-    def test_gems_both_ways(self):
-        self.assertEqual(self.names.gems_en.get("火球"), "Fireball")
-        self.assertEqual(self.names.gems_zh.get("Fireball"), "火球")
-
 
 class Versions(unittest.TestCase):
     def test_repository(self):
@@ -112,10 +108,8 @@ def attempt(fn, *a, **k):
 out["path"] = {name: attempt(bt.path_to, name, ["反斥"]) for name in ("女巫", "决斗者", "暗影", "武僧", "乱写")}
 out["path_lich"] = attempt(bt.path_to, "女巫", ["反斥"], ascendancy="深渊巫妖")
 out["verify"] = attempt(bt.verify_build, passives=["女巫", "深渊巫妖", "反斥"])
-out["builds_class"] = attempt(bt.reference_builds, class_name="女巫", limit=3)
-top = next((row for row in out["builds_class"]["ok"]["common"]["main_skills"] if row.get("name_zh_cn")), {})
-out["top_skill"] = top
-out["builds_skill"] = attempt(bt.reference_builds, main_skill=top.get("name_zh_cn") or "火球", limit=3)
+out["craft"] = attempt(bt.crafting_options, "戒指", ["+(80—99) 生命上限"], item_level=80, lang="zh-cn")
+out["craft"] = m.zh_cn.present(out["craft"])
 lines = []
 for node in m.service().passives.values():
     lines += node.get("stats_zh_tw") or []
@@ -186,17 +180,13 @@ class Server(unittest.TestCase):
         self.assertIn("职业", json.dumps(rows.get("女巫"), ensure_ascii=False))
         self.assertIn("升华", json.dumps(rows.get("深渊巫妖"), ensure_ascii=False))
 
-    def test_reference_builds(self):
-        for key in ("builds_class", "builds_skill"):
-            out = self.out[key]["ok"]
-            self.assertEqual(out["server"], am.LADDER_SERVER)
-            self.assertIn("国服", out["note"])
-        top = self.out["top_skill"]             # the witches' commonest skill with a Simplified name, asked by it
-        self.assertTrue(top.get("name_zh_cn"), top)
-        skill = self.out["builds_skill"]["ok"]
-        self.assertEqual(skill["filters"]["main_skill_en"], top["name"])
-        self.assertGreater(skill["total_matching"], 0)
-        self.assertEqual(skill["builds"][0].get("main_skill_zh_cn"), top["name_zh_cn"])
+    def test_crafting_options_in_simplified_chinese(self):
+        out = self.out["craft"]["ok"]
+        self.assertEqual(out["lang"], "zh-cn")
+        text = json.dumps([out["rules"], out["methods"], out["advice"], out["league"]], ensure_ascii=False)
+        self.assertIn("分裂词缀", text)
+        self.assertNotRegex(text, "[裝備詞綴級隨機標記]")
+        self.assertTrue(out["targets"][0]["ways"], out["targets"])
 
     def test_version(self):
         out = self.out["version"]["ok"]

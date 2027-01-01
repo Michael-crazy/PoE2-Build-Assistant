@@ -151,6 +151,22 @@ class NameTests(unittest.TestCase):
             self.assertEqual(report, {"entries": 3, "with_zh": 3, "renamed_to_assistant": 2})
 
 
+class KeywordTests(unittest.TestCase):
+    def test_slugs_from_pobgs_own_data(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            work, pobg, rel = Path(tmp, "work"), Path(tmp, "pobg"), "passive_tree/passive_nodes.jsonl"
+            write_jsonl(pobg / "data" / rel, [{"id": "4", "name": "Shock Chance", "keyword_slugs": ["Shock", "Hit"]},
+                                              {"id": "5", "name": "Old Name", "keyword_slugs": ["Armour"]}])
+            write_jsonl(work / "data" / rel, [{"id": "4", "name": "Shock Chance", "keyword_slugs": ["Hit", "Stun"]},
+                                              {"id": "5", "name": "New Name", "keyword_slugs": []}])
+            gems = "skill_gems/Skill_Gems_Listing.jsonl"
+            write_jsonl(pobg / "data" / gems, [{"slug": "Arc", "name": "Arc", "tag_slugs": ["Spells", "Lightning"]}])
+            write_jsonl(work / "data" / gems, [{"slug": "Arc", "name": "Arc", "tag_slugs": []}])
+            self.assertEqual(pobg_names.keywords(work, pobg), {rel: [1, 1], gems: [1, 0]})
+            self.assertEqual(read_jsonl(work / "data" / gems), [{"slug": "Arc", "name": "Arc", "tag_slugs": ["Spells", "Lightning"]}])
+            self.assertEqual([r["keyword_slugs"] for r in read_jsonl(work / "data" / rel)], [["Shock", "Hit", "Stun"], []])
+
+
 class GeneratorTests(unittest.TestCase):
     def test_work_copy_has_working_tree_files_and_the_kept_overlay_sets(self):
         with tempfile.TemporaryDirectory() as tmp:

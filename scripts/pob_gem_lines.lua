@@ -6,6 +6,15 @@ dofile('HeadlessWrapper.lua')
 assert(build and not __mainObject__.promptMsg, 'engine startup failed')
 local dkjson = require('dkjson')
 
+-- Upstream breaks a description at every line break; our PoB keeps it whole in the gem tooltips
+-- (StatDescriber's `whole`), so its lines are read the same way here.
+local file = assert(io.open('Modules/StatDescriber.lua'))
+local source, changed = file:read('*a'):gsub('statDesc:gsub%("\\\\n", "\\n"%):gmatch%("%[%^\\n%]%+"%)',
+    function() return 'statDesc:gsub("\\\\n", "\\1"):gmatch("[^\\1]+")' end)
+file:close()
+assert(changed == 1, 'StatDescriber.lua no longer splits descriptions the way this expects')
+data.describeStats = assert(loadstring(source, '@Modules/StatDescriber.lua'))()
+
 -- Upstream names a few scopes with a capital ("Skewer") while the file is lower case; Windows does
 -- not mind, Linux does. Try the scope as written, then lower case.
 local function describe(stats, scope, ...)

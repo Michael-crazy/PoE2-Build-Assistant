@@ -1844,8 +1844,8 @@
    "ModIncursionLimb": {
     "ambiguous": 0,
     "matched": 0,
-    "missing": 0,
-    "pob_total": 0
+    "missing": 13,
+    "pob_total": 13
    },
    "ModItem": {
     "ambiguous": 9,
@@ -1882,7 +1882,7 @@
    },
    "tencent_trade": {
     "from_tencent_trade": 877,
-    "pob_keys_without_poe2db": 3155,
+    "pob_keys_without_poe2db": 3156,
     "skill_levels_from_gem_names": 947,
     "trade_ambiguous": 7,
     "trade_only_keys": 2287,
@@ -1901,8 +1901,8 @@
    "zh_tw_fallback": 1197
   },
   "matched": 2648,
-  "missing": 7366,
-  "pob_total": 10206,
+  "missing": 7379,
+  "pob_total": 10219,
   "poe2db_only": 642,
   "zh_hans_from_zh_hant": 1197
  },
@@ -2629,7 +2629,7 @@
   "zh_hans_from_previous_tree": 0,
   "zh_hans_from_zh_hant": 2
  },
- "pob_commit": "cce19dded62c037ef570ebbcb7080dc18adb83cb",
+ "pob_commit": "fcd1c1804309f949c2f6d117757f3b172666729e",
  "terms_version": "poe2db-1.0",
  "uniques": {
   "ambiguous": 1,

@@ -58,8 +58,8 @@ DELAY = 4.0
 RETRY_WAIT = 15.0
 GONE = (404, 410)
 # "," stays encoded: PoE2DB 1.0 answers 404 for /us/Ruzhan,_the_Blazing_Sword but
-# serves /us/Ruzhan%2C_the_Blazing_Sword.
-SAFE = "/_-.()!~*'+:"
+# serves /us/Ruzhan%2C_the_Blazing_Sword. So do "(" and ")": /us/Uncut_Support_Gem_%28Level_1%29.
+SAFE = "/_-.!~*'+:"
 KEEP_SUFFIX = (".json", ".js", ".lua", ".txt", ".xml")
 GEM_INDEXES = ("Skill_Gems", "Support_Gems", "Spirit_Gems", "Meta_Skill_Gem")
 GEM_LINK = re.compile(r'<a class="gem[a-z_]*"[^>]*href="/us/([^"#?]+)"')

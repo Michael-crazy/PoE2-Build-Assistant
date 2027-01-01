@@ -51,6 +51,8 @@ class PathTests(unittest.TestCase):
         # PoE2DB 1.0 serves comma names only percent-encoded; the cache file keeps the comma.
         self.assertEqual(pf.normalize("https://poe2db.tw/us/Ruzhan,_the_Blazing_Sword"),
                          "https://poe2db.tw/us/Ruzhan%2C_the_Blazing_Sword")
+        self.assertEqual(pf.normalize("https://poe2db.tw/us/Uncut_Support_Gem_(Level_1)"),
+                         "https://poe2db.tw/us/Uncut_Support_Gem_%28Level_1%29")
         self.assertEqual(pf.cache_path("https://poe2db.tw/us/Ruzhan%2C_the_Blazing_Sword"),
                          "us/Ruzhan,_the_Blazing_Sword.html")
         for bad in ("https://example.com/us/Rings", "https://poe2db.tw/us/../x"):

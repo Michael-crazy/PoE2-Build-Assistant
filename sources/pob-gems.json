@@ -3,27 +3,27 @@
   "source": {
     "repository": "https://github.com/Michael-crazy/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "cce19dded62c037ef570ebbcb7080dc18adb83cb",
+    "commit": "fcd1c1804309f949c2f6d117757f3b172666729e",
     "files": [
       {
         "path": "src/Modules/Data.lua",
-        "sha256": "91daf68daef1ebd28acaf4a4c85abd271fffce6b9ac07e4ac9fcbe2db92da15b"
+        "sha256": "5b85e5b81302b2cbd2befc57ad9573a636742a83bc53557ca2b3d273c1aabbd4"
       },
       {
         "path": "src/Data/Skills/act_str.lua",
-        "sha256": "6c0a2f47202e88752d3aa9e30b5e30702bd48ec7e70dc22b22643a1cb6b2ac17"
+        "sha256": "f74be2ea508ca0db06cc90c845ac42bf6f755af9c4e9ab4e680b2f3455aac469"
       },
       {
         "path": "src/Data/Skills/act_dex.lua",
-        "sha256": "8165aa675b1fee1ee3cdfcac7f44bcab9cd927596459c5d5b92a56f2bda499d6"
+        "sha256": "da5e80fff83e15004cac77ba83282c47145b7f0c4539870b5d8204781685a9fe"
       },
       {
         "path": "src/Data/Skills/act_int.lua",
-        "sha256": "cc2360dbe848680d1367abfbf3d19ac215790ccf0a33b7ee30c61be57767c97f"
+        "sha256": "0a72118681a8a9070bd1ddb7a36e8c8a2b9a822deb97c14d963c83126e2ad366"
       },
       {
         "path": "src/Data/Skills/other.lua",
-        "sha256": "0aef132cd0e2ac6a95dc200b002ab55d7f67f8a9110eb91da2ef654ffacf8500"
+        "sha256": "48044a417be0fc9b08e2a78c053c5fd73b96aa8eda95a530dfa84d79572506e2"
       },
       {
         "path": "src/Data/Skills/minion.lua",
@@ -31,7 +31,7 @@
       },
       {
         "path": "src/Data/Skills/spectre.lua",
-        "sha256": "740feeb9bba9df5ae10df50bd63c4a0be4ae38316d80494553117d7666595746"
+        "sha256": "4c808cb1bb3e3390825fdad93ad2123a7fff34664060e8538e7d78618bce7e6c"
       },
       {
         "path": "src/Data/Skills/sup_str.lua",
@@ -55,7 +55,7 @@
       },
       {
         "path": "src/Modules/CalcTools.lua",
-        "sha256": "d3f24f47c3be1f281a758b62500cdb859f0a9b7a5c6ecb94b4b64ee64c213a5f"
+        "sha256": "23b2167659966b0fbee9a889571db3f1fcaab16edc5a6bc71fe7c7c245023904"
       }
     ]
   },
@@ -64,27 +64,27 @@
       {
         "path": "skill_gems.json",
         "version": "poe2db-1.0",
-        "sha256": "3ea2455bdb8cb9d4d18bc4f82cd6a91e649d18854ce7706ba305ef8944fb1c7a"
+        "sha256": "ec3c98569c4cfbbd780827a2970b2a3709ea5649849f9b8205f73e1dcfae8eeb"
       },
       {
         "path": "spirit_gems.json",
         "version": "poe2db-1.0",
-        "sha256": "57ca102148781025750c883930b6df30796633584c248b04b5d7d45b3c13e801"
+        "sha256": "27a5426b275086378f661b77fa79a5420c384e482d7d6ff0935a7447d27fa144"
       },
       {
         "path": "meta_skill_gem.json",
         "version": "poe2db-1.0",
-        "sha256": "f948dc9c7d875f7f3b7245f68cc387d4c2c08edf76a5a6423ef392a63339d34a"
+        "sha256": "c8cdeb5c04739053d5b5536dbbb784bc9f75eb9fb11e4a99eaba2b49ef4be027"
       },
       {
         "path": "support_gems.json",
         "version": "poe2db-1.0",
-        "sha256": "eb1094f1640898e45b01f1b9f1426d169493312009402c38234640f2e3f9027d"
+        "sha256": "2388223d861ca3996cce2525faca773f2d64c1de78c7fb86a9bfe9891b547351"
       },
       {
         "path": "lineage_supports.json",
         "version": "poe2db-1.0",
-        "sha256": "41ddd2e43b434f0814214febd2e1f71b59bee1296b8dcf370491d0f41b334834"
+        "sha256": "ed257ca4ee4bd4e74da3b86a4096bde6aa41bcdbd0a76f40e180b1089a09626e"
       }
     ],
     "unjoined": [
@@ -139,14 +139,14 @@
   ],
   "summary": {
     "gem_count": 1246,
-    "effect_count": 1845,
-    "effect_declaration_count": 1848,
+    "effect_count": 1850,
+    "effect_declaration_count": 1853,
     "natural_max_level_mismatch_count": 3,
     "gem_declaration_count": 1250,
     "unresolved_additional_effect_gem_count": 8,
     "eligible_primary_gem_count": 588,
-    "named_gem_count": 1170,
-    "named_eligible_primary_gem_count": 514,
+    "named_gem_count": 1175,
+    "named_eligible_primary_gem_count": 518,
     "multiple_variant_game_id_count": 0
   },
   "gems": [
@@ -211,8 +211,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "深渊契约",
+        "zh_hant": "深淵冥約"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Abyssal_Pact"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemAcrimonySupport",
@@ -10906,7 +10914,7 @@
       ],
       "names": {
         "zh_hans": "腐蚀",
-        "zh_hant": "衰敗"
+        "zh_hant": "腐蝕"
       },
       "term_refs": [
         {
@@ -12343,8 +12351,16 @@
       "ineligible_reasons": [
         "support"
       ],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "摧垮架势",
+        "zh_hant": "破壞姿態"
+      },
+      "term_refs": [
+        {
+          "file": "support_gems.json",
+          "slug": "Break_Posture"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemDeadRinger",
@@ -18355,7 +18371,7 @@
         "support"
       ],
       "names": {
-        "zh_hans": "和谐残迹 I",
+        "zh_hans": "和谐残片 I",
         "zh_hant": "和諧痕跡 I"
       },
       "term_refs": [
@@ -18392,7 +18408,7 @@
         "support"
       ],
       "names": {
-        "zh_hans": "和谐残迹 II",
+        "zh_hans": "和谐残片 II",
         "zh_hant": "和諧痕跡 II"
       },
       "term_refs": [
@@ -24512,8 +24528,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "动能过载",
+        "zh_hant": "動能過載"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Kinetic_Overload"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemKnockbackSupport",
@@ -32382,8 +32406,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "女王冲锋",
+        "zh_hant": "女王進軍"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Queens_Procession"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemQuenchSupport",
@@ -37032,7 +37064,7 @@
       ],
       "names": {
         "zh_hans": "短暂引信 I",
-        "zh_hant": "易怒 I"
+        "zh_hant": "短引線 I"
       },
       "term_refs": [
         {
@@ -37069,7 +37101,7 @@
       ],
       "names": {
         "zh_hans": "短暂引信 II",
-        "zh_hant": "易怒 II"
+        "zh_hant": "短引線 II"
       },
       "term_refs": [
         {
@@ -39874,8 +39906,16 @@
       ],
       "primary_player_skill_eligible": true,
       "ineligible_reasons": [],
-      "names": null,
-      "term_refs": []
+      "names": {
+        "zh_hans": "风暴猎袭",
+        "zh_hant": "風暴狩獵"
+      },
+      "term_refs": [
+        {
+          "file": "skill_gems.json",
+          "slug": "Stormhunt"
+        }
+      ]
     },
     {
       "id": "Metadata/Items/Gems/SkillGemStreamlinedRoundsSupport",
@@ -50255,7 +50295,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27523
+          "source_line": 27526
         }
       ],
       "primary_gem_ids": [],
@@ -50356,7 +50396,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27381
+          "source_line": 27384
         }
       ],
       "primary_gem_ids": [],
@@ -50457,7 +50497,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30298
+          "source_line": 30301
         }
       ],
       "primary_gem_ids": [],
@@ -50558,7 +50598,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33757
+          "source_line": 33760
         }
       ],
       "primary_gem_ids": [],
@@ -51380,7 +51420,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40305
+          "source_line": 40308
         }
       ],
       "primary_gem_ids": [
@@ -52312,7 +52352,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9354
+          "source_line": 9578
         }
       ],
       "primary_gem_ids": [],
@@ -52335,7 +52375,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10841
+          "source_line": 11065
         }
       ],
       "primary_gem_ids": [],
@@ -53648,7 +53688,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33879
+          "source_line": 33882
         }
       ],
       "primary_gem_ids": [
@@ -53850,7 +53890,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27013
+          "source_line": 27016
         }
       ],
       "primary_gem_ids": [
@@ -55480,7 +55520,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41497
+          "source_line": 41500
         }
       ],
       "primary_gem_ids": [],
@@ -55581,7 +55621,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41038
+          "source_line": 41041
         }
       ],
       "primary_gem_ids": [
@@ -55682,7 +55722,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41251
+          "source_line": 41254
         }
       ],
       "primary_gem_ids": [],
@@ -55783,7 +55823,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41366
+          "source_line": 41369
         }
       ],
       "primary_gem_ids": [],
@@ -56031,7 +56071,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36512
+          "source_line": 36515
         }
       ],
       "primary_gem_ids": [],
@@ -56132,7 +56172,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36760
+          "source_line": 36763
         }
       ],
       "primary_gem_ids": [],
@@ -56233,7 +56273,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36377
+          "source_line": 36380
         }
       ],
       "primary_gem_ids": [
@@ -56334,7 +56374,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36625
+          "source_line": 36628
         }
       ],
       "primary_gem_ids": [
@@ -56357,7 +56397,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4328
+          "source_line": 4368
         }
       ],
       "primary_gem_ids": [],
@@ -56380,7 +56420,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10632
+          "source_line": 10856
         }
       ],
       "primary_gem_ids": [],
@@ -56426,7 +56466,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9000
+          "source_line": 9224
         }
       ],
       "primary_gem_ids": [],
@@ -56449,7 +56489,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9600
+          "source_line": 9824
         }
       ],
       "primary_gem_ids": [],
@@ -56472,7 +56512,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9557
+          "source_line": 9781
         }
       ],
       "primary_gem_ids": [],
@@ -56518,7 +56558,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9436
+          "source_line": 9660
         }
       ],
       "primary_gem_ids": [],
@@ -56541,7 +56581,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7522
+          "source_line": 7746
         }
       ],
       "primary_gem_ids": [],
@@ -57955,7 +57995,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29923
+          "source_line": 29926
         }
       ],
       "primary_gem_ids": [
@@ -58056,7 +58096,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30045
+          "source_line": 30048
         }
       ],
       "primary_gem_ids": [],
@@ -58408,7 +58448,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35185
+          "source_line": 35188
         }
       ],
       "primary_gem_ids": [],
@@ -58509,7 +58549,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35433
+          "source_line": 35436
         }
       ],
       "primary_gem_ids": [],
@@ -59744,7 +59784,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37367
+          "source_line": 37370
         }
       ],
       "primary_gem_ids": [],
@@ -60249,7 +60289,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40873
+          "source_line": 40876
         }
       ],
       "primary_gem_ids": [
@@ -60350,7 +60390,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40928
+          "source_line": 40931
         }
       ],
       "primary_gem_ids": [
@@ -60451,7 +60491,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40983
+          "source_line": 40986
         }
       ],
       "primary_gem_ids": [
@@ -62209,7 +62249,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34112
+          "source_line": 34115
         }
       ],
       "primary_gem_ids": [],
@@ -62838,7 +62878,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 26784
+          "source_line": 26787
         }
       ],
       "primary_gem_ids": [
@@ -62939,7 +62979,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29373
+          "source_line": 29376
         }
       ],
       "primary_gem_ids": [
@@ -63040,7 +63080,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29492
+          "source_line": 29495
         }
       ],
       "primary_gem_ids": [],
@@ -63141,7 +63181,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29683
+          "source_line": 29686
         }
       ],
       "primary_gem_ids": [
@@ -63242,7 +63282,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29802
+          "source_line": 29805
         }
       ],
       "primary_gem_ids": [],
@@ -63343,7 +63383,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31508
+          "source_line": 31511
         }
       ],
       "primary_gem_ids": [
@@ -63444,7 +63484,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31628
+          "source_line": 31631
         }
       ],
       "primary_gem_ids": [],
@@ -63545,7 +63585,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39685
+          "source_line": 39688
         }
       ],
       "primary_gem_ids": [],
@@ -63646,7 +63686,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39569
+          "source_line": 39572
         }
       ],
       "primary_gem_ids": [
@@ -64165,7 +64205,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10779
+          "source_line": 11003
         }
       ],
       "primary_gem_ids": [],
@@ -64188,7 +64228,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10812
+          "source_line": 11036
         }
       ],
       "primary_gem_ids": [],
@@ -65065,7 +65105,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37129
+          "source_line": 37132
         }
       ],
       "primary_gem_ids": [
@@ -68235,7 +68275,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41632
+          "source_line": 41635
         }
       ],
       "primary_gem_ids": [
@@ -68864,7 +68904,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42375
+          "source_line": 42378
         }
       ],
       "primary_gem_ids": [
@@ -69796,7 +69836,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41751
+          "source_line": 41754
         }
       ],
       "primary_gem_ids": [
@@ -70124,7 +70164,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34584
+          "source_line": 34587
         }
       ],
       "primary_gem_ids": [],
@@ -70225,7 +70265,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39809
+          "source_line": 39812
         }
       ],
       "primary_gem_ids": [],
@@ -72841,7 +72881,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27130
+          "source_line": 27133
         }
       ],
       "primary_gem_ids": [
@@ -74884,7 +74924,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27653
+          "source_line": 27656
         }
       ],
       "primary_gem_ids": [
@@ -75605,7 +75645,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10361
+          "source_line": 10585
         }
       ],
       "primary_gem_ids": [],
@@ -75628,7 +75668,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10564
+          "source_line": 10788
         }
       ],
       "primary_gem_ids": [],
@@ -75651,7 +75691,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10598
+          "source_line": 10822
         }
       ],
       "primary_gem_ids": [],
@@ -75674,7 +75714,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10428
+          "source_line": 10652
         }
       ],
       "primary_gem_ids": [],
@@ -75697,7 +75737,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10466
+          "source_line": 10690
         }
       ],
       "primary_gem_ids": [],
@@ -75720,7 +75760,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10496
+          "source_line": 10720
         }
       ],
       "primary_gem_ids": [],
@@ -75743,7 +75783,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10534
+          "source_line": 10758
         }
       ],
       "primary_gem_ids": [],
@@ -75766,7 +75806,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10397
+          "source_line": 10621
         }
       ],
       "primary_gem_ids": [],
@@ -75789,7 +75829,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10673
+          "source_line": 10897
         }
       ],
       "primary_gem_ids": [],
@@ -75812,7 +75852,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10706
+          "source_line": 10930
         }
       ],
       "primary_gem_ids": [],
@@ -75835,7 +75875,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10742
+          "source_line": 10966
         }
       ],
       "primary_gem_ids": [],
@@ -75858,7 +75898,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10153
+          "source_line": 10377
         }
       ],
       "primary_gem_ids": [],
@@ -75881,7 +75921,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10190
+          "source_line": 10414
         }
       ],
       "primary_gem_ids": [],
@@ -75904,7 +75944,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9317
+          "source_line": 9541
         }
       ],
       "primary_gem_ids": [],
@@ -75996,7 +76036,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8241
+          "source_line": 8465
         }
       ],
       "primary_gem_ids": [],
@@ -76065,7 +76105,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10287
+          "source_line": 10511
         }
       ],
       "primary_gem_ids": [],
@@ -76088,7 +76128,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10324
+          "source_line": 10548
         }
       ],
       "primary_gem_ids": [],
@@ -76111,7 +76151,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10222
+          "source_line": 10446
         }
       ],
       "primary_gem_ids": [],
@@ -76134,7 +76174,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10257
+          "source_line": 10481
         }
       ],
       "primary_gem_ids": [],
@@ -76180,7 +76220,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1857
+          "source_line": 1897
         }
       ],
       "primary_gem_ids": [],
@@ -76203,7 +76243,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1894
+          "source_line": 1934
         }
       ],
       "primary_gem_ids": [],
@@ -76226,7 +76266,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8445
+          "source_line": 8669
         }
       ],
       "primary_gem_ids": [],
@@ -76272,7 +76312,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7612
+          "source_line": 7836
         }
       ],
       "primary_gem_ids": [],
@@ -76318,7 +76358,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1928
+          "source_line": 1968
         }
       ],
       "primary_gem_ids": [],
@@ -76341,7 +76381,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1959
+          "source_line": 1999
         }
       ],
       "primary_gem_ids": [],
@@ -76364,7 +76404,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1997
+          "source_line": 2037
         }
       ],
       "primary_gem_ids": [],
@@ -76387,7 +76427,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8636
+          "source_line": 8860
         }
       ],
       "primary_gem_ids": [],
@@ -76410,7 +76450,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8956
+          "source_line": 9180
         }
       ],
       "primary_gem_ids": [],
@@ -76433,7 +76473,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8801
+          "source_line": 9025
         }
       ],
       "primary_gem_ids": [],
@@ -76456,7 +76496,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8918
+          "source_line": 9142
         }
       ],
       "primary_gem_ids": [],
@@ -76479,7 +76519,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8716
+          "source_line": 8940
         }
       ],
       "primary_gem_ids": [],
@@ -76502,7 +76542,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2031
+          "source_line": 2071
         }
       ],
       "primary_gem_ids": [],
@@ -76525,7 +76565,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8405
+          "source_line": 8629
         }
       ],
       "primary_gem_ids": [],
@@ -76548,7 +76588,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8278
+          "source_line": 8502
         }
       ],
       "primary_gem_ids": [],
@@ -76594,7 +76634,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1593
+          "source_line": 1633
         }
       ],
       "primary_gem_ids": [],
@@ -76617,7 +76657,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1632
+          "source_line": 1672
         }
       ],
       "primary_gem_ids": [],
@@ -76629,6 +76669,29 @@
     {
       "id": "GATwilightSoldierStab",
       "name_en": "Stab",
+      "support": false,
+      "hideFromSideBar": false,
+      "levels": [
+        1
+      ],
+      "level_requirements": [
+        0
+      ],
+      "declarations": [
+        {
+          "source_file": "src/Data/Skills/spectre.lua",
+          "source_line": 1600
+        }
+      ],
+      "primary_gem_ids": [],
+      "primary_player_skill_eligible": false,
+      "ineligible_reasons": [
+        "no_primary_gem"
+      ]
+    },
+    {
+      "id": "GATwilightStigmataArcherRainArrowExplode",
+      "name_en": "Rain of Arrows Explosion",
       "support": false,
       "hideFromSideBar": false,
       "levels": [
@@ -76663,7 +76726,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2062
+          "source_line": 2102
         }
       ],
       "primary_gem_ids": [],
@@ -76686,7 +76749,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2097
+          "source_line": 2137
         }
       ],
       "primary_gem_ids": [],
@@ -76709,7 +76772,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9116
+          "source_line": 9340
         }
       ],
       "primary_gem_ids": [],
@@ -76732,7 +76795,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9195
+          "source_line": 9419
         }
       ],
       "primary_gem_ids": [],
@@ -76755,7 +76818,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9766
+          "source_line": 9990
         }
       ],
       "primary_gem_ids": [],
@@ -76778,7 +76841,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2529
+          "source_line": 2569
         }
       ],
       "primary_gem_ids": [],
@@ -76801,7 +76864,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6739
+          "source_line": 6907
         }
       ],
       "primary_gem_ids": [],
@@ -76824,7 +76887,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4279
+          "source_line": 4319
         }
       ],
       "primary_gem_ids": [],
@@ -76847,7 +76910,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4419
+          "source_line": 4459
         }
       ],
       "primary_gem_ids": [],
@@ -76870,7 +76933,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2250
+          "source_line": 2290
         }
       ],
       "primary_gem_ids": [],
@@ -76893,7 +76956,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2575
+          "source_line": 2615
         }
       ],
       "primary_gem_ids": [],
@@ -76916,7 +76979,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4140
+          "source_line": 4180
         }
       ],
       "primary_gem_ids": [],
@@ -76939,7 +77002,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2615
+          "source_line": 2655
         }
       ],
       "primary_gem_ids": [],
@@ -76985,7 +77048,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9642
+          "source_line": 9866
         }
       ],
       "primary_gem_ids": [],
@@ -77008,7 +77071,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9682
+          "source_line": 9906
         }
       ],
       "primary_gem_ids": [],
@@ -77031,7 +77094,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9724
+          "source_line": 9948
         }
       ],
       "primary_gem_ids": [],
@@ -77077,7 +77140,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2658
+          "source_line": 2698
         }
       ],
       "primary_gem_ids": [],
@@ -77100,7 +77163,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1814
+          "source_line": 1854
         }
       ],
       "primary_gem_ids": [],
@@ -77123,7 +77186,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1771
+          "source_line": 1811
         }
       ],
       "primary_gem_ids": [],
@@ -77146,7 +77209,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7647
+          "source_line": 7871
         }
       ],
       "primary_gem_ids": [],
@@ -77169,7 +77232,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2704
+          "source_line": 2744
         }
       ],
       "primary_gem_ids": [],
@@ -77192,7 +77255,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2753
+          "source_line": 2793
         }
       ],
       "primary_gem_ids": [],
@@ -77215,7 +77278,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2795
+          "source_line": 2835
         }
       ],
       "primary_gem_ids": [],
@@ -77238,7 +77301,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2837
+          "source_line": 2877
         }
       ],
       "primary_gem_ids": [],
@@ -77288,7 +77351,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9812
+          "source_line": 10036
         }
       ],
       "primary_gem_ids": [],
@@ -77311,7 +77374,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2879
+          "source_line": 2919
         }
       ],
       "primary_gem_ids": [],
@@ -77334,7 +77397,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2922
+          "source_line": 2962
         }
       ],
       "primary_gem_ids": [],
@@ -77357,7 +77420,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2965
+          "source_line": 3005
         }
       ],
       "primary_gem_ids": [],
@@ -77380,7 +77443,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8073
+          "source_line": 8297
         }
       ],
       "primary_gem_ids": [],
@@ -77403,7 +77466,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9993
+          "source_line": 10217
         }
       ],
       "primary_gem_ids": [],
@@ -77426,7 +77489,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3008
+          "source_line": 3048
         }
       ],
       "primary_gem_ids": [],
@@ -77449,7 +77512,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7481
+          "source_line": 7705
         }
       ],
       "primary_gem_ids": [],
@@ -77472,7 +77535,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9902
+          "source_line": 10126
         }
       ],
       "primary_gem_ids": [],
@@ -77495,7 +77558,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3051
+          "source_line": 3091
         }
       ],
       "primary_gem_ids": [],
@@ -77518,7 +77581,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7265
+          "source_line": 7489
         }
       ],
       "primary_gem_ids": [],
@@ -77564,7 +77627,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3093
+          "source_line": 3133
         }
       ],
       "primary_gem_ids": [],
@@ -79125,7 +79188,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2132
+          "source_line": 2172
         }
       ],
       "primary_gem_ids": [],
@@ -79226,7 +79289,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30945
+          "source_line": 30948
         }
       ],
       "primary_gem_ids": [
@@ -79327,7 +79390,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31069
+          "source_line": 31072
         }
       ],
       "primary_gem_ids": [],
@@ -79350,7 +79413,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2178
+          "source_line": 2218
         }
       ],
       "primary_gem_ids": [],
@@ -79373,7 +79436,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2208
+          "source_line": 2248
         }
       ],
       "primary_gem_ids": [],
@@ -80677,7 +80740,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3169
+          "source_line": 3209
         }
       ],
       "primary_gem_ids": [],
@@ -80980,7 +81043,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28105
+          "source_line": 28108
         }
       ],
       "primary_gem_ids": [],
@@ -81081,7 +81144,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27889
+          "source_line": 27892
         }
       ],
       "primary_gem_ids": [
@@ -82293,7 +82356,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42512
+          "source_line": 42515
         }
       ],
       "primary_gem_ids": [
@@ -82394,7 +82457,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28246
+          "source_line": 28249
         }
       ],
       "primary_gem_ids": [
@@ -82495,7 +82558,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28364
+          "source_line": 28367
         }
       ],
       "primary_gem_ids": [],
@@ -82518,7 +82581,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3125
+          "source_line": 3165
         }
       ],
       "primary_gem_ids": [],
@@ -82642,7 +82705,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3215
+          "source_line": 3255
         }
       ],
       "primary_gem_ids": [],
@@ -82665,7 +82728,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3250
+          "source_line": 3290
         }
       ],
       "primary_gem_ids": [],
@@ -82688,7 +82751,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3281
+          "source_line": 3321
         }
       ],
       "primary_gem_ids": [],
@@ -82711,7 +82774,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10034
+          "source_line": 10258
         }
       ],
       "primary_gem_ids": [],
@@ -83868,7 +83931,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28610
+          "source_line": 28613
         }
       ],
       "primary_gem_ids": [
@@ -84724,7 +84787,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28853
+          "source_line": 28856
         }
       ],
       "primary_gem_ids": [
@@ -85027,7 +85090,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29011
+          "source_line": 29014
         }
       ],
       "primary_gem_ids": [
@@ -85330,7 +85393,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29133
+          "source_line": 29136
         }
       ],
       "primary_gem_ids": [
@@ -85431,7 +85494,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 29255
+          "source_line": 29258
         }
       ],
       "primary_gem_ids": [],
@@ -85555,7 +85618,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7311
+          "source_line": 7535
         }
       ],
       "primary_gem_ids": [],
@@ -85757,7 +85820,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30157
+          "source_line": 30160
         }
       ],
       "primary_gem_ids": [
@@ -86409,7 +86472,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30827
+          "source_line": 30830
         }
       ],
       "primary_gem_ids": [],
@@ -86510,7 +86573,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30709
+          "source_line": 30712
         }
       ],
       "primary_gem_ids": [
@@ -87970,7 +88033,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10112
+          "source_line": 10336
         }
       ],
       "primary_gem_ids": [],
@@ -87993,7 +88056,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8165
+          "source_line": 8389
         }
       ],
       "primary_gem_ids": [],
@@ -88016,7 +88079,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8203
+          "source_line": 8427
         }
       ],
       "primary_gem_ids": [],
@@ -88039,7 +88102,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3360
+          "source_line": 3400
         }
       ],
       "primary_gem_ids": [],
@@ -88062,7 +88125,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3322
+          "source_line": 3362
         }
       ],
       "primary_gem_ids": [],
@@ -88085,7 +88148,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3398
+          "source_line": 3438
         }
       ],
       "primary_gem_ids": [],
@@ -88108,11 +88171,11 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3474
+          "source_line": 3514
         },
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7721
+          "source_line": 7945
         }
       ],
       "primary_gem_ids": [],
@@ -88135,7 +88198,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7808
+          "source_line": 8032
         }
       ],
       "primary_gem_ids": [],
@@ -88158,7 +88221,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7765
+          "source_line": 7989
         }
       ],
       "primary_gem_ids": [],
@@ -88181,7 +88244,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3439
+          "source_line": 3479
         }
       ],
       "primary_gem_ids": [],
@@ -88204,7 +88267,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9156
+          "source_line": 9380
         }
       ],
       "primary_gem_ids": [],
@@ -88227,7 +88290,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9236
+          "source_line": 9460
         }
       ],
       "primary_gem_ids": [],
@@ -88250,7 +88313,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3787
+          "source_line": 3827
         }
       ],
       "primary_gem_ids": [],
@@ -88273,7 +88336,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3836
+          "source_line": 3876
         }
       ],
       "primary_gem_ids": [],
@@ -88296,7 +88359,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3889
+          "source_line": 3929
         }
       ],
       "primary_gem_ids": [],
@@ -88319,7 +88382,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3941
+          "source_line": 3981
         }
       ],
       "primary_gem_ids": [],
@@ -88342,7 +88405,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3990
+          "source_line": 4030
         }
       ],
       "primary_gem_ids": [],
@@ -88367,7 +88430,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8592
+          "source_line": 8816
         }
       ],
       "primary_gem_ids": [],
@@ -88390,7 +88453,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8839
+          "source_line": 9063
         }
       ],
       "primary_gem_ids": [],
@@ -88413,7 +88476,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8757
+          "source_line": 8981
         }
       ],
       "primary_gem_ids": [],
@@ -88436,7 +88499,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8673
+          "source_line": 8897
         }
       ],
       "primary_gem_ids": [],
@@ -88459,7 +88522,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9040
+          "source_line": 9264
         }
       ],
       "primary_gem_ids": [],
@@ -88482,7 +88545,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5443
+          "source_line": 5483
         }
       ],
       "primary_gem_ids": [],
@@ -88505,7 +88568,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4226
+          "source_line": 4266
         }
       ],
       "primary_gem_ids": [],
@@ -88528,7 +88591,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4373
+          "source_line": 4413
         }
       ],
       "primary_gem_ids": [],
@@ -88551,7 +88614,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4042
+          "source_line": 4082
         }
       ],
       "primary_gem_ids": [],
@@ -88574,7 +88637,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2293
+          "source_line": 2333
         }
       ],
       "primary_gem_ids": [],
@@ -88597,7 +88660,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4183
+          "source_line": 4223
         }
       ],
       "primary_gem_ids": [],
@@ -88620,7 +88683,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4090
+          "source_line": 4130
         }
       ],
       "primary_gem_ids": [],
@@ -88666,7 +88729,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4463
+          "source_line": 4503
         }
       ],
       "primary_gem_ids": [],
@@ -88689,7 +88752,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4511
+          "source_line": 4551
         }
       ],
       "primary_gem_ids": [],
@@ -88712,7 +88775,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4558
+          "source_line": 4598
         }
       ],
       "primary_gem_ids": [],
@@ -88735,7 +88798,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4608
+          "source_line": 4648
         }
       ],
       "primary_gem_ids": [],
@@ -88758,7 +88821,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4693
+          "source_line": 4733
         }
       ],
       "primary_gem_ids": [],
@@ -88781,7 +88844,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4740
+          "source_line": 4780
         }
       ],
       "primary_gem_ids": [],
@@ -88804,7 +88867,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4785
+          "source_line": 4825
         }
       ],
       "primary_gem_ids": [],
@@ -88827,7 +88890,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4654
+          "source_line": 4694
         }
       ],
       "primary_gem_ids": [],
@@ -88850,7 +88913,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4830
+          "source_line": 4870
         }
       ],
       "primary_gem_ids": [],
@@ -88873,7 +88936,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4876
+          "source_line": 4916
         }
       ],
       "primary_gem_ids": [],
@@ -88896,7 +88959,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7563
+          "source_line": 7787
         }
       ],
       "primary_gem_ids": [],
@@ -88919,7 +88982,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4926
+          "source_line": 4966
         }
       ],
       "primary_gem_ids": [],
@@ -88942,7 +89005,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2335
+          "source_line": 2375
         }
       ],
       "primary_gem_ids": [],
@@ -88965,7 +89028,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 4974
+          "source_line": 5014
         }
       ],
       "primary_gem_ids": [],
@@ -88992,7 +89055,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5022
+          "source_line": 5062
         }
       ],
       "primary_gem_ids": [],
@@ -89015,7 +89078,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2430
+          "source_line": 2470
         }
       ],
       "primary_gem_ids": [],
@@ -89038,7 +89101,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8117
+          "source_line": 8341
         }
       ],
       "primary_gem_ids": [],
@@ -89061,7 +89124,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5070
+          "source_line": 5110
         }
       ],
       "primary_gem_ids": [],
@@ -89084,7 +89147,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5118
+          "source_line": 5158
         }
       ],
       "primary_gem_ids": [],
@@ -89107,7 +89170,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5163
+          "source_line": 5203
         }
       ],
       "primary_gem_ids": [],
@@ -89130,7 +89193,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2383
+          "source_line": 2423
         }
       ],
       "primary_gem_ids": [],
@@ -89153,7 +89216,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5208
+          "source_line": 5248
         }
       ],
       "primary_gem_ids": [],
@@ -89176,7 +89239,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9854
+          "source_line": 10078
         }
       ],
       "primary_gem_ids": [],
@@ -89199,7 +89262,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8018
+          "source_line": 8242
         }
       ],
       "primary_gem_ids": [],
@@ -89222,7 +89285,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5257
+          "source_line": 5297
         }
       ],
       "primary_gem_ids": [],
@@ -89245,7 +89308,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5301
+          "source_line": 5341
         }
       ],
       "primary_gem_ids": [],
@@ -89268,7 +89331,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 2473
+          "source_line": 2513
         }
       ],
       "primary_gem_ids": [],
@@ -89291,7 +89354,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7431
+          "source_line": 7655
         }
       ],
       "primary_gem_ids": [],
@@ -89314,7 +89377,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7973
+          "source_line": 8197
         }
       ],
       "primary_gem_ids": [],
@@ -89337,7 +89400,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9944
+          "source_line": 10168
         }
       ],
       "primary_gem_ids": [],
@@ -89360,7 +89423,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7927
+          "source_line": 8151
         }
       ],
       "primary_gem_ids": [],
@@ -89383,7 +89446,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5349
+          "source_line": 5389
         }
       ],
       "primary_gem_ids": [],
@@ -89406,7 +89469,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5395
+          "source_line": 5435
         }
       ],
       "primary_gem_ids": [],
@@ -89429,7 +89492,30 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5484
+          "source_line": 5524
+        }
+      ],
+      "primary_gem_ids": [],
+      "primary_player_skill_eligible": false,
+      "ineligible_reasons": [
+        "no_primary_gem"
+      ]
+    },
+    {
+      "id": "MPSVaalStormcallerBouncingLightning",
+      "name_en": "Bouncing Lightning",
+      "support": false,
+      "hideFromSideBar": false,
+      "levels": [
+        1
+      ],
+      "level_requirements": [
+        0
+      ],
+      "declarations": [
+        {
+          "source_file": "src/Data/Skills/spectre.lua",
+          "source_line": 5570
         }
       ],
       "primary_gem_ids": [],
@@ -89452,7 +89538,30 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5530
+          "source_line": 5619
+        }
+      ],
+      "primary_gem_ids": [],
+      "primary_player_skill_eligible": false,
+      "ineligible_reasons": [
+        "no_primary_gem"
+      ]
+    },
+    {
+      "id": "MPWAzmeriPictBowSnipe",
+      "name_en": "Snipe",
+      "support": false,
+      "hideFromSideBar": false,
+      "levels": [
+        1
+      ],
+      "level_requirements": [
+        0
+      ],
+      "declarations": [
+        {
+          "source_file": "src/Data/Skills/spectre.lua",
+          "source_line": 5668
         }
       ],
       "primary_gem_ids": [],
@@ -89475,7 +89584,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5579
+          "source_line": 5708
         }
       ],
       "primary_gem_ids": [],
@@ -89498,7 +89607,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9277
+          "source_line": 9501
         }
       ],
       "primary_gem_ids": [],
@@ -89521,7 +89630,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9394
+          "source_line": 9618
         }
       ],
       "primary_gem_ids": [],
@@ -89544,7 +89653,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5618
+          "source_line": 5747
         }
       ],
       "primary_gem_ids": [],
@@ -89567,7 +89676,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5658
+          "source_line": 5787
         }
       ],
       "primary_gem_ids": [],
@@ -89590,7 +89699,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5702
+          "source_line": 5831
         }
       ],
       "primary_gem_ids": [],
@@ -89613,7 +89722,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5738
+          "source_line": 5867
         }
       ],
       "primary_gem_ids": [],
@@ -89636,7 +89745,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5776
+          "source_line": 5905
         }
       ],
       "primary_gem_ids": [],
@@ -89659,7 +89768,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5818
+          "source_line": 5947
         }
       ],
       "primary_gem_ids": [],
@@ -89682,11 +89791,11 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5858
+          "source_line": 5987
         },
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7889
+          "source_line": 8113
         }
       ],
       "primary_gem_ids": [],
@@ -89709,7 +89818,30 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7851
+          "source_line": 8075
+        }
+      ],
+      "primary_gem_ids": [],
+      "primary_player_skill_eligible": false,
+      "ineligible_reasons": [
+        "no_primary_gem"
+      ]
+    },
+    {
+      "id": "MPWTwilightStigmataArcherBasicArrow",
+      "name_en": "Basic Arrow",
+      "support": false,
+      "hideFromSideBar": false,
+      "levels": [
+        1
+      ],
+      "level_requirements": [
+        0
+      ],
+      "declarations": [
+        {
+          "source_file": "src/Data/Skills/spectre.lua",
+          "source_line": 6025
         }
       ],
       "primary_gem_ids": [],
@@ -89732,7 +89864,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5896
+          "source_line": 6064
         }
       ],
       "primary_gem_ids": [],
@@ -90237,7 +90369,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31281
+          "source_line": 31284
         }
       ],
       "primary_gem_ids": [
@@ -91068,7 +91200,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37842
+          "source_line": 37845
         }
       ],
       "primary_gem_ids": [
@@ -91270,7 +91402,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 38162
+          "source_line": 38165
         }
       ],
       "primary_gem_ids": [
@@ -91316,7 +91448,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 10076
+          "source_line": 10300
         }
       ],
       "primary_gem_ids": [],
@@ -91339,7 +91471,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8366
+          "source_line": 8590
         }
       ],
       "primary_gem_ids": [],
@@ -91362,7 +91494,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3518
+          "source_line": 3558
         }
       ],
       "primary_gem_ids": [],
@@ -91385,7 +91517,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3673
+          "source_line": 3713
         }
       ],
       "primary_gem_ids": [],
@@ -91408,7 +91540,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3597
+          "source_line": 3637
         }
       ],
       "primary_gem_ids": [],
@@ -91431,7 +91563,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3635
+          "source_line": 3675
         }
       ],
       "primary_gem_ids": [],
@@ -91454,7 +91586,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3711
+          "source_line": 3751
         }
       ],
       "primary_gem_ids": [],
@@ -91477,7 +91609,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3749
+          "source_line": 3789
         }
       ],
       "primary_gem_ids": [],
@@ -91500,7 +91632,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 3558
+          "source_line": 3598
         }
       ],
       "primary_gem_ids": [],
@@ -91973,7 +92105,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7396
+          "source_line": 7620
         }
       ],
       "primary_gem_ids": [],
@@ -92198,7 +92330,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8557
+          "source_line": 8781
         }
       ],
       "primary_gem_ids": [],
@@ -92221,7 +92353,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8487
+          "source_line": 8711
         }
       ],
       "primary_gem_ids": [],
@@ -92244,7 +92376,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8522
+          "source_line": 8746
         }
       ],
       "primary_gem_ids": [],
@@ -92648,7 +92780,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 38482
+          "source_line": 38485
         }
       ],
       "primary_gem_ids": [
@@ -92749,7 +92881,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 38802
+          "source_line": 38805
         }
       ],
       "primary_gem_ids": [
@@ -96142,7 +96274,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 30423
+          "source_line": 30426
         }
       ],
       "primary_gem_ids": [
@@ -96165,7 +96297,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8882
+          "source_line": 9106
         }
       ],
       "primary_gem_ids": [],
@@ -96188,7 +96320,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9079
+          "source_line": 9303
         }
       ],
       "primary_gem_ids": [],
@@ -96211,7 +96343,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5937
+          "source_line": 6105
         }
       ],
       "primary_gem_ids": [],
@@ -96312,7 +96444,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 43149
+          "source_line": 43152
         }
       ],
       "primary_gem_ids": [
@@ -96413,7 +96545,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 43372
+          "source_line": 43375
         }
       ],
       "primary_gem_ids": [],
@@ -97120,7 +97252,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32012
+          "source_line": 32015
         }
       ],
       "primary_gem_ids": [
@@ -97726,7 +97858,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32133
+          "source_line": 32136
         }
       ],
       "primary_gem_ids": [
@@ -97928,7 +98060,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32270
+          "source_line": 32273
         }
       ],
       "primary_gem_ids": [
@@ -98029,7 +98161,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32408
+          "source_line": 32411
         }
       ],
       "primary_gem_ids": [
@@ -98155,7 +98287,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32546
+          "source_line": 32549
         }
       ],
       "primary_gem_ids": [
@@ -98256,7 +98388,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 32743
+          "source_line": 32746
         }
       ],
       "primary_gem_ids": [
@@ -99716,7 +99848,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33180
+          "source_line": 33183
         }
       ],
       "primary_gem_ids": [
@@ -100675,7 +100807,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33302
+          "source_line": 33305
         }
       ],
       "primary_gem_ids": [
@@ -100799,7 +100931,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 5971
+          "source_line": 6139
         }
       ],
       "primary_gem_ids": [],
@@ -100822,7 +100954,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6013
+          "source_line": 6181
         }
       ],
       "primary_gem_ids": [],
@@ -100845,7 +100977,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6055
+          "source_line": 6223
         }
       ],
       "primary_gem_ids": [],
@@ -100868,7 +101000,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9473
+          "source_line": 9697
         }
       ],
       "primary_gem_ids": [],
@@ -100891,7 +101023,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 9515
+          "source_line": 9739
         }
       ],
       "primary_gem_ids": [],
@@ -100992,7 +101124,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33432
+          "source_line": 33435
         }
       ],
       "primary_gem_ids": [
@@ -102608,7 +102740,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42238
+          "source_line": 42241
         }
       ],
       "primary_gem_ids": [],
@@ -102709,7 +102841,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42100
+          "source_line": 42103
         }
       ],
       "primary_gem_ids": [],
@@ -102810,7 +102942,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 41879
+          "source_line": 41882
         }
       ],
       "primary_gem_ids": [
@@ -102911,7 +103043,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42631
+          "source_line": 42634
         }
       ],
       "primary_gem_ids": [
@@ -103012,7 +103144,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42770
+          "source_line": 42773
         }
       ],
       "primary_gem_ids": [
@@ -103315,7 +103447,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33568
+          "source_line": 33571
         }
       ],
       "primary_gem_ids": [
@@ -103742,7 +103874,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6097
+          "source_line": 6265
         }
       ],
       "primary_gem_ids": [],
@@ -103765,7 +103897,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6166
+          "source_line": 6334
         }
       ],
       "primary_gem_ids": [],
@@ -103794,7 +103926,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6128
+          "source_line": 6296
         }
       ],
       "primary_gem_ids": [],
@@ -104347,7 +104479,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7358
+          "source_line": 7582
         }
       ],
       "primary_gem_ids": [],
@@ -104650,7 +104782,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 43023
+          "source_line": 43026
         }
       ],
       "primary_gem_ids": [
@@ -105155,7 +105287,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33999
+          "source_line": 34002
         }
       ],
       "primary_gem_ids": [
@@ -105862,7 +105994,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34222
+          "source_line": 34225
         }
       ],
       "primary_gem_ids": [
@@ -106087,7 +106219,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6204
+          "source_line": 6372
         }
       ],
       "primary_gem_ids": [],
@@ -106112,7 +106244,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6258
+          "source_line": 6426
         }
       ],
       "primary_gem_ids": [],
@@ -106617,7 +106749,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34339
+          "source_line": 34342
         }
       ],
       "primary_gem_ids": [
@@ -106718,7 +106850,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34469
+          "source_line": 34472
         }
       ],
       "primary_gem_ids": [],
@@ -106819,7 +106951,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34702
+          "source_line": 34705
         }
       ],
       "primary_gem_ids": [
@@ -107572,7 +107704,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6299
+          "source_line": 6467
         }
       ],
       "primary_gem_ids": [],
@@ -107595,7 +107727,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6350
+          "source_line": 6518
         }
       ],
       "primary_gem_ids": [],
@@ -107618,7 +107750,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6402
+          "source_line": 6570
         }
       ],
       "primary_gem_ids": [],
@@ -107641,7 +107773,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6447
+          "source_line": 6615
         }
       ],
       "primary_gem_ids": [],
@@ -107664,7 +107796,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6500
+          "source_line": 6668
         }
       ],
       "primary_gem_ids": [],
@@ -108876,7 +109008,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34940
+          "source_line": 34943
         }
       ],
       "primary_gem_ids": [],
@@ -108977,7 +109109,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 34822
+          "source_line": 34825
         }
       ],
       "primary_gem_ids": [
@@ -109583,7 +109715,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35056
+          "source_line": 35059
         }
       ],
       "primary_gem_ids": [
@@ -109684,7 +109816,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35302
+          "source_line": 35305
         }
       ],
       "primary_gem_ids": [
@@ -109785,7 +109917,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35551
+          "source_line": 35554
         }
       ],
       "primary_gem_ids": [],
@@ -110189,7 +110321,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35669
+          "source_line": 35672
         }
       ],
       "primary_gem_ids": [
@@ -110212,7 +110344,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6553
+          "source_line": 6721
         }
       ],
       "primary_gem_ids": [],
@@ -111222,7 +111354,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40193
+          "source_line": 40196
         }
       ],
       "primary_gem_ids": [],
@@ -112333,7 +112465,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36021
+          "source_line": 36024
         }
       ],
       "primary_gem_ids": [],
@@ -112761,7 +112893,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6607
+          "source_line": 6775
         }
       ],
       "primary_gem_ids": [],
@@ -112784,7 +112916,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6654
+          "source_line": 6822
         }
       ],
       "primary_gem_ids": [],
@@ -112885,7 +113017,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37484
+          "source_line": 37487
         }
       ],
       "primary_gem_ids": [
@@ -112986,7 +113118,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37612
+          "source_line": 37615
         }
       ],
       "primary_gem_ids": [],
@@ -113694,7 +113826,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36265
+          "source_line": 36268
         }
       ],
       "primary_gem_ids": [],
@@ -113795,7 +113927,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36148
+          "source_line": 36151
         }
       ],
       "primary_gem_ids": [
@@ -114401,7 +114533,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 36873
+          "source_line": 36876
         }
       ],
       "primary_gem_ids": [
@@ -114502,7 +114634,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37001
+          "source_line": 37004
         }
       ],
       "primary_gem_ids": [],
@@ -116522,7 +116654,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35902
+          "source_line": 35905
         }
       ],
       "primary_gem_ids": [
@@ -121583,7 +121715,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 26899
+          "source_line": 26902
         }
       ],
       "primary_gem_ids": [],
@@ -122512,7 +122644,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37250
+          "source_line": 37253
         }
       ],
       "primary_gem_ids": [],
@@ -133553,7 +133685,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40161
+          "source_line": 40164
         }
       ],
       "primary_gem_ids": [
@@ -136589,7 +136721,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 37724
+          "source_line": 37727
         }
       ],
       "primary_gem_ids": [
@@ -136612,7 +136744,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6697
+          "source_line": 6865
         }
       ],
       "primary_gem_ids": [],
@@ -136635,7 +136767,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6780
+          "source_line": 6948
         }
       ],
       "primary_gem_ids": [],
@@ -136658,7 +136790,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7684
+          "source_line": 7908
         }
       ],
       "primary_gem_ids": [],
@@ -136681,7 +136813,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6812
+          "source_line": 6980
         }
       ],
       "primary_gem_ids": [],
@@ -136704,7 +136836,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6855
+          "source_line": 7023
         }
       ],
       "primary_gem_ids": [],
@@ -136750,7 +136882,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1719
+          "source_line": 1759
         }
       ],
       "primary_gem_ids": [],
@@ -136773,7 +136905,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6896
+          "source_line": 7064
         }
       ],
       "primary_gem_ids": [],
@@ -136796,7 +136928,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 8317
+          "source_line": 8541
         }
       ],
       "primary_gem_ids": [],
@@ -136819,7 +136951,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 1667
+          "source_line": 1707
         }
       ],
       "primary_gem_ids": [],
@@ -137044,7 +137176,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39123
+          "source_line": 39126
         }
       ],
       "primary_gem_ids": [
@@ -137145,7 +137277,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39380
+          "source_line": 39383
         }
       ],
       "primary_gem_ids": [
@@ -144578,7 +144710,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27256
+          "source_line": 27259
         }
       ],
       "primary_gem_ids": [
@@ -144780,7 +144912,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 27764
+          "source_line": 27767
         }
       ],
       "primary_gem_ids": [],
@@ -145005,7 +145137,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28483
+          "source_line": 28486
         }
       ],
       "primary_gem_ids": [],
@@ -145106,7 +145238,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 28733
+          "source_line": 28736
         }
       ],
       "primary_gem_ids": [
@@ -146814,7 +146946,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31761
+          "source_line": 31764
         }
       ],
       "primary_gem_ids": [
@@ -147016,7 +147148,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 31885
+          "source_line": 31888
         }
       ],
       "primary_gem_ids": [
@@ -147466,7 +147598,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40636
+          "source_line": 40639
         }
       ],
       "primary_gem_ids": [
@@ -147870,7 +148002,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 35784
+          "source_line": 35787
         }
       ],
       "primary_gem_ids": [
@@ -148825,7 +148957,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 43509
+          "source_line": 43512
         }
       ],
       "primary_gem_ids": [
@@ -148926,7 +149058,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 33054
+          "source_line": 33057
         }
       ],
       "primary_gem_ids": [
@@ -150565,7 +150697,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 42887
+          "source_line": 42890
         }
       ],
       "primary_gem_ids": [],
@@ -150666,7 +150798,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40045
+          "source_line": 40048
         }
       ],
       "primary_gem_ids": [],
@@ -150891,7 +151023,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6940
+          "source_line": 7108
         }
       ],
       "primary_gem_ids": [],
@@ -150914,7 +151046,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 6977
+          "source_line": 7145
         }
       ],
       "primary_gem_ids": [],
@@ -150937,7 +151069,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7020
+          "source_line": 7188
         }
       ],
       "primary_gem_ids": [],
@@ -150960,7 +151092,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7073
+          "source_line": 7241
         }
       ],
       "primary_gem_ids": [],
@@ -150983,7 +151115,30 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7116
+          "source_line": 7284
+        }
+      ],
+      "primary_gem_ids": [],
+      "primary_player_skill_eligible": false,
+      "ineligible_reasons": [
+        "no_primary_gem"
+      ]
+    },
+    {
+      "id": "VaalStormcallerBallLightning",
+      "name_en": "Ball Lightning",
+      "support": false,
+      "hideFromSideBar": false,
+      "levels": [
+        1
+      ],
+      "level_requirements": [
+        0
+      ],
+      "declarations": [
+        {
+          "source_file": "src/Data/Skills/spectre.lua",
+          "source_line": 7332
         }
       ],
       "primary_gem_ids": [],
@@ -151006,7 +151161,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7164
+          "source_line": 7388
         }
       ],
       "primary_gem_ids": [],
@@ -151029,7 +151184,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/spectre.lua",
-          "source_line": 7215
+          "source_line": 7439
         }
       ],
       "primary_gem_ids": [],
@@ -153478,7 +153633,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 39926
+          "source_line": 39929
         }
       ],
       "primary_gem_ids": [
@@ -153806,7 +153961,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40757
+          "source_line": 40760
         }
       ],
       "primary_gem_ids": [
@@ -153907,7 +154062,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 40425
+          "source_line": 40428
         }
       ],
       "primary_gem_ids": [
@@ -154109,7 +154264,7 @@
       "declarations": [
         {
           "source_file": "src/Data/Skills/other.lua",
-          "source_line": 43641
+          "source_line": 43644
         }
       ],
       "primary_gem_ids": [
