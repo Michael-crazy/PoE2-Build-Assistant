@@ -3,7 +3,7 @@
   "source": {
     "repository": "https://github.com/Michael-crazy/PathOfBuilding-PoE2.git",
     "branch": "dev",
-    "commit": "cce19dded62c037ef570ebbcb7080dc18adb83cb",
+    "commit": "fcd1c1804309f949c2f6d117757f3b172666729e",
     "files": [
       {
         "path": "src/GameVersions.lua",
@@ -31,7 +31,7 @@
       },
       {
         "path": "src/TreeData/1_0/tree.lua",
-        "sha256": "c03a9d305b8113aec2664d7072e75185a91288abf1f72e0dadb0c561f1f9066e"
+        "sha256": "1b53211f52093fa1cfd794de8e359e6215b6d01d240478d4e115fc03dab58e11"
       }
     ]
   },
@@ -1414,7 +1414,7 @@
           "name_en": "Ranger",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 275
+            "source_line": 365
           },
           "ascendancies": [
             {
@@ -1424,7 +1424,7 @@
               "name_en": "Deadeye",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 277
+                "source_line": 367
               }
             },
             {
@@ -1434,7 +1434,7 @@
               "name_en": "Pathfinder",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 290
+                "source_line": 392
               }
             }
           ]
@@ -1445,7 +1445,7 @@
           "name_en": "Huntress",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 326
+            "source_line": 440
           },
           "ascendancies": [
             {
@@ -1455,7 +1455,7 @@
               "name_en": "Amazon",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 328
+                "source_line": 442
               }
             },
             {
@@ -1465,7 +1465,7 @@
               "name_en": "Spirit Walker",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 341
+                "source_line": 467
               }
             },
             {
@@ -1475,7 +1475,7 @@
               "name_en": "Ritualist",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 354
+                "source_line": 492
               }
             }
           ]
@@ -1486,7 +1486,7 @@
           "name_en": "Warrior",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 390
+            "source_line": 540
           },
           "ascendancies": [
             {
@@ -1496,7 +1496,7 @@
               "name_en": "Titan",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 392
+                "source_line": 542
               }
             },
             {
@@ -1506,7 +1506,7 @@
               "name_en": "Warbringer",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 405
+                "source_line": 567
               }
             },
             {
@@ -1516,7 +1516,7 @@
               "name_en": "Smith of Kitava",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 418
+                "source_line": 592
               }
             }
           ]
@@ -1527,7 +1527,7 @@
           "name_en": "Duelist",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 454
+            "source_line": 640
           },
           "ascendancies": [
             {
@@ -1537,7 +1537,7 @@
               "name_en": "Master at Arms",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 456
+                "source_line": 642
               }
             },
             {
@@ -1547,7 +1547,7 @@
               "name_en": "Knight",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 469
+                "source_line": 667
               }
             }
           ]
@@ -1558,7 +1558,7 @@
           "name_en": "Mercenary",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 505
+            "source_line": 715
           },
           "ascendancies": [
             {
@@ -1568,7 +1568,7 @@
               "name_en": "Tactician",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 507
+                "source_line": 717
               }
             },
             {
@@ -1578,7 +1578,7 @@
               "name_en": "Witchhunter",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 520
+                "source_line": 742
               }
             },
             {
@@ -1588,7 +1588,7 @@
               "name_en": "Gemling Legionnaire",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 533
+                "source_line": 767
               }
             }
           ]
@@ -1599,7 +1599,7 @@
           "name_en": "Druid",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 569
+            "source_line": 815
           },
           "ascendancies": [
             {
@@ -1609,7 +1609,7 @@
               "name_en": "Oracle",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 571
+                "source_line": 817
               }
             },
             {
@@ -1619,7 +1619,7 @@
               "name_en": "Shaman",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 584
+                "source_line": 842
               }
             }
           ]
@@ -1630,7 +1630,7 @@
           "name_en": "Witch",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 620
+            "source_line": 890
           },
           "ascendancies": [
             {
@@ -1640,7 +1640,7 @@
               "name_en": "Infernalist",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 622
+                "source_line": 892
               }
             },
             {
@@ -1650,7 +1650,7 @@
               "name_en": "Blood Mage",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 635
+                "source_line": 917
               }
             },
             {
@@ -1660,7 +1660,7 @@
               "name_en": "Lich",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 648
+                "source_line": 942
               }
             },
             {
@@ -1670,7 +1670,7 @@
               "name_en": "Abyssal Lich",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 662
+                "source_line": 968
               }
             }
           ]
@@ -1681,7 +1681,7 @@
           "name_en": "Sorceress",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 699
+            "source_line": 1017
           },
           "ascendancies": [
             {
@@ -1691,7 +1691,7 @@
               "name_en": "Stormweaver",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 701
+                "source_line": 1019
               }
             },
             {
@@ -1701,7 +1701,7 @@
               "name_en": "Chronomancer",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 714
+                "source_line": 1044
               }
             },
             {
@@ -1711,7 +1711,7 @@
               "name_en": "Disciple of Varashta",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 727
+                "source_line": 1069
               }
             }
           ]
@@ -1722,7 +1722,7 @@
           "name_en": "Shadow",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 763
+            "source_line": 1117
           },
           "ascendancies": [
             {
@@ -1732,7 +1732,7 @@
               "name_en": "Assassin",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 765
+                "source_line": 1119
               }
             },
             {
@@ -1742,7 +1742,7 @@
               "name_en": "Infiltrator",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 778
+                "source_line": 1144
               }
             }
           ]
@@ -1753,7 +1753,7 @@
           "name_en": "Monk",
           "declaration": {
             "source_file": "src/TreeData/1_0/tree.lua",
-            "source_line": 814
+            "source_line": 1192
           },
           "ascendancies": [
             {
@@ -1763,7 +1763,7 @@
               "name_en": "Martial Artist",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 816
+                "source_line": 1194
               }
             },
             {
@@ -1773,7 +1773,7 @@
               "name_en": "Invoker",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 829
+                "source_line": 1219
               }
             },
             {
@@ -1783,7 +1783,7 @@
               "name_en": "Acolyte of Chayula",
               "declaration": {
                 "source_file": "src/TreeData/1_0/tree.lua",
-                "source_line": 842
+                "source_line": 1244
               }
             }
           ]

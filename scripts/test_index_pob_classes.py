@@ -37,6 +37,8 @@ class ClassIndexTests(unittest.TestCase):
         self.assertEqual(row['declaration'], dict(source_file='fixture.lua', source_line=3))
         self.assertEqual([(a['ascendancy_index'], a['id'], a['internal_id'], a['name_en'], a['declaration']['source_line']) for a in row['ascendancies']],
                          [(1, 'Shared', 'Fixture3', 'Shared Name', 5), (2, 'Other', 'Fixture1', 'Shared Name', 6)])
+        flavour = CLASSES.replace('name="Ignore } this"', 'flavourText="One line.\\nAnother \\"line\\"."')  # 1.0.1 trees
+        self.assertEqual(parse_classes(flavour, 'fixture.lua'), [row])
         versions = parse_versions(VERSIONS)
         self.assertEqual([v['tree_version'] for v in versions], ['old', 'new'])
         self.assertEqual(versions[0]['declaration']['source_line'], 5)
@@ -45,7 +47,7 @@ class ClassIndexTests(unittest.TestCase):
         for text in (CLASSES.replace('integerId=7', 'integerId="7"'),
                      CLASSES.replace('id="Other"', 'id="Other", id="Duplicate"'),
                      CLASSES.replace('internalId="Fixture1",', ''),
-                     CLASSES.replace('name="Authored Class"', 'name="Escaped\\"name"'),
+                     CLASSES.replace('name="Authored Class"', 'name="Escaped\\x41name"'),
                      CLASSES.replace('\tclasses={', ' classes={')):
             with self.subTest(text=text), self.assertRaises((ValueError, KeyError)):
                 parse_classes(text, 'fixture.lua')

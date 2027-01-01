@@ -12,9 +12,7 @@ What changes against POBG's own server (sources/pobg-service.md):
   comes with the assistant; the assistant's PoB engine calculates), see REMOVED_TOOLS;
 - `version` says which assistant, pinned PoB and data the answers come from;
 - class and ascendancy names are the 1.0 Simplified Chinese ones from the assistant's own data
-  (决斗者, 暗影, 深渊巫妖 ...), passive lines lose the internal stat ids poe2db glues to some of them,
-  and reference_builds takes Simplified names, filters base classes by their ascendancies, gives
-  Simplified names back and says the ladder is the international one.
+  (决斗者, 暗影, 深渊巫妖 ...), and passive lines lose the internal stat ids poe2db glues to some of them.
 
 POBG is imported only by build_server(), so this module (its tables and helpers) imports without it.
 """
@@ -32,7 +30,6 @@ BACKEND = HERE.parent            # the repository root, or PoB/backend in the pa
 POB = BACKEND.parent             # PoB/ in the package (holds 版本.json)
 TERMS = BACKEND / "data" / "terms"
 PASSIVES = TERMS / "pob-localization" / "passives.json"
-GEM_FILES = tuple(TERMS / "poe2db-1.0" / f"{kind}_gems.json" for kind in ("skill", "spirit", "support"))
 
 SERVER_NAME = "pobg"
 # POBG tools the assistant does not offer, and why. Removing a name POBG no longer has is not an
@@ -49,19 +46,16 @@ ENGINE_TOOLS = ("pob_current_build", "pob_calculate")    # only with the assista
 # Every tool the server offers with the engine configured. A new upstream tool fails the test until it
 # is added here (kept) or to REMOVED_TOOLS.
 TOOLS = (
-    "campaign_by", "campaign_stages", "codex_guides", "currency_by", "explain_keyword", "export_pob",
+    "campaign_by", "campaign_stages", "codex_guides", "crafting_options", "currency_by", "explain_keyword", "export_pob",
     "gems_by", "get_area", "get_currency", "get_gem", "get_item", "get_passive", "get_quest",
     "items_by", "lookup_entity", "modifiers_for", "passives_with_stat", "path_to", "pob_calculate",
-    "pob_current_build", "reference_builds", "search_string", "supports_for", "verify_build",
+    "pob_current_build", "search_string", "supports_for", "verify_build",
     "version", "waystone_mods", "build_workflow",
 )
 PROMPTS = ("build_guide", "status")
 
 # Names players use that the data does not (the data's own names, both scripts, come from PASSIVES).
 NICKNAMES = {"武僧": "Monk", "僧侣": "Monk", "女术士": "Sorceress", "女术者": "Sorceress"}
-LADDER_SERVER = "国际服"
-LADDER_NOTE = ("参考流派来自 poe.ninja 的国际服天梯快照（{league}，{date}）。国服没有公开的天梯排行，"
-               "国服流行的打法可能不同。职业、技能和天赋名已换成国服简体名，查不到的保留英文。")
 VERSION_NOTE = "MCP 的数据随 PoE2 助手一起更新（PoB 检查更新时一起下载），这里不单独更新。"
 
 # poe2db glues the ids of hidden stats to some Chinese passive lines ("+5 任意属性base strength 5 base
@@ -97,9 +91,9 @@ def _read(path: Path) -> dict:
 
 
 class Names:
-    """Simplified Chinese names of the assistant's 1.0 data: classes, ascendancies, gems, keystones."""
+    """Simplified Chinese names of the assistant's 1.0 data: classes and ascendancies."""
 
-    def __init__(self, passives: Path = PASSIVES, gem_files: tuple[Path, ...] = GEM_FILES) -> None:
+    def __init__(self, passives: Path = PASSIVES) -> None:
         doc = _read(passives)
         self.classes = {en: row.get("zh_hans") for en, row in (doc.get("classes") or {}).items()}
         self.ascendancies = {en: row.get("zh_hans") for en, row in (doc.get("ascendancies") or {}).items()}
@@ -111,15 +105,6 @@ class Names:
                         self.aliases.setdefault(alias.casefold(), en)
         for alias, en in NICKNAMES.items():
             self.aliases.setdefault(alias.casefold(), en)
-        self.keystones = {row["en"]: row["zh_hans"] for row in (doc.get("nodes") or {}).values()
-                          if row.get("kind") == "keystone" and row.get("en") and row.get("zh_hans")}
-        self.gems_zh: dict[str, str] = {}
-        self.gems_en: dict[str, str] = {}
-        for path in gem_files:
-            for row in (_read(path).get("gems") or {}).values():
-                if row.get("en") and row.get("zh_hans"):
-                    self.gems_zh.setdefault(row["en"], row["zh_hans"])
-                    self.gems_en.setdefault(row["zh_hans"], row["en"])
 
     def english_class(self, name: str | None) -> str | None:
         """English class or ascendancy for any of its names; None when it is neither."""
@@ -192,9 +177,7 @@ def _rewrite(text: str) -> str:
                   "updated with the assistant, not by the tools.", text, flags=re.S)
     text = re.sub(r"\n10\. Optional second check with the user's own Path of Building:.*?not available there\.",
                   "", text, flags=re.S)
-    return text.replace("call reference_builds to say how the draft differs from what ladder characters run",
-                        "call reference_builds to say how the draft differs from what international ladder "
-                        "characters run")
+    return text
 
 
 def build_server(names: Names | None = None):
@@ -256,87 +239,6 @@ def build_server(names: Names | None = None):
                     entry["reason"] = (f"{name} 是升华（{english}），不是天赋：升华放在 path_to / export_pob 的 "
                                        "ascendancy")
             return entry
-
-        def reference_builds(self, class_name=None, main_skill=None, limit=5, lang=None):
-            limit = pobg_tools._limit(limit)
-            pobg_tools._cap(class_name, "class_name")
-            pobg_tools._cap(main_skill, "main_skill")
-            class_name = pobg_tools.clean_text(class_name) or None if class_name else None
-            main_skill = pobg_tools.clean_text(main_skill) or None if main_skill else None
-            lang = pobg_tools._lang(lang) or ("zh-tw" if pobg_tools.is_cjk(f"{class_name or ''}{main_skill or ''}")
-                                              else "en")
-            rows, skipped = self._load_builds()
-            wanted = self._ladder_classes(class_name) if class_name else None
-            skill = self._ladder_skill(main_skill).casefold() if main_skill else None
-            hits = [r for r in rows
-                    if (wanted is None or str(r.get("class") or "").casefold() in wanted)
-                    and (skill is None or str(r.get("main_skill") or "").casefold() == skill)]
-            hits.sort(key=lambda r: (not isinstance(r.get("rank"), int),
-                                     r.get("rank") if isinstance(r.get("rank"), int) else 0))
-            source = self.ladder_source(lang)
-            source["label"] = f"{source['label']} · {LADDER_SERVER}"
-            result = {
-                "server": LADDER_SERVER,
-                "note": LADDER_NOTE.format(league=source["league"], date=source["fetched_at"]),
-                "filters": {"class_name": class_name, "main_skill": main_skill,
-                            **({"main_skill_en": self._ladder_skill(main_skill)} if main_skill else {})},
-                "total_matching": len(hits),
-                "league": source["league"],
-                "builds": [self._ladder_row(r) for r in hits[:limit]],
-                "common": {
-                    "main_skills": self._named(pobg_tools._most_common(r.get("main_skill") for r in hits), "gem"),
-                    "other_gems": self._named(pobg_tools._most_common(g for r in hits for g in pobg_tools._others(r)),
-                                              "gem"),
-                    "keystones": self._named(pobg_tools._most_common(
-                        k for r in hits for k in pobg_tools._strings(r.get("keystones"))), "keystone"),
-                },
-                "source": {k: source[k] for k in ("label", "url", "fetched_at")},
-                "source_markdown": pobg_tools.render_ladder_source(source, lang, total=len(hits)),
-                "skipped_lines": skipped,
-            }
-            if not hits:
-                result["available_classes"] = self._named(pobg_tools._most_common((r.get("class") for r in rows), 50),
-                                                          "class")
-            return result
-
-        def _ladder_classes(self, class_name: str) -> set[str]:
-            """The class names a ladder row may carry for `class_name`: rows name ascendancies only, so a
-            base class stands for itself and all its ascendancies."""
-            english = names.english_class(class_name) or self.lookup.canonical_class(class_name)
-            wanted = {english.casefold()}
-            for cls in (self.lookup.classes_doc or {}).get("classes", []):
-                if cls["name"].casefold() == english.casefold():
-                    wanted |= {asc["name"].casefold() for asc in cls.get("ascendancies", [])}
-            return wanted
-
-        def _ladder_skill(self, main_skill: str) -> str:
-            try:
-                return self.lookup._resolve(main_skill, pobg_tools.GEM_KINDS)["name_en"]
-            except pobg_tools.NotFound:
-                return names.gems_en.get(main_skill, main_skill)
-
-        def _zh(self, name: str, kind: str) -> str | None:
-            if kind == "class":
-                return names.class_zh(name)
-            if kind == "keystone":
-                return names.keystones.get(name)
-            if name in names.gems_zh:
-                return names.gems_zh[name]
-            try:
-                return self.lookup._resolve(name, pobg_tools.GEM_KINDS).get("name_zh_tw")
-            except pobg_tools.LookupFailed:
-                return None
-
-        def _named(self, rows: list[dict], kind: str) -> list[dict]:
-            return [{**row, "name_zh_cn": self._zh(row["name"], kind)} for row in rows]
-
-        def _ladder_row(self, row: dict) -> dict:
-            out = {k: row.get(k) for k in pobg_tools.BUILD_FIELDS}
-            out["class_zh_cn"] = self._zh(row.get("class") or "", "class")
-            out["main_skill_zh_cn"] = self._zh(row.get("main_skill") or "", "gem")
-            out["skill_gems_zh_cn"] = [self._zh(g, "gem") or g for g in pobg_tools._strings(row.get("skill_gems"))]
-            out["keystones_zh_cn"] = [self._zh(k, "keystone") or k for k in pobg_tools._strings(row.get("keystones"))]
-            return out
 
     mcp_server.LookupService = Lookup        # service() and build_tools() look these names up at each call
     mcp_server.BuildTools = Tools

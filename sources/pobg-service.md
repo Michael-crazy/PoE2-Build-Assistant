@@ -42,8 +42,8 @@
   `verify_build` 把职业或升华名当天赋查时，说明它是职业或升华。
 - 天赋的中文行去掉 poe2db 粘在后面的内部属性 ID（如“+5 任意属性base strength 5 …”），
   `path_to`、`get_passive`、`passives_with_stat` 等都用清理后的数据。
-- `reference_builds` 收简体技能名和职业名（基础职业包含它的所有升华，天梯只记升华），
-  结果带 `server: 国际服` 和说明，职业、技能、核心天赋给简体名，查不到的保留英文。
+- `crafting_options`（POBG 0.21 起）的规则和做法说明用 `src/zh_cn/crafting_rules.json` 的简体文字，用词来自编年史 /cn/ 页。
+  上游新增而还没有简体的规则显示英文。`reference_builds`（天梯对照）上游 0.20 已去掉。
 
 ## 检查
 

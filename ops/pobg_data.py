@@ -92,6 +92,7 @@ def env_for(cache, offline=False):
                PYTHONDONTWRITEBYTECODE="1")
     if offline:
         env["POE2DB_OFFLINE"] = "1"
+    env["POBG_HOVER_OFFLINE"] = "1"   # keyword slugs come from POBG's own data: pobg_names.keywords
     return env
 
 
@@ -204,6 +205,7 @@ def main(argv=None):
     if "names" in steps:
         print(json.dumps(pobg_names.apply(work, TERMS), ensure_ascii=False), flush=True)
         print(json.dumps(pobg_gems.apply(work, TERMS), ensure_ascii=False), flush=True)
+        print(json.dumps({"keywords": pobg_names.keywords(work, pobg)}, ensure_ascii=False), flush=True)
     if "index" in steps:
         module(work, env, "src.pob_gems", "build", ROOT / "sources/pob-gems.json",
                "--pob-version", json.loads((ROOT / "sources/pob-branch.json").read_text())["head"][:8],

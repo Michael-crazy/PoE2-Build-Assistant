@@ -40,6 +40,10 @@ python3 -B ops/pobg_data.py --pobg <POBG fork 检出> --engine <PoB 检出> [--c
 改动，`src/zh_cn/catalog.json` 就是生成器的配置），采集器在那里读写 `data/`。只替换 fork `data/zh_cn/`
 下生成的几个数据集（`passive_tree`、`items`、`currency`、`kg`、`catalog`、三类宝石）；剧情（`campaign`）
 和地图（`atlas`）不重新生成，原样保留，并用来建索引。
+这两组按 POBG `src/zh_cn/README.md` 的步骤在另一份检出里收集，再用 `python -m src.zh_cn.overlay copy` 放进来
+（现在的是 2027-01-01 收集的 1.0 数据）。收集前先重抓章节、任务和引路石页：
+`python3 -B scripts/poe2db_fetch.py --max-age 2 pages --langs us,cn Act Act_1 … Act_6 Quest Waystones`，
+缓存里的旧页会让任务比上游少。
 
 ## manifest.json
 
