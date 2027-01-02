@@ -432,5 +432,41 @@ class CommandTests(unittest.TestCase):
         self.assertIn("装备文本为空", result.stderr.decode("utf-8"))
 
 
+class MapItemTests(unittest.TestCase):
+    """Tablets and Waystones for the Tencent price check. The texts are put together from PoE2DB's lines in
+    the client's layout, no real copy was at hand."""
+
+    def test_tablet(self):
+        result = parse_item("物品类别: 石板\n稀有度: 魔法\n丰厚的能量辐照石板\n--------\n物品等级: 80\n--------\n"
+                            "{ 基底属性 }\n为一张地图增加能量辐照\n剩余次数：10\n--------\n"
+                            "{ 前缀 \"丰厚的\" }\n地图内找到的金币数量提高 30(25-35)%\n--------\n"
+                            "可以在私人地图装置中使用，为地图添加词缀。\n")
+        self.assertEqual(result["unrecognized"], [])
+        self.assertEqual(result["text"], "Item Class: Tablet\nRarity: Magic\nIrradiated Tablet\n--------\n"
+                         "Item Level: 80\n--------\n{ Implicit Modifier }\nAdds Irradiated to a Map\n"
+                         "10 uses remaining\n--------\n{ Prefix Modifier \"Bountiful\" }\n"
+                         "30(25-35)% increased Gold found in Map\n")
+
+    def test_waystone_properties(self):
+        result = parse_item("物品类别: 引路石\n稀有度: 稀有\n某名\n引路石（15 阶）\n--------\n物品稀有度: +52% (augmented)\n"
+                            "可用的复活次数: 2\n某种新属性: +3%\n--------\n物品等级: 82\n--------\n"
+                            "怪物的击中有 18% 的几率造成流血\n")
+        self.assertEqual(result["base"], "Waystone (Tier 15)")
+        self.assertEqual([line["text"] for line in result["unrecognized"]], ["某种新属性: +3%"])
+        # EE2 wants the monster level first; a copy without one gets the tier's.
+        self.assertIn("Waystone (Tier 15)\n--------\nMonster Level: 79\nItem Rarity: +52% (augmented)\n"
+                      "Revives Available: 2\n--------\n", result["text"])
+        self.assertIn("Monsters have 18% chance to inflict Bleeding on Hit", result["text"])
+
+    def test_waystone_tier_spellings(self):
+        for name in ("引路石（ 7 阶）", "引路石（7阶）", "引路石 (7 阶)", "引路石（阶级 7）"):
+            with self.subTest(name):
+                self.assertEqual(parse_item(f"物品类别: 引路石\n稀有度: 普通\n{name}\n")["base"], "Waystone (Tier 7)")
+        self.assertEqual(parse_item("物品種類: 換界石\n稀有度: 普通\n換界石（階級7）\n")["base"], "Waystone (Tier 7)")
+
+    def test_equipment_affix_names_are_not_shared_with_tablets(self):
+        self.assertNotIn("Bountiful", item_text.terms().affixes["zh_hans"].get("丰厚的", set()))
+
+
 if __name__ == "__main__":
     unittest.main()

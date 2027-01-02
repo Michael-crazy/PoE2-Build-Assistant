@@ -194,6 +194,8 @@ def trade_names(parsed):
     pairs = [[line["english"], line["text"]] for line in parsed["lines"]
              if line["kind"] == "name" and line["status"] == "matched" and line["english"] != line["text"]]
     base_name = local_name("base", parsed["base"], parsed["language"])
+    if parsed["item_class"] == "Waystones":  # the site wants its own spelling of the tier: "引路石（ 15 阶）"
+        pairs = [pair for pair in pairs if pair[0] != parsed["base"]]
     if parsed["base"] and base_name and base_name != parsed["base"] and parsed["base"] not in (en for en, _ in pairs):
         pairs.append([parsed["base"], base_name])
     return pairs

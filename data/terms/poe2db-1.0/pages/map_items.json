@@ -1,0 +1,6386 @@
+{
+ "classes": {
+  "Tablet": {
+   "base_types": {
+    "Abyss_Tablet": {
+     "en": "Abyss Tablet",
+     "implicits": [
+      {
+       "en": "Adds Abysses to a Map",
+       "zh_hans": "为一张地图增加深渊",
+       "zh_hant": "在地圖內加入一個深淵"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "深渊石板",
+     "zh_hant": "深淵碑牌"
+    },
+    "Breach_Tablet": {
+     "en": "Breach Tablet",
+     "implicits": [
+      {
+       "en": "Adds an Otherworldy Breach to a Map",
+       "zh_hans": "为一张地图增加异界裂隙",
+       "zh_hant": "在地圖內加入一個裂痕"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "裂隙石板",
+     "zh_hant": "裂痕碑牌"
+    },
+    "Delirium_Tablet": {
+     "en": "Delirium Tablet",
+     "implicits": [
+      {
+       "en": "Adds a Mirror of Delirium to a Map",
+       "zh_hans": "为一张地图增加惊悸迷雾之镜",
+       "zh_hant": "在地圖內加入一個譫妄之鏡"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "惊悸迷雾石板",
+     "zh_hant": "譫妄碑牌"
+    },
+    "Expedition_Tablet": {
+     "en": "Expedition Tablet",
+     "implicits": [
+      {
+       "en": "Adds a Kalguuran Expedition to a Map",
+       "zh_hans": "为一张地图增加卡古兰先祖秘藏",
+       "zh_hant": "在地圖內加入一個卡爾葛墓地"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "先祖秘藏石板",
+     "zh_hant": "探險碑牌"
+    },
+    "Irradiated_Tablet": {
+     "en": "Irradiated Tablet",
+     "implicits": [
+      {
+       "en": "Adds Irradiated to a Map",
+       "zh_hans": "为一张地图增加能量辐照",
+       "zh_hant": "在地圖內加入照耀區域"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用"
+      }
+     ],
+     "zh_hans": "能量辐照石板",
+     "zh_hant": "輻照碑牌"
+    },
+    "Overseer_Tablet": {
+     "en": "Overseer Tablet",
+     "implicits": [
+      {
+       "en": "Empowers the Map Boss of a Map",
+       "zh_hans": "强化一张地图中的地图首领",
+       "zh_hant": "強化地圖的頭目"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "霸主石板",
+     "zh_hant": "總督碑牌"
+    },
+    "Ritual_Tablet": {
+     "en": "Ritual Tablet",
+     "implicits": [
+      {
+       "en": "Adds Ritual Altars to a Map",
+       "zh_hans": "为一张地图增加驱灵祭坛",
+       "zh_hant": "在地圖內加入祭祀神壇"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用"
+      }
+     ],
+     "zh_hans": "驱灵仪式石板",
+     "zh_hant": "祭祀碑牌"
+    },
+    "Temple_Tablet": {
+     "en": "Temple Tablet",
+     "implicits": [
+      {
+       "en": "Adds Vaal Beacons to a Map",
+       "zh_hans": "为一张地图增加瓦尔灯塔",
+       "zh_hant": "在地圖內加入瓦爾烽塔"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "神庙石板",
+     "zh_hant": "神廟碑牌"
+    }
+   },
+   "mods": {
+    "Tablet017441c2875a": {
+     "affix": {
+      "en": "Bountiful",
+      "zh_hans": "丰厚的",
+      "zh_hant": "慷慨的"
+     },
+     "en": [
+      "#% increased Gold found in Map"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       25.0,
+       35.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内找到的金币数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內所獲取的金幣數量"
+     ]
+    },
+    "Tablet04f9df178141": {
+     "affix": {
+      "en": "of Madness",
+      "zh_hans": "疯狂之",
+      "zh_hant": "瘋狂之"
+     },
+     "en": [
+      "Delirium Fog in Map applies #% increased Deliriousness to Players"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       15.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的惊悸迷雾使玩家的亢奋度提高 #%"
+     ],
+     "zh_hant": [
+      "地圖中的譫妄會增加#%玩家的譫妄程度"
+     ]
+    },
+    "Tablet05910373aa2c": {
+     "affix": {
+      "en": "TowerIncursionExtraPacks",
+      "zh_hans": "TowerIncursionExtraPacks",
+      "zh_hant": "TowerIncursionExtraPacks"
+     },
+     "en": [
+      "# extra packs of Monsters around Vaal Beacons in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的瓦尔灯塔附近出现 # 个额外怪物群落"
+     ],
+     "zh_hant": [
+      "地圖內的瓦爾烽塔周遭擁有額外#群怪物"
+     ]
+    },
+    "Tablet09623f1f5fe6": {
+     "affix": {
+      "en": "of Prayers",
+      "zh_hans": "祈祷之",
+      "zh_hant": "祈禱之"
+     },
+     "en": [
+      "Ritual Altars in Map allow rerolling Favours # additional times"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       3.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的驱灵祭坛可以额外重置恩典 # 次"
+     ],
+     "zh_hant": [
+      "地圖內的祭祀神壇可以額外重骰#次"
+     ]
+    },
+    "Tablet0c3a8fc01e5f": {
+     "affix": {
+      "en": "of Ancient Fiends",
+      "zh_hans": "古魔之",
+      "zh_hant": "遠古惡魔之"
+     },
+     "en": [
+      "Verisium Remnants have +#% chance to add an additional Runic Modifier in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       25.0,
+       35.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的维金残片有 +#% 的几率添加一个额外的符文词缀"
+     ],
+     "zh_hant": [
+      "地圖中的維里西姆遺物擁有+#%機率添加一條額外符文詞綴"
+     ]
+    },
+    "Tablet15b18069d608": {
+     "affix": {
+      "en": "of Twins",
+      "zh_hans": "双子之",
+      "zh_hant": "雙子之"
+     },
+     "en": [
+      "Expeditions have +#% Surpassing chance to Duplicate Runic Monsters in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       40.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的先祖秘藏有 +#% 的溢出几率复制符文怪物"
+     ],
+     "zh_hant": [
+      "探險擁有+#%滿溢機率複製地圖中的符文怪物"
+     ]
+    },
+    "Tablet170d098b343a": {
+     "affix": {
+      "en": "TowerIncursionBossChance",
+      "zh_hans": "TowerIncursionBossChance",
+      "zh_hant": "TowerIncursionBossChance"
+     },
+     "en": [
+      "#% chance to add a Vaal Beacon Unique Monster to the Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       10.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "有 #% 的几率为地图增加一个瓦尔灯塔传奇怪物"
+     ],
+     "zh_hant": [
+      "有#%機率為地圖新增一名瓦爾烽塔傳奇怪物"
+     ]
+    },
+    "Tablet18de0f9a169e": {
+     "affix": {
+      "en": "TowerIncursionExtraPacksChance",
+      "zh_hans": "TowerIncursionExtraPacksChance",
+      "zh_hant": "TowerIncursionExtraPacksChance"
+     },
+     "en": [
+      "#% chance for an extra packs of Monsters around Vaal Beacons in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       60.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的瓦尔灯塔附近有 #% 的几率出现一个额外怪物群落"
+     ],
+     "zh_hant": [
+      "有#%機率擁有一群額外怪物在地圖內的瓦爾烽塔周遭"
+     ]
+    },
+    "Tablet1c5556770595": {
+     "affix": {
+      "en": "of Dark Power",
+      "zh_hans": "暗力之",
+      "zh_hant": "幽暗之力之"
+     },
+     "en": [
+      "#% increased chance for Abyssal monsters in Map to have Abyssal Modifiers"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       20.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的深渊怪物带有深渊词缀的几率提高 #%"
+     ],
+     "zh_hant": [
+      "地圖內的深淵怪物增加#%擁有深淵詞綴的機率"
+     ]
+    },
+    "Tablet2196659f1dd3": {
+     "affix": {
+      "en": "Summoner's",
+      "zh_hans": "召唤者的",
+      "zh_hant": "召喚師的"
+     },
+     "en": [
+      "Map contains # additional Summoning Circles"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含 # 个额外的召唤法阵"
+     ],
+     "zh_hant": [
+      "地圖內含有額外的#個召喚法陣"
+     ]
+    },
+    "Tablet25f82bb9c467": {
+     "affix": {
+      "en": "of the Appeal",
+      "zh_hans": "请愿之",
+      "zh_hant": "吸引之"
+     },
+     "en": [
+      "Favours Deferred at Ritual Altars in Map reappear #% sooner"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       25.0,
+       40.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内驱灵祭坛上延时的恩典重现速度加快 #%"
+     ],
+     "zh_hant": [
+      "地圖內的祭祀神壇所延遲的恩惠之物出現速度加快#%"
+     ]
+    },
+    "Tablet2699bf7459ea": {
+     "affix": {
+      "en": "of Worship",
+      "zh_hans": "崇敬之",
+      "zh_hant": "崇拜之"
+     },
+     "en": [
+      "Map contains # additional Shrines"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含 # 个额外的神龛"
+     ],
+     "zh_hant": [
+      "地圖內含有額外的#個神殿"
+     ]
+    },
+    "Tablet283347062f3b": {
+     "affix": {
+      "en": "of Compartments",
+      "zh_hans": "暗格之",
+      "zh_hant": "隔間之"
+     },
+     "en": [
+      "Map contains # additional Strongboxes"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含 # 个额外的保险箱"
+     ],
+     "zh_hant": [
+      "地圖內含有額外的#個保險箱"
+     ]
+    },
+    "Tablet2a326af482c4": {
+     "affix": {
+      "en": "Crystallised",
+      "zh_hans": "结晶的",
+      "zh_hant": "晶化的"
+     },
+     "en": [
+      "Map contains # additional Essences"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含 # 个额外的精华"
+     ],
+     "zh_hant": [
+      "地圖內含有額外的#個精髓"
+     ]
+    },
+    "Tablet2aeb93e4d326": {
+     "affix": {
+      "en": "of the Occult",
+      "zh_hans": "密教之",
+      "zh_hant": "玄秘之"
+     },
+     "en": [
+      "Favours Rerolled at Ritual Altars in Map have #% chance to cost no Tribute"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       3.0,
+       6.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内在驱灵祭坛重置恩典有 #% 几率不消耗贡品"
+     ],
+     "zh_hant": [
+      "地圖內的祭祀神壇有#%機率不消耗貢禮"
+     ]
+    },
+    "Tablet2b5fe73f10f6": {
+     "affix": {
+      "en": "of Hollows",
+      "zh_hans": "空洞之",
+      "zh_hant": "空殼之"
+     },
+     "en": [
+      "Map contains # additional Abysses"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "地图额外包含 # 个深渊"
+     ],
+     "zh_hant": [
+      "地圖內含有額外#道深淵"
+     ]
+    },
+    "Tablet2b7f6561b2f9": {
+     "affix": {
+      "en": "of the Dogma",
+      "zh_hans": "教义之",
+      "zh_hant": "教條之"
+     },
+     "en": [
+      "Rerolling Favours at Ritual Altars in Map costs #% reduced Tribute"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内在驱灵祭坛重置恩典消耗的贡品降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%地圖內的祭祀神壇重骰所需的貢禮數量"
+     ]
+    },
+    "Tablet2fb69ecc3c45": {
+     "affix": {
+      "en": "of Conquering",
+      "zh_hans": "征服之",
+      "zh_hant": "克服之"
+     },
+     "en": [
+      "Map Bosses grant #% increased Experience"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       40.0,
+       80.0
+      ]
+     ],
+     "zh_hans": [
+      "地图首领提供的经验值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖頭目賦予的經驗"
+     ]
+    },
+    "Tablet309068cc18e5": {
+     "affix": {
+      "en": "of the Hand",
+      "zh_hans": "手之",
+      "zh_hant": "手之"
+     },
+     "en": [
+      "#% increased Effectiveness of Rare Breach Monsters in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       5.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中稀有裂隙怪物的效能提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內稀有裂痕怪物的效用"
+     ]
+    },
+    "Tablet313e8bfc14f8": {
+     "affix": {
+      "en": "of Contest",
+      "zh_hans": "争辩之",
+      "zh_hant": "挑戰之"
+     },
+     "en": [
+      "Unique Monsters have # additional Rare Modifiers"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "传奇怪物额外具有 # 个稀有词缀"
+     ],
+     "zh_hant": [
+      "傳奇怪物會擁有#個額外的詞綴"
+     ]
+    },
+    "Tablet341902792310": {
+     "affix": {
+      "en": "of the Flesh",
+      "zh_hans": "血肉之",
+      "zh_hant": "血肉之"
+     },
+     "en": [
+      "Wombgifts have #% chance to drop one Level higher in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       10.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中掉落的孕育赠礼有 #% 的几率高一级"
+     ],
+     "zh_hant": [
+      "地圖內有#%機率掉落高一等級的胎贈"
+     ]
+    },
+    "Tablet353e60022715": {
+     "affix": {
+      "en": "of Preservation",
+      "zh_hans": "保存之",
+      "zh_hant": "護存之"
+     },
+     "en": [
+      "Expeditions contain # Additional Bosses encased in ice in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的先祖秘藏额外包含 # 个被坚冰包裹的首领"
+     ],
+     "zh_hant": [
+      "地圖中的探險含有#個額外封存於冰霜中的頭目"
+     ]
+    },
+    "Tablet3544ca2e1c27": {
+     "affix": {
+      "en": "of Shattering",
+      "zh_hans": "碎离之",
+      "zh_hant": "碎裂之"
+     },
+     "en": [
+      "Delirium Fog in Map spawns #% increased Mirror Shards"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       12.0,
+       26.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的惊悸迷雾生成的破溃之镜碎片提高 #%"
+     ],
+     "zh_hant": [
+      "地圖中的譫妄迷霧增加#%裂鏡碎片的生成量"
+     ]
+    },
+    "Tablet39f27d2c5896": {
+     "affix": {
+      "en": "of Shrines",
+      "zh_hans": "殿堂之",
+      "zh_hant": "神殿之"
+     },
+     "en": [
+      "Map has #% increased chance to contain Shrines"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       70.0,
+       100.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含神龛的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內含有神殿的機率"
+     ]
+    },
+    "Tablet3d0c970341d5": {
+     "affix": {
+      "en": "of Knowledge",
+      "zh_hans": "知识之",
+      "zh_hant": "知識之"
+     },
+     "en": [
+      "#% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map"
+     ],
+     "generation_type": "2",
+     "previous": [
+      {
+       "en": [
+        "#% increased Quantity of Expedition Logbooks dropped by Runic Monsters in Map"
+       ],
+       "zh_hans": [
+        "地图内符文怪物掉落的先祖秘藏日志数量提高 #%"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的符文怪物掉落的先祖秘藏日志数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖中的符文怪物所掉落的探險日誌數量"
+     ]
+    },
+    "Tablet421f770b137f": {
+     "affix": {
+      "en": "of Freeze Time",
+      "zh_hans": "凝时之",
+      "zh_hant": "冰凍時間之"
+     },
+     "en": [
+      "Slaying Rare Monsters in Map pauses the Delirium Mirror Timer for # seconds"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       3.0,
+       5.0
+      ]
+     ],
+     "zh_hans": [
+      "击败地图内的稀有怪物使惊悸迷雾之镜的倒计时暂停 # 秒"
+     ],
+     "zh_hant": [
+      "地圖內的譫妄迷霧在擊殺稀有怪物時會暫停#秒"
+     ]
+    },
+    "Tablet428c0b7d2650": {
+     "affix": {
+      "en": "of the Summoning",
+      "zh_hans": "召唤之",
+      "zh_hant": "召喚之"
+     },
+     "en": [
+      "Map has #% increased chance to contain a Summoning Circle"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       70.0,
+       100.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含召唤法阵的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內有含有召喚法陣的機率"
+     ]
+    },
+    "Tablet47aadebfeb6c": {
+     "affix": {
+      "en": "of the Antiquarian",
+      "zh_hans": "金石家之",
+      "zh_hant": "收藏家之"
+     },
+     "en": [
+      "Map contains # additional Strongboxes"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含 # 个额外的保险箱"
+     ],
+     "zh_hant": [
+      "地圖內含有額外的#個保險箱"
+     ]
+    },
+    "Tablet4b557c35acf9": {
+     "affix": {
+      "en": "Teeming",
+      "zh_hans": "浇灌的",
+      "zh_hant": "擁擠的"
+     },
+     "en": [
+      "Map has #% increased Magic Monsters"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       30.0,
+       40.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内魔法怪物数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖含有的魔法怪物"
+     ]
+    },
+    "Tablet561be18ea377": {
+     "affix": {
+      "en": "of the Demolition",
+      "zh_hans": "爆破之",
+      "zh_hant": "拆除之"
+     },
+     "en": [
+      "#% increased Expedition Explosive Area of Effect in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       5.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内先祖秘藏爆炸范围提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖中探險炸藥的範圍效果"
+     ]
+    },
+    "Tablet57bf055c4f42": {
+     "affix": {
+      "en": "of the Cult",
+      "zh_hans": "密会之",
+      "zh_hant": "邪教之"
+     },
+     "en": [
+      "Revived Monsters from Ritual Altars in Map have #% increased chance to be Rare"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       25.0,
+       40.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的驱灵祭坛再生怪物为稀有怪物的几率提高 #%"
+     ],
+     "zh_hant": [
+      "地圖內的祭祀神壇所復活的怪物增加#%為稀有怪物的機率"
+     ]
+    },
+    "Tablet57d80dce353b": {
+     "affix": {
+      "en": "of Mirrors",
+      "zh_hans": "镜面之",
+      "zh_hant": "鏡子之"
+     },
+     "en": [
+      "Delirium Fog in Map spawns #% increased Fracturing Mirrors"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       15.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的惊悸迷雾生成的破溃之镜数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內的譫妄生成破碎之鏡"
+     ]
+    },
+    "Tablet5b1f245b05e3": {
+     "affix": {
+      "en": "Breeding",
+      "zh_hans": "多产的",
+      "zh_hant": "多產的"
+     },
+     "en": [
+      "#% increased Pack Size in Map"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       5.0,
+       7.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内怪物群规模提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內的怪物群大小"
+     ]
+    },
+    "Tablet5c05a979d9ab": {
+     "affix": {
+      "en": "of Omens",
+      "zh_hans": "预兆之",
+      "zh_hant": "徵兆之"
+     },
+     "en": [
+      "Ritual Favours in Map have #% increased chance to be Omens"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       35.0,
+       70.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内驱灵恩典为预兆的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內的祭祀神壇獎勵為預兆的機率"
+     ]
+    },
+    "Tablet5cc722189fc5": {
+     "affix": {
+      "en": "of the Foundling",
+      "zh_hans": "养子之",
+      "zh_hant": "棄兒之"
+     },
+     "en": [
+      "Revived Monsters from Ritual Altars in Map have #% increased chance to be Magic"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       35.0,
+       70.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内驱灵祭坛再生怪物为魔法怪物的几率提高 #%"
+     ],
+     "zh_hant": [
+      "地圖內的祭祀神壇所復活的怪物增加#%為魔法怪物的機率"
+     ]
+    },
+    "Tablet5f8747276c01": {
+     "affix": {
+      "en": "of Verisium",
+      "zh_hans": "维金之",
+      "zh_hant": "維里西姆之"
+     },
+     "en": [
+      "Monsters from Verisium Remnants drop #% increased Verisium"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "维金残片生成的怪物掉落的维金数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%維里西姆遺物怪物掉落的維里西姆"
+     ]
+    },
+    "Tablet5fa23f00dd0d": {
+     "affix": {
+      "en": "of the Invasion",
+      "zh_hans": "入侵之",
+      "zh_hant": "入侵之"
+     },
+     "en": [
+      "Unstable Breaches in Map spawn # additional Rare Monsters when Stabilised"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的不稳定裂隙在稳定时会生成 # 个额外的稀有怪物"
+     ],
+     "zh_hant": [
+      "地圖內的不穩定裂痕會在穩定後生成#名額外稀有怪物]"
+     ]
+    },
+    "Tablet606107f7a237": {
+     "affix": {
+      "en": "Challenger's",
+      "zh_hans": "挑战者的",
+      "zh_hant": "挑戰者的"
+     },
+     "en": [
+      "Monsters have #% increased Effectiveness"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       10.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的效能提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物的效用"
+     ]
+    },
+    "Tablet6110902c3ecc": {
+     "affix": {
+      "en": "TowerIncursionRareChestChance",
+      "zh_hans": "TowerIncursionRareChestChance",
+      "zh_hant": "TowerIncursionRareChestChance"
+     },
+     "en": [
+      "#% increased chance Vaal Beacon Chests are Rare in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       60.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的瓦尔灯塔宝箱为稀有的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內瓦爾烽塔的寶箱為稀有的機率"
+     ]
+    },
+    "Tablet61ed533550e7": {
+     "affix": {
+      "en": "Azmeri's",
+      "zh_hans": "阿兹莫里的",
+      "zh_hant": "阿茲莫里的"
+     },
+     "en": [
+      "Map contains # additional Azmeri Spirits"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含 # 个额外的阿兹莫里之灵"
+     ],
+     "zh_hant": [
+      "地圖內含有#個額外阿茲莫里魂靈"
+     ]
+    },
+    "Tablet627dd0493502": {
+     "affix": {
+      "en": "of Persecution",
+      "zh_hans": "纷扰之",
+      "zh_hant": "迫害之"
+     },
+     "en": [
+      "Delirium Monsters in Map have #% increased Pack Size"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       15.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内惊悸迷雾怪物的怪物群规模提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內的譫妄怪物怪物群大小"
+     ]
+    },
+    "Tablet6315e078c2b9": {
+     "affix": {
+      "en": "of Treasures",
+      "zh_hans": "珍宝之",
+      "zh_hant": "寶藏之"
+     },
+     "en": [
+      "Abyss Pits in Map are twice as likely to have Rewards"
+     ],
+     "generation_type": "2",
+     "ranges": [],
+     "zh_hans": [
+      "地图中的深渊巨坑有双倍几率有奖励"
+     ],
+     "zh_hant": [
+      "地圖內的深淵坑洞有兩倍機率含有獎勵"
+     ]
+    },
+    "Tablet67e8f73406ca": {
+     "affix": {
+      "en": "of Pathways",
+      "zh_hans": "路途之",
+      "zh_hant": "路途之"
+     },
+     "en": [
+      "#% increased Quantity of Waystones dropped by Map Bosses"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       18.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图首领掉落的引路石数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖頭目掉落的換界石數量"
+     ]
+    },
+    "Tablet6ecc6cb5e4b5": {
+     "affix": {
+      "en": "of Treasure",
+      "zh_hans": "财宝之",
+      "zh_hant": "珍寶之"
+     },
+     "en": [
+      "Expeditions contain # buried Strongboxes in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的先祖秘藏包含 # 个埋藏的保险箱"
+     ],
+     "zh_hant": [
+      "地圖中的探險含有#個埋藏的保險箱"
+     ]
+    },
+    "Tablet6ff724fcf1d3": {
+     "affix": {
+      "en": "of Phobia",
+      "zh_hans": "畏惧之",
+      "zh_hant": "恐懼症之"
+     },
+     "en": [
+      "Delirium Encounters in Map are #% more likely to spawn Unique Bosses"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       15.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的惊悸迷雾遭遇战生成传奇首领的几率总增 #%"
+     ],
+     "zh_hant": [
+      "地圖內的譫妄有#%更多機率生成傳奇頭目"
+     ]
+    },
+    "Tablet7106fd36551a": {
+     "affix": {
+      "en": "of Remnants",
+      "zh_hans": "残片之",
+      "zh_hant": "遺物之"
+     },
+     "en": [
+      "Expeditions have +#% Surpassing chance to contain an additional Verisium Remnant"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       40.0
+      ]
+     ],
+     "zh_hans": [
+      "先祖秘藏有 +#% 的溢出几率包含一个额外的维金残片"
+     ],
+     "zh_hant": [
+      "探險擁有+#%滿溢機率含有額外一個維里西姆遺物"
+     ]
+    },
+    "Tablet745716990b61": {
+     "affix": {
+      "en": "TowerIncursionPackSize",
+      "zh_hans": "TowerIncursionPackSize",
+      "zh_hant": "TowerIncursionPackSize"
+     },
+     "en": [
+      "#% increased Pack Size for Monsters around Vaal Beacons in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       10.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的瓦尔灯塔附近的怪物群落规模提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內瓦爾烽塔周遭的怪物群大小"
+     ]
+    },
+    "Tablet802488dbd920": {
+     "affix": {
+      "en": "of Devotion",
+      "zh_hans": "奉献之",
+      "zh_hant": "奉獻之"
+     },
+     "en": [
+      "Deferring Favours at Ritual Altars in Map costs #% reduced Tribute"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内在驱灵祭坛延时恩典消耗的贡品降低 #%"
+     ],
+     "zh_hant": [
+      "減少#%地圖內的祭祀神壇所需的貢禮數量"
+     ]
+    },
+    "Tablet81920eee1187": {
+     "affix": {
+      "en": "of Ancient Evil",
+      "zh_hans": "古恶之",
+      "zh_hant": "遠古邪惡之"
+     },
+     "en": [
+      "The first # unearthed Runic Monsters will be Rare Monsters in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内最先被开掘的 # 个符文怪物将为稀有怪物"
+     ],
+     "zh_hant": [
+      "地圖中前#名出土的符文怪物會是稀有怪物"
+     ]
+    },
+    "Tablet8b69e513725b": {
+     "affix": {
+      "en": "of the Essence",
+      "zh_hans": "精华之",
+      "zh_hant": "精髓之"
+     },
+     "en": [
+      "Map has #% increased chance to contain Essences"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       70.0,
+       100.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含精华的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內含有精髓的機率"
+     ]
+    },
+    "Tablet8cb8723eff78": {
+     "affix": {
+      "en": "of Escalation",
+      "zh_hans": "疾升之",
+      "zh_hant": "升勢之"
+     },
+     "en": [
+      "Abyssal Monsters have #% increased Effectiveness for each closed Pit, up to 100%"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       8.0,
+       12.0
+      ]
+     ],
+     "zh_hans": [
+      "每关闭一个巨坑，深渊怪物的效能提高 #%，最高可达 100%"
+     ],
+     "zh_hant": [
+      "每有一個已關閉的坑洞，增加#%深淵怪物效用，最多100%"
+     ]
+    },
+    "Tablet8cbd686b63c0": {
+     "affix": {
+      "en": "of Crystals",
+      "zh_hans": "水晶之",
+      "zh_hant": "晶石之"
+     },
+     "en": [
+      "Map contains # additional Essences"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含 # 个额外的精华"
+     ],
+     "zh_hant": [
+      "地圖內含有額外的#個精髓"
+     ]
+    },
+    "Tablet9292a695434b": {
+     "affix": {
+      "en": "of Strongboxes",
+      "zh_hans": "保险箱之",
+      "zh_hant": "保險箱之"
+     },
+     "en": [
+      "Map has #% increased chance to contain Strongboxes"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       70.0,
+       100.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含保险箱的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內有含有保險箱的機率"
+     ]
+    },
+    "Tablet97c83d1e1a5d": {
+     "affix": {
+      "en": "of the Simulacrum",
+      "zh_hans": "拟像之",
+      "zh_hant": "幻像異界之"
+     },
+     "en": [
+      "#% increased Stack size of Simulacrum Splinters found in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       15.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的梦魇拟像裂片堆叠数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內掉落的幻像斷片數量"
+     ]
+    },
+    "Tableta5db6dcb6b07": {
+     "affix": {
+      "en": "of the Horde",
+      "zh_hans": "部落之",
+      "zh_hant": "部落之"
+     },
+     "en": [
+      "Breaches in Map have #% increased Pack Size"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       5.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "地图裂隙中的怪物群落规模提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內裂痕的怪物群大小"
+     ]
+    },
+    "Tableta8696c7f6bcc": {
+     "affix": {
+      "en": "of Treasure",
+      "zh_hans": "财宝之",
+      "zh_hant": "寶藏之"
+     },
+     "en": [
+      "#% increased Rarity of Items dropped by Map Bosses"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       35.0,
+       60.0
+      ]
+     ],
+     "zh_hans": [
+      "地图首领掉落的物品稀有度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖頭目掉落物品的稀有度"
+     ]
+    },
+    "Tableta92d1735e6ab": {
+     "affix": {
+      "en": "of Power",
+      "zh_hans": "暴击之",
+      "zh_hant": "力量之"
+     },
+     "en": [
+      "#% increased Expedition Monster Rarity in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的先祖秘藏怪物稀有度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖中的探險怪物稀有度"
+     ]
+    },
+    "Tabletad2267ddec33": {
+     "affix": {
+      "en": "of Schisms",
+      "zh_hans": "分立之",
+      "zh_hant": "裂變之"
+     },
+     "en": [
+      "Map has #% chance to contain four additional Abysses"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       20.0,
+       40.0
+      ]
+     ],
+     "zh_hans": [
+      "地图有 #% 的几率额外包含四个深渊"
+     ],
+     "zh_hant": [
+      "地圖有#%機率包含4道額外深淵"
+     ]
+    },
+    "Tabletadb7b9131951": {
+     "affix": {
+      "en": "TowerIncursionSecondaryEncounters",
+      "zh_hans": "TowerIncursionSecondaryEncounters",
+      "zh_hant": "TowerIncursionSecondaryEncounters"
+     },
+     "en": [
+      "#% increased chance Vaal Beacons summon additional Monsters in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       25.0,
+       50.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的瓦尔灯塔召唤额外怪物的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內的瓦爾烽塔召喚額外怪物的機率"
+     ]
+    },
+    "Tabletaf9ec3a70022": {
+     "affix": {
+      "en": "of Ossification",
+      "zh_hans": "骨化之",
+      "zh_hant": "骨化之"
+     },
+     "en": [
+      "#% increased chance for Desecrated Currency from Abysses in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       20.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的深渊掉落渎灵通货的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%來自地圖內深淵的褻瀆通貨掉落機率"
+     ]
+    },
+    "Tabletb1486807ad55": {
+     "affix": {
+      "en": "of Spirits",
+      "zh_hans": "万灵之",
+      "zh_hant": "魂靈之"
+     },
+     "en": [
+      "Map has #% increased chance to contain Azmeri Spirits"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       70.0,
+       100.0
+      ]
+     ],
+     "zh_hans": [
+      "地图有阿兹莫里之灵的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內有含有阿茲莫里魂靈的機率"
+     ]
+    },
+    "Tabletb1aa678eb843": {
+     "affix": {
+      "en": "Elevated",
+      "zh_hans": "睿智的",
+      "zh_hant": "昇華的"
+     },
+     "en": [
+      "#% increased Experience gain in Map"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       12.0,
+       18.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的经验值获取提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內所獲取的經驗量"
+     ]
+    },
+    "Tabletb39d419ffbce": {
+     "affix": {
+      "en": "of the Horde",
+      "zh_hans": "部落之",
+      "zh_hant": "群突之"
+     },
+     "en": [
+      "Abysses in Map spawn #% increased Monsters"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       20.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的深渊生成的怪物数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內的深淵生成的怪物數量"
+     ]
+    },
+    "Tabletb490ea9b0e6e": {
+     "affix": {
+      "en": "of Eternity",
+      "zh_hans": "永恒之",
+      "zh_hant": "永恆之"
+     },
+     "en": [
+      "Delirium Fog in Map lasts # additional seconds before dissipating"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       6.0,
+       12.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的惊悸迷雾在消散前额外持续 # 秒"
+     ],
+     "zh_hant": [
+      "地圖內含有的譫妄迷霧會在消散前額外持續#秒"
+     ]
+    },
+    "Tabletba41e5e419ac": {
+     "affix": {
+      "en": "of the Flow",
+      "zh_hans": "涨潮之",
+      "zh_hant": "流動之"
+     },
+     "en": [
+      "#% increased Quantity of Hiveblood found in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       60.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中虫巢之血的掉落数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內找到的巢裔之血數量"
+     ]
+    },
+    "Tabletbdedc914e871": {
+     "affix": {
+      "en": "of the Commander",
+      "zh_hans": "指挥官之",
+      "zh_hant": "指揮官之"
+     },
+     "en": [
+      "Unstable Breaches in Map have #% increased chance to contain Vruun, Marshal of Xesht"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       20.0,
+       50.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的不稳定裂隙包含薛斯的元帅弗伦的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內的不穩定裂痕含有烈許的統領．弗倫的機率"
+     ]
+    },
+    "Tabletbe04c8805e61": {
+     "affix": {
+      "en": "Exiled",
+      "zh_hans": "流放的",
+      "zh_hant": "流亡的"
+     },
+     "en": [
+      "Map is inhabited by # additional Rogue Exiles"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内会出现 # 个额外的盗贼流放者"
+     ],
+     "zh_hant": [
+      "地圖內含有#名額外盜賊流亡者"
+     ]
+    },
+    "Tabletc5cf0808cdd2": {
+     "affix": {
+      "en": "of the Devoted",
+      "zh_hans": "奉献者之",
+      "zh_hant": "奉獻之"
+     },
+     "en": [
+      "Map contains # additional Shrines"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含 # 个额外的神龛"
+     ],
+     "zh_hant": [
+      "地圖內含有額外的#個神殿"
+     ]
+    },
+    "Tabletd0c74f5a307f": {
+     "affix": {
+      "en": "Abounding",
+      "zh_hans": "充满的",
+      "zh_hant": "充盈的"
+     },
+     "en": [
+      "Map has #% increased Monster Rarity"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "地图上的怪物稀有度提高 #%"
+     ],
+     "zh_hant": [
+      "地圖增加#%怪物稀有度"
+     ]
+    },
+    "Tabletd72865f2ee7a": {
+     "affix": {
+      "en": "of Sentinels",
+      "zh_hans": "哨卫之",
+      "zh_hant": "守望之"
+     },
+     "en": [
+      "Expeditions contain # Additional Verisium Sentries in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的先祖秘藏额外包含 # 个维金哨兵"
+     ],
+     "zh_hant": [
+      "地圖中的探險含有#個額外維里西姆守望"
+     ]
+    },
+    "Tabletd773d39bfec8": {
+     "affix": {
+      "en": "of Undertaking",
+      "zh_hans": "重担之",
+      "zh_hant": "承諾之"
+     },
+     "en": [
+      "Map has # additional random Modifiers"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "地图拥有 # 个额外的随机词缀"
+     ],
+     "zh_hant": [
+      "地圖有#個額外變動詞綴"
+     ]
+    },
+    "Tablete21b42e1b79b": {
+     "affix": {
+      "en": "of Champions",
+      "zh_hans": "冠军之",
+      "zh_hant": "勇士之"
+     },
+     "en": [
+      "# additional Rare Monsters are spawned from Abysses in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       2.0,
+       3.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的深渊额外生成 # 个稀有怪物"
+     ],
+     "zh_hant": [
+      "地圖內的深淵生成#隻額外稀有怪物"
+     ]
+    },
+    "Tablete43cbc74840e": {
+     "affix": {
+      "en": "Brimming",
+      "zh_hans": "盈满的",
+      "zh_hant": "充滿的"
+     },
+     "en": [
+      "Map has #% increased number of Rare Monsters"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       25.0,
+       35.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内稀有怪物数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖含有的稀有怪物數量"
+     ]
+    },
+    "Tablete706003243d6": {
+     "affix": {
+      "en": "Collector's",
+      "zh_hans": "收藏家的",
+      "zh_hant": "蒐集者的"
+     },
+     "en": [
+      "#% increased Rarity of Items found in Map"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       8.0,
+       12.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内获取物品的稀有度提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內找到的物品稀有度"
+     ]
+    },
+    "Tablete7842f1d942c": {
+     "affix": {
+      "en": "Treasurer's",
+      "zh_hans": "司库的",
+      "zh_hant": "司庫的"
+     },
+     "en": [
+      "Map contains # additional Rare Chests"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       2.0,
+       3.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含 # 个额外的稀有宝箱"
+     ],
+     "zh_hant": [
+      "地圖內含有額外的#個稀有箱子"
+     ]
+    },
+    "Tablete8fd6a0d796d": {
+     "affix": {
+      "en": "of the Depths",
+      "zh_hans": "深处之",
+      "zh_hant": "深淵之"
+     },
+     "en": [
+      "Abysses in Map have #% increased chance to lead to an Abyssal Depths"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       10.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中的深渊通往绝望深渊的几率提高 #%"
+     ],
+     "zh_hant": [
+      "地圖內的深淵增加有#%機率前往無盡深淵"
+     ]
+    },
+    "Tabletea7aba5967cc": {
+     "affix": {
+      "en": "of Runes",
+      "zh_hans": "符文之",
+      "zh_hant": "符文之"
+     },
+     "en": [
+      "Map contains #% increased number of Runic Monster Markers"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       15.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内符文怪物标记的数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內含有的符文怪物印記的數量"
+     ]
+    },
+    "Tableteb712c4e4b9c": {
+     "affix": {
+      "en": "of Wisps",
+      "zh_hans": "鬼灵之",
+      "zh_hant": "妖精之"
+     },
+     "en": [
+      "Map contains # additional Azmeri Spirits"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "zh_hans": [
+      "地图包含 # 个额外的阿兹莫里之灵"
+     ],
+     "zh_hant": [
+      "地圖內含有額外的#個阿茲莫里魂靈"
+     ]
+    },
+    "Tableteb91026af3ba": {
+     "affix": {
+      "en": "of the Form",
+      "zh_hans": "形态之",
+      "zh_hant": "形體之"
+     },
+     "en": [
+      "#% increased Quantity of Wombgifts found in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       60.0
+      ]
+     ],
+     "zh_hans": [
+      "地图中孕育赠礼的掉落数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內找到的胎贈數量"
+     ]
+    },
+    "Tabletf1d03465ea20": {
+     "affix": {
+      "en": "TowerIncursionTokenChance",
+      "zh_hans": "TowerIncursionTokenChance",
+      "zh_hant": "TowerIncursionTokenChance"
+     },
+     "en": [
+      "#% chance to gain an additional Crystal from Vaal Beacons in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       5.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "有 #% 的几率从地图中的瓦尔灯塔获得一个额外的水晶"
+     ],
+     "zh_hant": [
+      "有#%機率從地圖內的瓦爾烽塔獲得額外一個額外水晶"
+     ]
+    },
+    "Tabletf50bd78b5bdd": {
+     "affix": {
+      "en": "of the Exile",
+      "zh_hans": "流放者之",
+      "zh_hant": "流亡者之"
+     },
+     "en": [
+      "Map has #% increased chance to contain Rogue Exiles"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       70.0,
+       100.0
+      ]
+     ],
+     "zh_hans": [
+      "地图有盗贼流放者的几率提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內含有盜賊流亡者的機率"
+     ]
+    },
+    "Tabletf9ad7c22b026": {
+     "affix": {
+      "en": "of the Unending",
+      "zh_hans": "无尽之",
+      "zh_hant": "無休止之"
+     },
+     "en": [
+      "Delirium Fog in Map dissipates #% slower"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内惊悸迷雾消散速度减慢 #%"
+     ],
+     "zh_hant": [
+      "減少#%地圖內的譫妄迷霧消散速度"
+     ]
+    },
+    "Tabletf9b7bf1d99c7": {
+     "affix": {
+      "en": "of Hoards",
+      "zh_hans": "囤积之",
+      "zh_hant": "囤物之"
+     },
+     "en": [
+      "#% increased Quantity of Items dropped by Map Bosses"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       13.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "地图首领掉落的物品数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖頭目的掉落物品數量"
+     ]
+    },
+    "Tabletf9bd51a632bc": {
+     "affix": {
+      "en": "of the Past",
+      "zh_hans": "过往之",
+      "zh_hant": "過去之"
+     },
+     "en": [
+      "Expeditions contain # Vaal Relics in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       2.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内的先祖秘藏包含 # 个瓦尔遗物"
+     ],
+     "zh_hant": [
+      "地圖中的探險含有#個瓦爾遺物"
+     ]
+    },
+    "Tabletff2240cb6d39": {
+     "affix": {
+      "en": "of Sacrifice",
+      "zh_hans": "牺牲之",
+      "zh_hant": "犧牲之"
+     },
+     "en": [
+      "Monsters Sacrificed at Ritual Altars in Map grant #% increased Tribute"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       18.0,
+       30.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内在驱灵祭坛献祭怪物提供的贡品提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%區域中被獻祭至祭祀神壇的怪物所賦予的貢禮"
+     ]
+    },
+    "Tabletff93bdf009dc": {
+     "affix": {
+      "en": "of the Cartographer",
+      "zh_hans": "制图师之",
+      "zh_hant": "製圖師之"
+     },
+     "en": [
+      "#% increased Quantity of Waystones found in Map"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       40.0
+      ]
+     ],
+     "zh_hans": [
+      "地图内找到的引路石数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%地圖內找到的換界石數量"
+     ]
+    }
+   },
+   "uniques": {
+    "Anoint_in_Blood": {
+     "base": {
+      "en": "Irradiated Tablet",
+      "zh_hans": "能量辐照石板",
+      "zh_hant": "輻照碑牌"
+     },
+     "en": "Anoint in Blood",
+     "explicits": [
+      {
+       "en": "Cannot be applied to Hunting Grounds",
+       "zh_hans": "无法应用于猎场",
+       "zh_hant": "Cannot be applied to Hunting Grounds"
+      },
+      {
+       "en": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements",
+       "zh_hans": "地图中包含希罗祖玛，巨喉猛兽以及多个受元素灌注的魔物群落",
+       "zh_hant": "Map contains Xilozoma, the Maw-Beast and many packs of beasts infused with the elements"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Adds Irradiated to a Map",
+       "zh_hans": "为一张地图增加能量辐照",
+       "zh_hant": "在地圖內加入照耀區域"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用"
+      }
+     ],
+     "zh_hans": "血契圣约",
+     "zh_hant": "鮮血祝聖"
+    },
+    "Clear_Skies": {
+     "base": {
+      "en": "Delirium Tablet",
+      "zh_hans": "惊悸迷雾石板",
+      "zh_hant": "譫妄碑牌"
+     },
+     "en": "Clear Skies",
+     "explicits": [
+      {
+       "en": "Delirium Fog in your Maps never dissipates",
+       "zh_hans": "你地图中的惊悸迷雾永不消散",
+       "zh_hant": "你地圖內的譫妄迷霧永不消散"
+      },
+      {
+       "en": "Delirium Fog in Map applies #% reduced Deliriousness to Players",
+       "zh_hans": "地图中的惊悸迷雾使玩家的亢奋度降低 #%",
+       "zh_hant": "地圖中的譫妄會增加#%玩家的譫妄程度"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Adds a Mirror of Delirium to a Map",
+       "zh_hans": "为一张地图增加惊悸迷雾之镜",
+       "zh_hant": "在地圖內加入一個譫妄之鏡"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "万里晴空",
+     "zh_hant": "蒼空"
+    },
+    "Cruel_Hegemony": {
+     "base": {
+      "en": "Overseer Tablet",
+      "zh_hans": "霸主石板",
+      "zh_hant": "總督碑牌"
+     },
+     "en": "Cruel Hegemony",
+     "explicits": [
+      {
+       "en": "Map Bosses have # additional Modifiers",
+       "zh_hans": "地图首领额外具有 # 个词缀",
+       "zh_hant": "地圖頭目會擁有#個額外的詞綴"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Empowers the Map Boss of a Map",
+       "zh_hans": "强化一张地图中的地图首领",
+       "zh_hant": "強化地圖的頭目"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "残酷霸权",
+     "zh_hant": "殘暴霸權"
+    },
+    "Forgotten_By_Time": {
+     "base": {
+      "en": "Expedition Tablet",
+      "zh_hans": "先祖秘藏石板",
+      "zh_hant": "探險碑牌"
+     },
+     "en": "Forgotten By Time",
+     "explicits": [
+      {
+       "en": "Expedition Monsters in your Maps spawn with half of their Life missing",
+       "zh_hans": "你地图中的先祖秘藏怪物产生时额外失去一半生命值",
+       "zh_hant": "在你的地圖內，探險怪物生成時缺少一半的生命"
+      },
+      {
+       "en": "Runic Monsters in your Maps are Duplicated",
+       "zh_hans": "你地图中的符文怪物被复制",
+       "zh_hant": "在你的地圖內，符文怪物具有複生體"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Adds a Kalguuran Expedition to a Map",
+       "zh_hans": "为一张地图增加卡古兰先祖秘藏",
+       "zh_hant": "在地圖內加入一個卡爾葛墓地"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "时光的埋没",
+     "zh_hant": "時間之遺"
+    },
+    "Freedom_of_Faith": {
+     "base": {
+      "en": "Ritual Tablet",
+      "zh_hans": "驱灵仪式石板",
+      "zh_hant": "祭祀碑牌"
+     },
+     "en": "Freedom of Faith",
+     "explicits": [
+      {
+       "en": "Favours at Ritual Altars in Area costs #% increased Tribute",
+       "zh_hans": "区域内的驱灵祭坛恩典消耗的贡品提高 #%",
+       "zh_hant": "增加#%區域中祭祀神壇恩惠的貢禮消耗"
+      },
+      {
+       "en": "Can Reroll Favours at Ritual Altars in your Maps twice as many times",
+       "zh_hans": "你地图中的驱灵祭坛可以重置恩典的次数变为两倍",
+       "zh_hant": "在你地圖內祭祀神壇的重骰恩賜之物次數變為雙倍"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Adds Ritual Altars to a Map",
+       "zh_hans": "为一张地图增加驱灵祭坛",
+       "zh_hant": "在地圖內加入祭祀神壇"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用"
+      }
+     ],
+     "zh_hans": "信念的自由",
+     "zh_hant": "信仰的自由"
+    },
+    "Mastered_Domain": {
+     "base": {
+      "en": "Irradiated Tablet",
+      "zh_hans": "能量辐照石板",
+      "zh_hant": "輻照碑牌"
+     },
+     "en": "Mastered Domain",
+     "explicits": [
+      {
+       "en": "Map also counts as a Water Map",
+       "zh_hans": "地图也视为水域地图",
+       "zh_hant": "地圖同時被視為水域地圖"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Adds Irradiated to a Map",
+       "zh_hans": "为一张地图增加能量辐照",
+       "zh_hant": "在地圖內加入照耀區域"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用"
+      }
+     ],
+     "zh_hans": "疆域主宰",
+     "zh_hant": "主宰領地"
+    },
+    "Season_of_the_Hunt": {
+     "base": {
+      "en": "Overseer Tablet",
+      "zh_hans": "霸主石板",
+      "zh_hant": "總督碑牌"
+     },
+     "en": "Season of the Hunt",
+     "explicits": [
+      {
+       "en": "Map Bosses are Hunted by Azmeri Spirits",
+       "zh_hans": "地图首领被阿兹莫里之灵追猎",
+       "zh_hant": "地圖頭目會遭到阿茲莫里魂靈狩獵"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Empowers the Map Boss of a Map",
+       "zh_hans": "强化一张地图中的地图首领",
+       "zh_hant": "強化地圖的頭目"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "狩猎时节",
+     "zh_hant": "狩獵季節"
+    },
+    "The_Grand_Project": {
+     "base": {
+      "en": "Irradiated Tablet",
+      "zh_hans": "能量辐照石板",
+      "zh_hant": "輻照碑牌"
+     },
+     "en": "The Grand Project",
+     "explicits": [
+      {
+       "en": "Can only be applied to Precursor Tower Maps",
+       "zh_hans": "只能应用于先驱高塔地图",
+       "zh_hant": "只能使用在先行者高塔地圖"
+      },
+      {
+       "en": "Completing the Tower makes all nearby Maps accessible",
+       "zh_hans": "完成高塔后解锁所有附近的地图",
+       "zh_hant": "完成高塔會使周遭地圖改為可進入狀態"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Adds Irradiated to a Map",
+       "zh_hans": "为一张地图增加能量辐照",
+       "zh_hant": "在地圖內加入照耀區域"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用"
+      }
+     ],
+     "zh_hans": "宏伟计划",
+     "zh_hant": "偉大計劃"
+    },
+    "Unforeseen_Consequences": {
+     "base": {
+      "en": "Abyss Tablet",
+      "zh_hans": "深渊石板",
+      "zh_hant": "深淵碑牌"
+     },
+     "en": "Unforeseen Consequences",
+     "explicits": [
+      {
+       "en": "Map contains # additional Abysses",
+       "zh_hans": "地图额外包含 # 个深渊",
+       "zh_hant": "地圖內含有額外#道深淵"
+      },
+      {
+       "en": "Map is overrun by the Abyssal",
+       "zh_hans": "地图被深渊侵占",
+       "zh_hant": "區域被深淵佔據"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Adds Abysses to a Map",
+       "zh_hans": "为一张地图增加深渊",
+       "zh_hant": "在地圖內加入一個深淵"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "无常因果",
+     "zh_hant": "始料未及的後果"
+    },
+    "Visions_of_Paradise": {
+     "base": {
+      "en": "Irradiated Tablet",
+      "zh_hans": "能量辐照石板",
+      "zh_hant": "輻照碑牌"
+     },
+     "en": "Visions of Paradise",
+     "explicits": [
+      {
+       "en": "If Map was not previously Irradiated, completing Map adds Irradiation instead",
+       "zh_hans": "若地图之前未受能量辐照，完成地图时改为增加能量辐照",
+       "zh_hant": "如果地圖先前不為照耀狀態，完成地圖會改為使地圖被照耀"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Adds Irradiated to a Map",
+       "zh_hans": "为一张地图增加能量辐照",
+       "zh_hant": "在地圖內加入照耀區域"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用"
+      }
+     ],
+     "zh_hans": "乐园幻象",
+     "zh_hant": "天堂異象"
+    },
+    "Wraeclast_Besieged": {
+     "base": {
+      "en": "Breach Tablet",
+      "zh_hans": "裂隙石板",
+      "zh_hant": "裂痕碑牌"
+     },
+     "en": "Wraeclast Besieged",
+     "explicits": [
+      {
+       "en": "Breach Hives in Map have # additional waves of Hiveborn Monsters",
+       "zh_hans": "地图中的裂隙巢穴拥有 # 个额外的裂隙虫群怪物波次",
+       "zh_hant": "地圖內的裂痕巢穴擁有額外#波巢裔怪物"
+      },
+      {
+       "en": "Breaches in Map have #% reduced Pack Size",
+       "zh_hans": "地图裂隙中的怪物群落规模降低 #%",
+       "zh_hant": "減少#%地圖內裂痕的怪物群大小"
+      },
+      {
+       "en": "Unstable Breaches in Map take # additional seconds to collapse after timer is filled",
+       "zh_hans": "地图中的不稳定裂隙在计时器填满后，会额外延迟 # 秒塌缩",
+       "zh_hant": "地圖內的不穩定裂痕會在計時器填滿後再過額外#秒才崩塌"
+      },
+      {
+       "en": "Unstable Breaches in Map spawn # additional Rare Monsters when Stabilised",
+       "zh_hans": "地图中的不稳定裂隙在稳定时会生成 # 个额外的稀有怪物",
+       "zh_hant": "地圖內的不穩定裂痕會在穩定後生成#名額外稀有怪物]"
+      }
+     ],
+     "implicits": [
+      {
+       "en": "Adds an Otherworldy Breach to a Map",
+       "zh_hans": "为一张地图增加异界裂隙",
+       "zh_hant": "在地圖內加入一個裂痕"
+      },
+      {
+       "en": "# uses remaining",
+       "zh_hans": "剩余次数：#",
+       "zh_hant": "剩餘#次使用次數"
+      }
+     ],
+     "zh_hans": "围困瓦尔克拉斯",
+     "zh_hant": "被圍攻的瓦爾克拉斯"
+    }
+   }
+  },
+  "Waystones": {
+   "base_types": {
+    "Waystone_%28Tier_1%29": {
+     "en": "Waystone (Tier 1)",
+     "implicits": [],
+     "zh_hans": "引路石（ 1 阶）",
+     "zh_hant": "換界石（階級 1）"
+    },
+    "Waystone_%28Tier_10%29": {
+     "en": "Waystone (Tier 10)",
+     "implicits": [],
+     "zh_hans": "引路石（ 10 阶）",
+     "zh_hant": "換界石（階級 10）"
+    },
+    "Waystone_%28Tier_11%29": {
+     "en": "Waystone (Tier 11)",
+     "implicits": [],
+     "zh_hans": "引路石（ 11 阶）",
+     "zh_hant": "換界石（階級 11）"
+    },
+    "Waystone_%28Tier_12%29": {
+     "en": "Waystone (Tier 12)",
+     "implicits": [],
+     "zh_hans": "引路石（ 12 阶）",
+     "zh_hant": "換界石（階級 12）"
+    },
+    "Waystone_%28Tier_13%29": {
+     "en": "Waystone (Tier 13)",
+     "implicits": [],
+     "zh_hans": "引路石（ 13 阶）",
+     "zh_hant": "換界石（階級 13）"
+    },
+    "Waystone_%28Tier_14%29": {
+     "en": "Waystone (Tier 14)",
+     "implicits": [],
+     "zh_hans": "引路石（ 14 阶）",
+     "zh_hant": "換界石（階級 14）"
+    },
+    "Waystone_%28Tier_15%29": {
+     "en": "Waystone (Tier 15)",
+     "implicits": [],
+     "zh_hans": "引路石（ 15 阶）",
+     "zh_hant": "換界石（階級 15）"
+    },
+    "Waystone_%28Tier_16%29": {
+     "en": "Waystone (Tier 16)",
+     "implicits": [],
+     "zh_hans": "引路石（ 16 阶）",
+     "zh_hant": "換界石（階級 16）"
+    },
+    "Waystone_%28Tier_2%29": {
+     "en": "Waystone (Tier 2)",
+     "implicits": [],
+     "zh_hans": "引路石（ 2 阶）",
+     "zh_hant": "換界石（階級 2）"
+    },
+    "Waystone_%28Tier_3%29": {
+     "en": "Waystone (Tier 3)",
+     "implicits": [],
+     "zh_hans": "引路石（ 3 阶）",
+     "zh_hant": "換界石（階級 3）"
+    },
+    "Waystone_%28Tier_4%29": {
+     "en": "Waystone (Tier 4)",
+     "implicits": [],
+     "zh_hans": "引路石（ 4 阶）",
+     "zh_hant": "換界石（階級 4）"
+    },
+    "Waystone_%28Tier_5%29": {
+     "en": "Waystone (Tier 5)",
+     "implicits": [],
+     "zh_hans": "引路石（ 5 阶）",
+     "zh_hant": "換界石（階級 5）"
+    },
+    "Waystone_%28Tier_6%29": {
+     "en": "Waystone (Tier 6)",
+     "implicits": [],
+     "zh_hans": "引路石（ 6 阶）",
+     "zh_hant": "換界石（階級 6）"
+    },
+    "Waystone_%28Tier_7%29": {
+     "en": "Waystone (Tier 7)",
+     "implicits": [],
+     "zh_hans": "引路石（ 7 阶）",
+     "zh_hant": "換界石（階級 7）"
+    },
+    "Waystone_%28Tier_8%29": {
+     "en": "Waystone (Tier 8)",
+     "implicits": [],
+     "zh_hans": "引路石（ 8 阶）",
+     "zh_hant": "換界石（階級 8）"
+    },
+    "Waystone_%28Tier_9%29": {
+     "en": "Waystone (Tier 9)",
+     "implicits": [],
+     "zh_hans": "引路石（ 9 阶）",
+     "zh_hant": "換界石（階級 9）"
+    }
+   },
+   "mods": {
+    "Waystone00bbc0e30dbc": {
+     "en": [
+      "Monsters have #% chance to inflict Bleeding on Hit",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的击中有 #% 的几率造成流血",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物有#%機率在擊中時引起流血",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone044867496b69": {
+     "en": [
+      "Monsters have #% chance to inflict Bleeding on Hit",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       20.0,
+       25.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的击中有 #% 的几率造成流血",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物有#%機率在擊中時引起流血",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone04cce9190d46": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "# additional Rare Monsters are spawned from Abysses",
+      "Area is overrun by the Abyssal",
+      "Area contains # additional Abysses"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ],
+      [
+       14.0,
+       18.0
+      ]
+     ],
+     "zh_hans": [
+      "深渊额外生成 # 个稀有怪物",
+      "区域被深渊占据",
+      "区域额外包含 # 个深渊"
+     ],
+     "zh_hant": [
+      "深淵生成#隻額外稀有怪物",
+      "此區域被深淵佔據",
+      "區域中含有額外#道深淵"
+     ]
+    },
+    "Waystone06eb8a4c0d0a": {
+     "affix": {
+      "en": "of Grasping",
+      "zh_hans": "贪婪之",
+      "zh_hant": "攫取之"
+     },
+     "en": [
+      "Monsters inflict # Grasping Vines on Hit"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物击中时施加 # 缓速藤蔓"
+     ],
+     "zh_hant": [
+      "怪物擊中時造成#層緩速藤蔓"
+     ]
+    },
+    "Waystone07b2094c49e4": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "Abyssal Monsters grant #% increased Experience"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       50.0,
+       100.0
+      ]
+     ],
+     "zh_hans": [
+      "深渊怪物给予的经验值提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%深淵怪物賦予的經驗"
+     ]
+    },
+    "Waystone0ae9bdac07b1": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Cold",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Cold"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外冰霜伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       15.0,
+       19.0
+      ],
+      [
+       14.0,
+       14.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外冰霜伤害",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外冰冷傷害",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone10ace50a5f07": {
+     "en": [
+      "Monster have #% increased Elemental Ailment Application",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       80.0,
+       99.0
+      ],
+      [
+       11.0,
+       11.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的元素异常状态应用提高 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物增加#%元素異常狀態施加",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone13c79e208329": {
+     "en": [
+      "Players gain #% reduced Flask Charges",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       24.0,
+       20.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家获得的药剂充能降低 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "減少#%玩家獲得的藥劑充能",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone150e0b60afca": {
+     "en": [
+      "Monster have #% increased Elemental Ailment Application",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       60.0,
+       79.0
+      ],
+      [
+       11.0,
+       11.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的元素异常状态应用提高 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物增加#%元素異常狀態施加",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone19b65746f605": {
+     "en": [
+      "Players are periodically Cursed with Enfeeble",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       16.0,
+       16.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家周期性受到衰弱诅咒",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家正在持續被衰弱詛咒",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone1a0851364460": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Fire",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Fire"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外火焰伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       20.0,
+       24.0
+      ],
+      [
+       16.0,
+       16.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外火焰伤害",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外火焰傷害",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone1c49a20a3fe6": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Lightning",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Lightning"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外闪电伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       5.0,
+       9.0
+      ],
+      [
+       8.0,
+       8.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外闪电伤害",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外閃電傷害",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone1d2cb8f46b6a": {
+     "en": [
+      "Monsters have #% increased Critical Hit Chance",
+      "Monsters have +#% Critical Damage Bonus",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       200.0,
+       240.0
+      ],
+      [
+       21.0,
+       25.0
+      ],
+      [
+       9.0,
+       9.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物暴击率提高 #%",
+      "+#% 怪物暴击伤害加成",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物的暴擊率",
+      "+#%怪物暴擊傷害加成",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone1e320763acdc": {
+     "en": [
+      "#% increased Monster Damage",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       10.0,
+       14.0
+      ],
+      [
+       25.0,
+       25.0
+      ],
+      [
+       25.0,
+       25.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物伤害提高 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone1ea1c7836da2": {
+     "en": [
+      "Monsters have #% chance to inflict Bleeding on Hit",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       5.0,
+       10.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的击中有 #% 的几率造成流血",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物有#%機率在擊中時引起流血",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone1ef5c380744c": {
+     "en": [
+      "Monster have #% increased Elemental Ailment Application",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       120.0,
+       130.0
+      ],
+      [
+       11.0,
+       11.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的元素异常状态应用提高 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物增加#%元素異常狀態施加",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone1f459ec9470b": {
+     "affix": {
+      "en": "of Cycling",
+      "zh_hans": "循环之",
+      "zh_hant": "循環之"
+     },
+     "en": [
+      "Players and their Minions deal no damage for 3 out of every 10 seconds"
+     ],
+     "generation_type": "2",
+     "ranges": [],
+     "zh_hans": [
+      "每 10 秒中，玩家及其召唤生物有 3 秒不能造成伤害"
+     ],
+     "zh_hant": [
+      "每10秒玩家和其召喚物有3秒無法造成傷害"
+     ]
+    },
+    "Waystone1f88f5fde8ce": {
+     "en": [
+      "Monsters have #% chance to inflict Bleeding on Hit",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       10.0,
+       15.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的击中有 #% 的几率造成流血",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物有#%機率在擊中時引起流血",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone25dac2b3efd3": {
+     "affix": {
+      "en": "of Consumption",
+      "zh_hans": "消耗之",
+      "zh_hant": "消耗之"
+     },
+     "en": [
+      "Natural Rare Monsters in Area Eat the Souls of slain Monsters in their Presence",
+      "Players steal the Eaten Souls of Slain Rare Monsters in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [],
+     "zh_hans": [
+      "区域内的源生稀有怪物在其在场范围内的怪物被击败时吞噬灵魂",
+      "玩家窃取区域内被击杀稀有怪物的被吞噬灵魂"
+     ],
+     "zh_hant": [
+      "區域中自然生成的稀有怪物會對他們存在範圍中遭擊殺的怪物進行噬魂",
+      "玩家在區域中擊殺稀有怪物時會偷取其噬魂者"
+     ]
+    },
+    "Waystone27972ca7181b": {
+     "en": [
+      "Monsters have #% increased Ailment Threshold",
+      "Monsters have #% increased Stun Threshold",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       70.0,
+       79.0
+      ],
+      [
+       60.0,
+       69.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的异常状态阈值提高 #%",
+      "怪物的晕眩阈值提高 #%",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物異常狀態門檻",
+      "增加#%怪物的暈眩門檻",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone2bc682db518f": {
+     "en": [
+      "Area has patches of Shocked Ground",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       7.0,
+       7.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "区域内有感电地面",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "區域會有多塊感電地面",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone2c8163b0608f": {
+     "en": [
+      "#% increased Monster Damage",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       15.0,
+       19.0
+      ],
+      [
+       25.0,
+       25.0
+      ],
+      [
+       25.0,
+       25.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物伤害提高 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone2df7dc7e2c0a": {
+     "en": [
+      "#% more Monster Life",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       15.0,
+       19.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物生命总增 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "#%更多怪物生命",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone2f6f30a48e17": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Lightning",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Lightning"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外闪电伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       15.0,
+       19.0
+      ],
+      [
+       8.0,
+       8.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外闪电伤害",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外閃電傷害",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone31d01747eb41": {
+     "en": [
+      "Players have #% less Recovery Rate of Life and Energy Shield",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       40.0,
+       36.0
+      ],
+      [
+       15.0,
+       15.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家的生命和能量护盾总回复速度总降 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家擁有#%更少生命和能量護盾恢復率",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone35540bf67c26": {
+     "en": [
+      "Monsters have #% chance to Poison on Hit",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       27.0,
+       33.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的击中有 #% 的几率造成中毒",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物有#%機率在擊中時造成中毒",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone35af48b692ea": {
+     "en": [
+      "Monster have #% increased Elemental Ailment Application",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       100.0,
+       119.0
+      ],
+      [
+       11.0,
+       11.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的元素异常状态应用提高 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物增加#%元素異常狀態施加",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone35b54513dbd4": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "Area contains # additional Abysses"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       2.0,
+       3.0
+      ]
+     ],
+     "zh_hans": [
+      "区域额外包含 # 个深渊"
+     ],
+     "zh_hant": [
+      "區域中含有額外#道深淵"
+     ]
+    },
+    "Waystone360529484d9c": {
+     "en": [
+      "Monsters gain #% of maximum Life as Extra maximum Energy Shield",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       12.0,
+       25.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物将生命上限的 #% 转化为额外能量护盾上限",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物獲得等同於最大生命#%的額外最大能量護盾",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone389de335de29": {
+     "en": [
+      "#% less effect of Curses on Monsters",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       40.0,
+       30.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物受到的诅咒效果总降 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物身上的詛咒具有#%更少效果",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone3a24c3260c60": {
+     "en": [
+      "Monsters take #% reduced Extra Damage from Critical Hits",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       26.0,
+       30.0
+      ],
+      [
+       18.0,
+       18.0
+      ],
+      [
+       18.0,
+       18.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物受到的暴击伤害降低 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物遭暴擊時，減少#%承受的額外傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone3b041f11231d": {
+     "en": [
+      "Rare Monsters have # additional Modifiers",
+      "#% increased Waystones found in Area",
+      "#% increased Rare Monsters"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "稀有怪物额外具有 # 个词缀",
+      "区域内找到的引路石数量提高 #%",
+      "稀有怪物数量提高 #%"
+     ],
+     "zh_hant": [
+      "稀有怪物有#個額外詞綴",
+      "增加#%此區域找到的換界石",
+      "增加#%稀有怪物"
+     ]
+    },
+    "Waystone3d56a13f38a3": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "Natural Rare Monsters in Area have # extra Abyssal Modifiers"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "区域内的源生稀有怪物额外具有 # 个深渊词缀"
+     ],
+     "zh_hant": [
+      "區域中自然生成的稀有怪物擁有#個額外深淵詞綴"
+     ]
+    },
+    "Waystone3d9167640fa9": {
+     "en": [
+      "Players have #% less Cooldown Recovery Rate",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       25.0,
+       20.0
+      ],
+      [
+       12.0,
+       12.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家的冷却回复率总降 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家有#%更少冷卻時間恢復率",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone3db8b399d200": {
+     "en": [
+      "Area has patches of Chilled Ground",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       12.0,
+       12.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "区域内有冰缓地面",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "區域會有多塊冰緩地面",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone404fbdd3da90": {
+     "en": [
+      "#% maximum Player Resistances",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       -4.0,
+       -3.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家的抗性上限 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家#%最大抗性",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone425f40819223": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "Abyss Pits have #% chance to spawn all Monsters as at least Magic",
+      "Abyss Cracks have #% chance to spawn all Monsters as at least Magic"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       50.0,
+       80.0
+      ],
+      [
+       40.0,
+       60.0
+      ]
+     ],
+     "zh_hans": [
+      "深渊巨坑有 #% 的几率使产生的所有怪物至少为魔法怪物",
+      "深渊裂隙有 #% 的几率使产生的所有怪物至少为魔法怪物"
+     ],
+     "zh_hant": [
+      "深淵坑洞有#%機率生成的所有怪物稀有度至少為魔法",
+      "深淵裂縫有#%機率生成的所有怪物稀有度至少為魔法"
+     ]
+    },
+    "Waystone4271749eda67": {
+     "en": [
+      "Players have #% less Recovery Rate of Life and Energy Shield",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       35.0,
+       30.0
+      ],
+      [
+       15.0,
+       15.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家的生命和能量护盾总回复速度总降 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家擁有#%更少生命和能量護盾恢復率",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone45f8d0b21e26": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Fire",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Fire"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外火焰伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       5.0,
+       9.0
+      ],
+      [
+       16.0,
+       16.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外火焰伤害",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外火焰傷害",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone4627e7827432": {
+     "en": [
+      "#% maximum Player Resistances",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       -6.0,
+       -4.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家的抗性上限 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家#%最大抗性",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone46da14a040d5": {
+     "en": [
+      "Monsters have #% increased Area of Effect",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       50.0,
+       50.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物效果区域的提高 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加怪物#%範圍效果",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone4cea67481da7": {
+     "en": [
+      "Monsters have #% increased Critical Hit Chance",
+      "Monsters have +#% Critical Damage Bonus",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       140.0,
+       180.0
+      ],
+      [
+       16.0,
+       20.0
+      ],
+      [
+       9.0,
+       9.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物暴击率提高 #%",
+      "+#% 怪物暴击伤害加成",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物的暴擊率",
+      "+#%怪物暴擊傷害加成",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone4f38c0ff71b0": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Cold",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Cold"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外冰霜伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       5.0,
+       9.0
+      ],
+      [
+       14.0,
+       14.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外冰霜伤害",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外冰冷傷害",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone5061f88190f8": {
+     "en": [
+      "Monsters are Armoured",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       18.0,
+       18.0
+      ],
+      [
+       18.0,
+       18.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物具有护甲",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物為裝甲的",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone54d9a431ebe3": {
+     "en": [
+      "+#% Monster Elemental Resistances",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       35.0,
+       40.0
+      ],
+      [
+       14.0,
+       14.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "+#% 怪物的元素抗性",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "+#%怪物元素抗性",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone57986678bc79": {
+     "en": [
+      "Monsters have #% increased Stun Buildup",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       70.0,
+       80.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的晕眩积蓄提高 #%",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物的暈眩累積",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone5ad466970b85": {
+     "en": [
+      "Monsters have #% increased Ailment Threshold",
+      "Monsters have #% increased Stun Threshold",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       39.0
+      ],
+      [
+       30.0,
+       39.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的异常状态阈值提高 #%",
+      "怪物的晕眩阈值提高 #%",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物異常狀態門檻",
+      "增加#%怪物的暈眩門檻",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone6b1d549e6301": {
+     "en": [
+      "Monsters have #% increased Accuracy Rating",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       20.0,
+       30.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的命中值提高 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物增加#%命中值",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone6daf9176bde1": {
+     "affix": {
+      "en": "of Retribution",
+      "zh_hans": "惩戒之",
+      "zh_hant": "報應之"
+     },
+     "en": [
+      "Players are Marked for Death for # seconds",
+      "after killing a Rare or Unique monster"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家击败稀有或传奇怪物后",
+      "被打上死亡印记，持续 # 秒"
+     ],
+     "zh_hant": [
+      "擊殺1隻稀有或傳奇怪物後",
+      "玩家受到死亡印記，持續#秒"
+     ]
+    },
+    "Waystone7181132e5e7c": {
+     "en": [
+      "Players have #% less Cooldown Recovery Rate",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       25.0
+      ],
+      [
+       12.0,
+       12.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家的冷却回复率总降 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家有#%更少冷卻時間恢復率",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone79d2f691d39d": {
+     "en": [
+      "Players have #% less Cooldown Recovery Rate",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       20.0,
+       15.0
+      ],
+      [
+       12.0,
+       12.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家的冷却回复率总降 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家有#%更少冷卻時間恢復率",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone7ac95bb4c410": {
+     "en": [
+      "Monsters have #% chance to Poison on Hit",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       13.0,
+       19.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的击中有 #% 的几率造成中毒",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物有#%機率在擊中時造成中毒",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone7b1a6e5564f0": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Cold",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Cold"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外冰霜伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       10.0,
+       14.0
+      ],
+      [
+       14.0,
+       14.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外冰霜伤害",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外冰冷傷害",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone7b471fd7d0e8": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "Abyss Pits in Area always have Rewards"
+     ],
+     "generation_type": "1",
+     "ranges": [],
+     "zh_hans": [
+      "区域内的深渊巨坑必定有奖励"
+     ],
+     "zh_hant": [
+      "區域中的深淵坑洞總是含有獎勵"
+     ]
+    },
+    "Waystone7c63740a164c": {
+     "en": [
+      "Players are periodically Cursed with Temporal Chains",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       8.0,
+       8.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家周期性受到时空锁链诅咒",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家正在持續被時空鎖鏈詛咒",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone7ead398cafae": {
+     "en": [
+      "#% more Monster Life",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       10.0,
+       14.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物生命总增 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "#%更多怪物生命",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone843b2216762c": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "Abyssal Monsters have increased Difficulty and Reward for each closed Pit"
+     ],
+     "generation_type": "1",
+     "ranges": [],
+     "zh_hans": [
+      "每关闭一个巨坑，深渊怪物的难度与奖励都会提高"
+     ],
+     "zh_hant": [
+      "深淵怪物根據每1關閉的坑洞增加難度和獎勵"
+     ]
+    },
+    "Waystone861ea497f1f2": {
+     "en": [
+      "Monsters Break Armour equal to #% of Physical Damage dealt",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       25.0,
+       30.0
+      ],
+      [
+       19.0,
+       19.0
+      ],
+      [
+       19.0,
+       19.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物粉碎护甲，相当于造成物理伤害的 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物破壞的護甲值等同於造成的#%物理傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone8ef451c8f1e9": {
+     "en": [
+      "+#% Monster Elemental Resistances",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       20.0,
+       24.0
+      ],
+      [
+       14.0,
+       14.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "+#% 怪物的元素抗性",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "+#%怪物元素抗性",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone955b4b8caff5": {
+     "en": [
+      "#% more Monster Life",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       26.0,
+       30.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物生命总增 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "#%更多怪物生命",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone95aac9f7343a": {
+     "en": [
+      "Monster Damage Penetrates #% Elemental Resistances",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       9.0,
+       11.0
+      ],
+      [
+       16.0,
+       16.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物伤害穿透 #% 元素抗性",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物傷害穿透#%元素抗性",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone96902215cf3c": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Fire",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Fire"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外火焰伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       10.0,
+       14.0
+      ],
+      [
+       16.0,
+       16.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外火焰伤害",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外火焰傷害",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone9d86c5a94ff7": {
+     "en": [
+      "Monsters take #% reduced Extra Damage from Critical Hits",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       20.0,
+       25.0
+      ],
+      [
+       18.0,
+       18.0
+      ],
+      [
+       18.0,
+       18.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物受到的暴击伤害降低 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物遭暴擊時，減少#%承受的額外傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystone9e7f525d0906": {
+     "en": [
+      "Monsters are Evasive",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       6.0,
+       6.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物具有闪避",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物為閃避的",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonea054df6cc400": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Chaos",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Chaos"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外混沌伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       15.0,
+       19.0
+      ],
+      [
+       15.0,
+       15.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外混沌伤害",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外混沌傷害",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonea0e3c3d11cab": {
+     "en": [
+      "Monsters have #% increased Accuracy Rating",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       10.0,
+       20.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的命中值提高 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物增加#%命中值",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonea3598bde1dbc": {
+     "en": [
+      "Monsters have #% increased Stun Buildup",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       90.0,
+       100.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的晕眩积蓄提高 #%",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物的暈眩累積",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonea6d0ea891cdd": {
+     "en": [
+      "#% increased Monster Damage",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       5.0,
+       9.0
+      ],
+      [
+       25.0,
+       25.0
+      ],
+      [
+       25.0,
+       25.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物伤害提高 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonea7beebd1db8a": {
+     "en": [
+      "Monsters fire # additional Projectiles",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       2.0,
+       2.0
+      ],
+      [
+       9.0,
+       9.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物可以发射 # 个额外投射物",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物發射#個額外投射物",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonea7d1d893b6d7": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "Area contains # additional Incubator Queens"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       1.0,
+       1.0
+      ]
+     ],
+     "zh_hans": [
+      "区域内额外有 # 个孵化女王"
+     ],
+     "zh_hant": [
+      "區域含有額外#位培育之后"
+     ]
+    },
+    "Waystonea85fa22f4974": {
+     "en": [
+      "Monsters have #% increased Attack, Cast and Movement Speed",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       10.0,
+       15.0
+      ],
+      [
+       9.0,
+       9.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的攻击，施法，移动速度提高 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物增加#%攻擊、施放、移動速度",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonea9298eb3fda4": {
+     "en": [
+      "Monsters Break Armour equal to #% of Physical Damage dealt",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       15.0,
+       20.0
+      ],
+      [
+       19.0,
+       19.0
+      ],
+      [
+       19.0,
+       19.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物粉碎护甲，相当于造成物理伤害的 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物破壞的護甲值等同於造成的#%物理傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoneaa2de1417521": {
+     "en": [
+      "#% increased Monster Damage",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       20.0,
+       24.0
+      ],
+      [
+       25.0,
+       25.0
+      ],
+      [
+       25.0,
+       25.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物伤害提高 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoneabfc2674cc36": {
+     "en": [
+      "Monster Damage Penetrates #% Elemental Resistances",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       14.0,
+       16.0
+      ],
+      [
+       16.0,
+       16.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物伤害穿透 #% 元素抗性",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物傷害穿透#%元素抗性",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonead421695f4e3": {
+     "affix": {
+      "en": "of Deceleration",
+      "zh_hans": "缓速之",
+      "zh_hant": "降速之"
+     },
+     "en": [
+      "Players have #% less Movement and Skill Speed for each time they've used a Skill Recently"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家近期每使用一次技能，移动和技能速度总降 #%"
+     ],
+     "zh_hant": [
+      "玩家近期每使用一個技能便有#%更少移動與技能速度"
+     ]
+    },
+    "Waystoneaee45b71f5fe": {
+     "en": [
+      "Monsters have #% increased Critical Hit Chance",
+      "Monsters have +#% Critical Damage Bonus",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       80.0,
+       120.0
+      ],
+      [
+       11.0,
+       15.0
+      ],
+      [
+       9.0,
+       9.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物暴击率提高 #%",
+      "+#% 怪物暴击伤害加成",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物的暴擊率",
+      "+#%怪物暴擊傷害加成",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoneb0bb52a8ac0a": {
+     "en": [
+      "Area has patches of Ignited Ground",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       15.0,
+       15.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "区域内有点燃地面",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "區域中有多個點燃地面",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoneb1e9188e99ee": {
+     "en": [
+      "Monsters have #% increased Stun Buildup",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       50.0,
+       60.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的晕眩积蓄提高 #%",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物的暈眩累積",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoneb4acf56c1dc6": {
+     "en": [
+      "Monsters Break Armour equal to #% of Physical Damage dealt",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       20.0,
+       25.0
+      ],
+      [
+       19.0,
+       19.0
+      ],
+      [
+       19.0,
+       19.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物粉碎护甲，相当于造成物理伤害的 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物破壞的護甲值等同於造成的#%物理傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoneb6420366732f": {
+     "en": [
+      "Monsters have #% increased Accuracy Rating",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       30.0,
+       40.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的命中值提高 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物增加#%命中值",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoneb73bcea5d35d": {
+     "en": [
+      "Monster Damage Penetrates #% Elemental Resistances",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       12.0,
+       14.0
+      ],
+      [
+       16.0,
+       16.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物伤害穿透 #% 元素抗性",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物傷害穿透#%元素抗性",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoneb8ebc100d297": {
+     "en": [
+      "#% more Monster Life",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       20.0,
+       25.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       23.0,
+       23.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物生命总增 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "#%更多怪物生命",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoneba7068fc6438": {
+     "en": [
+      "Monsters have #% chance to Poison on Hit",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       34.0,
+       40.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的击中有 #% 的几率造成中毒",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物有#%機率在擊中時造成中毒",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonebbaec0010d77": {
+     "en": [
+      "+#% Monster Elemental Resistances",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       34.0
+      ],
+      [
+       14.0,
+       14.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "+#% 怪物的元素抗性",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "+#%怪物元素抗性",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonebc0036ce89fd": {
+     "en": [
+      "Monsters have #% chance to Poison on Hit",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       20.0,
+       26.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的击中有 #% 的几率造成中毒",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物有#%機率在擊中時造成中毒",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonebd9b118de27b": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Cold",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Cold"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外冰霜伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       20.0,
+       24.0
+      ],
+      [
+       14.0,
+       14.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外冰霜伤害",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外冰冷傷害",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonec0f69082a34f": {
+     "en": [
+      "Monsters have #% increased Critical Hit Chance",
+      "Monsters have +#% Critical Damage Bonus",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       260.0,
+       300.0
+      ],
+      [
+       26.0,
+       30.0
+      ],
+      [
+       9.0,
+       9.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物暴击率提高 #%",
+      "+#% 怪物暴击伤害加成",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物的暴擊率",
+      "+#%怪物暴擊傷害加成",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonec9a4d9a84bdc": {
+     "en": [
+      "Monsters have #% increased Ailment Threshold",
+      "Monsters have #% increased Stun Threshold",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       70.0,
+       79.0
+      ],
+      [
+       70.0,
+       79.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的异常状态阈值提高 #%",
+      "怪物的晕眩阈值提高 #%",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物異常狀態門檻",
+      "增加#%怪物的暈眩門檻",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonecb1809da1e3e": {
+     "en": [
+      "Monsters fire # additional Projectiles",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       3.0,
+       3.0
+      ],
+      [
+       9.0,
+       9.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物可以发射 # 个额外投射物",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物發射#個額外投射物",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoneccbd7f883b18": {
+     "en": [
+      "Players gain #% reduced Flask Charges",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       29.0,
+       25.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家获得的药剂充能降低 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "減少#%玩家獲得的藥劑充能",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoned0aaa2b2a334": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Chaos",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Chaos"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外混沌伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       10.0,
+       14.0
+      ],
+      [
+       15.0,
+       15.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外混沌伤害",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外混沌傷害",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoned0effd5bd2fc": {
+     "en": [
+      "#% maximum Player Resistances",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       -8.0,
+       -6.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家的抗性上限 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家#%最大抗性",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoned1aa02d99962": {
+     "en": [
+      "#% maximum Player Resistances",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       -10.0,
+       -8.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       25.0,
+       25.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家的抗性上限 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家#%最大抗性",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoned1e7fc88a811": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Chaos",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Chaos"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外混沌伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       5.0,
+       9.0
+      ],
+      [
+       15.0,
+       15.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外混沌伤害",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外混沌傷害",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoned652c38e5871": {
+     "en": [
+      "+#% Monster Elemental Resistances",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       25.0,
+       29.0
+      ],
+      [
+       14.0,
+       14.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "+#% 怪物的元素抗性",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "+#%怪物元素抗性",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoned749642f8e88": {
+     "en": [
+      "Monster Damage Penetrates #% Elemental Resistances",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       6.0,
+       8.0
+      ],
+      [
+       16.0,
+       16.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物伤害穿透 #% 元素抗性",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物傷害穿透#%元素抗性",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystoned7646ae8448f": {
+     "en": [
+      "Players are periodically Cursed with Elemental Weakness",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       13.0,
+       13.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家周期性受到元素要害诅咒",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家正在持續被元素要害詛咒",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonedad5d05f62b6": {
+     "en": [
+      "#% less effect of Curses on Monsters",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       30.0,
+       20.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物受到的诅咒效果总降 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物身上的詛咒具有#%更少效果",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonedd867a039e39": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Lightning",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Lightning"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外闪电伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       20.0,
+       24.0
+      ],
+      [
+       8.0,
+       8.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外闪电伤害",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外閃電傷害",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonede4a62f2c4a8": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Fire",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Fire"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外火焰伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       15.0,
+       19.0
+      ],
+      [
+       16.0,
+       16.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外火焰伤害",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外火焰傷害",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonede67b291bed4": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "Abysses spawn #% increased Monsters"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       50.0,
+       100.0
+      ]
+     ],
+     "zh_hans": [
+      "深渊生成的怪物数量提高 #%"
+     ],
+     "zh_hant": [
+      "增加#%深淵生成的怪物數量"
+     ]
+    },
+    "Waystonedea87cf08326": {
+     "affix": {
+      "en": "of Siphoning",
+      "zh_hans": "虹吸之",
+      "zh_hant": "虹吸之"
+     },
+     "en": [
+      "Area has patches of Mana Siphoning Ground"
+     ],
+     "generation_type": "2",
+     "ranges": [],
+     "zh_hans": [
+      "区域有魔力虹吸地面"
+     ],
+     "zh_hant": [
+      "區域中有多個魔力吸收地面"
+     ]
+    },
+    "Waystonee543152e6f4d": {
+     "en": [
+      "#% less effect of Curses on Monsters",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       50.0,
+       40.0
+      ],
+      [
+       10.0,
+       10.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物受到的诅咒效果总降 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物身上的詛咒具有#%更少效果",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonee7dbd2e4a029": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "Abysses lead to an Abyssal Boss"
+     ],
+     "generation_type": "1",
+     "ranges": [],
+     "zh_hans": [
+      "深渊通向深渊首领"
+     ],
+     "zh_hant": [
+      "深淵能通往一名深淵頭目"
+     ]
+    },
+    "Waystoneef0832edf33e": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Chaos",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Chaos"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外混沌伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       20.0,
+       24.0
+      ],
+      [
+       15.0,
+       15.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外混沌伤害",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外混沌傷害",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonef27edddf3320": {
+     "en": [
+      "Monsters have #% increased Stun Buildup",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       100.0,
+       110.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的晕眩积蓄提高 #%",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物的暈眩累積",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonef28484f9a571": {
+     "en": [
+      "Players have #% less Recovery Rate of Life and Energy Shield",
+      "#% more Rarity of Items found in this Area",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       29.0,
+       20.0
+      ],
+      [
+       15.0,
+       15.0
+      ],
+      [
+       20.0,
+       20.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家的生命和能量护盾总回复速度总降 #%",
+      "该区域内物品稀有度总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "玩家擁有#%更少生命和能量護盾恢復率",
+      "此區域找到的物品擁有#%更多稀有度",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonef523f43049d2": {
+     "en": [
+      "Monsters take #% reduced Extra Damage from Critical Hits",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       15.0,
+       19.0
+      ],
+      [
+       18.0,
+       18.0
+      ],
+      [
+       18.0,
+       18.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物受到的暴击伤害降低 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物遭暴擊時，減少#%承受的額外傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonef7061a51b445": {
+     "affix": {
+      "en": "Abyssal",
+      "zh_hans": "深渊的",
+      "zh_hant": "深淵的"
+     },
+     "en": [
+      "Abysses lead to an Abyssal Depths"
+     ],
+     "generation_type": "1",
+     "ranges": [],
+     "zh_hans": [
+      "深渊通向绝望深渊"
+     ],
+     "zh_hant": [
+      "深淵能通往絕望深淵"
+     ]
+    },
+    "Waystonef710d5812a1c": {
+     "en": [
+      "Players gain #% reduced Flask Charges",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       35.0,
+       30.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "玩家获得的药剂充能降低 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "減少#%玩家獲得的藥劑充能",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonef798f22270a2": {
+     "en": [
+      "Monsters Break Armour equal to #% of Physical Damage dealt",
+      "#% more Magic and Rare Monsters",
+      "Rare Monsters have #% more chance of Monster Modifiers",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       30.0,
+       45.0
+      ],
+      [
+       19.0,
+       19.0
+      ],
+      [
+       19.0,
+       19.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物粉碎护甲，相当于造成物理伤害的 #%",
+      "魔法和稀有怪物总增 #%",
+      "稀有怪物有怪物词缀的几率总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物破壞的護甲值等同於造成的#%物理傷害",
+      "#%更多魔法和稀有怪物",
+      "稀有怪物有#%更多怪物詞綴機率",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonef7d760dcb571": {
+     "en": [
+      "Monsters have #% increased Ailment Threshold",
+      "Monsters have #% increased Stun Threshold",
+      "Monsters have #% more Effectiveness",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "2",
+     "ranges": [
+      [
+       50.0,
+       59.0
+      ],
+      [
+       40.0,
+       49.0
+      ],
+      [
+       13.0,
+       13.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的异常状态阈值提高 #%",
+      "怪物的晕眩阈值提高 #%",
+      "怪物的效能总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "增加#%怪物異常狀態門檻",
+      "增加#%怪物的暈眩門檻",
+      "怪物擁有#%更多效用",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonef90354e6d9a3": {
+     "en": [
+      "Monsters have #% increased Accuracy Rating",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "ranges": [
+      [
+       40.0,
+       50.0
+      ],
+      [
+       7.0,
+       7.0
+      ],
+      [
+       10.0,
+       10.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物的命中值提高 #%",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物增加#%命中值",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    },
+    "Waystonefca94ff6b720": {
+     "en": [
+      "Monsters deal #% of Damage as Extra Lightning",
+      "#% more Pack size",
+      "#% more Waystones found in Area"
+     ],
+     "generation_type": "1",
+     "previous": [
+      {
+       "en": [
+        "Monsters deal #% of Damage as Extra Lightning"
+       ],
+       "zh_hans": [
+        "怪物造成相当于伤害 #% 的额外闪电伤害"
+       ]
+      }
+     ],
+     "ranges": [
+      [
+       10.0,
+       14.0
+      ],
+      [
+       8.0,
+       8.0
+      ],
+      [
+       15.0,
+       15.0
+      ]
+     ],
+     "zh_hans": [
+      "怪物造成等同于 #% 伤害的额外闪电伤害",
+      "怪物群规模总增 #%",
+      "区域内找到的引路石数量总增 #%"
+     ],
+     "zh_hant": [
+      "怪物造成等同於傷害#%的額外閃電傷害",
+      "#%更多怪物群大小",
+      "此區域找到#%更多換界石"
+     ]
+    }
+   },
+   "uniques": {}
+  }
+ },
+ "metadata": {
+  "license": "PoE2DB (https://poe2db.tw) wiki content is available under CC BY-NC-SA 3.0 unless otherwise noted; bulk use pending confirmation with the site owner. Game data (c) Grinding Gear Games.",
+  "pages": [
+   "https://poe2db.tw/{us,cn,tw}/Abyss_Tablet",
+   "https://poe2db.tw/{us,cn,tw}/Breach_Tablet",
+   "https://poe2db.tw/{us,cn,tw}/Delirium_Tablet",
+   "https://poe2db.tw/{us,cn,tw}/Expedition_Tablet",
+   "https://poe2db.tw/{us,cn,tw}/Irradiated_Tablet",
+   "https://poe2db.tw/{us,cn,tw}/Overseer_Tablet",
+   "https://poe2db.tw/{us,cn,tw}/Ritual_Tablet",
+   "https://poe2db.tw/{us,cn,tw}/Temple_Tablet",
+   "https://poe2db.tw/{us,cn,tw}/Waystones"
+  ],
+  "script": "ops/poe2db_map_items.py",
+  "version": "poe2db-1.0"
+ }
+}
