@@ -433,8 +433,23 @@ class CommandTests(unittest.TestCase):
 
 
 class MapItemTests(unittest.TestCase):
-    """Tablets and Waystones for the Tencent price check. The texts are put together from PoE2DB's lines in
-    the client's layout, no real copy was at hand."""
+    """Tablets and Waystones for the Tencent price check: two real copies, the others put together from
+    PoE2DB's lines in the client's layout."""
+
+    def test_real_tablet(self):
+        result = parse_item(read("real/tencent-rare-tablet-advanced.txt"))
+        self.assertEqual((result["base"], result["unrecognized"]), ("Delirium Tablet", []))
+        self.assertIn("{ Implicit Modifier }\nAdds a Mirror of Delirium to a Map\n10 uses remaining\n", result["text"])
+        self.assertIn("{ Suffix Modifier \"of the Unending\" (Tier: 1) }\n"
+                      "Delirium Fog in Map dissipates 25(30-20)% slower\n", result["text"])
+
+    def test_real_waystone(self):
+        result = parse_item(read("real/tencent-rare-waystone-advanced.txt"))
+        self.assertEqual((result["base"], result["unrecognized"]), ("Waystone (Tier 15)", []))
+        self.assertIn("--------\nMonster Level: 79\nRevives Available: 2 (augmented)\nPack Size: +7% (augmented)\n"
+                      "Monster Rarity: +60% (augmented)\nWaystone Drop Chance: +50% (augmented)\n--------\n",
+                      result["text"])
+        self.assertIn("Monsters take 27(26-30)% reduced Extra Damage from Critical Hits\n", result["text"])
 
     def test_tablet(self):
         result = parse_item("物品类别: 石板\n稀有度: 魔法\n丰厚的能量辐照石板\n--------\n物品等级: 80\n--------\n"

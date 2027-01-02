@@ -115,8 +115,8 @@ MAP_ITEMS = "pages/map_items.json"
 # The client can space a tier differently from the table ("引路石（ 15 阶）").
 WAYSTONE_NAME = re.compile(r"(引路石|換界石)\s*[（(]\s*(?:阶级|階級)?\s*(\d+)\s*[阶階]?[级級]?\s*[）)]")
 WAYSTONE_FORMS = {"引路石": "引路石（ %s 阶）", "換界石": "換界石（階級 %s）"}
-# A Waystone's properties by the words they contain, first hit wins: the Traditional client's names are known
-# (EE2's strings), the Simplified client's exact wording is not.
+# A Waystone's properties by the words they contain, first hit wins. Seen in Tencent copies: 怪物等级, 复活次数,
+# 怪物群规模, 怪物稀有度, 引路石掉落几率; the Simplified names of the others are not known exactly.
 WAYSTONE_SPECS = (("Monster Level", r"怪物等[级級]"), ("Revives Available", r"[复復]活|挑战次数"),
                   ("Waystone Drop Chance", r"(?:引路石|換界石).*掉落"), ("Monster Effectiveness", r"效能"),
                   ("Magic Monsters", r"魔法怪物"), ("Rare Monsters", r"稀有怪物"),
