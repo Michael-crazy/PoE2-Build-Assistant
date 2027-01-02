@@ -94,3 +94,5 @@
 腾讯服 `Ctrl+D` 查价用：参数与 `evaluate-item` 相同（`item_text`、`game`），只做 P05 解析，不用引擎。`result`：`text`（英文游戏复制格式，稀有名保留客户端原文，EE2 用自己的英文解析器读）、`language`、`name`、`base_name`、`unique_name`、`names`（`[英文, 客户端原文]`，传奇名和基底名；国服市集按简中名搜索 `name`/`type`，词缀编号两服相同）、`unrecognized`。错误码 `bad-request`、`parse-failed`，失败时查价窗口显示 `message`。
 
 后端错误码：`parse-failed`、`engine-unavailable`、`evaluate-failed`、`internal`，以及 `not-equippable`（通货、宝石等不能装备的物品，或 PoB 不认识它的基底）和 `no-slot`（当前 BD 没有能放这件装备的槽位）。后端启动后每 5 秒在后台预载 PoB 当前打开的 BD（含未保存的修改），首次评估不必等加载；在 PoB 里刚改完马上评估时，这次请求会先重载（约 0.2–1 秒）。
+
+石板和引路石 PoB 都不支持，译名单独放在 `data/terms/poe2db-1.0/pages/map_items.json`（`ops/poe2db_map_items.py` 生成），只有 `item_text.py` 读取。引路石的挂单名按交易站写法（“引路石（ 15 阶）”）传给 EE2；属性行按关键字识别（国服原文已核对：怪物等级、复活次数、怪物群规模、怪物稀有度、引路石掉落几率；其余几种还没见过原文），没有怪物等级时按阶级补上（64 + 阶级）。

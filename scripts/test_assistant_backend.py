@@ -4,6 +4,8 @@ import os
 from pathlib import Path
 import unittest
 
+import assistant_backend
+import item_text
 from assistant_backend import PROTOCOL, Backend, overlay
 from pob_server import LuaEngine
 
@@ -74,6 +76,10 @@ class BackendProtocolTests(unittest.TestCase):
         self.assertIn("to maximum Energy Shield", sent)
         self.assertEqual(sent, result["item"]["pob_text"])
         self.assertIsNone(result["item"]["price"])
+
+    def test_waystone_is_searched_by_the_trade_sites_name(self):
+        parsed = item_text.parse_item("物品类别: 引路石\n稀有度: 普通\n引路石（15阶）\n")
+        self.assertEqual(assistant_backend.trade_names(parsed), [["Waystone (Tier 15)", "引路石（ 15 阶）"]])
 
     def test_translate_item_returns_english_text_without_the_engine(self):
         backend = Backend(None)  # no engine: price check only needs P05

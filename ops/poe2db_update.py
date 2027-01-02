@@ -10,6 +10,7 @@ Steps (each one a script that can also be run alone):
                R03: --refresh-index DAYS refetches the index pages older than DAYS (new gems/items);
                --refresh-before ISO refetches the whole cache first (new season, resumable).
   terms        scripts/poe2db_terms.py -> data/terms/poe2db-1.0/<class>.json + mods.json
+               and ops/poe2db_map_items.py -> pages/map_items.json (tablets and Waystones, price check only)
   names        ops/poe2db_item_classes.py, ops/poe2db_keywords.py -> data/terms/poe2db-1.0/names/
   passive_pages ops/poe2db_passive_pages.py -> data/terms/poe2db-1.0/pages/passive_pages.json: Simplified passive
                names and lines from PoE2DB's cn pages (anoint list, ascendancies, one page per passive name
@@ -42,6 +43,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import poe2db_fetch  # noqa: E402
+import poe2db_map_items  # noqa: E402
 
 STATE = Path.home() / ".local/state/poe2-assistant"
 # Page names for scripts/poe2db_terms.py: D01's 39 classes plus M08a's currency page. Sub pages come
@@ -53,7 +55,7 @@ CLASSES = [
     "Sceptres", "Shields", "Skill_Gems", "Spears", "Spirit_Gems", "Stackable_Currency", "Staves", "Support_Gems",
     "Talismans", "Traps", "Two_Hand_Axes", "Two_Hand_Maces", "Two_Hand_Swords", "Wands",
 ]
-EXTRA_PAGES = ["Keywords"]
+EXTRA_PAGES = ["Keywords"] + poe2db_map_items.PAGES
 STEPS = ["fetch", "terms", "names", "passive_pages", "localization", "gem_tooltips", "pob", "pobg", "consistency"]
 POB_TERMS = ("bases.json", "fallback.json", "gems.json", "gem_tooltips.json", "keywords.json", "mods.json", "passives.json", "uniques.json")
 
@@ -148,6 +150,9 @@ def main(argv=None):
         fetch_pages = [] if args.offline else ["--fetch"]
         run(ROOT / "scripts/poe2db_terms.py", "--cache", cache, "--pob", args.engine, "--out", terms,
             "--evidence", evidence / "terms", *fetch_pages, *CLASSES, env=env)
+        (terms / "pages").mkdir(exist_ok=True)
+        run(ROOT / "ops/poe2db_map_items.py", "--cache", cache, *fetch_pages, "--out", terms / "pages/map_items.json",
+            env=env)
         done.append("terms")
     if "names" in steps:
         run(ROOT / "ops/poe2db_item_classes.py", "--cache", cache, "--out", names / "item_classes.json", env=env)

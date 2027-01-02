@@ -84,7 +84,7 @@ GRANTED = re.compile(r"^(?:获得技能|賦予技能|Grants Skill)\s*[:：]\s*(?
 PLACEHOLDER = {"Rare": "Unnamed Rare", "Unique": "Unknown Unique"}
 DAMAGE_RANGE = re.compile(r"(\d)\s*(?:到|至|to)\s*(\d)")
 # Usage text the client appends (jewels, flasks, ...); PoB has no use for it.
-DESCRIPTION = re.compile(r"右鍵點擊|右键点击|Right click", re.I)
+DESCRIPTION = re.compile(r"右鍵點擊|右键点击|Right click|地图装置中使用|地圖裝置", re.I)
 HEADER = re.compile(r'^\{\s*(?P<kind>[^"(—}]*?)\s*(?:"(?P<name>[^"]*)")?\s*(?:\((?P<tier>[^)]*)\))?'
                     r'\s*(?:[—-]\s*(?P<tags>[^}]*?))?\s*\}$')
 NUMBER = re.compile(r"(?P<value>\d+(?:\.\d+)?|#)(?:\s*\((?P<lo>-?\d+(?:\.\d+)?)(?:-(?P<hi>-?\d+(?:\.\d+)?))?\))?")
@@ -108,6 +108,20 @@ PASSIVES = Path(__file__).resolve().parents[1] / "data/terms/pob-localization/pa
 # Uniques whose PoE2DB lines are one PoB line ("Passives in radius of X can be Allocated without
 # being connected to your tree", PoB Data/Uniques/Special/Generated.lua).
 JOINED_UNIQUES = {"From_Nothing"}
+
+
+# Tablets and Waystones (ops/poe2db_map_items.py), for the Tencent price check only: PoB has neither.
+MAP_ITEMS = "pages/map_items.json"
+# The client can space a tier differently from the table ("引路石（ 15 阶）").
+WAYSTONE_NAME = re.compile(r"(引路石|換界石)\s*[（(]\s*(?:阶级|階級)?\s*(\d+)\s*[阶階]?[级級]?\s*[）)]")
+WAYSTONE_FORMS = {"引路石": "引路石（ %s 阶）", "換界石": "換界石（階級 %s）"}
+# A Waystone's properties by the words they contain, first hit wins. Seen in Tencent copies: 怪物等级, 复活次数,
+# 怪物群规模, 怪物稀有度, 引路石掉落几率; the Simplified names of the others are not known exactly.
+WAYSTONE_SPECS = (("Monster Level", r"怪物等[级級]"), ("Revives Available", r"[复復]活|挑战次数"),
+                  ("Waystone Drop Chance", r"(?:引路石|換界石).*掉落"), ("Monster Effectiveness", r"效能"),
+                  ("Magic Monsters", r"魔法怪物"), ("Rare Monsters", r"稀有怪物"),
+                  ("Monster Rarity", r"怪物.*稀有度"), ("Item Rarity", r"物品.*稀有度"), ("Pack Size", r"怪物?群"))
+WAYSTONE_SPEC = re.compile(r"^([^:：]+?)\s*[:：]\s*(\+?\d+%?(?:\s*\([a-z]+\))?)$")
 
 
 def tokens(text):
@@ -167,11 +181,19 @@ class Terms:
             for lang in LANGS:
                 if mod.get("affix"):
                     self.affixes[lang].setdefault(mod["affix"][lang], set()).add(mod["affix"]["en"])
+        tables = [json.loads(path.read_text(encoding="utf-8")) for path in sorted(directory.glob("*.json"))
+                  if path.name != "mods.json"]
+        if (directory / MAP_ITEMS).exists():
+            for item_class, table in json.loads((directory / MAP_ITEMS).read_text(encoding="utf-8"))["classes"].items():
+                tables.append({"metadata": {"item_class": item_class}, **table})
+                # Their affix names stay out of self.affixes, where they would make equipment's names ambiguous.
+                for mod_id, mod in table["mods"].items():
+                    self.add("mod", mod_id, mod, mod["ranges"], {item_class})
+                    if mod.get("affix"):
+                        self.mod_affix[mod_id] = mod["affix"]["en"]
+                    self.add_previous("mod", mod_id, mod, {item_class}, gen=mod["generation_type"])
         socketables = {}
-        for path in sorted(directory.glob("*.json")):
-            if path.name == "mods.json":
-                continue
-            table = json.loads(path.read_text(encoding="utf-8"))
+        for table in tables:
             item_class = table["metadata"].get("item_class")
             for slug, currency in table.get("currencies", {}).items():
                 record = {"slug": slug, **currency}
@@ -614,7 +636,7 @@ def translate_names(names, lang, rarity):
         return context
     if rarity in ("Rare", "Unique") and len(names) >= 2:
         name, base_line = names[:2]
-        bases = terms().bases.get((lang, base_line["text"]), [])
+        bases = terms().bases.get((lang, waystone_name(base_line["text"])), [])
         if bases:
             context.update({"class": bases[0]["class"], "base": bases[0]["en"], "base_key": bases[0]["key"]})
             base_line.update(english=bases[0]["en"], status="matched", ids=[f"base:{bases[0]['key']}"])
@@ -650,14 +672,15 @@ def translate_names(names, lang, rarity):
                         status="placeholder" if rarity == "Rare" else "unrecognized")
         return context
     line = names[0]
+    text = waystone_name(line["text"])
     best = max(((base_name, records[0]) for (base_lang, base_name), records in terms().bases.items()
-                if base_lang == lang and base_name and base_name in line["text"]),
+                if base_lang == lang and base_name and base_name in text),
                key=lambda pair: len(pair[0]), default=None)
     if not best:
         return context
     base_name, base = best
     context.update({"class": base["class"], "base": base["en"], "base_key": base["key"]})
-    prefix, suffix = (part.strip() for part in line["text"].split(base_name, 1))
+    prefix, suffix = (part.strip() for part in text.split(base_name, 1))
     words, missing = [], []
     for part in (prefix, None, suffix):
         if part is None:
@@ -674,6 +697,30 @@ def translate_names(names, lang, rarity):
     else:
         line.update(english=" ".join(words), status="matched", ids=[f"base:{base['key']}"])
     return context
+
+
+def waystone_name(text):
+    """The name line with its tier written as in the table."""
+    return WAYSTONE_NAME.sub(lambda match: WAYSTONE_FORMS[match.group(1)] % match.group(2), text)
+
+
+def waystone_property(text):
+    """'怪物等级: 79' -> 'Monster Level: 79', or None."""
+    match = WAYSTONE_SPEC.match(text.translate(PUNCTUATION))
+    name = next((english for english, pattern in WAYSTONE_SPECS if re.search(pattern, match.group(1))), None) if match else None
+    return f"{name}: {match.group(2)}" if name else None
+
+
+def place_waystone_properties(output, tier):
+    """EE2 reads a Waystone's properties from a section that starts with its monster level (64 + tier)."""
+    names = tuple(f"{english}: " for english, _ in WAYSTONE_SPECS)
+    found = [line for line in output if line.startswith(names)]
+    rest = [line for line in output if line not in found]
+    level = [line for line in found if line.startswith("Monster Level: ")] or [f"Monster Level: {64 + tier}"]
+    place = next((i for i, line in enumerate(rest) if line == SEPARATOR), len(rest))
+    section = [SEPARATOR, *level, *(line for line in found if line not in level)]
+    output = rest[:place] + section + rest[place:]
+    return [line for i, line in enumerate(output) if line != SEPARATOR or output[i + 1:i + 2] not in ([SEPARATOR], [])]
 
 
 def granted_skill(match, lang):
@@ -763,6 +810,12 @@ def parse_item(text, lang=None):
         elif result["kind"] == "modifier" and result["status"] == "matched":
             result.pop("block", None)
         elif result["kind"] == "modifier":
+            if context.get("class") == "Waystones" and not result["block"]:
+                english = waystone_property(result["text"])
+                if english:
+                    result.pop("block")
+                    result.update(kind="property", english=english, status="matched")
+                    continue
             body, flags, unscalable = result["text"], [], False
             while True:
                 flag, fixed = LINE_FLAGS.search(body), UNSCALABLE.search(body)
@@ -834,6 +887,8 @@ def parse_item(text, lang=None):
             output.append(result["english"])
     while output and output[-1] == SEPARATOR:
         output.pop()
+    if context.get("class") == "Waystones":
+        output = place_waystone_properties(output, int(re.search(r"\d+", context["base"]).group()))
     if (context.get("base") or "").startswith("Time-Lost ") and not any(
             re.match(r"Radius: [A-Za-z]", line) for line in output):
         # PoB gives a radius jewel no effect at all without this line. The base radius is small; the
